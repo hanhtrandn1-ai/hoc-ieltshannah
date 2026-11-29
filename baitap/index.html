@@ -3002,6 +3002,12 @@ function mountMcq(act,i,el){
 /* Nối từ */
 function mountMatch(act,i,el){
   var pairs=act.pairs, n=pairs.length;
+  var prevAns=W.answers[i];
+  if(prevAns && prevAns.done){
+    el.innerHTML='<div class="card" style="background:var(--ok-soft);border-color:var(--ok)"><div class="row between"><span><span class="chip ok">🎉 Đã nối xong! Đúng '+prevAns.correct+'/'+prevAns.total+'</span></span><button type="button" class="btn sm plain" id="mre'+i+'">Làm lại</button></div></div>';
+    $('#mre'+i,el).onclick=function(){ W.answers[i]={correct:0,total:n,done:false}; mountMatch(act,i,el); updateProgress(); };
+    return;
+  }
   var st = W.ui[i] = { order: shuffle(pairs.map(function(_,k){return k;})), matched:{}, mistakes:{}, selL:null, selR:null };
   W.answers[i] = {correct:0,total:n,done:false};
   el.innerHTML = '<p class="instr">Tap a box on the left, then tap its match on the right.<br><i>Chạm 1 ô bên trái rồi chạm ô đúng bên phải.</i></p><div class="match"><div class="col">'+
@@ -3037,6 +3043,15 @@ function mountMatch(act,i,el){
 function mountFill(act,i,el){
   var bank=act.bank.slice();
   var st = W.ui[i] = { used:{}, slot:act.items.map(function(it){ var a=[]; for(var b=0;b<it.blanks;b++) a.push(null); return a; }), active:null };
+  if(Array.isArray(W.answers[i]) && W.answers[i].length===act.items.length){
+    act.items.forEach(function(it,k){
+      var row=W.answers[i][k]||[];
+      for(var b=0;b<it.blanks;b++){
+        var w=row[b]; if(!w) continue;
+        for(var bi=0;bi<bank.length;bi++){ if(!st.used[bi] && bank[bi]===w){ st.slot[k][b]=bi; st.used[bi]=1; break; } }
+      }
+    });
+  }
   function sync(){
     W.answers[i]=st.slot.map(function(r){ return r.map(function(x){ return x==null?'':bank[x]; }); });
     updateProgress();
@@ -3201,7 +3216,10 @@ function mountSpeaking(act,i,el){
     $('.pl',box).innerHTML=isV?'<video controls playsinline src="'+url+'" style="max-width:240px;border-radius:10px"></video>':'<audio controls src="'+url+'"></audio>';
     updateProgress();
   }
-  $$('.recbtn',el).forEach(function(b){ b.onclick=function(){
+  $$('.recbtn',el).forEach(function(b){
+    var k0=+b.dataset.k;
+    if(W.rec[i+'_'+k0] && W.rec[i+'_'+k0].blob) setRec(k0, W.rec[i+'_'+k0].blob);
+    b.onclick=function(){
     var k=+b.dataset.k, box=$('#rec'+i+'_'+k), stEl=$('.st',box);
     if(cur && cur.k===k){ cur.stop(); return; }
     if(cur){ toast('Đang ghi câu khác, con bấm dừng trước nhé'); return; }
@@ -3244,7 +3262,10 @@ function mountSpeaking(act,i,el){
 var SAY_SR_OK = true; // tắt nếu máy không nhận dạng được giọng nói
 function mountSay(act,i,el){
   var n=act.items.length, kids=isKidsClass()||isSmfClass();
-  W.answers[i]={scores:act.items.map(function(){ return null; }), heard:act.items.map(function(){ return ''; }), tried:act.items.map(function(){ return false; }), marks:act.items.map(function(){ return null; }), ai:act.items.map(function(){ return false; }), done:false};
+  var prev=W.answers[i];
+  if(!prev || !Array.isArray(prev.tried) || prev.tried.length!==n){
+    W.answers[i]={scores:act.items.map(function(){ return null; }), heard:act.items.map(function(){ return ''; }), tried:act.items.map(function(){ return false; }), marks:act.items.map(function(){ return null; }), ai:act.items.map(function(){ return false; }), done:false};
+  }
   if(kids){
     var groups=[], k=0;
     while(k<n){
@@ -3320,7 +3341,14 @@ function mountSay(act,i,el){
   $$('input[data-vk]',el).forEach(function(inp){ inp.onchange=function(){ var f=inp.files&&inp.files[0]; if(!f) return;
     if(f.size>25*1024*1024){ toast('Video dài quá, con quay ngắn thôi nhé (dưới 15 giây).'); return; }
     aiScore(+inp.dataset.vk, f); inp.value=''; }; });
-  $$('.recbtn',el).forEach(function(b){ b.onclick=function(){
+  $$('.recbtn',el).forEach(function(b){
+    var k=+b.dataset.k, ans=W.answers[i];
+    if(ans && ans.tried[k]){
+      var rBlob=(W.rec[i+'_'+k]&&W.rec[i+'_'+k].blob)||null;
+      var savedRes = ans.marks[k] ? { credit:ans.scores[k]||0, heard:ans.heard[k]||'', marks:ans.marks[k], ai:!!ans.ai[k] } : null;
+      show(k, savedRes, rBlob);
+    }
+    b.onclick=function(){
     var k=+b.dataset.k, it=act.items[k];
     if(cur && cur.k===k){ cur.stop(); return; }
     if(cur){ toast('Finish the other sentence first / Con bấm dừng câu đang nói trước nhé'); return; }
@@ -3482,7 +3510,18 @@ window.addEventListener('focus',function(){ refreshExt(); });
 /* Sắp xếp từ thành câu (mỗi câu có bộ từ riêng, có 1 từ dư) */
 function mountOrder(act,i,el){
   var st=W.ui[i]={pick:act.items.map(function(){ return []; })};
-  W.answers[i]=act.items.map(function(){ return ''; });
+  if(Array.isArray(W.answers[i]) && W.answers[i].length===act.items.length && W.answers[i].some(Boolean)){
+    act.items.forEach(function(it,k){
+      var saved=String(W.answers[i][k]||'').trim();
+      if(!saved) return;
+      var ws=saved.split(/\s+/), used={};
+      ws.forEach(function(w){
+        for(var x=0;x<it.words.length;x++){ if(!used[x] && it.words[x]===w){ used[x]=1; st.pick[k].push(x); break; } }
+      });
+    });
+  } else {
+    W.answers[i]=act.items.map(function(){ return ''; });
+  }
   function render(){
     el.innerHTML='<p class="instr">Tap the words in the right order. Tap a word in your sentence to take it back. One word is extra!<br><i>Chạm các từ theo đúng thứ tự để tạo câu. Chạm vào từ trong câu để bỏ ra. Có 1 từ bị thừa nhé!</i></p>'+
       act.items.map(function(it,k){
@@ -3851,9 +3890,13 @@ function doSubmit(){
   var audios=[], jobs=[];
   Object.keys(W.rec).forEach(function(key){
     var p=key.split('_'), r=W.rec[key];
+    if(!r || !r.blob) return;
+    var actIdx=+p[0], itemIdx=+p[1], act=W.a.activities[actIdx];
     var isImg=/^image\//.test(r.mime||'');
-    jobs.push((isImg?Promise.resolve(null):toWav(r.blob)).then(function(w){ var b=w||r.blob, mime=w?'audio/wav':(r.mime||'audio/webm').split(';')[0];
-      return blobToB64(b).then(function(b64){ audios.push({act:+p[0],item:+p[1],mime:mime,data:b64}); }); }));
+    var alreadyScored = act && act.type==='say' && W.answers[actIdx] && W.answers[actIdx].scores && W.answers[actIdx].scores[itemIdx]!=null;
+    jobs.push((isImg||alreadyScored?Promise.resolve(null):toWav(r.blob)).then(function(w){ var b=w||r.blob, mime=w?'audio/wav':(r.mime||'audio/webm').split(';')[0];
+      if(alreadyScored && b.size>1800000) return;
+      return blobToB64(b).then(function(b64){ audios.push({act:actIdx,item:itemIdx,mime:mime,data:b64}); }); }).catch(function(){}));
   });
   Promise.all(jobs).then(function(){
     return api('api_submit',{assignmentId:W.a.id,studentId:S.student.id,answers:W.answers,audios:audios,linksDone:W.linksDone,partsDone:partsDoneLocal(),durationSec:Math.round((Date.now()-(W.t0||Date.now()))/1000)});
@@ -3862,8 +3905,17 @@ function doSubmit(){
     W.a.activities.forEach(function(act,i){ if(act.type==='writing') store('hw_draft_'+W.a.id+'_'+i,null); });
     clearWorkDraft(W.a.id);
     if(S.student) store('hw_open_'+S.student.id, null);
+    if(S.home && Array.isArray(S.home.assignments)){
+      S.home.assignments.forEach(function(x){
+        if(x.id===W.a.id){
+          x.submission={submittedAt:new Date().toISOString(),attempts:(res&&res.attempts)||1};
+          if(res && res.score!=null) x.score=res.score;
+          x.partsDone=W.a.activities.length;
+        }
+      });
+    }
     renderResult(res);
-    api('api_getStudentHome',S.student.id).then(function(h){ S.home=h; });
+    api('api_getStudentHome',S.student.id).then(function(h){ S.home=h; }).catch(function(){});
   }).catch(function(e){
     btn.disabled=false; btn.textContent='Nộp bài';
     if(/Phiên đăng nhập/.test((e&&e.message)||'')){ store('hw_student',null); loginCode(e.message); return; }
@@ -3917,7 +3969,7 @@ function renderResult(res){
     }
   });
   $('#app').innerHTML=html+rev;
-  $('#home').onclick=function(){ S.tab='done'; renderHome(); };
+  $('#home').onclick=function(){ W=null; S.tab='done'; renderHome(); };
   $('#again').onclick=function(){ openAssignment(a.id); };
   window.scrollTo(0,0);
   function hasManual(){ return a.activities.some(function(x){ return x.type==='speaking'||x.type==='writing'; }); }
