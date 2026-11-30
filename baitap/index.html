@@ -512,8 +512,8 @@ details.card>summary{cursor:pointer;list-style:none}details.card[open]>summary{m
 .kp-gate.back1{transform:translate(56px,-64px) scale(.62);opacity:.86;z-index:2}
 .kp-gate.back2{transform:translate(94px,-104px) scale(.4);opacity:.62;z-index:1}
 .kp-gate.front{z-index:3}
-.kp-ring{position:relative;z-index:5;width:76px;height:76px;border-radius:50%;border:14px solid #F472B6;box-shadow:0 8px 18px rgba(0,0,0,.3),inset 0 3px 6px rgba(255,255,255,.5);margin-bottom:14px;transition:transform .28s ease}
-.kp-ring.go{transform:translateY(-90px) scale(.75)}
+.kp-ring{position:relative;z-index:5;width:76px;height:76px;border-radius:50%;border:10px solid #F472B6;background:rgba(255,255,255,.92);color:#1F2A33;display:grid;place-items:center;font-weight:800;font-size:22px;box-shadow:0 8px 18px rgba(0,0,0,.3),inset 0 3px 6px rgba(255,255,255,.5);margin-bottom:14px;transition:transform .34s ease}
+.kp-ring.go{transform:translateY(-185px) scale(.62)}
 .kp-ring.nope{animation:shake .32s}
 .kp-ctrl{position:relative;z-index:6;width:100%;background:rgba(255,255,255,.95);padding:12px 14px;display:flex;flex-direction:column;gap:8px;align-items:center;border-top:2px solid var(--line)}
 .kp-heard{font-size:13.5px;color:var(--muted);min-height:20px;text-align:center}
@@ -1927,13 +1927,13 @@ var PHONICS_ACCEPT = {
   ar:['ar','are','ah','car','jar','star','shark']
 };
 var PHONICS_SPEAK = {
-  s:'sss, sss, sun', a:'ah, ah, ant', t:'t, t, tap', i:'ih, ih, ink', p:'p, p, pan', n:'nnn, nnn, net',
-  c:'k, k, cat', k:'k, k, kit', e:'eh, eh, egg', h:'h, h, hat', r:'err, err, rat', m:'mmm, mmm, man',
-  d:'d, d, dog', g:'g, g, goat', o:'oh, oh, on', u:'uh, uh, up', l:'lll, lll, leg', f:'fff, fff, fish',
-  b:'b, b, bag', ai:'ay, rain', j:'j, j, jam', oa:'oh, goat', ie:'eye, pie', ee:'ee, bee',
-  or:'or, fork', z:'zzz, zzz, zoo', w:'wuh, web', ng:'ng, sing', v:'vvv, vvv, van', oo:'oo, moon',
-  y:'yuh, yak', x:'ks, box', ch:'ch, chop', sh:'shhh, ship', th:'th, thin', qu:'kw, queen',
-  ou:'ow, cloud', oi:'oy, coin', ue:'yoo, blue', er:'er, mixer', ar:'ah, car'
+  s:'sss, sun', a:'ah, ant', t:'tuh, tap', i:'ih, sit', p:'puh, pat', n:'nnn, net',
+  c:'kuh, cap', k:'kuh, kit', e:'eh, egg', h:'huh, hat', r:'err, rat', m:'muh, man',
+  d:'duh, dad', g:'guh, egg', o:'oh, hot', u:'uh, up', l:'lll, leg', f:'fff, fun',
+  b:'buh, big', ai:'ay, rain', j:'juh, jet', oa:'oh, goat', ie:'eye, lie', ee:'ee, bee',
+  or:'or, corn', z:'zzz, zap', w:'wuh, web', ng:'ing, sing', v:'vvv, van', oo:'oo, moon',
+  y:'yuh, yes', x:'ks, box', ch:'ch, chop', sh:'shh, shop', th:'th, thin', qu:'kw, quiz',
+  ou:'ow, out', oi:'oy, oil', ue:'oo, fuel', er:'er, summer', ar:'ar, shark'
 };
 function detectKidsMonth(){
   var as=(S.home&&S.home.assignments)||[];
@@ -2118,15 +2118,25 @@ function drawGameSprite(ctx, word, em, cx, cy, sz, t){
     g.addColorStop(0,'rgba(244,114,182,0.55)'); g.addColorStop(1,'rgba(244,114,182,0)');
     ctx.fillStyle=g; ctx.beginPath(); ctx.arc(0,0,r*1.5,0,Math.PI*2); ctx.fill();
     ctx.strokeStyle='#F9A8D4'; ctx.lineWidth=Math.max(2,sz*0.05); ctx.lineCap='round';
-    for(var i=-2;i<=2;i++){ ctx.beginPath(); ctx.moveTo(i*r*0.28, r*0.1); ctx.quadraticCurveTo(i*r*0.28+Math.sin(t*5+i)*r*0.22, r*0.6, i*r*0.24, r*1.1); ctx.stroke(); }
+    for(var i=-2;i<=2;i++){
+      ctx.beginPath(); ctx.moveTo(i*r*0.28, r*0.1);
+      ctx.quadraticCurveTo(i*r*0.28+Math.sin(t*5+i)*r*0.22, r*0.6, i*r*0.24, r*1.1);
+      ctx.stroke();
+    }
     ctx.fillStyle='#F472B6'; ctx.beginPath(); ctx.arc(0,r*0.1,r*0.85,Math.PI,0); ctx.closePath(); ctx.fill();
     ctx.fillStyle='rgba(255,255,255,0.45)'; ctx.beginPath(); ctx.ellipse(-r*0.25,-r*0.22,r*0.22,r*0.12,-0.4,0,Math.PI*2); ctx.fill();
-    ctx.fillStyle='#1F2A33'; ctx.beginPath(); ctx.arc(-r*0.24,-r*0.05,r*0.09,0,Math.PI*2); ctx.arc(r*0.24,-r*0.05,r*0.09,0,Math.PI*2); ctx.fill();
-    ctx.restore(); return;
+    ctx.fillStyle='#1F2A33';
+    ctx.beginPath(); ctx.arc(-r*0.24,-r*0.05,r*0.09,0,Math.PI*2); ctx.arc(r*0.24,-r*0.05,r*0.09,0,Math.PI*2); ctx.fill();
+    ctx.restore();
+    return;
   }
-  ctx.save(); ctx.font=Math.round(sz)+'px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
-  ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.fillText(em||'⭐', cx, cy); ctx.restore();
+  ctx.save();
+  ctx.font=Math.round(sz)+'px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
+  ctx.textAlign='center'; ctx.textBaseline='middle';
+  ctx.fillText(em||'⭐', cx, cy);
+  ctx.restore();
 }
+
 function kidsGameVocab(allCards, scene, onDone){
   var seenW={}, uniqCards=[];
   (allCards||[]).forEach(function(c){
@@ -2334,6 +2344,7 @@ function kidsGameVocab(allCards, scene, onDone){
   }
   chooseChar();
 }
+
 function kidsGamePhonics(defaultMon, onDone){
   var mon=defaultMon||5, L=$('#layer');
   function launch(){
@@ -2365,11 +2376,13 @@ function kidsGamePhonics(defaultMon, onDone){
       for(var j=Math.min(gates.length-1, idx+2); j>=idx; j--){
         var g=gates[j], cls='kp-gate'+(g.isSound?' sound':'')+(j===idx?' front':j===idx+1?' back1':' back2');
         var d=document.createElement('div'); d.className=cls;
-        d.innerHTML='<div class="wd">'+esc(g.isSound?'/'+g.txt+'/':g.txt)+'</div><div class="hole"></div>';
+        d.innerHTML='<div class="wd">'+esc(g.isSound?'/'+g.txt+'/':g.txt)+'</div><div class="hole" style="display:grid;place-items:center;font-weight:800;font-size:20px;color:#1F2A33">'+esc(g.txt)+'</div>';
         box.appendChild(d);
       }
+      var curG=gates[idx];
       $('#kpcnt').textContent='Cửa '+(Math.min(idx+1,gates.length))+'/'+gates.length;
       $('#kpring').style.borderColor=ringColors[idx%ringColors.length];
+      $('#kpring').textContent=curG?(curG.txt.length<=4?curG.txt:''):'';
     }
     function passGate(){
       playChime(true);
@@ -2394,7 +2407,10 @@ function kidsGamePhonics(defaultMon, onDone){
         var acc=PHONICS_ACCEPT[t]||[t];
         return heardList.some(function(h){
           var w=String(h||'').toLowerCase().trim().replace(/[^a-z\s]/g,'');
-          return acc.some(function(a){ return w===a || w.indexOf(a)===0 || w.split(/\s+/).indexOf(a)>=0; });
+          if(!w) return false;
+          if(acc.some(function(a){ return w===a || w.indexOf(a)===0 || w.split(/\s+/).indexOf(a)>=0; })) return true;
+          if(t.length===1 && w[0]===t) return true;
+          return false;
         });
       }
       var res=scoreSpeech([t], heardList);
@@ -2420,14 +2436,18 @@ function kidsGamePhonics(defaultMon, onDone){
         var r=new Rec(), done=false, heard=[];
         r.lang='en-US'; r.interimResults=true; r.maxAlternatives=5;
         curStop=function(){ if(!done){ done=true; try{ r.stop(); }catch(e){} } listening=false; $('#kpmic').classList.remove('on'); $('#kpgo').textContent='🎤 Bấm để đọc'; };
-        r.onresult=function(e){ for(var x=0;x<e.results.length;x++) for(var y=0;y<e.results[x].length;y++) heard.push(e.results[x][y].transcript); if(matchPhonics(g, heard)){ done=true; try{ r.stop(); }catch(e){} listening=false; $('#kpmic').classList.remove('on'); $('#kpgo').textContent='🎤 Bấm để đọc'; passGate(); } };
+        r.onresult=function(e){
+          for(var x=0;x<e.results.length;x++) for(var y=0;y<e.results[x].length;y++) heard.push(e.results[x][y].transcript);
+          if(matchPhonics(g, heard)){ done=true; try{ r.stop(); }catch(e){} listening=false; $('#kpmic').classList.remove('on'); $('#kpgo').textContent='🎤 Bấm để đọc'; passGate(); }
+        };
         r.onerror=function(){ curStop(); $('#kpheard').innerHTML='<span class="err">Chưa nghe rõ, con bấm 🎤 đọc lại hoặc kiểm tra micro nhé.</span>'; };
         r.onend=function(){ if(!done){ listening=false; $('#kpmic').classList.remove('on'); $('#kpgo').textContent='🎤 Bấm để đọc'; if(heard.length) failGate(heard[0]); else $('#kpheard').textContent='Con bấm 🎤 và đọc to hơn nhé!'; } };
         try{ r.start(); }catch(e){ curStop(); }
       } else {
         if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder){
           listening=false; $('#kpmic').classList.remove('on'); $('#kpgo').textContent='🎤 Bấm để đọc';
-          $('#kpheard').innerHTML='<span class="err">Trình duyệt đang chặn micro (Zalo/Messenger). Con mở bằng Chrome/Safari để chơi nhé!</span>'; return;
+          $('#kpheard').innerHTML='<span class="err">Trình duyệt đang chặn micro (Zalo/Messenger). Con mở bằng Chrome/Safari để chơi nhé!</span>';
+          return;
         }
         navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){
           var mr=newRecorder(st), chunks=[], stopped=false, peak=0, ac=null, ivLv=null;
@@ -2455,8 +2475,15 @@ function kidsGamePhonics(defaultMon, onDone){
             var tgts=g.isSound?(PHONICS_ACCEPT[g.txt.toLowerCase()]||[g.txt]):[g.txt];
             toWav(blob).then(function(w){ var b=w||blob; return blobToB64(b).then(function(d){ return {data:d,mime:w?'audio/wav':(blob.type||'audio/webm').split(';')[0]}; }); })
               .then(function(au){ return api('api_scoreSay',{targets:tgts,mime:au.mime,data:au.data}); })
-              .then(function(res){ $('#kpgo').disabled=false; $('#kpgo').textContent='🎤 Bấm để đọc'; if(res && (res.credit>=0.4 || matchPhonics(g, [res.heard||'']))) passGate(); else failGate((res&&res.heard)||''); })
-              .catch(function(){ $('#kpgo').disabled=false; $('#kpgo').textContent='🎤 Bấm để đọc'; if(g.isSound && peak>=10) passGate(); else $('#kpheard').textContent='Con bấm 🎤 đọc lại nhé!'; });
+              .then(function(res){
+                $('#kpgo').disabled=false; $('#kpgo').textContent='🎤 Bấm để đọc';
+                if(res && (res.credit>=0.4 || matchPhonics(g, [res.heard||'']))) passGate();
+                else failGate((res&&res.heard)||'');
+              }).catch(function(){
+                $('#kpgo').disabled=false; $('#kpgo').textContent='🎤 Bấm để đọc';
+                if(g.isSound && peak>=10) passGate();
+                else $('#kpheard').textContent='Con bấm 🎤 đọc lại nhé!';
+              });
           };
           curStop=function(){ if(mr.state!=='inactive') mr.stop(); };
           mr.onstop=finishRec;
@@ -2479,12 +2506,20 @@ function renderHome(){
   var todo=h.assignments.filter(function(a){ return !hwDone(a); });
   var done=h.assignments.filter(function(a){ return hwDone(a); });
   if(isSmfClass()){
-    if(!W && S.tab==='todo' && todo.length){ openAssignment(todo[0].id); return; }
-    renderSmfHomeShell(todo, done); return;
+    if(!W && S.tab==='todo' && todo.length){
+      openAssignment(todo[0].id);
+      return;
+    }
+    renderSmfHomeShell(todo, done);
+    return;
   }
   if(isKidsClass()){
-    if(!W && S.tab==='todo' && todo.length){ openAssignment(todo[0].id); return; }
-    renderKidsHomeShell(todo, done); return;
+    if(!W && S.tab==='todo' && todo.length){
+      openAssignment(todo[0].id);
+      return;
+    }
+    renderKidsHomeShell(todo, done);
+    return;
   }
   var list = S.tab==='todo'?todo:done;
   var kids = isKidsClass();
@@ -2598,22 +2633,33 @@ function parseSmfLesson(a){
     if(!seen[key]){ seen[key]=1; vocab.push({en:en, vi:vi}); }
   }
   if(vocab.length<4 && S.fc && Array.isArray(S.fc.cards)){
-    S.fc.cards.forEach(function(c){ if(c.w && c.vi && !seen[c.w.toLowerCase()]){ seen[c.w.toLowerCase()]=1; vocab.push({en:c.w, vi:c.vi}); } });
+    S.fc.cards.forEach(function(c){
+      if(c.w && c.vi && !seen[c.w.toLowerCase()]){ seen[c.w.toLowerCase()]=1; vocab.push({en:c.w, vi:c.vi}); }
+    });
   }
   var sentences = [];
   (a&&a.activities||[]).forEach(function(act){
     if(act.type==='order' && Array.isArray(act.items)){
       act.items.forEach(function(it){
         var ans = it.ans || it.correct || it.en || '';
-        if(it.vi && ans){ var ws = String(ans).trim().split(/\s+/); if(ws.length>=3) sentences.push({vi:it.vi, words:ws}); }
+        if(it.vi && ans){
+          var ws = String(ans).trim().split(/\s+/);
+          if(ws.length>=3) sentences.push({vi:it.vi, words:ws});
+        }
       });
     }
   });
   if(!sentences.length){
     var lines = desc.split(/\n+/);
     for(var i=0;i<lines.length;i++){
-      var qm = lines[i].match(/Q\d+\.?\s*[^(]+\(([^)]+)\)/i), nx = lines[i+1]||'', am = nx.match(/^[→>-]\s*(.+)$/);
-      if(qm && am){ var ws = am[1].trim().replace(/[.!?]+$/,'').split(/\s+/); if(ws.length>=3 && ws.length<=12) sentences.push({ vi:'Ghép câu trả lời cho: '+qm[1].trim(), words:ws }); }
+      var qm = lines[i].match(/Q\d+\.?\s*[^(]+\(([^)]+)\)/i);
+      var nx = lines[i+1]||'';
+      var am = nx.match(/^[→>-]\s*(.+)$/);
+      if(qm && am){
+        var ansTxt = am[1].trim().replace(/[.!?]+$/,'');
+        var ws = ansTxt.split(/\s+/);
+        if(ws.length>=3 && ws.length<=12) sentences.push({ vi:'Ghép câu trả lời cho: '+qm[1].trim(), words:ws });
+      }
     }
   }
   if(!sentences.length){
@@ -2632,32 +2678,55 @@ function mountSmfBubbleGame(vocab, box){
   var queue = shuffle(vocab); while(queue.length<total) queue=queue.concat(shuffle(vocab)); queue=queue.slice(0,total);
   var idx=0, hearts=10, score=0, iv=null, bubs=[];
   function startRound(){
-    if(idx>=total){ clearInterval(iv); box.innerHTML='<div class="card" style="text-align:center"><div style="font-size:48px">🫧🎉</div><h3>Hoàn thành Trò chơi 1: Bắn bong bóng!</h3><p>Con đạt <b>'+score+'</b> điểm ('+total+' lượt từ vựng).</p><button class="btn" id="bbRe">Chơi lại →</button></div>'; $('#bbRe',box).onclick=function(){ mountSmfBubbleGame(vocab, box); }; return; }
-    var target=queue[idx], choices=shuffle(vocab.filter(function(v){ return v.en.toLowerCase()!==target.en.toLowerCase(); })).slice(0,4);
+    if(idx>=total){
+      clearInterval(iv);
+      box.innerHTML='<div class="card" style="text-align:center"><div style="font-size:48px">🫧🎉</div><h3>Hoàn thành Trò chơi 1: Bắn bong bóng!</h3><p>Con đạt <b>'+score+'</b> điểm ('+total+' lượt từ vựng).</p><button class="btn" id="bbRe">Chơi lại →</button></div>';
+      $('#bbRe',box).onclick=function(){ mountSmfBubbleGame(vocab, box); };
+      return;
+    }
+    var target=queue[idx];
+    var choices=shuffle(vocab.filter(function(v){ return v.en.toLowerCase()!==target.en.toLowerCase(); })).slice(0,4);
     choices.push(target); choices=shuffle(choices);
     box.innerHTML='<div class="card"><div class="row between" style="margin-bottom:8px"><b>🫧 Trò chơi 1: Bắn bong bóng</b><span>❤️ '+hearts+'/10 · Lượt '+(idx+1)+'/'+total+' · 🏆 '+score+'</span></div>'+
       '<div style="text-align:center;margin-bottom:10px"><div class="small muted">CHẠM BONG BÓNG CÓ TỪ KHỚP VỚI NGHĨA</div><div style="font-size:24px;font-weight:800;color:var(--brand)">'+esc(target.vi)+'</div></div>'+
       '<div class="bb-stage" id="bbStage"></div></div>';
     var st=$('#bbStage',box), Wd=st.clientWidth||520;
     bubs=choices.map(function(c,bi){
-      var sz=Math.max(76, Math.min(118, 66+c.en.length*4)), el=document.createElement('div');
-      el.className='bb-bub'; el.textContent=c.en; el.style.width=sz+'px'; el.style.height=sz+'px';
+      var sz=Math.max(76, Math.min(118, 66+c.en.length*4));
+      var el=document.createElement('div'); el.className='bb-bub'; el.textContent=c.en;
+      el.style.width=sz+'px'; el.style.height=sz+'px';
       var x=12+(bi*(Wd-sz-24)/Math.max(1,choices.length-1)), y=250+Math.random()*50, vy=0.45+Math.random()*0.45;
       el.style.left=x+'px'; el.style.top=y+'px';
       el.onclick=function(){
-        if(c.en===target.en){ clearInterval(iv); el.classList.add('pop'); playChime(true); speak(target.en); score+=10; idx++; setTimeout(startRound, 320); }
-        else { el.classList.add('bad'); playChime(false); hearts--; if(hearts<=0){ clearInterval(iv); modal('<h3>💔 Hết 10 máu rồi!</h3><p>Con đã mất hết 10 máu. Hãy chơi lại từ đầu để nhớ thật chắc từ vựng nhé!</p>',[{label:'Chơi lại từ đầu →',value:true}]).then(function(){ mountSmfBubbleGame(vocab, box); }); } else { toast('Sai rồi! Còn '+hearts+'/10 ❤️'); startRound(); } }
+        if(c.en===target.en){
+          clearInterval(iv); el.classList.add('pop'); playChime(true); speak(target.en); score+=10; idx++;
+          setTimeout(startRound, 320);
+        } else {
+          el.classList.add('bad'); playChime(false); hearts--;
+          if(hearts<=0){
+            clearInterval(iv);
+            modal('<h3>💔 Hết 10 máu rồi!</h3><p>Con đã mất hết 10 máu. Hãy chơi lại từ đầu để nhớ thật chắc từ vựng nhé!</p>',[{label:'Chơi lại từ đầu →',value:true}]).then(function(){ mountSmfBubbleGame(vocab, box); });
+          } else {
+            toast('Sai rồi! Còn '+hearts+'/10 ❤️');
+            startRound();
+          }
+        }
       };
-      st.appendChild(el); return { el:el, y:y, vy:vy };
+      st.appendChild(el);
+      return { el:el, y:y, vy:vy };
     });
     clearInterval(iv);
-    iv=setInterval(function(){ if(!document.body.contains(st)){ clearInterval(iv); return; } bubs.forEach(function(b){ b.y-=b.vy; if(b.y<-90) b.y=310; b.el.style.top=b.y+'px'; }); }, 30);
+    iv=setInterval(function(){
+      if(!document.body.contains(st)){ clearInterval(iv); return; }
+      bubs.forEach(function(b){ b.y-=b.vy; if(b.y<-90) b.y=310; b.el.style.top=b.y+'px'; });
+    }, 30);
   }
   startRound();
 }
 function mountSmfMatchGame(vocab, box){
   if(vocab.length<2){ box.innerHTML='<div class="card empty">Chưa đủ từ vựng để chơi Nối từ.</div>'; return; }
-  var list=shuffle(vocab).slice(0, Math.min(6, vocab.length)), cards=[];
+  var list=shuffle(vocab).slice(0, Math.min(6, vocab.length));
+  var cards=[];
   list.forEach(function(v,idx){ cards.push({id:idx,type:'en',txt:v.en}); cards.push({id:idx,type:'vi',txt:v.vi}); });
   cards=shuffle(cards);
   var sel=null, matched=0, hearts=10, t0=Date.now(), score=0;
@@ -2665,24 +2734,45 @@ function mountSmfMatchGame(vocab, box){
     '<p class="muted small" style="margin-top:0">Chạm thẻ tiếng Anh (trắng) và thẻ nghĩa tiếng Việt (kem) khớp nhau để xóa bảng.</p>'+
     '<div class="nm-board" id="nmBoard">'+cards.map(function(c,ci){ return '<button type="button" class="nm-card '+c.type+'" data-ci="'+ci+'">'+esc(c.txt)+'</button>'; }).join('')+'</div></div>';
   $$('.nm-card',box).forEach(function(btn){ btn.onclick=function(){
-    var ci=+btn.dataset.ci, c=cards[ci]; if(btn.classList.contains('done')) return; if(c.type==='en') speak(c.txt);
+    var ci=+btn.dataset.ci, c=cards[ci];
+    if(btn.classList.contains('done')) return;
+    if(c.type==='en') speak(c.txt);
     if(!sel){ sel={ci:ci, btn:btn, c:c}; btn.classList.add('sel'); return; }
     if(sel.ci===ci){ btn.classList.remove('sel'); sel=null; return; }
     if(sel.c.id===c.id && sel.c.type!==c.type){
-      playChime(true); btn.classList.add('done'); sel.btn.classList.add('done'); sel.btn.classList.remove('sel'); sel=null; matched++; score+=10; $('#nmStat',box).textContent='❤️ '+hearts+'/10 · Đã nối: '+matched+'/'+list.length;
-      if(matched>=list.length){ var sec=Math.round((Date.now()-t0)/100)/10; setTimeout(function(){ box.innerHTML='<div class="card" style="text-align:center"><div style="font-size:48px">🧩🎉</div><h3>Hoàn thành Trò chơi 2: Nối từ!</h3><p>Con đã nối hết <b>'+list.length+'</b> cặp từ trong <b>'+sec.toFixed(1)+' giây</b> · 🏆 '+score+' điểm!</p><button class="btn" id="nmRe">Chơi lại →</button></div>'; $('#nmRe',box).onclick=function(){ mountSmfMatchGame(vocab, box); }; }, 350); }
+      playChime(true); btn.classList.add('done'); sel.btn.classList.add('done'); sel.btn.classList.remove('sel');
+      sel=null; matched++; score+=10; $('#nmStat',box).textContent='❤️ '+hearts+'/10 · Đã nối: '+matched+'/'+list.length;
+      if(matched>=list.length){
+        var sec=Math.round((Date.now()-t0)/100)/10;
+        setTimeout(function(){
+          box.innerHTML='<div class="card" style="text-align:center"><div style="font-size:48px">🧩🎉</div><h3>Hoàn thành Trò chơi 2: Nối từ!</h3><p>Con đã nối hết <b>'+list.length+'</b> cặp từ trong <b>'+sec.toFixed(1)+' giây</b> · 🏆 '+score+' điểm!</p><button class="btn" id="nmRe">Chơi lại →</button></div>';
+          $('#nmRe',box).onclick=function(){ mountSmfMatchGame(vocab, box); };
+        }, 350);
+      }
     } else {
       playChime(false); hearts--;
-      if(hearts<=0){ modal('<h3>💔 Hết 10 máu rồi!</h3><p>Con đã mất hết 10 máu. Hãy chơi lại từ đầu nhé!</p>',[{label:'Chơi lại từ đầu →',value:true}]).then(function(){ mountSmfMatchGame(vocab, box); }); return; }
-      $('#nmStat',box).textContent='❤️ '+hearts+'/10 · Đã nối: '+matched+'/'+list.length; btn.classList.add('bad'); sel.btn.classList.add('bad'); var prev=sel.btn; sel=null; setTimeout(function(){ btn.classList.remove('bad'); prev.classList.remove('bad','sel'); }, 350);
+      if(hearts<=0){
+        modal('<h3>💔 Hết 10 máu rồi!</h3><p>Con đã mất hết 10 máu. Hãy chơi lại từ đầu nhé!</p>',[{label:'Chơi lại từ đầu →',value:true}]).then(function(){ mountSmfMatchGame(vocab, box); });
+        return;
+      }
+      $('#nmStat',box).textContent='❤️ '+hearts+'/10 · Đã nối: '+matched+'/'+list.length;
+      btn.classList.add('bad'); sel.btn.classList.add('bad');
+      var prev=sel.btn; sel=null;
+      setTimeout(function(){ btn.classList.remove('bad'); prev.classList.remove('bad','sel'); }, 350);
     }
   }; });
 }
 function mountSmfBridgeGame(sentences, box){
-  var list=shuffle(sentences).slice(0, Math.min(5, sentences.length)), k=0, hearts=10, score=0;
+  var list=shuffle(sentences).slice(0, Math.min(5, sentences.length));
+  var k=0, hearts=10, score=0;
   function renderStep(){
-    if(k>=list.length){ box.innerHTML='<div class="card" style="text-align:center"><div style="font-size:48px">🌉🎉</div><h3>Hoàn thành Trò chơi 3: Xây cầu!</h3><p>Con đã xây xong cầu vượt vực · 🏆 <b>'+score+'</b> điểm!</p><button class="btn" id="brRe">Chơi lại →</button></div>'; $('#brRe',box).onclick=function(){ mountSmfBridgeGame(sentences, box); }; return; }
-    var it=list[k], targetWords=it.words, pool=shuffle(targetWords.map(function(w,wi){ return {w:w, wi:wi}; })), picked=[], used={};
+    if(k>=list.length){
+      box.innerHTML='<div class="card" style="text-align:center"><div style="font-size:48px">🌉🎉</div><h3>Hoàn thành Trò chơi 3: Xây cầu!</h3><p>Con đã xây xong cầu vượt vực · 🏆 <b>'+score+'</b> điểm!</p><button class="btn" id="brRe">Chơi lại →</button></div>';
+      $('#brRe',box).onclick=function(){ mountSmfBridgeGame(sentences, box); };
+      return;
+    }
+    var it=list[k], targetWords=it.words, pool=shuffle(targetWords.map(function(w,wi){ return {w:w, wi:wi}; }));
+    var picked=[], used={};
     function draw(){
       box.innerHTML='<div class="card"><div class="row between" style="margin-bottom:8px"><b>🌉 Trò chơi 3: Xây cầu</b><span>❤️ '+hearts+'/10 · Câu '+(k+1)+'/'+list.length+' · 🏆 '+score+'</span></div>'+
         '<div class="br-stage"><div class="qt" style="margin-bottom:8px">🦜 '+esc(it.vi)+'</div>'+
@@ -2690,8 +2780,19 @@ function mountSmfBridgeGame(sentences, box){
         '<div class="bank" style="position:static;margin-top:10px">'+pool.map(function(p,pi){ return '<button type="button" class="wchip'+(used[pi]?' used':'')+'" data-pi="'+pi+'"'+(used[pi]?' disabled':'')+'>'+esc(p.w)+'</button>'; }).join('')+'</div></div></div>';
       $$('.wchip[data-pi]',box).forEach(function(b){ b.onclick=function(){
         var pi=+b.dataset.pi, p=pool[pi], need=targetWords[picked.length];
-        if(p.w===need){ playChime(true); used[pi]=1; picked.push(p); if(picked.length>=targetWords.length){ score+=15; k++; setTimeout(renderStep, 300); } else draw(); }
-        else { playChime(false); hearts--; if(hearts<=0){ modal('<h3>💔 Rớt cầu rồi!</h3><p>Con đã chọn sai thứ tự 10 lần. Làm lại từ đầu để nhớ mẫu câu nhé!</p>',[{label:'Chơi lại từ đầu →',value:true}]).then(function(){ mountSmfBridgeGame(sentences, box); }); } else { toast('Chưa đúng thứ tự! Còn '+hearts+'/10 ❤️'); draw(); } }
+        if(p.w===need){
+          playChime(true); used[pi]=1; picked.push(p);
+          if(picked.length>=targetWords.length){ score+=15; k++; setTimeout(renderStep, 300); }
+          else draw();
+        } else {
+          playChime(false); hearts--;
+          if(hearts<=0){
+            modal('<h3>💔 Rớt cầu rồi!</h3><p>Con đã chọn sai thứ tự 10 lần. Làm lại từ đầu để nhớ mẫu câu nhé!</p>',[{label:'Chơi lại từ đầu →',value:true}]).then(function(){ mountSmfBridgeGame(sentences, box); });
+          } else {
+            toast('Chưa đúng thứ tự! Còn '+hearts+'/10 ❤️');
+            draw();
+          }
+        }
       }; });
     }
     draw();
@@ -2767,6 +2868,7 @@ function renderSmfWorkspace(){
   if(SMF_VIEW==='g1'){ mountSmfBubbleGame(parsed.vocab, main); return; }
   if(SMF_VIEW==='g2'){ mountSmfMatchGame(parsed.vocab, main); return; }
   if(SMF_VIEW==='g3'){ mountSmfBridgeGame(parsed.sentences, main); return; }
+  // 1.3 Làm bài: giữ giao diện làm bài cũ, phần 1 chỉ ghi âm câu trả lời
   var wHtml='<h2 style="margin-top:0">'+esc(a.title)+'</h2>'+
     '<div class="chips" style="margin:6px 0 12px">'+(a.dueDate?'<span class="chip">⏰ Hạn '+fmtDue(a.dueDate)+'</span>':'')+
       (W.prev?'<span class="chip ok">Đã nộp '+W.prev.attempts+' lần · nộp lại sẽ thay bài cũ</span>':'')+'</div>';
@@ -5590,11 +5692,26 @@ var SL_PAYROLL_CONFIG = {
   }
 };
 
+var SL_PAYROLL_INITIAL_LEAVES = [
+  { id: 'leave-ha-20261127', personId: 'hoang-anh', personName: 'Cô Hoàng Anh', role: 'teacher', className: 'NP Happy Kids', sessionType: 'regular', date: '2026-11-27', subPersonId: 'thanh-nga', subPersonName: 'Thanh Nga (cô Nga)', subPayRate: 160000, note: 'Cô Hoàng Anh nghỉ, cô Nga dạy thay (160k/buổi)' },
+  { id: 'leave-ha-20261128', personId: 'hoang-anh', personName: 'Cô Hoàng Anh', role: 'teacher', className: 'Super Kids 7.CN', sessionType: 'regular', date: '2026-11-28', subPersonId: 'thanh-nga', subPersonName: 'Thanh Nga (cô Nga)', subPayRate: 160000, note: 'Cô Hoàng Anh nghỉ, cô Nga dạy thay (160k/buổi)' },
+  { id: 'leave-ha-20261129', personId: 'hoang-anh', personName: 'Cô Hoàng Anh', role: 'teacher', className: 'Super Kids 7.CN', sessionType: 'regular', date: '2026-11-29', subPersonId: 'thanh-nga', subPersonName: 'Thanh Nga (cô Nga)', subPayRate: 160000, note: 'Cô Hoàng Anh nghỉ, cô Nga dạy thay (160k/buổi)' },
+  { id: 'leave-ht-20261123', personId: 'hoai-thuong', personName: 'Hoài Thương', role: 'ta', className: 'Super Kids 2.4', sessionType: 'regular', date: '2026-11-23', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'TG Hoài Thương xin nghỉ lớp SK 2.4 KT' }
+];
+
 function slGetPayrollLeaves(){
   try {
     var raw = localStorage.getItem('sl_payroll_leaves');
-    return raw ? JSON.parse(raw) : [];
-  } catch(e) { return []; }
+    var list = raw ? JSON.parse(raw) : [];
+    if(!Array.isArray(list)) list = [];
+    SL_PAYROLL_INITIAL_LEAVES.forEach(function(initL){
+      var exists = list.some(function(l){ return l.id === initL.id; });
+      if(!exists && !localStorage.getItem('sl_payroll_del_' + initL.id)){
+        list.push(initL);
+      }
+    });
+    return list;
+  } catch(e) { return SL_PAYROLL_INITIAL_LEAVES.slice(); }
 }
 function slSavePayrollLeaves(leaves){
   try { localStorage.setItem('sl_payroll_leaves', JSON.stringify(leaves)); } catch(e){}
@@ -5669,12 +5786,20 @@ function slCalcPayroll(month){
     var myLeaves = leaves.filter(function(l){ return l.personId === ta.id; });
     var subbedForOthers = leaves.filter(function(l){ return l.subPersonId === ta.id; });
 
+    // Tách riêng ca dạy thay cho giáo viên (có thù lao riêng, VD 160k/buổi) và trực thay TG thông thường
+    var teacherSubLeaves = subbedForOthers.filter(function(l){
+      return (l.subPayRate && l.subPayRate > 0) || l.role === 'teacher' || SL_PAYROLL_CONFIG.teachers.some(function(t){ return t.id === l.personId; });
+    });
+    var taSubLeaves = subbedForOthers.filter(function(l){
+      return !((l.subPayRate && l.subPayRate > 0) || l.role === 'teacher' || SL_PAYROLL_CONFIG.teachers.some(function(t){ return t.id === l.personId; }));
+    });
+
     var regSessions, examSessions;
     if(typeof ov.regular === 'number'){
       regSessions = ov.regular;
     } else {
       var regLeaves = myLeaves.filter(function(l){ return l.sessionType !== 'exam'; }).length;
-      var regSubs = subbedForOthers.filter(function(l){ return l.sessionType !== 'exam'; }).length;
+      var regSubs = taSubLeaves.filter(function(l){ return l.sessionType !== 'exam'; }).length;
       regSessions = Math.max(0, defReg - regLeaves + regSubs);
     }
 
@@ -5682,25 +5807,31 @@ function slCalcPayroll(month){
       examSessions = ov.exam;
     } else {
       var examLeaves = myLeaves.filter(function(l){ return l.sessionType === 'exam'; }).length;
-      var examSubs = subbedForOthers.filter(function(l){ return l.sessionType === 'exam'; }).length;
+      var examSubs = taSubLeaves.filter(function(l){ return l.sessionType === 'exam'; }).length;
       examSessions = Math.max(0, defExam - examLeaves + examSubs);
     }
 
+    var subTeacherSalary = teacherSubLeaves.reduce(function(sum, l){ return sum + (l.subPayRate || 160000); }, 0);
     var regSalary = regSessions * SL_PAYROLL_CONFIG.taRules.regularRate;
     var examSalary = examSessions * SL_PAYROLL_CONFIG.taRules.examRate;
-    var sessionSalary = regSalary + examSalary;
+    var sessionSalary = regSalary + examSalary + subTeacherSalary;
     var activeClasses = (regSessions + examSessions > 0) ? assignedClasses.length : 0;
     var gas = Math.min(activeClasses * SL_PAYROLL_CONFIG.taRules.gasPerClass, SL_PAYROLL_CONFIG.taRules.maxGas);
     var totalSalary = sessionSalary + gas;
 
     var notes = [];
     myLeaves.forEach(function(l){ notes.push('Nghỉ ' + l.date + (l.className ? ' (' + l.className + ')' : '')); });
-    subbedForOthers.forEach(function(l){ notes.push('Trực thay ' + l.date + (l.className ? ' (' + l.className + ')' : '')); });
+    taSubLeaves.forEach(function(l){ notes.push('Trực thay TG ' + l.date + (l.className ? ' (' + l.className + ')' : '')); });
+    if(teacherSubLeaves.length > 0){
+      notes.push('Dạy thay GV ' + teacherSubLeaves.length + ' ca (+' + slFmtMoney(subTeacherSalary) + ')');
+    }
 
     return {
       id: ta.id, name: ta.name, assignedClasses: assignedClasses,
       regSessions: regSessions, examSessions: examSessions,
       defReg: defReg, defExam: defExam,
+      subTeacherSessions: teacherSubLeaves.length,
+      subTeacherSalary: subTeacherSalary,
       sessionSalary: sessionSalary, gas: gas, attendanceBonus: 0,
       leaveCount: myLeaves.length, subCount: subbedForOthers.length,
       totalSalary: totalSalary, notes: notes.join('; '),
@@ -5854,7 +5985,7 @@ function slRenderPayrollHtml(){
           '<button class="btn sm plain" style="padding:2px 8px;font-size:13px;line-height:1" data-taadj="' + ta.id + '" data-type="exam" data-delta="1">+</button>'+
         '</div>'+
       '</td>'+
-      '<td>' + slFmtMoney(ta.sessionSalary) + '</td>'+
+      '<td>' + slFmtMoney(ta.sessionSalary) + (ta.subTeacherSalary ? '<br><span class="chip ok" style="font-size:10.5px">+' + slFmtMoney(ta.subTeacherSalary) + ' (' + ta.subTeacherSessions + ' ca dạy thay)</span>' : '') + '</td>'+
       '<td>' + slFmtMoney(ta.gas) + '<br><span class="muted" style="font-size:10px">(' + ta.assignedClasses.length + ' lớp)</span></td>'+
       '<td style="font-size:11.5px;color:#475569;max-width:160px;white-space:normal">' + (ta.notes ? esc(ta.notes) : '–') + '</td>'+
       '<td style="text-align:right;font-weight:800;font-size:15px;color:#2563eb">' + slFmtMoney(ta.totalSalary) + '</td>'+
@@ -5882,12 +6013,13 @@ function slRenderPayrollHtml(){
     h += '<div class="card empty" style="margin:0;padding:20px;text-align:center;color:#64748b">Tháng này chưa ghi nhận buổi nghỉ nào. Tất cả GV đều giữ chuyên cần trọn vẹn! 🎉</div>';
   } else {
     h += '<div style="overflow-x:auto"><table class="sc" style="font-size:13.5px"><thead><tr>'+
-      '<th>Ngày</th><th>Người xin nghỉ</th><th>Vai trò</th><th>Lớp</th><th>Buổi</th><th>Người dạy/trực thay</th><th>Lý do / Ghi chú</th><th>Thao tác</th>'+
+      '<th>Ngày</th><th>Người xin nghỉ</th><th>Vai trò</th><th>Lớp</th><th>Buổi</th><th>Người dạy/trực thay</th><th>Thù lao dạy thay</th><th>Lý do / Ghi chú</th><th>Thao tác</th>'+
     '</tr></thead><tbody>';
     p.leaves.forEach(function(l, idx){
       var person = SL_PAYROLL_CONFIG.teachers.concat(SL_PAYROLL_CONFIG.tas).filter(function(x){ return x.id === l.personId; })[0];
       var subPerson = SL_PAYROLL_CONFIG.teachers.concat(SL_PAYROLL_CONFIG.tas).filter(function(x){ return x.id === l.subPersonId; })[0];
       var role = SL_PAYROLL_CONFIG.teachers.some(function(x){ return x.id === l.personId; }) ? '<span class="chip brand">Giáo viên</span>' : '<span class="chip">Trợ giảng</span>';
+      var subPayStr = l.subPayRate ? '<b style="color:#15803d">+' + slFmtMoney(l.subPayRate) + '</b>/ca' : '–';
       h += '<tr>'+
         '<td><b>' + esc(l.date) + '</b></td>'+
         '<td><b>' + esc(person ? person.name : (l.personName || l.personId)) + '</b></td>'+
@@ -5895,6 +6027,7 @@ function slRenderPayrollHtml(){
         '<td>' + esc(l.className || '–') + '</td>'+
         '<td>' + (l.sessionType === 'exam' ? 'Kiểm tra tháng' : 'Ca thường') + '</td>'+
         '<td>' + (subPerson ? '<b>' + esc(subPerson.name) + '</b>' : (l.subPersonName ? esc(l.subPersonName) : '<span class="muted">Không có</span>')) + '</td>'+
+        '<td>' + subPayStr + '</td>'+
         '<td style="text-align:left;max-width:200px">' + esc(l.note || '') + '</td>'+
         '<td><button class="btn sm warn" style="padding:3px 8px;font-size:12px" data-delleave="' + idx + '">🗑️ Xoá</button></td>'+
       '</tr>';
@@ -5962,6 +6095,10 @@ function slBindPayrollEvents(){
       var idx = parseInt(b.dataset.delleave, 10);
       var leaves = slGetPayrollLeaves();
       if(confirm('Chị có chắc muốn xoá ghi nhận buổi nghỉ này không?')){
+        var item = leaves[idx];
+        if(item && item.id) {
+          try { localStorage.setItem('sl_payroll_del_' + item.id, '1'); } catch(e){}
+        }
         leaves.splice(idx, 1);
         slSavePayrollLeaves(leaves);
         toast('Đã xoá ghi nhận nghỉ ✅');
@@ -5990,7 +6127,10 @@ function slPayrollLeaveModal(){
       '<div style="flex:1"><label class="f">Ngày nghỉ (YYYY-MM-DD) *</label><input type="date" id="sl_pl_date" value="' + curDate + '"></div>' +
       '<div style="flex:1"><label class="f">Người dạy/trực thay (nếu có)</label><select id="sl_pl_sub">' + subOpts + '</select></div>' +
     '</div>' +
-    '<label class="f" style="margin-top:8px">Lý do / Ghi chú</label><input type="text" id="sl_pl_note" placeholder="VD: Cô bận việc gia đình, bé bị sốt...">';
+    '<div class="row" style="gap:8px;margin-top:8px">' +
+      '<div style="flex:1"><label class="f">Thù lao dạy thay/ca (nếu TG dạy thay GV)</label><input type="number" id="sl_pl_rate" placeholder="VD: 160000" step="10000"></div>' +
+      '<div style="flex:1"><label class="f">Lý do / Ghi chú</label><input type="text" id="sl_pl_note" placeholder="VD: Cô bận gia đình, sốt..."></div>' +
+    '</div>';
 
   modal(body, [
     { label: 'Huỷ', value: false },
@@ -6002,17 +6142,20 @@ function slPayrollLeaveModal(){
     var sessionType = $('#sl_pl_type').value;
     var date = $('#sl_pl_date').value;
     var subPersonId = $('#sl_pl_sub').value;
+    var subPayRate = parseInt($('#sl_pl_rate').value, 10) || 0;
     var note = $('#sl_pl_note').value.trim();
 
     if(!date){ toast('Vui lòng chọn ngày nghỉ.'); return; }
 
     var leaves = slGetPayrollLeaves();
     leaves.push({
+      id: 'leave-' + Date.now(),
       personId: personId,
       className: className,
       sessionType: sessionType,
       date: date,
       subPersonId: subPersonId || null,
+      subPayRate: subPayRate,
       note: note,
       createdAt: new Date().toISOString()
     });
@@ -6036,7 +6179,8 @@ function slCopyPayrollZalo(month){
   text += '➔ Tổng GV: ' + slFmtMoney(p.totalTeachers) + '\n\n' +
     '🤝 2. BẢNG LƯƠNG TRỢ GIẢNG:\n';
   p.tas.forEach(function(ta){
-    text += '• ' + ta.name + ': Thường ' + ta.regSessions + ' ca (' + (ta.regSessions*40) + 'k) + KT ' + ta.examSessions + ' ca (' + (ta.examSessions*80) + 'k) + Xăng ' + slFmtMoney(ta.gas) +
+    var subTxt = ta.subTeacherSalary ? ' + Dạy thay GV ' + ta.subTeacherSessions + ' ca (' + (ta.subTeacherSalary/1000) + 'k)' : '';
+    text += '• ' + ta.name + ': Thường ' + ta.regSessions + ' ca (' + (ta.regSessions*40) + 'k) + KT ' + ta.examSessions + ' ca (' + (ta.examSessions*80) + 'k)' + subTxt + ' + Xăng ' + slFmtMoney(ta.gas) +
       ' ➔ ' + slFmtMoney(ta.totalSalary) + (ta.notes ? ' [' + ta.notes + ']' : '') + '\n';
   });
   text += '➔ Tổng TG: ' + slFmtMoney(p.totalTas) + '\n\n' +
