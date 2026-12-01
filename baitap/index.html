@@ -5304,12 +5304,83 @@ function mtBoard(lv){
 /* =================================================================== */
 /* LESSON PLAN – giáo viên mở bài và dạy trực tiếp                      */
 /* =================================================================== */
-var LPX = { months:{}, month:{}, data:{} };
+var LPX = { months:{}, month:{}, data:null };
 var LP_LV = ['superkids','happykids','movers','flyers'];
 function lpLoadStatic(lv){
-  if(LPX.data[lv]) return Promise.resolve(LPX.data[lv]);
-  return fetch('./lp_'+lv+'.json?v=1').then(function(r){ if(!r.ok) throw new Error('Chưa tải được lesson plan '+lv); return r.json(); })
-    .then(function(j){ LPX.data[lv]=j; LPX.months[lv]={months:j.months||[]}; return j; });
+  var ready = LPX.data ? Promise.resolve(LPX.data) : fetch('./lp_data.json?v=1').then(function(r){ if(!r.ok) throw new Error('Chưa tải được dữ liệu lesson plan'); return r.json(); }).then(function(j){ LPX.data=j; return j; });
+  return ready.then(function(j){
+    var arr=j[lv]||[];
+    LPX.months[lv]={months:arr.map(function(x){ return x.m; })};
+    return arr;
+  });
+}
+function lpBuildHtml(lv, m, s, arr){
+  var mObj = (arr||[]).find(function(x){ return +x.m===+m; });
+  if(!mObj) return '<div class="card empty">Chưa có lesson plan cho tháng '+m+'.</div>';
+  var raw = (mObj.s && mObj.s[String(s)]) || '';
+  var isM = (lv==='movers'), lvName = isM?'MOVERS (A1)':'FLYERS (A2)', age = isM?'8–12 tuổi':'9–14 tuổi';
+  var bookName = isM?'Get Ready for Movers (Oxford)':'Get Ready for Flyers 2nd Edition (Oxford)';
+  var bookUrl = isM?'https://1drv.ms/b/c/d347eb3929979bcf/IQC060vsqe2hRoE7NewTn0QlAeSnSd5jBKTGJFrlIXsdMkE?e=S8P2e8':'https://1drv.ms/b/c/d347eb3929979bcf/IQC3HOgSTLxtQZgKSztCDBnhAUrFjc-Bzla9JJ-XOiOphB4?e=UZbotk';
+  var prayerUrl = 'https://youtu.be/16pp-ghfFeo?si=eDyXjvG0sCuk5TQW';
+  var clsEngUrl = isM?'https://canva.link/y87lg':'https://canva.link/xakq4br06l2gd27';
+  var lines = String(raw).split(/\n/).map(function(x){ return x.trim(); }).filter(Boolean);
+  var sec = {qa:[],vocab:[],grammar:[],skills:[],other:[]}, cur='other';
+  lines.forEach(function(ln){
+    var low=ln.toLowerCase();
+    if(/^qa:|• qa|qa test/.test(low)) cur='qa';
+    else if(/^vocabulary:|^vocab|vocabulary test/.test(low)) cur='vocab';
+    else if(/^grammar:|grammar test/.test(low)) cur='grammar';
+    else if(/skill|listening|reading|writing|speaking|ôn tập|review|test giấy|bài kiểm tra|mini test/.test(low)) cur='skills';
+    sec[cur].push(ln);
+  });
+  function linkify(txt){
+    return txt.split(/(https?:\/\/\S+)/g).map(function(p){
+      if(!/^https?:\/\//.test(p)) return esc(p);
+      var u=p.replace(/[.,;)]+$/,''), tr=p.slice(u.length), low=u.toLowerCase();
+      var lbl=/youtu/.test(low)?'Xem Video YouTube':/canva/.test(low)?'Mở Slide / Flashcards Canva':/yourhomework/.test(low)?'Luyện tập Yourhomework.net':/1drv\.ms|\.pdf/.test(low)?'Mở Tài liệu / Sách PDF':u;
+      return '<a href="'+esc(u)+'">'+esc(lbl)+'</a>'+esc(tr);
+    }).join('');
+  }
+  function fmt(arrL){ return arrL.length ? arrL.map(function(ln){ return '<p>'+linkify(ln)+'</p>'; }).join('') : '<p class="muted">Theo nội dung ôn tập và giáo trình chính của buổi học.</p>'; }
+  function topic(arrL, fb){
+    for(var i=0;i<arrL.length;i++){ if(!/^link |^http/i.test(arrL[i])) return arrL[i].replace(/^(QA|Vocabulary|Grammar|Skills?)\s*:\s*/i,'').trim(); }
+    return fb;
+  }
+  var qaT=topic(sec.qa,'Hỏi – đáp phản xạ theo chủ đề tháng'), vocT=topic(sec.vocab,'Từ vựng trọng tâm của Unit'), grmT=topic(sec.grammar,'Cấu trúc ngữ pháp trọng tâm'), skT=topic(sec.skills,s===9?'Kiểm tra đánh giá cuối tháng':'Thực hành kỹ năng bài thi Cambridge');
+  var isTest=(+s===9);
+  var html='<h1>LESSON PLAN '+m+'.'+s+' – '+lvName+'</h1>'+
+    '<div class="lp-sub">'+esc(mObj.t)+(isTest?' · MONTHLY TEST':'')+'</div>'+
+    '<table class="lp-info"><tr><td>Teacher</td><td>Ms. Hannah Tran</td><td>Age &amp; Level</td><td>'+age+' · '+lvName+'</td></tr>'+
+    '<tr><td>Duration</td><td>90 phút</td><td>Class</td><td>Offline – 25 học viên</td></tr>'+
+    '<tr><td>Lesson</td><td>Buổi '+m+'.'+s+(isTest?' (Kiểm tra tháng)':'')+'</td><td>Coursebook</td><td><a href="'+bookUrl+'">'+bookName+'</a></td></tr>'+
+    '<tr><td>Materials</td><td colspan="3">Canva PPT, Flashcards, Yourhomework.net, Sách '+bookName+', bảng con + bút lông, chuông, đập ruồi, stickers.</td></tr></table>'+
+    '<h2>Lesson Outcomes <small>(Bloom’s Taxonomy · SMART)</small></h2>'+
+    '<table class="lp-obj"><tr><td>Speaking (QA)</td><td>Ít nhất 20/25 học viên hỏi – đáp trôi chảy câu <b>'+esc(qaT)+'</b> với phát âm rõ âm cuối trong 1 phút Pair Talk.</td></tr>'+
+    '<tr><td>Vocabulary</td><td>Nhận diện, đọc chuẩn và vận dụng được từ vựng chủ đề <b>'+esc(vocT)+'</b> (đạt ≥ 80% qua Flashcards &amp; game).</td></tr>'+
+    '<tr><td>Grammar</td><td>Hiểu cấu trúc và hoàn thành bài tập <b>'+esc(grmT)+'</b> đạt ≥ 80% trên bảng con và sách giáo trình.</td></tr>'+
+    '<tr><td>Skills / Exam</td><td>Hoàn thành tốt nội dung <b>'+esc(skT)+'</b> theo chuẩn bài thi Cambridge '+lvName+'.</td></tr></table>';
+  if(isTest){
+    html+='<h2>Procedure <small>(90 phút – Monthly Test)</small></h2><table><tr><th>Stage</th><th>Duration</th><th>Details (Procedure · Activities · Links)</th><th>Teacher\'s Language</th></tr>'+
+      '<tr class="sec"><td colspan="4">CLASS OPENING &amp; REVISION</td></tr>'+
+      '<tr><td class="st">Opening Routine</td><td class="du">5’</td><td><p><b>Bước 1: Đọc kinh (Prayer)</b> – <a href="'+prayerUrl+'">Video đọc kinh</a></p><p><b>Bước 2: Classroom English</b> – <a href="'+clsEngUrl+'">Slide Classroom Language</a></p></td><td class="tl">“Good afternoon everyone! Let’s stand up, pray together, and read our classroom rules!”</td></tr>'+
+      '<tr><td class="st">Revision</td><td class="du">15’</td><td><p>Ôn nhanh từ vựng, ngữ pháp và các câu QA trọng tâm của tháng '+m+'.</p>'+fmt(sec.other)+'</td><td class="tl">“Before our test, let’s do a quick 15-minute warm-up review!”</td></tr>'+
+      '<tr class="sec"><td colspan="4">MONTHLY TEST (QA · VOCABULARY · GRAMMAR · SKILLS)</td></tr>'+
+      '<tr><td class="st">Speaking (QA) Test</td><td class="du">25’</td><td>'+fmt(sec.qa)+'<p>GV gọi từng học viên lên kiểm tra 1-1 theo Rubric; các bạn còn lại ôn tập trên phiếu/sách.</p></td><td class="tl">“Listen carefully and answer in full sentences. Speak clearly!”</td></tr>'+
+      '<tr><td class="st">Vocab &amp; Grammar Test</td><td class="du">25’</td><td>'+fmt(sec.vocab.concat(sec.grammar))+'<p>Học viên làm bài kiểm tra từ vựng &amp; ngữ pháp nghiêm túc.</p></td><td class="tl">“Keep your eyes on your own paper. You have 25 minutes.”</td></tr>'+
+      '<tr><td class="st">Skills Test &amp; Wrap-up</td><td class="du">20’</td><td>'+fmt(sec.skills)+'<p>Thu bài, nhận xét chung và dặn dò bài tập về nhà trên <b>hoc.ieltshannah.com/baitap/</b>.</p></td><td class="tl">“Time’s up! Pencils down. Great effort today everyone!”</td></tr></table>';
+  } else {
+    html+='<h2>Procedure <small>(90 phút)</small></h2><table><tr><th>Stage</th><th>Duration</th><th>Details (Procedure · Activities · Links)</th><th>Teacher\'s Language</th></tr>'+
+      '<tr class="sec"><td colspan="4">OPENING &amp; SPEAKING (QA)</td></tr>'+
+      '<tr><td class="st">Class Opening</td><td class="du">5’</td><td><p><b>Bước 1: Đọc kinh (Prayer)</b> – <a href="'+prayerUrl+'">Video đọc kinh</a></p><p><b>Bước 2: Classroom English</b> – <a href="'+clsEngUrl+'">Slide Classroom Language</a></p></td><td class="tl">“Hello class! Let’s pray and read our classroom English loudly!”</td></tr>'+
+      '<tr><td class="st">1. Speaking (QA)</td><td class="du">10’</td><td>'+fmt(sec.qa)+'<p><b>Hoạt động:</b> GV làm mẫu → Đồng thanh → Pair Talk (1 phút) → 3–4 cặp lên bảng thực hành.</p></td><td class="tl">“Listen and repeat after me. Now turn to your partner and practice!”</td></tr>'+
+      '<tr class="sec"><td colspan="4">VOCABULARY &amp; GRAMMAR</td></tr>'+
+      '<tr><td class="st">2. Vocabulary</td><td class="du">20’</td><td>'+fmt(sec.vocab)+'<p><b>Hoạt động:</b> Trình chiếu PPT + Flashcards → TPR / Đập ruồi / Bảng con → Sách <a href="'+bookUrl+'">'+bookName+'</a>.</p></td><td class="tl">“Look at the picture! What is it? Show me on your mini-board!”</td></tr>'+
+      '<tr><td class="st">3. Grammar</td><td class="du">25’</td><td>'+fmt(sec.grammar)+'<p><b>Hoạt động:</b> Guided Discovery → Chốt công thức → 3 dạng bài (True/False, Trắc nghiệm, Điền từ) trên bảng con.</p></td><td class="tl">“Look at these examples. What pattern do you notice? Write your answer on the board!”</td></tr>'+
+      '<tr class="sec"><td colspan="4">SKILLS PRACTICE &amp; HOMEWORK</td></tr>'+
+      '<tr><td class="st">4. Skills &amp; Book</td><td class="du">20’</td><td>'+fmt(sec.skills.concat(sec.other))+'<p>Thực hành kỹ năng Cambridge '+lvName+' kết hợp sách <a href="'+bookUrl+'">'+bookName+'</a>, sửa bài chi tiết.</p></td><td class="tl">“Open your book and complete the task. Let’s check the answers together!”</td></tr>'+
+      '<tr><td class="st">5. Wrap-up &amp; HW</td><td class="du">10’</td><td><p>Tổng kết điểm thưởng/stickers cuối buổi. Giao bài tập về nhà trên <b>hoc.ieltshannah.com/baitap/</b> và luyện từ vựng trên <b>Yourhomework.net</b>.</p></td><td class="tl">“Well done today! Don’t forget to finish your homework on IELTS Hannah App!”</td></tr></table>';
+  }
+  return html;
 }
 function tabLP(){
   var lvs=myLevels();
@@ -5409,7 +5480,7 @@ function lpOpen(lv, m, s){
     $('#lpb',L).onclick=function(){ fs=Math.min(24,fs+1); $('.lpdoc',L).style.fontSize=fs+'px'; try{ localStorage.setItem('lpfs',fs); }catch(e){} };
     TM=lpTimerUI($('#lptimer',L));
     var pLp = (lv==='movers'||lv==='flyers')
-      ? lpLoadStatic(lv).then(function(j){ return { html:(j.plans&&j.plans[m+'_'+s])||'<div class="card empty">Chưa có nội dung buổi này.</div>', imgs:{}, auto:false, who:(T.data&&T.data.me&&T.data.me.name)||'Giáo viên' }; })
+      ? lpLoadStatic(lv).then(function(arr){ return { html:lpBuildHtml(lv,m,s,arr), imgs:{}, auto:false, who:(T.data&&T.data.me&&T.data.me.name)||'Giáo viên' }; })
       : api('t_lpGet',T.pin,lv,m,s);
     pLp.then(function(r){
       var doc=$('.lpdoc',L);
