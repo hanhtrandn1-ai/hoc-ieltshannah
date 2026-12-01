@@ -5304,8 +5304,13 @@ function mtBoard(lv){
 /* =================================================================== */
 /* LESSON PLAN – giáo viên mở bài và dạy trực tiếp                      */
 /* =================================================================== */
-var LPX = { months:{}, month:{} };
-var LP_LV = ['superkids','happykids'];
+var LPX = { months:{}, month:{}, data:{} };
+var LP_LV = ['superkids','happykids','movers','flyers'];
+function lpLoadStatic(lv){
+  if(LPX.data[lv]) return Promise.resolve(LPX.data[lv]);
+  return fetch('./lp_'+lv+'.json?v=1').then(function(r){ if(!r.ok) throw new Error('Chưa tải được lesson plan '+lv); return r.json(); })
+    .then(function(j){ LPX.data[lv]=j; LPX.months[lv]={months:j.months||[]}; return j; });
+}
 function tabLP(){
   var lvs=myLevels();
   if(!lvs.length){ $('#tb').innerHTML='<div class="card empty">Cô chưa được phân công lớp nào.</div>'; return; }
@@ -5317,7 +5322,8 @@ function tabLP(){
   if(LP_LV.indexOf(lv)<0){ $('#tb').innerHTML=head+'<div class="card empty"><div class="e">📘</div>Lesson plan lớp '+esc((LV[lv]||{}).name||lv)+' đang được soạn.</div>'; bind(); return; }
   var d=LPX.months[lv];
   if(!d){ $('#tb').innerHTML=head+'<div class="loading"><div><div class="spin"></div>Đang tải…</div></div>'; bind();
-    api('t_lpMonths',T.pin,lv).then(function(r){ LPX.months[lv]=r; if(T.tab==='lp'&&T.lpLevel===lv) tabLP(); }).catch(function(e){ $('#tb').innerHTML=head+'<div class="card empty">'+esc(e.message||e)+'</div>'; bind(); });
+    var p = (lv==='movers'||lv==='flyers') ? lpLoadStatic(lv).then(function(){ return LPX.months[lv]; }) : api('t_lpMonths',T.pin,lv);
+    p.then(function(r){ LPX.months[lv]=r; if(T.tab==='lp'&&T.lpLevel===lv) tabLP(); }).catch(function(e){ $('#tb').innerHTML=head+'<div class="card empty">'+esc(e.message||e)+'</div>'; bind(); });
     return; }
   if(!d.months.length){ $('#tb').innerHTML=head+'<div class="card empty">Chưa có lesson plan cho lớp này.</div>'; bind(); return; }
   var mon=LPX.month[lv]||d.months[0];
@@ -5402,7 +5408,10 @@ function lpOpen(lv, m, s){
     $('#lpa',L).onclick=function(){ fs=Math.max(12,fs-1); $('.lpdoc',L).style.fontSize=fs+'px'; try{ localStorage.setItem('lpfs',fs); }catch(e){} };
     $('#lpb',L).onclick=function(){ fs=Math.min(24,fs+1); $('.lpdoc',L).style.fontSize=fs+'px'; try{ localStorage.setItem('lpfs',fs); }catch(e){} };
     TM=lpTimerUI($('#lptimer',L));
-    api('t_lpGet',T.pin,lv,m,s).then(function(r){
+    var pLp = (lv==='movers'||lv==='flyers')
+      ? lpLoadStatic(lv).then(function(j){ return { html:(j.plans&&j.plans[m+'_'+s])||'<div class="card empty">Chưa có nội dung buổi này.</div>', imgs:{}, auto:false, who:(T.data&&T.data.me&&T.data.me.name)||'Giáo viên' }; })
+      : api('t_lpGet',T.pin,lv,m,s);
+    pLp.then(function(r){
       var doc=$('.lpdoc',L);
       doc.style.backgroundImage=lpWatermark(r.who||((T.data&&T.data.me&&T.data.me.name)||''));
       doc.innerHTML=(r.auto?'<div class="lpnote">📝 Lesson plan này được soạn tự động theo Syllabus Design – cô Hannah sẽ duyệt và chỉnh sửa thêm.</div>':'')+r.html;
