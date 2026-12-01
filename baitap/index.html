@@ -5217,29 +5217,51 @@ function mtScore(t){
     var map={}; (old||[]).forEach(function(o){ map[o.studentId]=o; });
     var st=T.data.students.filter(function(s){ return s.note===cur && s.levels.indexOf(t.level)>=0; }).sort(function(a,b){ return a.name.localeCompare(b.name,'vi'); });
     var date=(old&&old[0]&&old[0].date)||mtTodayIso();
+    var single=(t.level==='superkids'||t.level==='happykids');
     L.innerHTML='<div class="wrap" style="max-width:980px"><div class="row between" style="margin:14px 0"><h2 style="margin:0">✏️ Chấm điểm – '+esc(t.title)+'</h2><button class="btn plain" id="mtc">✕ Đóng</button></div>'+
       '<div class="card"><div class="row" style="flex-wrap:wrap;gap:10px"><label>Lớp <select id="mtcl">'+cls.map(function(c){ return '<option'+(c===cur?' selected':'')+'>'+esc(c)+'</option>'; }).join('')+'</select></label>'+
       '<label>Ngày kiểm tra <input type="date" id="mtdt" value="'+esc(date)+'" style="width:auto"></label></div>'+
       '<div class="muted small" style="margin-top:8px">'+guide+'</div></div>'+
-      '<div class="card" style="overflow-x:auto"><table class="mtsheet"><tr><th>#</th><th>Học viên</th><th>P1 '+esc(t.parts[0])+' /5</th><th>P2 '+esc(t.parts[1])+' /5</th><th>Tổng /10</th><th>Nhận xét</th></tr>'+
-      st.map(function(s,k){ var o=map[s.id]||{}; return '<tr data-id="'+esc(s.id)+'" data-nm="'+esc(s.name)+'"><td>'+(k+1)+'</td><td>'+esc(s.name)+'</td>'+
-        '<td><input type="number" inputmode="decimal" step="0.25" min="0" max="5" class="p1" value="'+(o.p1==null?'':o.p1)+'"></td>'+
-        '<td><input type="number" inputmode="decimal" step="0.25" min="0" max="5" class="p2" value="'+(o.p2==null?'':o.p2)+'"></td>'+
-        '<td class="tot"></td><td><input class="cm" value="'+esc(o.comment||'')+'" placeholder="(không bắt buộc)"></td></tr>'; }).join('')+
+      '<div class="card" style="overflow-x:auto"><table class="mtsheet"><tr><th>#</th><th>Học viên</th>'+
+      (single ? '<th>Tổng /10</th>' : '<th>P1 '+esc(t.parts[0])+' /5</th><th>P2 '+esc(t.parts[1])+' /5</th><th>Tổng /10</th>')+
+      '<th>Nhận xét</th></tr>'+
+      st.map(function(s,k){
+        var o=map[s.id]||{};
+        if(single){
+          var tv=(o.total!=null)?o.total:((o.p1!=null||o.p2!=null)?(Math.round(((parseFloat(o.p1)||0)+(parseFloat(o.p2)||0))*100)/100):'');
+          return '<tr data-id="'+esc(s.id)+'" data-nm="'+esc(s.name)+'"><td>'+(k+1)+'</td><td>'+esc(s.name)+'</td>'+
+            '<td><input type="number" inputmode="decimal" step="0.25" min="0" max="10" class="tot10" value="'+tv+'" placeholder="/10"></td>'+
+            '<td><input class="cm" value="'+esc(o.comment||'')+'" placeholder="(không bắt buộc)"></td></tr>';
+        }
+        return '<tr data-id="'+esc(s.id)+'" data-nm="'+esc(s.name)+'"><td>'+(k+1)+'</td><td>'+esc(s.name)+'</td>'+
+          '<td><input type="number" inputmode="decimal" step="0.25" min="0" max="5" class="p1" value="'+(o.p1==null?'':o.p1)+'"></td>'+
+          '<td><input type="number" inputmode="decimal" step="0.25" min="0" max="5" class="p2" value="'+(o.p2==null?'':o.p2)+'"></td>'+
+          '<td class="tot"></td><td><input class="cm" value="'+esc(o.comment||'')+'" placeholder="(không bắt buộc)"></td></tr>';
+      }).join('')+
       '</table>'+(st.length?'':'<div class="empty">Lớp này chưa có học viên '+esc((LV[t.level]||{}).name)+'.</div>')+'</div>'+
       '<div class="row" style="justify-content:flex-end;margin-bottom:30px"><button class="btn plain" id="mtc2">Huỷ</button><button class="btn" id="mtsv">💾 Lưu điểm</button></div></div>';
-    function sum(){ $$('tr[data-id]',L).forEach(function(tr){ var a=parseFloat(($('.p1',tr).value||'').replace(',','.')), b=parseFloat(($('.p2',tr).value||'').replace(',','.'));
-      $('.tot',tr).textContent=(isNaN(a)&&isNaN(b))?'':fmtScore((isNaN(a)?0:a)+(isNaN(b)?0:b)); }); }
-    sum(); $$('.mtsheet input',L).forEach(function(x){ x.oninput=sum; });
+    if(!single){
+      function sum(){ $$('tr[data-id]',L).forEach(function(tr){ var a=parseFloat(($('.p1',tr).value||'').replace(',','.')), b=parseFloat(($('.p2',tr).value||'').replace(',','.'));
+        $('.tot',tr).textContent=(isNaN(a)&&isNaN(b))?'':fmtScore((isNaN(a)?0:a)+(isNaN(b)?0:b)); }); }
+      sum(); $$('.mtsheet input',L).forEach(function(x){ x.oninput=sum; });
+    }
     $('#mtc',L).onclick=close; $('#mtc2',L).onclick=close;
     $('#mtcl',L).onchange=function(){ cur=this.value; MT.lastCls=cur; load(); };
     $('#mtsv',L).onclick=function(){
       var bad=false, rows=$$('tr[data-id]',L).map(function(tr){
+        if(single){
+          var raw=$('.tot10',tr).value;
+          if(raw===''){ return { studentId:tr.dataset.id, studentName:tr.dataset.nm, p1:'', p2:'', comment:$('.cm',tr).value.trim() }; }
+          var n=parseFloat(String(raw).replace(',','.'));
+          if(isNaN(n)||n<0||n>10){ bad=true; return { studentId:tr.dataset.id, studentName:tr.dataset.nm, p1:'', p2:'', comment:$('.cm',tr).value.trim() }; }
+          var a=Math.min(5, Math.round(n*100)/100), b=Math.max(0, Math.round((n-a)*100)/100);
+          return { studentId:tr.dataset.id, studentName:tr.dataset.nm, p1:a, p2:b, comment:$('.cm',tr).value.trim() };
+        }
         var a=$('.p1',tr).value, b=$('.p2',tr).value;
         [a,b].forEach(function(v){ var n=parseFloat(String(v).replace(',','.')); if(v!==''&&(isNaN(n)||n<0||n>5)) bad=true; });
         return { studentId:tr.dataset.id, studentName:tr.dataset.nm, p1:a, p2:b, comment:$('.cm',tr).value.trim() };
       });
-      if(bad){ toast('Điểm mỗi phần từ 0 đến 5 thôi cô nhé.'); return; }
+      if(bad){ toast(single ? 'Điểm tổng từ 0 đến 10 thôi cô nhé.' : 'Điểm mỗi phần từ 0 đến 5 thôi cô nhé.'); return; }
       var btn=this; btn.disabled=true; btn.textContent='Đang lưu…';
       api('t_mtSave',T.pin,t.id,cur,$('#mtdt',L).value,rows).then(function(n){ toast('Đã lưu điểm '+n+' bạn ✅'); MT.lastCls=cur; delete MT.cache[t.level]; close(); if(T.tab==='mini') tabMini(); })
         .catch(function(e){ btn.disabled=false; btn.textContent='💾 Lưu điểm'; toast(e.message); });
