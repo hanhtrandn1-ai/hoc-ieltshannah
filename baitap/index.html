@@ -587,6 +587,31 @@ details.card>summary{cursor:pointer;list-style:none}details.card[open]>summary{m
 .rptable tr.is-absent td { opacity: .6; background: #fafafa; }
 .rptable tr.is-absent input.rp-num { background: #f1f5f9; pointer-events: none; }
 
+/* ===== IELTS Writing Task 1 (24 buổi) ===== */
+.wt1-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; margin-top: 12px; }
+.wt1-card { background: #fff; border: 1.5px solid var(--line); border-radius: 14px; padding: 14px; cursor: pointer; transition: .15s; display: flex; flex-direction: column; gap: 6px; }
+.wt1-card:hover { border-color: #6D28D9; transform: translateY(-2px); box-shadow: 0 6px 18px rgba(109,40,217,.1); }
+.wt1-card.done { border-color: #10B981; background: #F0FDF4; }
+.wt1-card.wip { border-color: #F59E0B; background: #FFFBEB; }
+.wt1-badge { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #EDE9FE; color: #5B21B6; }
+.wt1-badge.ok { background: #D1FAE5; color: #065F46; }
+.wt1-badge.wip { background: #FEF3C7; color: #92400E; }
+.wt1-badge.rev { background: #DBEAFE; color: #1E40AF; }
+.wt1-qbox { background: #fff; border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 12px; }
+.wt1-opts { display: grid; gap: 8px; margin-top: 10px; }
+.wt1-opt { display: flex; align-items: flex-start; gap: 8px; padding: 9px 12px; border: 1.5px solid var(--line); border-radius: 10px; cursor: pointer; background: #fff; text-align: left; font-size: 14px; }
+.wt1-opt:hover { border-color: #6D28D9; background: #F5F3FF; }
+.wt1-opt.sel { border-color: #6D28D9; background: #EDE9FE; font-weight: 600; }
+.wt1-opt.ok { border-color: #10B981; background: #D1FAE5; color: #065F46; }
+.wt1-opt.bad { border-color: #EF4444; background: #FEE2E2; color: #991B1B; }
+.wt1-err { color: #DC2626; background: #FEE2E2; padding: 1px 4px; border-radius: 4px; font-weight: 700; text-decoration: underline wavy #DC2626; }
+.wt1-okw { color: #065F46; background: #D1FAE5; padding: 1px 4px; border-radius: 4px; font-weight: 600; }
+.wt1-hint { background: #FFFBEB; border: 1.5px solid #FDE68A; border-radius: 10px; padding: 10px 12px; margin-top: 8px; font-size: 13.5px; color: #78350F; }
+.wt1-ans { background: #ECFDF5; border: 1.5px solid #6EE7B7; border-radius: 10px; padding: 10px 12px; margin-top: 8px; font-size: 14px; color: #064E3B; }
+.wt1-rem { border: 2px solid #F97316; background: #FFF7ED; border-radius: 16px; padding: 16px; margin-top: 18px; }
+.wt1-lb-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.wt1-lb-row:last-child { border-bottom: none; }
+.wt1-rank-title { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: linear-gradient(135deg,#EDE9FE,#FCE7F3); color: #6D28D9; }
 </style>
 </head>
 <body>
@@ -598,7 +623,7 @@ var BOOT = (function(){
   var q = {}; location.search.replace(/^\?/,'').split('&').forEach(function(kv){ if(!kv) return; var p=kv.split('='); q[decodeURIComponent(p[0])]=decodeURIComponent((p[1]||'').replace(/\+/g,' ')); });
   var api = CENTER_API;
   return { standalone:true, api:api, url:api, pageUrl:location.origin+location.pathname, level:q.lop||'', teacher:q.gv==='1', ma:q.ma||'', ph:q.ph||'', center:'IELTS Hannah',
-    levels:[{key:'superkids',name:'Super Kids',group:'kids'},{key:'happykids',name:'Happy Kids',group:'kids'},{key:'starters',name:'Starters',group:'kids'},{key:'movers',name:'Movers',group:'kids'},{key:'flyers',name:'Flyers',group:'kids'},{key:'xaynen',name:'Xây Nền',group:'teen'},{key:'ielts_l',name:'IELTS Listening',group:'ielts'},{key:'ielts_r',name:'IELTS Reading',group:'ielts'},{key:'ielts_s',name:'IELTS Speaking',group:'ielts'},{key:'ielts_w',name:'Bổ trợ ngữ pháp (8 buổi)',group:'ielts'}] };
+    levels:[{key:'superkids',name:'Super Kids',group:'kids'},{key:'happykids',name:'Happy Kids',group:'kids'},{key:'starters',name:'Starters',group:'kids'},{key:'movers',name:'Movers',group:'kids'},{key:'flyers',name:'Flyers',group:'kids'},{key:'xaynen',name:'Xây Nền',group:'teen'},{key:'ielts_l',name:'IELTS Listening',group:'ielts'},{key:'ielts_r',name:'IELTS Reading',group:'ielts'},{key:'ielts_s',name:'IELTS Speaking',group:'ielts'},{key:'ielts_w',name:'Bổ trợ ngữ pháp (8 buổi)',group:'ielts'},{key:'ielts_wt1',name:'IELTS Writing Task 1',group:'ielts'}] };
 })();
 </script>
 <script>/* qrcode-generator 1.4.4 (MIT, Kazuhiko Arase) – vẽ mã QR trên thẻ học viên */
@@ -611,7 +636,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
 var LV = {};
 var LEVEL_STYLE = {
   superkids:{c:'#E2467F',i:'🦸'}, happykids:{c:'#F0604D',i:'🧸'}, starters:{c:'#E79A16',i:'🌱'}, movers:{c:'#169F68',i:'🚲'}, flyers:{c:'#2F7BE0',i:'✈️'},
-  xaynen:{c:'#7B57E0',i:'🧱'}, ielts_l:{c:'#0E7C72',i:'🎧'}, ielts_r:{c:'#0B6E8E',i:'📖'}, ielts_s:{c:'#B4447A',i:'🗣️'}, ielts_w:{c:'#5A6B2E',i:'🧩'}
+  xaynen:{c:'#7B57E0',i:'🧱'}, ielts_l:{c:'#0E7C72',i:'🎧'}, ielts_r:{c:'#0B6E8E',i:'📖'}, ielts_s:{c:'#B4447A',i:'🗣️'}, ielts_w:{c:'#5A6B2E',i:'🧩'}, ielts_wt1:{c:'#6D28D9',i:'✍️'}
 };
 BOOT.levels.forEach(function(l){ LV[l.key] = l; });
 
@@ -2523,9 +2548,13 @@ function renderHome(){
   }
   var list = S.tab==='todo'?todo:done;
   var kids = isKidsClass();
+  var hasWT1 = isWT1Student();
   var todoBody = '';
-  if(S.tab==='todo'){
+  if(S.tab==='wt1' && hasWT1){
+    todoBody = '<div id="wt1box"></div>';
+  } else if(S.tab==='todo'){
     todoBody = '<div id="fcmini"></div>'+
+      (hasWT1 ? '<div class="card" style="background:linear-gradient(135deg,#F5F3FF,#EDE9FE);border:1.5px solid #C4B5FD;cursor:pointer" id="wt1banner"><div class="row between"><div><b style="color:#5B21B6">✍️ IELTS Writing Task 1 — 24 Buổi Luyện Thi</b><div class="muted small">Trắc nghiệm · Dịch Anh-Việt · Dịch Việt-Anh 3 lần gợi ý AI · Xếp hạng lớp</div></div><button class="btn sm" style="background:#6D28D9;color:#fff">Mở 24 buổi →</button></div></div>' : '')+
       (kids ? '<div class="kg-head hw"><div class="ic">📚</div><div><b>Xem ai học giỏi hơn nào?</b><small>Hoàn thành bài tập về nhà bên dưới để nhận điểm cao từ cô Hannah!</small></div></div>' : '')+
       (list.length ? list.map(hwCard).join('') : '<div class="card empty"><div class="e">🎉</div>Không còn bài nào cần làm.</div>');
   } else if(S.tab==='fc'){
@@ -2537,11 +2566,15 @@ function renderHome(){
   }
   $('#app').innerHTML = header('<button class="link small" id="sw">Đăng xuất</button>')+
     '<h2>Chào '+esc(st.name)+'! 👋</h2><p class="lead">'+esc(lv.name)+' · '+(todo.length?('Con còn <b>'+todo.length+'</b> bài cần làm'):'Con đã làm hết bài rồi, giỏi quá!')+'</p>'+
-    '<div class="tabs"><button data-t="todo" class="'+(S.tab==='todo'?'on':'')+'">Cần làm ('+todo.length+')</button><button data-t="done" class="'+(S.tab==='done'?'on':'')+'">Đã nộp ('+done.length+')</button><button data-t="fc" class="'+(S.tab==='fc'?'on':'')+'">🏅 Thành tích</button><button data-t="prog" class="'+(S.tab==='prog'?'on':'')+'">📈 Tiến độ</button></div>'+
+    '<div class="tabs"><button data-t="todo" class="'+(S.tab==='todo'?'on':'')+'">Cần làm ('+todo.length+')</button>'+(hasWT1?'<button data-t="wt1" class="'+(S.tab==='wt1'?'on':'')+'">✍️ Writing Task 1 (24 buổi)</button>':'')+'<button data-t="done" class="'+(S.tab==='done'?'on':'')+'">Đã nộp ('+done.length+')</button><button data-t="fc" class="'+(S.tab==='fc'?'on':'')+'">🏅 Thành tích</button><button data-t="prog" class="'+(S.tab==='prog'?'on':'')+'">📈 Tiến độ</button></div>'+
     todoBody;
+  if(S.tab==='wt1' && hasWT1) renderWT1Hub($('#wt1box'), false);
   if(S.tab==='prog') renderProgress($('#progbox'));
   if(S.tab==='fc') renderFC($('#fcbox'));
-  if(S.tab==='todo'){ if(kids) renderKidsGamesHub($('#fcmini')); else renderFCMini($('#fcmini')); }
+  if(S.tab==='todo'){
+    if(kids) renderKidsGamesHub($('#fcmini')); else renderFCMini($('#fcmini'));
+    if($('#wt1banner')) $('#wt1banner').onclick=function(){ S.tab='wt1'; renderHome(); };
+  }
   $$('.tabs button').forEach(function(b){ b.onclick=function(){ S.tab=b.dataset.t; renderHome(); }; });
   $('#sw').onclick=function(){ store('hw_student',null); loginCode(); };
   $$('[data-open]').forEach(function(b){ b.onclick=function(){ openAssignment(b.dataset.open); }; });
@@ -4161,19 +4194,21 @@ function bindFilter(cb){ $$('.filter button').forEach(function(b){ b.onclick=fun
 
 function renderTeacher(){
   var lvs=myLevels();
+  var canWT1 = isAdmin() || lvs.some(function(l){ return l.key==='ielts_wt1'; });
   if((T.tab==='students'||T.tab==='scores') && T.level==='all') T.level=(lvs[0]||BOOT.levels[0]).key;
   if((T.tab==='teachers'||T.tab==='ov'||T.tab==='links'||T.tab==='solop') && !isAdmin()) T.tab='hw';
+  if(T.tab==='wt1' && !canWT1) T.tab='hw';
   var me=T.data.me||{name:'',role:'admin'};
   var html=header('<div style="text-align:right"><div class="small" style="font-weight:700">'+esc(isAdmin()?'👑 '+me.name:'👩‍🏫 '+me.name)+'</div><button class="link small" id="out">Thoát</button></div>')+
     (!isAdmin()?'<div class="muted small" style="margin:-8px 0 12px">Lớp của cô: <b>'+esc((me.classes||[]).join(', ')||'chưa được giao lớp')+'</b></div>':'')+
-    '<div class="tabs">'+(isAdmin()?'<button data-t="ov" class="'+(T.tab==='ov'?'on':'')+'">🏠 Tổng quan</button>':'')+'<button data-t="hw" class="'+(T.tab==='hw'?'on':'')+'">📚 Bài tập</button><button data-t="lp" class="'+(T.tab==='lp'?'on':'')+'">📘 Lesson Plan</button><button data-t="mini" class="'+(T.tab==='mini'?'on':'')+'">📝 Mini test</button><button data-t="students" class="'+(T.tab==='students'?'on':'')+'">👧 Học viên</button><button data-t="scores" class="'+(T.tab==='scores'?'on':'')+'">📊 Bảng điểm</button><button data-t="rep" class="'+(T.tab==='rep'?'on':'')+'">🏆 Kiểm tra tháng</button>'+
+    '<div class="tabs">'+(isAdmin()?'<button data-t="ov" class="'+(T.tab==='ov'?'on':'')+'">🏠 Tổng quan</button>':'')+'<button data-t="hw" class="'+(T.tab==='hw'?'on':'')+'">📚 Bài tập</button><button data-t="lp" class="'+(T.tab==='lp'?'on':'')+'">📘 Lesson Plan</button>'+(canWT1?'<button data-t="wt1" class="'+(T.tab==='wt1'?'on':'')+'">✍️ Writing Task 1</button>':'')+'<button data-t="mini" class="'+(T.tab==='mini'?'on':'')+'">📝 Mini test</button><button data-t="students" class="'+(T.tab==='students'?'on':'')+'">👧 Học viên</button><button data-t="scores" class="'+(T.tab==='scores'?'on':'')+'">📊 Bảng điểm</button><button data-t="rep" class="'+(T.tab==='rep'?'on':'')+'">🏆 Kiểm tra tháng</button>'+
     (isAdmin()?'<button data-t="solop" class="'+(T.tab==='solop'?'on':'')+'">📒 Sổ Lớp</button>':'')+
     (isAdmin()?'<button data-t="teachers" class="'+(T.tab==='teachers'?'on':'')+'">👩‍🏫 Giáo viên</button>':'')+
     (isAdmin()?'<button data-t="links" class="'+(T.tab==='links'?'on':'')+'">🔑 Mã lớp & link</button>':'')+'</div>';
   $('#app').innerHTML=html+'<div id="tb"></div>';
   $$('.tabs button').forEach(function(b){ b.onclick=function(){ T.tab=b.dataset.t; renderTeacher(); }; });
   $('#out').onclick=function(){ sstore('hw_pin',null); T.pin=null; BOOT.teacher=false; startStudent(); };
-  if(T.tab==='ov') tabOverview(); else if(T.tab==='rep') tabReports(); else if(T.tab==='hw') tabHomework(); else if(T.tab==='mini') tabMini(); else if(T.tab==='lp') tabLP(); else if(T.tab==='students') tabStudents(); else if(T.tab==='scores') tabScores(); else if(T.tab==='solop'&&isAdmin()) tabSoLop(); else if(T.tab==='teachers') tabTeachers(); else if(isAdmin()) tabLinks(); else tabHomework();
+  if(T.tab==='ov') tabOverview(); else if(T.tab==='rep') tabReports(); else if(T.tab==='hw') tabHomework(); else if(T.tab==='wt1'&&canWT1) tabWT1(); else if(T.tab==='mini') tabMini(); else if(T.tab==='lp') tabLP(); else if(T.tab==='students') tabStudents(); else if(T.tab==='scores') tabScores(); else if(T.tab==='solop'&&isAdmin()) tabSoLop(); else if(T.tab==='teachers') tabTeachers(); else if(isAdmin()) tabLinks(); else tabHomework();
 }
 
 function countStudents(level, classes){ return T.data.students.filter(function(s){ return s.levels.indexOf(level)>=0 && (!classes||!classes.length||classes.indexOf(s.note)>=0); }).length; }
@@ -6321,6 +6356,503 @@ function slExportPayrollCsv(month){
   a.href = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' }));
   a.download = 'BangLuong_IELTS_Hannah_' + month + '.csv';
   a.click();
+}
+
+/* ===== IELTS Writing Task 1 (24 buổi) ===== */
+var WT1 = { data: null, timer: null, activeSid: null, isTeacher: false };
+function isWT1Student(){
+  var st = S.student || (S.home && S.home.student);
+  if(!st) return false;
+  if(st.levels && st.levels.indexOf('ielts_wt1') >= 0) return true;
+  return /writing\s*task\s*1/i.test(st.cls || st.group || '');
+}
+function loadWT1Data(){
+  if(WT1.data) return Promise.resolve(WT1.data);
+  return fetch('./wt1_data.json?v=1').then(function(r){
+    if(!r.ok) throw new Error('Không tải được wt1_data.json');
+    return r.json();
+  }).then(function(d){ WT1.data = d; return d; });
+}
+function wt1UserId(){
+  if(WT1.isTeacher) return 'teacher_preview';
+  return (S.student && S.student.id) ? ('stu_' + S.student.id) : 'guest';
+}
+function wt1UserName(){
+  if(WT1.isTeacher) return (T.data && T.data.me && T.data.me.name) ? T.data.me.name : 'Cô Hannah';
+  return (S.student && S.student.name) ? S.student.name : 'Học viên';
+}
+function wt1LoadState(sid){
+  try{
+    var raw = store('wt1_p_' + wt1UserId() + '_s' + sid);
+    if(raw) return JSON.parse(raw);
+  }catch(e){}
+  return { mcq:{}, en2vi:{}, vi2en:{}, rem:{}, elapsed:0, submitted:false, remIds:[] };
+}
+function wt1SaveState(sid, st){
+  try{ store('wt1_p_' + wt1UserId() + '_s' + sid, JSON.stringify(st)); }catch(e){}
+}
+function wt1LoadBoard(){
+  try{
+    var raw = store('wt1_leaderboard_v1');
+    if(raw) return JSON.parse(raw) || [];
+  }catch(e){}
+  return [];
+}
+function wt1SaveBoard(sid, score, timeSec){
+  if(WT1.isTeacher) return;
+  var board = wt1LoadBoard();
+  var uid = wt1UserId();
+  var cls = (S.student && (S.student.cls || S.student.group)) || 'IELTS Writing Task 1';
+  var idx = -1;
+  for(var i=0;i<board.length;i++){ if(board[i].uid===uid && board[i].sid===sid){ idx=i; break; } }
+  var entry = { uid:uid, name:wt1UserName(), cls:cls, sid:sid, score:Math.round(score*100)/100, timeSec:Math.max(1, Math.round(timeSec||0)), updatedAt:Date.now() };
+  if(idx>=0){
+    if(entry.score > board[idx].score || (entry.score === board[idx].score && entry.timeSec < board[idx].timeSec)) board[idx] = entry;
+  } else {
+    board.push(entry);
+  }
+  try{ store('wt1_leaderboard_v1', JSON.stringify(board)); }catch(e){}
+}
+function wt1RankTitle(score, timeSec){
+  if(score >= 9.5 && timeSec <= 900) return '👑 Huyền Thoại Band 8.0+';
+  if(score >= 9.0) return '🔥 Chiến Thần Writing';
+  if(score >= 8.0 && timeSec <= 1200) return '⚡ Tia Chớp Ngôn Từ';
+  if(score >= 7.5) return '🎯 Xạ Thủ Paraphrase';
+  if(score >= 6.0) return '🚀 Bứt Phá Thần Tốc';
+  return '🌱 Tân Binh Chăm Chỉ';
+}
+function wt1FmtTime(sec){
+  sec = Math.max(0, Math.round(sec||0));
+  var m = Math.floor(sec/60), s = sec%60;
+  return (m<10?'0':'')+m+':'+(s<10?'0':'')+s;
+}
+function wt1NormVi(str){
+  return String(str||'').toLowerCase()
+    .replace(/[.,!?;:"'()\[\]{}\-–—]/g,' ')
+    .replace(/\s+/g,' ').trim();
+}
+function wt1StripDiacritics(str){
+  try{ return str.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D'); }
+  catch(e){ return str; }
+}
+function wt1GradeEn2Vi(ans, item){
+  var norm = wt1NormVi(ans);
+  var stripped = wt1StripDiacritics(norm);
+  if(!norm || norm.length < 4) return { ok:false, ratio:0, matched:0, total:item.concepts.length, missing:item.concepts.map(function(c){ return c[0]; }) };
+  var matched = 0, missing = [];
+  item.concepts.forEach(function(group){
+    var hit = group.some(function(kw){
+      var k = wt1NormVi(kw), ks = wt1StripDiacritics(k);
+      return norm.indexOf(k) >= 0 || stripped.indexOf(ks) >= 0;
+    });
+    if(hit) matched++;
+    else missing.push(group[0]);
+  });
+  var total = item.concepts.length || 1;
+  var ratio = matched / total;
+  return { ok: ratio >= 0.78, ratio: ratio, matched: matched, total: total, missing: missing };
+}
+function wt1NormEn(str){
+  return String(str||'').toLowerCase()
+    .replace(/[’‘]/g,"'").replace(/[“”]/g,'"')
+    .replace(/[^a-z0-9%$'.\-\s]/g,' ')
+    .replace(/\s+/g,' ').trim();
+}
+function wt1Tokens(str){
+  var n = wt1NormEn(str);
+  return n ? n.split(' ') : [];
+}
+function wt1MaskWord(w, level){
+  var clean = w.replace(/[^a-zA-Z0-9]/g,'');
+  if(clean.length <= 2) return w;
+  if(level === 1){
+    return clean.charAt(0) + clean.slice(1, -1).replace(/./g,'_') + clean.charAt(clean.length-1);
+  }
+  return clean.slice(0,2) + clean.slice(2, -1).replace(/./g,'_') + clean.charAt(clean.length-1);
+}
+function wt1DiffVi2En(ans, item, attempt){
+  var normAns = wt1NormEn(ans);
+  var candidates = [item.en].concat(item.alts || []);
+  for(var c=0; c<candidates.length; c++){
+    if(normAns === wt1NormEn(candidates[c])){
+      return { ok:true, html:'<span class="wt1-okw">'+esc(ans)+'</span>', hints:[] };
+    }
+  }
+  var bestCand = item.en, bestScore = -1;
+  candidates.forEach(function(cand){
+    var ct = wt1Tokens(cand), at = wt1Tokens(ans);
+    var set = {}; ct.forEach(function(t){ set[t]=1; });
+    var hit = 0; at.forEach(function(t){ if(set[t]) hit++; });
+    var sc = hit / Math.max(ct.length, at.length, 1);
+    if(sc > bestScore){ bestScore = sc; bestCand = cand; }
+  });
+  var tgt = wt1Tokens(bestCand), usr = wt1Tokens(ans);
+  var tgtSet = {}; tgt.forEach(function(t){ tgtSet[t] = (tgtSet[t]||0)+1; });
+  var usrSet = {}; usr.forEach(function(t){ usrSet[t] = (usrSet[t]||0)+1; });
+  var missing = [], extra = [];
+  var htmlParts = usr.map(function(w){
+    if(tgtSet[w] && tgtSet[w] > 0){
+      tgtSet[w]--;
+      return '<span class="wt1-okw">'+esc(w)+'</span>';
+    }
+    extra.push(w);
+    return '<span class="wt1-err">'+esc(w)+'</span>';
+  });
+  tgt.forEach(function(w){
+    if(!usrSet[w] || usrSet[w] <= 0) missing.push(w);
+    else usrSet[w]--;
+  });
+  if(missing.length === 0 && extra.length === 0 && bestScore >= 0.99){
+    return { ok:true, html:htmlParts.join(' '), hints:[] };
+  }
+  var hints = [];
+  if(item.hint) hints.push('💡 <b>Gợi ý cấu trúc/từ vựng:</b> ' + esc(item.hint));
+  var tagMsg = {
+    tense: '⏰ Kiểm tra lại <b>thì động từ</b> (quá khứ đơn, quá khứ hoàn thành với "by + năm", hiện tại đơn cho quy trình, hay cấu trúc dự đoán tương lai).',
+    article: '📌 Chú ý <b>mạo từ</b> (<i>the / a / an</i>) trước danh từ số liệu hoặc danh từ đã xác định.',
+    preposition: '🔗 Kiểm tra <b>giới từ nối số liệu & vị trí</b> (<i>from...to, by, at, in, to the north of</i>).',
+    passive: '🔄 Chú ý thể <b>bị động</b> (<i>be + V3</i>) hoặc nội động từ không chia bị động (<i>take place, mushroom</i>).',
+    comparison: '⚖️ Kiểm tra cấu trúc <b>so sánh</b> (<i>higher than, the highest, twice as high as, that of</i>).',
+    structure: '🧩 Kiểm tra <b>trật tự câu / liên từ</b> (<i>while, followed by, before V-ing, with + N + being V3</i>).',
+    vocab: '📖 Chú ý dùng đúng <b>từ vựng học thuật</b> của buổi học.'
+  };
+  if(item.tag && tagMsg[item.tag]) hints.push(tagMsg[item.tag]);
+  if(missing.length){
+    var masked = missing.slice(0, 5).map(function(w){ return '<code>'+esc(wt1MaskWord(w, attempt))+'</code>'; }).join(', ');
+    hints.push('🔤 <b>Từ tiếng Anh còn thiếu/sai (gợi ý chữ cái):</b> ' + masked + (missing.length>5?' …':''));
+  }
+  if(extra.length){
+    hints.push('✂️ <b>Từ thừa hoặc sai vị trí/dạng từ (tô đỏ):</b> ' + extra.slice(0,4).map(function(w){ return '<span class="wt1-err">'+esc(w)+'</span>'; }).join(', '));
+  }
+  return { ok:false, html: htmlParts.length ? htmlParts.join(' ') : '<span class="wt1-err">(Chưa nhập câu trả lời)</span>', hints: hints };
+}
+function wt1ComputeScore(sess, st){
+  var mcqPts = 0, en2viPts = 0, vi2enPts = 0;
+  sess.mcq.forEach(function(q, i){ if(st.mcq[i] === q.ans) mcqPts += 0.25; });
+  sess.en2vi.forEach(function(q, i){ if(st.en2vi[i] && st.en2vi[i].ok) en2viPts += 0.5; });
+  sess.vi2en.forEach(function(q, i){ if(st.vi2en[i] && st.vi2en[i].ok1) vi2enPts += 0.5; });
+  return { mcq: mcqPts, en2vi: en2viPts, vi2en: vi2enPts, total: Math.round((mcqPts+en2viPts+vi2enPts)*100)/100 };
+}
+function wt1SelectRemedial(sess, st){
+  var wrongTags = {};
+  sess.vi2en.forEach(function(q, i){
+    if(!st.vi2en[i] || !st.vi2en[i].ok1){
+      var t = q.tag || 'vocab';
+      wrongTags[t] = (wrongTags[t]||0) + 1;
+    }
+  });
+  var pool = (sess.remedial || []).slice();
+  pool.sort(function(a, b){
+    return (wrongTags[b.tag]||0) - (wrongTags[a.tag]||0);
+  });
+  return pool.slice(0, 5);
+}
+function tabWT1(){
+  WT1.isTeacher = true;
+  $('#tb').innerHTML = '<div id="wt1teach"></div>';
+  renderWT1Hub($('#wt1teach'), true);
+}
+function renderWT1Hub(container, isTeacher){
+  WT1.isTeacher = !!isTeacher;
+  if(WT1.timer){ clearInterval(WT1.timer); WT1.timer = null; }
+  container.innerHTML = '<div class="card"><div class="muted">Đang tải 24 buổi IELTS Writing Task 1…</div></div>';
+  loadWT1Data().then(function(data){
+    var sessions = data.sessions || [];
+    var doneCount = 0, sumScore = 0, totalTime = 0;
+    sessions.forEach(function(s){
+      var st = wt1LoadState(s.id);
+      if(st.submitted){
+        doneCount++;
+        sumScore += wt1ComputeScore(s, st).total;
+        totalTime += (st.elapsed||0);
+      }
+    });
+    var board = wt1LoadBoard();
+    board.sort(function(a,b){ return b.score !== a.score ? b.score - a.score : a.timeSec - b.timeSec; });
+
+    var html = '<div class="card" style="background:linear-gradient(135deg,#F5F3FF,#EDE9FE);border:1.5px solid #C4B5FD">' +
+      '<div class="row between" style="flex-wrap:wrap;gap:10px">' +
+      '<div><h2 style="margin:0;color:#4C1D95">✍️ IELTS Writing Task 1 — 24 Buổi</h2>' +
+      '<div class="muted small" style="margin-top:4px">' + (isTeacher ? 'Chế độ Giáo viên (Cô Hannah / GV được phân công): xem trước & làm thử toàn bộ 24 buổi.' : 'Hoàn thành 10 câu trắc nghiệm (2.5đ) · 5 câu dịch Anh→Việt (2.5đ) · 10 câu dịch Việt→Anh (5.0đ).') + '</div></div>' +
+      '<div class="row"><span class="chip brand">Đã xong '+doneCount+'/24 buổi</span>' +
+      (doneCount ? '<span class="chip ok">TB: '+(Math.round((sumScore/doneCount)*10)/10)+'/10</span>' : '') +
+      '<button class="btn sm soft" id="wt1lbBtn">🏆 Bảng xếp hạng lớp</button></div></div></div>';
+
+    var stages = {};
+    sessions.forEach(function(s){ if(!stages[s.stage]) stages[s.stage]=[]; stages[s.stage].push(s); });
+    Object.keys(stages).forEach(function(stg){
+      html += '<h3 style="margin:18px 0 6px;color:#4C1D95">'+esc(stg)+'</h3><div class="wt1-grid">';
+      stages[stg].forEach(function(s){
+        var st = wt1LoadState(s.id);
+        var sc = wt1ComputeScore(s, st);
+        var hasWip = !st.submitted && (Object.keys(st.mcq).length || Object.keys(st.en2vi).length || Object.keys(st.vi2en).length);
+        html += '<div class="wt1-card '+(st.submitted?'done':hasWip?'wip':'')+'" data-wt1s="'+s.id+'">' +
+          '<div class="row between"><span class="wt1-badge '+(st.submitted?'ok':hasWip?'wip':'')+'">'+(st.submitted?'✅ '+sc.total+'/10':hasWip?'⏳ Đang làm dở':'Buổi '+s.id)+'</span>' +
+          (st.elapsed ? '<span class="muted small">⏱ '+wt1FmtTime(st.elapsed)+'</span>' : '') + '</div>' +
+          '<div style="font-weight:700;font-size:14.5px;line-height:1.35">'+esc(s.title)+'</div>' +
+          '<div class="muted small" style="line-height:1.4">'+esc(s.topic)+'</div>' +
+          '</div>';
+      });
+      html += '</div>';
+    });
+    container.innerHTML = html;
+    $$('[data-wt1s]').forEach(function(el){
+      el.onclick = function(){ openWT1Session(+el.dataset.wt1s, container); };
+    });
+    $('#wt1lbBtn').onclick = function(){ renderWT1Leaderboard(container); };
+  }).catch(function(e){
+    container.innerHTML = '<div class="card err">'+esc(e.message||e)+'</div>';
+  });
+}
+function renderWT1Leaderboard(container){
+  var board = wt1LoadBoard();
+  var byStu = {};
+  board.forEach(function(r){
+    if(!byStu[r.uid]) byStu[r.uid] = { uid:r.uid, name:r.name, cls:r.cls, sessions:0, totalScore:0, totalTime:0 };
+    byStu[r.uid].sessions++;
+    byStu[r.uid].totalScore += r.score;
+    byStu[r.uid].totalTime += r.timeSec;
+  });
+  var rows = Object.keys(byStu).map(function(k){
+    var x = byStu[k];
+    x.avg = Math.round((x.totalScore / x.sessions)*100)/100;
+    return x;
+  });
+  rows.sort(function(a,b){ return b.totalScore !== a.totalScore ? b.totalScore - a.totalScore : a.totalTime - b.totalTime; });
+  var html = '<div class="card"><div class="row between" style="margin-bottom:12px"><h2 style="margin:0">🏆 Bảng Xếp Hạng Lớp IELTS Writing Task 1</h2><button class="btn sm soft" id="wt1back">← Quay lại 24 buổi</button></div>' +
+    '<p class="muted small" style="margin-top:0">Xếp hạng theo tổng điểm tích lũy và tốc độ hoàn thành bài. Hoàn thành bài càng chuẩn ở Lần 1 và nhanh tay thì danh hiệu càng đỉnh!</p>';
+  if(!rows.length){
+    html += '<div class="empty"><div class="e">🏁</div>Chưa có dữ liệu xếp hạng. Hãy làm Buổi 1 để ghi danh đầu tiên!</div>';
+  } else {
+    html += rows.map(function(r, idx){
+      var medal = idx===0?'🥇':idx===1?'🥈':idx===2?'🥉':'#'+(idx+1);
+      return '<div class="wt1-lb-row"><div class="row" style="gap:10px"><b style="font-size:18px;min-width:30px">'+medal+'</b><div><b>'+esc(r.name)+'</b><div class="muted small">'+esc(r.cls)+' · '+r.sessions+' buổi · ⏱ '+wt1FmtTime(r.totalTime)+'</div></div></div>' +
+        '<div style="text-align:right"><div style="font-weight:800;color:#5B21B6;font-size:15px">'+r.totalScore.toFixed(2)+' đ (TB '+r.avg+')</div><span class="wt1-rank-title">'+wt1RankTitle(r.avg, r.totalTime/r.sessions)+'</span></div></div>';
+    }).join('');
+  }
+  html += '</div>';
+  container.innerHTML = html;
+  $('#wt1back').onclick = function(){ renderWT1Hub(container, WT1.isTeacher); };
+}
+function openWT1Session(sid, container){
+  var sess = null;
+  (WT1.data.sessions||[]).forEach(function(s){ if(s.id===sid) sess=s; });
+  if(!sess) return;
+  WT1.activeSid = sid;
+  var st = wt1LoadState(sid);
+  if(WT1.timer) clearInterval(WT1.timer);
+  WT1.timer = setInterval(function(){
+    if(WT1.activeSid !== sid) return;
+    st.elapsed = (st.elapsed||0) + 1;
+    var clk = $('#wt1clk'); if(clk) clk.textContent = wt1FmtTime(st.elapsed);
+    if(st.elapsed % 5 === 0) wt1SaveState(sid, st);
+  }, 1000);
+
+  function draw(){
+    var sc = wt1ComputeScore(sess, st);
+    var html = '<div class="card" style="position:sticky;top:8px;z-index:20;background:#fff;border:1.5px solid #C4B5FD">' +
+      '<div class="row between" style="flex-wrap:wrap;gap:8px">' +
+      '<div><button class="btn sm soft" id="wt1home">← Danh sách 24 buổi</button> <b style="margin-left:8px;color:#4C1D95">'+esc(sess.title)+'</b></div>' +
+      '<div class="row"><span class="chip">⏱ <b id="wt1clk">'+wt1FmtTime(st.elapsed)+'</b></span>' +
+      '<span class="chip brand">Điểm hiện tại: <b>'+sc.total.toFixed(2)+'/10</b></span>' +
+      (st.submitted ? '<span class="wt1-rank-title">'+wt1RankTitle(sc.total, st.elapsed)+'</span>' : '') +
+      '</div></div></div>';
+
+    /* PHẦN 1: 10 MCQ */
+    html += '<div class="card"><h3 style="margin-top:0">Phần 1: Trắc nghiệm kiến thức buổi học (10 câu · 2.5 điểm)</h3>';
+    sess.mcq.forEach(function(q, qi){
+      var picked = st.mcq[qi];
+      html += '<div class="wt1-qbox"><div><b>Câu '+(qi+1)+':</b> '+esc(q.q)+'</div><div class="wt1-opts">';
+      q.opts.forEach(function(opt, oi){
+        var cls = 'wt1-opt';
+        if(st.submitted){
+          if(oi === q.ans) cls += ' ok';
+          else if(picked === oi) cls += ' bad';
+        } else if(picked === oi){
+          cls += ' sel';
+        }
+        html += '<button class="'+cls+'" data-mcq="'+qi+'" data-opt="'+oi+'" '+(st.submitted?'disabled':'')+'><b>'+String.fromCharCode(65+oi)+'.</b> '+esc(opt)+'</button>';
+      });
+      html += '</div>' + (st.submitted ? '<div class="muted small" style="margin-top:8px">💡 '+esc(q.exp)+'</div>' : '') + '</div>';
+    });
+    html += '</div>';
+
+    /* PHẦN 2: 5 EN -> VI */
+    html += '<div class="card"><h3 style="margin-top:0">Phần 2: Dịch Tiếng Anh → Tiếng Việt (5 câu · 2.5 điểm)</h3>' +
+      '<p class="muted small" style="margin-top:0">Không cần đúng trật tự từ hoàn toàn — diễn đạt đúng từ <b>80% nghĩa tương ứng</b> trở lên là được tính trọn điểm (0.5đ/câu).</p>';
+    sess.en2vi.forEach(function(q, qi){
+      var rec = st.en2vi[qi] || {};
+      html += '<div class="wt1-qbox"><div style="font-weight:600;color:#1E1B4B">Câu '+(qi+1)+': '+esc(q.en)+'</div>' +
+        '<textarea rows="2" class="inp" style="width:100%;margin-top:8px" data-e2v="'+qi+'" placeholder="Nhập bản dịch tiếng Việt của bạn…">'+esc(rec.val||'')+'</textarea>' +
+        '<div class="row between" style="margin-top:8px"><button class="btn sm accent" data-chke2v="'+qi+'">Kiểm tra nghĩa</button>' +
+        (rec.checked ? (rec.ok ? '<span class="chip ok">✅ Đúng ('+Math.round(rec.ratio*100)+'% nghĩa) +0.5đ</span>' : '<span class="chip bad">⚠️ Mới đạt '+Math.round(rec.ratio*100)+'% nghĩa (cần ≥80%)</span>') : '') + '</div>';
+      if(rec.checked){
+        if(!rec.ok && rec.missing && rec.missing.length){
+          html += '<div class="wt1-hint">💡 <b>Ý còn thiếu:</b> '+esc(rec.missing.join(', '))+'</div>';
+        }
+        if(rec.ok || st.submitted){
+          html += '<div class="wt1-ans"><b>Đáp án tham khảo:</b> '+esc(q.vi)+'</div>';
+        }
+      }
+      html += '</div>';
+    });
+    html += '</div>';
+
+    /* PHẦN 3: 10 VI -> EN (3 LẦN THỬ) */
+    html += '<div class="card"><h3 style="margin-top:0">Phần 3: Dịch Tiếng Việt → Tiếng Anh (10 câu · 5.0 điểm)</h3>' +
+      '<p class="muted small" style="margin-top:0">Gồm <b>8 câu kiến thức Buổi '+sess.id+'</b> và <b>2 câu ôn tập (Spaced Repetition)</b>. Điểm chỉ tính ở <b>Lần 1</b> (0.5đ/câu). Nếu sai, hệ thống tô đỏ lỗi + gợi ý bằng tiếng Việt & chữ cái để bạn sửa ở Lần 2 và Lần 3.</p>';
+    sess.vi2en.forEach(function(q, qi){
+      var rec = st.vi2en[qi] || { tries:[] };
+      var tries = rec.tries || [];
+      var solved = rec.ok1 || rec.ok2 || rec.ok3;
+      html += '<div class="wt1-qbox"><div class="row between" style="margin-bottom:6px"><b>Câu '+(qi+1)+':</b>' +
+        '<span class="wt1-badge '+(q.review?'rev':'')+'">'+(q.review ? '🔁 Ôn tập Buổi '+q.fromSession : '🆕 Buổi '+sess.id)+'</span></div>' +
+        '<div style="font-weight:600;margin-bottom:8px">'+esc(q.vi)+'</div>';
+
+      for(var a=1; a<=3; a++){
+        var prev = tries[a-1];
+        if(a > 1 && (!tries[a-2] || tries[a-2].ok || (a===2 && rec.ok1) || (a===3 && (rec.ok1||rec.ok2)))) continue;
+        var val = prev ? prev.val : (a > 1 && tries[a-2] ? tries[a-2].val : '');
+        var doneTry = !!prev;
+        html += '<div style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)">' +
+          '<div class="small muted"><b>Lần '+a+(a===1?' (Tính điểm)':' (Luyện sửa lỗi)')+':</b></div>' +
+          '<textarea rows="2" class="inp" style="width:100%;margin-top:4px" data-v2e="'+qi+'" data-att="'+a+'" '+(doneTry?'disabled':'')+' placeholder="Nhập câu tiếng Anh…">'+esc(val)+'</textarea>';
+        if(!doneTry){
+          html += '<div style="margin-top:6px"><button class="btn sm accent" data-chkv2e="'+qi+'" data-att="'+a+'">Kiểm tra Lần '+a+'</button></div>';
+        } else {
+          html += '<div style="margin-top:6px;line-height:1.7">'+prev.diffHtml+'</div>';
+          if(prev.ok){
+            html += '<div class="wt1-ans">✅ <b>Chính xác!</b> '+(a===1?'(+0.5 điểm)': '(Đã sửa đúng ở lần '+a+' — điểm vẫn tính theo Lần 1)')+'</div>';
+          } else if(a < 3){
+            html += '<div class="wt1-hint">'+prev.hints.join('<br>')+'</div>';
+          } else {
+            html += '<div class="wt1-ans">📌 <b>Đáp án chuẩn để bạn ghi Error log:</b><br>'+esc(q.en)+'</div>';
+          }
+        }
+        html += '</div>';
+      }
+      html += '</div>';
+    });
+    html += '</div>';
+
+    /* NÚT NỘP BÀI / KẾT QUẢ */
+    if(!st.submitted){
+      html += '<div class="card" style="text-align:center"><button class="btn lg" id="wt1submit" style="background:#6D28D9;color:#fff">📩 Nộp bài & Chấm điểm Buổi '+sess.id+'</button>' +
+        '<div class="muted small" style="margin-top:6px">Tiến độ đang làm được tự động lưu — bạn có thể thoát ra và quay lại làm tiếp bất cứ lúc nào.</div></div>';
+    } else {
+      html += '<div class="card" style="background:linear-gradient(135deg,#ECFDF5,#F5F3FF);border:2px solid #10B981">' +
+        '<h3 style="margin-top:0;color:#065F46">🎉 Kết quả Buổi '+sess.id+'</h3>' +
+        '<div class="row" style="gap:10px;flex-wrap:wrap">' +
+        '<span class="chip">Trắc nghiệm: <b>'+sc.mcq.toFixed(2)+'/2.5</b></span>' +
+        '<span class="chip">Dịch Anh→Việt: <b>'+sc.en2vi.toFixed(2)+'/2.5</b></span>' +
+        '<span class="chip">Dịch Việt→Anh (Lần 1): <b>'+sc.vi2en.toFixed(2)+'/5.0</b></span>' +
+        '<span class="chip ok">Tổng: <b>'+sc.total.toFixed(2)+'/10</b></span>' +
+        '<span class="wt1-rank-title">'+wt1RankTitle(sc.total, st.elapsed)+'</span>' +
+        '</div></div>';
+    }
+
+    /* PHẦN 4: BỔ TRỢ 5 CÂU NẾU < 6 ĐIỂM */
+    if(st.submitted && sc.total < 6.0){
+      var remList = wt1SelectRemedial(sess, st);
+      html += '<div class="wt1-rem"><h3 style="margin-top:0;color:#9A3412">🛠️ Bài luyện thêm 5 câu khắc phục lỗi sai (Vì điểm < 6.0)</h3>' +
+        '<p class="small" style="margin-top:0;color:#7C2D12">Hệ thống đã chọn lọc 5 câu dịch Việt → Anh tập trung đúng vào các dạng lỗi bạn vừa mắc phải để bạn luyện chắc tay hơn!</p>';
+      remList.forEach(function(rq, ri){
+        var rrec = st.rem[ri] || {};
+        html += '<div class="wt1-qbox"><div class="row between"><b>Câu bổ trợ '+(ri+1)+':</b><span class="wt1-badge">'+esc(rq.tag||'ôn tập')+'</span></div>' +
+          '<div style="font-weight:600;margin:6px 0">'+esc(rq.vi)+'</div>' +
+          '<textarea rows="2" class="inp" style="width:100%" data-rem="'+ri+'" placeholder="Nhập câu tiếng Anh…">'+esc(rrec.val||'')+'</textarea>' +
+          '<div style="margin-top:6px"><button class="btn sm accent" data-chkrem="'+ri+'">Kiểm tra</button></div>' +
+          (rrec.checked ? (rrec.ok ? '<div class="wt1-ans">✅ Chính xác!</div>' : '<div style="margin-top:6px">'+rrec.diffHtml+'</div><div class="wt1-hint">'+rrec.hints.join('<br>')+'</div>') : '') +
+          '</div>';
+      });
+      html += '</div>';
+    }
+
+    container.innerHTML = html;
+
+    $('#wt1home').onclick = function(){
+      wt1SaveState(sid, st);
+      WT1.activeSid = null;
+      if(WT1.timer){ clearInterval(WT1.timer); WT1.timer = null; }
+      renderWT1Hub(container, WT1.isTeacher);
+    };
+    $$('[data-mcq]').forEach(function(b){
+      b.onclick = function(){
+        if(st.submitted) return;
+        st.mcq[+b.dataset.mcq] = +b.dataset.opt;
+        wt1SaveState(sid, st);
+        draw();
+      };
+    });
+    $$('[data-e2v]').forEach(function(t){
+      t.oninput = function(){
+        var qi = +t.dataset.e2v;
+        if(!st.en2vi[qi]) st.en2vi[qi] = {};
+        st.en2vi[qi].val = t.value;
+        wt1SaveState(sid, st);
+      };
+    });
+    $$('[data-chke2v]').forEach(function(b){
+      b.onclick = function(){
+        var qi = +b.dataset.chke2v;
+        var ta = container.querySelector('[data-e2v="'+qi+'"]');
+        var val = ta ? ta.value : '';
+        var res = wt1GradeEn2Vi(val, sess.en2vi[qi]);
+        st.en2vi[qi] = { val:val, checked:true, ok:res.ok, ratio:res.ratio, missing:res.missing };
+        wt1SaveState(sid, st);
+        if(st.submitted) wt1SaveBoard(sid, wt1ComputeScore(sess, st).total, st.elapsed);
+        draw();
+      };
+    });
+    $$('[data-chkv2e]').forEach(function(b){
+      b.onclick = function(){
+        var qi = +b.dataset.chkv2e, att = +b.dataset.att;
+        var ta = container.querySelector('[data-v2e="'+qi+'"][data-att="'+att+'"]');
+        var val = ta ? ta.value.trim() : '';
+        if(!val){ toast('Bạn hãy nhập câu tiếng Anh trước nhé.'); return; }
+        var diff = wt1DiffVi2En(val, sess.vi2en[qi], att);
+        if(!st.vi2en[qi]) st.vi2en[qi] = { tries:[] };
+        st.vi2en[qi].tries[att-1] = { val:val, ok:diff.ok, diffHtml:diff.html, hints:diff.hints };
+        if(diff.ok){
+          if(att===1) st.vi2en[qi].ok1 = true;
+          if(att===2) st.vi2en[qi].ok2 = true;
+          if(att===3) st.vi2en[qi].ok3 = true;
+        }
+        wt1SaveState(sid, st);
+        if(st.submitted) wt1SaveBoard(sid, wt1ComputeScore(sess, st).total, st.elapsed);
+        draw();
+      };
+    });
+    $$('[data-chkrem]').forEach(function(b){
+      b.onclick = function(){
+        var ri = +b.dataset.chkrem;
+        var remList = wt1SelectRemedial(sess, st);
+        var ta = container.querySelector('[data-rem="'+ri+'"]');
+        var val = ta ? ta.value.trim() : '';
+        var diff = wt1DiffVi2En(val, remList[ri], 1);
+        st.rem[ri] = { val:val, checked:true, ok:diff.ok, diffHtml:diff.html, hints:diff.hints };
+        wt1SaveState(sid, st);
+        draw();
+      };
+    });
+    if($('#wt1submit')){
+      $('#wt1submit').onclick = function(){
+        sess.en2vi.forEach(function(q, qi){
+          var ta = container.querySelector('[data-e2v="'+qi+'"]');
+          var val = ta ? ta.value : (st.en2vi[qi]&&st.en2vi[qi].val||'');
+          var res = wt1GradeEn2Vi(val, q);
+          st.en2vi[qi] = { val:val, checked:true, ok:res.ok, ratio:res.ratio, missing:res.missing };
+        });
+        st.submitted = true;
+        var finalSc = wt1ComputeScore(sess, st);
+        wt1SaveState(sid, st);
+        wt1SaveBoard(sid, finalSc.total, st.elapsed);
+        draw();
+        toast('Đã chấm bài Buổi '+sess.id+': '+finalSc.total.toFixed(2)+'/10 điểm!');
+      };
+    }
+  }
+  draw();
 }
 
 /* ===== App cài được (PWA) – chỉ có ở bản hoc.ieltshannah.com ===== */
