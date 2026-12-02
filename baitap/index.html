@@ -2550,11 +2550,9 @@ function renderHome(){
   var kids = isKidsClass();
   var hasWT1 = isWT1Student();
   var todoBody = '';
-  if(S.tab==='wt1' && hasWT1){
-    todoBody = '<div id="wt1box"></div>';
-  } else if(S.tab==='todo'){
+  if(S.tab==='todo'){
     todoBody = '<div id="fcmini"></div>'+
-      (hasWT1 ? '<div class="card" style="background:linear-gradient(135deg,#F5F3FF,#EDE9FE);border:1.5px solid #C4B5FD;cursor:pointer" id="wt1banner"><div class="row between"><div><b style="color:#5B21B6">✍️ IELTS Writing Task 1 — 24 Buổi Luyện Thi</b><div class="muted small">Trắc nghiệm · Dịch Anh-Việt · Dịch Việt-Anh 3 lần gợi ý AI · Xếp hạng lớp</div></div><button class="btn sm" style="background:#6D28D9;color:#fff">Mở 24 buổi →</button></div></div>' : '')+
+      (hasWT1 ? '<div class="card" style="background:linear-gradient(135deg,#F5F3FF,#EDE9FE);border:1.5px solid #C4B5FD"><div class="row between" style="flex-wrap:wrap;gap:8px"><div><b style="color:#5B21B6">✍️ Lớp IELTS Writing Task 1</b><div class="muted small">Làm các buổi cô vừa giao bên dưới. Có thể bấm <b>Làm lại</b> ở mục <b>Đã nộp</b> để tăng hạng!</div></div><button class="btn sm" style="background:#6D28D9;color:#fff" id="wt1lbStu">🏆 Bảng xếp hạng</button></div></div>' : '')+
       (kids ? '<div class="kg-head hw"><div class="ic">📚</div><div><b>Xem ai học giỏi hơn nào?</b><small>Hoàn thành bài tập về nhà bên dưới để nhận điểm cao từ cô Hannah!</small></div></div>' : '')+
       (list.length ? list.map(hwCard).join('') : '<div class="card empty"><div class="e">🎉</div>Không còn bài nào cần làm.</div>');
   } else if(S.tab==='fc'){
@@ -2562,19 +2560,19 @@ function renderHome(){
   } else if(S.tab==='prog'){
     todoBody = '<div id="progbox"></div>';
   } else {
-    todoBody = list.length ? list.map(hwCard).join('') : '<div class="card empty"><div class="e">📭</div>Chưa nộp bài nào.</div>';
+    todoBody = (hasWT1 ? '<div class="row between" style="margin-bottom:10px"><span class="muted small">💡 Con có thể bấm <b>Làm lại</b> các buổi cũ để cải thiện điểm số và leo hạng!</span><button class="btn sm soft" id="wt1lbStu">🏆 Bảng xếp hạng</button></div>' : '')+
+      (list.length ? list.map(hwCard).join('') : '<div class="card empty"><div class="e">📭</div>Chưa nộp bài nào.</div>');
   }
   $('#app').innerHTML = header('<button class="link small" id="sw">Đăng xuất</button>')+
     '<h2>Chào '+esc(st.name)+'! 👋</h2><p class="lead">'+esc(lv.name)+' · '+(todo.length?('Con còn <b>'+todo.length+'</b> bài cần làm'):'Con đã làm hết bài rồi, giỏi quá!')+'</p>'+
-    '<div class="tabs"><button data-t="todo" class="'+(S.tab==='todo'?'on':'')+'">Cần làm ('+todo.length+')</button>'+(hasWT1?'<button data-t="wt1" class="'+(S.tab==='wt1'?'on':'')+'">✍️ Writing Task 1 (24 buổi)</button>':'')+'<button data-t="done" class="'+(S.tab==='done'?'on':'')+'">Đã nộp ('+done.length+')</button><button data-t="fc" class="'+(S.tab==='fc'?'on':'')+'">🏅 Thành tích</button><button data-t="prog" class="'+(S.tab==='prog'?'on':'')+'">📈 Tiến độ</button></div>'+
+    '<div class="tabs"><button data-t="todo" class="'+(S.tab==='todo'?'on':'')+'">Cần làm ('+todo.length+')</button><button data-t="done" class="'+(S.tab==='done'?'on':'')+'">Đã nộp ('+done.length+')</button><button data-t="fc" class="'+(S.tab==='fc'?'on':'')+'">🏅 Thành tích</button><button data-t="prog" class="'+(S.tab==='prog'?'on':'')+'">📈 Tiến độ</button></div>'+
     todoBody;
-  if(S.tab==='wt1' && hasWT1) renderWT1Hub($('#wt1box'), false);
   if(S.tab==='prog') renderProgress($('#progbox'));
   if(S.tab==='fc') renderFC($('#fcbox'));
   if(S.tab==='todo'){
     if(kids) renderKidsGamesHub($('#fcmini')); else renderFCMini($('#fcmini'));
-    if($('#wt1banner')) $('#wt1banner').onclick=function(){ S.tab='wt1'; renderHome(); };
   }
+  if($('#wt1lbStu')) $('#wt1lbStu').onclick=function(){ WT1.isTeacher=false; loadWT1Data().then(function(){ renderWT1Leaderboard($('#app'), function(){ renderHome(); }); }); };
   $$('.tabs button').forEach(function(b){ b.onclick=function(){ S.tab=b.dataset.t; renderHome(); }; });
   $('#sw').onclick=function(){ store('hw_student',null); loginCode(); };
   $$('[data-open]').forEach(function(b){ b.onclick=function(){ openAssignment(b.dataset.open); }; });
@@ -2627,6 +2625,14 @@ function openAssignment(id){
   loading('Đang mở bài…');
   api('api_getAssignment', id, S.student.id).then(function(r){
     var a=r.assignment;
+    var wt1Sid = wt1SessionIdOf(a);
+    if(wt1Sid){
+      WT1.isTeacher = (S.student && S.student.id==='preview');
+      loadWT1Data().then(function(){
+        openWT1Session(wt1Sid, $('#app'), a);
+      }).catch(function(e){ toast((e&&e.message)||String(e)); renderHome(); });
+      return;
+    }
     prefetchTTS(ttsTextsOf(a));
     if(S.student && S.student.id!=='preview') store('hw_open_'+S.student.id, id);
     var draft = loadWorkDraft(id);
@@ -4194,21 +4200,20 @@ function bindFilter(cb){ $$('.filter button').forEach(function(b){ b.onclick=fun
 
 function renderTeacher(){
   var lvs=myLevels();
-  var canWT1 = isAdmin() || lvs.some(function(l){ return l.key==='ielts_wt1'; });
   if((T.tab==='students'||T.tab==='scores') && T.level==='all') T.level=(lvs[0]||BOOT.levels[0]).key;
   if((T.tab==='teachers'||T.tab==='ov'||T.tab==='links'||T.tab==='solop') && !isAdmin()) T.tab='hw';
-  if(T.tab==='wt1' && !canWT1) T.tab='hw';
+  if(T.tab==='wt1'){ T.tab='hw'; T.level='ielts_wt1'; }
   var me=T.data.me||{name:'',role:'admin'};
   var html=header('<div style="text-align:right"><div class="small" style="font-weight:700">'+esc(isAdmin()?'👑 '+me.name:'👩‍🏫 '+me.name)+'</div><button class="link small" id="out">Thoát</button></div>')+
     (!isAdmin()?'<div class="muted small" style="margin:-8px 0 12px">Lớp của cô: <b>'+esc((me.classes||[]).join(', ')||'chưa được giao lớp')+'</b></div>':'')+
-    '<div class="tabs">'+(isAdmin()?'<button data-t="ov" class="'+(T.tab==='ov'?'on':'')+'">🏠 Tổng quan</button>':'')+'<button data-t="hw" class="'+(T.tab==='hw'?'on':'')+'">📚 Bài tập</button><button data-t="lp" class="'+(T.tab==='lp'?'on':'')+'">📘 Lesson Plan</button>'+(canWT1?'<button data-t="wt1" class="'+(T.tab==='wt1'?'on':'')+'">✍️ Writing Task 1</button>':'')+'<button data-t="mini" class="'+(T.tab==='mini'?'on':'')+'">📝 Mini test</button><button data-t="students" class="'+(T.tab==='students'?'on':'')+'">👧 Học viên</button><button data-t="scores" class="'+(T.tab==='scores'?'on':'')+'">📊 Bảng điểm</button><button data-t="rep" class="'+(T.tab==='rep'?'on':'')+'">🏆 Kiểm tra tháng</button>'+
+    '<div class="tabs">'+(isAdmin()?'<button data-t="ov" class="'+(T.tab==='ov'?'on':'')+'">🏠 Tổng quan</button>':'')+'<button data-t="hw" class="'+(T.tab==='hw'?'on':'')+'">📚 Bài tập</button><button data-t="lp" class="'+(T.tab==='lp'?'on':'')+'">📘 Lesson Plan</button><button data-t="mini" class="'+(T.tab==='mini'?'on':'')+'">📝 Mini test</button><button data-t="students" class="'+(T.tab==='students'?'on':'')+'">👧 Học viên</button><button data-t="scores" class="'+(T.tab==='scores'?'on':'')+'">📊 Bảng điểm</button><button data-t="rep" class="'+(T.tab==='rep'?'on':'')+'">🏆 Kiểm tra tháng</button>'+
     (isAdmin()?'<button data-t="solop" class="'+(T.tab==='solop'?'on':'')+'">📒 Sổ Lớp</button>':'')+
     (isAdmin()?'<button data-t="teachers" class="'+(T.tab==='teachers'?'on':'')+'">👩‍🏫 Giáo viên</button>':'')+
     (isAdmin()?'<button data-t="links" class="'+(T.tab==='links'?'on':'')+'">🔑 Mã lớp & link</button>':'')+'</div>';
   $('#app').innerHTML=html+'<div id="tb"></div>';
   $$('.tabs button').forEach(function(b){ b.onclick=function(){ T.tab=b.dataset.t; renderTeacher(); }; });
   $('#out').onclick=function(){ sstore('hw_pin',null); T.pin=null; BOOT.teacher=false; startStudent(); };
-  if(T.tab==='ov') tabOverview(); else if(T.tab==='rep') tabReports(); else if(T.tab==='hw') tabHomework(); else if(T.tab==='wt1'&&canWT1) tabWT1(); else if(T.tab==='mini') tabMini(); else if(T.tab==='lp') tabLP(); else if(T.tab==='students') tabStudents(); else if(T.tab==='scores') tabScores(); else if(T.tab==='solop'&&isAdmin()) tabSoLop(); else if(T.tab==='teachers') tabTeachers(); else if(isAdmin()) tabLinks(); else tabHomework();
+  if(T.tab==='ov') tabOverview(); else if(T.tab==='rep') tabReports(); else if(T.tab==='hw') tabHomework(); else if(T.tab==='mini') tabMini(); else if(T.tab==='lp') tabLP(); else if(T.tab==='students') tabStudents(); else if(T.tab==='scores') tabScores(); else if(T.tab==='solop'&&isAdmin()) tabSoLop(); else if(T.tab==='teachers') tabTeachers(); else if(isAdmin()) tabLinks(); else tabHomework();
 }
 
 function countStudents(level, classes){ return T.data.students.filter(function(s){ return s.levels.indexOf(level)>=0 && (!classes||!classes.length||classes.indexOf(s.note)>=0); }).length; }
@@ -4219,10 +4224,12 @@ function tabHomework(){
   var packN=T.data.packMissing||0;
   var canXN=myLevels().some(function(l){ return l.key==='xaynen'; });
   var canLR=myLevels().some(function(l){ return l.key==='ielts_l'||l.key==='ielts_r'; });
-  $('#tb').innerHTML='<div class="row between" style="margin-bottom:10px"><h2 style="margin:0">Bài tập</h2><div class="row">'+(canXN&&(T.level==='xaynen'||T.level==='all')?'<button class="btn accent" id="newxn">+ Bài Xây Nền (3 phần)</button>':'')+(canLR&&(T.level==='ielts_l'||T.level==='ielts_r'||T.level==='all')?'<button class="btn accent" id="newlr">+ Bài Thực Chiến L&amp;R</button>':'')+'<button class="btn" id="new">+ Soạn bài mới</button></div></div>'+
+  var canWT1=myLevels().some(function(l){ return l.key==='ielts_wt1'; });
+  $('#tb').innerHTML='<div class="row between" style="margin-bottom:10px"><h2 style="margin:0">Bài tập</h2><div class="row">'+(canXN&&(T.level==='xaynen'||T.level==='all')?'<button class="btn accent" id="newxn">+ Bài Xây Nền (3 phần)</button>':'')+(canLR&&(T.level==='ielts_l'||T.level==='ielts_r'||T.level==='all')?'<button class="btn accent" id="newlr">+ Bài Thực Chiến L&amp;R</button>':'')+(canWT1&&(T.level==='ielts_wt1'||T.level==='all')?'<button class="btn accent" id="newwt1">+ Giao Buổi Writing Task 1</button>':'')+'<button class="btn" id="new">+ Soạn bài mới</button></div></div>'+
     '<p class="muted small" style="margin-top:0">Bài đã soạn sẵn: bấm <b>📤 Giao</b>, tick lớp là xong – không cần hạn nộp. Buổi sau cô vào <b>📊 Bảng điểm</b> xem bạn nào đã làm.</p>'+
     (packN?'<div class="card row between" style="background:#FFF6E2"><div><b>📥 Có '+packN+' bài mẫu chưa nhập</b><div class="muted small">Bài soạn sẵn (dạng nháp) trong file BaiMau. Bấm nhập để đưa vào danh sách.</div></div><button class="btn accent" id="imp">Nhập bài mẫu</button></div>':'')+
     levelFilter(true)+
+    (T.level==='ielts_wt1' ? '<div id="wt1teachgrid"></div>' : '')+
     (list.length?list.map(function(a){
       var c=T.data.counts[a.id]||{submitted:0,graded:0}, total=countStudents(a.level,a.classes), lv=LV[a.level]||{name:a.level};
       var ds=dueState(a.dueDate);
@@ -4234,11 +4241,13 @@ function tabHomework(){
         '<div class="muted small">'+a.activities.map(function(x){ return (KINDS[x.type]||{}).icon+' '+(KINDS[x.type]||{label:x.type}).label; }).concat(a.links.length?['🔗 '+a.links.length+' link']:[]).join(' · ')+'</div>'+
         '<div class="row" style="margin-top:12px"><button class="btn sm accent" data-give="'+a.id+'">📤 Giao</button><button class="btn sm" data-sub="'+a.id+'">Xem bài nộp</button><button class="btn sm soft" data-ed="'+a.id+'">Sửa</button><button class="btn sm plain" data-dup="'+a.id+'">Nhân bản</button>'+(isAdmin()?'<button class="btn sm warn" data-del="'+a.id+'">Xoá</button>':'')+'</div>'+
         '</div></div></div>';
-    }).join(''):'<div class="card empty"><div class="e">📝</div>Chưa có bài tập nào'+(T.level!=='all'?' cho lớp này':'')+'.</div>');
+    }).join(''):(T.level==='ielts_wt1'?'':'<div class="card empty"><div class="e">📝</div>Chưa có bài tập nào'+(T.level!=='all'?' cho lớp này':'')+'.</div>'));
   bindFilter(tabHomework);
+  if(T.level==='ielts_wt1' && $('#wt1teachgrid')) renderWT1TeacherPanel($('#wt1teachgrid'));
   $('#new').onclick=function(){ openEditor(null); };
   if($('#newxn')) $('#newxn').onclick=function(){ xnForm(); };
   if($('#newlr')) $('#newlr').onclick=function(){ lrForm(); };
+  if($('#newwt1')) $('#newwt1').onclick=function(){ wt1Form(); };
   if($('#imp')) $('#imp').onclick=function(){ var b=$('#imp'); b.disabled=true; b.textContent='Đang nhập…';
     api('t_importPack',T.pin).then(function(n){ toast('Đã nhập '+n+' bài (dạng nháp)'); loadTeacher(); }).catch(function(e){ b.disabled=false; b.textContent='Nhập bài mẫu'; toast(e.message); }); };
   $$('[data-ed]').forEach(function(b){ b.onclick=function(){ openEditor(findA(b.dataset.ed)); }; });
@@ -6547,64 +6556,96 @@ function wt1SelectRemedial(sess, st){
   });
   return pool.slice(0, 5);
 }
-function tabWT1(){
-  WT1.isTeacher = true;
-  $('#tb').innerHTML = '<div id="wt1teach"></div>';
-  renderWT1Hub($('#wt1teach'), true);
+function wt1SessionIdOf(a){
+  if(!a || a.level !== 'ielts_wt1') return 0;
+  var links = a.links || [];
+  for(var i=0; i<links.length; i++){
+    var m = String(links[i].url||'').match(/^#wt1:(\d+)$/);
+    if(m) return +m[1];
+  }
+  var tm = String(a.title||'').match(/Buổi\s+(\d+)/i);
+  return tm ? +tm[1] : 0;
 }
-function renderWT1Hub(container, isTeacher){
-  WT1.isTeacher = !!isTeacher;
+function wt1AssignedMap(){
+  var used = {};
+  ((T.data && T.data.assignments)||[]).forEach(function(a){
+    var sid = wt1SessionIdOf(a);
+    if(sid && a.published) used[sid] = (used[sid]||[]).concat(a.classes||[]);
+  });
+  return used;
+}
+function wt1Form(preSid){
+  var d=new Date(), z=function(n){ return n<10?'0'+n:n; }, today=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+  loadWT1Data().then(function(data){
+    var sessions = data.sessions || [], used = wt1AssignedMap(), cl = classesOf('ielts_wt1');
+    var h = sessions.map(function(s){
+      var u = used[s.id];
+      return '<label class="xnc'+(u?' used':'')+'" title="'+esc(s.title)+(u?' – đã giao: '+esc(u.join(', ')):'')+'"><input type="radio" name="wt1b" value="'+s.id+'"'+(preSid===s.id?' checked':'')+'><b>B'+s.id+'</b><span>'+esc(s.title.replace(/^Buổi\s+\d+:\s*/,''))+'</span></label>';
+    }).join('');
+    $('#tb').innerHTML='<style>.xng{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px;max-height:380px;overflow:auto;padding:4px;border:1px solid var(--line);border-radius:12px;background:#FFFCF8}'+
+      '.xnc{display:flex;gap:6px;align-items:flex-start;padding:6px 8px;border-radius:10px;background:#fff;border:1px solid var(--line);font-size:12.5px;line-height:1.3;cursor:pointer}.xnc b{min-width:26px;color:#6D28D9}.xnc.used{background:#F1F5F4;opacity:.75}.xnc.used span:after{content:" · đã giao";color:var(--muted)}.xnc input{margin-top:2px}</style>'+
+      '<button class="link" id="wt1Back">← Danh sách bài tập</button><h2>Giao Buổi IELTS Writing Task 1</h2>'+
+      '<div class="card"><label class="f">Giao cho lớp</label><div class="clsbox" id="wt1Cls">'+(cl.length?cl.map(function(c){ return '<label><input type="checkbox" value="'+esc(c)+'" checked> '+esc(c)+'</label>'; }).join(''):'<span class="muted small">Chưa có học viên nào thuộc cấp độ IELTS Writing Task 1 trong Sổ Lớp.</span>')+'</div>'+
+      '<label class="f" style="margin-top:12px">Ngày giao <span class="muted small">(học viên thấy bài từ ngày này)</span></label><input type="date" id="wt1Date" value="'+today+'"></div>'+
+      '<div class="card"><h3>Chọn buổi cần giao (Buổi 1 – Buổi 24)</h3><p class="muted small" style="margin-top:0">Học viên chỉ nhìn thấy và làm được những buổi đã được giáo viên giao.</p><div class="xng">'+h+'</div></div>'+
+      '<div class="row" style="justify-content:flex-end;margin:14px 0 80px"><button class="btn plain" id="wt1Cancel">Huỷ</button><button class="btn" id="wt1Save" style="background:#6D28D9;color:#fff">Lưu và giao bài</button></div>';
+    $('#wt1Back').onclick=$('#wt1Cancel').onclick=function(){ T.level='ielts_wt1'; tabHomework(); };
+    $('#wt1Save').onclick=function(){
+      var b=this, cls=$$('#wt1Cls input:checked').map(function(c){ return c.value; }), pick=$('input[name=wt1b]:checked'), dt=$('#wt1Date').value;
+      if(!cls.length){ toast('Cô tick lớp nhận bài nhé'); return; }
+      if(!pick){ toast('Cô chọn 1 buổi nhé'); return; }
+      if(!dt){ toast('Cô chọn ngày giao nhé'); return; }
+      var sid=+pick.value, sess=null;
+      sessions.forEach(function(s){ if(s.id===sid) sess=s; });
+      var p=dt.split('-');
+      var a={id:null,level:'ielts_wt1',title:(sess?sess.title:'Buổi '+sid)+' ('+p[2]+'/'+p[1]+')',
+        description:'Hoàn thành 10 câu trắc nghiệm (2.5đ) · 5 câu dịch Anh→Việt (2.5đ) · 10 câu dịch Việt→Anh (5.0đ). Có thể làm lại nhiều lần để tăng hạng!',
+        dueDate:'',links:[{label:'Làm bài IELTS Writing Task 1 – Buổi '+sid,url:'#wt1:'+sid}],activities:[],published:true,classes:cls,givenDate:dt};
+      b.disabled=true; b.textContent='Đang lưu…';
+      api('t_saveAssignment',T.pin,a).then(function(){ toast('Đã giao Buổi '+sid+' cho '+cls.join(', ')); T.level='ielts_wt1'; loadTeacher(); }).catch(function(e){ b.disabled=false; b.textContent='Lưu và giao bài'; toast(e.message); });
+    };
+  }).catch(function(e){ toast(e.message||e); });
+}
+function renderWT1TeacherPanel(container){
+  WT1.isTeacher = true;
   if(WT1.timer){ clearInterval(WT1.timer); WT1.timer = null; }
   container.innerHTML = '<div class="card"><div class="muted">Đang tải 24 buổi IELTS Writing Task 1…</div></div>';
   loadWT1Data().then(function(data){
-    var sessions = data.sessions || [];
-    var doneCount = 0, sumScore = 0, totalTime = 0;
-    sessions.forEach(function(s){
-      var st = wt1LoadState(s.id);
-      if(st.submitted){
-        doneCount++;
-        sumScore += wt1ComputeScore(s, st).total;
-        totalTime += (st.elapsed||0);
-      }
-    });
-    var board = wt1LoadBoard();
-    board.sort(function(a,b){ return b.score !== a.score ? b.score - a.score : a.timeSec - b.timeSec; });
-
+    var sessions = data.sessions || [], used = wt1AssignedMap();
     var html = '<div class="card" style="background:linear-gradient(135deg,#F5F3FF,#EDE9FE);border:1.5px solid #C4B5FD">' +
       '<div class="row between" style="flex-wrap:wrap;gap:10px">' +
-      '<div><h2 style="margin:0;color:#4C1D95">✍️ IELTS Writing Task 1 — 24 Buổi</h2>' +
-      '<div class="muted small" style="margin-top:4px">' + (isTeacher ? 'Chế độ Giáo viên (Cô Hannah / GV được phân công): xem trước & làm thử toàn bộ 24 buổi.' : 'Hoàn thành 10 câu trắc nghiệm (2.5đ) · 5 câu dịch Anh→Việt (2.5đ) · 10 câu dịch Việt→Anh (5.0đ).') + '</div></div>' +
-      '<div class="row"><span class="chip brand">Đã xong '+doneCount+'/24 buổi</span>' +
-      (doneCount ? '<span class="chip ok">TB: '+(Math.round((sumScore/doneCount)*10)/10)+'/10</span>' : '') +
-      '<button class="btn sm soft" id="wt1lbBtn">🏆 Bảng xếp hạng lớp</button></div></div></div>';
-
+      '<div><h3 style="margin:0;color:#4C1D95">✍️ Kho 24 Buổi IELTS Writing Task 1</h3>' +
+      '<div class="muted small" style="margin-top:4px">Bấm <b>📤 Giao buổi này</b> sau khi dạy xong buổi đó. Học viên chỉ làm được các buổi cô đã giao và có thể làm lại bài cũ để tăng hạng.</div></div>' +
+      '<div class="row"><button class="btn sm soft" id="wt1lbBtn">🏆 Bảng xếp hạng lớp</button></div></div></div>';
     var stages = {};
     sessions.forEach(function(s){ if(!stages[s.stage]) stages[s.stage]=[]; stages[s.stage].push(s); });
     Object.keys(stages).forEach(function(stg){
-      html += '<h3 style="margin:18px 0 6px;color:#4C1D95">'+esc(stg)+'</h3><div class="wt1-grid">';
+      html += '<h3 style="margin:14px 0 6px;color:#4C1D95">'+esc(stg)+'</h3><div class="wt1-grid">';
       stages[stg].forEach(function(s){
-        var st = wt1LoadState(s.id);
-        var sc = wt1ComputeScore(s, st);
-        var hasWip = !st.submitted && (Object.keys(st.mcq).length || Object.keys(st.en2vi).length || Object.keys(st.vi2en).length);
-        html += '<div class="wt1-card '+(st.submitted?'done':hasWip?'wip':'')+'" data-wt1s="'+s.id+'">' +
-          '<div class="row between"><span class="wt1-badge '+(st.submitted?'ok':hasWip?'wip':'')+'">'+(st.submitted?'✅ '+sc.total+'/10':hasWip?'⏳ Đang làm dở':'Buổi '+s.id)+'</span>' +
-          (st.elapsed ? '<span class="muted small">⏱ '+wt1FmtTime(st.elapsed)+'</span>' : '') + '</div>' +
+        var u = used[s.id];
+        html += '<div class="wt1-card '+(u?'done':'')+'" style="cursor:default">' +
+          '<div class="row between"><span class="wt1-badge '+(u?'ok':'')+'">'+(u?'✅ Đã giao: '+esc(u.join(', ')):'Chưa giao')+'</span></div>' +
           '<div style="font-weight:700;font-size:14.5px;line-height:1.35">'+esc(s.title)+'</div>' +
-          '<div class="muted small" style="line-height:1.4">'+esc(s.topic)+'</div>' +
+          '<div class="muted small" style="line-height:1.4;flex:1">'+esc(s.topic)+'</div>' +
+          '<div class="row" style="margin-top:6px;gap:6px"><button class="btn sm accent" data-wt1give="'+s.id+'">📤 Giao buổi này</button><button class="btn sm soft" data-wt1prev="'+s.id+'">👁️ Xem thử</button></div>' +
           '</div>';
       });
       html += '</div>';
     });
     container.innerHTML = html;
-    $$('[data-wt1s]').forEach(function(el){
-      el.onclick = function(){ openWT1Session(+el.dataset.wt1s, container); };
-    });
-    $('#wt1lbBtn').onclick = function(){ renderWT1Leaderboard(container); };
+    $$('[data-wt1give]').forEach(function(b){ b.onclick=function(){ wt1Form(+b.dataset.wt1give); }; });
+    $$('[data-wt1prev]').forEach(function(b){ b.onclick=function(){ openWT1Session(+b.dataset.wt1prev, $('#tb'), null); }; });
+    $('#wt1lbBtn').onclick = function(){ renderWT1Leaderboard($('#tb'), function(){ tabHomework(); }); };
   }).catch(function(e){
     container.innerHTML = '<div class="card err">'+esc(e.message||e)+'</div>';
   });
 }
-function renderWT1Leaderboard(container){
+function tabWT1(){ T.level='ielts_wt1'; tabHomework(); }
+function renderWT1Hub(container, isTeacher){
+  if(isTeacher) renderWT1TeacherPanel(container);
+  else renderHome();
+}
+function renderWT1Leaderboard(container, onBack){
   var board = wt1LoadBoard();
   var byStu = {};
   board.forEach(function(r){
@@ -6632,9 +6673,9 @@ function renderWT1Leaderboard(container){
   }
   html += '</div>';
   container.innerHTML = html;
-  $('#wt1back').onclick = function(){ renderWT1Hub(container, WT1.isTeacher); };
+  $('#wt1back').onclick = function(){ if(onBack) onBack(); else if(WT1.isTeacher) tabHomework(); else renderHome(); };
 }
-function openWT1Session(sid, container){
+function openWT1Session(sid, container, assignment){
   var sess = null;
   (WT1.data.sessions||[]).forEach(function(s){ if(s.id===sid) sess=s; });
   if(!sess) return;
@@ -6652,7 +6693,7 @@ function openWT1Session(sid, container){
     var sc = wt1ComputeScore(sess, st);
     var html = '<div class="card" style="position:sticky;top:8px;z-index:20;background:#fff;border:1.5px solid #C4B5FD">' +
       '<div class="row between" style="flex-wrap:wrap;gap:8px">' +
-      '<div><button class="btn sm soft" id="wt1home">← Danh sách 24 buổi</button> <b style="margin-left:8px;color:#4C1D95">'+esc(sess.title)+'</b></div>' +
+      '<div><button class="btn sm soft" id="wt1home">← Quay lại</button> <b style="margin-left:8px;color:#4C1D95">'+esc(sess.title)+'</b></div>' +
       '<div class="row"><span class="chip">⏱ <b id="wt1clk">'+wt1FmtTime(st.elapsed)+'</b></span>' +
       '<span class="chip brand">Điểm hiện tại: <b>'+sc.total.toFixed(2)+'/10</b></span>' +
       (st.submitted ? '<span class="wt1-rank-title">'+wt1RankTitle(sc.total, st.elapsed)+'</span>' : '') +
@@ -6747,8 +6788,9 @@ function openWT1Session(sid, container){
         '<span class="chip">Dịch Anh→Việt: <b>'+sc.en2vi.toFixed(2)+'/2.5</b></span>' +
         '<span class="chip">Dịch Việt→Anh (Lần 1): <b>'+sc.vi2en.toFixed(2)+'/5.0</b></span>' +
         '<span class="chip ok">Tổng: <b>'+sc.total.toFixed(2)+'/10</b></span>' +
+        '<span class="chip ok">Tổng: <b>'+sc.total.toFixed(2)+'/10</b></span>' +
         '<span class="wt1-rank-title">'+wt1RankTitle(sc.total, st.elapsed)+'</span>' +
-        '</div></div>';
+        '</div><div class="row" style="margin-top:12px;gap:8px"><button class="btn sm accent" id="wt1retry">🔄 Làm lại bài này để tăng hạng</button><button class="btn sm soft" id="wt1viewlb">🏆 Xem bảng xếp hạng</button></div></div>';
     }
 
     /* PHẦN 4: BỔ TRỢ 5 CÂU NẾU < 6 ĐIỂM */
@@ -6774,8 +6816,25 @@ function openWT1Session(sid, container){
       wt1SaveState(sid, st);
       WT1.activeSid = null;
       if(WT1.timer){ clearInterval(WT1.timer); WT1.timer = null; }
-      renderWT1Hub(container, WT1.isTeacher);
+      if(S.student && S.student.id) store('hw_open_'+S.student.id, null);
+      if(WT1.isTeacher) tabHomework();
+      else renderHome();
     };
+    if($('#wt1retry')){
+      $('#wt1retry').onclick = function(){
+        st = { mcq:{}, en2vi:{}, vi2en:{}, rem:{}, elapsed:0, submitted:false, remIds:[] };
+        wt1SaveState(sid, st);
+        draw();
+        toast('Đã làm mới bài! Điểm cao nhất trước đó trên bảng xếp hạng vẫn được giữ nguyên.');
+      };
+    }
+    if($('#wt1viewlb')){
+      $('#wt1viewlb').onclick = function(){
+        WT1.activeSid = null;
+        if(WT1.timer){ clearInterval(WT1.timer); WT1.timer = null; }
+        renderWT1Leaderboard(container, function(){ openWT1Session(sid, container, assignment); });
+      };
+    }
     $$('[data-mcq]').forEach(function(b){
       b.onclick = function(){
         if(st.submitted) return;
@@ -6847,6 +6906,18 @@ function openWT1Session(sid, container){
         var finalSc = wt1ComputeScore(sess, st);
         wt1SaveState(sid, st);
         wt1SaveBoard(sid, finalSc.total, st.elapsed);
+        if(assignment && S.student && S.student.id && S.student.id!=='preview'){
+          store('hw_open_'+S.student.id, null);
+          if(S.home && Array.isArray(S.home.assignments)){
+            S.home.assignments.forEach(function(x){
+              if(x.id===assignment.id){
+                x.score = Math.max(x.score||0, finalSc.total);
+                x.submission = x.submission || { submittedAt: Date.now(), attempts: 1 };
+              }
+            });
+          }
+          api('api_submit',{assignmentId:assignment.id,studentId:S.student.id,answers:[],audios:[],linksDone:[true],partsDone:1,durationSec:st.elapsed,score:finalSc.total}).catch(function(){});
+        }
         draw();
         toast('Đã chấm bài Buổi '+sess.id+': '+finalSc.total.toFixed(2)+'/10 điểm!');
       };
