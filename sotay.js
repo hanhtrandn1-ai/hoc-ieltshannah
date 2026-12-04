@@ -91,14 +91,35 @@
     });
   }
 
-  /* ===== Auto Lookup (DictionaryAPI + Google Translate / MyMemory) ===== */
+  /* ===== Auto Lookup (Hỗ trợ cả nhập Tiếng Anh & Tiếng Việt) ===== */
   function fetchJson(url){
     return fetch(url).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); });
   }
-  function lookupWord(rawWord){
-    var word = String(rawWord || '').trim().toLowerCase();
-    var res = { word: word, ipa: '', vi: '', example: '' };
-    var dictP = fetchJson('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(word))
+  function isVietnameseText(s){
+    return /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i.test(String(s||''));
+  }
+  function translateText(text, sl, tl){
+    return fetchJson('https://translate.googleapis.com/translate_a/single?client=gtx&sl=' + sl + '&tl=' + tl + '&dt=t&q=' + encodeURIComponent(text))
+      .then(function(data){
+        if(data && data[0]){
+          var out = '';
+          for(var i=0;i<data[0].length;i++){ if(data[0][i] && data[0][i][0]) out += data[0][i][0]; }
+          if(out.trim()) return out.trim();
+        }
+        throw new Error('empty');
+      }).catch(function(){
+        return fetchJson('https://api.mymemory.translated.net/get?q=' + encodeURIComponent(text) + '&langpair=' + sl + '|' + tl)
+          .then(function(d){
+            if(d && d.responseData && d.responseData.translatedText) return String(d.responseData.translatedText).trim();
+            return '';
+          }).catch(function(){ return ''; });
+      });
+  }
+  function lookupDictEn(enWord, res){
+    var clean = String(enWord||'').trim().toLowerCase().replace(/^to\s+/,'');
+    var head = clean.split(/\s+/)[0];
+    return fetchJson('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(clean))
+      .catch(function(){ return head && head !== clean ? fetchJson('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(head)) : null; })
       .then(function(arr){
         var e = arr && arr[0];
         if(!e) return;
@@ -117,21 +138,30 @@
           }
         }
       }).catch(function(){});
-
-    var trP = fetchJson('https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=vi&dt=t&q=' + encodeURIComponent(word))
-      .then(function(data){
-        if(data && data[0] && data[0][0] && data[0][0][0]) res.vi = String(data[0][0][0]).trim();
-      }).catch(function(){
-        return fetchJson('https://api.mymemory.translated.net/get?q=' + encodeURIComponent(word) + '&langpair=en|vi')
-          .then(function(d){
-            if(d && d.responseData && d.responseData.translatedText) res.vi = String(d.responseData.translatedText).trim();
-          }).catch(function(){});
+  }
+  function lookupWord(rawInput){
+    var text = String(rawInput || '').trim();
+    var res = { word: text.toLowerCase(), ipa: '', vi: '', example: '' };
+    var p;
+    if(isVietnameseText(text)){
+      res.vi = text;
+      p = translateText(text, 'vi', 'en').then(function(en){
+        if(en && !isVietnameseText(en)){
+          res.word = en.toLowerCase().replace(/[.!?]+$/,'').trim();
+        }
+        return lookupDictEn(res.word, res);
       });
-
-    return Promise.all([dictP, trP]).then(function(){
-      if(!res.ipa) res.ipa = '/' + word + '/';
+    } else {
+      res.word = text.toLowerCase();
+      p = Promise.all([
+        lookupDictEn(res.word, res),
+        translateText(res.word, 'en', 'vi').then(function(vi){ if(vi) res.vi = vi; })
+      ]);
+    }
+    return p.then(function(){
+      if(!res.ipa) res.ipa = '/' + res.word + '/';
       if(!res.vi) res.vi = '(chưa tra được nghĩa)';
-      if(!res.example) res.example = 'We should practice using the word "' + word + '" in a sentence.';
+      if(!res.example) res.example = 'I learned the phrase "' + res.word + '" today.';
       return res;
     });
   }
@@ -272,8 +302,8 @@
     var words = loadWords();
     var dateWords = words.filter(function(w){ return w.date === state.selectedDate; });
     body.innerHTML = '<div class="st-card">' +
-      '<div style="font-weight:700;margin-bottom:6px">Gõ từ tiếng Anh (mỗi dòng 1 từ hoặc cách nhau bằng dấu phẩy):</div>' +
-      '<textarea id="st-words-in" class="st-inp" rows="3" placeholder="Ví dụ: apple, banana, fruit"></textarea>' +
+      '<div style="font-weight:700;margin-bottom:6px">Gõ từ tiếng Anh hoặc tiếng Việt (mỗi dòng 1 từ hoặc cách nhau bằng dấu phẩy):</div>' +
+      '<textarea id="st-words-in" class="st-inp" rows="3" placeholder="Ví dụ: apple, banana hoặc chứng kiến, doanh số"></textarea>' +
       '<div style="display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap">' +
       '<label style="font-size:13.5px;font-weight:700">Ngày học: <input type="date" id="st-date-in" class="st-inp" style="width:auto;display:inline-block" value="' + esc(state.selectedDate) + '"></label>' +
       '<button class="st-btn" id="st-save-btn">💾 Lưu và tra nghĩa</button>' +
