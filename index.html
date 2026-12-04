@@ -345,7 +345,9 @@ function renderLogin(tab){
 async function goHome(openDay){
   const h = await gas("api_home", S.tok);
   S.home = h; S.name = h.user.name; S.cls = h.user.cls || "Online"; S.viaTicket = h.user.kind === "class"; S.pw = S.tok;
-  if (openDay && h.days[openDay-1] && h.days[openDay-1].open) return startLesson(String(unitOf(openDay)));
+  if (openDay && unitOf(openDay) && LESSONS[String(unitOf(openDay))] && ((h.days[openDay-1] && h.days[openDay-1].open) || h.user.kind === "class")){
+    return startLesson(String(unitOf(openDay)));
+  }
   S.view = "lessons"; render();
 }
 
@@ -999,21 +1001,43 @@ function seedDemo(){
    8. ĐIỀU HƯỚNG
    ========================================================= */
 function render(){ ({login:renderLogin, lessons:renderLessons, lesson:renderLesson, result:renderResult, tlogin:renderTLogin, dash:renderDash}[S.view] || renderLogin)(); if (S.view === "lesson") saveDraft(); }
-render();
+const _hasBootAuth = (function(){ try{ return /[?&]t=/.test(location.search) || !!store.get("tok60", null); }catch(e){ return false; } })();
+if (_hasBootAuth && IS_GAS){
+  $("#app").innerHTML = `<div class="wrap"><div class="card" style="text-align:center;padding:32px 18px"><div style="font-size:32px">⏳</div><h2 style="margin:8px 0 6px">Đang mở bài học 60 ngày…</h2><p class="muted">Em đợi 3–5 giây nhé, hệ thống đang tải bài cho em.</p></div></div>`;
+} else {
+  render();
+}
 
 /* Khởi động: link có vé (lớp Xây Nền) → vào thẳng ngày được giao; không thì đăng nhập / tài khoản đã lưu */
 async function boot60(){
   if (!IS_GAS) return;
   const p = IN_GAS ? await new Promise(res => { try{ google.script.url.getLocation(l => res((l && l.parameter) || {})); }catch(e){ res({}); } })
     : Object.fromEntries(new URLSearchParams(location.search));
-  if (IS_WEB && p.t){ try{ history.replaceState(null, "", location.pathname); }catch(e){} }
   try{
-    if (p.t){ toast("Đang mở bài…"); const r = await gas("api_ticket", p.t); S.tok = r.token; return goHome(parseInt(p.bai, 10) || 0); }
+    if (p.t){
+      const r = await gas("api_ticket", p.t);
+      S.tok = r.token;
+      if (IS_WEB){ try{ history.replaceState(null, "", location.pathname); }catch(e){} }
+      return await goHome(parseInt(p.bai, 10) || 0);
+    }
     const t = store.get("tok60", null);
-    if (t){ S.tok = t; return goHome(); }
-  }catch(e){ store.set("tok60", null); toast((e && e.message) || "Chưa mở được, em đăng nhập lại nhé."); S.view = "login"; render(); }
+    if (t){ S.tok = t; return await goHome(); }
+  }catch(e){
+    store.set("tok60", null);
+    const msg = (e && e.message) || "Chưa mở được bài, em thử lại hoặc quay lại trang bài tập nhé.";
+    toast(msg);
+    S.view = "login"; render();
+    const box = $("#app .wrap");
+    if (box){
+      const warn = document.createElement("div");
+      warn.className = "card";
+      warn.style.cssText = "border:2px solid var(--bad);background:var(--bad-soft);color:var(--bad)";
+      warn.innerHTML = `<b>⚠️ Không mở được bài tự động:</b> ${esc(msg)}<div class="row" style="margin-top:8px"><button class="btn small" onclick="location.reload()">🔄 Thử lại</button></div>`;
+      box.prepend(warn);
+    }
+  }
 }
-if (document.readyState === "complete") boot60(); else window.addEventListener("load", boot60);
+boot60();
 
 loadDriveVideos();
 </script>
