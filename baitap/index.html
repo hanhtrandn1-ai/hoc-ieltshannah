@@ -1779,6 +1779,7 @@ function loginByCode(code, btn){
 }
 /* Đăng nhập: mã học viên riêng (in trên thẻ / cô gửi qua Zalo) */
 function loginCode(msg, typed){
+  if(window.SOTAY) window.SOTAY.refresh();
   var last=typed||store('hw_code')||'';
   $('#app').innerHTML = header('<button class="link small" id="toT">Giáo viên</button>')+
     '<div class="card login"><h2 style="margin-top:0">Chào con! 👋</h2><p class="lead">Nhập <b>mã học viên</b> của con (in trên thẻ cô phát, hoặc cô gửi qua Zalo).</p>'+
@@ -2573,6 +2574,7 @@ function renderHome(){
     if(kids) renderKidsGamesHub($('#fcmini')); else renderFCMini($('#fcmini'));
   }
   if($('#wt1lbStu')) $('#wt1lbStu').onclick=function(){ WT1.isTeacher=false; loadWT1Data().then(function(){ renderWT1Leaderboard($('#app'), function(){ renderHome(); }); }); };
+  if(window.SOTAY) window.SOTAY.refresh();
   $$('.tabs button').forEach(function(b){ b.onclick=function(){ S.tab=b.dataset.t; renderHome(); }; });
   $('#sw').onclick=function(){ store('hw_student',null); loginCode(); };
   $$('[data-open]').forEach(function(b){ b.onclick=function(){ openAssignment(b.dataset.open); }; });
@@ -4199,6 +4201,7 @@ function levelFilter(withAll){
 function bindFilter(cb){ $$('.filter button').forEach(function(b){ b.onclick=function(){ T.level=b.dataset.lv; cb(); }; }); }
 
 function renderTeacher(){
+  if(window.SOTAY) window.SOTAY.refresh();
   var lvs=myLevels();
   if((T.tab==='students'||T.tab==='scores') && T.level==='all') T.level=(lvs[0]||BOOT.levels[0]).key;
   if((T.tab==='teachers'||T.tab==='ov'||T.tab==='links'||T.tab==='solop') && !isAdmin()) T.tab='hw';
@@ -6963,7 +6966,16 @@ function pwaInstall(){
   modal('<h3>Cài app trên Android</h3><ol class="pwasteps"><li><b>Trên Chrome:</b> Bấm <b>⋮</b> ở góc trên phải → chọn <b>Cài đặt ứng dụng</b> hoặc <b>Thêm vào màn hình chính</b> → <b>Cài đặt</b>.</li><li><b>Trên Samsung Internet:</b> Bấm <b>≡</b> ở góc dưới phải → <b>Thêm trang vào</b> → <b>Màn hình chờ</b>.</li></ol><p class="muted small">Sau khi cài xong, con mở từ biểu tượng <b>IELTS Hannah</b> trên màn hình điện thoại để làm bài và ghi âm ổn định nhất.</p>',[{label:'Đã hiểu',value:true}]);
 }
 pwaInit();
-
+window.SOTAY_USER_KEY = function(){ return (S.student && S.student.id) ? ('stu_' + S.student.id) : 'default'; };
+window.SOTAY_ALLOW = function(){
+  if(BOOT.teacher || !S.student || S.student.id === 'preview') return false;
+  var lvs = S.student.levels || [];
+  for(var i=0; i<lvs.length; i++){
+    if(lvs[i] === 'xaynen' || /^ielts/i.test(lvs[i])) return true;
+  }
+  return /xây\s*nền|xay\s*nen|ielts|writing|speaking|45\s*ngày|60\s*ngày|99/i.test((S.student.cls||'') + ' ' + (S.student.group||''));
+};
 </script>
+<script src="../sotay.js?v=1"></script>
 </body>
 </html>
