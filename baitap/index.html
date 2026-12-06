@@ -1127,6 +1127,58 @@ function tabOverview(){
 }
 
 /* ---------- Tab 🏆 Kiểm tra tháng (Bảng nhập điểm 4 kỹ năng & Báo cáo) ---------- */
+function rpSchema(clsName){
+  var cl = String(clsName || '').toLowerCase();
+  var lvs = {};
+  ((T.data && T.data.students) || []).forEach(function(s){
+    if(s.note === clsName && s.levels) s.levels.forEach(function(l){ lvs[l] = 1; });
+  });
+  if(lvs.ielts_wt1 || /writing\s*task\s*1/.test(cl)){
+    return {
+      key:'wt1', title:'IELTS WRITING TASK 1 – BAND 1.0–9.0', maxTotal:9, single:true,
+      cols:[{ key:'spk', label:'Band', max:9, min:1, step:0.5, warn:5 }]
+    };
+  }
+  if(lvs.xaynen || /xây\s*nền|xay\s*nen|foundation/.test(cl)){
+    return {
+      key:'xaynen', title:'FOUNDATION (XÂY NỀN) – END-OF-MONTH TEST 60 ĐIỂM', maxTotal:60, single:false,
+      cols:[
+        { key:'spk', label:'Listening', max:15, min:0, step:0.5, warn:7.5 },
+        { key:'lis', label:'Pronunciation', max:15, min:0, step:0.5, warn:7.5 },
+        { key:'rea', label:'Vocabulary', max:15, min:0, step:0.5, warn:7.5 },
+        { key:'wri', label:'Writing', max:15, min:0, step:0.5, warn:7.5 }
+      ]
+    };
+  }
+  if(lvs.starters || lvs.movers || lvs.flyers || /starter|mover|flyer|\bkt\s*[smf]/.test(cl)){
+    return {
+      key:'smf', title:'STARTERS / MOVERS / FLYERS – 60 ĐIỂM', maxTotal:60, single:false,
+      cols:[
+        { key:'spk', label:'Vocab', max:15, min:0, step:0.5, warn:7.5 },
+        { key:'lis', label:'Grammar', max:15, min:0, step:0.5, warn:7.5 },
+        { key:'rea', label:'Speaking', max:15, min:0, step:0.5, warn:7.5 },
+        { key:'wri', label:'Speaking (Q&A)', max:15, min:0, step:0.5, warn:7.5 }
+      ]
+    };
+  }
+  return {
+    key:'kids', title:'SUPER KIDS / HAPPY KIDS – 100 ĐIỂM', maxTotal:100, single:false,
+    cols:[
+      { key:'spk', label:'Speaking', max:25, min:0, step:0.5, warn:12.5 },
+      { key:'lis', label:'Listening', max:25, min:0, step:0.5, warn:12.5 },
+      { key:'rea', label:'Reading', max:25, min:0, step:0.5, warn:12.5 },
+      { key:'wri', label:'Writing', max:25, min:0, step:0.5, warn:12.5 }
+    ]
+  };
+}
+function rpCalcTotal(item, schema){
+  if(item.absent) return '';
+  var any = schema.cols.some(function(c){ return item[c.key] !== '' && item[c.key] !== null && item[c.key] !== undefined; });
+  if(!any) return '';
+  var sum = 0;
+  schema.cols.forEach(function(c){ sum += (Number(item[c.key]) || 0); });
+  return Math.round(sum * 10) / 10;
+}
 function rpParseSkillsFromText(text){
   var res = { spk:'', lis:'', rea:'', wri:'', absent:false, comment:'' };
   if(!text) return res;
@@ -1138,76 +1190,77 @@ function rpParseSkillsFromText(text){
   var m = text.match(/Kiểm tra tháng:\s*([^\n]+)/i);
   if(m){
     var line = m[1];
-    var sm = line.match(/Speaking\s*([\d\.,]+)\/\d+/i); if(sm) res.spk = Number(sm[1].replace(',','.'));
-    var lm = line.match(/Listening\s*([\d\.,]+)\/\d+/i); if(lm) res.lis = Number(lm[1].replace(',','.'));
-    var rm = line.match(/Reading\s*([\d\.,]+)\/\d+/i); if(rm) res.rea = Number(rm[1].replace(',','.'));
-    var wm = line.match(/Writing\s*([\d\.,]+)\/\d+/i); if(wm) res.wri = Number(wm[1].replace(',','.'));
+    var sm = line.match(/(?:Speaking|Vocab|Listening|Band)\s*([\d\.,]+)\/[\d\.]+/i); if(sm) res.spk = Number(sm[1].replace(',','.'));
+    var lm = line.match(/(?:Listening|Grammar|Pronunciation)\s*([\d\.,]+)\/[\d\.]+/i); if(lm && line.indexOf(lm[0]) !== (sm?line.indexOf(sm[0]):-1)) res.lis = Number(lm[1].replace(',','.'));
+    var rm = line.match(/(?:Reading|Speaking|Vocabulary)\s*([\d\.,]+)\/[\d\.]+/i); if(rm) res.rea = Number(rm[1].replace(',','.'));
+    var wm = line.match(/(?:Writing|Speaking \(Q&A\))\s*([\d\.,]+)\/[\d\.]+/i); if(wm) res.wri = Number(wm[1].replace(',','.'));
   }
   var cm = text.match(/💬\s*Nhận xét[^:]*:\s*([^\n]+)/i);
   if(cm){ res.comment = cm[1].trim(); }
   return res;
 }
 
-function rpAutoComment(spk, lis, rea, wri, absent, total){
+function rpAutoComment(item, absent, total, schema){
   if(absent) return 'Vắng buổi kiểm tra';
-  if(spk === '' && lis === '' && rea === '' && wri === '') return '';
-  var s = spk !== '' ? Number(spk) : null;
-  var l = lis !== '' ? Number(lis) : null;
-  var r = rea !== '' ? Number(rea) : null;
-  var w = wri !== '' ? Number(wri) : null;
-  
-  if(total >= 98) return 'Xuất sắc toàn diện cả 4 kỹ năng 🌟';
-  
+  if(total === '' || total === null || total === undefined) return '';
+  if(schema && schema.key === 'wt1'){
+    var b = Number(total);
+    if(b >= 7.5) return 'Viết rất tốt, bố cục & từ vựng đạt band cao 🌟';
+    if(b >= 6.5) return 'Nắm vững cấu trúc Task 1, tiếp tục luyện nâng band';
+    if(b >= 5.5) return 'Đạt yêu cầu cơ bản, cần chú ý thì & paraphrase';
+    return 'Cần ôn kỹ lại bố cục 4 đoạn và từ vựng xu hướng/so sánh';
+  }
+  var pct = schema ? (Number(total) / (schema.maxTotal || 100) * 100) : Number(total);
+  if(pct >= 98) return 'Xuất sắc toàn diện 🌟';
   var weak = [];
-  if(s !== null && s < 12.5) weak.push('Speaking');
-  if(l !== null && l < 12.5) weak.push('Listening');
-  if(r !== null && r < 12.5) weak.push('Reading');
-  if(w !== null && w < 12.5) weak.push('Writing');
-  if(weak.length === 1) return 'còn yếu phần ' + weak[0] + ', cần rèn luyện thêm';
-  if(weak.length >= 2) return 'cần rèn luyện thêm ' + weak.join(' & ');
-  
-  if(s !== null && s >= 24 && l !== null && l >= 24) return 'Phát âm tốt, nghe hiểu nhanh, làm bài chắc chắn';
-  if(r !== null && r >= 24 && w !== null && w >= 24) return 'Đọc hiểu & viết rất tốt, ngữ pháp vững vàng';
-  if(s !== null && s >= 24) return 'Phát âm chuẩn, giao tiếp tự tin và lưu loát';
-  if(l !== null && l >= 24) return 'Nghe hiểu rất tốt, phản xạ nhanh';
-  if(total >= 90) return 'Làm bài rất tốt, tiếp thu bài nhanh và tự tin';
-  if(total >= 80) return 'Nắm bài tốt, có ý thức học tập chăm chỉ';
-  if(total >= 65) return 'Đạt yêu cầu, cần chú ý ôn tập thêm';
+  (schema ? schema.cols : []).forEach(function(c){
+    var v = item[c.key];
+    if(v !== '' && v !== null && v !== undefined && Number(v) < c.warn) weak.push(c.label);
+  });
+  if(weak.length === 1) return 'Còn yếu phần ' + weak[0] + ', cần rèn luyện thêm';
+  if(weak.length >= 2) return 'Cần rèn luyện thêm ' + weak.join(' & ');
+  if(pct >= 90) return 'Làm bài rất tốt, tiếp thu bài nhanh và tự tin';
+  if(pct >= 80) return 'Nắm bài tốt, có ý thức học tập chăm chỉ';
+  if(pct >= 65) return 'Đạt yêu cầu, cần chú ý ôn tập thêm';
   return 'Cần cố gắng nhiều hơn và dành thêm thời gian ôn bài';
 }
 
-function rpGetGrade(total, isAbsent){
+function rpGetGrade(total, isAbsent, schema){
   if(isAbsent || total === null || total === undefined || total === '') return { text:'–', style:'' };
   var t = Number(total);
-  if(t >= 98) return { text:'Giỏi nhất 🏆', style:'background:#581c87;color:#fff;font-weight:700' };
-  if(t >= 90) return { text:'Xuất sắc 🌟', style:'background:#f3e8ff;color:#6b21a8;font-weight:700' };
-  if(t >= 80) return { text:'Giỏi', style:'background:#dbeafe;color:#1e40af;font-weight:700' };
-  if(t >= 65) return { text:'Khá', style:'background:#dcfce7;color:#166534;font-weight:700' };
-  if(t >= 50) return { text:'Đạt', style:'background:#ffedd5;color:#9a3412;font-weight:700' };
+  if(schema && schema.key === 'wt1'){
+    if(t >= 7.5) return { text:'Xuất sắc 🌟', style:'background:#f3e8ff;color:#6b21a8;font-weight:700' };
+    if(t >= 6.5) return { text:'Giỏi', style:'background:#dbeafe;color:#1e40af;font-weight:700' };
+    if(t >= 5.5) return { text:'Khá', style:'background:#dcfce7;color:#166534;font-weight:700' };
+    if(t >= 4.5) return { text:'Đạt', style:'background:#ffedd5;color:#9a3412;font-weight:700' };
+    return { text:'Cần cải thiện', style:'background:#fee2e2;color:#991b1b;font-weight:700' };
+  }
+  var pct = schema ? (t / (schema.maxTotal || 100) * 100) : t;
+  if(pct >= 98) return { text:'Giỏi nhất 🏆', style:'background:#581c87;color:#fff;font-weight:700' };
+  if(pct >= 90) return { text:'Xuất sắc 🌟', style:'background:#f3e8ff;color:#6b21a8;font-weight:700' };
+  if(pct >= 80) return { text:'Giỏi', style:'background:#dbeafe;color:#1e40af;font-weight:700' };
+  if(pct >= 65) return { text:'Khá', style:'background:#dcfce7;color:#166534;font-weight:700' };
+  if(pct >= 50) return { text:'Đạt', style:'background:#ffedd5;color:#9a3412;font-weight:700' };
   return { text:'Cần cải thiện', style:'background:#fee2e2;color:#991b1b;font-weight:700' };
 }
 
-function rpRenderRowHtml(item, idx){
+function rpRenderRowHtml(item, idx, schema){
   var isAbsent = item.absent;
-  var hasScores = (item.spk !== '' || item.lis !== '' || item.rea !== '' || item.wri !== '') && !isAbsent;
-  var total = hasScores ? ((Number(item.spk)||0) + (Number(item.lis)||0) + (Number(item.rea)||0) + (Number(item.wri)||0)) : '';
-  if(typeof total === 'number') total = Math.round(total * 10) / 10;
-  var grade = rpGetGrade(total, isAbsent);
-  var autoCmt = item.customCmt ? (item.comment || '') : (item.comment || rpAutoComment(item.spk, item.lis, item.rea, item.wri, isAbsent, total));
+  var total = rpCalcTotal(item, schema);
+  var grade = rpGetGrade(total, isAbsent, schema);
+  var autoCmt = item.customCmt ? (item.comment || '') : (item.comment || rpAutoComment(item, isAbsent, total, schema));
 
-  var spkWarn = (item.spk !== '' && Number(item.spk) < 12.5) ? ' rp-warn' : '';
-  var lisWarn = (item.lis !== '' && Number(item.lis) < 12.5) ? ' rp-warn' : '';
-  var reaWarn = (item.rea !== '' && Number(item.rea) < 12.5) ? ' rp-warn' : '';
-  var wriWarn = (item.wri !== '' && Number(item.wri) < 12.5) ? ' rp-warn' : '';
+  var inputsHtml = schema.cols.map(function(c){
+    var v = item[c.key];
+    var warn = (v !== '' && v !== null && v !== undefined && Number(v) < c.warn) ? ' rp-warn' : '';
+    return '<td><input type="number" min="'+(c.min||0)+'" max="'+c.max+'" step="'+(c.step||0.5)+'" class="rp-num'+warn+'" data-field="'+c.key+'" value="'+(v !== '' && v !== undefined ? v : '')+'" '+(isAbsent?'disabled':'')+' placeholder="–"></td>';
+  }).join('');
 
   return '<tr class="' + (isAbsent ? 'is-absent' : '') + '" data-stidx="' + idx + '" data-stid="' + esc(item.id) + '">'+
     '<td class="muted small">' + (idx + 1) + '</td>'+
     '<td class="stk2"><b>' + esc(item.name) + '</b></td>'+
-    '<td><input type="number" min="0" max="25" step="0.5" class="rp-num rp_spk' + spkWarn + '" data-field="spk" value="' + (item.spk !== '' ? item.spk : '') + '" ' + (isAbsent ? 'disabled' : '') + ' placeholder="–"></td>'+
-    '<td><input type="number" min="0" max="25" step="0.5" class="rp-num rp_lis' + lisWarn + '" data-field="lis" value="' + (item.lis !== '' ? item.lis : '') + '" ' + (isAbsent ? 'disabled' : '') + ' placeholder="–"></td>'+
-    '<td><input type="number" min="0" max="25" step="0.5" class="rp-num rp_rea' + reaWarn + '" data-field="rea" value="' + (item.rea !== '' ? item.rea : '') + '" ' + (isAbsent ? 'disabled' : '') + ' placeholder="–"></td>'+
-    '<td><input type="number" min="0" max="25" step="0.5" class="rp-num rp_wri' + wriWarn + '" data-field="wri" value="' + (item.wri !== '' ? item.wri : '') + '" ' + (isAbsent ? 'disabled' : '') + ' placeholder="–"></td>'+
-    '<td><b class="rp_total" style="font-size:15px">' + (isAbsent ? '–' : (total !== '' ? total : '–')) + '</b></td>'+
+    inputsHtml +
+    (schema.single ? '' : '<td><b class="rp_total" style="font-size:15px">' + (isAbsent ? '–' : (total !== '' ? total : '–')) + '</b></td>')+
     '<td><span class="chip rp_grade" style="' + (grade.style || '') + '">' + esc(grade.text) + '</span></td>'+
     '<td><b class="rp_rank muted">–</b></td>'+
     '<td style="text-align:left"><div style="display:flex;gap:4px;align-items:center">'+
@@ -1218,7 +1271,7 @@ function rpRenderRowHtml(item, idx){
   '</tr>';
 }
 
-function rpRecalculateAllRows(studentItems){
+function rpRecalculateAllRows(studentItems, schema){
   var withScores = [];
   studentItems.forEach(function(item, idx){
     var tr = $('#rpScoreTable tr[data-stidx="' + idx + '"]');
@@ -1227,10 +1280,8 @@ function rpRecalculateAllRows(studentItems){
       var rkEl = $('.rp_rank', tr); if(rkEl) rkEl.textContent = '–';
       return;
     }
-    var hasScores = (item.spk !== '' || item.lis !== '' || item.rea !== '' || item.wri !== '');
-    if(hasScores){
-      var tot = (Number(item.spk)||0) + (Number(item.lis)||0) + (Number(item.rea)||0) + (Number(item.wri)||0);
-      tot = Math.round(tot * 10) / 10;
+    var tot = rpCalcTotal(item, schema);
+    if(tot !== ''){
       withScores.push({ idx: idx, total: tot });
     } else {
       var rkEl = $('.rp_rank', tr); if(rkEl) rkEl.textContent = '–';
@@ -1253,7 +1304,7 @@ function rpRecalculateAllRows(studentItems){
     }
   }
 
-  var totalPresent = studentItems.filter(function(x){ return !x.absent && (x.spk !== '' || x.lis !== '' || x.rea !== '' || x.wri !== ''); }).length;
+  var totalPresent = studentItems.filter(function(x){ return !x.absent && rpCalcTotal(x, schema) !== ''; }).length;
   var totalAbsent = studentItems.filter(function(x){ return x.absent; }).length;
   if($('#rpStatSummary')){
     $('#rpStatSummary').textContent = 'Sĩ số: ' + studentItems.length + ' bạn · Có điểm: ' + totalPresent + '/' + studentItems.length + (totalAbsent ? ' · Vắng: ' + totalAbsent : '');
@@ -1267,7 +1318,7 @@ function tabReports(){
 
   var head = '<div class="row between" style="margin-bottom:8px;flex-wrap:wrap;gap:8px">'+
     '<div><h2 style="margin:0">🏆 Kiểm tra tháng – Bảng điểm & Báo cáo</h2>'+
-    '<p class="muted small" style="margin:2px 0 0">Giáo viên tự nhập 4 cột (Speaking, Listening, Reading, Writing). Tổng điểm, xếp loại, thứ hạng & nhận xét tự động tính toán và cho phép sửa trực tiếp.</p></div>'+
+    '<p class="muted small" style="margin:2px 0 0">Giáo viên tự nhập điểm kiểm tra tháng (buổi thứ 9) theo từng cấp độ lớp rồi bấm <b>💾 Lưu bảng điểm</b>.</p></div>'+
     '<div class="row" style="gap:6px">'+
       '<button class="btn sm ' + (T.rpView === 'table' ? '' : 'plain') + '" id="rpViewTable">📊 Bảng nhập điểm</button>'+
       '<button class="btn sm ' + (T.rpView === 'reports' ? '' : 'plain') + '" id="rpViewReports">📨 Báo cáo Zalo</button>'+
@@ -1306,6 +1357,18 @@ function tabReports(){
   }
 
   var r = hit;
+  var schema = rpSchema(T.rpCls);
+  try{
+    var customTests = JSON.parse(localStorage.getItem('rp_custom_tests_' + T.rpCls) || '[]');
+    customTests.forEach(function(ct){
+      if(!(r.tests||[]).some(function(t){ return t.id === ct.id; })){
+        r.tests = r.tests || [];
+        r.tests.unshift(ct);
+      }
+    });
+    if(T.rpTest && !(r.tests||[]).some(function(t){ return t.id === T.rpTest; })) T.rpTest = '';
+    if(!r.test && r.tests && r.tests[0]) r.test = r.tests[0].id;
+  }catch(e){}
   var seenIds = {}, uniqueRows = [];
   (r.rows || []).forEach(function(row){
     var uid = row.studentId || row.name;
@@ -1420,20 +1483,17 @@ function tabReports(){
   var tableHtml = head + actionsHtml +
     '<div class="card" style="padding:0;overflow:hidden;margin-bottom:14px">'+
       '<div style="padding:12px 16px;background:#F8FAFC;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">'+
-        '<div><b style="font-size:15px;color:var(--ink)">KIỂM TRA THÁNG · ' + esc((currentTestObj ? currentTestObj.title : 'Final Test') + ' · ' + T.rpCls) + '</b>'+
+        '<div><b style="font-size:15px;color:var(--ink)">KIỂM TRA THÁNG · ' + esc((currentTestObj ? currentTestObj.title : 'Kiểm tra buổi 9') + ' · ' + T.rpCls) + '</b>'+
         '<div class="muted small" id="rpStatSummary">Sĩ số: ' + studentItems.length + ' bạn</div></div>'+
-        '<div class="chips" style="margin:0"><span class="chip brand">Thang điểm 100 (/25 mỗi kỹ năng)</span></div>'+
+        '<div class="chips" style="margin:0"><span class="chip brand">' + esc(schema.title) + '</span></div>'+
       '</div>'+
       '<div style="overflow-x:auto">'+
-        '<table class="sc rptable" id="rpScoreTable" style="font-size:13.5px;min-width:780px">'+
+        '<table class="sc rptable" id="rpScoreTable" style="font-size:13.5px;min-width:'+(schema.single?620:780)+'px">'+
           '<thead><tr>'+
             '<th style="width:36px">#</th>'+
             '<th class="stk2" style="text-align:left;min-width:140px">Học viên</th>'+
-            '<th style="width:68px">Speaking<br><small class="muted">/25</small></th>'+
-            '<th style="width:68px">Listening<br><small class="muted">/25</small></th>'+
-            '<th style="width:68px">Reading<br><small class="muted">/25</small></th>'+
-            '<th style="width:68px">Writing<br><small class="muted">/25</small></th>'+
-            '<th style="width:64px">Tổng<br><small class="muted">/100</small></th>'+
+            schema.cols.map(function(c){ return '<th style="width:76px">' + esc(c.label) + '<br><small class="muted">/' + c.max + (schema.key==='wt1'?'.0':'') + '</small></th>'; }).join('') +
+            (schema.single ? '' : '<th style="width:64px">Tổng<br><small class="muted">/' + schema.maxTotal + '</small></th>')+
             '<th style="width:105px">Xếp loại</th>'+
             '<th style="width:48px">Hạng</th>'+
             '<th style="min-width:200px;text-align:left">Nhận xét (tự động & cho phép sửa)</th>'+
@@ -1442,28 +1502,27 @@ function tabReports(){
           '<tbody id="rpScoreTbody">';
 
   studentItems.forEach(function(item, idx){
-    tableHtml += rpRenderRowHtml(item, idx);
+    tableHtml += rpRenderRowHtml(item, idx, schema);
   });
 
   tableHtml += '</tbody></table></div></div>';
 
   tableHtml += '<div class="card" style="padding:12px;background:#fff;border-radius:12px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:13px">'+
-    '<span class="chip" style="background:#fee2e2;color:#991b1b;font-weight:700">0–49 · Cần cải thiện</span>'+
-    '<span class="chip" style="background:#ffedd5;color:#9a3412;font-weight:700">50–64 · Đạt</span>'+
-    '<span class="chip" style="background:#dcfce7;color:#166534;font-weight:700">65–79 · Khá</span>'+
-    '<span class="chip" style="background:#dbeafe;color:#1e40af;font-weight:700">80–89 · Giỏi</span>'+
-    '<span class="chip" style="background:#f3e8ff;color:#6b21a8;font-weight:700">90–97 · Xuất sắc</span>'+
-    '<span class="chip" style="background:#581c87;color:#fff;font-weight:700">98–100 · Giỏi nhất 🏆</span>'+
-    '<span class="muted small" style="margin-left:auto">⚠️ Ô vàng: kỹ năng dưới 50% (<12.5đ). Xếp loại tự động tính khi có điểm.</span>'+
+    (schema.key === 'wt1'
+      ? '<span class="chip" style="background:#fee2e2;color:#991b1b;font-weight:700">&lt; 4.5 · Cần cải thiện</span><span class="chip" style="background:#ffedd5;color:#9a3412;font-weight:700">4.5–5.0 · Đạt</span><span class="chip" style="background:#dcfce7;color:#166534;font-weight:700">5.5–6.0 · Khá</span><span class="chip" style="background:#dbeafe;color:#1e40af;font-weight:700">6.5–7.0 · Giỏi</span><span class="chip" style="background:#f3e8ff;color:#6b21a8;font-weight:700">7.5–9.0 · Xuất sắc 🌟</span>'
+      : '<span class="chip" style="background:#fee2e2;color:#991b1b;font-weight:700">0–49% · Cần cải thiện</span><span class="chip" style="background:#ffedd5;color:#9a3412;font-weight:700">50–64% · Đạt</span><span class="chip" style="background:#dcfce7;color:#166534;font-weight:700">65–79% · Khá</span><span class="chip" style="background:#dbeafe;color:#1e40af;font-weight:700">80–89% · Giỏi</span><span class="chip" style="background:#f3e8ff;color:#6b21a8;font-weight:700">90–97% · Xuất sắc</span><span class="chip" style="background:#581c87;color:#fff;font-weight:700">98–100% · Giỏi nhất 🏆</span>') +
+    '<span class="muted small" style="margin-left:auto">⚠️ Ô vàng: kỹ năng dưới 50%. Bấm <b>💾 Lưu bảng điểm</b> sau khi nhập.</span>'+
   '</div>';
 
   $('#tb').innerHTML = tableHtml;
   bindTop();
-  rpBindEvents(r, studentItems, storageKey, uniqueRows);
-  rpRecalculateAllRows(studentItems);
+  rpBindEvents(r, studentItems, storageKey, uniqueRows, schema);
+  rpRecalculateAllRows(studentItems, schema);
 }
 
-function rpBindEvents(r, studentItems, storageKey, uniqueRows){
+function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
+  schema = schema || rpSchema(T.rpCls);
+  var colMap = {}; schema.cols.forEach(function(c){ colMap[c.key] = c; });
   if($('#rpw')) $('#rpw').onchange = function(){ T.rpTest = this.value; tabReports(); };
   if($('#rpmake')) $('#rpmake').onclick = function(){
     var b = this; b.disabled = true; b.textContent = 'Đang tạo…';
@@ -1498,22 +1557,19 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows){
       var field = this.dataset.field;
       var item = studentItems[idx];
       var val = this.value.trim();
-      var num = val === '' ? '' : Math.min(25, Math.max(0, Number(val)));
+      var col = colMap[field] || { max:25, min:0, warn:12.5 };
+      var num = val === '' ? '' : Math.min(col.max, Math.max(col.min || 0, Number(val)));
       if(val !== '' && !isNaN(num)) this.value = num;
       item[field] = num;
 
-      // Toggle warning color if < 12.5 (under 50%)
-      if(num !== '' && Number(num) < 12.5){
+      if(num !== '' && Number(num) < col.warn){
         this.classList.add('rp-warn');
       } else {
         this.classList.remove('rp-warn');
       }
 
-      // Calculate total & grade
-      var hasScores = (item.spk !== '' || item.lis !== '' || item.rea !== '' || item.wri !== '') && !item.absent;
-      var total = hasScores ? ((Number(item.spk)||0) + (Number(item.lis)||0) + (Number(item.rea)||0) + (Number(item.wri)||0)) : '';
-      if(typeof total === 'number') total = Math.round(total * 10) / 10;
-      var grade = rpGetGrade(total, item.absent);
+      var total = rpCalcTotal(item, schema);
+      var grade = rpGetGrade(total, item.absent, schema);
 
       var totEl = $('.rp_total', tr);
       if(totEl) totEl.textContent = (item.absent ? '–' : (total !== '' ? total : '–'));
@@ -1523,15 +1579,14 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows){
         grdEl.style = grade.style || '';
       }
 
-      // Auto update comment if not customized
       var cmtInput = $('.rp-cmt', tr);
       if(cmtInput && !item.customCmt){
-        var autoText = rpAutoComment(item.spk, item.lis, item.rea, item.wri, item.absent, total);
+        var autoText = rpAutoComment(item, item.absent, total, schema);
         cmtInput.value = autoText;
         item.comment = autoText;
       }
 
-      rpRecalculateAllRows(studentItems);
+      rpRecalculateAllRows(studentItems, schema);
     };
   });
 
@@ -1554,9 +1609,8 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows){
       item.customCmt = false;
       var cmtInput = $('.rp-cmt', tr);
       if(cmtInput) cmtInput.removeAttribute('data-custom');
-      var hasScores = (item.spk !== '' || item.lis !== '' || item.rea !== '' || item.wri !== '') && !item.absent;
-      var total = hasScores ? ((Number(item.spk)||0) + (Number(item.lis)||0) + (Number(item.rea)||0) + (Number(item.wri)||0)) : '';
-      var autoText = rpAutoComment(item.spk, item.lis, item.rea, item.wri, item.absent, total);
+      var total = rpCalcTotal(item, schema);
+      var autoText = rpAutoComment(item, item.absent, total, schema);
       if(cmtInput) cmtInput.value = autoText;
       item.comment = autoText;
       toast('✨ Đã khôi phục nhận xét tự động');
@@ -1587,20 +1641,18 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows){
         $$('.rp-num', tr).forEach(function(i){ i.disabled = false; });
         btn.textContent = 'Điểm';
         btn.className = 'btn sm plain rp_toggle_absent';
-        var hasScores = (item.spk !== '' || item.lis !== '' || item.rea !== '' || item.wri !== '');
-        var total = hasScores ? ((Number(item.spk)||0) + (Number(item.lis)||0) + (Number(item.rea)||0) + (Number(item.wri)||0)) : '';
-        if(typeof total === 'number') total = Math.round(total * 10) / 10;
-        var grade = rpGetGrade(total, false);
+        var total = rpCalcTotal(item, schema);
+        var grade = rpGetGrade(total, false, schema);
         var totEl = $('.rp_total', tr); if(totEl) totEl.textContent = (total !== '' ? total : '–');
         var grdEl = $('.rp_grade', tr); if(grdEl){ grdEl.textContent = grade.text; grdEl.style = grade.style || ''; }
         var cmtInput = $('.rp-cmt', tr);
         if(cmtInput && !item.customCmt){
-          var autoText = rpAutoComment(item.spk, item.lis, item.rea, item.wri, false, total);
+          var autoText = rpAutoComment(item, false, total, schema);
           cmtInput.value = autoText;
           item.comment = autoText;
         }
       }
-      rpRecalculateAllRows(studentItems);
+      rpRecalculateAllRows(studentItems, schema);
     };
   });
 
@@ -1608,9 +1660,8 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows){
     $('#rpSaveScoresBtn').onclick = function(){
       var toSave = {};
       studentItems.forEach(function(item){
-        var hasScores = (item.spk !== '' || item.lis !== '' || item.rea !== '' || item.wri !== '') && !item.absent;
-        var total = hasScores ? ((Number(item.spk)||0) + (Number(item.lis)||0) + (Number(item.rea)||0) + (Number(item.wri)||0)) : null;
-        if(total !== null) total = Math.round(total * 10) / 10;
+        var tot = rpCalcTotal(item, schema);
+        var total = (tot !== '' && !item.absent) ? tot : null;
         toSave[item.id] = {
           spk: item.spk,
           lis: item.lis,
@@ -1633,14 +1684,19 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows){
 
   if($('#rpCopyTableBtn')){
     $('#rpCopyTableBtn').onclick = function(){
-      var lines = ['STT\tHọc viên\tSpeaking\tListening\tReading\tWriting\tTổng\tXếp loại\tHạng\tNhận xét\tVắng'];
+      var headerCols = ['STT', 'Học viên'].concat(schema.cols.map(function(c){ return c.label + ' /' + c.max; }));
+      if(!schema.single) headerCols.push('Tổng /' + schema.maxTotal);
+      headerCols = headerCols.concat(['Xếp loại', 'Hạng', 'Nhận xét', 'Vắng']);
+      var lines = [headerCols.join('\t')];
       studentItems.forEach(function(it, idx){
         var tr = $('#rpScoreTable tr[data-stidx="' + idx + '"]');
         var rk = tr ? $('.rp_rank', tr).textContent : '–';
-        var hasScores = (it.spk !== '' || it.lis !== '' || it.rea !== '' || it.wri !== '') && !it.absent;
-        var tot = hasScores ? ((Number(it.spk)||0) + (Number(it.lis)||0) + (Number(it.rea)||0) + (Number(it.wri)||0)) : '–';
-        var grd = rpGetGrade(tot, it.absent).text;
-        lines.push((idx + 1) + '\t' + it.name + '\t' + (it.absent ? '–' : it.spk) + '\t' + (it.absent ? '–' : it.lis) + '\t' + (it.absent ? '–' : it.rea) + '\t' + (it.absent ? '–' : it.wri) + '\t' + tot + '\t' + grd + '\t' + rk + '\t' + (it.comment || '') + '\t' + (it.absent ? 'Vắng' : ''));
+        var tot = rpCalcTotal(it, schema);
+        var grd = rpGetGrade(tot, it.absent, schema).text;
+        var rowCols = [(idx + 1), it.name].concat(schema.cols.map(function(c){ return it.absent ? '–' : it[c.key]; }));
+        if(!schema.single) rowCols.push(it.absent || tot === '' ? '–' : tot);
+        rowCols = rowCols.concat([grd, rk, (it.comment || ''), (it.absent ? 'Vắng' : '')]);
+        lines.push(rowCols.join('\t'));
       });
       copyText(lines.join('\n'));
       toast('📋 Đã sao chép bảng điểm vào bộ nhớ tạm (dán được vào Excel / Sheets)');
@@ -1650,8 +1706,9 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows){
   if($('#rpAddTestBtn')){
     $('#rpAddTestBtn').onclick = function(){
       var curD = new Date().toISOString().slice(0, 10);
+      var defTitle = schema.key === 'xaynen' ? 'End-of-month test (Buổi 9)' : (schema.key === 'wt1' ? 'Kiểm tra Writing Task 1 (Buổi 9)' : 'Final Test (Buổi 9)');
       modal('<h3>+ Thêm bài kiểm tra tháng mới</h3>'+
-        '<label class="f">Tên bài kiểm tra *</label><input id="new_t_title" placeholder="VD: Final Test tháng thứ 4">'+
+        '<label class="f">Tên bài kiểm tra *</label><input id="new_t_title" value="'+esc(defTitle)+'" placeholder="VD: Final Test tháng thứ 4 (Buổi 9)">'+
         '<label class="f" style="margin-top:8px">Ngày thi (YYYY-MM-DD) *</label><input type="date" id="new_t_date" value="' + curD + '">',
         [
           { label: 'Tạo bài thi', value: true },
@@ -1663,10 +1720,16 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows){
         var tDate = ($('#new_t_date').value || '').trim() || curD;
         if(!tTitle){ toast('Vui lòng nhập tên bài kiểm tra'); return; }
         var newId = 'kt-' + T.rpCls.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '__' + Date.now();
+        var newObj = { id: newId, title: tTitle, date: tDate };
         r.tests = r.tests || [];
-        r.tests.unshift({ id: newId, title: tTitle, date: tDate });
+        r.tests.unshift(newObj);
         r.test = newId;
         T.rpTest = newId;
+        try{
+          var ct = JSON.parse(localStorage.getItem('rp_custom_tests_' + T.rpCls) || '[]');
+          ct.unshift(newObj);
+          localStorage.setItem('rp_custom_tests_' + T.rpCls, JSON.stringify(ct));
+        }catch(e){}
         toast('🎉 Đã tạo bài kiểm tra: ' + tTitle);
         tabReports();
       });
