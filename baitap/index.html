@@ -6765,6 +6765,20 @@ function openWT1Session(sid, container, assignment){
       (st.submitted ? '<span class="wt1-rank-title">'+wt1RankTitle(sc.total, st.elapsed)+'</span>' : '') +
       '</div></div></div>';
 
+    if(sess.video){
+      var vUrl = String(sess.video);
+      var mDrv = vUrl.match(/\/d\/([a-zA-Z0-9_-]+)/) || vUrl.match(/id=([a-zA-Z0-9_-]+)/);
+      var embedUrl = mDrv ? ('https://drive.google.com/file/d/' + mDrv[1] + '/preview') : vUrl;
+      html += '<div class="card" style="border:1.5px solid #DDD6FE;background:#FAF5FF">' +
+        '<div class="row between" style="margin-bottom:8px;flex-wrap:wrap;gap:8px">' +
+        '<h3 style="margin:0;color:#4C1D95">🎥 Video bài giảng ' + esc(sess.title) + '</h3>' +
+        '<a class="btn sm soft" href="' + esc(vUrl) + '" target="_blank" rel="noopener">↗ Mở toàn màn hình</a>' +
+        '</div>' +
+        '<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#0F172A">' +
+        '<iframe src="' + esc(embedUrl) + '" allow="autoplay; fullscreen" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"></iframe>' +
+        '</div></div>';
+    }
+
     /* PHẦN 1: 10 MCQ */
     html += '<div class="card"><h3 style="margin-top:0">Phần 1: Trắc nghiệm kiến thức buổi học (10 câu · 2.5 điểm)</h3>';
     sess.mcq.forEach(function(q, qi){
