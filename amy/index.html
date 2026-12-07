@@ -87,9 +87,10 @@ document.getElementById("mom").onclick=async()=>{
     <label class="small">SYNC_KEY</label><input id="s-key" style="width:100%;min-height:44px;border-radius:12px;border:2px solid var(--line);padding:8px;font:inherit;background:var(--paper);color:var(--ink)" value="${A.esc(c.key||"")}">
     <div class="row" style="margin-top:12px"><button class="btn vi" id="s-save">Lưu &amp; đồng bộ</button><button class="btn ghost" id="s-test">Thử kết nối</button><button class="btn ghost" id="s-pin">Đổi PIN</button></div>
     <div class="fb" id="s-fb"></div>`);
-  A.$("#s-save",m).onclick=()=>{A.setSyncCfg({url:A.$("#s-url",m).value.trim(),key:A.$("#s-key",m).value.trim()});A.$("#s-fb",m).textContent="Đã lưu. Đang đồng bộ…"};
-  A.$("#s-test",m).onclick=async()=>{localStorage.setItem("amy-sync-v1",JSON.stringify({url:A.$("#s-url",m).value.trim(),key:A.$("#s-key",m).value.trim()}));
-    const f=A.$("#s-fb",m);try{await A.call({action:"ping"});f.className="fb ok";f.textContent="Kết nối tốt ✓"}catch(err){f.className="fb no";f.textContent="Chưa kết nối được ("+err.message+")"}};
+  const needUrl=()=>{const u=A.$("#s-url",m).value.trim();if(!/^https:\/\/script\.google\.com\/.+\/exec/.test(u)){const f=A.$("#s-fb",m);f.className="fb no";f.textContent=u?"Link chưa đúng – phải là link script.google.com… kết thúc bằng /exec":"Mẹ chưa dán link Apps Script (link kết thúc bằng /exec)";return false}return true};
+  A.$("#s-save",m).onclick=()=>{if(!needUrl())return;A.setSyncCfg({url:A.$("#s-url",m).value.trim(),key:A.$("#s-key",m).value.trim()});A.$("#s-fb",m).textContent="Đã lưu. Đang đồng bộ…"};
+  A.$("#s-test",m).onclick=async()=>{if(!needUrl())return;localStorage.setItem("amy-sync-v1",JSON.stringify({url:A.$("#s-url",m).value.trim(),key:A.$("#s-key",m).value.trim()}));
+    const f=A.$("#s-fb",m);try{await A.call({action:"ping"});f.className="fb ok";f.textContent="Kết nối tốt ✓"}catch(err){f.className="fb no";f.textContent=err.message==="key"?"Sai SYNC_KEY – mã phải giống hệt trong Apps Script":"Chưa kết nối được ("+err.message+"). Kiểm tra lại link /exec và quyền truy cập 'Bất kỳ ai'."}};
   A.$("#s-pin",m).onclick=()=>{A.del("cfg:pin");m.remove();A.askPin()};
 };
 A.ready(async()=>{
