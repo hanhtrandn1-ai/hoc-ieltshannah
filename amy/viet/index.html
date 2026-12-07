@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tiếng Việt: Đánh vần & Luyện đọc · Amy</title>
+<meta name="robots" content="noindex"><meta name="theme-color" content="#16A06B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Lexend:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="../common.css">
+<style>
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:6px}
+.pg button{min-height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 .95rem var(--f);cursor:pointer}
+.pg button.ok{background:var(--vi-soft);border-color:var(--ok)}
+.pg button.cur{border:3px solid var(--vi)}
+.page-img{width:100%;border-radius:14px;border:2px solid var(--line);cursor:zoom-in}
+.syl{font:800 3.2rem var(--f-d);text-align:center;letter-spacing:1px}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:8px 0}
+.tiles button{min-width:64px;min-height:60px;border-radius:14px;border:3px solid var(--line);background:var(--card);color:var(--ink);font:800 1.6rem var(--f-d);cursor:pointer;padding:4px 12px}
+.tiles button.sel{border-color:var(--vi);background:var(--vi-soft)}
+.slot{display:flex;justify-content:center;gap:6px;font:800 2.6rem var(--f-d);min-height:70px;align-items:center}
+.slot span{min-width:70px;border-bottom:4px solid var(--vi);text-align:center;padding:0 6px}
+.timer{font:800 2rem var(--f-d);color:var(--vi)}
+.board{width:100%;border-collapse:collapse}.board td{padding:6px;border-bottom:1px solid var(--line)}
+.trophy{display:flex;gap:8px;flex-wrap:wrap}
+</style></head>
+<body><div class="wrap">
+  <div class="top"><a class="back" href="../" aria-label="Về trang chính">←</a><h1 style="font-size:1.3rem">Tiếng Việt: Đánh vần &amp; Luyện đọc</h1></div>
+  <div id="home"></div><div id="lesson" hidden></div>
+</div>
+<script src="../common.js"></script>
+<script>
+const {esc,$,$$,shuf,pick,rnd}=A;
+let PAGES=[];
+const say=t=>A.speak(t,"vi-VN",.8);
+
+/* ---------- Vietnamese syllable builder (onset + rime + tone) ---------- */
+const TONES={a:"aáàảãạ",ă:"ăắằẳẵặ",â:"âấầẩẫậ",e:"eéèẻẽẹ",ê:"êếềểễệ",i:"iíìỉĩị",o:"oóòỏõọ",ô:"ôốồổỗộ",ơ:"ơớờởỡợ",u:"uúùủũụ",ư:"ưứừửữự",y:"yýỳỷỹỵ"};
+const VOW="aăâeêioôơuưy",DIA="ăâêôơư";
+function tone(rime,t){if(!t)return rime;let n=0;while(n<rime.length&&VOW.includes(rime[n]))n++;const cl=rime.slice(0,n),fin=rime.slice(n);
+  let idx;const d=[...cl].map((c,i)=>DIA.includes(c)?i:-1).filter(i=>i>=0);
+  if(d.length)idx=d[d.length-1];else if(fin)idx=cl.length-1;else if(cl.length===1)idx=0;else if(cl.length===2)idx=["oa","oe","uy"].includes(cl)?1:0;else idx=1;
+  const ch=cl[idx];return cl.slice(0,idx)+TONES[ch][t]+cl.slice(idx+1)+fin}
+const stopFinal=r=>/(p|t|c|ch)$/.test(r);
+function spellOnset(on,rime){const fr=rime[0];const front="eêi".includes(fr);
+  if(on==="c"&&front)return"k";if(on==="k"&&!front)return"c";if(on==="g"&&front)return"gh";if(on==="gh"&&!front)return"g";if(on==="ng"&&front)return"ngh";if(on==="ngh"&&!front)return"ng";return on}
+function syl(on,rime,t){if(on==="gi"&&rime[0]==="i")rime=rime.slice(1)||"";
+  if(stopFinal(rime)&&![1,5].includes(t))t=pick([1,5]);return spellOnset(on,rime)+tone(rime,t)}
+const ONS=["b","c","d","đ","h","l","m","n","t","s","x","v","ch","kh","th","tr","nh","ph","g","ng"];
+const GLIDE_ONS=["h","l","t","x","th","kh","ng","đ","tr","ch","s","n"];
+const VOWELS=["a","o","ô","ơ","u","ư","e","ê","i"];
+const GROUPS={"ươ":["ươc","ươi","ươn","ươm","ương","ươp","ươt","ươu"],"uô":["uôc","uôi","uôn","uông","uôm","uôt"],"iê":["iên","iêng","iêm","iêc","iêp","iêt","iêu"],
+  "uâ":["uân","uâng","uât"],"oa":["oa","oac","oach","oai","oan","oang","oanh","oam","oao","oap","oat","oay"],"uy":["uy","uya","uych","uynh","uyt","uyu"],"uyê":["uyên","uyêt"],"oă":["oăc","oăn","oăng","oăm"],"oe":["oe","oen","oeng","oem","oeo","oet"]};
+function rimesOf(label){const m=label.match(/vần\s+(?:vần\s+)?(.+?)(?:\s*\(|$)/i);if(!m)return null;
+  if(/^có\s/.test(m[1]))return null;
+  const parts=m[1].split(/\s*[–-]\s*/).map(s=>s.trim()).filter(s=>/^[a-zăâêôơưy]+$/.test(s));
+  let out=[];parts.forEach(p=>{if(parts.length===1&&GROUPS[p])out=out.concat(GROUPS[p]);else out.push(p)});return out.length?out:null}
+function onsetOf(label){const m=label.match(/âm\s+([a-zđ]+)/i);return m?m[1].toLowerCase():null}
+/* the sounds a page practises */
+function pageInfo(i){const p=PAGES[i];const lb=p.label;
+  const on=onsetOf(lb);if(on&&/^(Âm|Đọc trơn âm)/.test(lb)){const vs=VOWELS.filter(v=>{if(on==="gh"||on==="ngh"||on==="k")return"eêi".includes(v);if(on==="c"||on==="g"||on==="ng")return!"eêi".includes(v);if(on==="qu")return["a","e","ê","ơ","i"].includes(v);if(on==="gi")return v!=="i";return true});
+    return{kind:"am",on,parts:vs,make:()=>{const v=pick(vs);return{on,rime:v,t:rnd(0,5)}}}}
+  let r=rimesOf(lb);
+  if(!r&&/Vần có|tiếp/.test(lb)){for(let j=i+1;j<Math.min(PAGES.length,i+3)&&!r;j++)r=rimesOf(PAGES[j].label);for(let j=i-1;j>=0&&!r;j--)r=rimesOf(PAGES[j].label)}
+  if(r)return{kind:"van",parts:r,make:()=>{const rime=pick(r);const glide=/^(o[aăe]|u[âêy])/.test(rime);const on=Math.random()<.15?"":pick(glide?GLIDE_ONS:ONS);return{on,rime,t:rnd(0,5)}}};
+  // review / reading pages: everything learned so far
+  const learned=[];for(let j=0;j<i;j++){const x=rimesOf(PAGES[j].label);if(x)learned.push(...x)}
+  const pool=learned.length?[...new Set(learned)]:VOWELS;
+  return{kind:/Bài đọc|Luyện đọc|Đoạn văn/.test(lb)?"doc":"on",parts:pool,make:()=>{const rime=pick(pool);const glide=/^(o[aăe]|u[âêy])/.test(rime);return{on:pick(glide?GLIDE_ONS:ONS),rime,t:rnd(0,5)}}}}
+function makeSet(info,n,toneless){const s=new Map();let g=0;while(s.size<n&&g++<200){const x=info.make();if(toneless)x.t=0;const w=syl(x.on,x.rime,x.t);if(w&&!s.has(w))s.set(w,Object.assign(x,{w}))}return[...s.values()]}
+
+/* ---------- games ---------- */
+function best(id){const r=A.get("best:"+id);return r?r.v:0}
+function setBest(id,v){if(v>best(id)){A.put("best:"+id,{v,d:A.today()});return true}return false}
+
+function bubbles(box,info,done){const goal=8;let hit=0,lives=3,target=null,over=false;
+  box.innerHTML=`<div class="row"><span class="hearts" data-h></span><span class="grow"></span><b data-sc></b><button class="btn vi sm" data-rep>🔊 Nghe lại</button></div><div class="prog"><i data-pr style="width:0"></i></div><div class="pond" data-pond></div><div class="fb" data-fb></div>`;
+  const pond=$("[data-pond]",box),fb=$("[data-fb]",box);
+  const hud=()=>{$("[data-h]",box).textContent="❤️".repeat(lives)+"🤍".repeat(3-lives);$("[data-sc]",box).textContent=`${hit}/${goal}`;$("[data-pr]",box).style.width=hit/goal*100+"%"};
+  function round(){pond.innerHTML="";const set=makeSet(info,5);target=set[0];const W=pond.clientWidth,H=pond.clientHeight,sz=Math.min(110,W/3.2);const spots=[];
+    shuf(set).forEach((it,k)=>{const b=document.createElement("button");b.className="bub";b.style.width=b.style.height=sz+"px";let x,y,g=0;
+      do{x=Math.random()*(W-sz);y=Math.random()*(H-sz);g++}while(g<60&&spots.some(s=>Math.hypot(s[0]-x,s[1]-y)<sz*1.05));spots.push([x,y]);
+      b.style.left=x+"px";b.style.top=y+"px";b.style.animationDelay=k*.4+"s";b.innerHTML=`<span class="tx">${esc(it.w)}</span>`;b.onclick=()=>tap(b,it);pond.appendChild(b)});
+    setTimeout(()=>say(target.w),350)}
+  function tap(b,it){if(over)return;if(it.w===target.w){b.classList.add("pop");hit++;fb.className="fb ok";fb.textContent=`Đúng rồi! "${it.w}"`;hud();if(hit>=goal){over=true;setTimeout(()=>end(true),700)}else setTimeout(round,900)}
+    else{b.classList.add("bad");lives--;hud();fb.className="fb no";fb.textContent="Chưa đúng, nghe lại nhé!";if(lives<=0){over=true;setTimeout(()=>end(false),600)}else setTimeout(()=>say(target.w),500)}}
+  function end(win){box.innerHTML=`<div class="end"><div class="stars">${win?A.stars(lives,3):"💦"}</div><h2>${win?"Con thắng rồi! 🎉":"Hết tim rồi!"}</h2><div class="row"><button class="btn ghost" data-a>Chơi lại</button>${win?`<button class="btn sun" data-n>Tiếp tục ▶</button>`:""}</div></div>`;
+    $("[data-a]",box).onclick=()=>bubbles(box,info,done);if(win)$("[data-n]",box).onclick=()=>done()}
+  $("[data-rep]",box).onclick=()=>target&&say(target.w);hud();requestAnimationFrame(round)}
+
+function build(box,info,done){let k=0,ok=0;const N=5;const set=makeSet(info,N,true);
+  const draw=()=>{if(k>=N){box.innerHTML=`<div class="end"><div class="stars">${A.stars(ok,N)}</div><h2>Ghép đúng ${ok}/${N}!</h2><div class="row"><button class="btn ghost" data-a>Chơi lại</button><button class="btn sun" data-n>Tiếp tục ▶</button></div></div>`;
+      $("[data-a]",box).onclick=()=>build(box,info,done);$("[data-n]",box).onclick=()=>done();return}
+    const it=set[k];const on=spellOnset(it.on,it.rime);const rime=it.on==="gi"&&it.rime[0]==="i"?it.rime.slice(1):it.rime;
+    const onOpts=shuf([...new Set([on,...shuf(ONS.map(o=>spellOnset(o,rime)).filter(o=>o!==on)).slice(0,2)])]);
+    const rimeOpts=shuf([...new Set([rime,...shuf((info.kind==="am"?info.parts:info.parts.concat(VOWELS)).filter(r=>r!==rime)).slice(0,2)])]);
+    let a=null,b=null,tries=0;
+    box.innerHTML=`<div class="row small muted"><span class="grow">Câu ${k+1}/${N} · nghe rồi ghép âm đầu + vần</span><button class="btn vi sm" data-l>🔊 Nghe</button></div>
+      <div class="slot"><span data-sa>&nbsp;</span>+<span data-sb>&nbsp;</span></div>
+      <p class="small muted" style="text-align:center;margin:4px">Âm đầu</p><div class="tiles" data-ta>${(on?onOpts:["(không)"]).map(o=>`<button data-o="${esc(o)}">${esc(o||"–")}</button>`).join("")}</div>
+      <p class="small muted" style="text-align:center;margin:4px">Vần</p><div class="tiles" data-tb>${rimeOpts.map(o=>`<button data-r="${esc(o)}">${esc(o)}</button>`).join("")}</div><div class="fb" data-f></div>`;
+    const f=$("[data-f]",box);const check=()=>{if(a==null||b==null)return;
+      if((a==="(không)"?"":a)===on&&b===rime){if(!tries)ok++;f.className="fb ok";f.textContent=`Đúng rồi! ${on} – ${rime} → ${it.w}`;say(it.w);k++;setTimeout(draw,1500)}
+      else{tries++;f.className="fb no";f.textContent="Chưa đúng, nghe lại nhé!";say(it.w)}};
+    $$("[data-o]",box).forEach(x=>x.onclick=()=>{a=x.dataset.o;$$("[data-o]",box).forEach(y=>y.classList.toggle("sel",y===x));$("[data-sa]",box).textContent=a==="(không)"?"–":a;say(a==="(không)"?"":a);check()});
+    $$("[data-r]",box).forEach(x=>x.onclick=()=>{b=x.dataset.r;$$("[data-r]",box).forEach(y=>y.classList.toggle("sel",y===x));$("[data-sb]",box).textContent=b;say(b);check()});
+    $("[data-l]",box).onclick=()=>say(it.w);setTimeout(()=>say(it.w),300)};
+  draw()}
+
+function readAloud(box,info,done,{free=false}={}){const N=free?1:5;let k=0;const scores=[];const set=free?[{w:"Con đọc cả bài cho mẹ nghe nhé"}]:makeSet(info,N);
+  const draw=()=>{if(k>=N){const avg=Math.round(scores.reduce((a,b)=>a+b,0)/N);box.innerHTML=`<div class="end"><div class="stars">${A.stars(avg,100)}</div><h2>${avg} điểm đọc to!</h2><div class="row"><button class="btn ghost" data-a>Đọc lại</button><button class="btn sun" data-n>Tiếp tục ▶</button></div></div>`;
+      $("[data-a]",box).onclick=()=>readAloud(box,info,done,{free});$("[data-n]",box).onclick=()=>done();return}
+    const it=set[k];
+    box.innerHTML=`<div class="row small muted"><span class="grow">${free?"Đọc to cả trang":`Tiếng ${k+1}/${N}`}</span></div><div class="${free?"q":"syl"}">${esc(it.w)}</div>
+      <div class="row" style="justify-content:center;margin:12px 0">${free?"":`<button class="btn ghost" data-l>🔊 Nghe mẫu</button>`}<button class="mic" style="background:var(--vi)" data-m aria-label="Ghi âm">🎤</button></div>
+      <div class="small muted" style="text-align:center" data-st>${free?"Bấm 🎤, đọc cả trang, đọc xong bấm lại 🎤.":"Con tự đọc trước, rồi bấm 🎤 và đọc to."}</div><div data-res></div>`;
+    const st=$("[data-st]",box),res=$("[data-res]",box),mic=$("[data-m]",box);let rec=false;
+    const l=$("[data-l]",box);if(l)l.onclick=()=>say(it.w);
+    const mom=url=>{res.innerHTML=`${url?`<audio controls src="${url}" style="width:100%"></audio>`:""}<p class="small muted" style="text-align:center">Mẹ nghe và chấm cho con:</p><div class="row" style="justify-content:center">${[["💪 Cố lên",50],["👍 Khá",75],["🌟 Rất tốt",95]].map(([a,s])=>`<button class="btn ghost" data-s="${s}">${a}</button>`).join("")}</div>`;
+      $$("[data-s]",res).forEach(b=>b.onclick=()=>{scores.push(+b.dataset.s);k++;draw()})};
+    mic.onclick=async()=>{if(rec){A.stopRec();return}if(!A.canRecord&&!A.canListen)return mom();
+      rec=true;mic.classList.add("rec");st.textContent="Đang nghe… (bấm 🎤 để dừng)";const r=await A.recordSay({lang:"vi-VN",max:free?90000:5000});rec=false;mic.classList.remove("rec");
+      const url=r.blob?URL.createObjectURL(r.blob):"";if(free){st.textContent="";return mom(url)}
+      st.textContent="Đang chấm…";const c=await A.checkSay(r,it.w,{lang:"vi"});if(c.score==null){st.textContent="";return mom(url)}
+      st.textContent="";res.innerHTML=`<div class="score">${c.score>=80?"🌟":c.score>=50?"👍":"💪"} ${c.score} điểm</div><div class="small muted" style="text-align:center">Chấm bởi ${c.by}${c.heard?` · nghe được: “${esc(c.heard)}”`:""}</div>${c.tip?`<div class="small" style="text-align:center">${esc(c.tip)}</div>`:""}
+        ${url?`<audio controls src="${url}" style="width:100%;margin-top:6px"></audio>`:""}<div class="row" style="justify-content:center;margin-top:8px"><button class="btn ghost" data-r>Đọc lại</button><button class="btn sun" data-g>Tiếp ▶</button></div>`;
+      $("[data-r]",res).onclick=()=>{res.innerHTML=""};$("[data-g]",res).onclick=()=>{scores.push(c.score);k++;draw()}};
+  };draw()}
+
+function race(box,info,done,key){const T=60;let left=T,score=0,streak=0,cur=null,tm=null,over=false;
+  box.innerHTML=`<div class="end"><div style="font-size:3rem">⏱️</div><h2>Thi đua 60 giây!</h2><p class="muted">Nghe và chọn đúng thật nhanh. Đúng liên tiếp được thưởng thêm điểm!<br>Kỷ lục của con: <b>${best(key)}</b> điểm</p><button class="btn vi" data-go>Bắt đầu!</button></div>`;
+  $("[data-go]",box).onclick=start;
+  function start(){box.innerHTML=`<div class="row"><span class="timer" data-t>${T}</span><span class="grow"></span><b style="font-size:1.4rem">⭐ <span data-s>0</span></b><button class="btn vi sm" data-l>🔊</button></div><div class="prog"><i data-p style="width:100%"></i></div><div class="opts" data-o></div><div class="fb" data-f></div>`;
+    $("[data-l]",box).onclick=()=>cur&&say(cur.w);
+    tm=setInterval(()=>{left--;$("[data-t]",box).textContent=left;$("[data-p]",box).style.width=left/T*100+"%";if(left<=0)finish()},1000);next()}
+  function next(){if(over)return;const set=makeSet(info,4);cur=set[0];$("[data-o]",box).innerHTML=shuf(set).map(s=>`<button class="opt" style="font-size:1.8rem" data-w="${esc(s.w)}">${esc(s.w)}</button>`).join("");
+    $$("[data-w]",box).forEach(b=>b.onclick=()=>{if(over)return;const f=$("[data-f]",box);if(b.dataset.w===cur.w){streak++;score+=streak>=3?2:1;f.className="fb ok";f.textContent=streak>=3?`🔥 ${streak} câu liên tiếp! +2`:"Đúng!";$("[data-s]",box).textContent=score;next()}
+      else{streak=0;b.classList.add("no");b.disabled=true;f.className="fb no";f.textContent="Ôi sai rồi!"}});say(cur.w)}
+  function finish(){over=true;clearInterval(tm);const rec=setBest(key,score);A.put("race:"+Date.now(),{d:A.today(),score,page:key});
+    const top=A.all("race:").filter(r=>r.page===key).sort((a,b)=>b.score-a.score).slice(0,5);
+    box.innerHTML=`<div class="end"><div class="stars">${rec?"🏆":"⭐"}</div><h2>${score} điểm${rec?" – KỶ LỤC MỚI!":""}</h2>
+      <table class="board">${top.map((r,i)=>`<tr><td>${["🥇","🥈","🥉","4","5"][i]}</td><td>${r.score} điểm</td><td class="muted small">${A.fmt(r.d)}</td></tr>`).join("")}</table>
+      <div class="row"><button class="btn ghost" data-a>Thi lại</button><button class="btn sun" data-n>Xong ✓</button></div></div>`;if(rec)A.confetti();
+    $("[data-a]",box).onclick=()=>race(box,info,done,key);$("[data-n]",box).onclick=()=>done()}
+}
+
+/* ---------- pages ---------- */
+function stepsFor(i){const p=PAGES[i],info=pageInfo(i);const doc=info.kind==="doc";const raceKey=p.key.startsWith("vi")?"dv":"ld";
+  const read={id:"read",t:"1. Đọc sách",run:(b,next)=>{b.innerHTML=`<img class="page-img" src="${esc(p.img)}" data-zoom="${esc(p.img)}" alt="${esc(p.book)} trang ${p.page}">
+      <p class="small muted" style="margin:8px 0">Chạm vào ảnh để phóng to. ${doc?"Mẹ đọc mẫu 1 lần, rồi bé đọc theo từng dòng.":"Bé chỉ tay vào từng chữ, đánh vần rồi đọc trơn cùng mẹ."}</p>
+      <div class="row"><button class="btn ghost" data-l>🔊 Nghe tên bài</button><button class="btn vi" data-ok>Con đọc xong trang này ✓</button></div>`;
+    $("[data-l]",b).onclick=()=>say(p.label.replace(/^Âm /,"Âm ").replace(/ – /g,", "));$("[data-ok]",b).onclick=next}};
+  if(doc)return[read,
+    {id:"aloud",t:"2. Đọc to cả bài",run:(b,next)=>readAloud(b,info,next,{free:true})},
+    {id:"bubble",t:"3. Bong bóng vần",run:(b,next)=>bubbles(b,info,next)},
+    {id:"race",t:"4. Thi đua ⏱️",run:(b,next)=>race(b,info,next,raceKey)}];
+  return[read,
+    {id:"bubble",t:"2. Bong bóng",run:(b,next)=>bubbles(b,info,next)},
+    {id:"build",t:info.kind==="am"?"3. Ghép âm":"3. Ghép vần",run:(b,next)=>build(b,info,next)},
+    {id:"aloud",t:"4. Đọc to",run:(b,next)=>readAloud(b,info,next)},
+    {id:"race",t:"⭐ Thi đua",bonus:true,run:(b,next)=>race(b,info,next,raceKey)}]}
+function openPage(i){const p=PAGES[i];$("#home").hidden=true;const L=$("#lesson");L.hidden=false;const steps=stepsFor(i);
+  const stKey="step:"+p.key;const sv=A.get(stKey);const okSet=new Set(sv&&sv.d===A.today()?sv.ok:[]);let cur=steps.findIndex(s=>!okSet.has(s.id)&&!s.bonus);if(cur<0)cur=0;
+  L.innerHTML=`<div class="row" style="margin-bottom:10px"><button class="btn ghost sm" data-home>← Danh sách</button><span class="pill">${esc(p.book)} · trang ${p.page}</span>${A.isDone(p.key)?`<span class="pill done">✓ Đã học</span>`:""}</div>
+    <h2 style="margin-bottom:10px">${esc(p.label)}</h2><div class="steps" data-steps></div><div class="card" data-body></div>`;
+  $("[data-home]",L).onclick=()=>{speechSynthesis.cancel();home()};
+  const tabs=()=>{$("[data-steps]",L).innerHTML=steps.map((s,k)=>`<button class="${k===cur?"on":""} ${okSet.has(s.id)?"ok":""}" data-i="${k}">${s.t}</button>`).join("");$$("[data-steps] button",L).forEach(b=>b.onclick=()=>{cur=+b.dataset.i;show()})};
+  const next=()=>{okSet.add(steps[cur].id);A.put(stKey,{d:A.today(),ok:[...okSet]});
+    if(steps.filter(s=>!s.bonus).every(s=>okSet.has(s.id))&&!A.isDone(p.key)){A.done(p.key);tabs();
+      $("[data-body]",L).innerHTML=`<div class="end"><div class="stars">🏆</div><h2>Xong trang ${p.page}!</h2><p class="muted">Nhờ mẹ mở vòng quay 🎁 ở góc dưới nhé!</p><div class="row">${steps.some(s=>s.bonus)?`<button class="btn sun" data-race>⭐ Thi đua thêm</button>`:""}<button class="btn vi" data-back>Về danh sách</button></div></div>`;
+      $("[data-back]",L).onclick=home;const r=$("[data-race]",L);if(r)r.onclick=()=>{cur=steps.findIndex(s=>s.bonus);show()};return}
+    const n=steps.findIndex(s=>!okSet.has(s.id)&&!s.bonus);if(n<0){home();return}cur=n;show();scrollTo({top:0,behavior:"smooth"})};
+  const show=()=>{tabs();const b=$("[data-body]",L);b.innerHTML="";steps[cur].run(b,next)};show();scrollTo(0,0)}
+function home(){$("#lesson").hidden=true;const H=$("#home");H.hidden=false;
+  const ni=PAGES.findIndex(p=>!A.isDone(p.key));const doneN=PAGES.filter(p=>A.isDone(p.key)).length;const today=A.all("done:vi-").concat(A.all("done:ld-")).filter(r=>r.d===A.today()).length;
+  const races=A.all("race:");const stars=A.all("done:vi-").length+A.all("done:ld-").length;
+  let h=`<div class="card"><div class="row"><h2 class="grow">${ni>=0?`Hôm nay: ${esc(PAGES[ni].book)} trang ${PAGES[ni].page}`:"🎓 Học xong 2 cuốn!"}</h2><span class="pill">${doneN}/${PAGES.length}</span></div>
+    ${ni>=0?`<p style="margin:6px 0">${esc(PAGES[ni].label)}</p>`:""}<div class="prog"><i style="width:${doneN/PAGES.length*100}%"></i></div>
+    <p class="small muted">Mỗi ngày 1 trang: đọc sách cùng mẹ → bong bóng → ghép vần → đọc to. Trang chưa học hôm trước sẽ tự chuyển sang hôm sau.</p>
+    ${today?`<p class="fb ok" style="text-align:left">✅ Hôm nay bé đã học ${today} trang.</p>`:""}
+    ${ni>=0?`<button class="btn vi" data-p="${ni}">▶ Học trang này</button>`:""}</div>
+    <div class="card"><h3>🏆 Bảng thành tích</h3><div class="trophy" style="margin-top:8px"><span class="pill">📖 ${stars} trang đã học</span><span class="pill">⏱️ Kỷ lục thi đua đánh vần: ${best("dv")}</span><span class="pill">⏱️ Kỷ lục thi đua đọc trơn: ${best("ld")}</span><span class="pill">🎮 ${races.length} lần thi đua</span></div></div>`;
+  ["Sách đánh vần","Sách luyện đọc"].forEach(bk=>{h+=`<div class="card"><h3>${bk}</h3><div class="pg" style="margin-top:8px">`+PAGES.map((p,i)=>p.book!==bk?"":`<button class="${A.isDone(p.key)?"ok":""} ${i===ni?"cur":""}" data-p="${i}" title="${esc(p.label)}">${p.page}</button>`).join("")+`</div></div>`});
+  H.innerHTML=h}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(b)openPage(+b.dataset.p)});
+A.ready(async()=>{try{PAGES=await A.loadJSON("pages.json")}catch(e){$("#home").innerHTML=`<div class="card">Không tải được bài học.</div>`;return}
+  home();A.onChange(()=>{if(!$("#home").hidden)home()})});
+</script>
+</body></html>

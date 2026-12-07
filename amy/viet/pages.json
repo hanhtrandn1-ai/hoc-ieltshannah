@@ -1,0 +1,1507 @@
+[
+{
+"key": "vi-009",
+"page": 9,
+"label": "Âm g",
+"img": "img/danhvan/p009.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-010",
+"page": 10,
+"label": "Âm h",
+"img": "img/danhvan/p010.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-011",
+"page": 11,
+"label": "Âm k",
+"img": "img/danhvan/p011.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-012",
+"page": 12,
+"label": "Âm l",
+"img": "img/danhvan/p012.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-013",
+"page": 13,
+"label": "Âm m",
+"img": "img/danhvan/p013.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-014",
+"page": 14,
+"label": "Âm n",
+"img": "img/danhvan/p014.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-015",
+"page": 15,
+"label": "Âm r",
+"img": "img/danhvan/p015.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-016",
+"page": 16,
+"label": "Âm s",
+"img": "img/danhvan/p016.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-017",
+"page": 17,
+"label": "Âm t",
+"img": "img/danhvan/p017.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-018",
+"page": 18,
+"label": "Âm v",
+"img": "img/danhvan/p018.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-019",
+"page": 19,
+"label": "Âm x",
+"img": "img/danhvan/p019.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-020",
+"page": 20,
+"label": "Âm ch",
+"img": "img/danhvan/p020.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-021",
+"page": 21,
+"label": "Âm gh",
+"img": "img/danhvan/p021.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-022",
+"page": 22,
+"label": "Âm gi",
+"img": "img/danhvan/p022.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-023",
+"page": 23,
+"label": "Âm ng",
+"img": "img/danhvan/p023.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-024",
+"page": 24,
+"label": "Âm nh",
+"img": "img/danhvan/p024.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-025",
+"page": 25,
+"label": "Âm kh",
+"img": "img/danhvan/p025.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-026",
+"page": 26,
+"label": "Âm ph",
+"img": "img/danhvan/p026.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-027",
+"page": 27,
+"label": "Âm qu",
+"img": "img/danhvan/p027.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-028",
+"page": 28,
+"label": "Âm th",
+"img": "img/danhvan/p028.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-029",
+"page": 29,
+"label": "Âm tr",
+"img": "img/danhvan/p029.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-030",
+"page": 30,
+"label": "Âm ngh",
+"img": "img/danhvan/p030.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-031",
+"page": 31,
+"label": "Bảng ôn ghép vần (1)",
+"img": "img/danhvan/p031.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-032",
+"page": 32,
+"label": "Bảng ôn ghép vần (2)",
+"img": "img/danhvan/p032.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-033",
+"page": 33,
+"label": "Vần có n",
+"img": "img/danhvan/p033.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-034",
+"page": 34,
+"label": "Vần an – ăn – ân",
+"img": "img/danhvan/p034.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-035",
+"page": 35,
+"label": "Vần en – ên – in",
+"img": "img/danhvan/p035.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-036",
+"page": 36,
+"label": "Vần on – ôn – ơn",
+"img": "img/danhvan/p036.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-037",
+"page": 37,
+"label": "Vần un",
+"img": "img/danhvan/p037.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-038",
+"page": 38,
+"label": "Vần có m",
+"img": "img/danhvan/p038.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-039",
+"page": 39,
+"label": "Vần am – ăm – âm",
+"img": "img/danhvan/p039.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-040",
+"page": 40,
+"label": "Vần em – êm – im",
+"img": "img/danhvan/p040.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-041",
+"page": 41,
+"label": "Vần om – ôm – ơm",
+"img": "img/danhvan/p041.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-042",
+"page": 42,
+"label": "Vần um",
+"img": "img/danhvan/p042.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-043",
+"page": 43,
+"label": "Vần có t",
+"img": "img/danhvan/p043.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-044",
+"page": 44,
+"label": "Vần at – ăt – ât – et",
+"img": "img/danhvan/p044.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-045",
+"page": 45,
+"label": "Vần êt – ot – ôt – ơt",
+"img": "img/danhvan/p045.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-046",
+"page": 46,
+"label": "Vần it – ut – ưt",
+"img": "img/danhvan/p046.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-047",
+"page": 47,
+"label": "Vần có p",
+"img": "img/danhvan/p047.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-048",
+"page": 48,
+"label": "Vần ap – ăp – âp – ep – êp",
+"img": "img/danhvan/p048.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-049",
+"page": 49,
+"label": "Vần op – ôp – ơp – ip – up",
+"img": "img/danhvan/p049.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-050",
+"page": 50,
+"label": "Vần có c",
+"img": "img/danhvan/p050.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-051",
+"page": 51,
+"label": "Vần ac – ăc – âc – ec",
+"img": "img/danhvan/p051.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-052",
+"page": 52,
+"label": "Vần oc – ôc – uc – ưc",
+"img": "img/danhvan/p052.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-053",
+"page": 53,
+"label": "Vần có ch",
+"img": "img/danhvan/p053.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-054",
+"page": 54,
+"label": "Vần ech – êch – ich",
+"img": "img/danhvan/p054.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-055",
+"page": 55,
+"label": "Vần có nh",
+"img": "img/danhvan/p055.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-056",
+"page": 56,
+"label": "Vần anh – ênh – inh",
+"img": "img/danhvan/p056.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-057",
+"page": 57,
+"label": "Vần có ng",
+"img": "img/danhvan/p057.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-058",
+"page": 58,
+"label": "Vần ang – ăng – âng",
+"img": "img/danhvan/p058.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-059",
+"page": 59,
+"label": "Vần ong – ông – ung",
+"img": "img/danhvan/p059.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-060",
+"page": 60,
+"label": "Vần ưng",
+"img": "img/danhvan/p060.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-061",
+"page": 61,
+"label": "Vần có i",
+"img": "img/danhvan/p061.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-062",
+"page": 62,
+"label": "Vần ai – oi – ôi",
+"img": "img/danhvan/p062.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-063",
+"page": 63,
+"label": "Vần ơi – ui – ưi",
+"img": "img/danhvan/p063.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-064",
+"page": 64,
+"label": "Vần có y",
+"img": "img/danhvan/p064.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-065",
+"page": 65,
+"label": "Vần ay – ây – uy",
+"img": "img/danhvan/p065.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-066",
+"page": 66,
+"label": "Vần có a",
+"img": "img/danhvan/p066.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-067",
+"page": 67,
+"label": "Vần ia – oa",
+"img": "img/danhvan/p067.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-068",
+"page": 68,
+"label": "Vần ua – ưa",
+"img": "img/danhvan/p068.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-069",
+"page": 69,
+"label": "Vần có o",
+"img": "img/danhvan/p069.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-070",
+"page": 70,
+"label": "Vần ao – eo",
+"img": "img/danhvan/p070.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-071",
+"page": 71,
+"label": "Vần có u",
+"img": "img/danhvan/p071.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-072",
+"page": 72,
+"label": "Vần au – âu – êu",
+"img": "img/danhvan/p072.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-073",
+"page": 73,
+"label": "Vần iu – ưu",
+"img": "img/danhvan/p073.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-074",
+"page": 74,
+"label": "Vần oe",
+"img": "img/danhvan/p074.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-075",
+"page": 75,
+"label": "Vần uê",
+"img": "img/danhvan/p075.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-076",
+"page": 76,
+"label": "Vần iê",
+"img": "img/danhvan/p076.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-077",
+"page": 77,
+"label": "Vần iên – iêng – iêm",
+"img": "img/danhvan/p077.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-078",
+"page": 78,
+"label": "Vần iêc – iêp – iêt – iêu",
+"img": "img/danhvan/p078.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-079",
+"page": 79,
+"label": "Vần ươ",
+"img": "img/danhvan/p079.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-080",
+"page": 80,
+"label": "Vần ươc – ươi – ươn – ươm",
+"img": "img/danhvan/p080.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-081",
+"page": 81,
+"label": "Vần ương – ươp – ươt – ươu",
+"img": "img/danhvan/p081.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-082",
+"page": 82,
+"label": "Vần uô",
+"img": "img/danhvan/p082.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-083",
+"page": 83,
+"label": "Vần uôc – uôi – uôn",
+"img": "img/danhvan/p083.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-084",
+"page": 84,
+"label": "Vần uông – uôm – uôt",
+"img": "img/danhvan/p084.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-085",
+"page": 85,
+"label": "Vần uâ",
+"img": "img/danhvan/p085.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-086",
+"page": 86,
+"label": "Vần uân – uâng – uât",
+"img": "img/danhvan/p086.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-087",
+"page": 87,
+"label": "Vần oa",
+"img": "img/danhvan/p087.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-088",
+"page": 88,
+"label": "Vần oac – oach – oai – oan",
+"img": "img/danhvan/p088.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-089",
+"page": 89,
+"label": "Vần oang – oanh – oam – oao",
+"img": "img/danhvan/p089.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-090",
+"page": 90,
+"label": "Vần oap – oat – oay",
+"img": "img/danhvan/p090.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-091",
+"page": 91,
+"label": "Vần uy",
+"img": "img/danhvan/p091.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-092",
+"page": 92,
+"label": "Vần uya – uych – uynh – uyt – uyu",
+"img": "img/danhvan/p092.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-093",
+"page": 93,
+"label": "Vần uyê",
+"img": "img/danhvan/p093.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-094",
+"page": 94,
+"label": "Vần uyên – uyêt",
+"img": "img/danhvan/p094.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-095",
+"page": 95,
+"label": "Vần oă – oăc – oăn – oăng – oăm",
+"img": "img/danhvan/p095.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-096",
+"page": 96,
+"label": "Vần oe",
+"img": "img/danhvan/p096.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-097",
+"page": 97,
+"label": "Vần oe (tiếp)",
+"img": "img/danhvan/p097.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-098",
+"page": 98,
+"label": "Vần oen – oeng – oem – oeo – oet",
+"img": "img/danhvan/p098.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-099",
+"page": 99,
+"label": "Vần uênh – oong",
+"img": "img/danhvan/p099.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-101",
+"page": 101,
+"label": "Luyện đọc – bài 1",
+"img": "img/danhvan/p101.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-102",
+"page": 102,
+"label": "Luyện đọc – bài 2",
+"img": "img/danhvan/p102.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-103",
+"page": 103,
+"label": "Luyện đọc – bài 3",
+"img": "img/danhvan/p103.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-104",
+"page": 104,
+"label": "Luyện đọc – bài 4",
+"img": "img/danhvan/p104.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-105",
+"page": 105,
+"label": "Luyện đọc – bài 5",
+"img": "img/danhvan/p105.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-106",
+"page": 106,
+"label": "Luyện đọc – bài 6",
+"img": "img/danhvan/p106.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-107",
+"page": 107,
+"label": "Luyện đọc – bài 7",
+"img": "img/danhvan/p107.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-108",
+"page": 108,
+"label": "Luyện đọc – bài 8",
+"img": "img/danhvan/p108.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-109",
+"page": 109,
+"label": "Luyện đọc – bài 9",
+"img": "img/danhvan/p109.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-110",
+"page": 110,
+"label": "Luyện đọc – bài 10",
+"img": "img/danhvan/p110.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-111",
+"page": 111,
+"label": "Luyện đọc – bài 11",
+"img": "img/danhvan/p111.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-112",
+"page": 112,
+"label": "Luyện đọc – bài 12",
+"img": "img/danhvan/p112.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-113",
+"page": 113,
+"label": "Luyện đọc – bài 13",
+"img": "img/danhvan/p113.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-114",
+"page": 114,
+"label": "Luyện đọc – bài 14",
+"img": "img/danhvan/p114.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-115",
+"page": 115,
+"label": "Luyện đọc – bài 15",
+"img": "img/danhvan/p115.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-116",
+"page": 116,
+"label": "Luyện đọc – bài 16",
+"img": "img/danhvan/p116.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-117",
+"page": 117,
+"label": "Luyện đọc – bài 17",
+"img": "img/danhvan/p117.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-118",
+"page": 118,
+"label": "Luyện đọc – bài 18",
+"img": "img/danhvan/p118.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-119",
+"page": 119,
+"label": "Luyện đọc – bài 19",
+"img": "img/danhvan/p119.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-120",
+"page": 120,
+"label": "Luyện đọc – bài 20",
+"img": "img/danhvan/p120.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-121",
+"page": 121,
+"label": "Luyện đọc – bài 21",
+"img": "img/danhvan/p121.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-122",
+"page": 122,
+"label": "Luyện đọc – bài 22",
+"img": "img/danhvan/p122.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "vi-123",
+"page": 123,
+"label": "Luyện đọc – bài 23",
+"img": "img/danhvan/p123.jpg",
+"book": "Sách đánh vần"
+},
+{
+"key": "ld-004",
+"page": 4,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm b",
+"img": "img/luyendoc/p004.jpg"
+},
+{
+"key": "ld-005",
+"page": 5,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm c",
+"img": "img/luyendoc/p005.jpg"
+},
+{
+"key": "ld-006",
+"page": 6,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm d",
+"img": "img/luyendoc/p006.jpg"
+},
+{
+"key": "ld-007",
+"page": 7,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm đ",
+"img": "img/luyendoc/p007.jpg"
+},
+{
+"key": "ld-008",
+"page": 8,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm g",
+"img": "img/luyendoc/p008.jpg"
+},
+{
+"key": "ld-009",
+"page": 9,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm k",
+"img": "img/luyendoc/p009.jpg"
+},
+{
+"key": "ld-010",
+"page": 10,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm h",
+"img": "img/luyendoc/p010.jpg"
+},
+{
+"key": "ld-011",
+"page": 11,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm l",
+"img": "img/luyendoc/p011.jpg"
+},
+{
+"key": "ld-012",
+"page": 12,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm m",
+"img": "img/luyendoc/p012.jpg"
+},
+{
+"key": "ld-013",
+"page": 13,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm n",
+"img": "img/luyendoc/p013.jpg"
+},
+{
+"key": "ld-014",
+"page": 14,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm r",
+"img": "img/luyendoc/p014.jpg"
+},
+{
+"key": "ld-015",
+"page": 15,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm s",
+"img": "img/luyendoc/p015.jpg"
+},
+{
+"key": "ld-016",
+"page": 16,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm t",
+"img": "img/luyendoc/p016.jpg"
+},
+{
+"key": "ld-017",
+"page": 17,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm v",
+"img": "img/luyendoc/p017.jpg"
+},
+{
+"key": "ld-018",
+"page": 18,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm x",
+"img": "img/luyendoc/p018.jpg"
+},
+{
+"key": "ld-019",
+"page": 19,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm ch",
+"img": "img/luyendoc/p019.jpg"
+},
+{
+"key": "ld-020",
+"page": 20,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm gh",
+"img": "img/luyendoc/p020.jpg"
+},
+{
+"key": "ld-021",
+"page": 21,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm gi",
+"img": "img/luyendoc/p021.jpg"
+},
+{
+"key": "ld-022",
+"page": 22,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm ng",
+"img": "img/luyendoc/p022.jpg"
+},
+{
+"key": "ld-023",
+"page": 23,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm ngh",
+"img": "img/luyendoc/p023.jpg"
+},
+{
+"key": "ld-024",
+"page": 24,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm nh",
+"img": "img/luyendoc/p024.jpg"
+},
+{
+"key": "ld-025",
+"page": 25,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm kh",
+"img": "img/luyendoc/p025.jpg"
+},
+{
+"key": "ld-026",
+"page": 26,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm ph",
+"img": "img/luyendoc/p026.jpg"
+},
+{
+"key": "ld-027",
+"page": 27,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm th",
+"img": "img/luyendoc/p027.jpg"
+},
+{
+"key": "ld-028",
+"page": 28,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm qu",
+"img": "img/luyendoc/p028.jpg"
+},
+{
+"key": "ld-029",
+"page": 29,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn âm tr",
+"img": "img/luyendoc/p029.jpg"
+},
+{
+"key": "ld-030",
+"page": 30,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần ia – oa – ua – ưa",
+"img": "img/luyendoc/p030.jpg"
+},
+{
+"key": "ld-031",
+"page": 31,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần ai – oi – ôi – ơi – ui – ưi",
+"img": "img/luyendoc/p031.jpg"
+},
+{
+"key": "ld-032",
+"page": 32,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần ay – ây – uy",
+"img": "img/luyendoc/p032.jpg"
+},
+{
+"key": "ld-033",
+"page": 33,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần ao – eo",
+"img": "img/luyendoc/p033.jpg"
+},
+{
+"key": "ld-034",
+"page": 34,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần au – âu – êu – iu – ưu",
+"img": "img/luyendoc/p034.jpg"
+},
+{
+"key": "ld-035",
+"page": 35,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần an – ăn – ân – en – ên – in – on – ôn – ơn – un",
+"img": "img/luyendoc/p035.jpg"
+},
+{
+"key": "ld-036",
+"page": 36,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần am – ăm – âm – em – êm – im – om – ôm – ơm – um",
+"img": "img/luyendoc/p036.jpg"
+},
+{
+"key": "ld-037",
+"page": 37,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần ac – ăc – âc – ec – oc – ôc – uc – ưc",
+"img": "img/luyendoc/p037.jpg"
+},
+{
+"key": "ld-038",
+"page": 38,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần at – ăt – ât – et – êt – it – ot – ôt – ơt – ut – ưt",
+"img": "img/luyendoc/p038.jpg"
+},
+{
+"key": "ld-039",
+"page": 39,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần ap – ăp – âp – ep – êp – ip – op – ôp – ơp – up",
+"img": "img/luyendoc/p039.jpg"
+},
+{
+"key": "ld-040",
+"page": 40,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần ach – êch – ich",
+"img": "img/luyendoc/p040.jpg"
+},
+{
+"key": "ld-041",
+"page": 41,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần anh – ênh – inh",
+"img": "img/luyendoc/p041.jpg"
+},
+{
+"key": "ld-042",
+"page": 42,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần ang – ăng – âng – ong – ông – ung – ưng",
+"img": "img/luyendoc/p042.jpg"
+},
+{
+"key": "ld-043",
+"page": 43,
+"book": "Sách luyện đọc",
+"label": "Đoạn văn: Trăng đêm nay",
+"img": "img/luyendoc/p043.jpg"
+},
+{
+"key": "ld-044",
+"page": 44,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần oe",
+"img": "img/luyendoc/p044.jpg"
+},
+{
+"key": "ld-045",
+"page": 45,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần uê",
+"img": "img/luyendoc/p045.jpg"
+},
+{
+"key": "ld-046",
+"page": 46,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần iên – iêng – iêm",
+"img": "img/luyendoc/p046.jpg"
+},
+{
+"key": "ld-047",
+"page": 47,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần iên – iêng – iêm (tiếp)",
+"img": "img/luyendoc/p047.jpg"
+},
+{
+"key": "ld-048",
+"page": 48,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần iêc – iêp – iêt (tiếp)",
+"img": "img/luyendoc/p048.jpg"
+},
+{
+"key": "ld-049",
+"page": 49,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần iêu (tiếp)",
+"img": "img/luyendoc/p049.jpg"
+},
+{
+"key": "ld-050",
+"page": 50,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần ươc – ươi – ươn – ương – ươm – ươp – ươt – ươu",
+"img": "img/luyendoc/p050.jpg"
+},
+{
+"key": "ld-051",
+"page": 51,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần vần ươ (tiếp)",
+"img": "img/luyendoc/p051.jpg"
+},
+{
+"key": "ld-052",
+"page": 52,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần vần ươ (tiếp 2)",
+"img": "img/luyendoc/p052.jpg"
+},
+{
+"key": "ld-053",
+"page": 53,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần uôc – uôi – uôn – uôt – uôm – uông",
+"img": "img/luyendoc/p053.jpg"
+},
+{
+"key": "ld-054",
+"page": 54,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần vần uô (tiếp)",
+"img": "img/luyendoc/p054.jpg"
+},
+{
+"key": "ld-055",
+"page": 55,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần vần uô (tiếp 2)",
+"img": "img/luyendoc/p055.jpg"
+},
+{
+"key": "ld-056",
+"page": 56,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần uân – uâng – uât",
+"img": "img/luyendoc/p056.jpg"
+},
+{
+"key": "ld-057",
+"page": 57,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần oac – oach – oai – oan – oang – oam – oao – oap – oat – oay",
+"img": "img/luyendoc/p057.jpg"
+},
+{
+"key": "ld-058",
+"page": 58,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần vần oa (tiếp)",
+"img": "img/luyendoc/p058.jpg"
+},
+{
+"key": "ld-059",
+"page": 59,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần vần oa (tiếp 2)",
+"img": "img/luyendoc/p059.jpg"
+},
+{
+"key": "ld-060",
+"page": 60,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần vần oa (tiếp 3)",
+"img": "img/luyendoc/p060.jpg"
+},
+{
+"key": "ld-061",
+"page": 61,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần uya – uych – uynh – uyt – uyu",
+"img": "img/luyendoc/p061.jpg"
+},
+{
+"key": "ld-062",
+"page": 62,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần vần uy (tiếp)",
+"img": "img/luyendoc/p062.jpg"
+},
+{
+"key": "ld-063",
+"page": 63,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần uyên – uyêt",
+"img": "img/luyendoc/p063.jpg"
+},
+{
+"key": "ld-064",
+"page": 64,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần uyên – uyêt (tiếp)",
+"img": "img/luyendoc/p064.jpg"
+},
+{
+"key": "ld-065",
+"page": 65,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần oăc – oăn – oăng – oăm",
+"img": "img/luyendoc/p065.jpg"
+},
+{
+"key": "ld-066",
+"page": 66,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần oen – oeng – oem – oeo – oet",
+"img": "img/luyendoc/p066.jpg"
+},
+{
+"key": "ld-067",
+"page": 67,
+"book": "Sách luyện đọc",
+"label": "Đọc trơn vần uêch – uênh – oong",
+"img": "img/luyendoc/p067.jpg"
+},
+{
+"key": "ld-069",
+"page": 69,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Thằng Bờm",
+"img": "img/luyendoc/p069.jpg"
+},
+{
+"key": "ld-070",
+"page": 70,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Trăng",
+"img": "img/luyendoc/p070.jpg"
+},
+{
+"key": "ld-071",
+"page": 71,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Lời chào",
+"img": "img/luyendoc/p071.jpg"
+},
+{
+"key": "ld-072",
+"page": 72,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Bàn tay cô giáo",
+"img": "img/luyendoc/p072.jpg"
+},
+{
+"key": "ld-073",
+"page": 73,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Mèo con lười học",
+"img": "img/luyendoc/p073.jpg"
+},
+{
+"key": "ld-074",
+"page": 74,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Con ngỗng đẻ trứng vàng (1)",
+"img": "img/luyendoc/p074.jpg"
+},
+{
+"key": "ld-075",
+"page": 75,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Con ngỗng đẻ trứng vàng (2)",
+"img": "img/luyendoc/p075.jpg"
+},
+{
+"key": "ld-076",
+"page": 76,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Con mèo mà trèo cây cau",
+"img": "img/luyendoc/p076.jpg"
+},
+{
+"key": "ld-077",
+"page": 77,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Con kiến",
+"img": "img/luyendoc/p077.jpg"
+},
+{
+"key": "ld-078",
+"page": 78,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Bàn tay mẹ",
+"img": "img/luyendoc/p078.jpg"
+},
+{
+"key": "ld-079",
+"page": 79,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Cầu vồng",
+"img": "img/luyendoc/p079.jpg"
+},
+{
+"key": "ld-080",
+"page": 80,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Ếch con và bạn",
+"img": "img/luyendoc/p080.jpg"
+},
+{
+"key": "ld-081",
+"page": 81,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Bập bênh",
+"img": "img/luyendoc/p081.jpg"
+},
+{
+"key": "ld-082",
+"page": 82,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Bé là bé ngoan",
+"img": "img/luyendoc/p082.jpg"
+},
+{
+"key": "ld-083",
+"page": 83,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Quà sinh nhật",
+"img": "img/luyendoc/p083.jpg"
+},
+{
+"key": "ld-084",
+"page": 84,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Bà nội vào bếp",
+"img": "img/luyendoc/p084.jpg"
+},
+{
+"key": "ld-085",
+"page": 85,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Vui này",
+"img": "img/luyendoc/p085.jpg"
+},
+{
+"key": "ld-086",
+"page": 86,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Thay mẹ nấu cơm",
+"img": "img/luyendoc/p086.jpg"
+},
+{
+"key": "ld-087",
+"page": 87,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Thêm tuổi mới",
+"img": "img/luyendoc/p087.jpg"
+},
+{
+"key": "ld-088",
+"page": 88,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Mười quả trứng tròn",
+"img": "img/luyendoc/p088.jpg"
+},
+{
+"key": "ld-089",
+"page": 89,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Quà của bố",
+"img": "img/luyendoc/p089.jpg"
+},
+{
+"key": "ld-090",
+"page": 90,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Mùa hè của em",
+"img": "img/luyendoc/p090.jpg"
+},
+{
+"key": "ld-091",
+"page": 91,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Trăng ơi từ đâu đến?",
+"img": "img/luyendoc/p091.jpg"
+},
+{
+"key": "ld-092",
+"page": 92,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Cô và mẹ",
+"img": "img/luyendoc/p092.jpg"
+},
+{
+"key": "ld-093",
+"page": 93,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Cô giáo của em",
+"img": "img/luyendoc/p093.jpg"
+},
+{
+"key": "ld-094",
+"page": 94,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Yêu mẹ",
+"img": "img/luyendoc/p094.jpg"
+},
+{
+"key": "ld-095",
+"page": 95,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Cây dây leo",
+"img": "img/luyendoc/p095.jpg"
+},
+{
+"key": "ld-096",
+"page": 96,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Bé đánh răng",
+"img": "img/luyendoc/p096.jpg"
+},
+{
+"key": "ld-097",
+"page": 97,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Mèo con lười",
+"img": "img/luyendoc/p097.jpg"
+},
+{
+"key": "ld-098",
+"page": 98,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Bé ngoan",
+"img": "img/luyendoc/p098.jpg"
+},
+{
+"key": "ld-099",
+"page": 99,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Học đếm",
+"img": "img/luyendoc/p099.jpg"
+},
+{
+"key": "ld-100",
+"page": 100,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Thay bà quét sân · Mang dép",
+"img": "img/luyendoc/p100.jpg"
+},
+{
+"key": "ld-101",
+"page": 101,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Thay mẹ nấu cơm (bài 2)",
+"img": "img/luyendoc/p101.jpg"
+},
+{
+"key": "ld-102",
+"page": 102,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Tặng bạn · Bà và mẹ",
+"img": "img/luyendoc/p102.jpg"
+},
+{
+"key": "ld-103",
+"page": 103,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Bé hỏi",
+"img": "img/luyendoc/p103.jpg"
+},
+{
+"key": "ld-104",
+"page": 104,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Vì sao lưng bà còng?",
+"img": "img/luyendoc/p104.jpg"
+},
+{
+"key": "ld-105",
+"page": 105,
+"book": "Sách luyện đọc",
+"label": "Bài đọc: Chiếc đồng hồ",
+"img": "img/luyendoc/p105.jpg"
+}
+]
