@@ -39,6 +39,7 @@
     <h3>🎡 Vòng quay thưởng</h3>
     <p class="small muted" style="margin:6px 0">Mỗi bài học xong, Amy được 1 lượt quay. Nút quà 🎁 ở góc dưới bên phải – mẹ nhập PIN để mở cho bé quay.</p>
     <div class="bank" id="bank" style="justify-content:flex-start"></div>
+    <button class="btn sun" id="open-wheel" style="margin-top:10px">🎡 Mở vòng quay (mẹ nhập PIN)</button>
   </div>
   <p id="amy-sync"></p>
 </div>
@@ -93,6 +94,7 @@ document.getElementById("mom").onclick=async()=>{
     const f=A.$("#s-fb",m);try{await A.call({action:"ping"});f.className="fb ok";f.textContent="Kết nối tốt ✓"}catch(err){f.className="fb no";f.textContent=err.message==="key"?"Sai SYNC_KEY – mã phải giống hệt trong Apps Script":"Chưa kết nối được ("+err.message+"). Kiểm tra lại link /exec và quyền truy cập 'Bất kỳ ai'."}};
   A.$("#s-pin",m).onclick=()=>{A.del("cfg:pin");m.remove();A.askPin()};
 };
+document.getElementById("open-wheel").onclick=()=>A.openWheel();
 A.ready(async()=>{
   try{const [z,s,ma,v]=await Promise.all(["chinese/zh/lessons.json","chinese/speaking.json","math/days.json","viet/pages.json"].map(A.loadJSON));
     ZH=z.lessons;ZS=s.days;MA=ma.days;VI=v}catch(e){console.error(e)}

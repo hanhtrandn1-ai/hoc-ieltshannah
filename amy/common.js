@@ -224,6 +224,7 @@ A.openWheel = async ()=>{
   const paint=()=>{A.$("[data-tok]",m).textContent=A.tokens();const b=A.bank();
     A.$("[data-bank]",m).innerHTML=`<span class="pill">⭐ ${b.stk} stickers</span><span class="pill">📱 ${b.min} phút</span>`;
     A.$("[data-spin]",m).disabled=spinning||A.tokens()<1;
+    if(!spinning&&A.tokens()<1&&!A.$("[data-res]",m).textContent.includes("Amy gets")){const r=A.$("[data-res]",m);r.className="fb";r.innerHTML="Chưa có lượt quay. Bé học xong 1 bài sẽ có lượt, hoặc mẹ bấm <b>+1 lượt (mẹ thưởng)</b> bên dưới."}
     A.$("[data-hist]",m).innerHTML=A.all("spin:").sort((a,b)=>b.t-a.t).slice(0,30).map(r=>`<div>${A.fmt(r.d)} – ${A.esc(r.l)}</div>`).join("")||"Chưa có";};
   paint();
   m.addEventListener("click",async e=>{
@@ -236,7 +237,7 @@ A.openWheel = async ()=>{
       rot+=360*6+((360-i*seg)-(rot%360))+A.rnd(-seg*.35,seg*.35);cv.style.transform=`rotate(${rot}deg)`;
       await A.sleep(4700);const p=PRIZES[i];
       A.put("spin:"+Date.now(),{d:A.today(),l:p.l,stk:p.stk||0,min:p.min||0});
-      A.$("[data-res]",m).innerHTML=`🎉 Amy gets <b>${A.esc(p.l)}</b>!`;A.$("[data-res]",m).className="fb ok";
+      paint();A.$("[data-res]",m).innerHTML=`🎉 Amy gets <b>${A.esc(p.l)}</b>!`;A.$("[data-res]",m).className="fb ok";
       A.speak("Yay! Amy gets "+p.l,"en-US",.9);A.confetti();spinning=false;paint()}
   });
 };
