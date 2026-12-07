@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Góc học của Amy</title>
+<meta name="robots" content="noindex"><meta name="theme-color" content="#FFF8EE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Lexend:wght@600;700;800&family=Noto+Sans+SC:wght@500;700&display=swap">
+<link rel="stylesheet" href="common.css">
+<style>
+.hero{display:flex;align-items:center;gap:12px;margin:4px 0 14px}
+.hero .av{width:64px;height:64px;border-radius:20px;background:var(--sun);display:grid;place-items:center;font-size:2.2rem;flex:none}
+.tiles{display:grid;gap:14px}
+.tile{display:grid;grid-template-columns:76px 1fr;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border-radius:22px;padding:14px;box-shadow:var(--sh);border:3px solid transparent}
+.tile .ic{width:76px;height:76px;border-radius:20px;display:grid;place-items:center;font-size:2.4rem;font-weight:800}
+.tile.zh .ic{background:var(--zh-soft);color:var(--zh)}.tile.ma .ic{background:var(--ma-soft);color:var(--ma)}.tile.vi .ic{background:var(--vi-soft);color:var(--vi)}
+.tile.zh{border-color:var(--zh-soft)}.tile.ma{border-color:var(--ma-soft)}.tile.vi{border-color:var(--vi-soft)}
+.tile h2{font-size:1.2rem}
+.tile .todo{font-size:.9rem;color:var(--muted);margin-top:4px}
+.tile .todo b{color:var(--ink)}
+.chain{display:flex;gap:6px;margin:8px 0}
+.chain i{flex:1;height:16px;border-radius:8px;background:var(--line)}
+.chain i.f{background:var(--sun)}
+.gift-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+#amy-sync{font-size:.8rem;color:var(--muted)}
+</style></head>
+<body><div class="wrap">
+  <div class="hero"><div class="av">🌈</div><div class="grow"><h1>Góc học của Amy</h1><div class="muted small" id="date"></div></div>
+    <button class="btn ghost sm" id="mom" aria-label="Cài đặt của mẹ">⚙️</button></div>
+
+  <div class="card" id="streak"></div>
+
+  <div class="tiles">
+    <a class="tile zh" href="chinese/"><div class="ic han">中</div><div><h2>Super Chinese</h2><div class="todo" id="t-zh">…</div></div></a>
+    <a class="tile ma" href="math/"><div class="ic">123</div><div><h2>Super Math</h2><div class="todo" id="t-ma">…</div></div></a>
+    <a class="tile vi" href="viet/"><div class="ic">Aa</div><div><h2>Tiếng Việt: Đánh vần &amp; Luyện đọc</h2><div class="todo" id="t-vi">…</div></div></a>
+  </div>
+
+  <div class="card" style="margin-top:14px">
+    <h3>🎡 Vòng quay thưởng</h3>
+    <p class="small muted" style="margin:6px 0">Mỗi bài học xong, Amy được 1 lượt quay. Nút quà 🎁 ở góc dưới bên phải – mẹ nhập PIN để mở cho bé quay.</p>
+    <div class="bank" id="bank" style="justify-content:flex-start"></div>
+  </div>
+  <p id="amy-sync"></p>
+</div>
+<script src="common.js"></script>
+<script>
+const GIFTS=["🎪 Đi nhà banh","🍗 Ăn gà rán","🍦 Ăn kem","🧸 Mua 1 món đồ chơi"];
+let ZH=[],ZS=[],MA=[],VI=[];
+const DOWS=["Chủ nhật","Thứ hai","Thứ ba","Thứ tư","Thứ năm","Thứ sáu","Thứ bảy"];
+function render(){
+  const t=A.today();document.getElementById("date").textContent=DOWS[A.dow(t)]+", "+A.fmt(t)+(A.dow(t)===0?" · Chủ nhật nghỉ, học bù nếu còn bài":"");
+  // Chinese
+  const zNext=ZH.find(l=>l.ready&&!A.isDone("zh-"+String(l.n).padStart(2,"0")));
+  const zNew=A.all("done:zh-").some(r=>r.d===t&&!r.review);
+  const revT=A.all("srs:zh-").filter(r=>r.last===t&&r.n>0).length;const due=Math.min(A.srsDue("zh-").length,Math.max(0,3-revT))+Math.min(A.srsDue("zs-").length,2);
+  const sNext=ZS.find(d=>!A.isDone(d.key));
+  let zh=[];
+  if(zNew)zh.push("✅ Đã học bài truyện mới hôm nay");else if(zNext)zh.push(`Bài truyện: <b>${zNext.n}. ${A.esc(zNext.zh)}</b>`);else zh.push("Bài truyện mới đang được chuẩn bị");
+  if(due)zh.push(`Ôn tập: <b>${due} bài</b>`);
+  if(sNext)zh.push(`Luyện nói: <b>Ngày ${sNext.d} – ${A.esc(sNext.vi)}</b>`);
+  document.getElementById("t-zh").innerHTML=zh.join("<br>");
+  const mNext=MA.find(d=>!A.isDone(d.key));
+  document.getElementById("t-ma").innerHTML=mNext?`${A.all("done:ma-").some(r=>r.d===t)?"✅ Đã học hôm nay · tiếp theo: ":""}<b>Ngày ${mNext.n}/100 – ${A.esc(mNext.title)}</b>`:"🎓 Hoàn thành 100 ngày!";
+  const vNext=VI.find(p=>!A.isDone(p.key));
+  document.getElementById("t-vi").innerHTML=vNext?`${A.all("done:vi-").concat(A.all("done:ld-")).some(r=>r.d===t)?"✅ Đã học hôm nay · tiếp theo: ":""}<b>${A.esc(vNext.book)} trang ${vNext.page}</b> – ${A.esc(vNext.label)}`:"🎓 Đã học hết 2 cuốn!";
+  // streak & big gift
+  const s=A.streak(),inBlock=s%5===0&&s>0?5:s%5;
+  const lastGift=A.all("gift:").sort((a,b)=>b.t-a.t)[0];
+  const giftDue=s>0&&s%5===0&&!(lastGift&&lastGift.streak===s&&lastGift.d>=A.addDays(t,-7));
+  const today3=["zh","ma","vi"].map(x=>A.subjDoneToday(x));
+  document.getElementById("streak").innerHTML=`<div class="row"><h3 class="grow">🔥 Chuỗi ngày học: ${s} ngày</h3><span class="pill">Hôm nay ${today3.filter(Boolean).length}/3 môn</span></div>
+    <div class="chain">${[0,1,2,3,4].map(i=>`<i class="${i<inBlock?"f":""}"></i>`).join("")}</div>
+    <div class="small muted">Học đủ cả 3 môn trong ngày = 1 ngày. Đủ <b>5 ngày liên tiếp</b> (Chủ nhật không tính) → quà lớn!</div>
+    ${giftDue?`<div style="margin-top:10px"><b>🎁 Amy được QUÀ LỚN! Mẹ chọn 1 quà:</b><div class="gift-list">${GIFTS.map(g=>`<button class="btn sun sm" data-gift="${g}">${g}</button>`).join("")}</div></div>`:""}
+    ${lastGift?`<div class="small muted" style="margin-top:6px">Quà lớn gần nhất: ${A.esc(lastGift.g)} (${A.fmt(lastGift.d)})</div>`:""}`;
+  const b=A.bank();document.getElementById("bank").innerHTML=`<span class="pill">🎡 ${A.tokens()} lượt quay</span><span class="pill">⭐ ${b.stk} stickers</span><span class="pill">📱 ${b.min} phút điện thoại</span>`;
+}
+document.addEventListener("click",async e=>{
+  const g=e.target.closest("[data-gift]");
+  if(g){if(await A.askPin("Mẹ xác nhận tặng quà lớn")){A.put("gift:"+Date.now(),{d:A.today(),g:g.dataset.gift,streak:A.streak()});A.confetti()}}
+});
+document.getElementById("mom").onclick=async()=>{
+  if(!(await A.askPin("Cài đặt của mẹ")))return;const c=A.syncCfg()||{};
+  const m=A.modal(`<h2>⚙️ Cài đặt của mẹ</h2>
+    <p class="small muted">Đồng bộ tiến độ qua Google Sheet (dán link Apps Script /exec và mã SYNC_KEY). Xem hướng dẫn trong file <a href="AmySync.gs" target="_blank">AmySync.gs</a>.</p>
+    <label class="small">Link Apps Script</label><input id="s-url" style="width:100%;min-height:44px;border-radius:12px;border:2px solid var(--line);padding:8px;font:inherit;background:var(--paper);color:var(--ink)" value="${A.esc(c.url||"")}" placeholder="https://script.google.com/macros/s/…/exec">
+    <label class="small">SYNC_KEY</label><input id="s-key" style="width:100%;min-height:44px;border-radius:12px;border:2px solid var(--line);padding:8px;font:inherit;background:var(--paper);color:var(--ink)" value="${A.esc(c.key||"")}">
+    <div class="row" style="margin-top:12px"><button class="btn vi" id="s-save">Lưu &amp; đồng bộ</button><button class="btn ghost" id="s-test">Thử kết nối</button><button class="btn ghost" id="s-pin">Đổi PIN</button></div>
+    <div class="fb" id="s-fb"></div>`);
+  A.$("#s-save",m).onclick=()=>{A.setSyncCfg({url:A.$("#s-url",m).value.trim(),key:A.$("#s-key",m).value.trim()});A.$("#s-fb",m).textContent="Đã lưu. Đang đồng bộ…"};
+  A.$("#s-test",m).onclick=async()=>{localStorage.setItem("amy-sync-v1",JSON.stringify({url:A.$("#s-url",m).value.trim(),key:A.$("#s-key",m).value.trim()}));
+    const f=A.$("#s-fb",m);try{await A.call({action:"ping"});f.className="fb ok";f.textContent="Kết nối tốt ✓"}catch(err){f.className="fb no";f.textContent="Chưa kết nối được ("+err.message+")"}};
+  A.$("#s-pin",m).onclick=()=>{A.del("cfg:pin");m.remove();A.askPin()};
+};
+A.ready(async()=>{
+  try{const [z,s,ma,v]=await Promise.all(["chinese/zh/lessons.json","chinese/speaking.json","math/days.json","viet/pages.json"].map(A.loadJSON));
+    ZH=z.lessons;ZS=s.days;MA=ma.days;VI=v}catch(e){console.error(e)}
+  render();A.onChange(render);
+});
+</script>
+</body></html>

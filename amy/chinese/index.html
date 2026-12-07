@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Super Chinese · Amy</title>
+<meta name="robots" content="noindex"><meta name="theme-color" content="#E5484D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Lexend:wght@600;700;800&family=Noto+Sans+SC:wght@500;700&display=swap">
+<link rel="stylesheet" href="../common.css">
+<style>
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+.tabs button{min-height:54px;border-radius:16px;border:3px solid var(--zh-soft);background:var(--card);color:var(--ink);font:700 1.05rem var(--f);cursor:pointer}
+.tabs button.on{background:var(--zh);border-color:var(--zh);color:#fff}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.lcard{background:var(--card);border-radius:16px;padding:8px;box-shadow:var(--sh);text-align:left;border:3px solid transparent;cursor:pointer;font:inherit;color:var(--ink)}
+.lcard img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;background:var(--zh-soft)}
+.lcard .ph{width:100%;aspect-ratio:16/10;border-radius:10px;background:var(--zh-soft);display:grid;place-items:center;font-size:2rem}
+.lcard .t{font-weight:700;font-size:.95rem;margin-top:4px}
+.lcard.today{border-color:var(--zh)}
+.lcard[disabled]{opacity:.55;cursor:default}
+.today-list{display:grid;gap:8px}
+.tbtn{display:flex;align-items:center;gap:10px;padding:10px;border-radius:16px;background:var(--zh-soft);border:0;font:inherit;color:var(--ink);text-align:left;cursor:pointer;min-height:60px}
+.tbtn .b{width:44px;height:44px;border-radius:12px;background:var(--zh);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.tbtn.done{background:var(--vi-soft)} .tbtn.done .b{background:var(--ok)}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:6px}
+.dgrid button{min-height:52px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 1rem var(--f);cursor:pointer}
+.dgrid button.ok{background:var(--vi-soft);border-color:var(--ok)}
+.dgrid button.rv{background:var(--sun-soft)}
+.dgrid button.cur{border-color:var(--zh);border-width:3px}
+.unit-h{font:700 .9rem var(--f);color:var(--muted);margin:12px 0 6px}
+</style></head>
+<body><div class="wrap">
+  <div class="top"><a class="back" href="../" aria-label="Về trang chính">←</a><h1>Super Chinese <span class="han" style="color:var(--zh)">中文</span></h1></div>
+  <div id="home">
+    <div class="tabs"><button data-tab="story" class="on">📚 Bài truyện</button><button data-tab="talk">🗣️ Luyện nói</button></div>
+    <div id="pane-story"></div>
+    <div id="pane-talk" hidden></div>
+  </div>
+  <div id="lesson" hidden></div>
+</div>
+<script src="../common.js"></script>
+<script src="games.js"></script>
+<script>
+const {esc,$,$$,shuf,pick}=A;
+const MAX_REV=3;
+let ZH=[],ZS=null,TAB=localStorage.getItem("zh-tab")||"story";
+const kz=n=>"zh-"+String(n).padStart(2,"0");
+const fixImg=it=>Object.assign({},it,{img:it.img?it.img:""});   // lessons.json paths are relative to this folder (zh/Lxx/..)
+
+/* ---------------- home ---------------- */
+function home(){
+  $("#lesson").hidden=true;$("#home").hidden=false;
+  $$(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.tab===TAB));
+  $("#pane-story").hidden=TAB!=="story";$("#pane-talk").hidden=TAB!=="talk";
+  TAB==="story"?storyHome():talkHome();
+}
+function storyHome(){
+  const t=A.today();const next=ZH.find(l=>l.ready&&!A.isDone(kz(l.n)));
+  const newToday=A.all("done:zh-").find(r=>r.d===t&&!r.review&&!r.legacy);
+  const revToday=A.all("srs:zh-").filter(r=>r.last===t&&r.n>0);const allDue=A.srsDue("zh-");const due=allDue.slice(0,Math.max(0,MAX_REV-revToday.length));
+  let html=`<div class="card"><h2>Hôm nay học gì?</h2><p class="small muted" style="margin:4px 0 10px">Mỗi ngày 1 bài truyện mới + ôn bài cũ (mỗi bài ôn 7 lần theo lịch rồi nghỉ).</p><div class="today-list">`;
+  if(newToday){const l=ZH.find(x=>kz(x.n)===newToday.id.slice(5));html+=`<button class="tbtn done" data-open="${l.n}"><span class="b">✓</span><span>Bài mới: <b>${l.n}. ${esc(l.zh)}</b> – đã học xong</span></button>`}
+  else if(next)html+=`<button class="tbtn" data-open="${next.n}"><span class="b">${next.n}</span><span>Bài mới: <b class="han">${esc(next.zh)}</b> <span class="muted">${esc(next.py)}</span><br><span class="small">${esc(next.vi)}</span></span></button>`;
+  else html+=`<div class="small muted">Bài truyện mới đang được chuẩn bị – trong lúc chờ, con ôn bài cũ và học phần Luyện nói nhé.</div>`;
+  due.forEach(r=>{const l=ZH.find(x=>kz(x.n)===r.key);if(l)html+=`<button class="tbtn" data-review="${l.n}"><span class="b">🔁</span><span>Ôn bài <b>${l.n}. <span class="han">${esc(l.zh)}</span></b><br><span class="small muted">Lần ôn ${r.n+1}/7</span></span></button>`});
+  revToday.forEach(r=>{const l=ZH.find(x=>kz(x.n)===r.id.slice(4));if(l)html+=`<button class="tbtn done" data-review="${l.n}"><span class="b">✓</span><span>Đã ôn bài ${l.n}. <span class="han">${esc(l.zh)}</span> (lần ${r.n}/7)</span></button>`});
+  if(allDue.length>due.length)html+=`<div class="small muted">Còn ${allDue.length-due.length} bài ôn khác – để dành cho những ngày sau (mỗi ngày tối đa ${MAX_REV} bài ôn).</div>`;
+  html+=`</div></div><h2 style="margin:6px 0 10px">Tất cả bài truyện</h2><div class="lgrid">`;
+  ZH.forEach(l=>{const k=kz(l.n),d=A.isDone(k),s=A.get("srs:"+k);
+    const cover=l.ready&&l.vocab&&l.vocab[0]?`<img src="${esc(l.vocab[0].img)}" alt="" loading="lazy">`:`<div class="ph">${l.ready?"📖":"⏳"}</div>`;
+    html+=`<button class="lcard ${next&&next.n===l.n?"today":""}" ${l.ready?`data-open="${l.n}"`:"disabled"}>${cover}<div class="t">${l.n}. <span class="han">${esc(l.zh)}</span></div>
+      <div class="small muted">${l.ready?(d?`✅ Đã học${s?` · ôn ${s.n}/7`:""}`:esc(l.vi||l.en)):"Đang chuẩn bị"}</div></button>`});
+  $("#pane-story").innerHTML=html+`</div>`;
+}
+function talkHome(){
+  const days=ZS.days;const next=days.find(d=>!A.isDone(d.key));const due=A.srsDue("zs-").slice(0,Math.max(0,2-A.all("srs:zs-").filter(r=>r.last===A.today()&&r.n>0).length));
+  let html=`<div class="card"><h2>Luyện nói mỗi ngày (15–20 phút)</h2><p class="small muted" style="margin:4px 0 10px">Từ cơ bản đến nâng cao: xem video → học bài → tự giới thiệu → kiểm tra (đạt ≥70%). Mỗi 6 ngày có 1 ngày ôn tập & kiểm tra.</p><div class="today-list">`;
+  if(next)html+=`<button class="tbtn" data-day="${next.d}"><span class="b">${next.d}</span><span>Ngày ${next.d}: <b>${esc(next.vi)}</b><br><span class="small muted">${esc(next.unit)}</span></span></button>`;
+  else html+=`<div>🎓 Con đã học xong 60 ngày Luyện nói!</div>`;
+  due.forEach(r=>{const d=days.find(x=>x.key===r.key);if(d)html+=`<button class="tbtn" data-rday="${d.d}"><span class="b">🔁</span><span>Ôn ngày ${d.d}: ${esc(d.vi)}<br><span class="small muted">Lần ôn ${r.n+1}/7</span></span></button>`});
+  html+=`</div></div><div class="card">`;let unit="";
+  days.forEach(d=>{if(d.unit!==unit){if(unit)html+=`</div>`;unit=d.unit;html+=`<div class="unit-h">${esc(unit)}</div><div class="dgrid">`}
+    html+=`<button class="${A.isDone(d.key)?"ok":""} ${d.review?"rv":""} ${next&&next.d===d.d?"cur":""}" data-day="${d.d}" title="${esc(d.vi)}">${d.review?"⭐":d.d}</button>`});
+  $("#pane-talk").innerHTML=html+`</div></div>`;
+}
+
+/* ---------------- story lesson ---------------- */
+function storySteps(l,review){
+  const V=l.vocab.map(fixImg);
+  const steps=[
+    {id:"video",t:"1. Video",run:b=>{b.innerHTML=`${A.yt(new URL(l.video).searchParams.get("v"))}<p class="small muted" style="margin:10px 0">Xem video 2–3 lần, chỉ vào hình và nói theo nhé.</p>
+       <div class="row"><span class="grow">Số lần xem: <b data-c>0</b></span><button class="btn ghost" data-plus>+1 lần xem</button><button class="btn sun" data-ok disabled>Xem xong ✓</button></div>`;
+       let c=0;$("[data-plus]",b).onclick=()=>{c++;$("[data-c]",b).textContent=c;$("[data-ok]",b).disabled=c<2};$("[data-ok]",b).onclick=()=>next()}},
+    {id:"flash",t:"2. Thẻ từ",run:b=>G.flash(b,V,next)},
+    {id:"bubble",t:"3. Bong bóng",run:b=>G.bubbles(b,V,next)},
+    {id:"pinyin",t:"4. Pinyin",run:b=>G.mcq(b,G.qPinyin(V).slice(0,review?5:8),function again(r){r==null?G.mcq(b,G.qPinyin(V).slice(0,review?5:8),again):next()})},
+    {id:"hanzi",t:"5. Chữ Hán",run:b=>G.mcq(b,G.qHanzi(V).slice(0,review?5:8),function again(r){r==null?G.mcq(b,G.qHanzi(V).slice(0,review?5:8),again):next()})},
+    {id:"order",t:"6. Ghép câu",run:b=>G.order(b,shuf(l.phrases).slice(0,review?3:6),next)},
+    {id:"talk",t:"7. Nói",run:b=>{
+       const mm=l.mindmap?G.mindmap(l.mindmap.center,l.mindmap.branches.map(i=>V[i]).filter(Boolean)):G.mindmap({zh:l.zh,py:l.py,vi:l.vi},V);
+       const lines=shuf(l.phrases).slice(0,review?2:4).map(p=>{const zh=p.words.map(w=>w.zh).join("");const w0=V.find(v=>p.words.some(w=>w.zh===v.zh));
+         return{zh,py:p.words.map(w=>w.py).join(" "),vi:p.vi,img:w0&&w0.img}});
+       b.innerHTML=`<h3>Sơ đồ tư duy – chạm để nghe</h3>${mm}<p class="small muted" style="margin:10px 0">Nhìn hình, nói câu theo mẫu của video. Bé nói, máy (hoặc AI) chấm điểm.</p><div data-sp></div>`;
+       G.speak($("[data-sp]",b),lines,next,{pass:55})}}
+  ];
+  if(!review)return steps;
+  const drop=Math.random()<.5?"pinyin":"hanzi";
+  return steps.filter(s=>["flash","bubble","pinyin","hanzi","talk"].includes(s.id)&&s.id!==drop);
+  function next(){runner.next()}
+}
+let runner=null;
+function openStory(n,review){
+  const l=ZH.find(x=>x.n===n);if(!l||!l.ready)return;
+  const steps=storySteps(l,review);
+  runLesson({key:kz(n),title:`${l.n}. <span class="han">${esc(l.zh)}</span> <span class="small muted">${esc(l.py)} · ${esc(l.vi)}</span>`,steps,review,
+    finish:()=>{if(review){A.srsReview(kz(n));A.put("tok:"+kz(n)+"-r"+Date.now(),{d:A.today()});A.toast("🔁 Ôn xong! Thêm 1 lượt quay 🎡");A.confetti()}
+      else{A.done(kz(n));A.srsStart(kz(n))}}});
+}
+
+/* ---------------- speaking day ---------------- */
+function unitOf(d){return ZS.days.filter(x=>x.unit===d.unit&&!x.review)}
+function earlierWords(d){return ZS.days.filter(x=>x.d<d.d&&!x.review).flatMap(x=>x.words)}
+function makeTest(d){
+  const cur=d.review?unitOf(d).flatMap(x=>x.words):d.words;const sents=d.review?unitOf(d).flatMap(x=>x.sents):d.sents;
+  const old=shuf(earlierWords(d).filter(w=>!cur.some(c=>c.zh===w.zh))).slice(0,d.review?3:2);
+  const pool=dedupe(cur.concat(old));const n=d.review?12:8;
+  const gens=shuf([G.qListen,G.qMeaning,G.qHanzi,G.qPinyin]);let qs=[];
+  gens.forEach(g=>qs=qs.concat(g(pool).slice(0,Math.ceil(n/3))));
+  if(sents.length>=2)qs=qs.concat(G.qSentence(dedupeS(sents.concat(earlierS(d)).slice(0,6))).slice(0,2));
+  return shuf(qs).slice(0,n);
+}
+const dedupe=a=>a.filter((x,i)=>a.findIndex(y=>y.zh===x.zh)===i);
+const dedupeS=a=>a.filter((x,i)=>a.findIndex(y=>y.zh===x.zh)===i);
+function earlierS(d){return shuf(ZS.days.filter(x=>x.d<d.d&&!x.review).flatMap(x=>x.sents)).slice(0,4)}
+function openDay(dn,review){
+  const d=ZS.days.find(x=>x.d===dn);if(!d)return;
+  const words=d.review?dedupe(unitOf(d).flatMap(x=>x.words)):d.words;
+  const present=d.review?unitOf(d).flatMap(x=>x.present):d.present;
+  const yt=`https://www.youtube.com/results?search_query=${encodeURIComponent(d.yt||d.unit+" chinese for kids")}`;
+  let steps;
+  if(review){steps=[
+    {id:"flash",t:"Ôn thẻ từ",run:b=>G.flash(b,words,()=>runner.next())},
+    {id:"quiz",t:"Đố nhanh",run:b=>{const go=()=>G.mcq(b,shuf(G.qListen(words).concat(G.qMeaning(words))).slice(0,6),r=>r==null?go():runner.next());go()}},
+    {id:"talk",t:"Nói lại",run:b=>G.speak(b,present,()=>runner.next())}]}
+  else if(d.review){steps=[
+    {id:"flash",t:"1. Ôn từ cả bài",run:b=>G.flash(b,words,()=>runner.next())},
+    {id:"bubble",t:"2. Bong bóng",run:b=>G.bubbles(b,words,()=>runner.next())},
+    {id:"talk",t:"3. Tự giới thiệu",run:b=>G.speak(b,dedupeS(present),()=>runner.next(),{intro:"Nói lại các câu tự giới thiệu của cả bài."})},
+    {id:"test",t:"4. Kiểm tra",run:b=>testStep(b,d)}]}
+  else{steps=[
+    {id:"video",t:"1. Video",run:b=>{G.slideshow(b,words.concat(d.sents),()=>runner.next());b.insertAdjacentHTML("beforeend",`<p class="small muted" style="text-align:center;margin-top:10px">Muốn xem thêm? <a href="${yt}" target="_blank" rel="noopener">Tìm video về chủ đề này trên YouTube ↗</a> (mẹ xem cùng bé)</p>`)}},
+    {id:"learn",t:"2. Học bài",run:b=>{let part=0;const go=()=>{part++;
+        if(part===1)G.flash(b,words,go);else if(part===2)G.bubbles(b,words,go);else if(part===3)G.speak(b,words.concat(d.sents),go,{intro:"Nghe và nói theo từng từ, từng câu."});else runner.next()};go()}},
+    {id:"present",t:"3. Tự giới thiệu",run:b=>{b.innerHTML=`<div class="card" style="background:var(--zh-soft)"><b>Mẫu câu hôm nay</b>${d.sents.map(s=>`<div style="margin-top:6px"><span class="han" style="font-size:1.3rem">${esc(s.zh)}</span><br><span style="color:var(--zh)">${esc(s.py)}</span> · ${esc(s.vi)}</div>`).join("")}</div><div data-sp></div>`;
+        G.speak($("[data-sp]",b),present,()=>runner.next(),{intro:"Bây giờ con tự giới thiệu theo mẫu nhé!"})}},
+    {id:"test",t:"4. Kiểm tra",run:b=>testStep(b,d)}]}
+  runLesson({key:d.key,title:`Ngày ${d.d}: ${esc(d.vi)} <span class="small muted">${esc(d.unit)}</span>`,steps,review,
+    finish:()=>{if(review){A.srsReview(d.key);A.put("tok:"+d.key+"-r"+Date.now(),{d:A.today()});A.toast("🔁 Ôn xong! Thêm 1 lượt quay 🎡");A.confetti()}else{A.done(d.key);A.srsStart(d.key)}}});
+}
+function testStep(b,d){
+  const go=(n=1)=>{b.innerHTML="";const head=document.createElement("p");head.className="small muted";head.textContent=`Bài kiểm tra ${n>1?"(đề số "+n+") ":""}– cần đúng từ 70% để qua ngày.`;
+    const box=document.createElement("div");b.append(head,box);
+    G.mcq(box,makeTest(d),(r,why)=>{if(why==="retry")return go(n+1);if(why==="again")return go(n+1);A.put("test:"+d.key+"-"+Date.now(),{d:A.today(),score:Math.round(r*100)});runner.next()},{pass:.7})};
+  go();
+}
+
+/* ---------------- generic lesson runner with step tabs ---------------- */
+function runLesson({key,title,steps,review,finish}){
+  $("#home").hidden=true;const L=$("#lesson");L.hidden=false;
+  const stKey="step:"+key+(review?":r":"");const saved=A.get(stKey);const okSet=new Set(saved&&saved.d===A.today()?saved.ok:[]);
+  let cur=steps.findIndex(s=>!okSet.has(s.id));if(cur<0)cur=0;
+  L.innerHTML=`<div class="row" style="margin-bottom:10px"><button class="btn ghost sm" data-home>← Danh sách</button><span class="pill">${review?"🔁 Ôn tập":"Bài mới"}</span></div>
+    <h2 style="margin-bottom:10px">${title}</h2><div class="steps" data-steps></div><div class="card" data-body></div>`;
+  $("[data-home]",L).onclick=()=>{speechSynthesis.cancel();home();scrollTo(0,0)};
+  const paintTabs=()=>{$("[data-steps]",L).innerHTML=steps.map((s,i)=>`<button class="${i===cur?"on":""} ${okSet.has(s.id)?"ok":""}" data-i="${i}">${s.t}</button>`).join("");
+    $$("[data-steps] button",L).forEach(b=>b.onclick=()=>{cur=+b.dataset.i;show()})};
+  const show=()=>{paintTabs();const body=$("[data-body]",L);body.innerHTML="";steps[cur].run(body);$("[data-steps] .on",L)?.scrollIntoView({inline:"center",block:"nearest"})};
+  runner={next(){okSet.add(steps[cur].id);A.put(stKey,{d:A.today(),ok:[...okSet]});
+    if(steps.every(s=>okSet.has(s.id))){finish();A.del(stKey);
+      $("[data-body]",L).innerHTML=`<div class="end"><div class="stars">🏆</div><h2>Hoàn thành! 太棒了！</h2><p class="muted">Con giỏi lắm. Nhờ mẹ mở vòng quay 🎁 ở góc dưới nhé!</p><button class="btn zh" data-back>Về danh sách</button></div>`;
+      paintTabs();$("[data-back]",L).onclick=home;return}
+    cur=steps.findIndex(s=>!okSet.has(s.id));show();scrollTo({top:0,behavior:"smooth"})}};
+  show();scrollTo(0,0);
+}
+
+/* ---------------- events & boot ---------------- */
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-tab]");if(t){TAB=t.dataset.tab;localStorage.setItem("zh-tab",TAB);home();return}
+  const o=e.target.closest("[data-open]");if(o){const n=+o.dataset.open;const due=A.srsDue("zh-").some(r=>r.key===kz(n));openStory(n,A.isDone(kz(n))&&due);return}
+  const r=e.target.closest("[data-review]");if(r){openStory(+r.dataset.review,true);return}
+  const d=e.target.closest("[data-day]");if(d){openDay(+d.dataset.day,false);return}
+  const rd=e.target.closest("[data-rday]");if(rd){openDay(+rd.dataset.rday,true);return}
+});
+A.ready(async()=>{
+  try{const [z,s]=await Promise.all([A.loadJSON("zh/lessons.json"),A.loadJSON("speaking.json")]);ZH=z.lessons;ZS=s}
+  catch(e){$("#pane-story").innerHTML=`<div class="card">Không tải được bài học. Tải lại trang nhé.</div>`;return}
+  const q=new URLSearchParams(location.search);if(q.get("tab"))TAB=q.get("tab");
+  home();A.onChange(()=>{if(!$("#home").hidden)home()});
+});
+</script>
+</body></html>

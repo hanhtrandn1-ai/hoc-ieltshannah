@@ -1,0 +1,2305 @@
+{
+"days": [
+{
+"title": "Đếm từ 1 đến 5",
+"video": {
+"id": "uGL7xYEVeaY",
+"title": "Count to 10",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Giơ ngón tay đếm 1 đến 5 cùng mẹ.",
+"Đếm số muỗng, số ghế trong nhà."
+],
+"ex": [
+{
+"t": "count",
+"n": 8,
+"min": 1,
+"max": 5
+}
+],
+"n": 1,
+"key": "ma-001"
+},
+{
+"title": "Nhận biết số 1–5",
+"video": {
+"id": "lAQ2HTqTl2w",
+"title": "Show Numbers",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Mẹ viết số 1–5 lên giấy, bé chỉ và đọc.",
+"Bé xếp đúng số đồ chơi cạnh mỗi số."
+],
+"ex": [
+{
+"t": "match",
+"n": 8,
+"min": 1,
+"max": 5
+}
+],
+"n": 2,
+"key": "ma-002"
+},
+{
+"title": "Đếm từ 1 đến 10",
+"video": {
+"id": "Nh1QeH7PL5Y",
+"title": "Chicken Count",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Đếm 10 bước chân khi đi.",
+"Đếm 10 hạt đậu bỏ vào chén."
+],
+"ex": [
+{
+"t": "count",
+"n": 8,
+"min": 3,
+"max": 10
+}
+],
+"n": 3,
+"key": "ma-003"
+},
+{
+"title": "Khung 10 ô",
+"video": {
+"q": "ten frame song for kids"
+},
+"talk": [
+"Vẽ khung 10 ô, bé đặt nắp chai vào từng ô.",
+"Hỏi: còn mấy ô trống?"
+],
+"ex": [
+{
+"t": "tenframe",
+"n": 8,
+"min": 1,
+"max": 10
+}
+],
+"n": 4,
+"key": "ma-004"
+},
+{
+"title": "Nhận biết số 6–10",
+"video": {
+"id": "lAQ2HTqTl2w",
+"title": "Show Numbers",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Đọc số nhà, số trên lịch.",
+"Bé tìm số 6, 7, 8, 9, 10 trong sách."
+],
+"ex": [
+{
+"t": "match",
+"n": 8,
+"min": 6,
+"max": 10
+}
+],
+"n": 5,
+"key": "ma-005"
+},
+{
+"title": "Số 0 – không có gì",
+"video": {
+"q": "number zero song for kids"
+},
+"talk": [
+"Chén không có kẹo nào là 0 cái kẹo.",
+"Mẹ cất hết đồ chơi: còn 0 cái."
+],
+"ex": [
+{
+"t": "count",
+"n": 8,
+"min": 0,
+"max": 5
+}
+],
+"n": 6,
+"key": "ma-006"
+},
+{
+"title": "Thêm 1",
+"video": {
+"id": "t8rIqxyfEmI",
+"title": "One More",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Có 3 quả, thêm 1 quả là mấy?",
+"Đếm bậc thang, mỗi bước thêm 1."
+],
+"ex": [
+{
+"t": "after",
+"n": 8,
+"min": 0,
+"max": 9
+}
+],
+"n": 7,
+"key": "ma-007"
+},
+{
+"title": "Bớt 1",
+"video": {
+"id": "5Dd4tt-ICxI",
+"title": "One Less",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Có 5 cái bánh, ăn 1 cái còn mấy?",
+"Đếm lùi 5, 4, 3, 2, 1, 0 rồi nhảy lên!"
+],
+"ex": [
+{
+"t": "before",
+"n": 8,
+"min": 1,
+"max": 10
+}
+],
+"n": 8,
+"key": "ma-008"
+},
+{
+"title": "Đếm xuôi và đếm ngược",
+"video": {
+"id": "mb5n2o-NWSQ",
+"title": "Counting forward and backward",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Đếm lên 1–10 rồi đếm lùi 10–1.",
+"Chơi phóng tên lửa: 10, 9, 8… 0!"
+],
+"ex": [
+{
+"t": "seq",
+"n": 4,
+"max": 10,
+"step": 1
+},
+{
+"t": "seq",
+"n": 4,
+"max": 10,
+"step": 1,
+"back": 1
+}
+],
+"n": 9,
+"key": "ma-009"
+},
+{
+"title": "Tìm số còn thiếu",
+"video": {
+"id": "mb5n2o-NWSQ",
+"title": "Counting forward and backward",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Mẹ đọc 1, 2, …, 4 – bé điền số thiếu.",
+"Xếp thẻ số 1–10 theo thứ tự."
+],
+"ex": [
+{
+"t": "seq",
+"n": 8,
+"max": 10,
+"step": 1
+}
+],
+"n": 10,
+"key": "ma-010"
+},
+{
+"title": "Ôn tập: số đến 10",
+"video": {
+"id": "Nh1QeH7PL5Y",
+"title": "Chicken Count",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Đếm đồ vật màu đỏ trong phòng.",
+"Bé tự đọc số trên điều khiển TV."
+],
+"ex": [
+{
+"t": "count",
+"n": 3,
+"min": 1,
+"max": 10
+},
+{
+"t": "tenframe",
+"n": 2,
+"min": 1,
+"max": 10
+},
+{
+"t": "after",
+"n": 3,
+"min": 0,
+"max": 9
+}
+],
+"n": 11,
+"key": "ma-011"
+},
+{
+"title": "To và nhỏ",
+"video": {
+"id": "6GhrVUnfwsw",
+"title": "Big and Small",
+"channel": ""
+},
+"talk": [
+"Tìm cái chén to và cái chén nhỏ.",
+"Ai to hơn: bố hay Amy?"
+],
+"ex": [
+{
+"t": "size",
+"n": 8
+}
+],
+"n": 12,
+"key": "ma-012"
+},
+{
+"title": "Dài và ngắn",
+"video": {
+"q": "long and short song for kids"
+},
+"talk": [
+"So 2 cây bút: cây nào dài hơn?",
+"So tóc mẹ và tóc bé."
+],
+"ex": [
+{
+"t": "length",
+"n": 8,
+"mode": "long"
+}
+],
+"n": 13,
+"key": "ma-013"
+},
+{
+"title": "Cao và thấp",
+"video": {
+"q": "tall and short song for kids"
+},
+"talk": [
+"Đứng cạnh nhau: ai cao hơn?",
+"Cái cây nào cao hơn cái nhà?"
+],
+"ex": [
+{
+"t": "length",
+"n": 8,
+"mode": "tall"
+}
+],
+"n": 14,
+"key": "ma-014"
+},
+{
+"title": "Nặng và nhẹ",
+"video": {
+"q": "heavy and light for kids"
+},
+"talk": [
+"Cầm quả cam và chiếc lá: cái nào nặng hơn?",
+"Nhấc cặp sách và cuốn vở."
+],
+"ex": [
+{
+"t": "weight",
+"n": 8
+}
+],
+"n": 15,
+"key": "ma-015"
+},
+{
+"title": "Nhóm nào nhiều hơn?",
+"video": {
+"id": "Vvu-_yXnh14",
+"title": "Comparing Numbers",
+"channel": ""
+},
+"talk": [
+"Chia kẹo 2 đĩa, đĩa nào nhiều hơn?",
+"Đếm bút đỏ và bút xanh."
+],
+"ex": [
+{
+"t": "compare",
+"n": 8,
+"mode": "more",
+"max": 6
+}
+],
+"n": 16,
+"key": "ma-016"
+},
+{
+"title": "Nhóm nào ít hơn?",
+"video": {
+"id": "Vvu-_yXnh14",
+"title": "Comparing Numbers",
+"channel": ""
+},
+"talk": [
+"Đĩa nào ít bánh hơn?",
+"Ai có ít đồ chơi hơn?"
+],
+"ex": [
+{
+"t": "compare",
+"n": 8,
+"mode": "less",
+"max": 8
+}
+],
+"n": 17,
+"key": "ma-017"
+},
+{
+"title": "Bằng nhau",
+"video": {
+"q": "equal groups for kids"
+},
+"talk": [
+"Mỗi người 1 cái muỗng – có bằng nhau không?",
+"Xếp 2 hàng nắp chai bằng nhau."
+],
+"ex": [
+{
+"t": "same",
+"n": 8,
+"max": 6
+}
+],
+"n": 18,
+"key": "ma-018"
+},
+{
+"title": "Số lớn hơn, số nhỏ hơn",
+"video": {
+"id": "xGvrG6049wE",
+"title": "Mr. Alligator",
+"channel": ""
+},
+"talk": [
+"7 và 4, số nào lớn hơn?",
+"Cá sấu luôn há miệng về phía số lớn."
+],
+"ex": [
+{
+"t": "cmpnum",
+"n": 4,
+"mode": "bigger",
+"max": 10
+},
+{
+"t": "cmpnum",
+"n": 4,
+"mode": "smaller",
+"max": 10
+}
+],
+"n": 19,
+"key": "ma-019"
+},
+{
+"title": "Dấu >, <, =",
+"video": {
+"id": "q4RiCfDvsGc",
+"title": "Mrs. Alligator",
+"channel": ""
+},
+"talk": [
+"Dùng tay làm miệng cá sấu ăn số lớn.",
+"Mẹ ghi 2 số, bé chọn dấu."
+],
+"ex": [
+{
+"t": "sign",
+"n": 8,
+"max": 10
+}
+],
+"n": 20,
+"key": "ma-020"
+},
+{
+"title": "Các hình cơ bản",
+"video": {
+"id": "pfRuLS-Vnjs",
+"title": "The Shapes Song",
+"channel": "KidsTV123"
+},
+"talk": [
+"Tìm đồ vật hình tròn trong nhà.",
+"Cửa sổ là hình gì?"
+],
+"ex": [
+{
+"t": "shape",
+"n": 8,
+"mode": "name"
+}
+],
+"n": 21,
+"key": "ma-021"
+},
+{
+"title": "Tìm hình",
+"video": {
+"id": "QaF84YHNQNg",
+"title": "Shape Up",
+"channel": ""
+},
+"talk": [
+"Vẽ hình theo lời mẹ đọc.",
+"Tìm hình tam giác trên áo."
+],
+"ex": [
+{
+"t": "shape",
+"n": 8,
+"mode": "find"
+}
+],
+"n": 22,
+"key": "ma-022"
+},
+{
+"title": "Hình quanh em",
+"video": {
+"id": "xIk76NbB4Wc",
+"title": "2D Shapes",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Bánh pizza hình gì? Tivi hình gì?",
+"Xếp que tăm thành hình vuông."
+],
+"ex": [
+{
+"t": "shape",
+"n": 4,
+"mode": "name"
+},
+{
+"t": "shape",
+"n": 4,
+"mode": "find"
+}
+],
+"n": 23,
+"key": "ma-023"
+},
+{
+"title": "Khối cầu, khối hộp, khối trụ, khối nón",
+"video": {
+"id": "1Xwcr8taHNU",
+"title": "3D Shapes Song",
+"channel": "The Singing Walrus"
+},
+"talk": [
+"Quả bóng là khối cầu, hộp sữa là khối hộp.",
+"Tìm 1 vật khối trụ trong bếp."
+],
+"ex": [
+{
+"t": "shape3d",
+"n": 8
+}
+],
+"n": 24,
+"key": "ma-024"
+},
+{
+"title": "Trên – dưới – trong – ngoài",
+"video": {
+"q": "position words song for kids"
+},
+"talk": [
+"Đặt gấu bông TRÊN bàn, DƯỚI ghế.",
+"Bé chui VÀO TRONG chăn rồi ra NGOÀI."
+],
+"ex": [
+{
+"t": "position",
+"n": 8
+}
+],
+"n": 25,
+"key": "ma-025"
+},
+{
+"title": "Bên trái – bên phải",
+"video": {
+"q": "left and right song for kids"
+},
+"talk": [
+"Giơ tay phải, giơ tay trái.",
+"Cái ly ở bên trái hay bên phải cái chén?"
+],
+"ex": [
+{
+"t": "leftright",
+"n": 8
+}
+],
+"n": 26,
+"key": "ma-026"
+},
+{
+"title": "Thứ nhất, thứ hai, thứ ba",
+"video": {
+"q": "ordinal numbers song for kids"
+},
+"talk": [
+"Xếp hàng 3 con thú: con nào đứng thứ nhất?",
+"Bé về đích thứ mấy?"
+],
+"ex": [
+{
+"t": "ordinal",
+"n": 8
+}
+],
+"n": 27,
+"key": "ma-027"
+},
+{
+"title": "Quy luật AB",
+"video": {
+"id": "EhkxM1d_LzI",
+"title": "Patterns",
+"channel": ""
+},
+"talk": [
+"Xếp muỗng – đũa – muỗng – đũa.",
+"Vỗ tay – dậm chân – vỗ tay – …?"
+],
+"ex": [
+{
+"t": "pattern",
+"n": 8,
+"mode": "AB"
+}
+],
+"n": 28,
+"key": "ma-028"
+},
+{
+"title": "Quy luật ABB, AAB, ABC",
+"video": {
+"id": "EhkxM1d_LzI",
+"title": "Patterns",
+"channel": ""
+},
+"talk": [
+"Xếp đỏ – xanh – xanh – đỏ – …",
+"Bé tự nghĩ 1 quy luật."
+],
+"ex": [
+{
+"t": "pattern",
+"n": 8,
+"mode": "mix"
+}
+],
+"n": 29,
+"key": "ma-029"
+},
+{
+"title": "Cái nào không cùng nhóm?",
+"video": {
+"q": "odd one out for kids"
+},
+"talk": [
+"Táo, chuối, cam, ô tô – cái nào khác?",
+"Phân loại đồ chơi theo màu."
+],
+"ex": [
+{
+"t": "oddone",
+"n": 8
+}
+],
+"n": 30,
+"key": "ma-030"
+},
+{
+"title": "Chia đôi bằng nhau",
+"video": {
+"q": "half for kids math"
+},
+"talk": [
+"Cắt bánh làm 2 phần bằng nhau.",
+"Gấp tờ giấy làm đôi."
+],
+"ex": [
+{
+"t": "half",
+"n": 8
+}
+],
+"n": 31,
+"key": "ma-031"
+},
+{
+"title": "Ôn tập: hình và vị trí",
+"video": {
+"id": "pfRuLS-Vnjs",
+"title": "The Shapes Song",
+"channel": "KidsTV123"
+},
+"talk": [
+"Tìm hình tròn ở trên bàn.",
+"Đồ chơi nào đứng thứ hai?"
+],
+"ex": [
+{
+"t": "shape",
+"n": 2,
+"mode": "name"
+},
+{
+"t": "position",
+"n": 3
+},
+{
+"t": "pattern",
+"n": 3,
+"mode": "mix"
+}
+],
+"n": 32,
+"key": "ma-032"
+},
+{
+"title": "Đo bằng ô vuông",
+"video": {
+"q": "measuring length for kids"
+},
+"talk": [
+"Đo cây bút bằng các cục tẩy.",
+"Bàn chân bé dài mấy nắp chai?"
+],
+"ex": [
+{
+"t": "measure",
+"n": 8,
+"max": 8
+}
+],
+"n": 33,
+"key": "ma-033"
+},
+{
+"title": "Số chẵn – số lẻ",
+"video": {
+"q": "even and odd song for kids"
+},
+"talk": [
+"Xếp đôi đôi: thừa 1 là số lẻ.",
+"Đếm đôi dép trong nhà."
+],
+"ex": [
+{
+"t": "evenodd",
+"n": 8,
+"max": 10
+}
+],
+"n": 34,
+"key": "ma-034"
+},
+{
+"title": "Ôn tổng hợp 1",
+"video": {
+"id": "Nh1QeH7PL5Y",
+"title": "Chicken Count",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Đếm và so sánh 2 nhóm đồ chơi.",
+"Kể tên 3 hình con biết."
+],
+"ex": [
+{
+"t": "count",
+"n": 2,
+"min": 5,
+"max": 10
+},
+{
+"t": "sign",
+"n": 2,
+"max": 10
+},
+{
+"t": "oddone",
+"n": 2
+},
+{
+"t": "evenodd",
+"n": 2,
+"max": 10
+}
+],
+"n": 35,
+"key": "ma-035"
+},
+{
+"title": "Phép cộng là gộp lại",
+"video": {
+"id": "rPVdItitgIU",
+"title": "Addition and Subtraction",
+"channel": ""
+},
+"talk": [
+"2 quả + 1 quả, gộp lại mấy quả?",
+"Dùng ngón tay làm phép cộng."
+],
+"ex": [
+{
+"t": "add",
+"n": 8,
+"max": 5
+}
+],
+"n": 36,
+"key": "ma-036"
+},
+{
+"title": "Cộng thêm 1",
+"video": {
+"id": "UqQ1VkBvuRs",
+"title": "Addition Action",
+"channel": ""
+},
+"talk": [
+"Số nào cộng 1 cũng là số đứng sau nó.",
+"4 + 1, 6 + 1 bằng mấy?"
+],
+"ex": [
+{
+"t": "add",
+"n": 8,
+"max": 8,
+"b": 1
+}
+],
+"n": 37,
+"key": "ma-037"
+},
+{
+"title": "Tách – gộp số 3 và 4",
+"video": {
+"id": "y1oa6o0fMKk",
+"title": "Number bonds to 5",
+"channel": ""
+},
+"talk": [
+"3 viên bi chia 2 tay: tay này 1, tay kia mấy?",
+"4 = 2 + 2 = 3 + 1."
+],
+"ex": [
+{
+"t": "bond",
+"n": 4,
+"total": 3
+},
+{
+"t": "bond",
+"n": 4,
+"total": 4
+}
+],
+"n": 38,
+"key": "ma-038"
+},
+{
+"title": "Tách – gộp số 5",
+"video": {
+"id": "zija7aVmziY",
+"title": "Number Pairs 5",
+"channel": ""
+},
+"talk": [
+"5 ngón tay: gập 2 ngón còn mấy?",
+"5 gồm 4 và 1, 3 và 2."
+],
+"ex": [
+{
+"t": "bond",
+"n": 8,
+"total": 5
+}
+],
+"n": 39,
+"key": "ma-039"
+},
+{
+"title": "Bạn của 5",
+"video": {
+"id": "wTgRu4E4vtc",
+"title": "Friends of 5",
+"channel": ""
+},
+"talk": [
+"Bạn của 3 là 2 vì 3 + 2 = 5.",
+"Đố nhanh: bạn của 1 là mấy?"
+],
+"ex": [
+{
+"t": "bond",
+"n": 4,
+"total": 5
+},
+{
+"t": "add",
+"n": 4,
+"max": 5
+}
+],
+"n": 40,
+"key": "ma-040"
+},
+{
+"title": "Cộng trong phạm vi 6",
+"video": {
+"id": "UqQ1VkBvuRs",
+"title": "Addition Action",
+"channel": ""
+},
+"talk": [
+"Có 4 kẹo, mẹ cho 2 nữa.",
+"Đếm thêm từ số lớn: 4… 5, 6!"
+],
+"ex": [
+{
+"t": "add",
+"n": 8,
+"max": 6
+}
+],
+"n": 41,
+"key": "ma-041"
+},
+{
+"title": "Cộng trong phạm vi 8",
+"video": {
+"id": "UqQ1VkBvuRs",
+"title": "Addition Action",
+"channel": ""
+},
+"talk": [
+"5 + 3: bắt đầu từ 5, đếm thêm 3.",
+"Gộp 2 nhóm đồ chơi rồi đếm."
+],
+"ex": [
+{
+"t": "add",
+"n": 8,
+"max": 8
+}
+],
+"n": 42,
+"key": "ma-042"
+},
+{
+"title": "Cộng trong phạm vi 10",
+"video": {
+"id": "UqQ1VkBvuRs",
+"title": "Addition Action",
+"channel": ""
+},
+"talk": [
+"Dùng 10 ngón tay để cộng.",
+"7 + 2 bằng mấy?"
+],
+"ex": [
+{
+"t": "add",
+"n": 8,
+"max": 10
+}
+],
+"n": 43,
+"key": "ma-043"
+},
+{
+"title": "Bạn của 10",
+"video": {
+"q": "make 10 song for kids"
+},
+"talk": [
+"Khung 10 ô: đã có 6, cần thêm mấy?",
+"10 gồm 7 và 3."
+],
+"ex": [
+{
+"t": "bond",
+"n": 8,
+"total": 10
+}
+],
+"n": 44,
+"key": "ma-044"
+},
+{
+"title": "Cộng với 0",
+"video": {
+"q": "adding zero for kids"
+},
+"talk": [
+"Có 5 cái bánh, thêm 0 cái là mấy?",
+"Số nào cộng 0 cũng bằng chính nó."
+],
+"ex": [
+{
+"t": "add",
+"n": 8,
+"max": 10,
+"zero": 1
+}
+],
+"n": 45,
+"key": "ma-045"
+},
+{
+"title": "Bài toán cộng có lời",
+"video": {
+"id": "rPVdItitgIU",
+"title": "Addition and Subtraction",
+"channel": ""
+},
+"talk": [
+"Mẹ kể chuyện: Amy có 3 bông hoa, hái thêm 2.",
+"Bé tự kể 1 bài toán cộng."
+],
+"ex": [
+{
+"t": "story",
+"n": 8,
+"op": "add",
+"max": 8
+}
+],
+"n": 46,
+"key": "ma-046"
+},
+{
+"title": "Ôn phép cộng",
+"video": {
+"id": "UqQ1VkBvuRs",
+"title": "Addition Action",
+"channel": ""
+},
+"talk": [
+"Đố nhanh 5 phép cộng.",
+"Xếp que tính làm phép cộng."
+],
+"ex": [
+{
+"t": "add",
+"n": 5,
+"max": 10
+},
+{
+"t": "story",
+"n": 3,
+"op": "add",
+"max": 10
+}
+],
+"n": 47,
+"key": "ma-047"
+},
+{
+"title": "Phép trừ là bớt đi",
+"video": {
+"id": "rPVdItitgIU",
+"title": "Addition and Subtraction",
+"channel": ""
+},
+"talk": [
+"Có 5 quả, ăn 2 quả còn mấy?",
+"Gập ngón tay để trừ."
+],
+"ex": [
+{
+"t": "sub",
+"n": 8,
+"max": 5
+}
+],
+"n": 48,
+"key": "ma-048"
+},
+{
+"title": "Trừ 1",
+"video": {
+"id": "j6UPVZRYGTM",
+"title": "Subtraction facts 1",
+"channel": ""
+},
+"talk": [
+"Trừ 1 là số đứng trước.",
+"7 − 1, 4 − 1 bằng mấy?"
+],
+"ex": [
+{
+"t": "sub",
+"n": 8,
+"max": 8,
+"b": 1
+}
+],
+"n": 49,
+"key": "ma-049"
+},
+{
+"title": "Trừ trong phạm vi 5",
+"video": {
+"id": "Tq1ZxojQSNE",
+"title": "Subtraction facts 5",
+"channel": ""
+},
+"talk": [
+"Có 4 bóng bay, bay mất 1.",
+"5 − 3 còn mấy?"
+],
+"ex": [
+{
+"t": "sub",
+"n": 8,
+"max": 5
+}
+],
+"n": 50,
+"key": "ma-050"
+},
+{
+"title": "Bớt hết thì còn 0",
+"video": {
+"id": "x08SN4AC30A",
+"title": "Subtract the same number",
+"channel": ""
+},
+"talk": [
+"Có 3 cái bánh, ăn hết 3 còn 0.",
+"Số nào trừ chính nó cũng bằng 0."
+],
+"ex": [
+{
+"t": "sub",
+"n": 8,
+"max": 6,
+"zero": 1
+}
+],
+"n": 51,
+"key": "ma-051"
+},
+{
+"title": "Trừ trong phạm vi 8",
+"video": {
+"id": "pwQKugrFmJQ",
+"title": "Subtraction Action",
+"channel": ""
+},
+"talk": [
+"Đếm lùi để trừ: 8… 7, 6.",
+"Có 6 viên kẹo, cho anh 2."
+],
+"ex": [
+{
+"t": "sub",
+"n": 8,
+"max": 8
+}
+],
+"n": 52,
+"key": "ma-052"
+},
+{
+"title": "Trừ trong phạm vi 10",
+"video": {
+"id": "pwQKugrFmJQ",
+"title": "Subtraction Action",
+"channel": ""
+},
+"talk": [
+"10 − 4 bằng mấy?",
+"Dùng khung 10 ô để trừ."
+],
+"ex": [
+{
+"t": "sub",
+"n": 8,
+"max": 10
+}
+],
+"n": 53,
+"key": "ma-053"
+},
+{
+"title": "Bài toán trừ có lời",
+"video": {
+"id": "pwQKugrFmJQ",
+"title": "Subtraction Action",
+"channel": ""
+},
+"talk": [
+"Có 7 con chim, bay đi 3 con.",
+"Bé tự kể 1 bài toán trừ."
+],
+"ex": [
+{
+"t": "story",
+"n": 8,
+"op": "sub",
+"max": 8
+}
+],
+"n": 54,
+"key": "ma-054"
+},
+{
+"title": "Tìm số còn thiếu",
+"video": {
+"id": "UqQ1VkBvuRs",
+"title": "Addition Action",
+"channel": ""
+},
+"talk": [
+"3 + ? = 5: thiếu mấy?",
+"Mẹ giấu 2 viên bi, bé đoán."
+],
+"ex": [
+{
+"t": "missing",
+"n": 8,
+"max": 10
+}
+],
+"n": 55,
+"key": "ma-055"
+},
+{
+"title": "Cộng hay trừ?",
+"video": {
+"id": "rPVdItitgIU",
+"title": "Addition and Subtraction",
+"channel": ""
+},
+"talk": [
+"Được cho thêm → cộng; mất đi → trừ.",
+"Kể chuyện để bé chọn cộng hay trừ."
+],
+"ex": [
+{
+"t": "story",
+"n": 8,
+"op": "mix",
+"max": 9
+}
+],
+"n": 56,
+"key": "ma-056"
+},
+{
+"title": "Ôn cộng trừ trong phạm vi 10",
+"video": {
+"id": "rPVdItitgIU",
+"title": "Addition and Subtraction",
+"channel": ""
+},
+"talk": [
+"Đố nhanh 3 phép cộng, 3 phép trừ.",
+"Chơi bán hàng bằng nắp chai."
+],
+"ex": [
+{
+"t": "add",
+"n": 3,
+"max": 10
+},
+{
+"t": "sub",
+"n": 3,
+"max": 10
+},
+{
+"t": "missing",
+"n": 2,
+"max": 10
+}
+],
+"n": 57,
+"key": "ma-057"
+},
+{
+"title": "Gấp đôi: 1+1, 2+2, 3+3",
+"video": {
+"q": "doubles song for kids"
+},
+"talk": [
+"2 tay mỗi tay 3 ngón: 3 + 3.",
+"Đôi dép, đôi đũa: luôn gấp đôi."
+],
+"ex": [
+{
+"t": "doubles",
+"n": 8,
+"max": 10
+}
+],
+"n": 58,
+"key": "ma-058"
+},
+{
+"title": "Đếm thêm từ số lớn",
+"video": {
+"id": "UqQ1VkBvuRs",
+"title": "Addition Action",
+"channel": ""
+},
+"talk": [
+"2 + 6: bắt đầu từ 6, đếm thêm 2.",
+"Đố nhanh 1 + 8, 2 + 7."
+],
+"ex": [
+{
+"t": "add",
+"n": 8,
+"max": 10,
+"big": 1
+}
+],
+"n": 59,
+"key": "ma-059"
+},
+{
+"title": "Kiểm tra giữa khóa",
+"video": {
+"id": "Nh1QeH7PL5Y",
+"title": "Chicken Count",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Mẹ khen bé đã học được 60 ngày!",
+"Kể 3 điều con thích trong Super Math."
+],
+"ex": [
+{
+"t": "count",
+"n": 1,
+"min": 5,
+"max": 10
+},
+{
+"t": "sign",
+"n": 2,
+"max": 10
+},
+{
+"t": "add",
+"n": 2,
+"max": 10
+},
+{
+"t": "sub",
+"n": 2,
+"max": 10
+},
+{
+"t": "shape",
+"n": 1,
+"mode": "name"
+}
+],
+"n": 60,
+"key": "ma-060"
+},
+{
+"title": "Đếm từ 11 đến 15",
+"video": {
+"q": "Jack Hartmann count to 20"
+},
+"talk": [
+"Đếm 15 bước chân.",
+"11 là 10 và 1."
+],
+"ex": [
+{
+"t": "count20",
+"n": 8,
+"min": 11,
+"max": 15
+}
+],
+"n": 61,
+"key": "ma-061"
+},
+{
+"title": "Đếm từ 16 đến 20",
+"video": {
+"q": "Jack Hartmann count to 20"
+},
+"talk": [
+"Đếm 20 hạt đậu.",
+"Đếm ngón tay và ngón chân = 20!"
+],
+"ex": [
+{
+"t": "count20",
+"n": 8,
+"min": 16,
+"max": 20
+}
+],
+"n": 62,
+"key": "ma-062"
+},
+{
+"title": "10 và mấy: số 11–20",
+"video": {
+"q": "teen numbers song for kids"
+},
+"talk": [
+"13 là 1 chục và 3.",
+"Bó 10 que tính và thêm que lẻ."
+],
+"ex": [
+{
+"t": "tens",
+"n": 8,
+"max": 20
+}
+],
+"n": 63,
+"key": "ma-063"
+},
+{
+"title": "Số liền trước, liền sau đến 20",
+"video": {
+"id": "mb5n2o-NWSQ",
+"title": "Counting forward and backward",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Sau 15 là số mấy? Trước 12 là số mấy?",
+"Đếm lên 10–20 rồi đếm lùi."
+],
+"ex": [
+{
+"t": "seq",
+"n": 8,
+"max": 20,
+"step": 1
+}
+],
+"n": 64,
+"key": "ma-064"
+},
+{
+"title": "So sánh số đến 20",
+"video": {
+"id": "xGvrG6049wE",
+"title": "Mr. Alligator",
+"channel": ""
+},
+"talk": [
+"14 và 17, số nào lớn hơn?",
+"So số tầng của 2 tòa nhà."
+],
+"ex": [
+{
+"t": "cmpnum",
+"n": 4,
+"mode": "bigger",
+"max": 20
+},
+{
+"t": "cmpnum",
+"n": 4,
+"mode": "smaller",
+"max": 20
+}
+],
+"n": 65,
+"key": "ma-065"
+},
+{
+"title": "Dấu >, <, = đến 20",
+"video": {
+"id": "q4RiCfDvsGc",
+"title": "Mrs. Alligator",
+"channel": ""
+},
+"talk": [
+"Mẹ ghi 2 số, bé đặt dấu.",
+"Cá sấu ăn số lớn hơn."
+],
+"ex": [
+{
+"t": "sign",
+"n": 8,
+"max": 20
+}
+],
+"n": 66,
+"key": "ma-066"
+},
+{
+"title": "Cộng trong phạm vi 20",
+"video": {
+"id": "UqQ1VkBvuRs",
+"title": "Addition Action",
+"channel": ""
+},
+"talk": [
+"10 + 4 = 14.",
+"12 + 3: từ 12 đếm thêm 3."
+],
+"ex": [
+{
+"t": "add20",
+"n": 8,
+"max": 19
+}
+],
+"n": 67,
+"key": "ma-067"
+},
+{
+"title": "Trừ trong phạm vi 20",
+"video": {
+"id": "pwQKugrFmJQ",
+"title": "Subtraction Action",
+"channel": ""
+},
+"talk": [
+"15 − 2: từ 15 đếm lùi 2.",
+"17 − 7 = 10."
+],
+"ex": [
+{
+"t": "sub20",
+"n": 8,
+"max": 19
+}
+],
+"n": 68,
+"key": "ma-068"
+},
+{
+"title": "Đếm cách 2",
+"video": {
+"q": "count by 2s song for kids"
+},
+"talk": [
+"Đếm đôi tất: 2, 4, 6…",
+"Nhảy lò cò cách 2 ô."
+],
+"ex": [
+{
+"t": "seq",
+"n": 8,
+"max": 20,
+"step": 2
+}
+],
+"n": 69,
+"key": "ma-069"
+},
+{
+"title": "Đếm cách 5",
+"video": {
+"id": "0MOigCd4nFk",
+"title": "Count by 5",
+"channel": ""
+},
+"talk": [
+"Đếm ngón tay mỗi bàn: 5, 10, 15, 20.",
+"Đếm tiền xu 5 nghìn."
+],
+"ex": [
+{
+"t": "seq",
+"n": 8,
+"max": 50,
+"step": 5
+}
+],
+"n": 70,
+"key": "ma-070"
+},
+{
+"title": "Đếm cách 10 đến 100",
+"video": {
+"q": "Jack Hartmann count by 10s"
+},
+"talk": [
+"10, 20, 30… 100!",
+"Mỗi bó 10 que là 1 chục."
+],
+"ex": [
+{
+"t": "seq",
+"n": 8,
+"max": 100,
+"step": 10
+}
+],
+"n": 71,
+"key": "ma-071"
+},
+{
+"title": "Đếm đến 100",
+"video": {
+"id": "Rj95a48yn4Y",
+"title": "Count to 100",
+"channel": "Gracie's Corner"
+},
+"talk": [
+"Đếm đến 100 cùng mẹ khi tắm.",
+"Tìm số 50 trên bảng số."
+],
+"ex": [
+{
+"t": "seq",
+"n": 8,
+"max": 100,
+"step": 1
+}
+],
+"n": 72,
+"key": "ma-072"
+},
+{
+"title": "Chục và đơn vị",
+"video": {
+"q": "tens and ones song for kids"
+},
+"talk": [
+"34 là 3 chục và 4 đơn vị.",
+"Bó que tính thành từng chục."
+],
+"ex": [
+{
+"t": "tens2",
+"n": 8,
+"max": 99
+}
+],
+"n": 73,
+"key": "ma-073"
+},
+{
+"title": "So sánh số có 2 chữ số",
+"video": {
+"id": "Vvu-_yXnh14",
+"title": "Comparing Numbers",
+"channel": ""
+},
+"talk": [
+"45 và 54, số nào lớn hơn?",
+"So số chục trước."
+],
+"ex": [
+{
+"t": "cmpnum",
+"n": 4,
+"mode": "bigger",
+"max": 99
+},
+{
+"t": "sign",
+"n": 4,
+"max": 99
+}
+],
+"n": 74,
+"key": "ma-074"
+},
+{
+"title": "Số ở giữa",
+"video": {
+"q": "number line for kids"
+},
+"talk": [
+"Số nào ở giữa 7 và 9?",
+"Đi trên tia số bằng ngón tay."
+],
+"ex": [
+{
+"t": "between",
+"n": 8,
+"max": 30
+}
+],
+"n": 75,
+"key": "ma-075"
+},
+{
+"title": "Bài toán có lời đến 20",
+"video": {
+"id": "rPVdItitgIU",
+"title": "Addition and Subtraction",
+"channel": ""
+},
+"talk": [
+"Có 12 bông hoa, hái thêm 3.",
+"Có 15 con cá, 5 con bơi đi."
+],
+"ex": [
+{
+"t": "story",
+"n": 8,
+"op": "mix",
+"max": 18
+}
+],
+"n": 76,
+"key": "ma-076"
+},
+{
+"title": "Ôn tập số đến 20",
+"video": {
+"q": "Jack Hartmann count to 20"
+},
+"talk": [
+"Đếm 20 bước chân.",
+"Mẹ đọc số, bé viết bằng ngón tay."
+],
+"ex": [
+{
+"t": "count20",
+"n": 3,
+"min": 11,
+"max": 20
+},
+{
+"t": "tens",
+"n": 3,
+"max": 20
+},
+{
+"t": "add20",
+"n": 2,
+"max": 19
+}
+],
+"n": 77,
+"key": "ma-077"
+},
+{
+"title": "Ôn tập số đến 100",
+"video": {
+"id": "Rj95a48yn4Y",
+"title": "Count to 100",
+"channel": "Gracie's Corner"
+},
+"talk": [
+"Đếm cách 10 đến 100.",
+"Tìm số tuổi của ông bà trên bảng số."
+],
+"ex": [
+{
+"t": "seq",
+"n": 3,
+"max": 100,
+"step": 10
+},
+{
+"t": "tens2",
+"n": 3,
+"max": 99
+},
+{
+"t": "cmpnum",
+"n": 2,
+"mode": "bigger",
+"max": 99
+}
+],
+"n": 78,
+"key": "ma-078"
+},
+{
+"title": "Bảng số 1–100",
+"video": {
+"id": "Rj95a48yn4Y",
+"title": "Count to 100",
+"channel": "Gracie's Corner"
+},
+"talk": [
+"In bảng số, bé tô số chẵn.",
+"Tìm số đứng trên/dưới số 45."
+],
+"ex": [
+{
+"t": "seq",
+"n": 8,
+"max": 100,
+"step": 1
+},
+{
+"t": "between",
+"n": 3,
+"max": 100
+}
+],
+"n": 79,
+"key": "ma-079"
+},
+{
+"title": "Kiểm tra: số đến 100",
+"video": {
+"id": "Rj95a48yn4Y",
+"title": "Count to 100",
+"channel": "Gracie's Corner"
+},
+"talk": [
+"Khen bé đếm được đến 100!",
+"Bé kể số lớn nhất con biết."
+],
+"ex": [
+{
+"t": "count20",
+"n": 2,
+"min": 11,
+"max": 20
+},
+{
+"t": "tens2",
+"n": 2,
+"max": 99
+},
+{
+"t": "sign",
+"n": 2,
+"max": 99
+},
+{
+"t": "add20",
+"n": 2,
+"max": 19
+}
+],
+"n": 80,
+"key": "ma-080"
+},
+{
+"title": "Giờ đúng",
+"video": {
+"id": "xdR7s8mwyp8",
+"title": "O'clock",
+"channel": ""
+},
+"talk": [
+"Xem đồng hồ: kim ngắn chỉ giờ.",
+"Mấy giờ bé đi ngủ?"
+],
+"ex": [
+{
+"t": "clock",
+"n": 8,
+"mode": "hour"
+}
+],
+"n": 81,
+"key": "ma-081"
+},
+{
+"title": "Hát bài xem giờ",
+"video": {
+"id": "K5q65e_E-os",
+"title": "Tell the Time Song",
+"channel": ""
+},
+"talk": [
+"Hát và quay kim đồng hồ đồ chơi.",
+"7 giờ sáng bé làm gì?"
+],
+"ex": [
+{
+"t": "clock",
+"n": 8,
+"mode": "hour"
+}
+],
+"n": 82,
+"key": "ma-082"
+},
+{
+"title": "Giờ rưỡi",
+"video": {
+"id": "9p_Ca_Yb0zQ",
+"title": "Half Past",
+"channel": ""
+},
+"talk": [
+"Kim dài chỉ số 6 là rưỡi.",
+"Bé xem đồng hồ lúc 8 rưỡi."
+],
+"ex": [
+{
+"t": "clock",
+"n": 8,
+"mode": "half"
+}
+],
+"n": 83,
+"key": "ma-083"
+},
+{
+"title": "Ôn giờ đúng và giờ rưỡi",
+"video": {
+"id": "h_jVdXBYBQY",
+"title": "Half past song",
+"channel": ""
+},
+"talk": [
+"Mẹ quay kim, bé đọc giờ.",
+"Bé tự quay đúng 3 giờ."
+],
+"ex": [
+{
+"t": "clock",
+"n": 8,
+"mode": "mix"
+}
+],
+"n": 84,
+"key": "ma-084"
+},
+{
+"title": "Sáng – trưa – chiều – tối",
+"video": {
+"q": "times of day song for kids"
+},
+"talk": [
+"Bé ăn sáng vào buổi nào?",
+"Ông mặt trăng xuất hiện buổi nào?"
+],
+"ex": [
+{
+"t": "daytime",
+"n": 8
+}
+],
+"n": 85,
+"key": "ma-085"
+},
+{
+"title": "Các ngày trong tuần",
+"video": {
+"id": "mXMofxtDPUQ",
+"title": "Days of the Week Song",
+"channel": "The Singing Walrus"
+},
+"talk": [
+"Hát bài 7 ngày trong tuần.",
+"Thứ mấy bé được nghỉ học?"
+],
+"ex": [
+{
+"t": "week",
+"n": 8,
+"mode": "next"
+}
+],
+"n": 86,
+"key": "ma-086"
+},
+{
+"title": "Hôm qua – hôm nay – ngày mai",
+"video": {
+"id": "mXMofxtDPUQ",
+"title": "Days of the Week Song",
+"channel": "The Singing Walrus"
+},
+"talk": [
+"Hôm nay là thứ mấy? Ngày mai là thứ mấy?",
+"Hôm qua bé đã làm gì?"
+],
+"ex": [
+{
+"t": "week",
+"n": 8,
+"mode": "mix"
+}
+],
+"n": 87,
+"key": "ma-087"
+},
+{
+"title": "Tiền Việt Nam",
+"video": {
+"q": "Vietnamese money for kids"
+},
+"talk": [
+"Cho bé xem tờ 1.000, 2.000, 5.000, 10.000 đồng.",
+"Tờ nào nhiều tiền hơn?"
+],
+"ex": [
+{
+"t": "money",
+"n": 8,
+"mode": "find"
+}
+],
+"n": 88,
+"key": "ma-088"
+},
+{
+"title": "Đi chợ bằng tiền",
+"video": {
+"q": "Vietnamese money for kids"
+},
+"talk": [
+"Chơi bán hàng: kẹo 2.000 đồng.",
+"1.000 + 2.000 = 3.000 đồng."
+],
+"ex": [
+{
+"t": "money",
+"n": 8,
+"mode": "add"
+}
+],
+"n": 89,
+"key": "ma-089"
+},
+{
+"title": "Đo độ dài",
+"video": {
+"q": "measuring length for kids"
+},
+"talk": [
+"Đo bàn bằng gang tay.",
+"Vật nào dài nhất trong 3 vật?"
+],
+"ex": [
+{
+"t": "measure",
+"n": 8,
+"max": 10
+}
+],
+"n": 90,
+"key": "ma-090"
+},
+{
+"title": "Xếp từ bé đến lớn",
+"video": {
+"q": "ordering numbers for kids"
+},
+"talk": [
+"Xếp thẻ số 3, 8, 5 từ bé đến lớn.",
+"Ai cao nhất nhà?"
+],
+"ex": [
+{
+"t": "minmax",
+"n": 8,
+"max": 20
+}
+],
+"n": 91,
+"key": "ma-091"
+},
+{
+"title": "Biểu đồ tranh",
+"video": {
+"q": "picture graph for kids"
+},
+"talk": [
+"Đếm số quả mỗi loại trong giỏ.",
+"Loại quả nào nhiều nhất?"
+],
+"ex": [
+{
+"t": "graph",
+"n": 8
+}
+],
+"n": 92,
+"key": "ma-092"
+},
+{
+"title": "Cộng 3 số",
+"video": {
+"q": "adding three numbers for kids"
+},
+"talk": [
+"1 + 2 + 3 bằng mấy?",
+"Gộp 3 nhóm đồ chơi."
+],
+"ex": [
+{
+"t": "add3",
+"n": 8,
+"max": 10
+}
+],
+"n": 93,
+"key": "ma-093"
+},
+{
+"title": "Đố vui logic",
+"video": {
+"id": "EhkxM1d_LzI",
+"title": "Patterns",
+"channel": ""
+},
+"talk": [
+"Tiếp theo: 2, 4, 6, …?",
+"Cái nào không cùng nhóm?"
+],
+"ex": [
+{
+"t": "seq",
+"n": 3,
+"max": 20,
+"step": 2
+},
+{
+"t": "oddone",
+"n": 2
+},
+{
+"t": "pattern",
+"n": 3,
+"mode": "mix"
+}
+],
+"n": 94,
+"key": "ma-094"
+},
+{
+"title": "Tính nhẩm nhanh",
+"video": {
+"id": "rPVdItitgIU",
+"title": "Addition and Subtraction",
+"channel": ""
+},
+"talk": [
+"Đố nhanh trong 1 phút!",
+"Bé đố lại mẹ 1 phép tính."
+],
+"ex": [
+{
+"t": "add",
+"n": 4,
+"max": 10
+},
+{
+"t": "sub",
+"n": 4,
+"max": 10
+}
+],
+"n": 95,
+"key": "ma-095"
+},
+{
+"title": "Ôn số đến 100",
+"video": {
+"id": "Rj95a48yn4Y",
+"title": "Count to 100",
+"channel": "Gracie's Corner"
+},
+"talk": [
+"Đếm cách 5, cách 10.",
+"Tìm số mẹ đọc trên bảng số."
+],
+"ex": [
+{
+"t": "seq",
+"n": 4,
+"max": 100,
+"step": 5
+},
+{
+"t": "between",
+"n": 2,
+"max": 100
+},
+{
+"t": "tens2",
+"n": 2,
+"max": 99
+}
+],
+"n": 96,
+"key": "ma-096"
+},
+{
+"title": "Ôn hình và vị trí",
+"video": {
+"id": "1Xwcr8taHNU",
+"title": "3D Shapes Song",
+"channel": "The Singing Walrus"
+},
+"talk": [
+"Tìm khối trụ và khối cầu trong nhà.",
+"Đồ chơi ở bên trái hay bên phải?"
+],
+"ex": [
+{
+"t": "shape3d",
+"n": 2
+},
+{
+"t": "position",
+"n": 2
+},
+{
+"t": "leftright",
+"n": 2
+},
+{
+"t": "half",
+"n": 2
+}
+],
+"n": 97,
+"key": "ma-097"
+},
+{
+"title": "Ôn thời gian và tiền",
+"video": {
+"id": "K5q65e_E-os",
+"title": "Tell the Time Song",
+"channel": ""
+},
+"talk": [
+"Mấy giờ bé đi học?",
+"Mua kẹo 3.000 đồng trả tờ nào?"
+],
+"ex": [
+{
+"t": "clock",
+"n": 3,
+"mode": "mix"
+},
+{
+"t": "week",
+"n": 2,
+"mode": "mix"
+},
+{
+"t": "money",
+"n": 3,
+"mode": "add"
+}
+],
+"n": 98,
+"key": "ma-098"
+},
+{
+"title": "Tổng ôn 1",
+"video": {
+"id": "Nh1QeH7PL5Y",
+"title": "Chicken Count",
+"channel": "Jack Hartmann"
+},
+"talk": [
+"Bé kể 3 điều đã học được.",
+"Làm phép tính bằng đồ vật thật."
+],
+"ex": [
+{
+"t": "add",
+"n": 2,
+"max": 10
+},
+{
+"t": "sub",
+"n": 2,
+"max": 10
+},
+{
+"t": "sign",
+"n": 2,
+"max": 20
+},
+{
+"t": "story",
+"n": 2,
+"op": "mix",
+"max": 10
+}
+],
+"n": 99,
+"key": "ma-099"
+},
+{
+"title": "Tổng ôn 2 – Tốt nghiệp Super Math 🎓",
+"video": {
+"id": "Rj95a48yn4Y",
+"title": "Count to 100",
+"channel": "Gracie's Corner"
+},
+"talk": [
+"Tặng bé giấy khen tự vẽ!",
+"Chụp ảnh kỷ niệm 100 ngày học."
+],
+"ex": [
+{
+"t": "count20",
+"n": 1,
+"min": 11,
+"max": 20
+},
+{
+"t": "add20",
+"n": 2,
+"max": 19
+},
+{
+"t": "tens2",
+"n": 1,
+"max": 99
+},
+{
+"t": "clock",
+"n": 2,
+"mode": "mix"
+},
+{
+"t": "pattern",
+"n": 2,
+"mode": "mix"
+}
+],
+"n": 100,
+"key": "ma-100"
+}
+]
+}

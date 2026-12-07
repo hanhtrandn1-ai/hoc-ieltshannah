@@ -1,0 +1,2875 @@
+{
+"title": "Super Chinese – Luyện nói",
+"days": [
+{
+"unit": "Số đếm & chào hỏi",
+"vi": "Số 1 đến 5",
+"words": [
+{
+"zh": "一",
+"py": "yī",
+"vi": "một",
+"em": "1️⃣"
+},
+{
+"zh": "二",
+"py": "èr",
+"vi": "hai",
+"em": "2️⃣"
+},
+{
+"zh": "三",
+"py": "sān",
+"vi": "ba",
+"em": "3️⃣"
+},
+{
+"zh": "四",
+"py": "sì",
+"vi": "bốn",
+"em": "4️⃣"
+},
+{
+"zh": "五",
+"py": "wǔ",
+"vi": "năm",
+"em": "5️⃣"
+}
+],
+"sents": [
+{
+"zh": "一、二、三、四、五",
+"py": "yī, èr, sān, sì, wǔ",
+"vi": "một, hai, ba, bốn, năm"
+}
+],
+"present": [
+{
+"zh": "我四岁。",
+"py": "Wǒ sì suì.",
+"vi": "Con bốn tuổi."
+}
+],
+"yt": "chinese numbers 1-5 song for kids",
+"d": 1,
+"key": "zs-01"
+},
+{
+"unit": "Số đếm & chào hỏi",
+"vi": "Số 6 đến 10",
+"words": [
+{
+"zh": "六",
+"py": "liù",
+"vi": "sáu",
+"em": "6️⃣"
+},
+{
+"zh": "七",
+"py": "qī",
+"vi": "bảy",
+"em": "7️⃣"
+},
+{
+"zh": "八",
+"py": "bā",
+"vi": "tám",
+"em": "8️⃣"
+},
+{
+"zh": "九",
+"py": "jiǔ",
+"vi": "chín",
+"em": "9️⃣"
+},
+{
+"zh": "十",
+"py": "shí",
+"vi": "mười",
+"em": "🔟"
+}
+],
+"sents": [
+{
+"zh": "六、七、八、九、十",
+"py": "liù, qī, bā, jiǔ, shí",
+"vi": "sáu, bảy, tám, chín, mười"
+}
+],
+"present": [
+{
+"zh": "一二三四五六七八九十！",
+"py": "Yī èr sān sì wǔ liù qī bā jiǔ shí!",
+"vi": "Một đến mười!"
+}
+],
+"yt": "chinese numbers 1-10 song for kids",
+"d": 2,
+"key": "zs-02"
+},
+{
+"unit": "Số đếm & chào hỏi",
+"vi": "Chào hỏi",
+"words": [
+{
+"zh": "你好",
+"py": "nǐ hǎo",
+"vi": "xin chào",
+"em": "👋"
+},
+{
+"zh": "老师好",
+"py": "lǎoshī hǎo",
+"vi": "chào cô",
+"em": "👩‍🏫"
+},
+{
+"zh": "再见",
+"py": "zàijiàn",
+"vi": "tạm biệt",
+"em": "🙋"
+},
+{
+"zh": "谢谢",
+"py": "xièxie",
+"vi": "cảm ơn",
+"em": "🙏"
+},
+{
+"zh": "不客气",
+"py": "bú kèqi",
+"vi": "không có gì",
+"em": "😊"
+}
+],
+"sents": [
+{
+"zh": "你好！",
+"py": "Nǐ hǎo!",
+"vi": "Xin chào!"
+},
+{
+"zh": "谢谢老师！",
+"py": "Xièxie lǎoshī!",
+"vi": "Cảm ơn cô!"
+}
+],
+"present": [
+{
+"zh": "你好！我是Amy。",
+"py": "Nǐ hǎo! Wǒ shì Amy.",
+"vi": "Xin chào! Con là Amy."
+}
+],
+"yt": "ni hao song chinese for kids",
+"d": 3,
+"key": "zs-03"
+},
+{
+"unit": "Số đếm & chào hỏi",
+"vi": "Con tên là gì?",
+"words": [
+{
+"zh": "我",
+"py": "wǒ",
+"vi": "con, tớ",
+"em": "🙋‍♀️"
+},
+{
+"zh": "你",
+"py": "nǐ",
+"vi": "bạn",
+"em": "👉"
+},
+{
+"zh": "叫",
+"py": "jiào",
+"vi": "tên là",
+"em": "📛"
+},
+{
+"zh": "名字",
+"py": "míngzi",
+"vi": "tên",
+"em": "🏷️"
+},
+{
+"zh": "什么",
+"py": "shénme",
+"vi": "cái gì",
+"em": "❓"
+}
+],
+"sents": [
+{
+"zh": "你叫什么名字？",
+"py": "Nǐ jiào shénme míngzi?",
+"vi": "Bạn tên là gì?"
+},
+{
+"zh": "我叫Amy。",
+"py": "Wǒ jiào Amy.",
+"vi": "Con tên là Amy."
+}
+],
+"present": [
+{
+"zh": "我叫Amy。",
+"py": "Wǒ jiào Amy.",
+"vi": "Con tên là Amy."
+}
+],
+"yt": "what is your name chinese song kids",
+"d": 4,
+"key": "zs-04"
+},
+{
+"unit": "Số đếm & chào hỏi",
+"vi": "Con mấy tuổi?",
+"words": [
+{
+"zh": "几",
+"py": "jǐ",
+"vi": "mấy",
+"em": "🤔"
+},
+{
+"zh": "岁",
+"py": "suì",
+"vi": "tuổi",
+"em": "🎂"
+},
+{
+"zh": "四岁",
+"py": "sì suì",
+"vi": "bốn tuổi",
+"em": "4️⃣"
+},
+{
+"zh": "五岁",
+"py": "wǔ suì",
+"vi": "năm tuổi",
+"em": "5️⃣"
+},
+{
+"zh": "是",
+"py": "shì",
+"vi": "là",
+"em": "✅"
+}
+],
+"sents": [
+{
+"zh": "你几岁？",
+"py": "Nǐ jǐ suì?",
+"vi": "Bạn mấy tuổi?"
+},
+{
+"zh": "我四岁。",
+"py": "Wǒ sì suì.",
+"vi": "Con bốn tuổi."
+}
+],
+"present": [
+{
+"zh": "你好！我叫Amy。我四岁。",
+"py": "Nǐ hǎo! Wǒ jiào Amy. Wǒ sì suì.",
+"vi": "Xin chào! Con tên Amy. Con bốn tuổi."
+}
+],
+"yt": "how old are you chinese song kids",
+"d": 5,
+"key": "zs-05"
+},
+{
+"unit": "Số đếm & chào hỏi",
+"vi": "Ôn tập & kiểm tra bài 1",
+"review": true,
+"d": 6,
+"key": "zs-06"
+},
+{
+"unit": "Gia đình",
+"vi": "Bố mẹ, anh chị em",
+"words": [
+{
+"zh": "爸爸",
+"py": "bàba",
+"vi": "bố",
+"em": "👨"
+},
+{
+"zh": "妈妈",
+"py": "māma",
+"vi": "mẹ",
+"em": "👩"
+},
+{
+"zh": "哥哥",
+"py": "gēge",
+"vi": "anh trai",
+"em": "👦"
+},
+{
+"zh": "姐姐",
+"py": "jiějie",
+"vi": "chị gái",
+"em": "👧"
+},
+{
+"zh": "弟弟",
+"py": "dìdi",
+"vi": "em trai",
+"em": "🧒"
+}
+],
+"sents": [
+{
+"zh": "这是我妈妈。",
+"py": "Zhè shì wǒ māma.",
+"vi": "Đây là mẹ con."
+}
+],
+"present": [
+{
+"zh": "这是我爸爸。这是我妈妈。",
+"py": "Zhè shì wǒ bàba. Zhè shì wǒ māma.",
+"vi": "Đây là bố con. Đây là mẹ con."
+}
+],
+"yt": "family members song chinese kids",
+"d": 7,
+"key": "zs-07"
+},
+{
+"unit": "Gia đình",
+"vi": "Ông bà, em bé",
+"words": [
+{
+"zh": "爷爷",
+"py": "yéye",
+"vi": "ông",
+"em": "👴"
+},
+{
+"zh": "奶奶",
+"py": "nǎinai",
+"vi": "bà",
+"em": "👵"
+},
+{
+"zh": "妹妹",
+"py": "mèimei",
+"vi": "em gái",
+"em": "👶"
+},
+{
+"zh": "宝宝",
+"py": "bǎobao",
+"vi": "em bé",
+"em": "🍼"
+},
+{
+"zh": "家",
+"py": "jiā",
+"vi": "nhà, gia đình",
+"em": "🏠"
+}
+],
+"sents": [
+{
+"zh": "我爱我家。",
+"py": "Wǒ ài wǒ jiā.",
+"vi": "Con yêu gia đình con."
+}
+],
+"present": [
+{
+"zh": "这是我奶奶。我爱我家。",
+"py": "Zhè shì wǒ nǎinai. Wǒ ài wǒ jiā.",
+"vi": "Đây là bà con. Con yêu gia đình."
+}
+],
+"yt": "爷爷奶奶 儿歌",
+"d": 8,
+"key": "zs-08"
+},
+{
+"unit": "Gia đình",
+"vi": "Con có…",
+"words": [
+{
+"zh": "有",
+"py": "yǒu",
+"vi": "có",
+"em": "🤲"
+},
+{
+"zh": "一个",
+"py": "yí gè",
+"vi": "một (cái/người)",
+"em": "☝️"
+},
+{
+"zh": "两个",
+"py": "liǎng gè",
+"vi": "hai (cái/người)",
+"em": "✌️"
+},
+{
+"zh": "没有",
+"py": "méiyǒu",
+"vi": "không có",
+"em": "🙅"
+},
+{
+"zh": "哥哥",
+"py": "gēge",
+"vi": "anh trai",
+"em": "👦"
+}
+],
+"sents": [
+{
+"zh": "我有一个哥哥。",
+"py": "Wǒ yǒu yí gè gēge.",
+"vi": "Con có một anh trai."
+},
+{
+"zh": "我没有姐姐。",
+"py": "Wǒ méiyǒu jiějie.",
+"vi": "Con không có chị gái."
+}
+],
+"present": [
+{
+"zh": "我有一个哥哥。",
+"py": "Wǒ yǒu yí gè gēge.",
+"vi": "Con có một anh trai."
+}
+],
+"yt": "我有 儿歌 chinese for kids",
+"d": 9,
+"key": "zs-09"
+},
+{
+"unit": "Gia đình",
+"vi": "Con yêu…",
+"words": [
+{
+"zh": "爱",
+"py": "ài",
+"vi": "yêu",
+"em": "❤️"
+},
+{
+"zh": "抱抱",
+"py": "bàobao",
+"vi": "ôm",
+"em": "🤗"
+},
+{
+"zh": "亲亲",
+"py": "qīnqin",
+"vi": "hôn",
+"em": "😘"
+},
+{
+"zh": "开心",
+"py": "kāixīn",
+"vi": "vui",
+"em": "😄"
+},
+{
+"zh": "家人",
+"py": "jiārén",
+"vi": "người nhà",
+"em": "👨‍👩‍👧‍👦"
+}
+],
+"sents": [
+{
+"zh": "我爱妈妈。",
+"py": "Wǒ ài māma.",
+"vi": "Con yêu mẹ."
+},
+{
+"zh": "妈妈，抱抱！",
+"py": "Māma, bàobao!",
+"vi": "Mẹ ơi, ôm con!"
+}
+],
+"present": [
+{
+"zh": "我爱爸爸，我爱妈妈。",
+"py": "Wǒ ài bàba, wǒ ài māma.",
+"vi": "Con yêu bố, con yêu mẹ."
+}
+],
+"yt": "我爱我的家 儿歌",
+"d": 10,
+"key": "zs-10"
+},
+{
+"unit": "Gia đình",
+"vi": "Giới thiệu gia đình",
+"words": [
+{
+"zh": "这是",
+"py": "zhè shì",
+"vi": "đây là",
+"em": "👇"
+},
+{
+"zh": "我的",
+"py": "wǒ de",
+"vi": "của con",
+"em": "🙋‍♀️"
+},
+{
+"zh": "家",
+"py": "jiā",
+"vi": "gia đình",
+"em": "🏠"
+},
+{
+"zh": "和",
+"py": "hé",
+"vi": "và",
+"em": "➕"
+},
+{
+"zh": "人",
+"py": "rén",
+"vi": "người",
+"em": "🧍"
+}
+],
+"sents": [
+{
+"zh": "这是我的家。",
+"py": "Zhè shì wǒ de jiā.",
+"vi": "Đây là gia đình con."
+},
+{
+"zh": "爸爸、妈妈、哥哥和我。",
+"py": "Bàba, māma, gēge hé wǒ.",
+"vi": "Bố, mẹ, anh trai và con."
+}
+],
+"present": [
+{
+"zh": "这是我的家。我爱我家。",
+"py": "Zhè shì wǒ de jiā. Wǒ ài wǒ jiā.",
+"vi": "Đây là gia đình con. Con yêu gia đình."
+}
+],
+"yt": "my family chinese song kids",
+"d": 11,
+"key": "zs-11"
+},
+{
+"unit": "Gia đình",
+"vi": "Ôn tập & kiểm tra bài 2",
+"review": true,
+"d": 12,
+"key": "zs-12"
+},
+{
+"unit": "Màu sắc",
+"vi": "Màu sắc 1",
+"words": [
+{
+"zh": "红色",
+"py": "hóngsè",
+"vi": "màu đỏ",
+"em": "🔴"
+},
+{
+"zh": "黄色",
+"py": "huángsè",
+"vi": "màu vàng",
+"em": "🟡"
+},
+{
+"zh": "蓝色",
+"py": "lánsè",
+"vi": "màu xanh dương",
+"em": "🔵"
+},
+{
+"zh": "绿色",
+"py": "lǜsè",
+"vi": "màu xanh lá",
+"em": "🟢"
+},
+{
+"zh": "白色",
+"py": "báisè",
+"vi": "màu trắng",
+"em": "⚪"
+}
+],
+"sents": [
+{
+"zh": "红色、黄色、蓝色。",
+"py": "Hóngsè, huángsè, lánsè.",
+"vi": "Đỏ, vàng, xanh dương."
+}
+],
+"present": [
+{
+"zh": "这是红色。",
+"py": "Zhè shì hóngsè.",
+"vi": "Đây là màu đỏ."
+}
+],
+"yt": "colors song chinese kids",
+"d": 13,
+"key": "zs-13"
+},
+{
+"unit": "Màu sắc",
+"vi": "Màu sắc 2",
+"words": [
+{
+"zh": "黑色",
+"py": "hēisè",
+"vi": "màu đen",
+"em": "⚫"
+},
+{
+"zh": "粉色",
+"py": "fěnsè",
+"vi": "màu hồng",
+"em": "🩷"
+},
+{
+"zh": "紫色",
+"py": "zǐsè",
+"vi": "màu tím",
+"em": "🟣"
+},
+{
+"zh": "橙色",
+"py": "chéngsè",
+"vi": "màu cam",
+"em": "🟠"
+},
+{
+"zh": "颜色",
+"py": "yánsè",
+"vi": "màu sắc",
+"em": "🎨"
+}
+],
+"sents": [
+{
+"zh": "这是什么颜色？",
+"py": "Zhè shì shénme yánsè?",
+"vi": "Đây là màu gì?"
+},
+{
+"zh": "这是粉色。",
+"py": "Zhè shì fěnsè.",
+"vi": "Đây là màu hồng."
+}
+],
+"present": [
+{
+"zh": "这是粉色。",
+"py": "Zhè shì fěnsè.",
+"vi": "Đây là màu hồng."
+}
+],
+"yt": "什么颜色 儿歌",
+"d": 14,
+"key": "zs-14"
+},
+{
+"unit": "Màu sắc",
+"vi": "Con thích…",
+"words": [
+{
+"zh": "喜欢",
+"py": "xǐhuan",
+"vi": "thích",
+"em": "😍"
+},
+{
+"zh": "不喜欢",
+"py": "bù xǐhuan",
+"vi": "không thích",
+"em": "🙅‍♀️"
+},
+{
+"zh": "最",
+"py": "zuì",
+"vi": "nhất",
+"em": "🥇"
+},
+{
+"zh": "漂亮",
+"py": "piàoliang",
+"vi": "đẹp",
+"em": "✨"
+},
+{
+"zh": "粉色",
+"py": "fěnsè",
+"vi": "màu hồng",
+"em": "🩷"
+}
+],
+"sents": [
+{
+"zh": "你喜欢什么颜色？",
+"py": "Nǐ xǐhuan shénme yánsè?",
+"vi": "Bạn thích màu gì?"
+},
+{
+"zh": "我喜欢粉色。",
+"py": "Wǒ xǐhuan fěnsè.",
+"vi": "Con thích màu hồng."
+}
+],
+"present": [
+{
+"zh": "我最喜欢粉色。",
+"py": "Wǒ zuì xǐhuan fěnsè.",
+"vi": "Con thích màu hồng nhất."
+}
+],
+"yt": "我喜欢 颜色 儿歌",
+"d": 15,
+"key": "zs-15"
+},
+{
+"unit": "Màu sắc",
+"vi": "Đồ vật có màu",
+"words": [
+{
+"zh": "苹果",
+"py": "píngguǒ",
+"vi": "quả táo",
+"em": "🍎"
+},
+{
+"zh": "香蕉",
+"py": "xiāngjiāo",
+"vi": "quả chuối",
+"em": "🍌"
+},
+{
+"zh": "花",
+"py": "huā",
+"vi": "bông hoa",
+"em": "🌸"
+},
+{
+"zh": "天空",
+"py": "tiānkōng",
+"vi": "bầu trời",
+"em": "🌤️"
+},
+{
+"zh": "草",
+"py": "cǎo",
+"vi": "cỏ",
+"em": "🌱"
+}
+],
+"sents": [
+{
+"zh": "苹果是红色的。",
+"py": "Píngguǒ shì hóngsè de.",
+"vi": "Quả táo màu đỏ."
+},
+{
+"zh": "香蕉是黄色的。",
+"py": "Xiāngjiāo shì huángsè de.",
+"vi": "Quả chuối màu vàng."
+}
+],
+"present": [
+{
+"zh": "草是绿色的。",
+"py": "Cǎo shì lǜsè de.",
+"vi": "Cỏ màu xanh lá."
+}
+],
+"yt": "apple is red chinese kids",
+"d": 16,
+"key": "zs-16"
+},
+{
+"unit": "Màu sắc",
+"vi": "Nói về màu con thích",
+"words": [
+{
+"zh": "和",
+"py": "hé",
+"vi": "và",
+"em": "➕"
+},
+{
+"zh": "紫色",
+"py": "zǐsè",
+"vi": "màu tím",
+"em": "🟣"
+},
+{
+"zh": "很",
+"py": "hěn",
+"vi": "rất",
+"em": "💯"
+},
+{
+"zh": "漂亮",
+"py": "piàoliang",
+"vi": "đẹp",
+"em": "✨"
+},
+{
+"zh": "我的",
+"py": "wǒ de",
+"vi": "của con",
+"em": "🙋‍♀️"
+}
+],
+"sents": [
+{
+"zh": "我喜欢粉色和紫色。",
+"py": "Wǒ xǐhuan fěnsè hé zǐsè.",
+"vi": "Con thích màu hồng và màu tím."
+},
+{
+"zh": "花很漂亮。",
+"py": "Huā hěn piàoliang.",
+"vi": "Bông hoa rất đẹp."
+}
+],
+"present": [
+{
+"zh": "我喜欢粉色和紫色。",
+"py": "Wǒ xǐhuan fěnsè hé zǐsè.",
+"vi": "Con thích màu hồng và tím."
+}
+],
+"yt": "rainbow colors chinese song",
+"d": 17,
+"key": "zs-17"
+},
+{
+"unit": "Màu sắc",
+"vi": "Ôn tập & kiểm tra bài 3",
+"review": true,
+"d": 18,
+"key": "zs-18"
+},
+{
+"unit": "Con vật",
+"vi": "Thú cưng",
+"words": [
+{
+"zh": "狗",
+"py": "gǒu",
+"vi": "con chó",
+"em": "🐶"
+},
+{
+"zh": "猫",
+"py": "māo",
+"vi": "con mèo",
+"em": "🐱"
+},
+{
+"zh": "鸟",
+"py": "niǎo",
+"vi": "con chim",
+"em": "🐦"
+},
+{
+"zh": "鱼",
+"py": "yú",
+"vi": "con cá",
+"em": "🐟"
+},
+{
+"zh": "兔子",
+"py": "tùzi",
+"vi": "con thỏ",
+"em": "🐰"
+}
+],
+"sents": [
+{
+"zh": "这是一只猫。",
+"py": "Zhè shì yì zhī māo.",
+"vi": "Đây là một con mèo."
+}
+],
+"present": [
+{
+"zh": "我喜欢小猫。",
+"py": "Wǒ xǐhuan xiǎo māo.",
+"vi": "Con thích mèo con."
+}
+],
+"yt": "animals song chinese kids",
+"d": 19,
+"key": "zs-19"
+},
+{
+"unit": "Con vật",
+"vi": "Vườn thú",
+"words": [
+{
+"zh": "大象",
+"py": "dàxiàng",
+"vi": "con voi",
+"em": "🐘"
+},
+{
+"zh": "老虎",
+"py": "lǎohǔ",
+"vi": "con hổ",
+"em": "🐯"
+},
+{
+"zh": "熊猫",
+"py": "xióngmāo",
+"vi": "gấu trúc",
+"em": "🐼"
+},
+{
+"zh": "猴子",
+"py": "hóuzi",
+"vi": "con khỉ",
+"em": "🐵"
+},
+{
+"zh": "狮子",
+"py": "shīzi",
+"vi": "sư tử",
+"em": "🦁"
+}
+],
+"sents": [
+{
+"zh": "你喜欢什么动物？",
+"py": "Nǐ xǐhuan shénme dòngwù?",
+"vi": "Bạn thích con vật gì?"
+},
+{
+"zh": "我喜欢熊猫。",
+"py": "Wǒ xǐhuan xióngmāo.",
+"vi": "Con thích gấu trúc."
+}
+],
+"present": [
+{
+"zh": "我喜欢熊猫。",
+"py": "Wǒ xǐhuan xióngmāo.",
+"vi": "Con thích gấu trúc."
+}
+],
+"yt": "zoo animals chinese song kids",
+"d": 20,
+"key": "zs-20"
+},
+{
+"unit": "Con vật",
+"vi": "Con vật làm gì?",
+"words": [
+{
+"zh": "跑",
+"py": "pǎo",
+"vi": "chạy",
+"em": "🏃"
+},
+{
+"zh": "跳",
+"py": "tiào",
+"vi": "nhảy",
+"em": "🦘"
+},
+{
+"zh": "飞",
+"py": "fēi",
+"vi": "bay",
+"em": "🕊️"
+},
+{
+"zh": "游",
+"py": "yóu",
+"vi": "bơi",
+"em": "🏊"
+},
+{
+"zh": "吃",
+"py": "chī",
+"vi": "ăn",
+"em": "😋"
+}
+],
+"sents": [
+{
+"zh": "鸟会飞。",
+"py": "Niǎo huì fēi.",
+"vi": "Chim biết bay."
+},
+{
+"zh": "鱼会游。",
+"py": "Yú huì yóu.",
+"vi": "Cá biết bơi."
+}
+],
+"present": [
+{
+"zh": "兔子会跳。",
+"py": "Tùzi huì tiào.",
+"vi": "Thỏ biết nhảy."
+}
+],
+"yt": "animals can fly swim chinese kids",
+"d": 21,
+"key": "zs-21"
+},
+{
+"unit": "Con vật",
+"vi": "To và nhỏ",
+"words": [
+{
+"zh": "大",
+"py": "dà",
+"vi": "to",
+"em": "🐘"
+},
+{
+"zh": "小",
+"py": "xiǎo",
+"vi": "nhỏ",
+"em": "🐭"
+},
+{
+"zh": "高",
+"py": "gāo",
+"vi": "cao",
+"em": "🦒"
+},
+{
+"zh": "长",
+"py": "cháng",
+"vi": "dài",
+"em": "🐍"
+},
+{
+"zh": "短",
+"py": "duǎn",
+"vi": "ngắn",
+"em": "✂️"
+}
+],
+"sents": [
+{
+"zh": "大象很大。",
+"py": "Dàxiàng hěn dà.",
+"vi": "Con voi rất to."
+},
+{
+"zh": "小鸟很小。",
+"py": "Xiǎo niǎo hěn xiǎo.",
+"vi": "Chú chim rất nhỏ."
+}
+],
+"present": [
+{
+"zh": "长颈鹿很高。",
+"py": "Chángjǐnglù hěn gāo.",
+"vi": "Hươu cao cổ rất cao."
+}
+],
+"yt": "big small chinese kids song",
+"d": 22,
+"key": "zs-22"
+},
+{
+"unit": "Con vật",
+"vi": "Con vật con yêu",
+"words": [
+{
+"zh": "可爱",
+"py": "kě'ài",
+"vi": "dễ thương",
+"em": "🥰"
+},
+{
+"zh": "熊猫",
+"py": "xióngmāo",
+"vi": "gấu trúc",
+"em": "🐼"
+},
+{
+"zh": "很",
+"py": "hěn",
+"vi": "rất",
+"em": "💯"
+},
+{
+"zh": "动物",
+"py": "dòngwù",
+"vi": "con vật",
+"em": "🐾"
+},
+{
+"zh": "喜欢",
+"py": "xǐhuan",
+"vi": "thích",
+"em": "😍"
+}
+],
+"sents": [
+{
+"zh": "熊猫很可爱。",
+"py": "Xióngmāo hěn kě'ài.",
+"vi": "Gấu trúc rất dễ thương."
+}
+],
+"present": [
+{
+"zh": "我喜欢熊猫。熊猫很可爱。",
+"py": "Wǒ xǐhuan xióngmāo. Xióngmāo hěn kě'ài.",
+"vi": "Con thích gấu trúc. Gấu trúc rất dễ thương."
+}
+],
+"yt": "panda song chinese kids",
+"d": 23,
+"key": "zs-23"
+},
+{
+"unit": "Con vật",
+"vi": "Ôn tập & kiểm tra bài 4",
+"review": true,
+"d": 24,
+"key": "zs-24"
+},
+{
+"unit": "Đồ ăn",
+"vi": "Trái cây",
+"words": [
+{
+"zh": "苹果",
+"py": "píngguǒ",
+"vi": "táo",
+"em": "🍎"
+},
+{
+"zh": "香蕉",
+"py": "xiāngjiāo",
+"vi": "chuối",
+"em": "🍌"
+},
+{
+"zh": "西瓜",
+"py": "xīguā",
+"vi": "dưa hấu",
+"em": "🍉"
+},
+{
+"zh": "葡萄",
+"py": "pútao",
+"vi": "nho",
+"em": "🍇"
+},
+{
+"zh": "橙子",
+"py": "chéngzi",
+"vi": "cam",
+"em": "🍊"
+}
+],
+"sents": [
+{
+"zh": "我喜欢西瓜。",
+"py": "Wǒ xǐhuan xīguā.",
+"vi": "Con thích dưa hấu."
+}
+],
+"present": [
+{
+"zh": "我喜欢吃葡萄。",
+"py": "Wǒ xǐhuan chī pútao.",
+"vi": "Con thích ăn nho."
+}
+],
+"yt": "fruit song chinese kids",
+"d": 25,
+"key": "zs-25"
+},
+{
+"unit": "Đồ ăn",
+"vi": "Bữa ăn",
+"words": [
+{
+"zh": "米饭",
+"py": "mǐfàn",
+"vi": "cơm",
+"em": "🍚"
+},
+{
+"zh": "面条",
+"py": "miàntiáo",
+"vi": "mì",
+"em": "🍜"
+},
+{
+"zh": "鸡蛋",
+"py": "jīdàn",
+"vi": "trứng gà",
+"em": "🥚"
+},
+{
+"zh": "牛奶",
+"py": "niúnǎi",
+"vi": "sữa",
+"em": "🥛"
+},
+{
+"zh": "水",
+"py": "shuǐ",
+"vi": "nước",
+"em": "💧"
+}
+],
+"sents": [
+{
+"zh": "我吃米饭。",
+"py": "Wǒ chī mǐfàn.",
+"vi": "Con ăn cơm."
+},
+{
+"zh": "我喝牛奶。",
+"py": "Wǒ hē niúnǎi.",
+"vi": "Con uống sữa."
+}
+],
+"present": [
+{
+"zh": "我吃米饭，喝牛奶。",
+"py": "Wǒ chī mǐfàn, hē niúnǎi.",
+"vi": "Con ăn cơm, uống sữa."
+}
+],
+"yt": "food song chinese kids",
+"d": 26,
+"key": "zs-26"
+},
+{
+"unit": "Đồ ăn",
+"vi": "Con muốn ăn…",
+"words": [
+{
+"zh": "吃",
+"py": "chī",
+"vi": "ăn",
+"em": "😋"
+},
+{
+"zh": "喝",
+"py": "hē",
+"vi": "uống",
+"em": "🥤"
+},
+{
+"zh": "想",
+"py": "xiǎng",
+"vi": "muốn",
+"em": "💭"
+},
+{
+"zh": "饿",
+"py": "è",
+"vi": "đói",
+"em": "🤤"
+},
+{
+"zh": "渴",
+"py": "kě",
+"vi": "khát",
+"em": "🥵"
+}
+],
+"sents": [
+{
+"zh": "我饿了。",
+"py": "Wǒ è le.",
+"vi": "Con đói rồi."
+},
+{
+"zh": "我想喝水。",
+"py": "Wǒ xiǎng hē shuǐ.",
+"vi": "Con muốn uống nước."
+}
+],
+"present": [
+{
+"zh": "妈妈，我想吃面条。",
+"py": "Māma, wǒ xiǎng chī miàntiáo.",
+"vi": "Mẹ ơi, con muốn ăn mì."
+}
+],
+"yt": "我饿了 儿歌",
+"d": 27,
+"key": "zs-27"
+},
+{
+"unit": "Đồ ăn",
+"vi": "Món ngon",
+"words": [
+{
+"zh": "好吃",
+"py": "hǎochī",
+"vi": "ngon",
+"em": "👍"
+},
+{
+"zh": "冰淇淋",
+"py": "bīngqílín",
+"vi": "kem",
+"em": "🍦"
+},
+{
+"zh": "蛋糕",
+"py": "dàngāo",
+"vi": "bánh kem",
+"em": "🎂"
+},
+{
+"zh": "饼干",
+"py": "bǐnggān",
+"vi": "bánh quy",
+"em": "🍪"
+},
+{
+"zh": "糖果",
+"py": "tángguǒ",
+"vi": "kẹo",
+"em": "🍬"
+}
+],
+"sents": [
+{
+"zh": "冰淇淋很好吃。",
+"py": "Bīngqílín hěn hǎochī.",
+"vi": "Kem rất ngon."
+}
+],
+"present": [
+{
+"zh": "蛋糕真好吃！",
+"py": "Dàngāo zhēn hǎochī!",
+"vi": "Bánh kem ngon thật!"
+}
+],
+"yt": "ice cream song chinese",
+"d": 28,
+"key": "zs-28"
+},
+{
+"unit": "Đồ ăn",
+"vi": "Nói về đồ ăn con thích",
+"words": [
+{
+"zh": "最",
+"py": "zuì",
+"vi": "nhất",
+"em": "🥇"
+},
+{
+"zh": "也",
+"py": "yě",
+"vi": "cũng",
+"em": "➕"
+},
+{
+"zh": "西瓜",
+"py": "xīguā",
+"vi": "dưa hấu",
+"em": "🍉"
+},
+{
+"zh": "牛奶",
+"py": "niúnǎi",
+"vi": "sữa",
+"em": "🥛"
+},
+{
+"zh": "喜欢吃",
+"py": "xǐhuan chī",
+"vi": "thích ăn",
+"em": "😍"
+}
+],
+"sents": [
+{
+"zh": "我最喜欢吃西瓜。",
+"py": "Wǒ zuì xǐhuan chī xīguā.",
+"vi": "Con thích ăn dưa hấu nhất."
+},
+{
+"zh": "我也喜欢喝牛奶。",
+"py": "Wǒ yě xǐhuan hē niúnǎi.",
+"vi": "Con cũng thích uống sữa."
+}
+],
+"present": [
+{
+"zh": "我喜欢吃西瓜，也喜欢喝牛奶。",
+"py": "Wǒ xǐhuan chī xīguā, yě xǐhuan hē niúnǎi.",
+"vi": "Con thích ăn dưa hấu, cũng thích uống sữa."
+}
+],
+"yt": "what do you like to eat chinese kids",
+"d": 29,
+"key": "zs-29"
+},
+{
+"unit": "Đồ ăn",
+"vi": "Ôn tập & kiểm tra bài 5",
+"review": true,
+"d": 30,
+"key": "zs-30"
+},
+{
+"unit": "Cơ thể & cảm xúc",
+"vi": "Khuôn mặt",
+"words": [
+{
+"zh": "头",
+"py": "tóu",
+"vi": "đầu",
+"em": "🙆"
+},
+{
+"zh": "眼睛",
+"py": "yǎnjing",
+"vi": "mắt",
+"em": "👀"
+},
+{
+"zh": "耳朵",
+"py": "ěrduo",
+"vi": "tai",
+"em": "👂"
+},
+{
+"zh": "鼻子",
+"py": "bízi",
+"vi": "mũi",
+"em": "👃"
+},
+{
+"zh": "嘴巴",
+"py": "zuǐba",
+"vi": "miệng",
+"em": "👄"
+}
+],
+"sents": [
+{
+"zh": "这是我的眼睛。",
+"py": "Zhè shì wǒ de yǎnjing.",
+"vi": "Đây là mắt của con."
+}
+],
+"present": [
+{
+"zh": "这是我的鼻子。",
+"py": "Zhè shì wǒ de bízi.",
+"vi": "Đây là mũi của con."
+}
+],
+"yt": "head shoulders knees toes chinese",
+"d": 31,
+"key": "zs-31"
+},
+{
+"unit": "Cơ thể & cảm xúc",
+"vi": "Cơ thể",
+"words": [
+{
+"zh": "手",
+"py": "shǒu",
+"vi": "tay",
+"em": "✋"
+},
+{
+"zh": "脚",
+"py": "jiǎo",
+"vi": "chân",
+"em": "🦶"
+},
+{
+"zh": "肚子",
+"py": "dùzi",
+"vi": "bụng",
+"em": "🤰"
+},
+{
+"zh": "头发",
+"py": "tóufa",
+"vi": "tóc",
+"em": "💇‍♀️"
+},
+{
+"zh": "牙齿",
+"py": "yáchǐ",
+"vi": "răng",
+"em": "🦷"
+}
+],
+"sents": [
+{
+"zh": "我有两只手。",
+"py": "Wǒ yǒu liǎng zhī shǒu.",
+"vi": "Con có hai bàn tay."
+}
+],
+"present": [
+{
+"zh": "我有两只手，两只脚。",
+"py": "Wǒ yǒu liǎng zhī shǒu, liǎng zhī jiǎo.",
+"vi": "Con có hai tay, hai chân."
+}
+],
+"yt": "body parts song chinese kids",
+"d": 32,
+"key": "zs-32"
+},
+{
+"unit": "Cơ thể & cảm xúc",
+"vi": "Vận động",
+"words": [
+{
+"zh": "拍拍手",
+"py": "pāi pāi shǒu",
+"vi": "vỗ vỗ tay",
+"em": "👏"
+},
+{
+"zh": "跺跺脚",
+"py": "duò duò jiǎo",
+"vi": "dậm dậm chân",
+"em": "🦶"
+},
+{
+"zh": "摸摸头",
+"py": "mō mō tóu",
+"vi": "xoa xoa đầu",
+"em": "🙆‍♀️"
+},
+{
+"zh": "点点头",
+"py": "diǎn diǎn tóu",
+"vi": "gật gật đầu",
+"em": "🙂"
+},
+{
+"zh": "摇摇头",
+"py": "yáo yáo tóu",
+"vi": "lắc lắc đầu",
+"em": "🙅‍♀️"
+}
+],
+"sents": [
+{
+"zh": "拍拍手，跺跺脚。",
+"py": "Pāi pāi shǒu, duò duò jiǎo.",
+"vi": "Vỗ tay, dậm chân."
+}
+],
+"present": [
+{
+"zh": "我会拍拍手！",
+"py": "Wǒ huì pāi pāi shǒu!",
+"vi": "Con biết vỗ tay!"
+}
+],
+"yt": "拍拍手 儿歌",
+"d": 33,
+"key": "zs-33"
+},
+{
+"unit": "Cơ thể & cảm xúc",
+"vi": "Cảm xúc",
+"words": [
+{
+"zh": "开心",
+"py": "kāixīn",
+"vi": "vui",
+"em": "😄"
+},
+{
+"zh": "难过",
+"py": "nánguò",
+"vi": "buồn",
+"em": "😢"
+},
+{
+"zh": "生气",
+"py": "shēngqì",
+"vi": "tức giận",
+"em": "😠"
+},
+{
+"zh": "累",
+"py": "lèi",
+"vi": "mệt",
+"em": "😩"
+},
+{
+"zh": "困",
+"py": "kùn",
+"vi": "buồn ngủ",
+"em": "😴"
+}
+],
+"sents": [
+{
+"zh": "我很开心。",
+"py": "Wǒ hěn kāixīn.",
+"vi": "Con rất vui."
+},
+{
+"zh": "你累吗？",
+"py": "Nǐ lèi ma?",
+"vi": "Bạn mệt không?"
+}
+],
+"present": [
+{
+"zh": "今天我很开心。",
+"py": "Jīntiān wǒ hěn kāixīn.",
+"vi": "Hôm nay con rất vui."
+}
+],
+"yt": "feelings song chinese kids",
+"d": 34,
+"key": "zs-34"
+},
+{
+"unit": "Cơ thể & cảm xúc",
+"vi": "Giới thiệu bản thân",
+"words": [
+{
+"zh": "两只",
+"py": "liǎng zhī",
+"vi": "hai (cái)",
+"em": "✌️"
+},
+{
+"zh": "一个",
+"py": "yí gè",
+"vi": "một (cái)",
+"em": "☝️"
+},
+{
+"zh": "眼睛",
+"py": "yǎnjing",
+"vi": "mắt",
+"em": "👀"
+},
+{
+"zh": "鼻子",
+"py": "bízi",
+"vi": "mũi",
+"em": "👃"
+},
+{
+"zh": "开心",
+"py": "kāixīn",
+"vi": "vui",
+"em": "😄"
+}
+],
+"sents": [
+{
+"zh": "我有两只眼睛，一个鼻子。",
+"py": "Wǒ yǒu liǎng zhī yǎnjing, yí gè bízi.",
+"vi": "Con có hai mắt, một mũi."
+}
+],
+"present": [
+{
+"zh": "我有两只眼睛，一个鼻子。我很开心。",
+"py": "Wǒ yǒu liǎng zhī yǎnjing, yí gè bízi. Wǒ hěn kāixīn.",
+"vi": "Con có hai mắt, một mũi. Con rất vui."
+}
+],
+"yt": "my face song chinese",
+"d": 35,
+"key": "zs-35"
+},
+{
+"unit": "Cơ thể & cảm xúc",
+"vi": "Ôn tập & kiểm tra bài 6",
+"review": true,
+"d": 36,
+"key": "zs-36"
+},
+{
+"unit": "Một ngày của con",
+"vi": "Buổi sáng",
+"words": [
+{
+"zh": "起床",
+"py": "qǐchuáng",
+"vi": "thức dậy",
+"em": "⏰"
+},
+{
+"zh": "刷牙",
+"py": "shuāyá",
+"vi": "đánh răng",
+"em": "🪥"
+},
+{
+"zh": "洗脸",
+"py": "xǐliǎn",
+"vi": "rửa mặt",
+"em": "🧼"
+},
+{
+"zh": "吃早饭",
+"py": "chī zǎofàn",
+"vi": "ăn sáng",
+"em": "🥣"
+},
+{
+"zh": "上学",
+"py": "shàngxué",
+"vi": "đi học",
+"em": "🎒"
+}
+],
+"sents": [
+{
+"zh": "我起床。我刷牙。",
+"py": "Wǒ qǐchuáng. Wǒ shuāyá.",
+"vi": "Con thức dậy. Con đánh răng."
+}
+],
+"present": [
+{
+"zh": "早上我刷牙，洗脸。",
+"py": "Zǎoshang wǒ shuāyá, xǐliǎn.",
+"vi": "Buổi sáng con đánh răng, rửa mặt."
+}
+],
+"yt": "morning routine chinese song kids",
+"d": 37,
+"key": "zs-37"
+},
+{
+"unit": "Một ngày của con",
+"vi": "Ở trường",
+"words": [
+{
+"zh": "学校",
+"py": "xuéxiào",
+"vi": "trường học",
+"em": "🏫"
+},
+{
+"zh": "老师",
+"py": "lǎoshī",
+"vi": "cô giáo",
+"em": "👩‍🏫"
+},
+{
+"zh": "朋友",
+"py": "péngyou",
+"vi": "bạn",
+"em": "👭"
+},
+{
+"zh": "书",
+"py": "shū",
+"vi": "sách",
+"em": "📕"
+},
+{
+"zh": "书包",
+"py": "shūbāo",
+"vi": "cặp sách",
+"em": "🎒"
+}
+],
+"sents": [
+{
+"zh": "我去学校。",
+"py": "Wǒ qù xuéxiào.",
+"vi": "Con đi đến trường."
+},
+{
+"zh": "她是我的朋友。",
+"py": "Tā shì wǒ de péngyou.",
+"vi": "Bạn ấy là bạn của con."
+}
+],
+"present": [
+{
+"zh": "我有很多朋友。",
+"py": "Wǒ yǒu hěn duō péngyou.",
+"vi": "Con có nhiều bạn."
+}
+],
+"yt": "school song chinese kids",
+"d": 38,
+"key": "zs-38"
+},
+{
+"unit": "Một ngày của con",
+"vi": "Con thích làm gì?",
+"words": [
+{
+"zh": "玩",
+"py": "wán",
+"vi": "chơi",
+"em": "🧸"
+},
+{
+"zh": "画画",
+"py": "huàhuà",
+"vi": "vẽ tranh",
+"em": "🖍️"
+},
+{
+"zh": "唱歌",
+"py": "chànggē",
+"vi": "hát",
+"em": "🎤"
+},
+{
+"zh": "跳舞",
+"py": "tiàowǔ",
+"vi": "nhảy múa",
+"em": "💃"
+},
+{
+"zh": "看书",
+"py": "kànshū",
+"vi": "đọc sách",
+"em": "📖"
+}
+],
+"sents": [
+{
+"zh": "我喜欢唱歌。",
+"py": "Wǒ xǐhuan chànggē.",
+"vi": "Con thích hát."
+},
+{
+"zh": "我们一起玩吧！",
+"py": "Wǒmen yìqǐ wán ba!",
+"vi": "Mình cùng chơi nhé!"
+}
+],
+"present": [
+{
+"zh": "我喜欢画画和跳舞。",
+"py": "Wǒ xǐhuan huàhuà hé tiàowǔ.",
+"vi": "Con thích vẽ và nhảy múa."
+}
+],
+"yt": "hobbies chinese song kids",
+"d": 39,
+"key": "zs-39"
+},
+{
+"unit": "Một ngày của con",
+"vi": "Sáng, trưa, tối",
+"words": [
+{
+"zh": "早上",
+"py": "zǎoshang",
+"vi": "buổi sáng",
+"em": "🌅"
+},
+{
+"zh": "中午",
+"py": "zhōngwǔ",
+"vi": "buổi trưa",
+"em": "☀️"
+},
+{
+"zh": "晚上",
+"py": "wǎnshang",
+"vi": "buổi tối",
+"em": "🌙"
+},
+{
+"zh": "睡觉",
+"py": "shuìjiào",
+"vi": "đi ngủ",
+"em": "🛏️"
+},
+{
+"zh": "晚安",
+"py": "wǎn'ān",
+"vi": "chúc ngủ ngon",
+"em": "😴"
+}
+],
+"sents": [
+{
+"zh": "早上好！",
+"py": "Zǎoshang hǎo!",
+"vi": "Chào buổi sáng!"
+},
+{
+"zh": "妈妈，晚安！",
+"py": "Māma, wǎn'ān!",
+"vi": "Mẹ ơi, chúc ngủ ngon!"
+}
+],
+"present": [
+{
+"zh": "晚上我九点睡觉。",
+"py": "Wǎnshang wǒ jiǔ diǎn shuìjiào.",
+"vi": "Buổi tối con đi ngủ lúc 9 giờ."
+}
+],
+"yt": "good morning good night chinese song",
+"d": 40,
+"key": "zs-40"
+},
+{
+"unit": "Một ngày của con",
+"vi": "Một ngày của con",
+"words": [
+{
+"zh": "幼儿园",
+"py": "yòu'éryuán",
+"vi": "trường mầm non",
+"em": "🏫"
+},
+{
+"zh": "上",
+"py": "shàng",
+"vi": "đi (học)",
+"em": "➡️"
+},
+{
+"zh": "每天",
+"py": "měitiān",
+"vi": "mỗi ngày",
+"em": "📅"
+},
+{
+"zh": "画画",
+"py": "huàhuà",
+"vi": "vẽ tranh",
+"em": "🖍️"
+},
+{
+"zh": "跳舞",
+"py": "tiàowǔ",
+"vi": "nhảy múa",
+"em": "💃"
+}
+],
+"sents": [
+{
+"zh": "我上幼儿园。",
+"py": "Wǒ shàng yòu'éryuán.",
+"vi": "Con đi học mầm non."
+}
+],
+"present": [
+{
+"zh": "我上幼儿园。我喜欢画画和跳舞。",
+"py": "Wǒ shàng yòu'éryuán. Wǒ xǐhuan huàhuà hé tiàowǔ.",
+"vi": "Con học mầm non. Con thích vẽ và nhảy múa."
+}
+],
+"yt": "kindergarten song chinese",
+"d": 41,
+"key": "zs-41"
+},
+{
+"unit": "Một ngày của con",
+"vi": "Ôn tập & kiểm tra bài 7",
+"review": true,
+"d": 42,
+"key": "zs-42"
+},
+{
+"unit": "Đồ chơi & quần áo",
+"vi": "Đồ chơi",
+"words": [
+{
+"zh": "球",
+"py": "qiú",
+"vi": "quả bóng",
+"em": "⚽"
+},
+{
+"zh": "娃娃",
+"py": "wáwa",
+"vi": "búp bê",
+"em": "🪆"
+},
+{
+"zh": "汽车",
+"py": "qìchē",
+"vi": "ô tô",
+"em": "🚗"
+},
+{
+"zh": "积木",
+"py": "jīmù",
+"vi": "đồ xếp hình",
+"em": "🧱"
+},
+{
+"zh": "气球",
+"py": "qìqiú",
+"vi": "bóng bay",
+"em": "🎈"
+}
+],
+"sents": [
+{
+"zh": "我有一个娃娃。",
+"py": "Wǒ yǒu yí gè wáwa.",
+"vi": "Con có một búp bê."
+}
+],
+"present": [
+{
+"zh": "我喜欢玩积木。",
+"py": "Wǒ xǐhuan wán jīmù.",
+"vi": "Con thích chơi xếp hình."
+}
+],
+"yt": "toys song chinese kids",
+"d": 43,
+"key": "zs-43"
+},
+{
+"unit": "Đồ chơi & quần áo",
+"vi": "Quần áo",
+"words": [
+{
+"zh": "衣服",
+"py": "yīfu",
+"vi": "quần áo",
+"em": "👕"
+},
+{
+"zh": "裙子",
+"py": "qúnzi",
+"vi": "váy",
+"em": "👗"
+},
+{
+"zh": "帽子",
+"py": "màozi",
+"vi": "mũ",
+"em": "🧢"
+},
+{
+"zh": "鞋子",
+"py": "xiézi",
+"vi": "giày",
+"em": "👟"
+},
+{
+"zh": "裤子",
+"py": "kùzi",
+"vi": "quần",
+"em": "👖"
+}
+],
+"sents": [
+{
+"zh": "这是我的裙子。",
+"py": "Zhè shì wǒ de qúnzi.",
+"vi": "Đây là váy của con."
+}
+],
+"present": [
+{
+"zh": "我的帽子是红色的。",
+"py": "Wǒ de màozi shì hóngsè de.",
+"vi": "Mũ của con màu đỏ."
+}
+],
+"yt": "clothes song chinese kids",
+"d": 44,
+"key": "zs-44"
+},
+{
+"unit": "Đồ chơi & quần áo",
+"vi": "Con mặc…",
+"words": [
+{
+"zh": "穿",
+"py": "chuān",
+"vi": "mặc",
+"em": "👚"
+},
+{
+"zh": "戴",
+"py": "dài",
+"vi": "đội, đeo",
+"em": "🎩"
+},
+{
+"zh": "新",
+"py": "xīn",
+"vi": "mới",
+"em": "🆕"
+},
+{
+"zh": "我的",
+"py": "wǒ de",
+"vi": "của con",
+"em": "🙋‍♀️"
+},
+{
+"zh": "你的",
+"py": "nǐ de",
+"vi": "của bạn",
+"em": "👉"
+}
+],
+"sents": [
+{
+"zh": "我穿红色的裙子。",
+"py": "Wǒ chuān hóngsè de qúnzi.",
+"vi": "Con mặc váy đỏ."
+},
+{
+"zh": "我戴帽子。",
+"py": "Wǒ dài màozi.",
+"vi": "Con đội mũ."
+}
+],
+"present": [
+{
+"zh": "我穿新衣服。",
+"py": "Wǒ chuān xīn yīfu.",
+"vi": "Con mặc quần áo mới."
+}
+],
+"yt": "穿衣服 儿歌",
+"d": 45,
+"key": "zs-45"
+},
+{
+"unit": "Đồ chơi & quần áo",
+"vi": "Ở đâu?",
+"words": [
+{
+"zh": "在哪儿",
+"py": "zài nǎr",
+"vi": "ở đâu",
+"em": "🔍"
+},
+{
+"zh": "这里",
+"py": "zhèlǐ",
+"vi": "ở đây",
+"em": "👇"
+},
+{
+"zh": "那里",
+"py": "nàlǐ",
+"vi": "ở kia",
+"em": "👉"
+},
+{
+"zh": "上面",
+"py": "shàngmiàn",
+"vi": "bên trên",
+"em": "⬆️"
+},
+{
+"zh": "下面",
+"py": "xiàmiàn",
+"vi": "bên dưới",
+"em": "⬇️"
+}
+],
+"sents": [
+{
+"zh": "球在哪儿？",
+"py": "Qiú zài nǎr?",
+"vi": "Quả bóng ở đâu?"
+},
+{
+"zh": "球在这里！",
+"py": "Qiú zài zhèlǐ!",
+"vi": "Quả bóng ở đây!"
+}
+],
+"present": [
+{
+"zh": "我的娃娃在这里。",
+"py": "Wǒ de wáwa zài zhèlǐ.",
+"vi": "Búp bê của con ở đây."
+}
+],
+"yt": "where is it chinese song kids",
+"d": 46,
+"key": "zs-46"
+},
+{
+"unit": "Đồ chơi & quần áo",
+"vi": "Đồ của con",
+"words": [
+{
+"zh": "一个",
+"py": "yí gè",
+"vi": "một cái",
+"em": "☝️"
+},
+{
+"zh": "娃娃",
+"py": "wáwa",
+"vi": "búp bê",
+"em": "🪆"
+},
+{
+"zh": "粉色",
+"py": "fěnsè",
+"vi": "màu hồng",
+"em": "🩷"
+},
+{
+"zh": "裙子",
+"py": "qúnzi",
+"vi": "váy",
+"em": "👗"
+},
+{
+"zh": "穿",
+"py": "chuān",
+"vi": "mặc",
+"em": "👚"
+}
+],
+"sents": [
+{
+"zh": "我穿粉色的裙子。",
+"py": "Wǒ chuān fěnsè de qúnzi.",
+"vi": "Con mặc váy hồng."
+}
+],
+"present": [
+{
+"zh": "我有一个娃娃。我穿粉色的裙子。",
+"py": "Wǒ yǒu yí gè wáwa. Wǒ chuān fěnsè de qúnzi.",
+"vi": "Con có một búp bê. Con mặc váy hồng."
+}
+],
+"yt": "my toys chinese kids",
+"d": 47,
+"key": "zs-47"
+},
+{
+"unit": "Đồ chơi & quần áo",
+"vi": "Ôn tập & kiểm tra bài 8",
+"review": true,
+"d": 48,
+"key": "zs-48"
+},
+{
+"unit": "Thời tiết & xe cộ",
+"vi": "Bầu trời",
+"words": [
+{
+"zh": "太阳",
+"py": "tàiyáng",
+"vi": "mặt trời",
+"em": "☀️"
+},
+{
+"zh": "月亮",
+"py": "yuèliang",
+"vi": "mặt trăng",
+"em": "🌙"
+},
+{
+"zh": "星星",
+"py": "xīngxing",
+"vi": "ngôi sao",
+"em": "⭐"
+},
+{
+"zh": "云",
+"py": "yún",
+"vi": "mây",
+"em": "☁️"
+},
+{
+"zh": "雨",
+"py": "yǔ",
+"vi": "mưa",
+"em": "🌧️"
+}
+],
+"sents": [
+{
+"zh": "天上有星星。",
+"py": "Tiān shang yǒu xīngxing.",
+"vi": "Trên trời có sao."
+}
+],
+"present": [
+{
+"zh": "我喜欢月亮和星星。",
+"py": "Wǒ xǐhuan yuèliang hé xīngxing.",
+"vi": "Con thích trăng và sao."
+}
+],
+"yt": "twinkle twinkle little star chinese",
+"d": 49,
+"key": "zs-49"
+},
+{
+"unit": "Thời tiết & xe cộ",
+"vi": "Thời tiết",
+"words": [
+{
+"zh": "热",
+"py": "rè",
+"vi": "nóng",
+"em": "🥵"
+},
+{
+"zh": "冷",
+"py": "lěng",
+"vi": "lạnh",
+"em": "🥶"
+},
+{
+"zh": "下雨",
+"py": "xiàyǔ",
+"vi": "trời mưa",
+"em": "☔"
+},
+{
+"zh": "刮风",
+"py": "guāfēng",
+"vi": "có gió",
+"em": "🌬️"
+},
+{
+"zh": "晴天",
+"py": "qíngtiān",
+"vi": "trời nắng",
+"em": "🌞"
+}
+],
+"sents": [
+{
+"zh": "今天很热。",
+"py": "Jīntiān hěn rè.",
+"vi": "Hôm nay rất nóng."
+},
+{
+"zh": "下雨了！",
+"py": "Xiàyǔ le!",
+"vi": "Trời mưa rồi!"
+}
+],
+"present": [
+{
+"zh": "今天是晴天。",
+"py": "Jīntiān shì qíngtiān.",
+"vi": "Hôm nay trời nắng."
+}
+],
+"yt": "weather song chinese kids",
+"d": 50,
+"key": "zs-50"
+},
+{
+"unit": "Thời tiết & xe cộ",
+"vi": "Số lớn hơn",
+"words": [
+{
+"zh": "十一",
+"py": "shíyī",
+"vi": "mười một",
+"em": "1️⃣1️⃣"
+},
+{
+"zh": "十二",
+"py": "shí'èr",
+"vi": "mười hai",
+"em": "1️⃣2️⃣"
+},
+{
+"zh": "十五",
+"py": "shíwǔ",
+"vi": "mười lăm",
+"em": "1️⃣5️⃣"
+},
+{
+"zh": "二十",
+"py": "èrshí",
+"vi": "hai mươi",
+"em": "2️⃣0️⃣"
+},
+{
+"zh": "一百",
+"py": "yìbǎi",
+"vi": "một trăm",
+"em": "💯"
+}
+],
+"sents": [
+{
+"zh": "十、十一、十二……二十！",
+"py": "Shí, shíyī, shí'èr …… èrshí!",
+"vi": "Mười, mười một, mười hai… hai mươi!"
+}
+],
+"present": [
+{
+"zh": "我会数到二十！",
+"py": "Wǒ huì shǔ dào èrshí!",
+"vi": "Con biết đếm đến hai mươi!"
+}
+],
+"yt": "count to 20 in chinese kids",
+"d": 51,
+"key": "zs-51"
+},
+{
+"unit": "Thời tiết & xe cộ",
+"vi": "Xe cộ",
+"words": [
+{
+"zh": "公共汽车",
+"py": "gōnggòng qìchē",
+"vi": "xe buýt",
+"em": "🚌"
+},
+{
+"zh": "火车",
+"py": "huǒchē",
+"vi": "tàu hỏa",
+"em": "🚂"
+},
+{
+"zh": "飞机",
+"py": "fēijī",
+"vi": "máy bay",
+"em": "✈️"
+},
+{
+"zh": "自行车",
+"py": "zìxíngchē",
+"vi": "xe đạp",
+"em": "🚲"
+},
+{
+"zh": "船",
+"py": "chuán",
+"vi": "thuyền",
+"em": "⛵"
+}
+],
+"sents": [
+{
+"zh": "我坐飞机。",
+"py": "Wǒ zuò fēijī.",
+"vi": "Con đi máy bay."
+},
+{
+"zh": "我会骑自行车。",
+"py": "Wǒ huì qí zìxíngchē.",
+"vi": "Con biết đạp xe."
+}
+],
+"present": [
+{
+"zh": "我喜欢坐火车。",
+"py": "Wǒ xǐhuan zuò huǒchē.",
+"vi": "Con thích đi tàu hỏa."
+}
+],
+"yt": "transportation song chinese kids",
+"d": 52,
+"key": "zs-52"
+},
+{
+"unit": "Thời tiết & xe cộ",
+"vi": "Hôm nay thế nào?",
+"words": [
+{
+"zh": "今天",
+"py": "jīntiān",
+"vi": "hôm nay",
+"em": "📅"
+},
+{
+"zh": "晴天",
+"py": "qíngtiān",
+"vi": "trời nắng",
+"em": "🌞"
+},
+{
+"zh": "很",
+"py": "hěn",
+"vi": "rất",
+"em": "💯"
+},
+{
+"zh": "开心",
+"py": "kāixīn",
+"vi": "vui",
+"em": "😄"
+},
+{
+"zh": "出去玩",
+"py": "chūqù wán",
+"vi": "ra ngoài chơi",
+"em": "🛝"
+}
+],
+"sents": [
+{
+"zh": "今天是晴天，我们出去玩！",
+"py": "Jīntiān shì qíngtiān, wǒmen chūqù wán!",
+"vi": "Hôm nay trời nắng, mình ra ngoài chơi!"
+}
+],
+"present": [
+{
+"zh": "今天是晴天。我很开心。",
+"py": "Jīntiān shì qíngtiān. Wǒ hěn kāixīn.",
+"vi": "Hôm nay trời nắng. Con rất vui."
+}
+],
+"yt": "sunny day song chinese",
+"d": 53,
+"key": "zs-53"
+},
+{
+"unit": "Thời tiết & xe cộ",
+"vi": "Ôn tập & kiểm tra bài 9",
+"review": true,
+"d": 54,
+"key": "zs-54"
+},
+{
+"unit": "Tự giới thiệu nâng cao",
+"vi": "Ước mơ",
+"words": [
+{
+"zh": "想",
+"py": "xiǎng",
+"vi": "muốn",
+"em": "💭"
+},
+{
+"zh": "当",
+"py": "dāng",
+"vi": "làm (nghề)",
+"em": "⭐"
+},
+{
+"zh": "医生",
+"py": "yīshēng",
+"vi": "bác sĩ",
+"em": "👩‍⚕️"
+},
+{
+"zh": "老师",
+"py": "lǎoshī",
+"vi": "cô giáo",
+"em": "👩‍🏫"
+},
+{
+"zh": "画家",
+"py": "huàjiā",
+"vi": "họa sĩ",
+"em": "👩‍🎨"
+}
+],
+"sents": [
+{
+"zh": "我想当老师。",
+"py": "Wǒ xiǎng dāng lǎoshī.",
+"vi": "Con muốn làm cô giáo."
+},
+{
+"zh": "你想当什么？",
+"py": "Nǐ xiǎng dāng shénme?",
+"vi": "Bạn muốn làm nghề gì?"
+}
+],
+"present": [
+{
+"zh": "长大了，我想当老师。",
+"py": "Zhǎng dà le, wǒ xiǎng dāng lǎoshī.",
+"vi": "Lớn lên con muốn làm cô giáo."
+}
+],
+"yt": "jobs song chinese kids",
+"d": 55,
+"key": "zs-55"
+},
+{
+"unit": "Tự giới thiệu nâng cao",
+"vi": "Hỏi và đáp",
+"words": [
+{
+"zh": "什么",
+"py": "shénme",
+"vi": "cái gì",
+"em": "❓"
+},
+{
+"zh": "谁",
+"py": "shéi",
+"vi": "ai",
+"em": "🧑"
+},
+{
+"zh": "哪儿",
+"py": "nǎr",
+"vi": "ở đâu",
+"em": "📍"
+},
+{
+"zh": "吗",
+"py": "ma",
+"vi": "…không? (câu hỏi)",
+"em": "🤔"
+},
+{
+"zh": "好吗",
+"py": "hǎo ma",
+"vi": "được không?",
+"em": "🙏"
+}
+],
+"sents": [
+{
+"zh": "他是谁？",
+"py": "Tā shì shéi?",
+"vi": "Bạn ấy là ai?"
+},
+{
+"zh": "你好吗？我很好。",
+"py": "Nǐ hǎo ma? Wǒ hěn hǎo.",
+"vi": "Bạn khỏe không? Con khỏe."
+}
+],
+"present": [
+{
+"zh": "你好吗？我很好，谢谢！",
+"py": "Nǐ hǎo ma? Wǒ hěn hǎo, xièxie!",
+"vi": "Bạn khỏe không? Con khỏe, cảm ơn!"
+}
+],
+"yt": "how are you chinese song kids",
+"d": 56,
+"key": "zs-56"
+},
+{
+"unit": "Tự giới thiệu nâng cao",
+"vi": "Con là người Việt Nam",
+"words": [
+{
+"zh": "越南",
+"py": "Yuènán",
+"vi": "Việt Nam",
+"em": "🇻🇳"
+},
+{
+"zh": "中国",
+"py": "Zhōngguó",
+"vi": "Trung Quốc",
+"em": "🇨🇳"
+},
+{
+"zh": "中文",
+"py": "Zhōngwén",
+"vi": "tiếng Trung",
+"em": "🀄"
+},
+{
+"zh": "英语",
+"py": "Yīngyǔ",
+"vi": "tiếng Anh",
+"em": "🔤"
+},
+{
+"zh": "会说",
+"py": "huì shuō",
+"vi": "biết nói",
+"em": "🗣️"
+}
+],
+"sents": [
+{
+"zh": "我是越南人。",
+"py": "Wǒ shì Yuènán rén.",
+"vi": "Con là người Việt Nam."
+},
+{
+"zh": "我会说中文。",
+"py": "Wǒ huì shuō Zhōngwén.",
+"vi": "Con biết nói tiếng Trung."
+}
+],
+"present": [
+{
+"zh": "我是越南人。我会说中文和英语。",
+"py": "Wǒ shì Yuènán rén. Wǒ huì shuō Zhōngwén hé Yīngyǔ.",
+"vi": "Con là người Việt Nam. Con biết nói tiếng Trung và tiếng Anh."
+}
+],
+"yt": "where are you from chinese kids",
+"d": 57,
+"key": "zs-57"
+},
+{
+"unit": "Tự giới thiệu nâng cao",
+"vi": "Lịch sự",
+"words": [
+{
+"zh": "对不起",
+"py": "duìbuqǐ",
+"vi": "xin lỗi",
+"em": "🙇‍♀️"
+},
+{
+"zh": "没关系",
+"py": "méi guānxi",
+"vi": "không sao",
+"em": "👌"
+},
+{
+"zh": "请",
+"py": "qǐng",
+"vi": "mời, xin",
+"em": "🤲"
+},
+{
+"zh": "请坐",
+"py": "qǐng zuò",
+"vi": "mời ngồi",
+"em": "🪑"
+},
+{
+"zh": "可以",
+"py": "kěyǐ",
+"vi": "có thể, được",
+"em": "✅"
+}
+],
+"sents": [
+{
+"zh": "对不起！——没关系！",
+"py": "Duìbuqǐ! —— Méi guānxi!",
+"vi": "Xin lỗi! — Không sao!"
+},
+{
+"zh": "我可以玩吗？",
+"py": "Wǒ kěyǐ wán ma?",
+"vi": "Con chơi được không?"
+}
+],
+"present": [
+{
+"zh": "妈妈，我可以吃冰淇淋吗？",
+"py": "Māma, wǒ kěyǐ chī bīngqílín ma?",
+"vi": "Mẹ ơi, con ăn kem được không?"
+}
+],
+"yt": "polite words chinese song kids",
+"d": 58,
+"key": "zs-58"
+},
+{
+"unit": "Tự giới thiệu nâng cao",
+"vi": "Bài tự giới thiệu lớn",
+"words": [
+{
+"zh": "大家好",
+"py": "dàjiā hǎo",
+"vi": "chào mọi người",
+"em": "👋"
+},
+{
+"zh": "叫",
+"py": "jiào",
+"vi": "tên là",
+"em": "📛"
+},
+{
+"zh": "越南人",
+"py": "Yuènán rén",
+"vi": "người Việt Nam",
+"em": "🇻🇳"
+},
+{
+"zh": "喜欢",
+"py": "xǐhuan",
+"vi": "thích",
+"em": "😍"
+},
+{
+"zh": "谢谢",
+"py": "xièxie",
+"vi": "cảm ơn",
+"em": "🙏"
+}
+],
+"sents": [
+{
+"zh": "大家好！我叫Amy。",
+"py": "Dàjiā hǎo! Wǒ jiào Amy.",
+"vi": "Chào mọi người! Con tên Amy."
+}
+],
+"present": [
+{
+"zh": "大家好！我叫Amy。我四岁。",
+"py": "Dàjiā hǎo! Wǒ jiào Amy. Wǒ sì suì.",
+"vi": "Chào mọi người! Con tên Amy. Con 4 tuổi."
+},
+{
+"zh": "我是越南人。我爱我家。",
+"py": "Wǒ shì Yuènán rén. Wǒ ài wǒ jiā.",
+"vi": "Con là người Việt Nam. Con yêu gia đình."
+},
+{
+"zh": "我喜欢粉色和熊猫。谢谢大家！",
+"py": "Wǒ xǐhuan fěnsè hé xióngmāo. Xièxie dàjiā!",
+"vi": "Con thích màu hồng và gấu trúc. Cảm ơn mọi người!"
+}
+],
+"yt": "self introduction chinese kids",
+"d": 59,
+"key": "zs-59"
+},
+{
+"unit": "Tự giới thiệu nâng cao",
+"vi": "Tổng ôn & kiểm tra cuối khóa",
+"review": true,
+"d": 60,
+"key": "zs-60"
+}
+]
+}

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Super Math · Amy</title>
+<meta name="robots" content="noindex"><meta name="theme-color" content="#2F80ED">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Lexend:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="../common.css">
+<style>
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px}
+.dgrid button{min-height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 1rem var(--f);cursor:pointer}
+.dgrid button.ok{background:var(--vi-soft);border-color:var(--ok)}
+.dgrid button.cur{border:3px solid var(--ma);background:var(--ma-soft)}
+.ph-h{font:700 .9rem var(--f);color:var(--muted);margin:12px 0 6px}
+.objs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;font-size:2rem;line-height:1.1;max-width:360px}
+.objs.sm{font-size:1.45rem;gap:3px;max-width:190px}
+.objs .gone{opacity:.3;position:relative}
+.objs .gone::after{content:"✕";position:absolute;inset:0;color:var(--no);font-size:1.2em;display:grid;place-items:center}
+.eq{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}.eq b{font-size:1.8rem}
+.big{font:800 2.3rem var(--f-d)}
+.box{display:inline-grid;place-items:center;min-width:1.6em;border:3px dashed var(--ma);border-radius:10px;color:var(--ma);padding:0 .2em}
+.num{font:800 2.6rem var(--f-d)}
+.shape{width:110px;height:110px}.opt .shape{width:64px;height:64px}
+.clock{width:180px;height:180px;color:var(--ink)}
+.tf{display:inline-grid;grid-template-columns:repeat(5,30px);gap:3px;padding:4px;border:3px solid var(--ink);border-radius:8px;margin:2px}
+.tf i{width:30px;height:30px;border:1px solid var(--line);border-radius:4px;display:grid;place-items:center;font-style:normal}
+.tf i.f::after{content:"";width:22px;height:22px;border-radius:50%;background:var(--no)}
+.scene{position:relative;width:220px;height:200px;margin:auto}
+.scene .bx{position:absolute;left:60px;top:60px;width:100px;height:90px;font-size:5.4rem;line-height:90px;text-align:center}
+.scene .ob{position:absolute;font-size:2.4rem}
+.bar{height:26px;border-radius:13px;margin:4px 0}
+.vbar{width:34px;border-radius:12px;display:inline-block;vertical-align:bottom}
+.grid-u{display:flex;margin:6px auto;width:max-content}
+.grid-u i{width:30px;height:30px;border:2px solid var(--line);margin-left:-2px}
+.note{display:inline-grid;place-items:center;width:120px;height:58px;border-radius:8px;color:#fff;font:800 1.05rem var(--f-d);box-shadow:inset 0 0 0 4px rgba(255,255,255,.35)}
+.stick{display:inline-block;width:12px;height:80px;background:var(--ma);border-radius:4px;margin:0 2px;background:repeating-linear-gradient(var(--ma) 0 7px,#fff 7px 8px)}
+.dot1{display:inline-block;width:14px;height:14px;background:var(--sun);border-radius:50%;margin:2px}
+.graph{display:grid;gap:6px;text-align:left;font-size:1.6rem}
+.nline{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}
+.nline span{min-width:42px;padding:6px;border-radius:10px;background:var(--ma-soft);font:800 1.2rem var(--f-d)}
+</style></head>
+<body><div class="wrap">
+  <div class="top"><a class="back" href="../" aria-label="Về trang chính">←</a><h1>Super Math <span style="color:var(--ma)">123</span></h1></div>
+  <div id="home"></div><div id="lesson" hidden></div>
+</div>
+<script src="../common.js"></script>
+<script>
+const {esc,$,$$,shuf,pick,rnd}=A;
+let DAYS=[];
+const PH=[[1,20,"Giai đoạn 1 · Số đến 10, so sánh, đo lường"],[21,35,"Giai đoạn 2 · Hình khối, vị trí, quy luật"],[36,60,"Giai đoạn 3 · Cộng trừ trong phạm vi 10"],[61,80,"Giai đoạn 4 · Số đến 20 và đến 100"],[81,100,"Giai đoạn 5 · Thời gian, tiền, tổng ôn"]];
+const OBJ=["🍎","🍌","🐟","🐥","⭐","🚗","🎈","🐞","🍓","🧸","🐶","🌸"];
+const NAMES=["Amy","Andy","bạn Gấu","bạn Thỏ"];
+const SHAPES={circle:["hình tròn","circle"],square:["hình vuông","square"],triangle:["hình tam giác","triangle"],rectangle:["hình chữ nhật","rectangle"],star:["ngôi sao","star"],heart:["trái tim","heart"]};
+const sayVi=t=>A.speak(t,"vi-VN",.9);
+function opts(ans,lo,hi,k=3,step=1){const s=new Set([ans]);let g=0;while(s.size<k&&g++<80){const v=ans+step*rnd(-3,3);if(v>=lo&&v<=hi)s.add(v)}for(let v=lo;s.size<k&&v<=hi;v+=step)s.add(v);return shuf([...s])}
+const row=(o,n,cls="")=>`<div class="objs ${cls}">${Array.from({length:n},()=>`<span>${o}</span>`).join("")}</div>`;
+const tf=n=>`<span class="tf">${Array.from({length:10},(_,i)=>`<i class="${i<n?"f":""}"></i>`).join("")}</span>`;
+function shapeSVG(k,c){const col=c||"var(--ma)";const p={circle:`<circle cx="50" cy="50" r="40"/>`,square:`<rect x="12" y="12" width="76" height="76"/>`,triangle:`<polygon points="50,8 92,88 8,88"/>`,rectangle:`<rect x="4" y="25" width="92" height="50"/>`,star:`<polygon points="50,5 61,38 96,38 68,58 79,92 50,72 21,92 32,58 4,38 39,38"/>`,heart:`<path d="M50 88 C10 60 5 35 25 22 C38 14 48 22 50 30 C52 22 62 14 75 22 C95 35 90 60 50 88Z"/>`}[k];
+  return `<svg viewBox="0 0 100 100" class="shape" style="fill:${col}" aria-label="${SHAPES[k][1]}">${p}</svg>`}
+function clockSVG(h,m){const ha=((h%12)+m/60)*30,ma=m*6;let t="";for(let i=1;i<=12;i++){const a=i*30*Math.PI/180;t+=`<text x="${50+38*Math.sin(a)}" y="${50-38*Math.cos(a)+4}" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor">${i}</text>`}
+  return `<svg viewBox="0 0 100 100" class="clock"><circle cx="50" cy="50" r="47" fill="var(--card)" stroke="currentColor" stroke-width="3"/>${t}
+  <line x1="50" y1="50" x2="${50+22*Math.sin(ha*Math.PI/180)}" y2="${50-22*Math.cos(ha*Math.PI/180)}" stroke="var(--no)" stroke-width="5" stroke-linecap="round"/>
+  <line x1="50" y1="50" x2="${50+34*Math.sin(ma*Math.PI/180)}" y2="${50-34*Math.cos(ma*Math.PI/180)}" stroke="var(--ma)" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="50" r="3" fill="currentColor"/></svg>`}
+const tlabel=(h,m)=>m?`${h} giờ rưỡi`:`${h} giờ`;
+const ORD=["thứ nhất","thứ hai","thứ ba","thứ tư","thứ năm"];
+const WEEK=["Thứ Hai","Thứ Ba","Thứ Tư","Thứ Năm","Thứ Sáu","Thứ Bảy","Chủ Nhật"];
+const NOTES={1000:"#8D6E4A",2000:"#6D7F8C",5000:"#4E5BA6",10000:"#A0522D"};
+const money=v=>`<span class="note" style="background:${NOTES[v]}">${v.toLocaleString("vi-VN")} đ</span>`;
+const CATS={"trái cây":["🍎","🍌","🍇","🍊","🍓","🍉"],"con vật":["🐶","🐱","🐰","🐻","🐵","🐸"],"xe cộ":["🚗","🚌","🚲","✈️","🚂","🚀"],"quần áo":["👕","👗","👖","🧢","👟","🧦"]};
+
+function genQ(x){const o=pick(OBJ);switch(x.t){
+  case "count":{const n=rnd(x.min,x.max);return{q:"Có bao nhiêu?",say:"Con đếm xem có bao nhiêu",html:n?row(o,n):`<div class="objs" style="font-size:4rem">🍽️</div><div class="small muted">(cái đĩa trống)</div>`,opts:opts(n,0,x.max+1),ans:n}}
+  case "match":{const n=rnd(x.min,x.max);return{q:`Nhóm nào có ${n}?`,say:`Nhóm nào có ${n}`,html:`<div class="big">${n}</div>`,opts:opts(n,1,x.max+1),render:v=>row(o,v,"sm"),ans:n}}
+  case "tenframe":{const n=rnd(x.min,x.max);return{q:"Khung có mấy chấm đỏ?",say:"Khung có mấy chấm đỏ",html:tf(n),opts:opts(n,0,10),ans:n}}
+  case "after":{const n=rnd(x.min,x.max);return{q:`${n} thêm 1 là mấy?`,say:`${n} thêm 1 là mấy`,html:`<div class="big">${n} + 1 = <span class="box">?</span></div>`+row(o,n,"sm")+`<div style="font-size:1.5rem">+ ${o}</div>`,opts:opts(n+1,0,11),ans:n+1}}
+  case "before":{const n=rnd(x.min,x.max);return{q:`${n} bớt 1 còn mấy?`,say:`${n} bớt 1 còn mấy`,html:`<div class="big">${n} − 1 = <span class="box">?</span></div>`+row(o,n,"sm"),opts:opts(n-1,0,10),ans:n-1}}
+  case "seq":{const st=x.step||1,len=5;let s0=rnd(0,Math.floor(x.max/st)-len+1)*st;if(st===1&&x.max>20)s0=rnd(0,x.max-len);if(s0<0)s0=0;
+    let seq=Array.from({length:len},(_,i)=>s0+i*st);if(x.back)seq.reverse();const hide=rnd(1,len-1);const ans=seq[hide];
+    return{q:x.back?"Đếm ngược: số nào còn thiếu?":st>1?`Đếm cách ${st}: số nào còn thiếu?`:"Số nào còn thiếu?",say:"Số nào còn thiếu",html:`<div class="nline">${seq.map((v,i)=>i===hide?`<span class="box">?</span>`:`<span>${v}</span>`).join("")}</div>`,opts:opts(ans,0,x.max,3,st),ans}}
+  case "size":{const big=Math.random()<.5,ask=pick(["big","small"]);return{q:ask==="big"?"Con nào TO hơn?":"Con nào NHỎ hơn?",say:ask==="big"?"Con nào to hơn":"Con nào nhỏ hơn",html:"",opts:["L","R"],render:v=>`<span style="font-size:${(v==="L")===big?4.4:1.6}rem;line-height:1">${o}</span>`,ans:((ask==="big")===big)?"L":"R"}}
+  case "length":{let a=rnd(2,9),b=rnd(2,9);while(a===b)b=rnd(2,9);const tall=x.mode==="tall",ask=pick(["more","less"]);const col=["var(--ma)","var(--zh)"];
+    const w=tall?(ask==="more"?"CAO":"THẤP"):(ask==="more"?"DÀI":"NGẮN");
+    return{q:`${tall?"Cột":"Dây"} nào ${w} hơn?`,say:`${tall?"Cột":"Dây"} nào ${w.toLowerCase()} hơn`,html:"",opts:["A","B"],
+      render:v=>{const L=v==="A"?a:b;return tall?`<span class="vbar" style="height:${L*14}px;background:${col[v==="A"?0:1]}"></span>`:`<div class="bar" style="width:${L*14}px;background:${col[v==="A"?0:1]}"></div>`},
+      ans:(ask==="more")===(a>b)?"A":"B"}}
+  case "weight":{const p=pick([["🐘","🐭"],["🚚","🚲"],["🍉","🍒"],["🪨","🪶"],["🐄","🐔"],["🎹","🎈"],["🛋️","🧦"]]);const ask=pick(["nặng","nhẹ"]);
+    return{q:`Cái nào ${ask.toUpperCase()} hơn?`,say:`Cái nào ${ask} hơn`,html:"⚖️",opts:shuf(p),render:v=>`<span style="font-size:3.2rem">${v}</span>`,ans:ask==="nặng"?p[0]:p[1]}}
+  case "compare":{let a=rnd(1,x.max),b=rnd(1,x.max);while(a===b)b=rnd(1,x.max);const m=x.mode==="mix"?pick(["more","less"]):x.mode;const o2=pick(OBJ);
+    return{q:m==="more"?"Nhóm nào NHIỀU hơn?":"Nhóm nào ÍT hơn?",say:m==="more"?"Nhóm nào nhiều hơn":"Nhóm nào ít hơn",html:"",opts:["A","B"],render:v=>row(v==="A"?o:o2,v==="A"?a:b,"sm"),ans:(m==="more")===(a>b)?"A":"B"}}
+  case "same":{const a=rnd(2,x.max),eq=Math.random()<.5;let b=eq?a:rnd(1,x.max);if(!eq&&b===a)b=a===1?2:a-1;const o2=pick(OBJ);
+    return{q:"Hai nhóm có BẰNG NHAU không?",say:"Hai nhóm có bằng nhau không",html:`<div class="eq">${row(o,a,"sm")}<b>|</b>${row(o2,b,"sm")}</div>`,opts:["Bằng nhau","Không bằng nhau"],ans:a===b?"Bằng nhau":"Không bằng nhau"}}
+  case "cmpnum":{let a=rnd(0,x.max),b=rnd(0,x.max);while(a===b)b=rnd(0,x.max);return{q:x.mode==="bigger"?"Số nào LỚN hơn?":"Số nào NHỎ hơn?",say:x.mode==="bigger"?"Số nào lớn hơn":"Số nào nhỏ hơn",html:"",opts:[a,b],render:v=>`<span class="num">${v}</span>`,ans:x.mode==="bigger"?Math.max(a,b):Math.min(a,b)}}
+  case "sign":{const a=rnd(0,x.max);const b=Math.random()<.2?a:rnd(0,x.max);return{q:"Chọn dấu đúng: >  <  =",say:`${a} và ${b}, chọn dấu nào`,html:`<div class="big">${a} <span class="box">?</span> ${b}</div>`,opts:[">","<","="],ans:a>b?">":a<b?"<":"="}}
+  case "shape":{const ks=Object.keys(SHAPES);const k=pick(ks);if(x.mode==="name"){return{q:"Đây là hình gì?",say:"Đây là hình gì",html:shapeSVG(k),opts:shuf([k,...shuf(ks.filter(z=>z!==k)).slice(0,2)]),render:v=>SHAPES[v][0],ans:k}}
+    return{q:`Tìm ${SHAPES[k][0]}`,say:`Tìm ${SHAPES[k][0]}`,html:"",opts:shuf([k,...shuf(ks.filter(z=>z!==k)).slice(0,3)]),render:v=>shapeSVG(v,"var(--zh)"),ans:k}}
+  case "shape3d":{const S={"khối cầu":["⚽","🏀","🌍","🍊"],"khối lập phương":["🎲","🧊","🎁"],"khối trụ":["🥫","🔋","🥁"],"khối nón":["🍦","🎉"]};const k=pick(Object.keys(S));
+    return{q:"Đồ vật này có dạng khối gì?",say:"Đồ vật này có dạng khối gì",html:`<span style="font-size:5rem">${pick(S[k])}</span>`,opts:shuf(Object.keys(S)),ans:k}}
+  case "position":{const P={"ở trên":"left:85px;top:0","ở dưới":"left:85px;top:150px","ở trong":"left:88px;top:85px;font-size:2rem","ở bên cạnh":"left:168px;top:90px"};const k=pick(Object.keys(P));const a=pick(["🐱","🐶","🐰","⚽","🧸"]);
+    return{q:`${a} ${"ở đâu"} so với cái hộp?`,say:"Con vật ở đâu so với cái hộp",html:`<div class="scene"><div class="bx">📦</div><div class="ob" style="${P[k]}">${a}</div></div>`,opts:shuf(Object.keys(P)),ans:k}}
+  case "leftright":{const [a,b,c]=shuf(["🐱","🐶","🐰","🐻","🐸","🐵"]);const side=pick(["TRÁI","PHẢI"]);
+    return{q:`Con nào ở bên ${side} cái cây?`,say:`Con nào ở bên ${side.toLowerCase()} cái cây`,html:`<div style="font-size:3rem">${a} 🌳 ${b}</div><div class="small muted">← trái · phải →</div>`,opts:shuf([a,b,c]),render:v=>`<span style="font-size:2.6rem">${v}</span>`,ans:side==="TRÁI"?a:b}}
+  case "ordinal":{const r=shuf(["🐱","🐶","🐰","🐻","🐸","🐵","🐷"]).slice(0,5);const k=rnd(0,4);
+    return{q:`Tính từ lá cờ, con vật ${ORD[k]} là con nào?`,say:`Con vật ${ORD[k]} là con nào`,html:`<div style="font-size:2.4rem">🏁 ${r.join(" ")}</div>`,opts:shuf([r[k],...shuf(r.filter((_,i)=>i!==k)).slice(0,2)]),render:v=>`<span style="font-size:2.6rem">${v}</span>`,ans:r[k]}}
+  case "pattern":{const t=x.mode==="AB"?"AB":pick(["AB","ABB","ABC","AAB"]);const pool=shuf(OBJ).slice(0,3);const unit=[...t].map(ch=>pool[ch.charCodeAt(0)-65]);const seq=[];while(seq.length<7)seq.push(unit[seq.length%unit.length]);
+    return{q:"Tiếp theo là gì?",say:"Tiếp theo là hình nào",html:`<div class="objs">${seq.map(s=>`<span>${s}</span>`).join("")}<span class="box">?</span></div>`,opts:shuf([...new Set(pool)]),render:v=>`<span style="font-size:2.2rem">${v}</span>`,ans:unit[7%unit.length]}}
+  case "oddone":{const ks=shuf(Object.keys(CATS));const three=shuf(CATS[ks[0]]).slice(0,3),odd=pick(CATS[ks[1]]);
+    return{q:"Cái nào KHÔNG cùng nhóm?",say:"Cái nào không cùng nhóm",html:"",opts:shuf([...three,odd]),render:v=>`<span style="font-size:2.6rem">${v}</span>`,ans:odd,after:`Vì ${three.join(" ")} là ${ks[0]}.`}}
+  case "half":{const sh=pick(["circle","square","rect"]);const mk=cut=>{const W=sh==="rect"?96:80,H=sh==="rect"?56:80,x0=(100-W)/2,y0=(100-H)/2,cx=x0+W*cut;
+      const clip=`<clipPath id="c${cut}${sh}"><rect x="${x0}" y="0" width="${W*cut}" height="100"/></clipPath>`;const body=sh==="circle"?`<circle cx="50" cy="50" r="40"/>`:`<rect x="${x0}" y="${y0}" width="${W}" height="${H}"/>`;
+      return `<svg viewBox="0 0 100 100" class="shape"><defs>${clip}</defs><g fill="var(--ma-soft)" stroke="var(--ink)" stroke-width="2">${body}</g><g fill="var(--sun)" clip-path="url(#c${cut}${sh})">${body}</g><line x1="${cx}" y1="5" x2="${cx}" y2="95" stroke="var(--ink)" stroke-width="2"/></svg>`};
+    return{q:"Hình nào được chia đôi BẰNG NHAU?",say:"Hình nào được chia đôi bằng nhau",html:"",opts:shuf([.5,.28,.72]),render:mk,ans:.5}}
+  case "measure":{const n=rnd(2,x.max);const it=pick(["✏️","🖍️","🪱","🥖"]);
+    return{q:"Vật này dài mấy ô?",say:"Vật này dài mấy ô",html:`<div style="width:${n*28+4}px;margin:auto;text-align:left"><div style="height:26px;width:${n*28}px;background:var(--sun);border-radius:13px;display:flex;align-items:center;justify-content:flex-end;padding-right:4px">${it}</div><div class="grid-u" style="margin:4px 0">${"<i></i>".repeat(n)}</div></div>`,opts:opts(n,1,x.max+1),ans:n}}
+  case "evenodd":{const n=rnd(1,x.max);const pairs=Array.from({length:Math.ceil(n/2)},(_,i)=>`<span style="display:inline-flex;flex-direction:column;margin:0 4px">${o}${i*2+1<n?o:"<span style='opacity:.15'>⬜</span>"}</span>`).join("");
+    return{q:`Số ${n} là số chẵn hay số lẻ?`,say:`Số ${n} là số chẵn hay số lẻ`,html:`<div style="font-size:1.8rem">${pairs}</div><div class="small muted">Xếp thành từng đôi – thừa 1 là số lẻ</div>`,opts:["Số chẵn","Số lẻ"],ans:n%2?"Số lẻ":"Số chẵn"}}
+  case "add":{let a,b;if(x.zero&&Math.random()<.4){a=rnd(1,x.max);b=0}else{do{b=x.b||rnd(1,x.max-1);a=rnd(1,x.max-b)}while(a+b>x.max||a<1)}
+    if(x.big&&a>b)[a,b]=[b,a];return{q:"Gộp lại là mấy?",say:`${a} cộng ${b} bằng mấy`,html:`<div class="eq">${row(o,a,"sm")}<b>+</b>${b?row(o,b,"sm"):"<span class='big'>0</span>"}</div><div class="big">${a} + ${b} = <span class="box">?</span></div>`,opts:opts(a+b,0,x.max+1),ans:a+b}}
+  case "doubles":{const a=rnd(1,Math.floor(x.max/2));return{q:"Gấp đôi là mấy?",say:`${a} cộng ${a} bằng mấy`,html:`<div class="eq">${row(o,a,"sm")}<b>+</b>${row(o,a,"sm")}</div><div class="big">${a} + ${a} = <span class="box">?</span></div>`,opts:opts(2*a,0,x.max,3,2),ans:2*a}}
+  case "add3":{let a,b,c;do{a=rnd(1,4);b=rnd(1,4);c=rnd(1,4)}while(a+b+c>x.max);return{q:"Cộng 3 số",say:`${a} cộng ${b} cộng ${c} bằng mấy`,html:`<div class="eq">${row(o,a,"sm")}<b>+</b>${row(o,b,"sm")}<b>+</b>${row(o,c,"sm")}</div><div class="big">${a} + ${b} + ${c} = <span class="box">?</span></div>`,opts:opts(a+b+c,1,x.max+1),ans:a+b+c}}
+  case "sub":{let a=rnd(x.b?x.b+1:2,x.max),b=x.b||(x.zero&&Math.random()<.4?a:rnd(1,a-1));return{q:"Còn lại mấy?",say:`${a} trừ ${b} còn mấy`,html:`<div class="objs sm">${Array.from({length:a},(_,i)=>`<span class="${i>=a-b?"gone":""}">${o}</span>`).join("")}</div><div class="big">${a} − ${b} = <span class="box">?</span></div>`,opts:opts(a-b,0,x.max),ans:a-b}}
+  case "missing":{const c=rnd(3,x.max),a=rnd(1,c-1),b=c-a;const left=Math.random()<.5;return{q:"Số nào còn thiếu?",say:left?`mấy cộng ${b} bằng ${c}`:`${a} cộng mấy bằng ${c}`,html:`<div class="big">${left?`<span class="box">?</span> + ${b}`:`${a} + <span class="box">?</span>`} = ${c}</div>`,opts:opts(left?a:b,0,x.max),ans:left?a:b}}
+  case "bond":{const a=rnd(0,x.total);return{q:`${x.total} gồm ${a} và mấy?`,say:`${x.total} gồm ${a} và mấy`,html:`<div class="eq">${x.total===10?tf(a):row("🔴",a,"sm")}<b>+</b><span class="box">?</span></div><div class="big">${x.total} = ${a} + <span class="box">?</span></div>`,opts:opts(x.total-a,0,x.total),ans:x.total-a}}
+  case "story":{const op=x.op==="mix"?pick(["add","sub"]):x.op;const who=pick(NAMES);const th=pick([["quả táo","🍎"],["con cá","🐟"],["bông hoa","🌸"],["quả bóng bay","🎈"],["chiếc xe","🚗"]]);const vis=x.max<=10;
+    if(op==="add"){const b=rnd(1,3),a=rnd(1,x.max-b);return{q:`${who} có ${a} ${th[0]}, được cho thêm ${b} ${th[0]}. ${who} có tất cả mấy ${th[0]}?`,say:`${who} có ${a} ${th[0]}, được cho thêm ${b}. Có tất cả mấy`,html:vis?`<div class="eq">${row(th[1],a,"sm")}<b>+</b>${row(th[1],b,"sm")}</div>`:`<div class="big">${th[1]} ${a} + ${b}</div>`,opts:opts(a+b,1,x.max+2),ans:a+b}}
+    const a=rnd(3,x.max),b=rnd(1,Math.min(5,a-1));return{q:`${who} có ${a} ${th[0]}, bị mất ${b} ${th[0]}. ${who} còn mấy ${th[0]}?`,say:`${who} có ${a} ${th[0]}, mất ${b}. Còn mấy`,html:vis?`<div class="objs sm">${Array.from({length:a},(_,i)=>`<span class="${i>=a-b?"gone":""}">${th[1]}</span>`).join("")}</div>`:`<div class="big">${th[1]} ${a} − ${b}</div>`,opts:opts(a-b,0,x.max),ans:a-b}}
+  case "count20":{const n=rnd(x.min,x.max);return{q:"Có tất cả bao nhiêu chấm?",say:"Có tất cả bao nhiêu chấm",html:`<div>${tf(10)}${tf(n-10)}</div>`,opts:opts(n,10,20),ans:n}}
+  case "tens":{const n=rnd(11,x.max),u=n-10;return Math.random()<.5?{q:`${n} gồm 1 chục và mấy đơn vị?`,say:`${n} gồm 1 chục và mấy`,html:`<div>${tf(10)}${tf(u)}</div><div class="big">${n} = 10 + <span class="box">?</span></div>`,opts:opts(u,0,10),ans:u}
+      :{q:`1 chục và ${u} đơn vị là số mấy?`,say:`10 và ${u} là số mấy`,html:`<div>${tf(10)}${tf(u)}</div><div class="big">10 + ${u} = <span class="box">?</span></div>`,opts:opts(n,10,20),ans:n}}
+  case "tens2":{const n=rnd(11,x.max),t=Math.floor(n/10),u=n%10;const sw=u*10+t;const c=new Set([n]);if(sw!==n&&sw>0&&u>0)c.add(sw);while(c.size<3){const w=n+pick([-10,10,-1,1]);if(w>0&&w<100)c.add(w)}
+    return{q:`${t} chục và ${u} đơn vị là số mấy?`,say:`${t} chục và ${u} đơn vị là số mấy`,html:`<div>${"<span class='stick'></span>".repeat(t)}<span style="display:inline-block;width:12px"></span>${"<span class='dot1'></span>".repeat(u)}</div><div class="small muted">mỗi que = 1 chục · mỗi chấm = 1 đơn vị</div>`,opts:shuf([...c].filter(v=>v>0&&v<100).slice(0,3)),ans:n}}
+  case "add20":{const a=rnd(10,18),b=rnd(1,Math.max(1,9-(a%10)));return{q:"Tính nhé!",say:`${a} cộng ${b} bằng mấy`,html:`<div class="big">${a} + ${b} = <span class="box">?</span></div><div>${tf(10)}${tf(a-10)} <b>+</b> ${row("🔴",b,"sm")}</div>`,opts:opts(a+b,10,20),ans:a+b}}
+  case "sub20":{const a=rnd(11,19),b=Math.random()<.25?10:rnd(1,a%10||1);return{q:"Tính nhé!",say:`${a} trừ ${b} còn mấy`,html:`<div class="big">${a} − ${b} = <span class="box">?</span></div>`,opts:opts(a-b,0,20),ans:a-b}}
+  case "between":{const a=rnd(0,x.max-2);return{q:`Số nào ở giữa ${a} và ${a+2}?`,say:`Số nào ở giữa ${a} và ${a+2}`,html:`<div class="nline"><span>${a}</span><span class="box">?</span><span>${a+2}</span></div>`,opts:opts(a+1,0,x.max),ans:a+1}}
+  case "minmax":{const s=new Set();while(s.size<4)s.add(rnd(0,x.max));const arr=[...s];const big=Math.random()<.5;return{q:`Số nào ${big?"LỚN":"BÉ"} nhất?`,say:`Số nào ${big?"lớn":"bé"} nhất`,html:"",opts:arr,render:v=>`<span class="num">${v}</span>`,ans:big?Math.max(...arr):Math.min(...arr)}}
+  case "graph":{const fr=shuf(["🍎","🍌","🍇","🍊"]).slice(0,3);let c=fr.map(()=>rnd(1,6));while(new Set(c).size<3)c=fr.map(()=>rnd(1,6));const k=pick(["most","least","count"]);
+    const html=`<div class="graph">${fr.map((f,i)=>`<div>${f.repeat(c[i])}</div>`).join("")}</div>`;
+    if(k==="count"){const i=rnd(0,2);return{q:`Có mấy quả ${fr[i]}?`,say:"Có mấy quả",html,opts:opts(c[i],1,7),ans:c[i]}}
+    return{q:`Loại quả nào ${k==="most"?"NHIỀU nhất":"ÍT nhất"}?`,say:`Loại quả nào ${k==="most"?"nhiều":"ít"} nhất`,html,opts:shuf(fr),render:v=>`<span style="font-size:2.4rem">${v}</span>`,ans:fr[c.indexOf(k==="most"?Math.max(...c):Math.min(...c))]}}
+  case "clock":{const h=rnd(1,12),m=x.mode==="hour"?0:x.mode==="half"?30:pick([0,30]);const wr=shuf([[h%12+1,m],[h,m?0:30],[(h+10)%12+1,m]]).slice(0,2);
+    return{q:"Mấy giờ rồi?",say:"Mấy giờ rồi",html:clockSVG(h,m),opts:shuf([[h,m],...wr]).map(v=>v.join(":")),render:v=>{const[a,b]=v.split(":").map(Number);return tlabel(a,b)},ans:h+":"+m}}
+  case "daytime":{const D=[["🌅🥣","Ông mặt trời vừa mọc, bé ăn sáng","Buổi sáng"],["☀️🍚","Nắng to giữa ngày, cả nhà ăn cơm trưa","Buổi trưa"],["🌇⚽","Đi học về, bé ra công viên chơi","Buổi chiều"],["🌙🛏️","Trăng sao lên, bé đi ngủ","Buổi tối"]];const d=pick(D);
+    return{q:"Đây là buổi nào?",say:d[1]+". Đây là buổi nào",html:`<div style="font-size:4rem">${d[0]}</div><div>${d[1]}</div>`,opts:shuf(D.map(z=>z[2])),ans:d[2]}}
+  case "week":{const i=rnd(0,6);if(x.mode==="next"||Math.random()<.4){const a=WEEK[(i+1)%7];return{q:`Sau ${WEEK[i]} là ngày nào?`,say:`Sau ${WEEK[i]} là ngày nào`,html:`<div class="big" style="font-size:1.6rem">${WEEK[i]} → <span class="box">?</span></div>`,opts:shuf([a,WEEK[(i+2)%7],WEEK[(i+6)%7]]),ans:a}}
+    const fw=Math.random()<.5;const a=WEEK[(i+(fw?1:6))%7];return{q:`Hôm nay là ${WEEK[i]}. ${fw?"Ngày mai":"Hôm qua"} là ngày nào?`,say:`Hôm nay là ${WEEK[i]}. ${fw?"Ngày mai":"Hôm qua"} là ngày nào`,html:"📅",opts:shuf([a,WEEK[(i+(fw?6:1))%7],WEEK[(i+3)%7]]),ans:a}}
+  case "money":{const V=[1000,2000,5000,10000];if(x.mode==="find"){if(Math.random()<.5){const v=pick(V);return{q:`Tờ nào là ${v.toLocaleString("vi-VN")} đồng?`,say:`Tờ nào là ${v} đồng`,html:"",opts:shuf([v,...shuf(V.filter(z=>z!==v)).slice(0,2)]),render:money,ans:v}}
+      const [a,b]=shuf(V).slice(0,2);return{q:"Tờ nào NHIỀU tiền hơn?",say:"Tờ nào nhiều tiền hơn",html:"",opts:[a,b],render:money,ans:Math.max(a,b)}}
+    const a=pick([1000,2000,5000]),b=pick([1000,2000]);const s=a+b;return{q:"Tất cả bao nhiêu tiền?",say:"Tất cả bao nhiêu tiền",html:`<div class="eq">${money(a)}<b>+</b>${money(b)}</div>`,opts:shuf([...new Set([s,s+1000,Math.max(1000,s-1000)])]),render:v=>`${v.toLocaleString("vi-VN")} đ`,ans:s}}
+}}
+
+function runEx(box,day){let qs=[],i=0,score=0,tries=0;
+  const start=()=>{qs=day.ex.flatMap(x=>Array.from({length:x.n},()=>genQ(x)));qs=shuf(qs);i=0;score=0;show()};
+  const show=()=>{
+    if(i>=qs.length){const first=A.done(day.key,{score:Math.round(score/qs.length*100)});
+      box.innerHTML=`<div class="end"><div class="stars">${A.stars(score,qs.length)}</div><h2>Bé làm đúng ${score}/${qs.length} câu!</h2><p class="muted">${first?"Hoàn thành bài hôm nay 🎉 Nhờ mẹ mở vòng quay 🎁 nhé!":"Giỏi lắm!"}</p><div class="row"><button class="btn ghost" data-again>Làm đề khác</button><button class="btn ma" data-home>Về danh sách</button></div></div>`;
+      $("[data-again]",box).onclick=start;$("[data-home]",box).onclick=home;return}
+    const q=qs[i];tries=0;
+    box.innerHTML=`<div class="row small muted"><span class="grow">Câu ${i+1}/${qs.length}</span><button class="btn ma sm" data-say>🔊 Đọc</button></div><div class="prog"><i style="width:${i/qs.length*100}%"></i></div>
+      <div class="q">${esc(q.q)}</div><div class="bigstage">${q.html}</div>
+      <div class="opts">${q.opts.map(v=>`<button class="opt" data-v="${esc(String(v))}">${q.render?q.render(v):esc(String(v))}</button>`).join("")}</div><div class="fb" data-fb></div>`;
+    $("[data-say]",box).onclick=()=>sayVi(q.say);
+    $$(".opt",box).forEach(b=>b.onclick=()=>{const ok=b.dataset.v===String(q.ans);const fb=$("[data-fb]",box);
+      if(ok){if(!tries)score++;b.classList.add("ok");fb.className="fb ok";fb.textContent=pick(["Đúng rồi! Giỏi quá!","Chính xác! Super!","Tuyệt vời!"])+(q.after?" "+q.after:"");$$(".opt",box).forEach(x=>x.disabled=true);setTimeout(()=>{i++;show()},q.after?1800:1100)}
+      else{tries++;b.classList.add("no");b.disabled=true;fb.className="fb no";fb.textContent="Chưa đúng, con thử lại nhé!"}})};
+  start()}
+
+function home(){$("#lesson").hidden=true;const H=$("#home");H.hidden=false;
+  const next=DAYS.find(d=>!A.isDone(d.key));const doneN=DAYS.filter(d=>A.isDone(d.key)).length;const today=A.all("done:ma-").some(r=>r.d===A.today());
+  let h=`<div class="card"><div class="row"><h2 class="grow">${next?`Ngày ${next.n}: ${esc(next.title)}`:"🎓 Hoàn thành 100 ngày!"}</h2><span class="pill">${doneN}/100</span></div>
+    <div class="prog"><i style="width:${doneN}%"></i></div>
+    <p class="small muted">Mỗi ngày 10–15 phút: xem video → mẹ hỏi bé làm → bài tập. Mục tiêu: hết kiến thức toán mầm non và tiền tiểu học.</p>
+    ${today?`<p class="fb ok" style="text-align:left">✅ Hôm nay bé đã học Toán rồi. Muốn học thêm thì bấm bài tiếp theo.</p>`:""}
+    ${next?`<button class="btn ma" data-day="${next.n}">▶ Học ngày ${next.n}</button>`:""}</div><div class="card">`;
+  PH.forEach(([a,b,t])=>{h+=`<div class="ph-h">${t}</div><div class="dgrid">`+DAYS.filter(d=>d.n>=a&&d.n<=b).map(d=>`<button class="${A.isDone(d.key)?"ok":""} ${next&&next.n===d.n?"cur":""}" data-day="${d.n}" title="${esc(d.title)}">${d.n}</button>`).join("")+`</div>`});
+  H.innerHTML=h+`</div>`}
+function openDay(n){const d=DAYS.find(x=>x.n===n);if(!d)return;$("#home").hidden=true;const L=$("#lesson");L.hidden=false;const v=d.video;
+  const vhtml=v.id?`${A.yt(v.id)}<p class="small muted" style="margin-top:6px">${esc(v.title)}${v.channel?" · "+esc(v.channel):""} – bé xem, hát và làm động tác theo.</p>`
+    :`<a class="btn ghost" href="https://www.youtube.com/results?search_query=${encodeURIComponent(v.q)}" target="_blank" rel="noopener">▶ Tìm video "${esc(v.q)}" trên YouTube</a><p class="small muted">Mẹ chọn 1 video ngắn (2–4 phút) xem cùng bé.</p>`;
+  L.innerHTML=`<div class="row" style="margin-bottom:10px"><button class="btn ghost sm" data-home>← Danh sách</button><span class="pill">Ngày ${d.n}/100</span>${A.isDone(d.key)?`<span class="pill done">✓ Đã học</span>`:""}</div>
+    <h2 style="margin-bottom:10px">${esc(d.title)}</h2>
+    <div class="card"><h3>1. Xem video</h3><div style="margin-top:8px">${vhtml}</div></div>
+    <div class="card"><h3>2. Mẹ hỏi – bé làm (2 phút)</h3><ul style="margin:8px 0 0;padding-left:20px">${d.talk.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>
+    <div class="card"><h3>3. Bài tập</h3><div data-ex style="margin-top:8px"><button class="btn ma" data-go>Bắt đầu làm bài ▶</button></div></div>`;
+  $("[data-home]",L).onclick=home;$("[data-go]",L).onclick=()=>runEx($("[data-ex]",L),d);scrollTo(0,0)}
+document.addEventListener("click",e=>{const d=e.target.closest("[data-day]");if(d)openDay(+d.dataset.day)});
+A.ready(async()=>{try{DAYS=(await A.loadJSON("days.json")).days}catch(e){$("#home").innerHTML=`<div class="card">Không tải được bài học. Tải lại trang nhé.</div>`;return}
+  home();A.onChange(()=>{if(!$("#home").hidden)home()})});
+</script>
+</body></html>

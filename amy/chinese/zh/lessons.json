@@ -1,0 +1,5199 @@
+{
+ "updated": "2026-11-23",
+ "lessons": [
+  {
+   "n": 1,
+   "en": "Me Too!",
+   "zh": "我也做",
+   "video": "https://www.youtube.com/watch?v=UUDt4vyCOfo&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "wǒ yě zuò",
+   "vi": "Con cũng làm",
+   "vocab": [
+    {
+     "zh": "妈妈",
+     "py": "māma",
+     "vi": "mẹ",
+     "img": "zh/L01/mama.jpg"
+    },
+    {
+     "zh": "爸爸",
+     "py": "bàba",
+     "vi": "bố",
+     "img": "zh/L01/baba.jpg"
+    },
+    {
+     "zh": "我",
+     "py": "wǒ",
+     "vi": "con, tớ, mình",
+     "img": "zh/L01/wo.jpg"
+    },
+    {
+     "zh": "也",
+     "py": "yě",
+     "vi": "cũng",
+     "img": "zh/L01/ye.jpg"
+    },
+    {
+     "zh": "做菜",
+     "py": "zuò cài",
+     "vi": "nấu ăn",
+     "img": "zh/L01/zuocai.jpg"
+    },
+    {
+     "zh": "画画儿",
+     "py": "huà huàr",
+     "vi": "vẽ tranh",
+     "img": "zh/L01/huahuar.jpg"
+    },
+    {
+     "zh": "开车",
+     "py": "kāi chē",
+     "vi": "lái xe",
+     "img": "zh/L01/kaiche.jpg"
+    },
+    {
+     "zh": "看书",
+     "py": "kàn shū",
+     "vi": "đọc sách",
+     "img": "zh/L01/kanshu.jpg"
+    },
+    {
+     "zh": "清扫",
+     "py": "qīngsǎo",
+     "vi": "dọn dẹp, quét dọn",
+     "img": "zh/L01/qingsao.jpg"
+    },
+    {
+     "zh": "睡觉",
+     "py": "shuì jiào",
+     "vi": "đi ngủ",
+     "img": "zh/L01/shuijiao.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Mẹ nấu ăn.",
+     "words": [
+      {
+       "zh": "妈妈",
+       "py": "māma",
+       "vi": "mẹ"
+      },
+      {
+       "zh": "做菜",
+       "py": "zuò cài",
+       "vi": "nấu ăn"
+      }
+     ]
+    },
+    {
+     "vi": "Con cũng nấu ăn.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "con"
+      },
+      {
+       "zh": "也",
+       "py": "yě",
+       "vi": "cũng"
+      },
+      {
+       "zh": "做菜",
+       "py": "zuò cài",
+       "vi": "nấu ăn"
+      }
+     ]
+    },
+    {
+     "vi": "Bố vẽ tranh.",
+     "words": [
+      {
+       "zh": "爸爸",
+       "py": "bàba",
+       "vi": "bố"
+      },
+      {
+       "zh": "画画儿",
+       "py": "huà huàr",
+       "vi": "vẽ tranh"
+      }
+     ]
+    },
+    {
+     "vi": "Con cũng vẽ tranh.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "con"
+      },
+      {
+       "zh": "也",
+       "py": "yě",
+       "vi": "cũng"
+      },
+      {
+       "zh": "画画儿",
+       "py": "huà huàr",
+       "vi": "vẽ tranh"
+      }
+     ]
+    },
+    {
+     "vi": "Mẹ lái xe.",
+     "words": [
+      {
+       "zh": "妈妈",
+       "py": "māma",
+       "vi": "mẹ"
+      },
+      {
+       "zh": "开车",
+       "py": "kāi chē",
+       "vi": "lái xe"
+      }
+     ]
+    },
+    {
+     "vi": "Con cũng lái xe.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "con"
+      },
+      {
+       "zh": "也",
+       "py": "yě",
+       "vi": "cũng"
+      },
+      {
+       "zh": "开车",
+       "py": "kāi chē",
+       "vi": "lái xe"
+      }
+     ]
+    },
+    {
+     "vi": "Bố đọc sách.",
+     "words": [
+      {
+       "zh": "爸爸",
+       "py": "bàba",
+       "vi": "bố"
+      },
+      {
+       "zh": "看书",
+       "py": "kàn shū",
+       "vi": "đọc sách"
+      }
+     ]
+    },
+    {
+     "vi": "Con cũng đọc sách.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "con"
+      },
+      {
+       "zh": "也",
+       "py": "yě",
+       "vi": "cũng"
+      },
+      {
+       "zh": "看书",
+       "py": "kàn shū",
+       "vi": "đọc sách"
+      }
+     ]
+    },
+    {
+     "vi": "Mẹ dọn dẹp.",
+     "words": [
+      {
+       "zh": "妈妈",
+       "py": "māma",
+       "vi": "mẹ"
+      },
+      {
+       "zh": "清扫",
+       "py": "qīngsǎo",
+       "vi": "dọn dẹp"
+      }
+     ]
+    },
+    {
+     "vi": "Con cũng dọn dẹp.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "con"
+      },
+      {
+       "zh": "也",
+       "py": "yě",
+       "vi": "cũng"
+      },
+      {
+       "zh": "清扫",
+       "py": "qīngsǎo",
+       "vi": "dọn dẹp"
+      }
+     ]
+    },
+    {
+     "vi": "Bố đi ngủ.",
+     "words": [
+      {
+       "zh": "爸爸",
+       "py": "bàba",
+       "vi": "bố"
+      },
+      {
+       "zh": "睡觉",
+       "py": "shuì jiào",
+       "vi": "đi ngủ"
+      }
+     ]
+    },
+    {
+     "vi": "Con cũng đi ngủ.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "con"
+      },
+      {
+       "zh": "也",
+       "py": "yě",
+       "vi": "cũng"
+      },
+      {
+       "zh": "睡觉",
+       "py": "shuì jiào",
+       "vi": "đi ngủ"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "我也……",
+     "py": "wǒ yě ……",
+     "vi": "Con cũng ……"
+    },
+    "branches": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "en": "My Day",
+   "zh": "我的一天",
+   "video": "https://www.youtube.com/watch?v=VD98ZnvusY8&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "wǒ de yì tiān",
+   "vi": "Một ngày của con",
+   "vocab": [
+    {
+     "zh": "现在",
+     "py": "xiànzài",
+     "vi": "bây giờ",
+     "img": "zh/L02/xianzai.jpg"
+    },
+    {
+     "zh": "我们",
+     "py": "wǒmen",
+     "vi": "chúng mình",
+     "img": "zh/L02/women.jpg"
+    },
+    {
+     "zh": "早上",
+     "py": "zǎoshang",
+     "vi": "buổi sáng",
+     "img": "zh/L02/zaoshang.jpg"
+    },
+    {
+     "zh": "早餐",
+     "py": "zǎocān",
+     "vi": "bữa sáng",
+     "img": "zh/L02/zaocan.jpg"
+    },
+    {
+     "zh": "中午",
+     "py": "zhōngwǔ",
+     "vi": "buổi trưa",
+     "img": "zh/L02/zhongwu.jpg"
+    },
+    {
+     "zh": "午餐",
+     "py": "wǔcān",
+     "vi": "bữa trưa",
+     "img": "zh/L02/wucan.jpg"
+    },
+    {
+     "zh": "晚上",
+     "py": "wǎnshang",
+     "vi": "buổi tối",
+     "img": "zh/L02/wanshang.jpg"
+    },
+    {
+     "zh": "晚餐",
+     "py": "wǎncān",
+     "vi": "bữa tối",
+     "img": "zh/L02/wancan.jpg"
+    },
+    {
+     "zh": "睡觉",
+     "py": "shuì jiào",
+     "vi": "đi ngủ",
+     "img": "zh/L02/shuijiao.jpg"
+    },
+    {
+     "zh": "晚安",
+     "py": "wǎn'ān",
+     "vi": "chúc ngủ ngon",
+     "img": "zh/L02/wanan.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Bây giờ là buổi sáng.",
+     "words": [
+      {
+       "zh": "现在",
+       "py": "xiànzài",
+       "vi": "bây giờ"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "早上",
+       "py": "zǎoshang",
+       "vi": "buổi sáng"
+      }
+     ]
+    },
+    {
+     "vi": "Chúng mình ăn bữa sáng.",
+     "words": [
+      {
+       "zh": "我们",
+       "py": "wǒmen",
+       "vi": "chúng mình"
+      },
+      {
+       "zh": "吃",
+       "py": "chī",
+       "vi": "ăn"
+      },
+      {
+       "zh": "早餐",
+       "py": "zǎocān",
+       "vi": "bữa sáng"
+      }
+     ]
+    },
+    {
+     "vi": "Bây giờ là buổi trưa.",
+     "words": [
+      {
+       "zh": "现在",
+       "py": "xiànzài",
+       "vi": "bây giờ"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "中午",
+       "py": "zhōngwǔ",
+       "vi": "buổi trưa"
+      }
+     ]
+    },
+    {
+     "vi": "Chúng mình ăn bữa trưa.",
+     "words": [
+      {
+       "zh": "我们",
+       "py": "wǒmen",
+       "vi": "chúng mình"
+      },
+      {
+       "zh": "吃",
+       "py": "chī",
+       "vi": "ăn"
+      },
+      {
+       "zh": "午餐",
+       "py": "wǔcān",
+       "vi": "bữa trưa"
+      }
+     ]
+    },
+    {
+     "vi": "Bây giờ là buổi tối.",
+     "words": [
+      {
+       "zh": "现在",
+       "py": "xiànzài",
+       "vi": "bây giờ"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "晚上",
+       "py": "wǎnshang",
+       "vi": "buổi tối"
+      }
+     ]
+    },
+    {
+     "vi": "Chúng mình ăn bữa tối.",
+     "words": [
+      {
+       "zh": "我们",
+       "py": "wǒmen",
+       "vi": "chúng mình"
+      },
+      {
+       "zh": "吃",
+       "py": "chī",
+       "vi": "ăn"
+      },
+      {
+       "zh": "晚餐",
+       "py": "wǎncān",
+       "vi": "bữa tối"
+      }
+     ]
+    },
+    {
+     "vi": "Chúng mình sắp đi ngủ rồi.",
+     "words": [
+      {
+       "zh": "我们",
+       "py": "wǒmen",
+       "vi": "chúng mình"
+      },
+      {
+       "zh": "要",
+       "py": "yào",
+       "vi": "sắp"
+      },
+      {
+       "zh": "睡觉",
+       "py": "shuì jiào",
+       "vi": "đi ngủ"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "现在是……，我们吃……",
+     "py": "xiànzài shì ……, wǒmen chī ……",
+     "vi": "Bây giờ là ……, chúng mình ăn ……"
+    },
+    "branches": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "en": "Cute!",
+   "zh": "可爱",
+   "video": "https://www.youtube.com/watch?v=BZTUizv25hM&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "kě'ài",
+   "vi": "Dễ thương quá!",
+   "vocab": [
+    {
+     "zh": "小猫",
+     "py": "xiǎo māo",
+     "vi": "mèo con",
+     "img": "zh/L03/xiaomao.jpg"
+    },
+    {
+     "zh": "小狗",
+     "py": "xiǎo gǒu",
+     "vi": "chó con",
+     "img": "zh/L03/xiaogou.jpg"
+    },
+    {
+     "zh": "小鸭",
+     "py": "xiǎo yā",
+     "vi": "vịt con",
+     "img": "zh/L03/xiaoya.jpg"
+    },
+    {
+     "zh": "小鸡",
+     "py": "xiǎo jī",
+     "vi": "gà con",
+     "img": "zh/L03/xiaoji.jpg"
+    },
+    {
+     "zh": "小猪",
+     "py": "xiǎo zhū",
+     "vi": "heo con",
+     "img": "zh/L03/xiaozhu.jpg"
+    },
+    {
+     "zh": "小羊羔",
+     "py": "xiǎo yánggāo",
+     "vi": "cừu con",
+     "img": "zh/L03/xiaoyanggao.jpg"
+    },
+    {
+     "zh": "小牛犊",
+     "py": "xiǎo niúdú",
+     "vi": "bê con",
+     "img": "zh/L03/xiaoniudu.jpg"
+    },
+    {
+     "zh": "可爱",
+     "py": "kě'ài",
+     "vi": "dễ thương",
+     "img": "zh/L03/keai.jpg"
+    },
+    {
+     "zh": "小动物",
+     "py": "xiǎo dòngwù",
+     "vi": "những con vật nhỏ",
+     "img": "zh/L03/xiaodongwu.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Mèo con rất dễ thương.",
+     "words": [
+      {
+       "zh": "小猫",
+       "py": "xiǎo māo",
+       "vi": "mèo con"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "可爱",
+       "py": "kě'ài",
+       "vi": "dễ thương"
+      }
+     ]
+    },
+    {
+     "vi": "Chó con rất dễ thương.",
+     "words": [
+      {
+       "zh": "小狗",
+       "py": "xiǎo gǒu",
+       "vi": "chó con"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "可爱",
+       "py": "kě'ài",
+       "vi": "dễ thương"
+      }
+     ]
+    },
+    {
+     "vi": "Vịt con rất dễ thương.",
+     "words": [
+      {
+       "zh": "小鸭",
+       "py": "xiǎo yā",
+       "vi": "vịt con"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "可爱",
+       "py": "kě'ài",
+       "vi": "dễ thương"
+      }
+     ]
+    },
+    {
+     "vi": "Gà con rất dễ thương.",
+     "words": [
+      {
+       "zh": "小鸡",
+       "py": "xiǎo jī",
+       "vi": "gà con"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "可爱",
+       "py": "kě'ài",
+       "vi": "dễ thương"
+      }
+     ]
+    },
+    {
+     "vi": "Heo con rất dễ thương.",
+     "words": [
+      {
+       "zh": "小猪",
+       "py": "xiǎo zhū",
+       "vi": "heo con"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "可爱",
+       "py": "kě'ài",
+       "vi": "dễ thương"
+      }
+     ]
+    },
+    {
+     "vi": "Cừu con rất dễ thương.",
+     "words": [
+      {
+       "zh": "小羊羔",
+       "py": "xiǎo yánggāo",
+       "vi": "cừu con"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "可爱",
+       "py": "kě'ài",
+       "vi": "dễ thương"
+      }
+     ]
+    },
+    {
+     "vi": "Bê con rất dễ thương.",
+     "words": [
+      {
+       "zh": "小牛犊",
+       "py": "xiǎo niúdú",
+       "vi": "bê con"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "可爱",
+       "py": "kě'ài",
+       "vi": "dễ thương"
+      }
+     ]
+    },
+    {
+     "vi": "Con thích tất cả những con vật nhỏ!",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "con"
+      },
+      {
+       "zh": "喜欢",
+       "py": "xǐhuan",
+       "vi": "thích"
+      },
+      {
+       "zh": "所有的",
+       "py": "suǒyǒu de",
+       "vi": "tất cả"
+      },
+      {
+       "zh": "小动物",
+       "py": "xiǎo dòngwù",
+       "vi": "những con vật nhỏ"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "……很可爱。",
+     "py": "…… hěn kě'ài.",
+     "vi": "…… rất dễ thương."
+    },
+    "branches": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "en": "Look Left, Look Right",
+   "zh": "看左，看右",
+   "video": "https://www.youtube.com/watch?v=7hU_w_aggkQ&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "kàn zuǒ, kàn yòu",
+   "vi": "Nhìn trái, nhìn phải",
+   "vocab": [
+    {
+     "zh": "看",
+     "py": "kàn",
+     "vi": "nhìn",
+     "img": "zh/L04/kan.jpg"
+    },
+    {
+     "zh": "等等",
+     "py": "děngdeng",
+     "vi": "đợi đã",
+     "img": "zh/L04/dengdeng.jpg"
+    },
+    {
+     "zh": "左",
+     "py": "zuǒ",
+     "vi": "bên trái",
+     "img": "zh/L04/zuo.jpg"
+    },
+    {
+     "zh": "右",
+     "py": "yòu",
+     "vi": "bên phải",
+     "img": "zh/L04/you.jpg"
+    },
+    {
+     "zh": "好的",
+     "py": "hǎo de",
+     "vi": "được rồi",
+     "img": "zh/L04/haode.jpg"
+    },
+    {
+     "zh": "通过",
+     "py": "tōngguò",
+     "vi": "đi qua",
+     "img": "zh/L04/tongguo.jpg"
+    },
+    {
+     "zh": "停",
+     "py": "tíng",
+     "vi": "dừng lại",
+     "img": "zh/L04/ting.jpg"
+    },
+    {
+     "zh": "我们",
+     "py": "wǒmen",
+     "vi": "chúng mình",
+     "img": "zh/L04/women.jpg"
+    },
+    {
+     "zh": "到了",
+     "py": "dào le",
+     "vi": "đến rồi",
+     "img": "zh/L04/daole.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Nhìn kìa! Đợi đã!",
+     "words": [
+      {
+       "zh": "看",
+       "py": "kàn",
+       "vi": "nhìn kìa"
+      },
+      {
+       "zh": "等等",
+       "py": "děngdeng",
+       "vi": "đợi đã"
+      }
+     ]
+    },
+    {
+     "vi": "Nhìn bên trái, nhìn bên phải.",
+     "words": [
+      {
+       "zh": "看",
+       "py": "kàn",
+       "vi": "nhìn"
+      },
+      {
+       "zh": "左",
+       "py": "zuǒ",
+       "vi": "bên trái"
+      },
+      {
+       "zh": "看",
+       "py": "kàn",
+       "vi": "nhìn"
+      },
+      {
+       "zh": "右",
+       "py": "yòu",
+       "vi": "bên phải"
+      }
+     ]
+    },
+    {
+     "vi": "Được rồi, đi qua!",
+     "words": [
+      {
+       "zh": "好的",
+       "py": "hǎo de",
+       "vi": "được rồi"
+      },
+      {
+       "zh": "通过",
+       "py": "tōngguò",
+       "vi": "đi qua"
+      }
+     ]
+    },
+    {
+     "vi": "Dừng lại! Đợi đã!",
+     "words": [
+      {
+       "zh": "停",
+       "py": "tíng",
+       "vi": "dừng lại"
+      },
+      {
+       "zh": "等等",
+       "py": "děngdeng",
+       "vi": "đợi đã"
+      }
+     ]
+    },
+    {
+     "vi": "Chúng mình đến nơi rồi!",
+     "words": [
+      {
+       "zh": "我们",
+       "py": "wǒmen",
+       "vi": "chúng mình"
+      },
+      {
+       "zh": "已经",
+       "py": "yǐjīng",
+       "vi": "đã"
+      },
+      {
+       "zh": "到了",
+       "py": "dào le",
+       "vi": "đến rồi"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "看……，看……。好的，通过！",
+     "py": "kàn ……, kàn ……. hǎo de, tōngguò!",
+     "vi": "Nhìn ……, nhìn ……. Được rồi, đi qua!"
+    },
+    "branches": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "en": "Red Light, Green Light",
+   "zh": "红灯，绿灯",
+   "video": "https://www.youtube.com/watch?v=3D7s0aPf1GM&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "hóngdēng, lǜdēng",
+   "vi": "Đèn đỏ, đèn xanh",
+   "vocab": [
+    {
+     "zh": "红灯",
+     "py": "hóngdēng",
+     "vi": "đèn đỏ",
+     "img": "zh/L05/hongdeng.jpg"
+    },
+    {
+     "zh": "绿灯",
+     "py": "lǜdēng",
+     "vi": "đèn xanh",
+     "img": "zh/L05/lvdeng.jpg"
+    },
+    {
+     "zh": "黄灯",
+     "py": "huángdēng",
+     "vi": "đèn vàng",
+     "img": "zh/L05/huangdeng.jpg"
+    },
+    {
+     "zh": "走",
+     "py": "zǒu",
+     "vi": "đi",
+     "img": "zh/L05/zou.jpg"
+    },
+    {
+     "zh": "停",
+     "py": "tíng",
+     "vi": "dừng lại",
+     "img": "zh/L05/ting.jpg"
+    },
+    {
+     "zh": "慢行",
+     "py": "màn xíng",
+     "vi": "đi chậm",
+     "img": "zh/L05/manxing.jpg"
+    },
+    {
+     "zh": "你",
+     "py": "nǐ",
+     "vi": "bạn",
+     "img": "zh/L05/ni.jpg"
+    },
+    {
+     "zh": "淘汰",
+     "py": "táotài",
+     "vi": "bị loại",
+     "img": "zh/L05/taotai.jpg"
+    },
+    {
+     "zh": "我",
+     "py": "wǒ",
+     "vi": "mình",
+     "img": "zh/L05/wo.jpg"
+    },
+    {
+     "zh": "赢",
+     "py": "yíng",
+     "vi": "thắng",
+     "img": "zh/L05/ying.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Đèn xanh, đi!",
+     "words": [
+      {
+       "zh": "绿灯",
+       "py": "lǜdēng",
+       "vi": "đèn xanh"
+      },
+      {
+       "zh": "走",
+       "py": "zǒu",
+       "vi": "đi"
+      }
+     ]
+    },
+    {
+     "vi": "Đèn đỏ, dừng lại!",
+     "words": [
+      {
+       "zh": "红灯",
+       "py": "hóngdēng",
+       "vi": "đèn đỏ"
+      },
+      {
+       "zh": "停",
+       "py": "tíng",
+       "vi": "dừng lại"
+      }
+     ]
+    },
+    {
+     "vi": "Bạn bị loại rồi!",
+     "words": [
+      {
+       "zh": "你",
+       "py": "nǐ",
+       "vi": "bạn"
+      },
+      {
+       "zh": "淘汰",
+       "py": "táotài",
+       "vi": "bị loại"
+      },
+      {
+       "zh": "啦",
+       "py": "la",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Đèn vàng, đi chậm!",
+     "words": [
+      {
+       "zh": "黄灯",
+       "py": "huángdēng",
+       "vi": "đèn vàng"
+      },
+      {
+       "zh": "慢行",
+       "py": "màn xíng",
+       "vi": "đi chậm"
+      }
+     ]
+    },
+    {
+     "vi": "Yeah! Mình thắng rồi!",
+     "words": [
+      {
+       "zh": "耶",
+       "py": "yè",
+       "vi": "yeah"
+      },
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "mình"
+      },
+      {
+       "zh": "赢",
+       "py": "yíng",
+       "vi": "thắng"
+      },
+      {
+       "zh": "啦",
+       "py": "la",
+       "vi": "rồi"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "……灯……！",
+     "py": "…… dēng ……!",
+     "vi": "Đèn ……, ……!"
+    },
+    "branches": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "en": "I Like Ice Cream",
+   "zh": "我喜欢冰淇淋",
+   "video": "https://www.youtube.com/watch?v=YJZj0C8VIKY&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "wǒ xǐhuan bīngqílín",
+   "vi": "Mình thích ăn kem",
+   "vocab": [
+    {
+     "zh": "奶奶",
+     "py": "nǎinai",
+     "vi": "bà nội",
+     "img": "zh/L06/nainai.jpg"
+    },
+    {
+     "zh": "爷爷",
+     "py": "yéye",
+     "vi": "ông nội",
+     "img": "zh/L06/yeye.jpg"
+    },
+    {
+     "zh": "爸爸",
+     "py": "bàba",
+     "vi": "bố",
+     "img": "zh/L06/baba.jpg"
+    },
+    {
+     "zh": "妈妈",
+     "py": "māma",
+     "vi": "mẹ",
+     "img": "zh/L06/mama.jpg"
+    },
+    {
+     "zh": "舅舅",
+     "py": "jiùjiu",
+     "vi": "cậu",
+     "img": "zh/L06/jiujiu.jpg"
+    },
+    {
+     "zh": "姑姑",
+     "py": "gūgu",
+     "vi": "cô",
+     "img": "zh/L06/gugu.jpg"
+    },
+    {
+     "zh": "妹妹",
+     "py": "mèimei",
+     "vi": "em gái",
+     "img": "zh/L06/meimei.jpg"
+    },
+    {
+     "zh": "哥哥",
+     "py": "gēge",
+     "vi": "anh trai",
+     "img": "zh/L06/gege.jpg"
+    },
+    {
+     "zh": "我",
+     "py": "wǒ",
+     "vi": "mình / con",
+     "img": "zh/L06/wo.jpg"
+    },
+    {
+     "zh": "冰淇淋",
+     "py": "bīngqílín",
+     "vi": "kem",
+     "img": "zh/L06/bingqilin.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Bà nội thích ăn kem.",
+     "words": [
+      {
+       "zh": "奶奶",
+       "py": "nǎinai",
+       "vi": "bà nội"
+      },
+      {
+       "zh": "喜欢",
+       "py": "xǐhuan",
+       "vi": "thích"
+      },
+      {
+       "zh": "冰淇淋",
+       "py": "bīngqílín",
+       "vi": "kem"
+      }
+     ]
+    },
+    {
+     "vi": "Ừm, ngon thật!",
+     "words": [
+      {
+       "zh": "嗯",
+       "py": "eng",
+       "vi": "ừm"
+      },
+      {
+       "zh": "真",
+       "py": "zhēn",
+       "vi": "thật"
+      },
+      {
+       "zh": "好吃",
+       "py": "hǎochī",
+       "vi": "ngon"
+      }
+     ]
+    },
+    {
+     "vi": "Ông nội thích ăn kem.",
+     "words": [
+      {
+       "zh": "爷爷",
+       "py": "yéye",
+       "vi": "ông nội"
+      },
+      {
+       "zh": "喜欢",
+       "py": "xǐhuan",
+       "vi": "thích"
+      },
+      {
+       "zh": "冰淇淋",
+       "py": "bīngqílín",
+       "vi": "kem"
+      }
+     ]
+    },
+    {
+     "vi": "Ừm, ngon thật!",
+     "words": [
+      {
+       "zh": "嗯",
+       "py": "eng",
+       "vi": "ừm"
+      },
+      {
+       "zh": "真",
+       "py": "zhēn",
+       "vi": "thật"
+      },
+      {
+       "zh": "好吃",
+       "py": "hǎochī",
+       "vi": "ngon"
+      }
+     ]
+    },
+    {
+     "vi": "Bố thích ăn kem.",
+     "words": [
+      {
+       "zh": "爸爸",
+       "py": "bàba",
+       "vi": "bố"
+      },
+      {
+       "zh": "喜欢",
+       "py": "xǐhuan",
+       "vi": "thích"
+      },
+      {
+       "zh": "冰淇淋",
+       "py": "bīngqílín",
+       "vi": "kem"
+      }
+     ]
+    },
+    {
+     "vi": "Ừm, ngon thật!",
+     "words": [
+      {
+       "zh": "嗯",
+       "py": "eng",
+       "vi": "ừm"
+      },
+      {
+       "zh": "真",
+       "py": "zhēn",
+       "vi": "thật"
+      },
+      {
+       "zh": "好吃",
+       "py": "hǎochī",
+       "vi": "ngon"
+      }
+     ]
+    },
+    {
+     "vi": "Mẹ thích ăn kem.",
+     "words": [
+      {
+       "zh": "妈妈",
+       "py": "māma",
+       "vi": "mẹ"
+      },
+      {
+       "zh": "喜欢",
+       "py": "xǐhuan",
+       "vi": "thích"
+      },
+      {
+       "zh": "冰淇淋",
+       "py": "bīngqílín",
+       "vi": "kem"
+      }
+     ]
+    },
+    {
+     "vi": "Ừm, ngon thật!",
+     "words": [
+      {
+       "zh": "嗯",
+       "py": "eng",
+       "vi": "ừm"
+      },
+      {
+       "zh": "真",
+       "py": "zhēn",
+       "vi": "thật"
+      },
+      {
+       "zh": "好吃",
+       "py": "hǎochī",
+       "vi": "ngon"
+      }
+     ]
+    },
+    {
+     "vi": "Cậu thích ăn kem.",
+     "words": [
+      {
+       "zh": "舅舅",
+       "py": "jiùjiu",
+       "vi": "cậu"
+      },
+      {
+       "zh": "喜欢",
+       "py": "xǐhuan",
+       "vi": "thích"
+      },
+      {
+       "zh": "冰淇淋",
+       "py": "bīngqílín",
+       "vi": "kem"
+      }
+     ]
+    },
+    {
+     "vi": "Ừm, ngon thật!",
+     "words": [
+      {
+       "zh": "嗯",
+       "py": "eng",
+       "vi": "ừm"
+      },
+      {
+       "zh": "真",
+       "py": "zhēn",
+       "vi": "thật"
+      },
+      {
+       "zh": "好吃",
+       "py": "hǎochī",
+       "vi": "ngon"
+      }
+     ]
+    },
+    {
+     "vi": "Cô thích ăn kem.",
+     "words": [
+      {
+       "zh": "姑姑",
+       "py": "gūgu",
+       "vi": "cô"
+      },
+      {
+       "zh": "喜欢",
+       "py": "xǐhuan",
+       "vi": "thích"
+      },
+      {
+       "zh": "冰淇淋",
+       "py": "bīngqílín",
+       "vi": "kem"
+      }
+     ]
+    },
+    {
+     "vi": "Ừm, ngon thật!",
+     "words": [
+      {
+       "zh": "嗯",
+       "py": "eng",
+       "vi": "ừm"
+      },
+      {
+       "zh": "真",
+       "py": "zhēn",
+       "vi": "thật"
+      },
+      {
+       "zh": "好吃",
+       "py": "hǎochī",
+       "vi": "ngon"
+      }
+     ]
+    },
+    {
+     "vi": "Em gái nhỏ của mình thích ăn kem.",
+     "words": [
+      {
+       "zh": "我的",
+       "py": "wǒ de",
+       "vi": "của mình"
+      },
+      {
+       "zh": "小",
+       "py": "xiǎo",
+       "vi": "nhỏ"
+      },
+      {
+       "zh": "妹妹",
+       "py": "mèimei",
+       "vi": "em gái"
+      },
+      {
+       "zh": "喜欢",
+       "py": "xǐhuan",
+       "vi": "thích"
+      },
+      {
+       "zh": "冰淇淋",
+       "py": "bīngqílín",
+       "vi": "kem"
+      }
+     ]
+    },
+    {
+     "vi": "Ừm, ngon thật!",
+     "words": [
+      {
+       "zh": "嗯",
+       "py": "eng",
+       "vi": "ừm"
+      },
+      {
+       "zh": "真",
+       "py": "zhēn",
+       "vi": "thật"
+      },
+      {
+       "zh": "好吃",
+       "py": "hǎochī",
+       "vi": "ngon"
+      }
+     ]
+    },
+    {
+     "vi": "Anh trai mình thích ăn kem.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "mình"
+      },
+      {
+       "zh": "哥哥",
+       "py": "gēge",
+       "vi": "anh trai"
+      },
+      {
+       "zh": "喜欢",
+       "py": "xǐhuan",
+       "vi": "thích"
+      },
+      {
+       "zh": "冰淇淋",
+       "py": "bīngqílín",
+       "vi": "kem"
+      }
+     ]
+    },
+    {
+     "vi": "Ừm, ngon thật!",
+     "words": [
+      {
+       "zh": "嗯",
+       "py": "eng",
+       "vi": "ừm"
+      },
+      {
+       "zh": "真",
+       "py": "zhēn",
+       "vi": "thật"
+      },
+      {
+       "zh": "好吃",
+       "py": "hǎochī",
+       "vi": "ngon"
+      }
+     ]
+    },
+    {
+     "vi": "Mình cũng thích ăn kem.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "mình"
+      },
+      {
+       "zh": "也",
+       "py": "yě",
+       "vi": "cũng"
+      },
+      {
+       "zh": "喜欢",
+       "py": "xǐhuan",
+       "vi": "thích"
+      },
+      {
+       "zh": "冰淇淋",
+       "py": "bīngqílín",
+       "vi": "kem"
+      }
+     ]
+    },
+    {
+     "vi": "Chắc chắn là rất ngon!",
+     "words": [
+      {
+       "zh": "一定",
+       "py": "yídìng",
+       "vi": "chắc chắn"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "好吃",
+       "py": "hǎochī",
+       "vi": "ngon"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "……喜欢冰淇淋。",
+     "py": "…… xǐhuan bīngqílín.",
+     "vi": "…… thích ăn kem."
+    },
+    "branches": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "en": "One Cloud, Many Clouds",
+   "zh": "一朵云，许多云",
+   "video": "https://www.youtube.com/watch?v=Cv0qM_KPlIA&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "yì duǒ yún, xǔduō yún",
+   "vi": "Một đám mây, nhiều đám mây",
+   "vocab": [
+    {
+     "zh": "一朵云",
+     "py": "yì duǒ yún",
+     "vi": "một đám mây",
+     "img": "zh/L07/yiduoyun.jpg"
+    },
+    {
+     "zh": "许多云",
+     "py": "xǔduō yún",
+     "vi": "nhiều mây",
+     "img": "zh/L07/xuduoyun.jpg"
+    },
+    {
+     "zh": "一滴雨",
+     "py": "yì dī yǔ",
+     "vi": "một giọt mưa",
+     "img": "zh/L07/yidiyu.jpg"
+    },
+    {
+     "zh": "许多滴雨",
+     "py": "xǔduō dī yǔ",
+     "vi": "nhiều giọt mưa",
+     "img": "zh/L07/xuduodiyu.jpg"
+    },
+    {
+     "zh": "一把雨伞",
+     "py": "yì bǎ yǔsǎn",
+     "vi": "một cây dù",
+     "img": "zh/L07/yibayusan.jpg"
+    },
+    {
+     "zh": "许多雨伞",
+     "py": "xǔduō yǔsǎn",
+     "vi": "nhiều cây dù",
+     "img": "zh/L07/xuduoyusan.jpg"
+    },
+    {
+     "zh": "一个孩子",
+     "py": "yí ge háizi",
+     "vi": "một bạn nhỏ",
+     "img": "zh/L07/yigehaizi.jpg"
+    },
+    {
+     "zh": "许多孩子",
+     "py": "xǔduō háizi",
+     "vi": "nhiều bạn nhỏ",
+     "img": "zh/L07/xuduohaizi.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Một đám mây.",
+     "words": [
+      {
+       "zh": "一",
+       "py": "yì",
+       "vi": "một"
+      },
+      {
+       "zh": "朵",
+       "py": "duǒ",
+       "vi": "(đám)"
+      },
+      {
+       "zh": "云",
+       "py": "yún",
+       "vi": "mây"
+      }
+     ]
+    },
+    {
+     "vi": "Nhiều mây.",
+     "words": [
+      {
+       "zh": "许多",
+       "py": "xǔduō",
+       "vi": "nhiều"
+      },
+      {
+       "zh": "云",
+       "py": "yún",
+       "vi": "mây"
+      }
+     ]
+    },
+    {
+     "vi": "Một giọt mưa.",
+     "words": [
+      {
+       "zh": "一",
+       "py": "yì",
+       "vi": "một"
+      },
+      {
+       "zh": "滴",
+       "py": "dī",
+       "vi": "giọt"
+      },
+      {
+       "zh": "雨",
+       "py": "yǔ",
+       "vi": "mưa"
+      }
+     ]
+    },
+    {
+     "vi": "Nhiều giọt mưa.",
+     "words": [
+      {
+       "zh": "许多",
+       "py": "xǔduō",
+       "vi": "nhiều"
+      },
+      {
+       "zh": "滴",
+       "py": "dī",
+       "vi": "giọt"
+      },
+      {
+       "zh": "雨",
+       "py": "yǔ",
+       "vi": "mưa"
+      }
+     ]
+    },
+    {
+     "vi": "Một cây dù.",
+     "words": [
+      {
+       "zh": "一",
+       "py": "yì",
+       "vi": "một"
+      },
+      {
+       "zh": "把",
+       "py": "bǎ",
+       "vi": "(cây)"
+      },
+      {
+       "zh": "雨伞",
+       "py": "yǔsǎn",
+       "vi": "dù / ô"
+      }
+     ]
+    },
+    {
+     "vi": "Nhiều cây dù.",
+     "words": [
+      {
+       "zh": "许多",
+       "py": "xǔduō",
+       "vi": "nhiều"
+      },
+      {
+       "zh": "雨伞",
+       "py": "yǔsǎn",
+       "vi": "dù / ô"
+      }
+     ]
+    },
+    {
+     "vi": "Một bạn nhỏ.",
+     "words": [
+      {
+       "zh": "一",
+       "py": "yí",
+       "vi": "một"
+      },
+      {
+       "zh": "个",
+       "py": "ge",
+       "vi": "(người)"
+      },
+      {
+       "zh": "孩子",
+       "py": "háizi",
+       "vi": "bạn nhỏ"
+      }
+     ]
+    },
+    {
+     "vi": "Nhiều bạn nhỏ.",
+     "words": [
+      {
+       "zh": "许多",
+       "py": "xǔduō",
+       "vi": "nhiều"
+      },
+      {
+       "zh": "孩子",
+       "py": "háizi",
+       "vi": "bạn nhỏ"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "一……，许多……",
+     "py": "yī ……, xǔduō ……",
+     "vi": "Một ……, nhiều ……"
+    },
+    "branches": [
+     0,
+     1,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "en": "Delicious Soup",
+   "zh": "好喝的汤",
+   "video": "https://www.youtube.com/watch?v=UEQsZXCZglI&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "hǎo hē de tāng",
+   "vi": "Canh ngon quá",
+   "vocab": [
+    {
+     "zh": "豆",
+     "py": "dòu",
+     "vi": "đậu",
+     "img": "zh/L08/dou.jpg"
+    },
+    {
+     "zh": "洋葱",
+     "py": "yángcōng",
+     "vi": "hành tây",
+     "img": "zh/L08/yangcong.jpg"
+    },
+    {
+     "zh": "胡萝卜",
+     "py": "húluóbo",
+     "vi": "cà rốt",
+     "img": "zh/L08/huluobo.jpg"
+    },
+    {
+     "zh": "土豆",
+     "py": "tǔdòu",
+     "vi": "khoai tây",
+     "img": "zh/L08/tudou.jpg"
+    },
+    {
+     "zh": "蘑菇",
+     "py": "mógu",
+     "vi": "nấm",
+     "img": "zh/L08/mogu.jpg"
+    },
+    {
+     "zh": "番茄",
+     "py": "fānqié",
+     "vi": "cà chua",
+     "img": "zh/L08/fanqie.jpg"
+    },
+    {
+     "zh": "红辣椒",
+     "py": "hóng làjiāo",
+     "vi": "ớt đỏ",
+     "img": "zh/L08/honglajiao.jpg"
+    },
+    {
+     "zh": "汤",
+     "py": "tāng",
+     "vi": "canh / súp",
+     "img": "zh/L08/tang.jpg"
+    },
+    {
+     "zh": "好喝",
+     "py": "hǎo hē",
+     "vi": "ngon (đồ uống, canh)",
+     "img": "zh/L08/haohe.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Đây là đậu.",
+     "words": [
+      {
+       "zh": "这些",
+       "py": "zhèxiē",
+       "vi": "những cái này"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "豆",
+       "py": "dòu",
+       "vi": "đậu"
+      }
+     ]
+    },
+    {
+     "vi": "Đây là hành tây.",
+     "words": [
+      {
+       "zh": "这些",
+       "py": "zhèxiē",
+       "vi": "những cái này"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "洋葱",
+       "py": "yángcōng",
+       "vi": "hành tây"
+      }
+     ]
+    },
+    {
+     "vi": "Đây là cà rốt.",
+     "words": [
+      {
+       "zh": "这些",
+       "py": "zhèxiē",
+       "vi": "những cái này"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "胡萝卜",
+       "py": "húluóbo",
+       "vi": "cà rốt"
+      }
+     ]
+    },
+    {
+     "vi": "Đây là khoai tây.",
+     "words": [
+      {
+       "zh": "这些",
+       "py": "zhèxiē",
+       "vi": "những cái này"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "土豆",
+       "py": "tǔdòu",
+       "vi": "khoai tây"
+      }
+     ]
+    },
+    {
+     "vi": "Đây là nấm.",
+     "words": [
+      {
+       "zh": "这些",
+       "py": "zhèxiē",
+       "vi": "những cái này"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "蘑菇",
+       "py": "mógu",
+       "vi": "nấm"
+      }
+     ]
+    },
+    {
+     "vi": "Đây là cà chua.",
+     "words": [
+      {
+       "zh": "这些",
+       "py": "zhèxiē",
+       "vi": "những cái này"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "番茄",
+       "py": "fānqié",
+       "vi": "cà chua"
+      }
+     ]
+    },
+    {
+     "vi": "Đây là ớt đỏ.",
+     "words": [
+      {
+       "zh": "这些",
+       "py": "zhèxiē",
+       "vi": "những cái này"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "红辣椒",
+       "py": "hóng làjiāo",
+       "vi": "ớt đỏ"
+      }
+     ]
+    },
+    {
+     "vi": "Oa! Canh ngon quá.",
+     "words": [
+      {
+       "zh": "哇",
+       "py": "wā",
+       "vi": "oa"
+      },
+      {
+       "zh": "汤",
+       "py": "tāng",
+       "vi": "canh"
+      },
+      {
+       "zh": "真",
+       "py": "zhēn",
+       "vi": "thật là"
+      },
+      {
+       "zh": "好喝",
+       "py": "hǎo hē",
+       "vi": "ngon"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "这些是……",
+     "py": "zhèxiē shì ……",
+     "vi": "Đây là ……"
+    },
+    "branches": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "en": "It's Snowy!",
+   "zh": "下雪了！",
+   "video": "https://www.youtube.com/watch?v=edTXMZY2e_0&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "xià xuě le!",
+   "vi": "Tuyết rơi rồi!",
+   "vocab": [
+    {
+     "zh": "起雾",
+     "py": "qǐ wù",
+     "vi": "có sương mù",
+     "img": "zh/L09/qiwu.jpg"
+    },
+    {
+     "zh": "变冷",
+     "py": "biàn lěng",
+     "vi": "trở lạnh",
+     "img": "zh/L09/bianleng.jpg"
+    },
+    {
+     "zh": "天阴",
+     "py": "tiān yīn",
+     "vi": "trời âm u",
+     "img": "zh/L09/tianyin.jpg"
+    },
+    {
+     "zh": "起风",
+     "py": "qǐ fēng",
+     "vi": "nổi gió",
+     "img": "zh/L09/qifeng.jpg"
+    },
+    {
+     "zh": "下暴风雨",
+     "py": "xià bàofēngyǔ",
+     "vi": "có mưa bão",
+     "img": "zh/L09/xiabaofengyu.jpg"
+    },
+    {
+     "zh": "下雪",
+     "py": "xià xuě",
+     "vi": "tuyết rơi",
+     "img": "zh/L09/xiaxue.jpg"
+    },
+    {
+     "zh": "天晴",
+     "py": "tiān qíng",
+     "vi": "trời nắng",
+     "img": "zh/L09/tianqing.jpg"
+    },
+    {
+     "zh": "出去",
+     "py": "chūqu",
+     "vi": "đi ra ngoài",
+     "img": "zh/L09/chuqu.jpg"
+    },
+    {
+     "zh": "玩儿",
+     "py": "wánr",
+     "vi": "chơi",
+     "img": "zh/L09/wanr.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Có sương mù rồi!",
+     "words": [
+      {
+       "zh": "起",
+       "py": "qǐ",
+       "vi": "nổi lên"
+      },
+      {
+       "zh": "雾",
+       "py": "wù",
+       "vi": "sương mù"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Trời trở lạnh rồi!",
+     "words": [
+      {
+       "zh": "变",
+       "py": "biàn",
+       "vi": "trở nên"
+      },
+      {
+       "zh": "冷",
+       "py": "lěng",
+       "vi": "lạnh"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Trời âm u rồi!",
+     "words": [
+      {
+       "zh": "天",
+       "py": "tiān",
+       "vi": "trời"
+      },
+      {
+       "zh": "阴",
+       "py": "yīn",
+       "vi": "âm u"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Nổi gió rồi!",
+     "words": [
+      {
+       "zh": "起",
+       "py": "qǐ",
+       "vi": "nổi lên"
+      },
+      {
+       "zh": "风",
+       "py": "fēng",
+       "vi": "gió"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Có mưa bão rồi!",
+     "words": [
+      {
+       "zh": "下",
+       "py": "xià",
+       "vi": "rơi, đổ xuống"
+      },
+      {
+       "zh": "暴风雨",
+       "py": "bàofēngyǔ",
+       "vi": "mưa bão"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Tuyết rơi rồi!",
+     "words": [
+      {
+       "zh": "下",
+       "py": "xià",
+       "vi": "rơi, đổ xuống"
+      },
+      {
+       "zh": "雪",
+       "py": "xuě",
+       "vi": "tuyết"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Trời nắng rồi!",
+     "words": [
+      {
+       "zh": "天",
+       "py": "tiān",
+       "vi": "trời"
+      },
+      {
+       "zh": "晴",
+       "py": "qíng",
+       "vi": "nắng, quang đãng"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Cuối cùng cũng được ra ngoài chơi rồi!",
+     "words": [
+      {
+       "zh": "终于",
+       "py": "zhōngyú",
+       "vi": "cuối cùng"
+      },
+      {
+       "zh": "可以",
+       "py": "kěyǐ",
+       "vi": "có thể, được"
+      },
+      {
+       "zh": "出去",
+       "py": "chūqu",
+       "vi": "đi ra ngoài"
+      },
+      {
+       "zh": "玩儿",
+       "py": "wánr",
+       "vi": "chơi"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "……了！",
+     "py": "…… le!",
+     "vi": "…… rồi!"
+    },
+    "branches": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "n": 10,
+   "en": "Dark Cloud",
+   "zh": "乌云",
+   "video": "https://www.youtube.com/watch?v=-ziqXj0gi3c&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "wūyún",
+   "vi": "Mây đen",
+   "vocab": [
+    {
+     "zh": "乌云",
+     "py": "wūyún",
+     "vi": "mây đen",
+     "img": "zh/L10/wuyun.jpg"
+    },
+    {
+     "zh": "起风",
+     "py": "qǐ fēng",
+     "vi": "nổi gió",
+     "img": "zh/L10/qifeng.jpg"
+    },
+    {
+     "zh": "闪电",
+     "py": "shǎndiàn",
+     "vi": "tia chớp, chớp lóe",
+     "img": "zh/L10/shandian.jpg"
+    },
+    {
+     "zh": "打雷",
+     "py": "dǎ léi",
+     "vi": "sấm nổ",
+     "img": "zh/L10/dalei.jpg"
+    },
+    {
+     "zh": "下雨",
+     "py": "xià yǔ",
+     "vi": "trời mưa",
+     "img": "zh/L10/xiayu.jpg"
+    },
+    {
+     "zh": "马",
+     "py": "mǎ",
+     "vi": "con ngựa",
+     "img": "zh/L10/ma.jpg"
+    },
+    {
+     "zh": "马棚",
+     "py": "mǎpéng",
+     "vi": "chuồng ngựa",
+     "img": "zh/L10/mapeng.jpg"
+    },
+    {
+     "zh": "农民",
+     "py": "nóngmín",
+     "vi": "bác nông dân",
+     "img": "zh/L10/nongmin.jpg"
+    },
+    {
+     "zh": "蚂蚁",
+     "py": "mǎyǐ",
+     "vi": "con kiến",
+     "img": "zh/L10/mayi.jpg"
+    },
+    {
+     "zh": "蚁窝",
+     "py": "yǐwō",
+     "vi": "tổ kiến",
+     "img": "zh/L10/yiwo.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Mây đen kéo đến rồi.",
+     "words": [
+      {
+       "zh": "乌云",
+       "py": "wūyún",
+       "vi": "mây đen"
+      },
+      {
+       "zh": "来",
+       "py": "lái",
+       "vi": "đến"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Nổi gió rồi.",
+     "words": [
+      {
+       "zh": "起",
+       "py": "qǐ",
+       "vi": "nổi lên"
+      },
+      {
+       "zh": "风",
+       "py": "fēng",
+       "vi": "gió"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Chớp lóe rồi.",
+     "words": [
+      {
+       "zh": "闪电",
+       "py": "shǎndiàn",
+       "vi": "chớp lóe"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Sấm nổ rồi!",
+     "words": [
+      {
+       "zh": "打",
+       "py": "dǎ",
+       "vi": "đánh, nổ"
+      },
+      {
+       "zh": "雷",
+       "py": "léi",
+       "vi": "sấm"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Trời mưa rồi.",
+     "words": [
+      {
+       "zh": "下",
+       "py": "xià",
+       "vi": "rơi xuống"
+      },
+      {
+       "zh": "雨",
+       "py": "yǔ",
+       "vi": "mưa"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Ngựa vào chuồng ngựa rồi.",
+     "words": [
+      {
+       "zh": "马",
+       "py": "mǎ",
+       "vi": "con ngựa"
+      },
+      {
+       "zh": "进",
+       "py": "jìn",
+       "vi": "đi vào"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      },
+      {
+       "zh": "马棚",
+       "py": "mǎpéng",
+       "vi": "chuồng ngựa"
+      }
+     ]
+    },
+    {
+     "vi": "Bác nông dân về đến nhà.",
+     "words": [
+      {
+       "zh": "农民",
+       "py": "nóngmín",
+       "vi": "bác nông dân"
+      },
+      {
+       "zh": "回到",
+       "py": "huí dào",
+       "vi": "về đến"
+      },
+      {
+       "zh": "家里",
+       "py": "jiā lǐ",
+       "vi": "trong nhà"
+      }
+     ]
+    },
+    {
+     "vi": "Kiến bò vào trong tổ kiến.",
+     "words": [
+      {
+       "zh": "蚂蚁",
+       "py": "mǎyǐ",
+       "vi": "con kiến"
+      },
+      {
+       "zh": "爬",
+       "py": "pá",
+       "vi": "bò"
+      },
+      {
+       "zh": "进",
+       "py": "jìn",
+       "vi": "vào"
+      },
+      {
+       "zh": "蚁窝",
+       "py": "yǐwō",
+       "vi": "tổ kiến"
+      },
+      {
+       "zh": "里",
+       "py": "lǐ",
+       "vi": "bên trong"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "……了！",
+     "py": "…… le!",
+     "vi": "…… rồi!"
+    },
+    "branches": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6
+    ]
+   }
+  },
+  {
+   "n": 11,
+   "en": "On the Hill",
+   "zh": "山坡上",
+   "video": "https://www.youtube.com/watch?v=RRrJuQmoW68&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "shānpō shang",
+   "vi": "Trên sườn đồi",
+   "vocab": [
+    {
+     "zh": "桌子",
+     "py": "zhuōzi",
+     "vi": "cái bàn",
+     "img": "zh/L11/zhuozi.jpg"
+    },
+    {
+     "zh": "苹果",
+     "py": "píngguǒ",
+     "vi": "quả táo",
+     "img": "zh/L11/pingguo.jpg"
+    },
+    {
+     "zh": "花盆",
+     "py": "huāpén",
+     "vi": "chậu hoa",
+     "img": "zh/L11/huapen.jpg"
+    },
+    {
+     "zh": "花",
+     "py": "huā",
+     "vi": "bông hoa",
+     "img": "zh/L11/hua.jpg"
+    },
+    {
+     "zh": "盒子",
+     "py": "hézi",
+     "vi": "cái hộp",
+     "img": "zh/L11/hezi.jpg"
+    },
+    {
+     "zh": "鸡蛋",
+     "py": "jīdàn",
+     "vi": "quả trứng",
+     "img": "zh/L11/jidan.jpg"
+    },
+    {
+     "zh": "山坡",
+     "py": "shānpō",
+     "vi": "sườn đồi",
+     "img": "zh/L11/shanpo.jpg"
+    },
+    {
+     "zh": "牛",
+     "py": "niú",
+     "vi": "con bò",
+     "img": "zh/L11/niu.jpg"
+    },
+    {
+     "zh": "上",
+     "py": "shang",
+     "vi": "ở trên",
+     "img": "zh/L11/shang.jpg"
+    },
+    {
+     "zh": "里",
+     "py": "lǐ",
+     "vi": "ở trong",
+     "img": "zh/L11/li.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Một quả táo.",
+     "words": [
+      {
+       "zh": "一个",
+       "py": "yí ge",
+       "vi": "một"
+      },
+      {
+       "zh": "苹果",
+       "py": "píngguǒ",
+       "vi": "quả táo"
+      }
+     ]
+    },
+    {
+     "vi": "Quả táo ở trên cái bàn.",
+     "words": [
+      {
+       "zh": "苹果",
+       "py": "píngguǒ",
+       "vi": "quả táo"
+      },
+      {
+       "zh": "在",
+       "py": "zài",
+       "vi": "ở"
+      },
+      {
+       "zh": "桌子",
+       "py": "zhuōzi",
+       "vi": "cái bàn"
+      },
+      {
+       "zh": "上",
+       "py": "shang",
+       "vi": "trên"
+      }
+     ]
+    },
+    {
+     "vi": "Một bông hoa.",
+     "words": [
+      {
+       "zh": "一朵",
+       "py": "yì duǒ",
+       "vi": "một (bông)"
+      },
+      {
+       "zh": "花",
+       "py": "huā",
+       "vi": "hoa"
+      }
+     ]
+    },
+    {
+     "vi": "Bông hoa ở trong chậu hoa.",
+     "words": [
+      {
+       "zh": "花",
+       "py": "huā",
+       "vi": "bông hoa"
+      },
+      {
+       "zh": "在",
+       "py": "zài",
+       "vi": "ở"
+      },
+      {
+       "zh": "花盆",
+       "py": "huāpén",
+       "vi": "chậu hoa"
+      },
+      {
+       "zh": "里",
+       "py": "lǐ",
+       "vi": "trong"
+      }
+     ]
+    },
+    {
+     "vi": "Quả trứng ở trong cái hộp.",
+     "words": [
+      {
+       "zh": "鸡蛋",
+       "py": "jīdàn",
+       "vi": "quả trứng"
+      },
+      {
+       "zh": "在",
+       "py": "zài",
+       "vi": "ở"
+      },
+      {
+       "zh": "盒子",
+       "py": "hézi",
+       "vi": "cái hộp"
+      },
+      {
+       "zh": "里",
+       "py": "lǐ",
+       "vi": "trong"
+      }
+     ]
+    },
+    {
+     "vi": "Một con bò.",
+     "words": [
+      {
+       "zh": "一只",
+       "py": "yì zhī",
+       "vi": "một (con)"
+      },
+      {
+       "zh": "牛",
+       "py": "niú",
+       "vi": "bò"
+      }
+     ]
+    },
+    {
+     "vi": "Con bò ở trên sườn đồi.",
+     "words": [
+      {
+       "zh": "牛",
+       "py": "niú",
+       "vi": "con bò"
+      },
+      {
+       "zh": "在",
+       "py": "zài",
+       "vi": "ở"
+      },
+      {
+       "zh": "山坡",
+       "py": "shānpō",
+       "vi": "sườn đồi"
+      },
+      {
+       "zh": "上",
+       "py": "shang",
+       "vi": "trên"
+      }
+     ]
+    },
+    {
+     "vi": "Quả táo ở trên cái hộp.",
+     "words": [
+      {
+       "zh": "苹果",
+       "py": "píngguǒ",
+       "vi": "quả táo"
+      },
+      {
+       "zh": "在",
+       "py": "zài",
+       "vi": "ở"
+      },
+      {
+       "zh": "盒子",
+       "py": "hézi",
+       "vi": "cái hộp"
+      },
+      {
+       "zh": "上",
+       "py": "shang",
+       "vi": "trên"
+      }
+     ]
+    },
+    {
+     "vi": "Cái hộp ở trên lưng con bò.",
+     "words": [
+      {
+       "zh": "盒子",
+       "py": "hézi",
+       "vi": "cái hộp"
+      },
+      {
+       "zh": "在",
+       "py": "zài",
+       "vi": "ở"
+      },
+      {
+       "zh": "牛背",
+       "py": "niú bèi",
+       "vi": "lưng bò"
+      },
+      {
+       "zh": "上",
+       "py": "shang",
+       "vi": "trên"
+      }
+     ]
+    },
+    {
+     "vi": "Con bò ở trên cái bàn.",
+     "words": [
+      {
+       "zh": "牛",
+       "py": "niú",
+       "vi": "con bò"
+      },
+      {
+       "zh": "在",
+       "py": "zài",
+       "vi": "ở"
+      },
+      {
+       "zh": "桌子",
+       "py": "zhuōzi",
+       "vi": "cái bàn"
+      },
+      {
+       "zh": "上",
+       "py": "shang",
+       "vi": "trên"
+      }
+     ]
+    },
+    {
+     "vi": "Cái bàn ở trên sườn đồi!",
+     "words": [
+      {
+       "zh": "桌子",
+       "py": "zhuōzi",
+       "vi": "cái bàn"
+      },
+      {
+       "zh": "在",
+       "py": "zài",
+       "vi": "ở"
+      },
+      {
+       "zh": "山坡",
+       "py": "shānpō",
+       "vi": "sườn đồi"
+      },
+      {
+       "zh": "上",
+       "py": "shang",
+       "vi": "trên"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "……在……上",
+     "py": "…… zài …… shang",
+     "vi": "…… ở trên ……"
+    },
+    "branches": [
+     1,
+     0,
+     4,
+     7,
+     6,
+     2
+    ]
+   }
+  },
+  {
+   "n": 12,
+   "en": "Winter",
+   "zh": "冬天",
+   "video": "https://www.youtube.com/watch?v=uTJpIlp1Cl4&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "dōngtiān",
+   "vi": "Mùa đông",
+   "vocab": [
+    {
+     "zh": "冬天",
+     "py": "dōngtiān",
+     "vi": "mùa đông",
+     "img": "zh/L12/dongtian.jpg"
+    },
+    {
+     "zh": "窗户",
+     "py": "chuānghu",
+     "vi": "cửa sổ",
+     "img": "zh/L12/chuanghu.jpg"
+    },
+    {
+     "zh": "霜",
+     "py": "shuāng",
+     "vi": "sương giá",
+     "img": "zh/L12/shuang.jpg"
+    },
+    {
+     "zh": "天空",
+     "py": "tiānkōng",
+     "vi": "bầu trời",
+     "img": "zh/L12/tiankong.jpg"
+    },
+    {
+     "zh": "雪花",
+     "py": "xuěhuā",
+     "vi": "bông tuyết",
+     "img": "zh/L12/xuehua.jpg"
+    },
+    {
+     "zh": "羽绒服",
+     "py": "yǔróngfú",
+     "vi": "áo phao (áo lông vũ)",
+     "img": "zh/L12/yurongfu.jpg"
+    },
+    {
+     "zh": "雪地靴",
+     "py": "xuědìxuē",
+     "vi": "ủng đi tuyết",
+     "img": "zh/L12/xuedixue.jpg"
+    },
+    {
+     "zh": "手套",
+     "py": "shǒutào",
+     "vi": "găng tay",
+     "img": "zh/L12/shoutao.jpg"
+    },
+    {
+     "zh": "雪人",
+     "py": "xuěrén",
+     "vi": "người tuyết",
+     "img": "zh/L12/xueren.jpg"
+    },
+    {
+     "zh": "热巧克力",
+     "py": "rè qiǎokèlì",
+     "vi": "sô-cô-la nóng",
+     "img": "zh/L12/reqiaokeli.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Sương giá trên cửa sổ.",
+     "words": [
+      {
+       "zh": "窗户",
+       "py": "chuānghu",
+       "vi": "cửa sổ"
+      },
+      {
+       "zh": "上",
+       "py": "shang",
+       "vi": "trên"
+      },
+      {
+       "zh": "的",
+       "py": "de",
+       "vi": "(của)"
+      },
+      {
+       "zh": "霜",
+       "py": "shuāng",
+       "vi": "sương giá"
+      }
+     ]
+    },
+    {
+     "vi": "Bầu trời tối đen.",
+     "words": [
+      {
+       "zh": "黑暗",
+       "py": "hēi'àn",
+       "vi": "tối đen"
+      },
+      {
+       "zh": "的",
+       "py": "de",
+       "vi": "(của)"
+      },
+      {
+       "zh": "天空",
+       "py": "tiānkōng",
+       "vi": "bầu trời"
+      }
+     ]
+    },
+    {
+     "vi": "Bông tuyết.",
+     "words": [
+      {
+       "zh": "雪",
+       "py": "xuě",
+       "vi": "tuyết"
+      },
+      {
+       "zh": "花",
+       "py": "huā",
+       "vi": "bông"
+      }
+     ]
+    },
+    {
+     "vi": "Áo phao và ủng đi tuyết.",
+     "words": [
+      {
+       "zh": "羽绒服",
+       "py": "yǔróngfú",
+       "vi": "áo phao"
+      },
+      {
+       "zh": "和",
+       "py": "hé",
+       "vi": "và"
+      },
+      {
+       "zh": "雪地靴",
+       "py": "xuědìxuē",
+       "vi": "ủng đi tuyết"
+      }
+     ]
+    },
+    {
+     "vi": "Găng tay.",
+     "words": [
+      {
+       "zh": "手",
+       "py": "shǒu",
+       "vi": "tay"
+      },
+      {
+       "zh": "套",
+       "py": "tào",
+       "vi": "bao"
+      }
+     ]
+    },
+    {
+     "vi": "Người tuyết.",
+     "words": [
+      {
+       "zh": "雪",
+       "py": "xuě",
+       "vi": "tuyết"
+      },
+      {
+       "zh": "人",
+       "py": "rén",
+       "vi": "người"
+      }
+     ]
+    },
+    {
+     "vi": "Sô-cô-la nóng.",
+     "words": [
+      {
+       "zh": "热",
+       "py": "rè",
+       "vi": "nóng"
+      },
+      {
+       "zh": "巧克力",
+       "py": "qiǎokèlì",
+       "vi": "sô-cô-la"
+      }
+     ]
+    },
+    {
+     "vi": "Oa, mùa đông rồi!",
+     "words": [
+      {
+       "zh": "哇",
+       "py": "wā",
+       "vi": "oa"
+      },
+      {
+       "zh": "冬天",
+       "py": "dōngtiān",
+       "vi": "mùa đông"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "哇，……！",
+     "py": "wā, ……!",
+     "vi": "Oa, ……!"
+    },
+    "branches": [
+     4,
+     8,
+     7,
+     5,
+     6,
+     9
+    ]
+   }
+  },
+  {
+   "n": 13,
+   "en": "Costume Party",
+   "zh": "化妆舞会",
+   "video": "https://www.youtube.com/watch?v=ChhY4a9u9Y8&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "huàzhuāng wǔhuì",
+   "vi": "Tiệc hóa trang",
+   "vocab": [
+    {
+     "zh": "化妆舞会",
+     "py": "huàzhuāng wǔhuì",
+     "vi": "tiệc hóa trang",
+     "img": "zh/L13/huazhuangwuhui.jpg"
+    },
+    {
+     "zh": "公主",
+     "py": "gōngzhǔ",
+     "vi": "công chúa",
+     "img": "zh/L13/gongzhu.jpg"
+    },
+    {
+     "zh": "海盗",
+     "py": "hǎidào",
+     "vi": "cướp biển",
+     "img": "zh/L13/haidao.jpg"
+    },
+    {
+     "zh": "宇航员",
+     "py": "yǔhángyuán",
+     "vi": "phi hành gia",
+     "img": "zh/L13/yuhangyuan.jpg"
+    },
+    {
+     "zh": "小丑",
+     "py": "xiǎochǒu",
+     "vi": "chú hề",
+     "img": "zh/L13/xiaochou.jpg"
+    },
+    {
+     "zh": "天使",
+     "py": "tiānshǐ",
+     "vi": "thiên thần",
+     "img": "zh/L13/tianshi.jpg"
+    },
+    {
+     "zh": "牛仔",
+     "py": "niúzǎi",
+     "vi": "cao bồi",
+     "img": "zh/L13/niuzai.jpg"
+    },
+    {
+     "zh": "巫婆",
+     "py": "wūpó",
+     "vi": "phù thủy",
+     "img": "zh/L13/wupo.jpg"
+    },
+    {
+     "zh": "幽灵",
+     "py": "yōulíng",
+     "vi": "con ma",
+     "img": "zh/L13/youling.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Sally là công chúa.",
+     "words": [
+      {
+       "zh": "莎莉",
+       "py": "shālì",
+       "vi": "Sally"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "公主",
+       "py": "gōngzhǔ",
+       "vi": "công chúa"
+      }
+     ]
+    },
+    {
+     "vi": "Jack là cướp biển.",
+     "words": [
+      {
+       "zh": "杰克",
+       "py": "jiékè",
+       "vi": "Jack"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "海盗",
+       "py": "hǎidào",
+       "vi": "cướp biển"
+      }
+     ]
+    },
+    {
+     "vi": "Jane là phi hành gia.",
+     "words": [
+      {
+       "zh": "简",
+       "py": "jiǎn",
+       "vi": "Jane"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "宇航员",
+       "py": "yǔhángyuán",
+       "vi": "phi hành gia"
+      }
+     ]
+    },
+    {
+     "vi": "Tommy là chú hề.",
+     "words": [
+      {
+       "zh": "汤米",
+       "py": "tāngmǐ",
+       "vi": "Tommy"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "小丑",
+       "py": "xiǎochǒu",
+       "vi": "chú hề"
+      }
+     ]
+    },
+    {
+     "vi": "Lisa là thiên thần.",
+     "words": [
+      {
+       "zh": "丽莎",
+       "py": "lìshā",
+       "vi": "Lisa"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "天使",
+       "py": "tiānshǐ",
+       "vi": "thiên thần"
+      }
+     ]
+    },
+    {
+     "vi": "Jason là cao bồi.",
+     "words": [
+      {
+       "zh": "杰森",
+       "py": "jiésēn",
+       "vi": "Jason"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "牛仔",
+       "py": "niúzǎi",
+       "vi": "cao bồi"
+      }
+     ]
+    },
+    {
+     "vi": "Julie là phù thủy.",
+     "words": [
+      {
+       "zh": "朱莉",
+       "py": "zhūlì",
+       "vi": "Julie"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "巫婆",
+       "py": "wūpó",
+       "vi": "phù thủy"
+      }
+     ]
+    },
+    {
+     "vi": "Tớ là con ma.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "幽灵",
+       "py": "yōulíng",
+       "vi": "con ma"
+      }
+     ]
+    },
+    {
+     "vi": "Hù~ (tiếng ma kêu)",
+     "words": [
+      {
+       "zh": "呜~",
+       "py": "wū~",
+       "vi": "hù~"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "……是……",
+     "py": "…… shì ……",
+     "vi": "…… là ……"
+    },
+    "branches": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "n": 14,
+   "en": "Pick Up a Leaf",
+   "zh": "捡起一片落叶",
+   "video": "https://www.youtube.com/watch?v=jgQLzm_Nf7w&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "jiǎn qǐ yí piàn luòyè",
+   "vi": "Nhặt một chiếc lá rụng",
+   "vocab": [
+    {
+     "zh": "秋天",
+     "py": "qiūtiān",
+     "vi": "mùa thu",
+     "img": "zh/L14/qiutian.jpg"
+    },
+    {
+     "zh": "叶子",
+     "py": "yèzi",
+     "vi": "lá cây",
+     "img": "zh/L14/yezi.jpg"
+    },
+    {
+     "zh": "红色",
+     "py": "hóngsè",
+     "vi": "màu đỏ",
+     "img": "zh/L14/hongse.jpg"
+    },
+    {
+     "zh": "橙色",
+     "py": "chéngsè",
+     "vi": "màu cam",
+     "img": "zh/L14/chengse.jpg"
+    },
+    {
+     "zh": "黄色",
+     "py": "huángsè",
+     "vi": "màu vàng",
+     "img": "zh/L14/huangse.jpg"
+    },
+    {
+     "zh": "棕色",
+     "py": "zōngsè",
+     "vi": "màu nâu",
+     "img": "zh/L14/zongse.jpg"
+    },
+    {
+     "zh": "落叶",
+     "py": "luòyè",
+     "vi": "lá rụng",
+     "img": "zh/L14/luoye.jpg"
+    },
+    {
+     "zh": "蜡笔",
+     "py": "làbǐ",
+     "vi": "bút sáp màu",
+     "img": "zh/L14/labi.jpg"
+    },
+    {
+     "zh": "纸",
+     "py": "zhǐ",
+     "vi": "giấy",
+     "img": "zh/L14/zhi.jpg"
+    },
+    {
+     "zh": "图案",
+     "py": "tú'àn",
+     "vi": "hình vẽ",
+     "img": "zh/L14/tuan.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Mùa thu đến rồi.",
+     "words": [
+      {
+       "zh": "秋天",
+       "py": "qiūtiān",
+       "vi": "mùa thu"
+      },
+      {
+       "zh": "到",
+       "py": "dào",
+       "vi": "đến"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Lá cây rơi xuống rồi.",
+     "words": [
+      {
+       "zh": "叶子",
+       "py": "yèzi",
+       "vi": "lá cây"
+      },
+      {
+       "zh": "落",
+       "py": "luò",
+       "vi": "rơi"
+      },
+      {
+       "zh": "下来",
+       "py": "xiàlai",
+       "vi": "xuống"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Màu đỏ, màu cam, màu vàng, màu nâu.",
+     "words": [
+      {
+       "zh": "红色",
+       "py": "hóngsè",
+       "vi": "màu đỏ"
+      },
+      {
+       "zh": "橙色",
+       "py": "chéngsè",
+       "vi": "màu cam"
+      },
+      {
+       "zh": "黄色",
+       "py": "huángsè",
+       "vi": "màu vàng"
+      },
+      {
+       "zh": "棕色",
+       "py": "zōngsè",
+       "vi": "màu nâu"
+      }
+     ]
+    },
+    {
+     "vi": "Nhặt một chiếc lá rụng!",
+     "words": [
+      {
+       "zh": "捡起",
+       "py": "jiǎnqǐ",
+       "vi": "nhặt lên"
+      },
+      {
+       "zh": "一片",
+       "py": "yí piàn",
+       "vi": "một chiếc"
+      },
+      {
+       "zh": "落叶",
+       "py": "luòyè",
+       "vi": "lá rụng"
+      }
+     ]
+    },
+    {
+     "vi": "Bút sáp màu và giấy.",
+     "words": [
+      {
+       "zh": "蜡笔",
+       "py": "làbǐ",
+       "vi": "bút sáp màu"
+      },
+      {
+       "zh": "和",
+       "py": "hé",
+       "vi": "và"
+      },
+      {
+       "zh": "纸",
+       "py": "zhǐ",
+       "vi": "giấy"
+      }
+     ]
+    },
+    {
+     "vi": "Tô màu.",
+     "words": [
+      {
+       "zh": "涂",
+       "py": "tú",
+       "vi": "tô"
+      },
+      {
+       "zh": "颜色",
+       "py": "yánsè",
+       "vi": "màu"
+      }
+     ]
+    },
+    {
+     "vi": "Bạn nhìn thấy gì?",
+     "words": [
+      {
+       "zh": "你",
+       "py": "nǐ",
+       "vi": "bạn"
+      },
+      {
+       "zh": "看到了",
+       "py": "kàndao le",
+       "vi": "nhìn thấy"
+      },
+      {
+       "zh": "什么",
+       "py": "shénme",
+       "vi": "cái gì"
+      }
+     ]
+    },
+    {
+     "vi": "Đây là một bức hình vẽ lá cây.",
+     "words": [
+      {
+       "zh": "这",
+       "py": "zhè",
+       "vi": "đây"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "一个",
+       "py": "yí ge",
+       "vi": "một"
+      },
+      {
+       "zh": "树叶的",
+       "py": "shùyè de",
+       "vi": "(của) lá cây"
+      },
+      {
+       "zh": "图案",
+       "py": "tú'àn",
+       "vi": "hình vẽ"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "……色",
+     "py": "…… sè",
+     "vi": "màu ……"
+    },
+    "branches": [
+     2,
+     3,
+     4,
+     5,
+     0,
+     6
+    ]
+   }
+  },
+  {
+   "n": 15,
+   "en": "Teddy's Day",
+   "zh": "泰迪的一天",
+   "video": "https://www.youtube.com/watch?v=dZ19nr6nyM8&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "tàidí de yì tiān",
+   "vi": "Một ngày của Teddy",
+   "vocab": [
+    {
+     "zh": "开心",
+     "py": "kāixīn",
+     "vi": "vui vẻ",
+     "img": "zh/L15/kaixin.jpg"
+    },
+    {
+     "zh": "生气",
+     "py": "shēngqì",
+     "vi": "tức giận",
+     "img": "zh/L15/shengqi.jpg"
+    },
+    {
+     "zh": "伤心",
+     "py": "shāngxīn",
+     "vi": "buồn",
+     "img": "zh/L15/shangxin.jpg"
+    },
+    {
+     "zh": "渴",
+     "py": "kě",
+     "vi": "khát",
+     "img": "zh/L15/ke.jpg"
+    },
+    {
+     "zh": "喝水",
+     "py": "hē shuǐ",
+     "vi": "uống nước",
+     "img": "zh/L15/heshui.jpg"
+    },
+    {
+     "zh": "累",
+     "py": "lèi",
+     "vi": "mệt",
+     "img": "zh/L15/lei.jpg"
+    },
+    {
+     "zh": "饿",
+     "py": "è",
+     "vi": "đói",
+     "img": "zh/L15/e.jpg"
+    },
+    {
+     "zh": "困",
+     "py": "kùn",
+     "vi": "buồn ngủ",
+     "img": "zh/L15/kun.jpg"
+    },
+    {
+     "zh": "晚安",
+     "py": "wǎn'ān",
+     "vi": "chúc ngủ ngon",
+     "img": "zh/L15/wanan.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Teddy rất vui.",
+     "words": [
+      {
+       "zh": "泰迪",
+       "py": "tàidí",
+       "vi": "Teddy"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "开心",
+       "py": "kāixīn",
+       "vi": "vui"
+      }
+     ]
+    },
+    {
+     "vi": "Teddy rất tức giận.",
+     "words": [
+      {
+       "zh": "泰迪",
+       "py": "tàidí",
+       "vi": "Teddy"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "生气",
+       "py": "shēngqì",
+       "vi": "tức giận"
+      }
+     ]
+    },
+    {
+     "vi": "Teddy rất buồn.",
+     "words": [
+      {
+       "zh": "泰迪",
+       "py": "tàidí",
+       "vi": "Teddy"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "伤心",
+       "py": "shāngxīn",
+       "vi": "buồn"
+      }
+     ]
+    },
+    {
+     "vi": "Teddy rất khát.",
+     "words": [
+      {
+       "zh": "泰迪",
+       "py": "tàidí",
+       "vi": "Teddy"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "渴",
+       "py": "kě",
+       "vi": "khát"
+      }
+     ]
+    },
+    {
+     "vi": "\"Tớ muốn uống nước.\"",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "想",
+       "py": "xiǎng",
+       "vi": "muốn"
+      },
+      {
+       "zh": "喝",
+       "py": "hē",
+       "vi": "uống"
+      },
+      {
+       "zh": "水",
+       "py": "shuǐ",
+       "vi": "nước"
+      }
+     ]
+    },
+    {
+     "vi": "Teddy rất mệt.",
+     "words": [
+      {
+       "zh": "泰迪",
+       "py": "tàidí",
+       "vi": "Teddy"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "累",
+       "py": "lèi",
+       "vi": "mệt"
+      }
+     ]
+    },
+    {
+     "vi": "Teddy rất đói.",
+     "words": [
+      {
+       "zh": "泰迪",
+       "py": "tàidí",
+       "vi": "Teddy"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "饿",
+       "py": "è",
+       "vi": "đói"
+      }
+     ]
+    },
+    {
+     "vi": "Teddy rất buồn ngủ.",
+     "words": [
+      {
+       "zh": "泰迪",
+       "py": "tàidí",
+       "vi": "Teddy"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "困",
+       "py": "kùn",
+       "vi": "buồn ngủ"
+      }
+     ]
+    },
+    {
+     "vi": "Chúc ngủ ngon!",
+     "words": [
+      {
+       "zh": "晚安",
+       "py": "wǎn'ān",
+       "vi": "chúc ngủ ngon"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "泰迪很……",
+     "py": "tàidí hěn ……",
+     "vi": "Teddy rất ……"
+    },
+    "branches": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "n": 16,
+   "en": "I Am Sick!",
+   "zh": "我生病了",
+   "video": "https://www.youtube.com/watch?v=0vCnLciboHY&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "wǒ shēngbìng le",
+   "vi": "Tớ bị ốm rồi",
+   "vocab": [
+    {
+     "zh": "生病",
+     "py": "shēngbìng",
+     "vi": "bị ốm",
+     "img": "zh/L16/shengbing.jpg"
+    },
+    {
+     "zh": "喉咙",
+     "py": "hóulong",
+     "vi": "cổ họng",
+     "img": "zh/L16/houlong.jpg"
+    },
+    {
+     "zh": "腿",
+     "py": "tuǐ",
+     "vi": "chân",
+     "img": "zh/L16/tui.jpg"
+    },
+    {
+     "zh": "牙齿",
+     "py": "yáchǐ",
+     "vi": "răng",
+     "img": "zh/L16/yachi.jpg"
+    },
+    {
+     "zh": "肚子",
+     "py": "dùzi",
+     "vi": "bụng",
+     "img": "zh/L16/duzi.jpg"
+    },
+    {
+     "zh": "耳朵",
+     "py": "ěrduo",
+     "vi": "tai",
+     "img": "zh/L16/erduo.jpg"
+    },
+    {
+     "zh": "手臂",
+     "py": "shǒubì",
+     "vi": "cánh tay",
+     "img": "zh/L16/shoubi.jpg"
+    },
+    {
+     "zh": "头",
+     "py": "tóu",
+     "vi": "đầu",
+     "img": "zh/L16/tou.jpg"
+    },
+    {
+     "zh": "痛",
+     "py": "tòng",
+     "vi": "đau",
+     "img": "zh/L16/tong.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Tớ bị ốm rồi.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "生病",
+       "py": "shēng bìng",
+       "vi": "bị ốm"
+      },
+      {
+       "zh": "了",
+       "py": "le",
+       "vi": "rồi"
+      }
+     ]
+    },
+    {
+     "vi": "Tớ đau họng.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "喉咙",
+       "py": "hóulong",
+       "vi": "cổ họng"
+      },
+      {
+       "zh": "痛",
+       "py": "tòng",
+       "vi": "đau"
+      }
+     ]
+    },
+    {
+     "vi": "Tớ đau chân.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "腿",
+       "py": "tuǐ",
+       "vi": "chân"
+      },
+      {
+       "zh": "痛",
+       "py": "tòng",
+       "vi": "đau"
+      }
+     ]
+    },
+    {
+     "vi": "Tớ đau răng.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "牙齿",
+       "py": "yáchǐ",
+       "vi": "răng"
+      },
+      {
+       "zh": "痛",
+       "py": "tòng",
+       "vi": "đau"
+      }
+     ]
+    },
+    {
+     "vi": "Tớ đau bụng.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "肚子",
+       "py": "dùzi",
+       "vi": "bụng"
+      },
+      {
+       "zh": "痛",
+       "py": "tòng",
+       "vi": "đau"
+      }
+     ]
+    },
+    {
+     "vi": "Tớ đau tai.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "耳朵",
+       "py": "ěrduo",
+       "vi": "tai"
+      },
+      {
+       "zh": "痛",
+       "py": "tòng",
+       "vi": "đau"
+      }
+     ]
+    },
+    {
+     "vi": "Tớ đau cánh tay.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "手臂",
+       "py": "shǒubì",
+       "vi": "cánh tay"
+      },
+      {
+       "zh": "痛",
+       "py": "tòng",
+       "vi": "đau"
+      }
+     ]
+    },
+    {
+     "vi": "Tớ đau đầu.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "头",
+       "py": "tóu",
+       "vi": "đầu"
+      },
+      {
+       "zh": "痛",
+       "py": "tòng",
+       "vi": "đau"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "我……痛",
+     "py": "wǒ …… tòng",
+     "vi": "Tớ đau ……"
+    },
+    "branches": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "n": 17,
+   "en": "My Team",
+   "zh": "我的队伍",
+   "video": "https://www.youtube.com/watch?v=BrDTnTytRfA&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "wǒ de duìwu",
+   "vi": "Đội của tớ",
+   "vocab": [
+    {
+     "zh": "第一",
+     "py": "dì yī",
+     "vi": "thứ nhất",
+     "img": "zh/L17/diyi.jpg"
+    },
+    {
+     "zh": "第二",
+     "py": "dì èr",
+     "vi": "thứ hai",
+     "img": "zh/L17/dier.jpg"
+    },
+    {
+     "zh": "第三",
+     "py": "dì sān",
+     "vi": "thứ ba",
+     "img": "zh/L17/disan.jpg"
+    },
+    {
+     "zh": "第四",
+     "py": "dì sì",
+     "vi": "thứ tư",
+     "img": "zh/L17/disi.jpg"
+    },
+    {
+     "zh": "第五",
+     "py": "dì wǔ",
+     "vi": "thứ năm",
+     "img": "zh/L17/diwu.jpg"
+    },
+    {
+     "zh": "第六",
+     "py": "dì liù",
+     "vi": "thứ sáu",
+     "img": "zh/L17/diliu.jpg"
+    },
+    {
+     "zh": "第七",
+     "py": "dì qī",
+     "vi": "thứ bảy",
+     "img": "zh/L17/diqi.jpg"
+    },
+    {
+     "zh": "第八",
+     "py": "dì bā",
+     "vi": "thứ tám",
+     "img": "zh/L17/diba.jpg"
+    },
+    {
+     "zh": "第九",
+     "py": "dì jiǔ",
+     "vi": "thứ chín",
+     "img": "zh/L17/dijiu.jpg"
+    },
+    {
+     "zh": "第十",
+     "py": "dì shí",
+     "vi": "thứ mười",
+     "img": "zh/L17/dishi.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Bạn ấy là người thứ nhất.",
+     "words": [
+      {
+       "zh": "她",
+       "py": "tā",
+       "vi": "bạn ấy (nữ)"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "第一",
+       "py": "dì yī",
+       "vi": "thứ nhất"
+      },
+      {
+       "zh": "个",
+       "py": "ge",
+       "vi": "(người)"
+      }
+     ]
+    },
+    {
+     "vi": "Bạn ấy là người thứ hai.",
+     "words": [
+      {
+       "zh": "他",
+       "py": "tā",
+       "vi": "bạn ấy (nam)"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "第二",
+       "py": "dì èr",
+       "vi": "thứ hai"
+      },
+      {
+       "zh": "个",
+       "py": "ge",
+       "vi": "(người)"
+      }
+     ]
+    },
+    {
+     "vi": "Bạn ấy là người thứ ba.",
+     "words": [
+      {
+       "zh": "她",
+       "py": "tā",
+       "vi": "bạn ấy (nữ)"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "第三",
+       "py": "dì sān",
+       "vi": "thứ ba"
+      },
+      {
+       "zh": "个",
+       "py": "ge",
+       "vi": "(người)"
+      }
+     ]
+    },
+    {
+     "vi": "Bạn ấy là người thứ tư.",
+     "words": [
+      {
+       "zh": "他",
+       "py": "tā",
+       "vi": "bạn ấy (nam)"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "第四",
+       "py": "dì sì",
+       "vi": "thứ tư"
+      },
+      {
+       "zh": "个",
+       "py": "ge",
+       "vi": "(người)"
+      }
+     ]
+    },
+    {
+     "vi": "Bạn ấy là người thứ năm.",
+     "words": [
+      {
+       "zh": "他",
+       "py": "tā",
+       "vi": "bạn ấy (nam)"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "第五",
+       "py": "dì wǔ",
+       "vi": "thứ năm"
+      },
+      {
+       "zh": "个",
+       "py": "ge",
+       "vi": "(người)"
+      }
+     ]
+    },
+    {
+     "vi": "Bạn ấy là người thứ sáu.",
+     "words": [
+      {
+       "zh": "她",
+       "py": "tā",
+       "vi": "bạn ấy (nữ)"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "第六",
+       "py": "dì liù",
+       "vi": "thứ sáu"
+      },
+      {
+       "zh": "个",
+       "py": "ge",
+       "vi": "(người)"
+      }
+     ]
+    },
+    {
+     "vi": "Bạn ấy là người thứ bảy.",
+     "words": [
+      {
+       "zh": "他",
+       "py": "tā",
+       "vi": "bạn ấy (nam)"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "第七",
+       "py": "dì qī",
+       "vi": "thứ bảy"
+      },
+      {
+       "zh": "个",
+       "py": "ge",
+       "vi": "(người)"
+      }
+     ]
+    },
+    {
+     "vi": "Bạn ấy là người thứ tám.",
+     "words": [
+      {
+       "zh": "她",
+       "py": "tā",
+       "vi": "bạn ấy (nữ)"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "第八",
+       "py": "dì bā",
+       "vi": "thứ tám"
+      },
+      {
+       "zh": "个",
+       "py": "ge",
+       "vi": "(người)"
+      }
+     ]
+    },
+    {
+     "vi": "Bạn ấy là người thứ chín.",
+     "words": [
+      {
+       "zh": "她",
+       "py": "tā",
+       "vi": "bạn ấy (nữ)"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "第九",
+       "py": "dì jiǔ",
+       "vi": "thứ chín"
+      },
+      {
+       "zh": "个",
+       "py": "ge",
+       "vi": "(người)"
+      }
+     ]
+    },
+    {
+     "vi": "Tớ là người thứ mười.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "是",
+       "py": "shì",
+       "vi": "là"
+      },
+      {
+       "zh": "第十",
+       "py": "dì shí",
+       "vi": "thứ mười"
+      },
+      {
+       "zh": "个",
+       "py": "ge",
+       "vi": "(người)"
+      }
+     ]
+    },
+    {
+     "vi": "Đội của chúng tớ thật giỏi!",
+     "words": [
+      {
+       "zh": "我们",
+       "py": "wǒmen",
+       "vi": "chúng tớ"
+      },
+      {
+       "zh": "的",
+       "py": "de",
+       "vi": "của"
+      },
+      {
+       "zh": "队伍",
+       "py": "duìwu",
+       "vi": "đội"
+      },
+      {
+       "zh": "真",
+       "py": "zhēn",
+       "vi": "thật"
+      },
+      {
+       "zh": "棒",
+       "py": "bàng",
+       "vi": "giỏi"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "他/她是第……个",
+     "py": "tā shì dì …… ge",
+     "vi": "Bạn ấy là người thứ ……"
+    },
+    "branches": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "n": 18,
+   "en": "Big and Small",
+   "zh": "大和小",
+   "video": "https://www.youtube.com/watch?v=GlxEcBE3-U8&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": true,
+   "py": "dà hé xiǎo",
+   "vi": "To và nhỏ",
+   "vocab": [
+    {
+     "zh": "大",
+     "py": "dà",
+     "vi": "to",
+     "img": "zh/L18/da.jpg"
+    },
+    {
+     "zh": "小",
+     "py": "xiǎo",
+     "vi": "nhỏ",
+     "img": "zh/L18/xiao.jpg"
+    },
+    {
+     "zh": "帽子",
+     "py": "màozi",
+     "vi": "cái mũ",
+     "img": "zh/L18/maozi.jpg"
+    },
+    {
+     "zh": "轻",
+     "py": "qīng",
+     "vi": "nhẹ",
+     "img": "zh/L18/qing.jpg"
+    },
+    {
+     "zh": "重",
+     "py": "zhòng",
+     "vi": "nặng",
+     "img": "zh/L18/zhong.jpg"
+    },
+    {
+     "zh": "火车",
+     "py": "huǒchē",
+     "vi": "tàu hỏa",
+     "img": "zh/L18/huoche.jpg"
+    },
+    {
+     "zh": "快",
+     "py": "kuài",
+     "vi": "nhanh",
+     "img": "zh/L18/kuai.jpg"
+    },
+    {
+     "zh": "慢",
+     "py": "màn",
+     "vi": "chậm",
+     "img": "zh/L18/man.jpg"
+    },
+    {
+     "zh": "高",
+     "py": "gāo",
+     "vi": "cao",
+     "img": "zh/L18/gao.jpg"
+    },
+    {
+     "zh": "矮",
+     "py": "ǎi",
+     "vi": "thấp",
+     "img": "zh/L18/ai.jpg"
+    }
+   ],
+   "phrases": [
+    {
+     "vi": "Mũ của tớ rất nhỏ.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "的",
+       "py": "de",
+       "vi": "của"
+      },
+      {
+       "zh": "帽子",
+       "py": "màozi",
+       "vi": "cái mũ"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "小",
+       "py": "xiǎo",
+       "vi": "nhỏ"
+      }
+     ]
+    },
+    {
+     "vi": "Mũ của tớ rất to.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "的",
+       "py": "de",
+       "vi": "của"
+      },
+      {
+       "zh": "帽子",
+       "py": "màozi",
+       "vi": "cái mũ"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "大",
+       "py": "dà",
+       "vi": "to"
+      }
+     ]
+    },
+    {
+     "vi": "Túi của tớ rất nhẹ.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "的",
+       "py": "de",
+       "vi": "của"
+      },
+      {
+       "zh": "包",
+       "py": "bāo",
+       "vi": "cái túi"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "轻",
+       "py": "qīng",
+       "vi": "nhẹ"
+      }
+     ]
+    },
+    {
+     "vi": "Túi của tớ rất nặng.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "的",
+       "py": "de",
+       "vi": "của"
+      },
+      {
+       "zh": "包",
+       "py": "bāo",
+       "vi": "cái túi"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "重",
+       "py": "zhòng",
+       "vi": "nặng"
+      }
+     ]
+    },
+    {
+     "vi": "Tàu hỏa của tớ rất nhanh.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "的",
+       "py": "de",
+       "vi": "của"
+      },
+      {
+       "zh": "火车",
+       "py": "huǒchē",
+       "vi": "tàu hỏa"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "快",
+       "py": "kuài",
+       "vi": "nhanh"
+      }
+     ]
+    },
+    {
+     "vi": "Tàu hỏa của tớ rất chậm.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "的",
+       "py": "de",
+       "vi": "của"
+      },
+      {
+       "zh": "火车",
+       "py": "huǒchē",
+       "vi": "tàu hỏa"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "慢",
+       "py": "màn",
+       "vi": "chậm"
+      }
+     ]
+    },
+    {
+     "vi": "Tớ rất cao.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "高",
+       "py": "gāo",
+       "vi": "cao"
+      }
+     ]
+    },
+    {
+     "vi": "Tớ rất thấp.",
+     "words": [
+      {
+       "zh": "我",
+       "py": "wǒ",
+       "vi": "tớ"
+      },
+      {
+       "zh": "很",
+       "py": "hěn",
+       "vi": "rất"
+      },
+      {
+       "zh": "矮",
+       "py": "ǎi",
+       "vi": "thấp"
+      }
+     ]
+    }
+   ],
+   "mindmap": {
+    "center": {
+     "zh": "我的……很……",
+     "py": "wǒ de …… hěn ……",
+     "vi": "…… của tớ rất ……"
+    },
+    "branches": [
+     0,
+     1,
+     3,
+     4,
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "n": 19,
+   "en": "Dinosaurs",
+   "zh": "恐龙",
+   "video": "https://www.youtube.com/watch?v=U5RJNXJTKZ0&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 20,
+   "en": "Rainbow Car",
+   "zh": "彩虹车",
+   "video": "https://www.youtube.com/watch?v=IsFDZpqvKpU&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 21,
+   "en": "At School",
+   "zh": "在学校",
+   "video": "https://www.youtube.com/watch?v=T_P5BbJOg3Y&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 22,
+   "en": "Balloons",
+   "zh": "气球",
+   "video": "https://www.youtube.com/watch?v=udXeH_63tdM&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 23,
+   "en": "The Best",
+   "zh": "最好的",
+   "video": "https://www.youtube.com/watch?v=68ICmFkc2y4&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 24,
+   "en": "At the Zoo",
+   "zh": "在动物园里",
+   "video": "https://www.youtube.com/watch?v=04jggc86-4g&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 25,
+   "en": "What Is Missing?",
+   "zh": "少了什么？",
+   "video": "https://www.youtube.com/watch?v=l8yHtTsq_MU&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 26,
+   "en": "Dreams",
+   "zh": "梦",
+   "video": "https://www.youtube.com/watch?v=vgAvkbVs6pk&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 27,
+   "en": "I Can Walk",
+   "zh": "我会走",
+   "video": "https://www.youtube.com/watch?v=b9k7d_2bFs0&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 28,
+   "en": "Who Is Working?",
+   "zh": "谁在工作？",
+   "video": "https://www.youtube.com/watch?v=VjgvwcXOzfY&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 29,
+   "en": "Happy Birthday",
+   "zh": "生日快乐",
+   "video": "https://www.youtube.com/watch?v=FMVimS6TFU0&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 30,
+   "en": "Where is Cat?",
+   "zh": "小猫在哪里?",
+   "video": "https://www.youtube.com/watch?v=Cj9nle3-Zdw&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 31,
+   "en": "New Home",
+   "zh": "新家",
+   "video": "https://www.youtube.com/watch?v=yIdPQ6jfbOk&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 32,
+   "en": "Pass the Pie Please",
+   "zh": "请给我馅饼",
+   "video": "https://www.youtube.com/watch?v=XNHK6Fx6hOA&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 33,
+   "en": "On the Stage",
+   "zh": "在舞台上",
+   "video": "https://www.youtube.com/watch?v=oMNdyUy1RvU&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 34,
+   "en": "Greedy Monkey",
+   "zh": "贪婪的猴子",
+   "video": "https://www.youtube.com/watch?v=PlaaQfxg2kg&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 35,
+   "en": "Snowman",
+   "zh": "雪人",
+   "video": "https://www.youtube.com/watch?v=darTh3x_lpU&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 36,
+   "en": "Sharing",
+   "zh": "分享",
+   "video": "https://www.youtube.com/watch?v=XQ-6Kep92aw&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 37,
+   "en": "Spring Is Here",
+   "zh": "春天来了",
+   "video": "https://www.youtube.com/watch?v=KfFCrXRDCCo&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 38,
+   "en": "Seasons Are Fun",
+   "zh": "四季真有趣",
+   "video": "https://www.youtube.com/watch?v=EpyDp_v12H8&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 39,
+   "en": "Snowball",
+   "zh": "雪球",
+   "video": "https://www.youtube.com/watch?v=w6dJqAhJRZ8&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 40,
+   "en": "Teacher, Happy Birthday!",
+   "zh": "老师，生日快乐!",
+   "video": "https://www.youtube.com/watch?v=WMOZfMtGPSU&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 41,
+   "en": "Baseball!",
+   "zh": "棒球!",
+   "video": "https://www.youtube.com/watch?v=UAEE69ABObI&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 42,
+   "en": "Grandpa's Farm",
+   "zh": "爷爷的农场",
+   "video": "https://www.youtube.com/watch?v=jNkFNEsB9_M&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 43,
+   "en": "Open and Look with Maxie",
+   "zh": "和马克西一起来打开看",
+   "video": "https://www.youtube.com/watch?v=NFnVkMIvG70&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 44,
+   "en": "Who Is It?",
+   "zh": "谁?",
+   "video": "https://www.youtube.com/watch?v=vo6x6g1srBU&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 45,
+   "en": "Sledding",
+   "zh": "滑雪橇",
+   "video": "https://www.youtube.com/watch?v=eu2vex7bT-Q&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 46,
+   "en": "On a Rainy Day",
+   "zh": "下雨天",
+   "video": "https://www.youtube.com/watch?v=JNwARuB-vm8&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 47,
+   "en": "Christmas Is Coming",
+   "zh": "圣诞节要到了",
+   "video": "https://www.youtube.com/watch?v=39aazRwuGes&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 48,
+   "en": "Dig a Little Hole",
+   "zh": "挖个小小的洞",
+   "video": "https://www.youtube.com/watch?v=WWEmBneGLkg&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 49,
+   "en": "Pop the Popcorn!",
+   "zh": "制作爆米花!",
+   "video": "https://www.youtube.com/watch?v=1KTVCrcM66k&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 50,
+   "en": "We Smile",
+   "zh": "我们微笑",
+   "video": "https://www.youtube.com/watch?v=YIvikfyYEfM&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 51,
+   "en": "Go, Go, Go!",
+   "zh": "走吧，走吧",
+   "video": "https://www.youtube.com/watch?v=WQOJxbe6mKI&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 52,
+   "en": "Dressing Up",
+   "zh": "打扮",
+   "video": "https://www.youtube.com/watch?v=1ZVcyYw8ugs&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 53,
+   "en": "Mr. Shapey",
+   "zh": "形状先生",
+   "video": "https://www.youtube.com/watch?v=9vFzzRT_rj4&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 54,
+   "en": "I See",
+   "zh": "我看到",
+   "video": "https://www.youtube.com/watch?v=wUB_Gab3HM0&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 55,
+   "en": "Don't Be Sad! Be Happy!",
+   "zh": "不要伤心! 开心一点儿吧!",
+   "video": "https://www.youtube.com/watch?v=GAFWuJLHmYI&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 56,
+   "en": "What Do You See?",
+   "zh": "你看到什么?",
+   "video": "https://www.youtube.com/watch?v=NQ9qDoFiERA&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 57,
+   "en": "Sad, Sadder, Saddest",
+   "zh": "伤心，更伤心，最伤心",
+   "video": "https://www.youtube.com/watch?v=Ayyk1OTUUSQ&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 58,
+   "en": "Freddy, Fanny, and Felix",
+   "zh": "蹦蹦，呱呱和叫叫",
+   "video": "https://www.youtube.com/watch?v=az7NlvvQ8BU&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 59,
+   "en": "Float or Sink",
+   "zh": "浮和沉",
+   "video": "https://www.youtube.com/watch?v=L2NemU8I3qo&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 60,
+   "en": "The Ant",
+   "zh": "蚂蚁",
+   "video": "https://www.youtube.com/watch?v=Q94QFELTp2U&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 61,
+   "en": "Musical Chairs",
+   "zh": "抢椅子",
+   "video": "https://www.youtube.com/watch?v=Sn5mme5mBE8&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 62,
+   "en": "At the Beach",
+   "zh": "在沙滩上",
+   "video": "https://www.youtube.com/watch?v=zKI8qHKeu5U&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 63,
+   "en": "I See a Pattern",
+   "zh": "我看到花纹",
+   "video": "https://www.youtube.com/watch?v=bsYWl5ze0BU&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 64,
+   "en": "Our Faces",
+   "zh": "我们的脸",
+   "video": "https://www.youtube.com/watch?v=unwXcvsYeA4&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 65,
+   "en": "This Is My Body",
+   "zh": "这是我的身体",
+   "video": "https://www.youtube.com/watch?v=Jb8h1o6HzD0&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 66,
+   "en": "Splat!",
+   "zh": "啪嗒！",
+   "video": "https://www.youtube.com/watch?v=60mOnyEPuik&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 67,
+   "en": "Blobs at the Gift Shop",
+   "zh": "小点点们在礼品店",
+   "video": "https://www.youtube.com/watch?v=T54q6qElGK4&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 68,
+   "en": "Blobs and Bumper Car",
+   "zh": "小点点们和碰碰车",
+   "video": "https://www.youtube.com/watch?v=6WbmEyOMG9Q&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 69,
+   "en": "Blobs On Merry-Go-Round",
+   "zh": "小点点们和旋转木马",
+   "video": "https://www.youtube.com/watch?v=HwqdzYKvMP4&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  },
+  {
+   "n": 70,
+   "en": "Blobs in House of Mirrors",
+   "zh": "小点点们在镜子之家",
+   "video": "https://www.youtube.com/watch?v=bPDJkF1Qo7Y&list=PLZ27m2K2W5n7ZBWAlWcc476sfKwfCrtjH",
+   "ready": false
+  }
+ ]
+}
