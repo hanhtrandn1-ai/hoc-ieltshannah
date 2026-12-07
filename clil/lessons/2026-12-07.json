@@ -1,0 +1,641 @@
+{
+  "date": "2026-12-07",
+  "dayLabel": "Thứ Hai · 07/12/2026",
+  "strand": "Young Engineer",
+  "topic": "Simple machines: Levers, wheels and ramps",
+  "topicVi": "Máy cơ đơn giản: đòn bẩy, bánh xe và mặt phẳng nghiêng",
+  "session": "1 buổi",
+  "bigQuestion": "How can a ruler and a pencil help you lift heavy things?",
+  "bigQuestionVi": "Làm sao một cây thước và một cây bút chì giúp con nâng được vật nặng?",
+  "clil": {
+    "content": "Máy cơ đơn giản giúp ta đẩy, kéo, nâng vật dễ hơn. Đòn bẩy = thanh cứng quay quanh điểm tựa (pivot): điểm tựa càng gần vật nặng thì càng dễ nâng (nhưng tay phải ấn xa hơn). Bánh xe + trục giúp vật lăn thay vì kéo lê. Mặt phẳng nghiêng (ramp): đẩy vật lên dốc dài nhẹ hơn nhấc thẳng lên; dốc càng cao, xe lăn xuống càng nhanh và đi càng xa. Ròng rọc: kéo dây xuống để nâng vật lên (kéo cờ, kéo nước giếng).",
+    "communication": "When I moved the pivot near the coins, the lift was easier. / The high ramp is faster than the low ramp. / A ramp makes it easy to push heavy things.",
+    "cognition": "Dự đoán số đồng xu cần để cân bằng khi dời điểm tựa; đo và ghi kết quả vào bảng; so sánh dốc thấp – dốc cao (quãng đường xe chạy); giải thích vì sao ramp giúp đẩy vật nặng dễ hơn; phân loại đồ vật dùng đòn bẩy / dùng bánh xe.",
+    "culture": "Đòn bẩy và bánh xe có quanh ta: bập bênh ở công viên, cái kéo, đồ khui nắp chai, xe rùa ở công trường, đòn gánh của các cô bán hàng rong, ròng rọc kéo cờ ở trường sáng thứ Hai, dốc lên xuống cho xe lăn ở bệnh viện. Kỹ sư dùng máy cơ đơn giản để xây nhà và cầu."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Where is the pivot?\" / \"Why is a ramp easier than lifting?\" Với Amy: hát bài bánh xe và quay tay theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Simple machines",
+        "q": "Dr Binocs simple machines for kids"
+      },
+      {
+        "label": "SciShow Kids: Levers",
+        "q": "SciShow Kids simple machines lever"
+      },
+      {
+        "label": "Crash Course Kids: Ramps & wheels",
+        "q": "Crash Course Kids inclined plane wheel and axle"
+      },
+      {
+        "label": "Bài hát bánh xe (cho Amy)",
+        "q": "wheels on the bus song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I moved the pivot near the coins, it was easier to lift them.",
+      "The high ramp is faster than the low ramp.",
+      "We use a pulley because it can lift heavy things."
+    ],
+    "amy": [
+      "Push!",
+      "Pull!",
+      "Roll, roll, roll!"
+    ]
+  },
+  "words": [
+    {
+      "id": "machine",
+      "en": "machine",
+      "vi": "máy (máy cơ đơn giản)",
+      "pic": "⚙️",
+      "level": "andy",
+      "ex": "A lever is a simple machine.",
+      "def": "A tool that helps us do work more easily."
+    },
+    {
+      "id": "lever",
+      "en": "lever",
+      "vi": "đòn bẩy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"30\" width=\"56\" height=\"5\" rx=\"2\" fill=\"#a16207\"/><path d=\"M32 35 L24 52 L40 52 Z\" fill=\"#475569\"/><rect x=\"6\" y=\"20\" width=\"12\" height=\"10\" rx=\"2\" fill=\"#ef4444\"/><path d=\"M54 14 v12 M50 22 l4 4 l4 -4\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "I used a ruler as a lever to lift the coins.",
+      "def": "A long bar that moves on a pivot to help you lift things."
+    },
+    {
+      "id": "pivot",
+      "en": "pivot",
+      "vi": "điểm tựa",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"22\" width=\"56\" height=\"5\" rx=\"2\" fill=\"#d6d3d1\"/><path d=\"M32 27 L18 54 L46 54 Z\" fill=\"#f59e0b\"/><circle cx=\"32\" cy=\"27\" r=\"4\" fill=\"#b45309\"/></svg>",
+      "level": "andy",
+      "ex": "The pencil is the pivot of my lever.",
+      "def": "The point where a lever turns."
+    },
+    {
+      "id": "wheel",
+      "en": "wheel",
+      "vi": "bánh xe",
+      "pic": "🛞",
+      "level": "both",
+      "ex": "A car has four wheels.",
+      "def": "A round thing that turns, so things can roll."
+    },
+    {
+      "id": "ramp",
+      "en": "ramp",
+      "vi": "mặt phẳng nghiêng, dốc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 56 L60 56 L60 20 Z\" fill=\"#a3a3a3\"/><rect x=\"24\" y=\"34\" width=\"14\" height=\"9\" rx=\"2\" fill=\"#ef4444\" transform=\"rotate(-32 31 38)\"/><circle cx=\"26\" cy=\"46\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"36\" cy=\"40\" r=\"3\" fill=\"#1f2937\"/></svg>",
+      "level": "andy",
+      "ex": "The car rolled down the ramp.",
+      "def": "A slope that goes from low to high."
+    },
+    {
+      "id": "pulley",
+      "en": "pulley",
+      "vi": "ròng rọc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"10\" y=\"4\" width=\"44\" height=\"5\" fill=\"#64748b\"/><rect x=\"30\" y=\"9\" width=\"4\" height=\"8\" fill=\"#64748b\"/><circle cx=\"32\" cy=\"24\" r=\"10\" fill=\"#94a3b8\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"24\" r=\"3\" fill=\"#334155\"/><path d=\"M22 24 V50 M42 24 V40\" stroke=\"#a16207\" stroke-width=\"2.5\" fill=\"none\"/><rect x=\"36\" y=\"40\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#2563eb\"/><path d=\"M22 50 v8 M18 54 l4 4 l4 -4\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "We use a pulley to lift the flag.",
+      "def": "A wheel with a rope. Pull down to lift something up."
+    },
+    {
+      "id": "push",
+      "en": "push",
+      "vi": "đẩy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"34\" y=\"20\" width=\"24\" height=\"30\" rx=\"3\" fill=\"#a16207\"/><circle cx=\"14\" cy=\"18\" r=\"7\" fill=\"#fcd9b6\"/><path d=\"M14 25 L14 42 M14 42 L8 56 M14 42 L20 56 M14 30 L32 32\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M22 10 h10 M28 6 l4 4 l-4 4\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Push the box up the ramp.",
+      "def": "Move something away from you."
+    },
+    {
+      "id": "pull",
+      "en": "pull",
+      "vi": "kéo",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"30\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#a16207\"/><path d=\"M24 38 L40 34\" stroke=\"#78350f\" stroke-width=\"2.5\"/><circle cx=\"48\" cy=\"18\" r=\"7\" fill=\"#fcd9b6\"/><path d=\"M48 25 L48 42 M48 42 L42 56 M48 42 L54 56 M48 30 L40 34\" stroke=\"#16a34a\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M40 10 h-10 M34 6 l-4 4 l4 4\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Pull the rope to lift the bucket.",
+      "def": "Move something towards you."
+    },
+    {
+      "id": "lift",
+      "en": "lift",
+      "vi": "nâng lên, nhấc lên",
+      "pic": "🏋️",
+      "level": "andy",
+      "ex": "The lever can lift five coins.",
+      "def": "Move something up."
+    },
+    {
+      "id": "heavy",
+      "en": "heavy",
+      "vi": "nặng",
+      "pic": "🐘",
+      "level": "andy",
+      "ex": "The box is too heavy to lift.",
+      "def": "Hard to lift. It weighs a lot."
+    },
+    {
+      "id": "easy",
+      "en": "easy",
+      "vi": "dễ",
+      "pic": "👌",
+      "level": "andy",
+      "ex": "A ramp makes it easy to move heavy things.",
+      "def": "Not hard to do."
+    },
+    {
+      "id": "slope",
+      "en": "slope",
+      "vi": "độ dốc",
+      "pic": "⛰️",
+      "level": "andy",
+      "ex": "A higher slope makes the car go faster.",
+      "def": "Ground or a surface that goes up or down."
+    },
+    {
+      "id": "car",
+      "en": "car",
+      "vi": "xe ô tô",
+      "pic": "🚗",
+      "level": "amy",
+      "ex": "My toy car goes fast!",
+      "def": "It has four wheels. We ride in it."
+    },
+    {
+      "id": "coin",
+      "en": "coin",
+      "vi": "đồng xu",
+      "pic": "🪙",
+      "level": "amy",
+      "ex": "One coin, two coins!",
+      "def": "A small round piece of metal money."
+    },
+    {
+      "id": "slide",
+      "en": "slide",
+      "vi": "cầu trượt",
+      "pic": "🛝",
+      "level": "amy",
+      "ex": "Wheee! Down the slide!",
+      "def": "You go down it at the playground."
+    },
+    {
+      "id": "ball",
+      "en": "ball",
+      "vi": "quả bóng",
+      "pic": "⚽",
+      "level": "amy",
+      "ex": "The ball rolls down.",
+      "def": "A round toy. It can roll."
+    },
+    {
+      "id": "bike",
+      "en": "bike",
+      "vi": "xe đạp",
+      "pic": "🚲",
+      "level": "amy",
+      "ex": "I ride my bike.",
+      "def": "It has two wheels. You pedal it."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Little machines, big help",
+      "paras": [
+        "A machine helps us do work. Some machines are very simple: a lever, a wheel, a ramp and a pulley.",
+        "A lever is a long bar on a pivot. Push one end down and the other end lifts up. When the pivot is near the heavy thing, lifting is easy.",
+        "A wheel turns, so things can roll. A ramp is a slope. Pushing a heavy box up a ramp is easier than lifting it.",
+        "A pulley is a wheel with a rope. When you pull down, the flag goes up!"
+      ],
+      "fact": "Science fact: More than 2,000 years ago, a Greek scientist called Archimedes said: \"Give me a long lever and a place to stand, and I can move the world!\""
+    },
+    "amy": {
+      "title": "Push and roll",
+      "paras": [
+        "This is a car.",
+        "It has wheels.",
+        "Push! Roll, roll, roll!",
+        "Down the slide. Wheee!"
+      ],
+      "fact": "Cho Amy đẩy xe đồ chơi và kéo xe bằng sợi dây – mỗi lần ba mẹ hô \"Push!\" hoặc \"Pull!\" để con làm đúng động tác."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A lever with load, pivot and effort, and a toy car on a low and a high ramp\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fff7ed\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c2d12\">Simple machines help us push, pull and lift</text><rect x=\"30\" y=\"72\" width=\"200\" height=\"7\" rx=\"3\" fill=\"#a16207\"/><path d=\"M90 79 L76 104 L104 104 Z\" fill=\"#475569\"/><rect x=\"34\" y=\"52\" width=\"26\" height=\"20\" rx=\"3\" fill=\"#ef4444\"/><path d=\"M215 40 v26 M209 59 l6 7 l6 -7\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"47\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">load</text><text x=\"90\" y=\"120\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">pivot</text><text x=\"250\" y=\"52\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">effort</text><text x=\"250\" y=\"66\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">(push down)</text><text x=\"240\" y=\"90\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">Pivot near load</text><text x=\"240\" y=\"103\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">= easier lift</text><line x1=\"20\" y1=\"134\" x2=\"320\" y2=\"134\" stroke=\"#fed7aa\" stroke-width=\"2\"/><path d=\"M20 205 L150 205 L20 175 Z\" fill=\"#a3a3a3\"/><rect x=\"22\" y=\"161\" width=\"18\" height=\"14\" fill=\"#c4b5fd\"/><text x=\"85\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">low ramp: slower</text><path d=\"M180 205 L320 205 L180 150 Z\" fill=\"#a3a3a3\"/><rect x=\"182\" y=\"122\" width=\"18\" height=\"28\" fill=\"#c4b5fd\"/><text x=\"250\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">high ramp: faster, farther</text><text x=\"46\" y=\"169\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#5b21b6\">books</text><rect x=\"226\" y=\"160\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#ef4444\" transform=\"rotate(21 234 165)\"/><circle cx=\"229\" cy=\"170\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"240\" cy=\"174\" r=\"3\" fill=\"#1f2937\"/></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you move the pencil pivot near the coins, will you need more or fewer coins on the other end? Guess first!",
+      "Compare: which car goes farther – the car on the low ramp or the car on the high ramp?",
+      "Explain: why do workers use a ramp to move a heavy box into a truck? Because …"
+    ],
+    "amy": [
+      "Push the car! Where did it go?",
+      "Big ramp or small ramp? Which car is fast?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "car",
+          "wheel",
+          "coin",
+          "slide",
+          "ball",
+          "bike"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the wheels!",
+        "vi": "Chạm vỡ bong bóng có bánh xe",
+        "target": "wheel",
+        "others": [
+          "🚗",
+          "⚽",
+          "🪙",
+          "🚲",
+          "🛝"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "car",
+          "ball",
+          "bike",
+          "slide"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Roll or not roll?",
+        "vi": "Kéo hình vào giỏ LĂN ĐƯỢC hoặc KHÔNG LĂN",
+        "cats": [
+          {
+            "id": "roll",
+            "label": "rolls",
+            "pic": "⚽"
+          },
+          {
+            "id": "stop",
+            "label": "does not roll",
+            "pic": "🧱"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🚗",
+            "label": "car",
+            "cat": "roll"
+          },
+          {
+            "pic": "🏀",
+            "label": "ball",
+            "cat": "roll"
+          },
+          {
+            "pic": "🛞",
+            "label": "wheel",
+            "cat": "roll"
+          },
+          {
+            "pic": "📕",
+            "label": "book",
+            "cat": "stop"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy",
+            "cat": "stop"
+          },
+          {
+            "pic": "🪑",
+            "label": "chair",
+            "cat": "stop"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🚗",
+            "say": "Push the car!"
+          },
+          {
+            "pic": "🧵",
+            "say": "Pull the rope! Pull, pull!"
+          },
+          {
+            "pic": "🛞",
+            "say": "Turn your arms like a wheel!"
+          },
+          {
+            "pic": "🏋️",
+            "say": "Lift your arms up high!"
+          },
+          {
+            "pic": "🛝",
+            "say": "Slide down! Wheee!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "machine",
+          "lever",
+          "pivot",
+          "wheel",
+          "ramp",
+          "pulley",
+          "push",
+          "pull",
+          "lift",
+          "heavy",
+          "easy",
+          "slope"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Build a coin lever",
+        "vi": "Chạm theo đúng thứ tự làm đòn bẩy",
+        "steps": [
+          {
+            "pic": "✏️",
+            "t": "Put a pencil on the table. It is the pivot."
+          },
+          {
+            "pic": "📏",
+            "t": "Put a ruler on the pencil."
+          },
+          {
+            "pic": "🪙",
+            "t": "Put 3 coins on one end of the ruler."
+          },
+          {
+            "pic": "👇",
+            "t": "Add coins on the other end until the ruler balances."
+          },
+          {
+            "pic": "↔️",
+            "t": "Move the pencil near the 3 coins and test again."
+          },
+          {
+            "pic": "📝",
+            "t": "Write the number of coins in your table."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is a long bar on a pivot.",
+            "a": "lever"
+          },
+          {
+            "s": "The lever turns on the ___ .",
+            "a": "pivot"
+          },
+          {
+            "s": "A ___ turns, so the car can roll.",
+            "a": "wheel"
+          },
+          {
+            "s": "The car rolled down the ___ .",
+            "a": "ramp"
+          },
+          {
+            "s": "Pull the rope on the ___ to lift the flag.",
+            "a": "pulley"
+          },
+          {
+            "s": "The box is too ___ to lift.",
+            "a": "heavy"
+          },
+          {
+            "s": "A ramp makes it ___ to move heavy things.",
+            "a": "easy"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Engineer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A seesaw is a lever.",
+            "a": true,
+            "why": "It is a long bar that turns on a pivot in the middle."
+          },
+          {
+            "s": "A car rolls faster down a high ramp than a low ramp.",
+            "a": true,
+            "why": "A higher slope makes it go faster and farther."
+          },
+          {
+            "s": "Lifting a heavy box straight up is easier than pushing it up a ramp.",
+            "a": false,
+            "why": "The ramp is longer, but you need less force."
+          },
+          {
+            "s": "When you pull down on a pulley rope, the load goes up.",
+            "a": true,
+            "why": "The rope goes over the wheel and changes the direction."
+          },
+          {
+            "s": "Wheels make it harder to move things.",
+            "a": false,
+            "why": "Wheels roll, so moving things is easier than dragging them."
+          },
+          {
+            "s": "With the pivot near the load, you need less push to lift it.",
+            "a": true,
+            "why": "The long side of the lever helps you."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Lever or wheel?",
+        "vi": "Đồ vật này dùng đòn bẩy hay bánh xe?",
+        "cats": [
+          {
+            "id": "lever",
+            "label": "lever",
+            "pic": "⚖️"
+          },
+          {
+            "id": "wheel",
+            "label": "wheel",
+            "pic": "🛞"
+          }
+        ],
+        "items": [
+          {
+            "pic": "✂️",
+            "label": "scissors",
+            "cat": "lever"
+          },
+          {
+            "pic": "🍾",
+            "label": "bottle opener",
+            "cat": "lever"
+          },
+          {
+            "pic": "🔨",
+            "label": "hammer pulling a nail",
+            "cat": "lever"
+          },
+          {
+            "pic": "🧹",
+            "label": "broom",
+            "cat": "lever"
+          },
+          {
+            "pic": "🚲",
+            "label": "bike",
+            "cat": "wheel"
+          },
+          {
+            "pic": "🛒",
+            "label": "shopping trolley",
+            "cat": "wheel"
+          },
+          {
+            "pic": "🛹",
+            "label": "skateboard",
+            "cat": "wheel"
+          },
+          {
+            "pic": "🧳",
+            "label": "suitcase",
+            "cat": "wheel"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "lever",
+          "pivot",
+          "ramp",
+          "pulley",
+          "wheel",
+          "heavy"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "lever",
+          "wheel",
+          "ramp",
+          "push",
+          "pull",
+          "lift",
+          "heavy",
+          "easy"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Ruler lever and book ramp",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 thước kẻ 30 cm (thước nhựa hoặc gỗ)",
+      "1 cây bút chì lục giác hoặc bút bi tròn (làm điểm tựa)",
+      "10–15 đồng xu hoặc cục tẩy cùng loại",
+      "2–4 quyển sách dày",
+      "1 tấm bìa cứng hoặc khay dài (làm dốc)",
+      "1 xe ô tô đồ chơi",
+      "Thước dây hoặc thước kẻ, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Put the pencil under the middle of the ruler. This is your lever and pivot.",
+        "vi": "Đặt bút chì dưới giữa thước – đây là đòn bẩy và điểm tựa."
+      },
+      {
+        "en": "Put 3 coins on one end. Add coins on the other end until it balances. Count them.",
+        "vi": "Đặt 3 đồng xu một đầu, thêm xu đầu kia đến khi thước cân bằng – đếm số xu."
+      },
+      {
+        "en": "Move the pencil near the 3 coins. Predict, then test: how many coins balance now?",
+        "vi": "Dời bút chì lại gần 3 đồng xu. Đoán trước rồi thử: giờ cần mấy xu?"
+      },
+      {
+        "en": "Make a ramp: put the card on 1 book. Let the car roll down. Measure how far it goes.",
+        "vi": "Làm dốc: kê bìa lên 1 quyển sách, thả xe lăn xuống, đo xe đi được bao xa."
+      },
+      {
+        "en": "Now use 3 books. Roll the car again and measure. Which ramp is better?",
+        "vi": "Kê 3 quyển sách, thả xe lần nữa và đo. Dốc nào xe đi xa hơn?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 2 phần. (1) Đòn bẩy: cột \"vị trí điểm tựa\" (giữa / gần xu / xa xu) – \"đoán\" – \"số xu cân bằng\". (2) Dốc: thả xe 3 lần mỗi độ cao (1 sách, 3 sách), đo cm, ghi lại và tìm lần xa nhất. Con trả lời: dốc cao hơn xe đi xa hơn bao nhiêu cm?",
+    "amyExtra": "Amy: đếm xu cùng anh \"one, two, three…\"; thả xe xuống dốc và hô \"Ready, steady, go!\"; đẩy xe (push) và kéo xe bằng dây (pull).",
+    "phrases": [
+      "When the pivot was near the coins, I needed ___ coins.",
+      "The car on the high ramp went ___ cm.",
+      "The high ramp is ___ than the low ramp."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Đồng xu và cục tẩy nhỏ – không để Amy cho vào miệng, cất ngay sau khi chơi. Chơi trên bàn hoặc sàn rộng, không đứng lên ghế; xếp sách vững để không đổ vào tay chân.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about simple machines.",
+      "Simple machines help us push, pull and lift things.",
+      "A lever is a long bar on a pivot, like a seesaw.",
+      "I made a lever with a ruler and a pencil.",
+      "When I moved the pivot near the coins, it was easier to lift them.",
+      "Then I rolled my toy car down a ramp made of books.",
+      "The high ramp was faster than the low ramp, and the car went farther.",
+      "A pulley is a wheel with a rope, and we use it to lift the flag at school.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about wheels.",
+      "This is my car.",
+      "I push the car.",
+      "Roll, roll, roll! Wheee!",
+      "Thank you!"
+    ]
+  },
+  "next": "Healthy food & the food plate (Little Doctor) — làm đĩa ăn cân bằng bằng giấy",
+  "plan": [],
+  "log": []
+}

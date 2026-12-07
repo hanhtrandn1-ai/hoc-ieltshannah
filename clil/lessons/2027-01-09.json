@@ -1,0 +1,612 @@
+{
+  "date": "2027-01-09",
+  "dayLabel": "Thứ Bảy · 09/01/2027",
+  "strand": "Earth Scientist",
+  "topic": "Rivers and mountains",
+  "topicVi": "Sông và núi",
+  "session": "1 buổi",
+  "bigQuestion": "Where do rivers come from?",
+  "bigQuestionVi": "Những dòng sông bắt nguồn từ đâu?",
+  "clil": {
+    "content": "Mưa rơi và tuyết tan trên núi, nước thấm vào đất rồi chảy ra thành mạch nước – đó là nguồn sông (source). Nước luôn chảy từ chỗ cao xuống chỗ thấp nhờ trọng lực. Nhiều dòng suối nhỏ (streams) gặp nhau thành sông lớn. Khi chảy qua vách đá cao, nước đổ xuống thành thác (waterfall). Sông chảy qua thung lũng (valley) – vùng đất thấp giữa núi và đồi – rồi đổ ra biển hoặc hồ. Trên đường đi, nước sông bào mòn đất đá, mang theo cát, phù sa bồi đắp đồng bằng.",
+    "communication": "Water flows down because the mountain is high. / The river is longer than the stream. / When it rains on the mountain, the river gets bigger.",
+    "cognition": "Dự đoán nước sẽ chảy theo đường nào trên núi giấy bạc; quan sát các dòng nhỏ gặp nhau; so sánh núi dốc – núi thoai thoải (nước chảy nhanh/chậm); đo thời gian nước chảy xuống; đọc bản đồ tìm nguồn sông và nơi sông đổ ra biển.",
+    "culture": "Việt Nam có nhiều sông lớn: sông Hồng ở miền Bắc, sông Mê Kông (Cửu Long) ở miền Nam bắt nguồn từ cao nguyên Tây Tạng; sông Đồng Nai bắt nguồn từ cao nguyên Lâm Viên (Lâm Đồng) rồi chảy về biển. Fansipan (3.143 m) là núi cao nhất Việt Nam. Người dân sống ven sông đánh cá, đi thuyền, họp chợ nổi; sông mang phù sa giúp lúa tốt."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Where does a river start?\" / \"Why does water flow down the mountain?\" Với Amy: hát bài chèo thuyền và làm động tác chèo.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Rivers",
+        "q": "Dr Binocs rivers for kids"
+      },
+      {
+        "label": "Crash Course Kids: Rivers and landforms",
+        "q": "Crash Course Kids rivers erosion landforms"
+      },
+      {
+        "label": "National Geographic Kids: Mountains",
+        "q": "National Geographic Kids mountains for kids"
+      },
+      {
+        "label": "Bài hát chèo thuyền (cho Amy)",
+        "q": "Row row row your boat Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Water flows down the mountain because of gravity.",
+      "The river is longer and wider than the stream.",
+      "When it rains on the mountains, the river gets bigger."
+    ],
+    "amy": [
+      "Row the boat!",
+      "Big hill!",
+      "Splash, splash!"
+    ]
+  },
+  "words": [
+    {
+      "id": "river",
+      "en": "river",
+      "vi": "sông",
+      "pic": "🏞️",
+      "level": "both",
+      "ex": "The river flows to the sea.",
+      "def": "A lot of water that flows across the land to the sea."
+    },
+    {
+      "id": "mountain",
+      "en": "mountain",
+      "vi": "núi",
+      "pic": "⛰️",
+      "level": "andy",
+      "ex": "Fansipan is the highest mountain in Viet Nam.",
+      "def": "A very high hill."
+    },
+    {
+      "id": "stream",
+      "en": "stream",
+      "vi": "suối, dòng nước nhỏ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"0\" y=\"0\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#bbf7d0\"/><path d=\"M40 4 Q20 20 34 32 Q48 44 24 60\" stroke=\"#3b82f6\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"12\" cy=\"20\" r=\"4\" fill=\"#78716c\"/><circle cx=\"52\" cy=\"48\" r=\"5\" fill=\"#78716c\"/></svg>",
+      "level": "andy",
+      "ex": "Small streams join to make a big river.",
+      "def": "A small, narrow river."
+    },
+    {
+      "id": "valley",
+      "en": "valley",
+      "vi": "thung lũng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"0\" y=\"0\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#e0f2fe\"/><path d=\"M0 14 L26 54 L38 54 L64 14 L64 64 L0 64 Z\" fill=\"#16a34a\"/><path d=\"M26 56 h12\" stroke=\"#2563eb\" stroke-width=\"4\"/></svg>",
+      "level": "andy",
+      "ex": "The river flows through the valley.",
+      "def": "Low land between hills or mountains."
+    },
+    {
+      "id": "flow",
+      "en": "flow",
+      "vi": "chảy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 22 q8 -8 16 0 t16 0 t16 0\" stroke=\"#3b82f6\" stroke-width=\"4\" fill=\"none\"/><path d=\"M6 38 q8 -8 16 0 t16 0 t16 0\" stroke=\"#3b82f6\" stroke-width=\"4\" fill=\"none\"/><path d=\"M48 50 h12 M54 44 l6 6 l-6 6\" stroke=\"#1e3a8a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Water always flows downhill.",
+      "def": "Move along in one direction, like water."
+    },
+    {
+      "id": "source",
+      "en": "source",
+      "vi": "nguồn (nơi sông bắt đầu)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 58 L32 8 L60 58 Z\" fill=\"#a8a29e\"/><path d=\"M32 8 L24 22 L32 19 L40 22 Z\" fill=\"#ffffff\"/><circle cx=\"36\" cy=\"30\" r=\"4\" fill=\"#3b82f6\"/><path d=\"M36 34 Q40 46 34 58\" stroke=\"#3b82f6\" stroke-width=\"3\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "The source of the river is high in the mountains.",
+      "def": "The place where a river starts."
+    },
+    {
+      "id": "sea",
+      "en": "sea",
+      "vi": "biển",
+      "pic": "🌊",
+      "level": "andy",
+      "ex": "At the end, the river goes into the sea.",
+      "def": "A very big area of salty water."
+    },
+    {
+      "id": "hill",
+      "en": "hill",
+      "vi": "đồi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"0\" y=\"0\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#e0f2fe\"/><path d=\"M0 58 Q32 10 64 58 Z\" fill=\"#4ade80\"/><rect x=\"0\" y=\"56\" width=\"64\" height=\"8\" fill=\"#16a34a\"/></svg>",
+      "level": "both",
+      "ex": "We walked up the hill.",
+      "def": "High land, lower than a mountain."
+    },
+    {
+      "id": "waterfall",
+      "en": "waterfall",
+      "vi": "thác nước",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"6\" width=\"22\" height=\"52\" fill=\"#78716c\"/><rect x=\"38\" y=\"30\" width=\"22\" height=\"28\" fill=\"#78716c\"/><path d=\"M4 8 h24 v48 h10\" stroke=\"#3b82f6\" stroke-width=\"7\" fill=\"none\"/><path d=\"M30 14 v40 M34 18 v36\" stroke=\"#bfdbfe\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "ex": "The waterfall is higher than our house.",
+      "def": "Water that falls down over a high rock."
+    },
+    {
+      "id": "map",
+      "en": "map",
+      "vi": "bản đồ",
+      "pic": "🗺️",
+      "level": "andy",
+      "ex": "I can find the river on the map.",
+      "def": "A drawing that shows where places, rivers and roads are."
+    },
+    {
+      "id": "rain",
+      "en": "rain",
+      "vi": "mưa",
+      "pic": "🌧️",
+      "level": "both",
+      "ex": "Rain falls on the mountains and fills the rivers.",
+      "def": "Water that falls from the clouds."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "amy",
+      "ex": "The water goes down, down, down!",
+      "def": "A clear liquid. Rivers are full of it."
+    },
+    {
+      "id": "boat",
+      "en": "boat",
+      "vi": "con thuyền",
+      "pic": "⛵",
+      "level": "amy",
+      "ex": "A boat on the river.",
+      "def": "It carries people on water."
+    },
+    {
+      "id": "fish",
+      "en": "fish",
+      "vi": "con cá",
+      "pic": "🐟",
+      "level": "amy",
+      "ex": "Fish swim in the river.",
+      "def": "An animal that lives and swims in water."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "A river's long trip",
+      "paras": [
+        "Rain falls on a high mountain. The water goes into the ground and comes out at the source of a river.",
+        "Water always flows down. Small streams join and make a bigger river.",
+        "Sometimes the water falls over high rocks. That is a waterfall! Then the river flows through a valley between the hills.",
+        "At the end, the river goes into the sea. Find a river on a map!"
+      ],
+      "fact": "Science fact: The Mekong River starts high in the mountains of Tibet and flows almost 5,000 km to the sea in the south of Viet Nam."
+    },
+    "amy": {
+      "title": "Row the boat",
+      "paras": [
+        "This is a hill.",
+        "The water goes down.",
+        "Here is a river.",
+        "A boat and a fish! Splash!"
+      ],
+      "fact": "Khi tắm, cho Amy đổ nước từ cốc cao xuống chậu và nói \"down, down, down!\"; thả thuyền giấy/đồ chơi và hát \"Row, row, row your boat\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A river starts at a source in the mountains, flows down a waterfall, through a valley and into the sea\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#e0f2fe\"/><text x=\"170\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">From the mountain to the sea</text><ellipse cx=\"190\" cy=\"44\" rx=\"20\" ry=\"11\" fill=\"#94a3b8\"/><ellipse cx=\"208\" cy=\"40\" rx=\"16\" ry=\"12\" fill=\"#94a3b8\"/><ellipse cx=\"174\" cy=\"47\" rx=\"12\" ry=\"8\" fill=\"#94a3b8\"/><path d=\"M176 60 l-3 8 M190 60 l-3 8 M204 60 l-3 8 M218 56 l-3 8\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"232\" y=\"46\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">rain</text><path d=\"M10 200 L80 45 L150 200 Z\" fill=\"#a8a29e\"/><path d=\"M80 45 L68 72 L76 68 L80 74 L84 68 L92 72 Z\" fill=\"#ffffff\"/><path d=\"M150 200 L200 135 L250 200 Z\" fill=\"#4ade80\"/><rect x=\"6\" y=\"198\" width=\"256\" height=\"6\" fill=\"#16a34a\"/><rect x=\"262\" y=\"170\" width=\"72\" height=\"34\" fill=\"#3b82f6\"/><path d=\"M88 82 Q100 112 108 132 L108 158 Q118 185 150 198 L262 198\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M205 146 Q196 176 180 197\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\"/><circle cx=\"88\" cy=\"82\" r=\"3.5\" fill=\"#1d4ed8\"/><text x=\"24\" y=\"58\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">snow</text><path d=\"M50 56 L70 66\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"104\" y=\"72\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">source</text><path d=\"M102 70 L91 80\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"128\" y=\"142\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">waterfall</text><path d=\"M126 139 L111 146\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"222\" y=\"130\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">stream</text><path d=\"M222 133 L207 146\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"300\" y=\"144\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">flows</text><text x=\"300\" y=\"156\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">downhill</text><text x=\"80\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">mountain</text><text x=\"150\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">valley</text><text x=\"210\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">river</text><text x=\"298\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">sea</text><path d=\"M150 212 V205 M210 212 V205 M298 212 V205\" stroke=\"#64748b\" stroke-width=\"1\"/></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: where will the water go when you pour it on the top of your foil mountain? Draw the path first!",
+      "Compare: does water flow faster down a steep mountain or a gentle hill?",
+      "Explain: why are rivers bigger after a lot of rain? Because …"
+    ],
+    "amy": [
+      "Where does the water go – up or down?",
+      "Can you find the boat on the river?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "river",
+          "hill",
+          "water",
+          "boat",
+          "fish",
+          "rain"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the boats!",
+        "vi": "Chạm vỡ bong bóng có con thuyền",
+        "target": "boat",
+        "others": [
+          "🐟",
+          "💧",
+          "🌧️",
+          "🚗",
+          "🌳"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "boat",
+          "fish",
+          "water",
+          "rain"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "In the water or on the land?",
+        "vi": "Kéo hình vào giỏ DƯỚI NƯỚC hoặc TRÊN CẠN",
+        "cats": [
+          {
+            "id": "water",
+            "label": "in the water",
+            "pic": "🌊"
+          },
+          {
+            "id": "land",
+            "label": "on the land",
+            "pic": "⛰️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐟",
+            "label": "fish",
+            "cat": "water"
+          },
+          {
+            "pic": "⛵",
+            "label": "boat",
+            "cat": "water"
+          },
+          {
+            "pic": "🦆",
+            "label": "duck",
+            "cat": "water"
+          },
+          {
+            "pic": "🌳",
+            "label": "tree",
+            "cat": "land"
+          },
+          {
+            "pic": "🐄",
+            "label": "cow",
+            "cat": "land"
+          },
+          {
+            "pic": "🏠",
+            "label": "house",
+            "cat": "land"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "⛰️",
+            "say": "Make a big mountain with your arms!"
+          },
+          {
+            "pic": "🌧️",
+            "say": "Rain! Wiggle your fingers down!"
+          },
+          {
+            "pic": "🏞️",
+            "say": "Move like a river! Swish, swish!"
+          },
+          {
+            "pic": "⛵",
+            "say": "Row, row, row the boat!"
+          },
+          {
+            "pic": "🐟",
+            "say": "Swim like a fish!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "river",
+          "mountain",
+          "stream",
+          "valley",
+          "flow",
+          "source",
+          "sea",
+          "hill",
+          "waterfall",
+          "map",
+          "rain"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "A river's journey",
+        "vi": "Chạm theo đúng thứ tự hành trình của dòng sông",
+        "steps": [
+          {
+            "pic": "🌧️",
+            "t": "Rain falls and snow melts on the mountains."
+          },
+          {
+            "pic": "💧",
+            "t": "Water comes out of the ground at the source."
+          },
+          {
+            "pic": "〰️",
+            "t": "Small streams flow down and join together."
+          },
+          {
+            "pic": "🏞️",
+            "t": "The water falls over high rocks as a waterfall."
+          },
+          {
+            "pic": "🌾",
+            "t": "The big river flows slowly through the valley."
+          },
+          {
+            "pic": "🌊",
+            "t": "The river goes into the sea."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The ___ is the place where a river starts.",
+            "a": "source"
+          },
+          {
+            "s": "A ___ is a small, narrow river.",
+            "a": "stream"
+          },
+          {
+            "s": "Rivers ___ from high places to low places.",
+            "a": "flow"
+          },
+          {
+            "s": "The river flows through the ___ between the hills.",
+            "a": "valley"
+          },
+          {
+            "s": "Water falls over the high rock. It is a ___ .",
+            "a": "waterfall"
+          },
+          {
+            "s": "At the end, the river goes into the ___ .",
+            "a": "sea"
+          },
+          {
+            "s": "I can find the Mekong River on a ___ .",
+            "a": "map"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "River explorer",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Rivers flow from high places to low places.",
+            "a": true,
+            "why": "Gravity pulls water downhill."
+          },
+          {
+            "s": "Most rivers start at the sea.",
+            "a": false,
+            "why": "Rivers start at a source, often high in hills or mountains, and end at the sea."
+          },
+          {
+            "s": "Small streams can join to make a big river.",
+            "a": true,
+            "why": "Many streams flow together, so the river gets bigger."
+          },
+          {
+            "s": "A hill is higher than a mountain.",
+            "a": false,
+            "why": "A mountain is higher than a hill."
+          },
+          {
+            "s": "Rivers get bigger after a lot of rain.",
+            "a": true,
+            "why": "More rainwater flows into the streams and rivers."
+          },
+          {
+            "s": "River water carries sand and soil.",
+            "a": true,
+            "why": "Moving water picks up sand and soil and puts it down further along."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "High or low?",
+        "vi": "Nơi này ở trên CAO hay dưới THẤP?",
+        "cats": [
+          {
+            "id": "high",
+            "label": "high up",
+            "pic": "🏔️"
+          },
+          {
+            "id": "low",
+            "label": "low down",
+            "pic": "🌊"
+          }
+        ],
+        "items": [
+          {
+            "pic": "❄️",
+            "label": "snow on the top",
+            "cat": "high"
+          },
+          {
+            "pic": "💧",
+            "label": "source of a river",
+            "cat": "high"
+          },
+          {
+            "pic": "⛰️",
+            "label": "mountain top",
+            "cat": "high"
+          },
+          {
+            "pic": "🦅",
+            "label": "eagle's nest",
+            "cat": "high"
+          },
+          {
+            "pic": "🌊",
+            "label": "sea",
+            "cat": "low"
+          },
+          {
+            "pic": "🌾",
+            "label": "rice fields in the valley",
+            "cat": "low"
+          },
+          {
+            "pic": "🏖️",
+            "label": "beach",
+            "cat": "low"
+          },
+          {
+            "pic": "🛶",
+            "label": "floating market",
+            "cat": "low"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "source",
+          "stream",
+          "valley",
+          "waterfall",
+          "mountain",
+          "sea"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "river",
+          "hill",
+          "sea",
+          "map",
+          "rain",
+          "flow",
+          "stream",
+          "valley"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Foil mountain rivers",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 tờ giấy bạc (giấy nhôm) dài khoảng 50 cm",
+      "Vài quyển sách mỏng, hộp nhỏ, cốc nhựa úp ngược (làm núi bên dưới)",
+      "1 khay lớn hoặc chậu nông",
+      "1 cốc nước có pha màu thực phẩm xanh",
+      "1 bình tưới nhỏ hoặc chai có đục lỗ nắp (làm mưa)",
+      "Bút lông, giấy và đồng hồ bấm giờ"
+    ],
+    "steps": [
+      {
+        "en": "Put books, boxes and cups in the tray to make high mountains and low valleys.",
+        "vi": "Đặt sách, hộp, cốc úp vào khay để làm núi cao và thung lũng thấp."
+      },
+      {
+        "en": "Crumple the foil a little, then cover the mountains with it. Press it into the valleys.",
+        "vi": "Vò nhẹ giấy bạc rồi phủ lên, ấn xuống các chỗ trũng làm thung lũng."
+      },
+      {
+        "en": "Predict: draw where the rivers will flow with a marker.",
+        "vi": "Dự đoán: dùng bút vẽ đường sông sẽ chảy."
+      },
+      {
+        "en": "Make rain! Sprinkle blue water slowly on the top. Watch the streams join into rivers.",
+        "vi": "Làm mưa! Rưới nước xanh từ từ lên đỉnh núi, xem các dòng suối gặp nhau thành sông."
+      },
+      {
+        "en": "Where does the water stop? That is your lake or sea. Were your predictions right?",
+        "vi": "Nước dừng lại ở đâu? Đó là hồ hoặc biển. Dự đoán của con có đúng không?"
+      }
+    ],
+    "andyExtra": "Andy: vẽ bản đồ (map) núi giấy bạc nhìn từ trên xuống, đánh dấu source, stream, valley, sea. Bấm giờ nước chảy từ đỉnh tới khay ở núi dốc và núi thoai thoải (mỗi loại 3 lần), ghi giây vào bảng và so sánh. Đếm có bao nhiêu dòng suối nhập vào sông chính.",
+    "amyExtra": "Amy: rưới \"mưa\" lên núi và nói \"rain, rain!\"; thả cá/thuyền đồ chơi vào chỗ nước đọng và hát \"Row, row, row your boat\"; chỉ vào hill và river khi ba mẹ hỏi.",
+    "phrases": [
+      "The water flowed ___ the mountain.",
+      "On the steep mountain, the water took ___ seconds.",
+      "___ streams joined to make one river."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Làm trong khay hoặc ngoài sân để nước không tràn; lau sàn ướt ngay để tránh trơn ngã. Mép giấy bạc có thể sắc – ba mẹ gấp mép lại. Màu thực phẩm có thể dây ra quần áo.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about rivers and mountains.",
+      "A river starts at a source, high in the mountains.",
+      "Rain falls on the mountain, and the water flows down because of gravity.",
+      "Small streams join and make a bigger river.",
+      "Sometimes the water falls over rocks, and it is a waterfall.",
+      "I made a foil mountain and sprinkled rain on the top.",
+      "The water flowed faster on the steep mountain than on the gentle hill.",
+      "The river flowed through the valley and went into the sea, and I drew a map of it.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about rivers.",
+      "This is a hill.",
+      "The water goes down, down, down.",
+      "I see a boat and a fish!",
+      "Thank you!"
+    ]
+  },
+  "next": "Growing up: Baby to grown-up (Little Doctor) — làm thước đo chiều cao trên tường và dòng thời gian ảnh lúc bé",
+  "plan": [],
+  "log": []
+}

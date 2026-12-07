@@ -1,0 +1,610 @@
+{
+  "date": "2027-02-04",
+  "dayLabel": "Thứ Năm · 04/02/2027",
+  "strand": "Nature Lab",
+  "topic": "Insects",
+  "topicVi": "Côn trùng",
+  "session": "1 buổi",
+  "bigQuestion": "How can we tell an insect?",
+  "bigQuestionVi": "Làm sao để biết một con vật có phải là côn trùng không?",
+  "clil": {
+    "content": "Côn trùng là động vật nhỏ có 3 phần cơ thể: đầu (head – có mắt, miệng, 2 râu), ngực (thorax – nơi gắn 6 chân và cánh) và bụng (abdomen). Côn trùng luôn có 6 chân; phần lớn có cánh. Côn trùng không có xương bên trong mà có lớp vỏ cứng bên ngoài. Nhện có 8 chân và 2 phần cơ thể nên KHÔNG phải côn trùng. Kiến, ong, bọ rùa, châu chấu, bướm, bọ cánh cứng đều là côn trùng.",
+    "communication": "An insect has six legs and three body parts. / A grasshopper can jump farther than an ant. / A spider is not an insect because it has eight legs.",
+    "cognition": "Quan sát côn trùng thật bằng kính lúp và đếm chân; so sánh kiến – châu chấu – bọ rùa (to/nhỏ, bay/nhảy/bò); phân loại: côn trùng hay không phải côn trùng (nhện, giun, ốc); giải thích vì sao nhện không phải côn trùng; tự nặn mô hình côn trùng đúng 3 phần, 6 chân.",
+    "culture": "Côn trùng quanh nhà ở Việt Nam: kiến trong bếp, ong hút mật ở giàn hoa, chuồn chuồn bay thấp trước cơn mưa, châu chấu ngoài ruộng lúa, đom đóm ở quê. Nhà khoa học nghiên cứu côn trùng gọi là nhà côn trùng học (entomologist). Côn trùng giúp thụ phấn cho hoa, làm sạch đất – ta quan sát nhẹ nhàng rồi thả chúng về."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"How many legs does an insect have?\" / \"Is a spider an insect? Why?\" Với Amy: hát bài con kiến/con ong và làm động tác bò, bay theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Insects",
+        "q": "Dr Binocs insects for kids"
+      },
+      {
+        "label": "SciShow Kids: What makes an insect?",
+        "q": "SciShow Kids what makes an insect an insect"
+      },
+      {
+        "label": "Nat Geo Kids: Amazing bugs",
+        "q": "National Geographic Kids insects bugs"
+      },
+      {
+        "label": "Bài hát côn trùng (cho Amy)",
+        "q": "the ants go marching song for kids Super Simple"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "An insect has six legs and three body parts.",
+      "A grasshopper can jump farther than an ant.",
+      "A spider is not an insect because it has eight legs."
+    ],
+    "amy": [
+      "It's an ant!",
+      "Six legs!",
+      "Buzz, buzz, bee!"
+    ]
+  },
+  "words": [
+    {
+      "id": "insect",
+      "en": "insect",
+      "vi": "côn trùng",
+      "pic": "🦋",
+      "level": "andy",
+      "def": "A small animal with six legs and three body parts.",
+      "ex": "A butterfly is an insect."
+    },
+    {
+      "id": "sixlegs",
+      "en": "six legs",
+      "vi": "sáu chân",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"9\" ry=\"16\" fill=\"#16a34a\"/><path d=\"M23 24 L8 16 M23 32 L6 32 M23 40 L8 50 M41 24 L56 16 M41 32 L58 32 M41 40 L56 50\" stroke=\"#334155\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"14\" r=\"5\" fill=\"#15803d\"/></svg>",
+      "level": "andy",
+      "def": "Every insect has six legs: three on each side.",
+      "ex": "A grasshopper has six legs."
+    },
+    {
+      "id": "antenna",
+      "en": "antenna",
+      "vi": "râu (ăng-ten) của côn trùng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"44\" r=\"12\" fill=\"#b45309\"/><path d=\"M27 34 Q20 18 12 8 M37 34 Q44 18 52 8\" stroke=\"#1f2937\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"12\" cy=\"8\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"52\" cy=\"8\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"27\" cy=\"42\" r=\"2\" fill=\"#1f2937\"/><circle cx=\"37\" cy=\"42\" r=\"2\" fill=\"#1f2937\"/></svg>",
+      "level": "andy",
+      "def": "A long thin feeler on an insect's head. Insects use antennae to smell and touch.",
+      "ex": "The ant touches the food with its antenna."
+    },
+    {
+      "id": "wings",
+      "en": "wings",
+      "vi": "cánh",
+      "pic": "🪽",
+      "level": "both",
+      "def": "The parts an insect or bird uses to fly.",
+      "ex": "A bee has four thin wings."
+    },
+    {
+      "id": "ant",
+      "en": "ant",
+      "vi": "con kiến",
+      "pic": "🐜",
+      "level": "both",
+      "def": "A very small insect. Ants live together in big groups.",
+      "ex": "The ant is carrying a crumb."
+    },
+    {
+      "id": "beetle",
+      "en": "beetle",
+      "vi": "bọ cánh cứng",
+      "pic": "🪲",
+      "level": "andy",
+      "def": "An insect with hard front wings like a shell.",
+      "ex": "A ladybird is a kind of beetle."
+    },
+    {
+      "id": "grasshopper",
+      "en": "grasshopper",
+      "vi": "châu chấu",
+      "pic": "🦗",
+      "level": "andy",
+      "def": "A green or brown insect with long back legs. It can jump very far.",
+      "ex": "The grasshopper jumped into the grass."
+    },
+    {
+      "id": "head",
+      "en": "head",
+      "vi": "đầu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 22 L8 12 M20 22 L22 10\" stroke=\"#334155\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"16\" cy=\"28\" r=\"7\" fill=\"#ef4444\"/><ellipse cx=\"30\" cy=\"30\" rx=\"8\" ry=\"7\" fill=\"#cbd5e1\"/><ellipse cx=\"48\" cy=\"32\" rx=\"13\" ry=\"9\" fill=\"#cbd5e1\"/><path d=\"M26 36 L20 48 M30 37 L30 50 M34 36 L40 48\" stroke=\"#334155\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "The first body part of an insect. It has the eyes, mouth and antennae.",
+      "ex": "The ant's eyes are on its head."
+    },
+    {
+      "id": "thorax",
+      "en": "thorax",
+      "vi": "ngực (phần thân giữa)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 22 L8 12 M20 22 L22 10\" stroke=\"#334155\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"16\" cy=\"28\" r=\"7\" fill=\"#cbd5e1\"/><ellipse cx=\"30\" cy=\"30\" rx=\"8\" ry=\"7\" fill=\"#2563eb\"/><ellipse cx=\"48\" cy=\"32\" rx=\"13\" ry=\"9\" fill=\"#cbd5e1\"/><path d=\"M26 36 L20 48 M30 37 L30 50 M34 36 L40 48\" stroke=\"#334155\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "The middle body part of an insect. The legs and wings grow here.",
+      "ex": "All six legs are on the thorax."
+    },
+    {
+      "id": "abdomen",
+      "en": "abdomen",
+      "vi": "bụng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 22 L8 12 M20 22 L22 10\" stroke=\"#334155\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"16\" cy=\"28\" r=\"7\" fill=\"#cbd5e1\"/><ellipse cx=\"30\" cy=\"30\" rx=\"8\" ry=\"7\" fill=\"#cbd5e1\"/><ellipse cx=\"48\" cy=\"32\" rx=\"13\" ry=\"9\" fill=\"#f59e0b\"/><path d=\"M26 36 L20 48 M30 37 L30 50 M34 36 L40 48\" stroke=\"#334155\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "The last and biggest body part of an insect.",
+      "ex": "A bee's abdomen has yellow and black stripes."
+    },
+    {
+      "id": "magnifier",
+      "en": "magnifying glass",
+      "vi": "kính lúp",
+      "pic": "🔍",
+      "level": "andy",
+      "def": "A glass that makes small things look bigger.",
+      "ex": "I looked at the ant with a magnifying glass."
+    },
+    {
+      "id": "bee",
+      "en": "bee",
+      "vi": "con ong",
+      "pic": "🐝",
+      "level": "amy",
+      "def": "A yellow and black insect. It makes honey.",
+      "ex": "Buzz, buzz! A bee!"
+    },
+    {
+      "id": "ladybird",
+      "en": "ladybird",
+      "vi": "bọ rùa",
+      "pic": "🐞",
+      "level": "amy",
+      "def": "A small red insect with black spots.",
+      "ex": "The ladybird is red."
+    },
+    {
+      "id": "legs",
+      "en": "legs",
+      "vi": "chân",
+      "pic": "🦵",
+      "level": "amy",
+      "def": "We walk with our legs.",
+      "ex": "An ant has six legs."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Small animals with six legs",
+      "paras": [
+        "An insect is a small animal. Ants, bees, beetles and grasshoppers are all insects.",
+        "Every insect has three body parts: a head, a thorax and an abdomen.",
+        "Two antennae are on the head. Insects smell and touch with them. Six legs and the wings are on the thorax.",
+        "A spider has eight legs, so it is not an insect. Look with a magnifying glass and count the legs!"
+      ],
+      "fact": "Science fact: More than half of all the kinds of animals on Earth are insects!"
+    },
+    "amy": {
+      "title": "Little bugs",
+      "paras": [
+        "This is an ant.",
+        "It has six legs.",
+        "This is a bee. Buzz!",
+        "The ladybird has wings. Fly away!"
+      ],
+      "fact": "Cho Amy đếm chân côn trùng trên tranh cùng anh: \"one, two … six!\" và bắt chước kiến bò, ong bay, châu chấu nhảy khi ba mẹ gọi tên con vật."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"An insect with head, thorax, abdomen, antennae, wings and six legs\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">An insect: 3 body parts, 6 legs</text><path d=\"M96 112 Q80 70 60 52 M100 106 Q96 66 92 46\" stroke=\"#1f2937\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"160\" cy=\"98\" rx=\"38\" ry=\"16\" fill=\"#bfdbfe\" opacity=\"0.9\" transform=\"rotate(-20 160 98)\"/><ellipse cx=\"166\" cy=\"104\" rx=\"34\" ry=\"13\" fill=\"#dbeafe\" opacity=\"0.9\" transform=\"rotate(-8 166 104)\"/><path d=\"M140 128 L118 162 M152 132 L150 170 M164 130 L184 166\" stroke=\"#334155\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"108\" cy=\"124\" r=\"16\" fill=\"#ef4444\"/><ellipse cx=\"152\" cy=\"124\" rx=\"20\" ry=\"15\" fill=\"#2563eb\"/><ellipse cx=\"212\" cy=\"126\" rx=\"38\" ry=\"20\" fill=\"#f59e0b\"/><circle cx=\"102\" cy=\"120\" r=\"3\" fill=\"#1f2937\"/><text x=\"40\" y=\"44\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">antennae</text><text x=\"108\" y=\"196\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">head</text><line x1=\"108\" y1=\"142\" x2=\"108\" y2=\"184\" stroke=\"#b91c1c\" stroke-width=\"1.5\"/><text x=\"214\" y=\"196\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">abdomen</text><line x1=\"214\" y1=\"148\" x2=\"214\" y2=\"184\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"150\" y=\"212\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">thorax (6 legs here)</text><line x1=\"160\" y1=\"174\" x2=\"160\" y2=\"200\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"210\" y=\"62\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e40af\">wings</text><line x1=\"206\" y1=\"66\" x2=\"186\" y2=\"86\" stroke=\"#1e40af\" stroke-width=\"1.5\"/><text x=\"260\" y=\"90\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">Spider = 8 legs,</text><text x=\"260\" y=\"104\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">not an insect!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: in the garden, which insect will you find most – ants, beetles or grasshoppers? Guess first, then count!",
+      "Compare: how is a beetle different from a grasshopper? Think about wings and legs.",
+      "Explain: why is a spider not an insect? Because …"
+    ],
+    "amy": [
+      "Show me six fingers! An ant has six legs.",
+      "Ant or bee – which one can fly?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "ant",
+          "bee",
+          "ladybird",
+          "legs",
+          "wings"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the ants!",
+        "vi": "Chạm vỡ bong bóng có con kiến",
+        "target": "ant",
+        "others": [
+          "🐝",
+          "🐞",
+          "🦋",
+          "🌸",
+          "🍃"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "ant",
+          "bee",
+          "ladybird",
+          "wings"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Fly or crawl?",
+        "vi": "Kéo hình vào giỏ BAY hoặc BÒ",
+        "cats": [
+          {
+            "id": "fly",
+            "label": "fly",
+            "pic": "🪽"
+          },
+          {
+            "id": "crawl",
+            "label": "crawl",
+            "pic": "🐜"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐝",
+            "label": "bee",
+            "cat": "fly"
+          },
+          {
+            "pic": "🦋",
+            "label": "butterfly",
+            "cat": "fly"
+          },
+          {
+            "pic": "🪰",
+            "label": "fly",
+            "cat": "fly"
+          },
+          {
+            "pic": "🐜",
+            "label": "ant",
+            "cat": "crawl"
+          },
+          {
+            "pic": "🐛",
+            "label": "caterpillar",
+            "cat": "crawl"
+          },
+          {
+            "pic": "🐌",
+            "label": "snail",
+            "cat": "crawl"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🐜",
+            "say": "Crawl like an ant!"
+          },
+          {
+            "pic": "🐝",
+            "say": "Fly like a bee! Buzz, buzz!"
+          },
+          {
+            "pic": "🦗",
+            "say": "Jump like a grasshopper!"
+          },
+          {
+            "pic": "🐞",
+            "say": "Open your wings, ladybird!"
+          },
+          {
+            "pic": "🖐️",
+            "say": "Wiggle your antennae!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "insect",
+          "sixlegs",
+          "antenna",
+          "wings",
+          "ant",
+          "beetle",
+          "grasshopper",
+          "head",
+          "thorax",
+          "abdomen",
+          "magnifier"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a clay insect",
+        "vi": "Chạm theo đúng thứ tự nặn côn trùng",
+        "steps": [
+          {
+            "pic": "🔴",
+            "t": "Make three balls of clay: small, middle and big."
+          },
+          {
+            "pic": "🔗",
+            "t": "Join them: head, thorax, abdomen."
+          },
+          {
+            "pic": "🦵",
+            "t": "Push six toothpick legs into the thorax."
+          },
+          {
+            "pic": "📡",
+            "t": "Put two antennae on the head."
+          },
+          {
+            "pic": "🪽",
+            "t": "Add wings on the thorax."
+          },
+          {
+            "pic": "🔍",
+            "t": "Check: three body parts and six legs? Well done!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "An ___ has six legs and three body parts.",
+            "a": "insect"
+          },
+          {
+            "s": "The legs are on the ___ .",
+            "a": "thorax"
+          },
+          {
+            "s": "The eyes and mouth are on the ___ .",
+            "a": "head"
+          },
+          {
+            "s": "The biggest body part is the ___ .",
+            "a": "abdomen"
+          },
+          {
+            "s": "An insect smells with its ___ .",
+            "a": "antenna"
+          },
+          {
+            "s": "A ladybird is a kind of ___ .",
+            "a": "beetle"
+          },
+          {
+            "s": "A ___ can jump very far.",
+            "a": "grasshopper"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Bug scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "All insects have six legs.",
+            "a": true,
+            "why": "Six legs is the rule for every insect."
+          },
+          {
+            "s": "A spider is an insect.",
+            "a": false,
+            "why": "A spider has eight legs and two body parts."
+          },
+          {
+            "s": "An insect's legs are on its abdomen.",
+            "a": false,
+            "why": "The six legs are on the thorax, the middle part."
+          },
+          {
+            "s": "A ladybird is a beetle.",
+            "a": true,
+            "why": "It has hard red front wings like all beetles."
+          },
+          {
+            "s": "Insects use their antennae to smell and touch.",
+            "a": true,
+            "why": "Antennae are like a nose and fingers for insects."
+          },
+          {
+            "s": "Insects have bones inside their bodies.",
+            "a": false,
+            "why": "They have a hard shell on the outside instead."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Insect or not?",
+        "vi": "Con này có phải côn trùng không?",
+        "cats": [
+          {
+            "id": "yes",
+            "label": "insect",
+            "pic": "🐜"
+          },
+          {
+            "id": "no",
+            "label": "not an insect",
+            "pic": "🕷️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐝",
+            "label": "bee",
+            "cat": "yes"
+          },
+          {
+            "pic": "🦗",
+            "label": "grasshopper",
+            "cat": "yes"
+          },
+          {
+            "pic": "🐞",
+            "label": "ladybird",
+            "cat": "yes"
+          },
+          {
+            "pic": "🦋",
+            "label": "butterfly",
+            "cat": "yes"
+          },
+          {
+            "pic": "🕷️",
+            "label": "spider (8 legs)",
+            "cat": "no"
+          },
+          {
+            "pic": "🪱",
+            "label": "worm (no legs)",
+            "cat": "no"
+          },
+          {
+            "pic": "🐌",
+            "label": "snail",
+            "cat": "no"
+          },
+          {
+            "pic": "🦂",
+            "label": "scorpion (8 legs)",
+            "cat": "no"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "ant",
+          "beetle",
+          "grasshopper",
+          "antenna",
+          "thorax",
+          "magnifier"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "insect",
+          "ant",
+          "beetle",
+          "head",
+          "wings",
+          "thorax",
+          "abdomen",
+          "antenna"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Bug hunt and clay insect",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–40 phút",
+    "materials": [
+      "1 kính lúp",
+      "1 hộp nhựa nhỏ trong suốt có nắp đục lỗ (hoặc hũ sữa chua rửa sạch)",
+      "Đất nặn 3–4 màu",
+      "8–10 cây tăm (bẻ bớt đầu nhọn)",
+      "Giấy và bút chì để vẽ, ghi số lượng"
+    ],
+    "steps": [
+      {
+        "en": "Go to the garden or the yard with an adult. Look under leaves and near flowers.",
+        "vi": "Ra vườn hoặc sân cùng ba mẹ, tìm dưới lá và gần hoa."
+      },
+      {
+        "en": "Find an insect. Look with the magnifying glass. Do not touch it.",
+        "vi": "Tìm một con côn trùng, soi bằng kính lúp – không chạm tay vào."
+      },
+      {
+        "en": "Count: how many legs? How many body parts? Does it have wings?",
+        "vi": "Đếm: mấy chân? mấy phần cơ thể? có cánh không?"
+      },
+      {
+        "en": "Draw it, then let it go back home.",
+        "vi": "Vẽ lại con vật rồi để nó về nhà."
+      },
+      {
+        "en": "Make an insect with clay: head, thorax, abdomen, six toothpick legs and two antennae.",
+        "vi": "Nặn côn trùng bằng đất nặn: đầu, ngực, bụng, 6 chân bằng tăm, 2 râu."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng tìm côn trùng – cột \"tên\" | \"số chân\" | \"có cánh?\" | \"số con\". Đếm mỗi loại tìm được, khoanh loại nhiều nhất. Đo chiều dài con côn trùng nặn bằng thước (cm) và ghi: head ___ cm, thorax ___ cm, abdomen ___ cm – phần nào dài nhất?",
+    "amyExtra": "Amy: cầm kính lúp cùng anh tìm kiến, đếm \"one, two, three…\"; nặn 3 viên đất tròn (small, big) và cắm chân với sự giúp đỡ của ba mẹ; bò như kiến, bay như ong.",
+    "phrases": [
+      "I found ___ ants in the garden.",
+      "My insect has six legs on its ___ .",
+      "A spider is not an insect because ___ ."
+    ],
+    "safety": "Ba mẹ đi cùng các con khi ra vườn. KHÔNG chạm vào ong, kiến lửa, sâu róm – chúng có thể đốt/cắn gây ngứa, đau. Chỉ quan sát, không bắt bằng tay; nếu cho vào hộp thì vài phút rồi thả ra. Bẻ bớt đầu nhọn của tăm; không để Amy cho đất nặn, tăm vào miệng. Rửa tay bằng xà phòng sau khi chơi.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about insects.",
+      "An insect is a small animal with six legs.",
+      "Every insect has three body parts: a head, a thorax and an abdomen.",
+      "The antennae are on the head, and the legs and wings are on the thorax.",
+      "I went on a bug hunt in the garden with a magnifying glass.",
+      "I found some ants, and a grasshopper jumped farther than I expected!",
+      "Then I made a clay insect with six toothpick legs.",
+      "A spider is not an insect because it has eight legs.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about insects.",
+      "This is an ant.",
+      "It has six legs.",
+      "A bee has wings. Buzz, buzz!",
+      "Thank you!"
+    ]
+  },
+  "next": "Review day 6: Science show (Review & Science Show) — Ngày ôn tập 6: trình diễn thí nghiệm yêu thích",
+  "plan": [],
+  "log": []
+}

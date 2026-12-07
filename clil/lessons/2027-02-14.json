@@ -1,0 +1,622 @@
+{
+  "date": "2027-02-14",
+  "dayLabel": "Chủ Nhật · 14/02/2027",
+  "strand": "Little Doctor",
+  "topic": "Fruits and vegetables: Vitamins",
+  "topicVi": "Rau củ, trái cây và vitamin",
+  "session": "1 buổi",
+  "bigQuestion": "Why should we eat a rainbow of colours?",
+  "bigQuestionVi": "Vì sao chúng ta nên ăn rau củ, trái cây đủ màu sắc như cầu vồng?",
+  "clil": {
+    "content": "Rau củ và trái cây cho ta vitamin, khoáng chất và chất xơ. Mỗi màu có những chất khác nhau nên ăn \"cầu vồng\" (đỏ, cam, vàng, xanh, tím) giúp cơ thể có đủ chất. Ví dụ: cà rốt, xoài, đu đủ màu cam giúp cơ thể tạo vitamin A – cần cho mắt nhìn tốt; cam, ổi, ớt chuông có vitamin C – giúp da lành vết thương và giúp cơ thể chống vi trùng; rau xanh đậm có nhiều vitamin và khoáng chất. Chất xơ giúp bụng tiêu hóa tốt. Rau quả tươi, rửa sạch là tốt nhất.",
+    "communication": "Carrots are good for my eyes because they help my body make vitamin A. / Guava has more vitamin C than an orange. / When I ate five colours, my plate looked like a rainbow.",
+    "cognition": "Phân loại rau quả theo màu; đếm và lập bảng kiểm đếm (tally chart) số miếng mỗi màu; so sánh màu nào nhiều nhất/ít nhất; tạo mẫu lặp (pattern) trên que xiên; giải thích vì sao nên ăn nhiều màu thay vì chỉ một loại.",
+    "culture": "Việt Nam có rất nhiều trái cây nhiệt đới: thanh long, xoài, đu đủ, ổi, chuối, dưa hấu, chôm chôm. Đi chợ cùng ba mẹ chọn rau tươi: rau muống, cải, mồng tơi, bí đỏ. Ngày Tết có mâm ngũ quả nhiều màu. Bác sĩ khuyên mỗi ngày ăn rau ở các bữa và vài phần trái cây."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Which vitamin helps our eyes?\" / \"Why should we eat many colours?\" Với Amy: hát bài trái cây và chỉ vào từng loại quả trong nhà.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Vitamins",
+        "q": "Dr Binocs vitamins for kids"
+      },
+      {
+        "label": "Peekaboo Kidz: Eat a rainbow",
+        "q": "eat the rainbow fruits and vegetables for kids"
+      },
+      {
+        "label": "SciShow Kids: Fruits and vegetables",
+        "q": "SciShow Kids fruits and vegetables healthy eating"
+      },
+      {
+        "label": "Bài hát trái cây (cho Amy)",
+        "q": "Apples and bananas song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Carrots are good for my eyes because they help my body make vitamin A.",
+      "Guava has more vitamin C than an orange.",
+      "When I made my rainbow skewer, I used five colours."
+    ],
+    "amy": [
+      "I like apples!",
+      "A yellow banana!",
+      "Crunch, crunch, carrot!"
+    ]
+  },
+  "words": [
+    {
+      "id": "vitamin",
+      "en": "vitamin",
+      "vi": "vitamin",
+      "pic": "🍊",
+      "level": "andy",
+      "ex": "Oranges and guavas have vitamin C.",
+      "def": "Something in food that your body needs in very small amounts to stay healthy."
+    },
+    {
+      "id": "fruit",
+      "en": "fruit",
+      "vi": "trái cây",
+      "pic": "🍇",
+      "level": "andy",
+      "ex": "Mango is my favourite fruit.",
+      "def": "The sweet part of a plant that has seeds inside."
+    },
+    {
+      "id": "vegetable",
+      "en": "vegetable",
+      "vi": "rau củ",
+      "pic": "🥦",
+      "level": "andy",
+      "ex": "Broccoli is a green vegetable.",
+      "def": "A plant or part of a plant we cook or eat, like broccoli."
+    },
+    {
+      "id": "rainbow",
+      "en": "rainbow",
+      "vi": "cầu vồng",
+      "pic": "🌈",
+      "level": "andy",
+      "ex": "My plate looks like a rainbow.",
+      "def": "An arc of many colours in the sky."
+    },
+    {
+      "id": "orange",
+      "en": "orange",
+      "vi": "màu cam; quả cam",
+      "pic": "🟠",
+      "level": "andy",
+      "ex": "Carrots and papayas are orange.",
+      "def": "The colour of carrots and mangoes. Also a round fruit."
+    },
+    {
+      "id": "green",
+      "en": "green",
+      "vi": "màu xanh lá",
+      "pic": "🟢",
+      "level": "andy",
+      "ex": "Green vegetables are very healthy.",
+      "def": "The colour of leaves and grass."
+    },
+    {
+      "id": "eyes",
+      "en": "eyes",
+      "vi": "đôi mắt",
+      "pic": "👀",
+      "level": "andy",
+      "ex": "Vitamin A helps your eyes.",
+      "def": "The parts of your body you see with."
+    },
+    {
+      "id": "skin",
+      "en": "skin",
+      "vi": "làn da",
+      "pic": "🤚",
+      "level": "andy",
+      "ex": "Vitamin C helps your skin heal.",
+      "def": "The outside covering of your body."
+    },
+    {
+      "id": "healthy",
+      "en": "healthy",
+      "vi": "khỏe mạnh, tốt cho sức khỏe",
+      "pic": "🏃",
+      "level": "andy",
+      "ex": "Fruit is a healthy snack.",
+      "def": "Good for your body; not ill."
+    },
+    {
+      "id": "fresh",
+      "en": "fresh",
+      "vi": "tươi",
+      "pic": "🥬",
+      "level": "andy",
+      "ex": "We buy fresh vegetables at the market.",
+      "def": "New and not old or dry. Just picked."
+    },
+    {
+      "id": "carrot",
+      "en": "carrot",
+      "vi": "cà rốt",
+      "pic": "🥕",
+      "level": "both",
+      "ex": "A carrot is crunchy.",
+      "def": "A long orange vegetable."
+    },
+    {
+      "id": "apple",
+      "en": "apple",
+      "vi": "quả táo",
+      "pic": "🍎",
+      "level": "amy",
+      "ex": "I eat an apple.",
+      "def": "A round red or green fruit."
+    },
+    {
+      "id": "banana",
+      "en": "banana",
+      "vi": "quả chuối",
+      "pic": "🍌",
+      "level": "amy",
+      "ex": "The banana is yellow.",
+      "def": "A long yellow fruit."
+    },
+    {
+      "id": "tomato",
+      "en": "tomato",
+      "vi": "cà chua",
+      "pic": "🍅",
+      "level": "amy",
+      "ex": "A red tomato!",
+      "def": "A round red fruit we often cook like a vegetable."
+    },
+    {
+      "id": "corn",
+      "en": "corn",
+      "vi": "bắp, ngô",
+      "pic": "🌽",
+      "level": "amy",
+      "ex": "I like yellow corn.",
+      "def": "A yellow vegetable with lots of small seeds."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Eat a rainbow",
+      "paras": [
+        "Fruit and vegetables have vitamins. Vitamins help our body stay healthy.",
+        "Orange carrots and mangoes help our body make vitamin A. It helps our eyes.",
+        "Oranges and guavas have vitamin C. It helps our skin heal and fights germs. Green vegetables have lots of vitamins too.",
+        "Each colour gives us different things, so we eat a rainbow of fresh fruit and vegetables every day."
+      ],
+      "fact": "Doctor fact: A guava has about four times more vitamin C than an orange!"
+    },
+    "amy": {
+      "title": "My rainbow plate",
+      "paras": [
+        "A red apple.",
+        "A yellow banana.",
+        "An orange carrot.",
+        "Yummy! I like fruit!"
+      ],
+      "fact": "Cho Amy chọn trái cây theo màu ba mẹ gọi: \"Find something red!\" – con tìm và nói tên. Cắt nhỏ nho, cà chua bi làm 4 trước khi cho con ăn."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A rainbow of fruit and vegetable colours with examples and what vitamins A and C do\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fefce8\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">Eat a rainbow of colours</text><rect x=\"20\" y=\"38\" width=\"40\" height=\"20\" rx=\"5\" fill=\"#ef4444\"/><text x=\"70\" y=\"52\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">red</text><text x=\"125\" y=\"52\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#374151\">tomato, watermelon, dragon fruit</text><rect x=\"20\" y=\"68\" width=\"40\" height=\"20\" rx=\"5\" fill=\"#f97316\"/><text x=\"70\" y=\"82\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">orange</text><text x=\"125\" y=\"82\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#374151\">carrot, mango, papaya</text><rect x=\"20\" y=\"98\" width=\"40\" height=\"20\" rx=\"5\" fill=\"#facc15\"/><text x=\"70\" y=\"112\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">yellow</text><text x=\"125\" y=\"112\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#374151\">corn, banana, pineapple</text><rect x=\"20\" y=\"128\" width=\"40\" height=\"20\" rx=\"5\" fill=\"#22c55e\"/><text x=\"70\" y=\"142\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">green</text><text x=\"125\" y=\"142\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#374151\">broccoli, morning glory, guava</text><rect x=\"20\" y=\"158\" width=\"40\" height=\"20\" rx=\"5\" fill=\"#a855f7\"/><text x=\"70\" y=\"172\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">purple</text><text x=\"125\" y=\"172\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#374151\">grapes, purple cabbage, eggplant</text><line x1=\"20\" y1=\"192\" x2=\"320\" y2=\"192\" stroke=\"#fde68a\" stroke-width=\"2\"/><text x=\"170\" y=\"207\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">Each colour gives us different vitamins.</text><text x=\"170\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#713f12\">Vitamin A: eyes. Vitamin C: skin and fighting germs.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which colour will you have the most of on your rainbow skewers? Guess before you count!",
+      "Compare: how is a carrot different from a banana? Think about colour, shape and taste.",
+      "Explain: why is it better to eat many colours, not only one fruit? Because …"
+    ],
+    "amy": [
+      "What colour is the banana?",
+      "Apple or carrot? Which one is red?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "apple",
+          "banana",
+          "carrot",
+          "tomato",
+          "corn"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the bananas!",
+        "vi": "Chạm vỡ bong bóng có quả chuối",
+        "target": "banana",
+        "others": [
+          "🍎",
+          "🥕",
+          "🍅",
+          "🌽",
+          "🍇"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "apple",
+          "banana",
+          "carrot",
+          "corn"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Red or yellow?",
+        "vi": "Kéo hình vào giỏ MÀU ĐỎ hoặc MÀU VÀNG",
+        "cats": [
+          {
+            "id": "red",
+            "label": "red",
+            "pic": "🔴"
+          },
+          {
+            "id": "yellow",
+            "label": "yellow",
+            "pic": "🟡"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "red"
+          },
+          {
+            "pic": "🍅",
+            "label": "tomato",
+            "cat": "red"
+          },
+          {
+            "pic": "🍓",
+            "label": "strawberry",
+            "cat": "red"
+          },
+          {
+            "pic": "🍌",
+            "label": "banana",
+            "cat": "yellow"
+          },
+          {
+            "pic": "🌽",
+            "label": "corn",
+            "cat": "yellow"
+          },
+          {
+            "pic": "🍋",
+            "label": "lemon",
+            "cat": "yellow"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🍎",
+            "say": "Pick an apple from the tree! Reach up!"
+          },
+          {
+            "pic": "🍌",
+            "say": "Peel a banana!"
+          },
+          {
+            "pic": "🥕",
+            "say": "Crunch a carrot! Crunch, crunch!"
+          },
+          {
+            "pic": "🌈",
+            "say": "Draw a big rainbow in the air!"
+          },
+          {
+            "pic": "😋",
+            "say": "Rub your tummy! Yummy!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "vitamin",
+          "fruit",
+          "vegetable",
+          "rainbow",
+          "orange",
+          "green",
+          "eyes",
+          "skin",
+          "healthy",
+          "fresh",
+          "carrot"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a rainbow skewer",
+        "vi": "Chạm theo đúng thứ tự làm xiên trái cây cầu vồng",
+        "steps": [
+          {
+            "pic": "🧼",
+            "t": "Wash your hands and wash the fruit."
+          },
+          {
+            "pic": "🔪",
+            "t": "An adult cuts the fruit into small pieces."
+          },
+          {
+            "pic": "🌈",
+            "t": "Sort the pieces by colour: red, orange, yellow, green, purple."
+          },
+          {
+            "pic": "🍢",
+            "t": "Put the pieces on the stick in rainbow order."
+          },
+          {
+            "pic": "📊",
+            "t": "Count the colours and make a tally chart."
+          },
+          {
+            "pic": "😋",
+            "t": "Share and eat your healthy rainbow!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Oranges and guavas have ___ C.",
+            "a": "vitamin"
+          },
+          {
+            "s": "Broccoli is a green ___ .",
+            "a": "vegetable"
+          },
+          {
+            "s": "Vitamin A helps your ___ .",
+            "a": "eyes"
+          },
+          {
+            "s": "Vitamin C helps your ___ heal.",
+            "a": "skin"
+          },
+          {
+            "s": "We buy ___ vegetables at the market.",
+            "a": "fresh"
+          },
+          {
+            "s": "My plate has many colours, like a ___ .",
+            "a": "rainbow"
+          },
+          {
+            "s": "A ___ is a long orange vegetable.",
+            "a": "carrot"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Different colours of fruit and vegetables give us different vitamins.",
+            "a": true,
+            "why": "That is why we eat a rainbow."
+          },
+          {
+            "s": "Carrots help our body make vitamin A.",
+            "a": true,
+            "why": "The orange colour in carrots becomes vitamin A in our body."
+          },
+          {
+            "s": "Vitamin C helps the body fight germs.",
+            "a": true,
+            "why": "It helps our body stay healthy and helps skin heal."
+          },
+          {
+            "s": "Eating only bananas every day gives us all the vitamins we need.",
+            "a": false,
+            "why": "One fruit cannot give us everything – we need many colours."
+          },
+          {
+            "s": "An orange has more vitamin C than a guava.",
+            "a": false,
+            "why": "A guava has about four times more vitamin C."
+          },
+          {
+            "s": "We should wash fruit and vegetables before we eat them.",
+            "a": true,
+            "why": "Washing takes away dirt and germs."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Fruit or vegetable?",
+        "vi": "Đây là trái cây hay rau củ?",
+        "cats": [
+          {
+            "id": "fruit",
+            "label": "fruit",
+            "pic": "🍇"
+          },
+          {
+            "id": "veg",
+            "label": "vegetable",
+            "pic": "🥦"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🥭",
+            "label": "mango",
+            "cat": "fruit"
+          },
+          {
+            "pic": "🍉",
+            "label": "watermelon",
+            "cat": "fruit"
+          },
+          {
+            "pic": "🍌",
+            "label": "banana",
+            "cat": "fruit"
+          },
+          {
+            "pic": "🍍",
+            "label": "pineapple",
+            "cat": "fruit"
+          },
+          {
+            "pic": "🥕",
+            "label": "carrot",
+            "cat": "veg"
+          },
+          {
+            "pic": "🥦",
+            "label": "broccoli",
+            "cat": "veg"
+          },
+          {
+            "pic": "🥬",
+            "label": "cabbage",
+            "cat": "veg"
+          },
+          {
+            "pic": "🥒",
+            "label": "cucumber",
+            "cat": "veg"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "vitamin",
+          "vegetable",
+          "rainbow",
+          "eyes",
+          "skin",
+          "fresh"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "fruit",
+          "green",
+          "orange",
+          "eyes",
+          "skin",
+          "fresh",
+          "carrot",
+          "rainbow"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Rainbow fruit skewers and colour tally chart",
+    "kind": "Làm thủ công",
+    "time": "25–30 phút",
+    "materials": [
+      "Trái cây/rau nhiều màu: dưa hấu hoặc thanh long ruột đỏ, xoài hoặc đu đủ, chuối hoặc dứa, kiwi hoặc ổi/dưa leo, nho tím",
+      "Que xiên tre (ba mẹ cắt bớt đầu nhọn) hoặc que kem/tăm to đầu tù cho Amy",
+      "Thớt, dao (chỉ ba mẹ dùng), đĩa",
+      "Giấy, bút màu, thước kẻ để làm bảng kiểm đếm"
+    ],
+    "steps": [
+      {
+        "en": "Wash your hands and the fruit. An adult cuts the fruit into small pieces.",
+        "vi": "Rửa tay và rửa trái cây. Ba mẹ cắt trái cây thành miếng nhỏ."
+      },
+      {
+        "en": "Sort the pieces into colour groups: red, orange, yellow, green, purple.",
+        "vi": "Phân loại các miếng theo màu: đỏ, cam, vàng, xanh, tím."
+      },
+      {
+        "en": "Make a skewer in rainbow order: red, orange, yellow, green, purple.",
+        "vi": "Xiên trái cây theo thứ tự cầu vồng: đỏ – cam – vàng – xanh – tím."
+      },
+      {
+        "en": "Make a tally chart: draw one line for each piece of each colour.",
+        "vi": "Làm bảng kiểm đếm: mỗi miếng của mỗi màu vạch 1 nét."
+      },
+      {
+        "en": "Count: which colour do you have the most of? Which has the fewest?",
+        "vi": "Đếm: màu nào nhiều nhất? Màu nào ít nhất?"
+      },
+      {
+        "en": "Share your skewers with the family and say which vitamin each colour has.",
+        "vi": "Mời cả nhà ăn và nói mỗi màu có vitamin gì."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng kiểm đếm 5 màu (dùng nhóm 5 nét ||||), ghi tổng mỗi màu và tổng tất cả. Vẽ biểu đồ cột đơn giản. Tạo một mẫu lặp có quy luật (ví dụ đỏ-vàng-xanh, đỏ-vàng-xanh) và đố em đoán miếng tiếp theo. Tính: màu nhiều nhất hơn màu ít nhất mấy miếng?",
+    "amyExtra": "Amy: xếp trái cây theo màu trên đĩa, nói màu và tên quả (\"red – apple\", \"yellow – banana\"), xiên bằng que đầu tù với sự giúp đỡ của ba mẹ, đếm \"one, two, three\" miếng trên que.",
+    "phrases": [
+      "My skewer has ___ colours.",
+      "I have the most ___ pieces.",
+      "Orange fruit helps my ___ ."
+    ],
+    "safety": "Chỉ ba mẹ dùng dao. Que xiên tre nhọn: ba mẹ cắt bớt đầu nhọn, cho Amy dùng que đầu tù và luôn ngồi cạnh; không đi lại, chạy nhảy khi cầm que. Với Amy, cắt nho và cà chua bi làm 4, bỏ hạt để tránh hóc. Rửa tay và rửa trái cây trước khi làm. Hỏi trước nếu ai dị ứng với loại quả nào.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about fruits, vegetables and vitamins.",
+      "Fruit and vegetables have vitamins that keep us healthy.",
+      "Orange carrots and mangoes help our body make vitamin A for our eyes.",
+      "Oranges and guavas have vitamin C, and it helps our skin heal.",
+      "Different colours give us different vitamins, so we should eat a rainbow.",
+      "I made rainbow fruit skewers with fresh fruit.",
+      "Then I made a tally chart and counted the colours.",
+      "Guava has more vitamin C than an orange – that surprised me!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about fruit.",
+      "This is a red apple.",
+      "This is a yellow banana.",
+      "I like carrots! Crunch, crunch!",
+      "Thank you!"
+    ]
+  },
+  "next": "Review day 7: Science show (Review & Science Show) — mỗi bé chọn 1 thí nghiệm yêu thích trong 9 ngày qua để trình diễn",
+  "plan": [],
+  "log": []
+}

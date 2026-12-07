@@ -1,0 +1,588 @@
+{
+  "date": "2027-01-24",
+  "dayLabel": "Chủ Nhật · 24/01/2027",
+  "strand": "Nature Lab",
+  "topic": "Butterfly life cycle",
+  "topicVi": "Vòng đời con bướm",
+  "session": "1 buổi",
+  "bigQuestion": "How does a caterpillar become a butterfly?",
+  "bigQuestionVi": "Làm sao một con sâu biến thành con bướm?",
+  "clil": {
+    "content": "Bướm có vòng đời 4 giai đoạn (biến thái hoàn toàn): trứng (egg) → sâu (caterpillar) → nhộng (chrysalis) → bướm (butterfly). Bướm mẹ đẻ trứng trên lá cây mà sâu con thích ăn. Sâu nở ra, ăn lá liên tục, lớn rất nhanh và lột da nhiều lần. Rồi sâu treo mình, tạo vỏ nhộng; bên trong cơ thể thay đổi hoàn toàn. Bướm chui ra, cánh còn ướt và nhăn, phải bơm máu vào cánh và chờ khô mới bay được. Bướm hút mật hoa (nectar) bằng vòi, rồi lại đẻ trứng – vòng đời lặp lại. Hai cánh bướm có hoa văn giống nhau như soi gương (đối xứng).",
+    "communication": "First, … Then, … Finally, … / A caterpillar hatches from an egg. / A butterfly is more colourful than a caterpillar. / The caterpillar changed into a butterfly.",
+    "cognition": "Sắp xếp 4 giai đoạn đúng thứ tự; so sánh sâu và bướm (chân, cánh, thức ăn); dự đoán điều xảy ra nếu không có lá; tính tổng số ngày của vòng đời; nhận ra hoa văn đối xứng trên cánh bướm.",
+    "culture": "Việt Nam có rất nhiều loài bướm – mùa xuân ở Vườn quốc gia Cúc Phương có hàng nghìn con bướm bay. Ở vườn nhà, sâu xanh ăn lá bắp cải sau này thành bướm trắng. Cẩn thận với sâu róm (sâu có lông) – không chạm tay vì lông gây ngứa, rát."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình thật (time-lapse sâu hóa nhộng rất hay). Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What comes after the egg?\" / \"What happens inside the chrysalis?\" Với Amy: nghe bài hát và bò như sâu, bay như bướm.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Butterfly life cycle",
+        "q": "Dr Binocs life cycle of a butterfly"
+      },
+      {
+        "label": "SciShow Kids: Metamorphosis",
+        "q": "SciShow Kids caterpillar to butterfly metamorphosis"
+      },
+      {
+        "label": "Nat Geo Kids: Caterpillar time-lapse",
+        "q": "National Geographic Kids caterpillar chrysalis butterfly time lapse"
+      },
+      {
+        "label": "Bài hát con sâu (cho Amy)",
+        "q": "The Very Hungry Caterpillar song for kids"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "First, a caterpillar hatches from an egg, and then it eats lots of leaves.",
+      "A butterfly is more colourful than a caterpillar.",
+      "The caterpillar changed into a butterfly inside the chrysalis."
+    ],
+    "amy": [
+      "Munch, munch, caterpillar!",
+      "Fly, butterfly, fly!",
+      "Green leaf."
+    ]
+  },
+  "words": [
+    {
+      "id": "egg",
+      "en": "egg",
+      "vi": "trứng",
+      "pic": "🥚",
+      "level": "both",
+      "def": "A small round thing. A baby animal grows inside.",
+      "ex": "The butterfly put a tiny egg on the leaf."
+    },
+    {
+      "id": "caterpillar",
+      "en": "caterpillar",
+      "vi": "con sâu",
+      "pic": "🐛",
+      "level": "both",
+      "def": "A long, soft baby insect that eats leaves.",
+      "ex": "The caterpillar is very hungry."
+    },
+    {
+      "id": "chrysalis",
+      "en": "chrysalis",
+      "vi": "con nhộng (vỏ nhộng)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 8 H50\" stroke=\"#78350f\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M32 8 V14\" stroke=\"#4d7c0f\" stroke-width=\"2\"/><ellipse cx=\"32\" cy=\"34\" rx=\"11\" ry=\"20\" fill=\"#84cc16\" stroke=\"#3f6212\" stroke-width=\"2\"/><path d=\"M24 30 Q32 34 40 30 M25 40 Q32 44 39 40\" stroke=\"#facc15\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "A hard case. A caterpillar changes into a butterfly inside it.",
+      "ex": "The chrysalis is hanging from a stick."
+    },
+    {
+      "id": "butterfly",
+      "en": "butterfly",
+      "vi": "con bướm",
+      "pic": "🦋",
+      "level": "both",
+      "def": "An insect with big colourful wings.",
+      "ex": "A butterfly drinks from flowers."
+    },
+    {
+      "id": "lifecycle",
+      "en": "life cycle",
+      "vi": "vòng đời",
+      "pic": "🔄",
+      "level": "andy",
+      "def": "How a living thing is born, grows, has babies, and starts again.",
+      "ex": "A butterfly has four stages in its life cycle."
+    },
+    {
+      "id": "wings",
+      "en": "wings",
+      "vi": "đôi cánh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"20\" cy=\"24\" rx=\"15\" ry=\"13\" fill=\"#f97316\"/><ellipse cx=\"44\" cy=\"24\" rx=\"15\" ry=\"13\" fill=\"#f97316\"/><ellipse cx=\"22\" cy=\"44\" rx=\"11\" ry=\"9\" fill=\"#fb923c\"/><ellipse cx=\"42\" cy=\"44\" rx=\"11\" ry=\"9\" fill=\"#fb923c\"/><circle cx=\"18\" cy=\"22\" r=\"4\" fill=\"#1f2937\"/><circle cx=\"46\" cy=\"22\" r=\"4\" fill=\"#1f2937\"/><rect x=\"30\" y=\"14\" width=\"4\" height=\"40\" rx=\"2\" fill=\"#1f2937\"/></svg>",
+      "level": "both",
+      "def": "Animals use them to fly.",
+      "ex": "The butterfly opened its wings."
+    },
+    {
+      "id": "leaf",
+      "en": "leaf",
+      "vi": "chiếc lá",
+      "pic": "🍃",
+      "level": "both",
+      "def": "The flat green part of a plant.",
+      "ex": "The caterpillar eats a leaf."
+    },
+    {
+      "id": "hatch",
+      "en": "hatch",
+      "vi": "nở (ra khỏi trứng)",
+      "pic": "🐣",
+      "level": "andy",
+      "def": "Come out of an egg.",
+      "ex": "The caterpillar hatched from the egg after four days."
+    },
+    {
+      "id": "change",
+      "en": "change",
+      "vi": "thay đổi, biến đổi",
+      "pic": "✨",
+      "level": "andy",
+      "def": "Become different.",
+      "ex": "A caterpillar changes into a butterfly."
+    },
+    {
+      "id": "pattern",
+      "en": "pattern",
+      "vi": "hoa văn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 10 V56\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\"/><ellipse cx=\"18\" cy=\"32\" rx=\"14\" ry=\"20\" fill=\"#a855f7\"/><ellipse cx=\"46\" cy=\"32\" rx=\"14\" ry=\"20\" fill=\"#a855f7\"/><circle cx=\"16\" cy=\"24\" r=\"4\" fill=\"#facc15\"/><circle cx=\"48\" cy=\"24\" r=\"4\" fill=\"#facc15\"/><circle cx=\"18\" cy=\"40\" r=\"3\" fill=\"#ffffff\"/><circle cx=\"46\" cy=\"40\" r=\"3\" fill=\"#ffffff\"/></svg>",
+      "level": "andy",
+      "def": "Shapes and colours that repeat.",
+      "ex": "Both wings have the same pattern."
+    },
+    {
+      "id": "nectar",
+      "en": "nectar",
+      "vi": "mật hoa",
+      "pic": "🌸",
+      "level": "andy",
+      "def": "A sweet drink inside flowers.",
+      "ex": "The butterfly drinks nectar."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "From egg to butterfly",
+      "paras": [
+        "A butterfly starts its life as a tiny egg. The mother butterfly puts her eggs on a leaf.",
+        "A caterpillar hatches from the egg. It eats and eats and grows very fast. It changes its skin many times.",
+        "Then the caterpillar makes a chrysalis. Inside, its body changes into a butterfly.",
+        "The butterfly comes out. Its wings are wet, but soon they are dry and it can fly. Both wings have the same pattern. This is a life cycle!"
+      ],
+      "fact": "Science fact: Butterflies taste with their feet! When a butterfly stands on a leaf, it can tell if the leaf is good food for its caterpillars."
+    },
+    "amy": {
+      "title": "Little caterpillar",
+      "paras": [
+        "Look! An egg on a leaf.",
+        "A caterpillar! Munch, munch.",
+        "Sleep, sleep.",
+        "A butterfly! Fly, fly!"
+      ],
+      "fact": "Ba mẹ đọc chậm và làm động tác: cuộn tròn (egg), bò (caterpillar), ngủ (chrysalis), dang tay bay (butterfly). Nếu có, đọc thêm truyện tranh \"The Very Hungry Caterpillar\" cho Amy."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Butterfly life cycle: egg, caterpillar, chrysalis, butterfly\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 Z\" fill=\"#64748b\"/></marker></defs><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f7fee7\"/><text x=\"170\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#365314\">The butterfly life cycle</text><ellipse cx=\"170\" cy=\"48\" rx=\"30\" ry=\"11\" fill=\"#22c55e\"/><circle cx=\"160\" cy=\"46\" r=\"3.5\" fill=\"#fef9c3\" stroke=\"#a16207\" stroke-width=\"1\"/><circle cx=\"170\" cy=\"44\" r=\"3.5\" fill=\"#fef9c3\" stroke=\"#a16207\" stroke-width=\"1\"/><circle cx=\"180\" cy=\"46\" r=\"3.5\" fill=\"#fef9c3\" stroke=\"#a16207\" stroke-width=\"1\"/><text x=\"208\" y=\"52\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">1. egg (on a leaf)</text><circle cx=\"246\" cy=\"120\" r=\"6\" fill=\"#84cc16\"/><circle cx=\"257\" cy=\"120\" r=\"6\" fill=\"#facc15\"/><circle cx=\"268\" cy=\"120\" r=\"6\" fill=\"#84cc16\"/><circle cx=\"279\" cy=\"120\" r=\"6\" fill=\"#facc15\"/><circle cx=\"291\" cy=\"118\" r=\"7\" fill=\"#65a30d\"/><circle cx=\"293\" cy=\"116\" r=\"1.5\" fill=\"#1f2937\"/><text x=\"268\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3f6212\">2. caterpillar</text><path d=\"M150 166 H190\" stroke=\"#78350f\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"170\" cy=\"186\" rx=\"8\" ry=\"16\" fill=\"#84cc16\" stroke=\"#3f6212\" stroke-width=\"1.5\"/><text x=\"170\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3f6212\">3. chrysalis</text><ellipse cx=\"58\" cy=\"106\" rx=\"12\" ry=\"10\" fill=\"#f97316\"/><ellipse cx=\"82\" cy=\"106\" rx=\"12\" ry=\"10\" fill=\"#f97316\"/><ellipse cx=\"60\" cy=\"122\" rx=\"9\" ry=\"7\" fill=\"#fb923c\"/><ellipse cx=\"80\" cy=\"122\" rx=\"9\" ry=\"7\" fill=\"#fb923c\"/><rect x=\"68\" y=\"98\" width=\"4\" height=\"30\" rx=\"2\" fill=\"#1f2937\"/><text x=\"70\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9a3412\">4. butterfly</text><path d=\"M205 62 Q245 70 256 104\" stroke=\"#64748b\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#ah)\"/><path d=\"M272 154 Q262 186 186 188\" stroke=\"#64748b\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#ah)\"/><path d=\"M154 190 Q86 188 72 160\" stroke=\"#64748b\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#ah)\"/><path d=\"M70 92 Q82 52 134 48\" stroke=\"#64748b\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#ah)\"/><text x=\"170\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#365314\">life cycle</text><text x=\"170\" y=\"131\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#4d7c0f\">(about 1 month)</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if there are no leaves on the plant, what will happen to the caterpillars?",
+      "Compare: how is a caterpillar different from a butterfly? Think about wings, legs and food.",
+      "Explain: why does the mother butterfly put her eggs on a leaf? Because …"
+    ],
+    "amy": [
+      "Where is the caterpillar? Point!",
+      "Can you fly like a butterfly?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "egg",
+          "caterpillar",
+          "butterfly",
+          "leaf",
+          "wings"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the butterflies!",
+        "vi": "Chạm vỡ bong bóng có con bướm",
+        "target": "butterfly",
+        "others": [
+          "🐛",
+          "🍃",
+          "🥚",
+          "🐝",
+          "🌸"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "egg",
+          "caterpillar",
+          "butterfly",
+          "leaf"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Fly or not fly?",
+        "vi": "Kéo hình vào giỏ BAY ĐƯỢC hoặc KHÔNG BAY",
+        "cats": [
+          {
+            "id": "fly",
+            "label": "can fly",
+            "pic": "🦋"
+          },
+          {
+            "id": "nofly",
+            "label": "cannot fly",
+            "pic": "🐌"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🦋",
+            "label": "butterfly",
+            "cat": "fly"
+          },
+          {
+            "pic": "🐦",
+            "label": "bird",
+            "cat": "fly"
+          },
+          {
+            "pic": "🐝",
+            "label": "bee",
+            "cat": "fly"
+          },
+          {
+            "pic": "🐛",
+            "label": "caterpillar",
+            "cat": "nofly"
+          },
+          {
+            "pic": "🐌",
+            "label": "snail",
+            "cat": "nofly"
+          },
+          {
+            "pic": "🐟",
+            "label": "fish",
+            "cat": "nofly"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🥚",
+            "say": "Curl up small like an egg!"
+          },
+          {
+            "pic": "🐛",
+            "say": "Wiggle like a caterpillar!"
+          },
+          {
+            "pic": "🍃",
+            "say": "Munch, munch! Eat the leaves!"
+          },
+          {
+            "pic": "😴",
+            "say": "Wrap up and sleep. Shhh!"
+          },
+          {
+            "pic": "🦋",
+            "say": "Open your wings. Fly like a butterfly!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "egg",
+          "caterpillar",
+          "chrysalis",
+          "butterfly",
+          "lifecycle",
+          "wings",
+          "leaf",
+          "hatch",
+          "change",
+          "pattern",
+          "nectar"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "The butterfly life cycle",
+        "vi": "Chạm theo đúng thứ tự vòng đời con bướm",
+        "steps": [
+          {
+            "pic": "🥚",
+            "t": "A butterfly puts a tiny egg on a leaf."
+          },
+          {
+            "pic": "🐣",
+            "t": "A caterpillar hatches from the egg."
+          },
+          {
+            "pic": "🐛",
+            "t": "The caterpillar eats leaves, grows and changes its skin."
+          },
+          {
+            "pic": "⏳",
+            "t": "The caterpillar makes a chrysalis."
+          },
+          {
+            "pic": "🦋",
+            "t": "A butterfly comes out and waits for its wings to dry."
+          },
+          {
+            "pic": "🌸",
+            "t": "The butterfly drinks nectar and lays new eggs."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The butterfly put a tiny ___ on the leaf.",
+            "a": "egg"
+          },
+          {
+            "s": "After four days, a caterpillar will ___ from the egg.",
+            "a": "hatch"
+          },
+          {
+            "s": "The hungry ___ eats leaves.",
+            "a": "caterpillar"
+          },
+          {
+            "s": "Inside the ___ , the caterpillar changes.",
+            "a": "chrysalis"
+          },
+          {
+            "s": "The butterfly opened its ___ .",
+            "a": "wings"
+          },
+          {
+            "s": "Both wings have the same ___ .",
+            "a": "pattern"
+          },
+          {
+            "s": "A butterfly drinks ___ from flowers.",
+            "a": "nectar"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Nature check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A butterfly lays its eggs on a leaf.",
+            "a": true,
+            "why": "The leaf is food for the caterpillar when it hatches."
+          },
+          {
+            "s": "A caterpillar hatches from a chrysalis.",
+            "a": false,
+            "why": "A caterpillar hatches from an egg. A butterfly comes out of a chrysalis."
+          },
+          {
+            "s": "A caterpillar eats a lot and grows very fast.",
+            "a": true,
+            "why": "It needs lots of food to change into a butterfly."
+          },
+          {
+            "s": "Inside the chrysalis, the caterpillar changes into a butterfly.",
+            "a": true,
+            "why": "Its body changes completely in there."
+          },
+          {
+            "s": "A butterfly can fly as soon as it comes out.",
+            "a": false,
+            "why": "Its wings are wet and soft. It must wait for them to dry."
+          },
+          {
+            "s": "The two wings of a butterfly have the same pattern.",
+            "a": true,
+            "why": "They are like a mirror. This is called symmetry."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Caterpillar or butterfly?",
+        "vi": "Đặc điểm này của con sâu hay con bướm?",
+        "cats": [
+          {
+            "id": "cat",
+            "label": "caterpillar",
+            "pic": "🐛"
+          },
+          {
+            "id": "bfly",
+            "label": "butterfly",
+            "pic": "🦋"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍃",
+            "label": "eats leaves",
+            "cat": "cat"
+          },
+          {
+            "pic": "🐾",
+            "label": "crawls on lots of little legs",
+            "cat": "cat"
+          },
+          {
+            "pic": "👕",
+            "label": "changes its skin",
+            "cat": "cat"
+          },
+          {
+            "pic": "📈",
+            "label": "grows very fast",
+            "cat": "cat"
+          },
+          {
+            "pic": "🎨",
+            "label": "has big colourful wings",
+            "cat": "bfly"
+          },
+          {
+            "pic": "☁️",
+            "label": "flies",
+            "cat": "bfly"
+          },
+          {
+            "pic": "🌸",
+            "label": "drinks nectar",
+            "cat": "bfly"
+          },
+          {
+            "pic": "🥚",
+            "label": "lays eggs",
+            "cat": "bfly"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "egg",
+          "caterpillar",
+          "chrysalis",
+          "butterfly",
+          "hatch",
+          "nectar"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "egg",
+          "leaf",
+          "wings",
+          "hatch",
+          "change",
+          "pattern",
+          "nectar",
+          "butterfly"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Pasta life-cycle plate",
+    "kind": "Làm thủ công",
+    "time": "30 phút",
+    "materials": [
+      "1 đĩa giấy",
+      "Nui khô nhiều hình: nui xoắn (sâu), nui vỏ sò (nhộng), nui nơ (bướm), nui sao nhỏ hoặc hạt gạo (trứng)",
+      "Keo sữa hoặc hồ dán",
+      "Bút màu, bút lông",
+      "1 cành cây nhỏ hoặc que tăm (cành treo nhộng)",
+      "Thước kẻ, giấy và bút ghi chép"
+    ],
+    "steps": [
+      {
+        "en": "Draw a cross on the plate to make 4 parts. Draw arrows round the plate.",
+        "vi": "Kẻ dấu cộng chia đĩa thành 4 phần, vẽ mũi tên theo vòng tròn."
+      },
+      {
+        "en": "Part 1: draw a green leaf and glue on tiny pasta stars or rice for the eggs.",
+        "vi": "Phần 1: vẽ lá xanh, dán nui sao nhỏ hoặc hạt gạo làm trứng."
+      },
+      {
+        "en": "Part 2: colour a spiral pasta green and glue it on a leaf. It is the caterpillar.",
+        "vi": "Phần 2: tô xanh nui xoắn, dán lên lá – đó là con sâu."
+      },
+      {
+        "en": "Part 3: glue a stick and a shell pasta under it. It is the chrysalis.",
+        "vi": "Phần 3: dán que nhỏ và nui vỏ sò treo dưới – đó là nhộng."
+      },
+      {
+        "en": "Part 4: colour a bow pasta. Give both wings the same pattern. It is the butterfly.",
+        "vi": "Phần 4: tô nui nơ, hai cánh có hoa văn giống nhau – đó là con bướm."
+      },
+      {
+        "en": "Point and tell: first, then, next, finally.",
+        "vi": "Chỉ vào đĩa và kể: first – then – next – finally."
+      }
+    ],
+    "andyExtra": "Andy: viết số ngày cạnh mỗi phần (ví dụ bướm vua – monarch): trứng khoảng 4 ngày, sâu khoảng 14 ngày, nhộng khoảng 10 ngày. Con tính: 4 + 14 + 10 = ? ngày từ trứng đến bướm. Giai đoạn nào dài nhất? Dùng thước đo nui xoắn và nui nơ (mm) – cái nào dài hơn?",
+    "amyExtra": "Amy: dán nui trứng và nui bướm cùng anh, tô màu cánh bướm, nói \"egg\", \"caterpillar\", \"butterfly\" khi chỉ vào hình.",
+    "phrases": [
+      "First, the butterfly lays an ___ on a leaf.",
+      "The caterpillar stage is about ___ days.",
+      "Inside the chrysalis, the caterpillar ___ into a butterfly."
+    ],
+    "safety": "Nui sống và hạt gạo rất nhỏ – không để Amy cho vào miệng, mũi; người lớn ngồi cạnh suốt buổi. Chỉ dùng keo sữa/hồ dán an toàn cho trẻ (không dùng súng keo nóng). Nếu ra vườn tìm sâu: không chạm vào sâu có lông (sâu róm) và rửa tay sau khi ra vườn.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about the butterfly life cycle.",
+      "First, a butterfly lays a tiny egg on a leaf.",
+      "Then a caterpillar hatches from the egg and eats lots of leaves.",
+      "Next, the caterpillar makes a chrysalis, and inside, its body changes.",
+      "Finally, a butterfly comes out, and its wings dry so it can fly.",
+      "I made a life-cycle plate with pasta: a shell for the chrysalis and a bow for the butterfly.",
+      "From egg to butterfly is about 28 days for a monarch butterfly.",
+      "Both wings of a butterfly have the same pattern, like a mirror.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about butterflies.",
+      "This is an egg.",
+      "This is a caterpillar. Munch, munch!",
+      "This is a butterfly. Fly, fly!",
+      "Thank you!"
+    ]
+  },
+  "next": "Calm body, calm mind (Little Doctor) — bình tĩnh và hít thở: làm lọ bình tĩnh kim tuyến + thở bóng bay",
+  "plan": [],
+  "log": []
+}

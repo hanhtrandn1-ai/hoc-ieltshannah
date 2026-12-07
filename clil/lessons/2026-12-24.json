@@ -1,0 +1,621 @@
+{
+  "date": "2026-12-24",
+  "dayLabel": "Thứ Năm · 24/12/2026",
+  "strand": "Space Explorer",
+  "topic": "Stars and constellations",
+  "topicVi": "Các vì sao và chòm sao",
+  "session": "1 buổi",
+  "bigQuestion": "What are stars and constellations?",
+  "bigQuestionVi": "Ngôi sao và chòm sao là gì?",
+  "clil": {
+    "content": "Ngôi sao là quả cầu khí khổng lồ, rất nóng, tự phát ra ánh sáng. Mặt Trời là ngôi sao gần ta nhất (ánh sáng đi khoảng 8 phút mới tới Trái Đất). Các sao khác rất xa, nên người ta đo bằng năm ánh sáng (light-year) – quãng đường ánh sáng đi trong 1 năm, khoảng 9.500 tỉ km. Sao lấp lánh (twinkle) vì không khí quanh Trái Đất luôn chuyển động. Chòm sao là hình người xưa tưởng tượng khi nối các ngôi sao lại; ngày nay có 88 chòm sao chính thức. Mặt Trời nằm trong thiên hà Ngân Hà (Milky Way) với hàng trăm tỉ ngôi sao. Ban ngày sao vẫn ở đó nhưng ánh sáng Mặt Trời quá mạnh nên ta không thấy.",
+    "communication": "Stars twinkle because the air moves. / The Sun looks bigger than other stars because it is nearer. / Long ago, people joined the stars into pictures.",
+    "cognition": "Dự đoán hình chòm sao trên tường to hay nhỏ khi đứng xa hơn; đo và ghi kết quả; so sánh Mặt Trời và các ngôi sao khác; giải thích vì sao ban ngày không thấy sao; phân loại vật ở ngoài không gian / trên Trái Đất.",
+    "culture": "Người Việt gọi 7 ngôi sao hình cái gáo là chòm Bắc Đẩu, và chòm Bọ Cạp là sao Thần Nông – nông dân xưa nhìn sao để đoán mùa vụ. \"Sao Hôm\", \"sao Mai\" thật ra là sao Kim – một hành tinh, không phải ngôi sao! Thủy thủ và ngư dân ngày xưa nhìn sao để tìm đường trên biển. Đêm Giáng sinh 24/12, mọi người gắn ngôi sao trên đỉnh cây thông."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Is the Sun a star?\" / \"Why do stars twinkle?\" Với Amy: hát Twinkle Twinkle Little Star và làm động tác ngôi sao lấp lánh bằng tay.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Stars",
+        "q": "Dr Binocs stars for kids"
+      },
+      {
+        "label": "SciShow Kids: Constellations",
+        "q": "SciShow Kids constellations"
+      },
+      {
+        "label": "National Geographic Kids: Stars",
+        "q": "National Geographic Kids stars facts"
+      },
+      {
+        "label": "Bài hát ngôi sao (cho Amy)",
+        "q": "Twinkle Twinkle Little Star Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Stars twinkle because the air around the Earth moves.",
+      "The Sun looks bigger than other stars because it is nearer.",
+      "Long ago, people joined the stars into pictures."
+    ],
+    "amy": [
+      "Look! A star!",
+      "It's bright!",
+      "Shine, shine!"
+    ]
+  },
+  "words": [
+    {
+      "id": "star",
+      "en": "star",
+      "vi": "ngôi sao",
+      "pic": "⭐",
+      "level": "both",
+      "ex": "I can see a star in the sky.",
+      "def": "A huge ball of hot gas. It shines in the night sky."
+    },
+    {
+      "id": "constellation",
+      "en": "constellation",
+      "vi": "chòm sao",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"10\" fill=\"#0f172a\"/><path d=\"M10 20 L22 34 L32 22 L42 34 L54 18\" stroke=\"#93c5fd\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"10\" cy=\"20\" r=\"3\" fill=\"#fde047\"/><circle cx=\"22\" cy=\"34\" r=\"3\" fill=\"#fde047\"/><circle cx=\"32\" cy=\"22\" r=\"3\" fill=\"#fde047\"/><circle cx=\"42\" cy=\"34\" r=\"3\" fill=\"#fde047\"/><circle cx=\"54\" cy=\"18\" r=\"3\" fill=\"#fde047\"/><circle cx=\"20\" cy=\"50\" r=\"1.5\" fill=\"#ffffff\"/><circle cx=\"46\" cy=\"52\" r=\"1.5\" fill=\"#ffffff\"/></svg>",
+      "level": "andy",
+      "ex": "Orion is a constellation.",
+      "def": "A group of stars that makes a picture in the sky."
+    },
+    {
+      "id": "twinkle",
+      "en": "twinkle",
+      "vi": "lấp lánh",
+      "pic": "✨",
+      "level": "andy",
+      "ex": "The stars twinkle at night.",
+      "def": "Shine on and off, a little bit, again and again."
+    },
+    {
+      "id": "telescope",
+      "en": "telescope",
+      "vi": "kính thiên văn",
+      "pic": "🔭",
+      "level": "andy",
+      "ex": "I looked at the Moon with a telescope.",
+      "def": "A tool that makes faraway things look bigger and nearer."
+    },
+    {
+      "id": "galaxy",
+      "en": "galaxy",
+      "vi": "thiên hà",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"10\" fill=\"#0f172a\"/><path d=\"M32 32 c6 -2 8 6 2 10 c-8 5 -18 -2 -16 -12 c2 -12 18 -16 28 -8 c10 8 6 26 -8 30\" stroke=\"#c4b5fd\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"32\" r=\"4\" fill=\"#fde68a\"/></svg>",
+      "level": "andy",
+      "ex": "There are billions of stars in a galaxy.",
+      "def": "A very big group of billions of stars in space."
+    },
+    {
+      "id": "lightyear",
+      "en": "light-year",
+      "vi": "năm ánh sáng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"10\" fill=\"#0f172a\"/><path d=\"M12 22 l3 6 l6 1 l-5 4 l1 6 l-5 -3 l-5 3 l1 -6 l-5 -4 l6 -1 Z\" fill=\"#fde047\"/><path d=\"M20 38 L43 45\" stroke=\"#fef08a\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><path d=\"M39 40 l5 5 l-6 2\" stroke=\"#fef08a\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"52\" cy=\"48\" r=\"7\" fill=\"#3b82f6\"/></svg>",
+      "level": "andy",
+      "ex": "That star is four light-years away.",
+      "def": "How far light goes in one year. We use it for very far stars."
+    },
+    {
+      "id": "pattern",
+      "en": "pattern",
+      "vi": "hình mẫu, quy luật",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"10\" cy=\"32\" r=\"6\" fill=\"#ef4444\"/><rect x=\"18\" y=\"26\" width=\"12\" height=\"12\" fill=\"#3b82f6\"/><circle cx=\"38\" cy=\"32\" r=\"6\" fill=\"#ef4444\"/><rect x=\"46\" y=\"26\" width=\"12\" height=\"12\" fill=\"#3b82f6\"/></svg>",
+      "level": "andy",
+      "ex": "The three stars make a line pattern.",
+      "def": "Shapes or things in an order that you can see again and again."
+    },
+    {
+      "id": "nightsky",
+      "en": "night sky",
+      "vi": "bầu trời đêm",
+      "pic": "🌃",
+      "level": "andy",
+      "ex": "The night sky is full of stars.",
+      "def": "The sky when it is dark at night."
+    },
+    {
+      "id": "bright",
+      "en": "bright",
+      "vi": "sáng",
+      "pic": "💡",
+      "level": "both",
+      "ex": "The Sun is very bright.",
+      "def": "Giving lots of light."
+    },
+    {
+      "id": "milkyway",
+      "en": "Milky Way",
+      "vi": "Ngân Hà (dải Ngân Hà)",
+      "pic": "🌌",
+      "level": "andy",
+      "ex": "We live in the Milky Way.",
+      "def": "The name of our galaxy. Our Sun is in it."
+    },
+    {
+      "id": "sun",
+      "en": "Sun",
+      "vi": "Mặt Trời",
+      "pic": "☀️",
+      "level": "andy",
+      "ex": "The Sun is a star.",
+      "def": "The star nearest to the Earth. It gives us light and heat."
+    },
+    {
+      "id": "sky",
+      "en": "sky",
+      "vi": "bầu trời",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"4\" width=\"56\" height=\"56\" rx=\"8\" fill=\"#60a5fa\"/><circle cx=\"18\" cy=\"18\" r=\"7\" fill=\"#fde047\"/><ellipse cx=\"40\" cy=\"38\" rx=\"14\" ry=\"7\" fill=\"#ffffff\"/></svg>",
+      "level": "amy",
+      "ex": "Look up at the sky!",
+      "def": "It is above us. Birds fly in it."
+    },
+    {
+      "id": "night",
+      "en": "night",
+      "vi": "ban đêm",
+      "pic": "🌙",
+      "level": "amy",
+      "ex": "Good night!",
+      "def": "When it is dark and we go to sleep."
+    },
+    {
+      "id": "shine",
+      "en": "shine",
+      "vi": "chiếu sáng",
+      "pic": "🔦",
+      "level": "amy",
+      "ex": "Shine the torch!",
+      "def": "Give light."
+    },
+    {
+      "id": "moon",
+      "en": "moon",
+      "vi": "mặt trăng",
+      "pic": "🌕",
+      "level": "amy",
+      "ex": "Look at the moon!",
+      "def": "It is round and bright in the night sky."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Stars in the night sky",
+      "paras": [
+        "A star is a huge ball of very hot gas. Our Sun is a star. It looks big and bright because it is near us.",
+        "Other stars are very far away. We measure how far they are in light-years.",
+        "Stars twinkle because the air around the Earth moves. A telescope helps us see more stars.",
+        "Long ago, people joined stars into pictures called constellations. Our Sun is in a galaxy called the Milky Way."
+      ],
+      "fact": "Science fact: Light from the Sun takes about 8 minutes to reach us, but light from the next nearest star takes more than 4 years!"
+    },
+    "amy": {
+      "title": "Little star",
+      "paras": [
+        "Look at the sky.",
+        "It is night.",
+        "I see a star.",
+        "Shine, shine, bright star!"
+      ],
+      "fact": "Buổi tối, bế Amy ra ban công hoặc sân, chỉ lên trời hỏi \"Where is the moon? Where is a star?\". Hát Twinkle Twinkle Little Star trước khi ngủ."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"The constellation Orion with Betelgeuse, Rigel and Orion's belt, and facts about stars\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#0f172a\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#fde68a\">Orion: a constellation (a star pattern)</text><path d=\"M115 60 L185 68 M115 60 L135 122 M185 68 L165 114 M135 122 L150 118 L165 114 M135 122 L125 178 M165 114 L195 172\" stroke=\"#60a5fa\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"115\" cy=\"60\" r=\"6\" fill=\"#f87171\"/><circle cx=\"185\" cy=\"68\" r=\"4\" fill=\"#e0f2fe\"/><circle cx=\"135\" cy=\"122\" r=\"3.5\" fill=\"#ffffff\"/><circle cx=\"150\" cy=\"118\" r=\"3.5\" fill=\"#ffffff\"/><circle cx=\"165\" cy=\"114\" r=\"3.5\" fill=\"#ffffff\"/><circle cx=\"125\" cy=\"178\" r=\"4\" fill=\"#e0f2fe\"/><circle cx=\"195\" cy=\"172\" r=\"5.5\" fill=\"#bfdbfe\"/><circle cx=\"40\" cy=\"90\" r=\"1.5\" fill=\"#cbd5e1\"/><circle cx=\"60\" cy=\"150\" r=\"1.5\" fill=\"#cbd5e1\"/><circle cx=\"225\" cy=\"110\" r=\"1.5\" fill=\"#cbd5e1\"/><circle cx=\"90\" cy=\"205\" r=\"1.5\" fill=\"#cbd5e1\"/><circle cx=\"30\" cy=\"45\" r=\"1.5\" fill=\"#cbd5e1\"/><text x=\"104\" y=\"52\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#fca5a5\">Betelgeuse</text><text x=\"104\" y=\"66\" text-anchor=\"end\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#fca5a5\">(red star)</text><text x=\"205\" y=\"176\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#bfdbfe\">Rigel</text><text x=\"205\" y=\"189\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#bfdbfe\">(blue-white)</text><text x=\"176\" y=\"128\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#e2e8f0\">Orion's belt</text><rect x=\"250\" y=\"44\" width=\"82\" height=\"112\" rx=\"8\" fill=\"#1e293b\"/><text x=\"291\" y=\"62\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#fde68a\">A star is a</text><text x=\"291\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#fde68a\">huge ball of</text><text x=\"291\" y=\"90\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#fde68a\">hot gas.</text><text x=\"291\" y=\"116\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#fde68a\">The Sun is our</text><text x=\"291\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#fde68a\">nearest star.</text><text x=\"170\" y=\"220\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#94a3b8\">Find Orion in the east on December evenings</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you move the cup and torch farther from the wall, will the star pattern get bigger or smaller? Guess first!",
+      "Compare: which looks brighter – the Sun or a star at night? Why?",
+      "Explain: why can't we see stars in the daytime? Because …"
+    ],
+    "amy": [
+      "Where is the star? Point to the sky!",
+      "Is it day or night?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "star",
+          "sky",
+          "night",
+          "bright",
+          "shine",
+          "moon"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the stars!",
+        "vi": "Chạm vỡ bong bóng có ngôi sao",
+        "target": "star",
+        "others": [
+          "🌙",
+          "🌕",
+          "☁️",
+          "🔦",
+          "🚀"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "star",
+          "moon",
+          "night",
+          "shine"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Day or night?",
+        "vi": "Kéo hình vào giỏ BAN NGÀY hoặc BAN ĐÊM",
+        "cats": [
+          {
+            "id": "day",
+            "label": "day",
+            "pic": "🌞"
+          },
+          {
+            "id": "night",
+            "label": "night",
+            "pic": "🌙"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☀️",
+            "label": "sun",
+            "cat": "day"
+          },
+          {
+            "pic": "🌈",
+            "label": "rainbow",
+            "cat": "day"
+          },
+          {
+            "pic": "🦋",
+            "label": "butterfly",
+            "cat": "day"
+          },
+          {
+            "pic": "⭐",
+            "label": "stars",
+            "cat": "night"
+          },
+          {
+            "pic": "🦉",
+            "label": "owl",
+            "cat": "night"
+          },
+          {
+            "pic": "😴",
+            "label": "sleeping",
+            "cat": "night"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "✨",
+            "say": "Twinkle your fingers like stars!"
+          },
+          {
+            "pic": "☝️",
+            "say": "Point to the sky!"
+          },
+          {
+            "pic": "🔦",
+            "say": "Shine your torch! Shine, shine!"
+          },
+          {
+            "pic": "⭐",
+            "say": "Make a big star with your body!"
+          },
+          {
+            "pic": "🌙",
+            "say": "Close your eyes. It's night!"
+          },
+          {
+            "pic": "🌞",
+            "say": "Wake up! Good morning!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "star",
+          "constellation",
+          "twinkle",
+          "telescope",
+          "galaxy",
+          "lightyear",
+          "pattern",
+          "nightsky",
+          "bright",
+          "milkyway",
+          "sun"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a star viewer",
+        "vi": "Chạm theo đúng thứ tự làm cốc chiếu chòm sao",
+        "steps": [
+          {
+            "pic": "🥤",
+            "t": "Draw a star pattern on the bottom of a paper cup."
+          },
+          {
+            "pic": "📍",
+            "t": "With an adult, make a hole for each star with a pin."
+          },
+          {
+            "pic": "🌑",
+            "t": "Make the room dark."
+          },
+          {
+            "pic": "🔦",
+            "t": "Put the torch inside the cup."
+          },
+          {
+            "pic": "✨",
+            "t": "Shine the stars onto the ceiling!"
+          },
+          {
+            "pic": "📏",
+            "t": "Move nearer and farther, and measure the pattern."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The Sun is a ___ .",
+            "a": "star"
+          },
+          {
+            "s": "Orion is a ___ – a picture made of stars.",
+            "a": "constellation"
+          },
+          {
+            "s": "Stars ___ because the air around the Earth moves.",
+            "a": "twinkle"
+          },
+          {
+            "s": "We use a ___ to see faraway stars.",
+            "a": "telescope"
+          },
+          {
+            "s": "A ___ is a group of billions of stars.",
+            "a": "galaxy"
+          },
+          {
+            "s": "The Sun looks very ___ because it is near us.",
+            "a": "bright"
+          },
+          {
+            "s": "Orion's belt is three stars in a line – a star ___ .",
+            "a": "pattern"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Space Explorer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "The Sun is a star.",
+            "a": true,
+            "why": "It is the star nearest to the Earth."
+          },
+          {
+            "s": "Stars are small balls of ice.",
+            "a": false,
+            "why": "Stars are huge balls of very hot gas."
+          },
+          {
+            "s": "The Milky Way is our galaxy.",
+            "a": true,
+            "why": "Our Sun is one of billions of stars in the Milky Way."
+          },
+          {
+            "s": "A light-year is a measure of time.",
+            "a": false,
+            "why": "It measures distance: how far light goes in one year."
+          },
+          {
+            "s": "Stars twinkle because the air around the Earth moves.",
+            "a": true,
+            "why": "Moving air bends the starlight a little, again and again."
+          },
+          {
+            "s": "We can't see stars in the daytime because they go away.",
+            "a": false,
+            "why": "They are still there, but the Sun is too bright."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "In space or on Earth?",
+        "vi": "Vật này ở ngoài không gian hay trên Trái Đất?",
+        "cats": [
+          {
+            "id": "space",
+            "label": "in space",
+            "pic": "🌌"
+          },
+          {
+            "id": "earth",
+            "label": "on Earth",
+            "pic": "🌍"
+          }
+        ],
+        "items": [
+          {
+            "pic": "⭐",
+            "label": "star",
+            "cat": "space"
+          },
+          {
+            "pic": "☀️",
+            "label": "Sun",
+            "cat": "space"
+          },
+          {
+            "pic": "🌕",
+            "label": "Moon",
+            "cat": "space"
+          },
+          {
+            "pic": "🪐",
+            "label": "planet",
+            "cat": "space"
+          },
+          {
+            "pic": "🔭",
+            "label": "telescope",
+            "cat": "earth"
+          },
+          {
+            "pic": "🏔️",
+            "label": "mountain",
+            "cat": "earth"
+          },
+          {
+            "pic": "🌳",
+            "label": "tree",
+            "cat": "earth"
+          },
+          {
+            "pic": "🏠",
+            "label": "house",
+            "cat": "earth"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "star",
+          "constellation",
+          "telescope",
+          "galaxy",
+          "twinkle",
+          "milkyway"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "star",
+          "sun",
+          "bright",
+          "twinkle",
+          "galaxy",
+          "pattern",
+          "telescope",
+          "constellation"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Constellation viewer cups",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "3–4 cốc giấy",
+      "Tăm hoặc đinh ghim (người lớn cầm)",
+      "Bút dạ",
+      "1 đèn pin nhỏ vừa miệng cốc (hoặc đèn điện thoại)",
+      "Hình mẫu chòm sao: Bắc Đẩu (cái gáo), Orion, Thiên Hậu (hình chữ W)",
+      "Thước dây, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Copy a constellation pattern onto the bottom of a paper cup, like the Big Dipper or Orion.",
+        "vi": "Vẽ chấm hình một chòm sao (Bắc Đẩu hoặc Orion) lên đáy cốc giấy."
+      },
+      {
+        "en": "With an adult, push a pin through each dot to make the star holes.",
+        "vi": "Cùng người lớn dùng ghim đục một lỗ ở mỗi chấm sao."
+      },
+      {
+        "en": "Write the constellation name on the side of the cup.",
+        "vi": "Viết tên chòm sao lên thành cốc."
+      },
+      {
+        "en": "Make the room dark. Put the torch into the cup and shine it on the ceiling or wall.",
+        "vi": "Tắt đèn phòng, đặt đèn pin vào trong cốc và chiếu lên trần hoặc tường."
+      },
+      {
+        "en": "Stand 1 metre from the wall, then 2 metres. Measure the pattern each time.",
+        "vi": "Đứng cách tường 1 m, rồi 2 m. Đo hình chòm sao mỗi lần."
+      }
+    ],
+    "andyExtra": "Andy: đo chiều rộng hình chòm sao trên tường khi đứng cách 1 m và 2 m, ghi vào bảng; so sánh: xa hơn thì hình to hơn hay nhỏ hơn, rõ hơn hay mờ hơn? Đếm số sao của mỗi chòm. Tối nay nếu trời quang, cùng ba mẹ tìm chòm Orion (3 sao thẳng hàng) ở phía đông sau 8 giờ tối.",
+    "amyExtra": "Amy: dán sticker hoặc vẽ chấm sao lên cốc (không cầm ghim); bật tắt đèn và hô \"Shine!\"; đếm sao trên trần \"one, two, three…\" và hát Twinkle Twinkle.",
+    "phrases": [
+      "At 1 metre, the pattern was ___ cm wide.",
+      "At 2 metres, the pattern was ___ than at 1 metre.",
+      "My constellation is called ___ ."
+    ],
+    "safety": "Ghim và tăm rất nhọn – người lớn đục lỗ hoặc cầm tay hướng dẫn Andy; Amy không cầm ghim, cất ngay sau khi làm. Không chiếu đèn pin vào mắt. Phòng tối – dọn đồ dưới sàn để không vấp ngã. Ngắm sao ngoài trời luôn có người lớn đi cùng.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about stars and constellations.",
+      "A star is a huge ball of very hot gas.",
+      "Our Sun is a star, and it looks bright because it is near us.",
+      "Stars twinkle because the air around the Earth moves.",
+      "A constellation is a pattern of stars, like Orion or the Big Dipper.",
+      "I made a star viewer with a paper cup, a pin and a torch.",
+      "When I moved farther from the wall, the pattern got bigger.",
+      "Our Sun is in a galaxy called the Milky Way.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about stars.",
+      "Look at the night sky.",
+      "I see a bright star.",
+      "Shine, shine, little star!",
+      "Thank you!"
+    ]
+  },
+  "next": "Joints: Bend and move (Little Doctor) — Khớp xương: làm ngón tay robot bằng ống hút và len",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-02",
+  "dayLabel": "Thứ Tư · 02/12/2026",
+  "strand": "Little Doctor",
+  "topic": "My teeth: Keep them strong",
+  "topicVi": "Răng của em: giữ răng chắc khỏe",
+  "session": "1 buổi",
+  "bigQuestion": "Why does the dentist tell us to brush our teeth and eat less sugar?",
+  "bigQuestionVi": "Vì sao nha sĩ dặn chúng ta đánh răng và ăn ít đồ ngọt?",
+  "clil": {
+    "content": "Răng có men răng (enamel) bên ngoài – chất cứng nhất cơ thể – bảo vệ răng; nướu (lợi) ôm quanh răng, chân răng nằm trong xương hàm. Vi khuẩn trong miệng ăn đường còn sót lại và tạo ra a-xít; a-xít (và nước ngọt có ga vốn đã có tính a-xít) làm men răng yếu đi → lâu ngày thành lỗ sâu răng. Trẻ có 20 răng sữa, khoảng 6–12 tuổi răng sữa rụng dần, người lớn có 32 răng vĩnh viễn. Đánh răng 2 lần/ngày, mỗi lần 2 phút bằng kem có fluor, dùng chỉ nha khoa, ăn ít đồ ngọt, khám nha sĩ 6 tháng/lần.",
+    "communication": "I brush my teeth because sugar can make cavities. / Water is better for my teeth than fizzy drinks. / When I left the egg in cola, it turned brown.",
+    "cognition": "Dự đoán quả trứng ngâm nước ngọt có ga và ngâm nước lọc sẽ khác nhau thế nào sau 1 đêm; so sánh hai quả trứng; giải thích vì sao vỏ trứng giống men răng; sắp xếp các bước đánh răng đúng; phân loại thói quen tốt / không tốt cho răng.",
+    "culture": "Ở Việt Nam có chương trình Nha học đường khám răng cho học sinh. Phong tục dân gian khi rụng răng sữa: răng hàm trên ném xuống gầm giường, răng hàm dưới ném lên mái nhà và ước răng mới mọc nhanh, đều. Ở nhiều nước phương Tây, trẻ để răng sữa dưới gối chờ \"Tooth Fairy\" (bà tiên răng). Nha sĩ trên khắp thế giới đều khuyên: chải răng 2 phút, 2 lần mỗi ngày."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What makes a cavity?\" / \"How long should we brush our teeth?\" Với Amy: cầm bàn chải đánh răng thật (không kem) và làm động tác chải theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Tooth decay",
+        "q": "Dr Binocs tooth decay cavities for kids"
+      },
+      {
+        "label": "SciShow Kids: Why do we lose our baby teeth",
+        "q": "SciShow Kids why do we lose our baby teeth"
+      },
+      {
+        "label": "Peekaboo Kidz: How do teeth work",
+        "q": "Peekaboo Kidz teeth for kids"
+      },
+      {
+        "label": "Bài hát đánh răng (cho Amy)",
+        "q": "brush your teeth song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "I brush my teeth because sugar can make cavities.",
+      "Water is better for my teeth than fizzy drinks.",
+      "When I left the egg in cola, it turned brown."
+    ],
+    "amy": [
+      "Brush, brush, brush!",
+      "Open your mouth!",
+      "Big smile!"
+    ]
+  },
+  "words": [
+    {
+      "id": "tooth",
+      "en": "tooth",
+      "vi": "răng (số nhiều: teeth)",
+      "pic": "🦷",
+      "level": "both",
+      "ex": "I have a wobbly tooth!",
+      "def": "A small, hard, white thing in your mouth. You use your teeth to bite and chew."
+    },
+    {
+      "id": "brush",
+      "en": "brush",
+      "vi": "chải, đánh (răng) / bàn chải",
+      "pic": "🪥",
+      "level": "both",
+      "ex": "I brush my teeth two times a day.",
+      "def": "To clean your teeth with a toothbrush."
+    },
+    {
+      "id": "toothpaste",
+      "en": "toothpaste",
+      "vi": "kem đánh răng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 22 L40 18 L40 46 L8 42 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"8\" y=\"24\" width=\"32\" height=\"6\" fill=\"#38bdf8\"/><rect x=\"40\" y=\"26\" width=\"8\" height=\"12\" rx=\"2\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"2\"/><path d=\"M48 30 q8 -4 10 2 q-4 4 -10 2z\" fill=\"#ffffff\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/></svg>",
+      "level": "both",
+      "ex": "Put a little toothpaste on your brush.",
+      "def": "A soft cream we put on a toothbrush to clean our teeth."
+    },
+    {
+      "id": "dentist",
+      "en": "dentist",
+      "vi": "nha sĩ",
+      "pic": "🧑‍⚕️",
+      "level": "andy",
+      "ex": "I visit the dentist two times a year.",
+      "def": "A doctor who looks after your teeth."
+    },
+    {
+      "id": "enamel",
+      "en": "enamel",
+      "vi": "men răng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 30 C12 12 22 8 28 10 C30 11 34 11 36 10 C42 8 52 12 50 30 L46 56 Q42 60 38 54 L34 36 L30 36 L26 54 Q22 60 18 56 Z\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><path d=\"M14 30 C12 12 22 8 28 10 C30 11 34 11 36 10 C42 8 52 12 50 30 Z\" fill=\"#ffffff\" stroke=\"#38bdf8\" stroke-width=\"3\"/><path d=\"M22 16 q4 -3 8 -2\" stroke=\"#bae6fd\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Enamel keeps my teeth strong.",
+      "def": "The hard, white outside of a tooth. It is the hardest part of your body."
+    },
+    {
+      "id": "cavity",
+      "en": "cavity",
+      "vi": "lỗ sâu răng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 30 C12 12 22 8 28 10 C30 11 34 11 36 10 C42 8 52 12 50 30 L46 56 Q42 60 38 54 L34 36 L30 36 L26 54 Q22 60 18 56 Z\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"2\"/><ellipse cx=\"38\" cy=\"20\" rx=\"6\" ry=\"5\" fill=\"#78350f\"/><circle cx=\"24\" cy=\"26\" r=\"2.5\" fill=\"#a16207\"/></svg>",
+      "level": "andy",
+      "ex": "The dentist found a cavity in my tooth.",
+      "def": "A small hole in a tooth. It can hurt."
+    },
+    {
+      "id": "floss",
+      "en": "floss",
+      "vi": "chỉ nha khoa / dùng chỉ nha khoa",
+      "pic": "<svg viewBox=\"0 0 64 64\"><g fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"2\"><rect x=\"8\" y=\"22\" width=\"20\" height=\"30\" rx=\"8\"/><rect x=\"36\" y=\"22\" width=\"20\" height=\"30\" rx=\"8\"/></g><path d=\"M32 6 L32 58\" stroke=\"#22c55e\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M4 6 L32 6 M32 58 L60 58\" stroke=\"#22c55e\" stroke-width=\"2\" stroke-dasharray=\"3 2\"/></svg>",
+      "level": "andy",
+      "ex": "I floss between my teeth after I brush.",
+      "def": "A thin string. You use it to clean between your teeth."
+    },
+    {
+      "id": "sugar",
+      "en": "sugar",
+      "vi": "đường",
+      "pic": "<svg viewBox=\"0 0 64 64\"><g fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"2\"><rect x=\"8\" y=\"30\" width=\"22\" height=\"22\" rx=\"3\"/><rect x=\"34\" y=\"30\" width=\"22\" height=\"22\" rx=\"3\"/><rect x=\"21\" y=\"8\" width=\"22\" height=\"22\" rx=\"3\"/></g><g fill=\"#cbd5e1\"><circle cx=\"15\" cy=\"38\" r=\"1.5\"/><circle cx=\"24\" cy=\"45\" r=\"1.5\"/><circle cx=\"42\" cy=\"40\" r=\"1.5\"/><circle cx=\"49\" cy=\"46\" r=\"1.5\"/><circle cx=\"30\" cy=\"16\" r=\"1.5\"/><circle cx=\"36\" cy=\"23\" r=\"1.5\"/></g></svg>",
+      "level": "andy",
+      "ex": "Too much sugar is bad for your teeth.",
+      "def": "Something sweet in sweets, cakes and fizzy drinks."
+    },
+    {
+      "id": "babyteeth",
+      "en": "baby teeth",
+      "vi": "răng sữa",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 26 C5 12 12 10 16 12 C18 13 20 13 22 12 C26 10 33 12 31 26 L28 44 Q25 48 22 42 L19 30 L18 30 L15 42 Q12 48 9 44 Z\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M38 34 C37 26 41 24 44 25 C45 26 47 26 48 25 C51 24 55 26 54 34 L52 46 Q50 49 48 45 L46 38 L45 38 L43 45 Q41 49 39 46 Z\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"43\" cy=\"31\" r=\"1.2\" fill=\"#334155\"/><circle cx=\"49\" cy=\"31\" r=\"1.2\" fill=\"#334155\"/><path d=\"M43 35 q3 2 6 0\" stroke=\"#ec4899\" stroke-width=\"1.5\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "I lost two baby teeth this year.",
+      "def": "Your first 20 teeth. They fall out, and big teeth grow."
+    },
+    {
+      "id": "stain",
+      "en": "stain",
+      "vi": "vết ố, vết bẩn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"34\" rx=\"20\" ry=\"26\" fill=\"#fef9c3\" stroke=\"#a16207\" stroke-width=\"2\"/><g fill=\"#92400e\"><ellipse cx=\"24\" cy=\"24\" rx=\"6\" ry=\"4\"/><ellipse cx=\"38\" cy=\"38\" rx=\"8\" ry=\"5\"/><circle cx=\"26\" cy=\"46\" r=\"3\"/><circle cx=\"40\" cy=\"20\" r=\"2.5\"/></g></svg>",
+      "level": "andy",
+      "ex": "The fizzy drink left a brown stain on the egg.",
+      "def": "A dirty mark that is hard to clean."
+    },
+    {
+      "id": "gums",
+      "en": "gums",
+      "vi": "nướu, lợi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 14 Q32 4 60 14 L60 30 Q32 22 4 30 Z\" fill=\"#f472b6\"/><g fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"><rect x=\"8\" y=\"24\" width=\"10\" height=\"16\" rx=\"4\"/><rect x=\"20\" y=\"22\" width=\"11\" height=\"20\" rx=\"4\"/><rect x=\"33\" y=\"22\" width=\"11\" height=\"20\" rx=\"4\"/><rect x=\"46\" y=\"24\" width=\"10\" height=\"16\" rx=\"4\"/></g></svg>",
+      "level": "andy",
+      "ex": "Brush your teeth and your gums gently.",
+      "def": "The soft pink part of your mouth around your teeth."
+    },
+    {
+      "id": "acid",
+      "en": "acid",
+      "vi": "a-xít",
+      "pic": "🧪",
+      "level": "andy",
+      "ex": "Bacteria eat sugar and make acid.",
+      "def": "A sour liquid. Some acids can make tooth enamel weak."
+    },
+    {
+      "id": "smile",
+      "en": "smile",
+      "vi": "nụ cười / cười",
+      "pic": "😁",
+      "level": "amy",
+      "ex": "Smile! Show me your teeth!",
+      "def": "Your happy face with your teeth."
+    },
+    {
+      "id": "apple",
+      "en": "apple",
+      "vi": "quả táo",
+      "pic": "🍎",
+      "level": "amy",
+      "ex": "Apples are good for my teeth.",
+      "def": "A crunchy red or green fruit."
+    },
+    {
+      "id": "mouth",
+      "en": "mouth",
+      "vi": "cái miệng",
+      "pic": "👄",
+      "level": "amy",
+      "ex": "Open your mouth, please.",
+      "def": "You eat and talk with it."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Strong teeth, happy smile",
+      "paras": [
+        "Children have 20 baby teeth. When you are about six, they start to fall out and big teeth grow.",
+        "The outside of a tooth is called enamel. It is very hard, but sugar can hurt it. Bacteria in your mouth eat sugar and make acid.",
+        "The acid makes the enamel weak. Then you can get a cavity, a small hole that hurts.",
+        "So brush your teeth with toothpaste for two minutes, two times a day. Floss, eat less sugar and visit the dentist!"
+      ],
+      "fact": "Doctor fact: Tooth enamel is the hardest part of the human body – it is even harder than your bones!"
+    },
+    "amy": {
+      "title": "Brush, brush!",
+      "paras": [
+        "This is my mouth.",
+        "I have little teeth.",
+        "Brush, brush, brush!",
+        "Big smile!"
+      ],
+      "fact": "Với bé 4 tuổi: ba mẹ chải lại cho Amy sau khi bé tự chải, dùng lượng kem có fluor bằng hạt đậu, nhắc bé nhổ ra, không nuốt. Bật bài hát 2 phút để Amy chải đủ thời gian."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Parts of a tooth and how a cavity starts\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"95\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Inside a tooth</text><text x=\"270\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9a3412\">How a cavity starts</text><path d=\"M46 100 L54 176 Q58 188 64 176 L72 124 L78 124 L86 176 Q92 188 96 176 L104 100 Z\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><path d=\"M40 100 C36 58 50 44 62 48 C67 50 71 51 75 49 C79 51 83 50 88 48 C100 44 114 58 110 100 Z\" fill=\"#ffffff\" stroke=\"#38bdf8\" stroke-width=\"4\"/><path d=\"M50 98 C48 66 58 58 66 60 L84 60 C94 58 102 66 100 98 Z\" fill=\"#fef3c7\"/><rect x=\"28\" y=\"104\" width=\"94\" height=\"32\" rx=\"10\" fill=\"#f472b6\" opacity=\"0.85\"/><ellipse cx=\"96\" cy=\"64\" rx=\"6\" ry=\"5\" fill=\"#78350f\"/><g stroke=\"#475569\" stroke-width=\"1.5\"><line x1=\"110\" y1=\"56\" x2=\"146\" y2=\"50\"/><line x1=\"102\" y1=\"66\" x2=\"146\" y2=\"80\"/><line x1=\"122\" y1=\"120\" x2=\"146\" y2=\"120\"/><line x1=\"94\" y1=\"168\" x2=\"146\" y2=\"166\"/></g><text x=\"150\" y=\"54\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">enamel</text><text x=\"150\" y=\"84\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">cavity</text><text x=\"150\" y=\"124\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be185d\">gums</text><text x=\"150\" y=\"170\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">root</text><rect x=\"205\" y=\"36\" width=\"130\" height=\"26\" rx=\"8\" fill=\"#fde68a\"/><text x=\"270\" y=\"53\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">Sugar on teeth</text><rect x=\"205\" y=\"84\" width=\"130\" height=\"26\" rx=\"8\" fill=\"#bbf7d0\"/><text x=\"270\" y=\"101\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Bacteria eat sugar</text><rect x=\"205\" y=\"132\" width=\"130\" height=\"26\" rx=\"8\" fill=\"#fed7aa\"/><text x=\"270\" y=\"149\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9a3412\">They make acid</text><rect x=\"205\" y=\"180\" width=\"130\" height=\"26\" rx=\"8\" fill=\"#fecaca\"/><text x=\"270\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7f1d1d\">Acid makes a cavity</text><g stroke=\"#64748b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M270 64 L270 81 M265 76 L270 82 L275 76\"/><path d=\"M270 112 L270 129 M265 124 L270 130 L275 124\"/><path d=\"M270 160 L270 177 M265 172 L270 178 L275 172\"/></g><text x=\"170\" y=\"224\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Brush 2 times a day + less sugar = strong teeth</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what will the egg look like after one night in cola? What about the egg in water? Guess first, then look tomorrow!",
+      "Compare: which is better for your teeth – water, milk or a fizzy drink? Why?",
+      "Explain: why should we brush our teeth before we go to bed? Because …"
+    ],
+    "amy": [
+      "Show me your big smile! How many teeth can we count?",
+      "Apple or sweets? Which one is good for your teeth?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "tooth",
+          "brush",
+          "toothpaste",
+          "smile",
+          "apple",
+          "mouth"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the tooth!",
+        "vi": "Chạm vỡ bong bóng có cái răng",
+        "target": "tooth",
+        "others": [
+          "🍎",
+          "🍬",
+          "👄",
+          "😁",
+          "🥛"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "tooth",
+          "brush",
+          "smile",
+          "apple"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Happy teeth or sad teeth?",
+        "vi": "Kéo hình vào giỏ RĂNG VUI (tốt) hoặc RĂNG BUỒN (không tốt)",
+        "cats": [
+          {
+            "id": "happy",
+            "label": "happy teeth",
+            "pic": "😁"
+          },
+          {
+            "id": "sad",
+            "label": "sad teeth",
+            "pic": "😢"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "happy"
+          },
+          {
+            "pic": "🥕",
+            "label": "carrot",
+            "cat": "happy"
+          },
+          {
+            "pic": "🥛",
+            "label": "milk",
+            "cat": "happy"
+          },
+          {
+            "pic": "🍬",
+            "label": "sweets",
+            "cat": "sad"
+          },
+          {
+            "pic": "🍭",
+            "label": "lollipop",
+            "cat": "sad"
+          },
+          {
+            "pic": "🥤",
+            "label": "fizzy drink",
+            "cat": "sad"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👄",
+            "say": "Open your mouth! Ahhh!"
+          },
+          {
+            "pic": "🪥",
+            "say": "Brush, brush, brush your teeth!"
+          },
+          {
+            "pic": "😁",
+            "say": "Show me a big smile!"
+          },
+          {
+            "pic": "🍎",
+            "say": "Crunch, crunch! Bite an apple!"
+          },
+          {
+            "pic": "💦",
+            "say": "Spit it out! Ptoo!"
+          },
+          {
+            "pic": "👏",
+            "say": "Clean teeth! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "tooth",
+          "brush",
+          "toothpaste",
+          "dentist",
+          "enamel",
+          "cavity",
+          "floss",
+          "sugar",
+          "babyteeth",
+          "stain",
+          "gums",
+          "acid"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Brush like a dentist",
+        "vi": "Chạm theo đúng thứ tự đánh răng",
+        "steps": [
+          {
+            "pic": "🪥",
+            "t": "Put a pea-size dot of toothpaste on your brush."
+          },
+          {
+            "pic": "😁",
+            "t": "Brush the outside of your teeth in small circles."
+          },
+          {
+            "pic": "👄",
+            "t": "Brush the inside and the tops of your teeth."
+          },
+          {
+            "pic": "⏱️",
+            "t": "Keep brushing for two minutes."
+          },
+          {
+            "pic": "💦",
+            "t": "Spit out the toothpaste."
+          },
+          {
+            "pic": "✨",
+            "t": "Smile! Your teeth are clean and strong."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is a doctor who looks after your teeth.",
+            "a": "dentist"
+          },
+          {
+            "s": "The hard, white outside of a tooth is called ___ .",
+            "a": "enamel"
+          },
+          {
+            "s": "Bacteria eat ___ and make acid.",
+            "a": "sugar"
+          },
+          {
+            "s": "A ___ is a small hole in a tooth.",
+            "a": "cavity"
+          },
+          {
+            "s": "Use ___ to clean between your teeth.",
+            "a": "floss"
+          },
+          {
+            "s": "I ___ my teeth two times a day.",
+            "a": "brush"
+          },
+          {
+            "s": "The cola left a brown ___ on the egg.",
+            "a": "stain"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Tooth detective",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Enamel is the hardest part of your body.",
+            "a": true,
+            "why": "It is even harder than bone."
+          },
+          {
+            "s": "Children have 32 baby teeth.",
+            "a": false,
+            "why": "Children have 20 baby teeth. Adults have 32 teeth."
+          },
+          {
+            "s": "Bacteria eat sugar and make acid.",
+            "a": true,
+            "why": "The acid makes enamel weak and can make a cavity."
+          },
+          {
+            "s": "You should brush your teeth for ten seconds.",
+            "a": false,
+            "why": "Brush for two minutes, two times a day."
+          },
+          {
+            "s": "Fizzy drinks are good for your teeth.",
+            "a": false,
+            "why": "They have lots of sugar and acid. Water is better."
+          },
+          {
+            "s": "You should visit the dentist even when your teeth do not hurt.",
+            "a": true,
+            "why": "The dentist can find small problems early, so go two times a year."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Good or bad for teeth?",
+        "vi": "Thói quen tốt hay không tốt cho răng?",
+        "cats": [
+          {
+            "id": "good",
+            "label": "good for teeth",
+            "pic": "😁"
+          },
+          {
+            "id": "bad",
+            "label": "bad for teeth",
+            "pic": "🦷"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🪥",
+            "label": "brush two times a day",
+            "cat": "good"
+          },
+          {
+            "pic": "🧵",
+            "label": "floss between teeth",
+            "cat": "good"
+          },
+          {
+            "pic": "💧",
+            "label": "drink water",
+            "cat": "good"
+          },
+          {
+            "pic": "🧀",
+            "label": "eat cheese and milk",
+            "cat": "good"
+          },
+          {
+            "pic": "🍬",
+            "label": "eat lots of sweets",
+            "cat": "bad"
+          },
+          {
+            "pic": "🥤",
+            "label": "drink fizzy drinks every day",
+            "cat": "bad"
+          },
+          {
+            "pic": "🍭",
+            "label": "eat a lollipop in bed",
+            "cat": "bad"
+          },
+          {
+            "pic": "🧊",
+            "label": "bite hard ice",
+            "cat": "bad"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "dentist",
+          "enamel",
+          "cavity",
+          "floss",
+          "sugar",
+          "stain"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "tooth",
+          "brush",
+          "enamel",
+          "cavity",
+          "floss",
+          "sugar",
+          "gums",
+          "acid"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Egg in a fizzy drink (eggshell = tooth enamel)",
+    "kind": "Thí nghiệm khoa học",
+    "time": "15 phút chuẩn bị + ngâm 1 đêm + 15 phút hôm sau",
+    "materials": [
+      "2 quả trứng gà luộc chín, vỏ trắng/nhạt màu (ba mẹ luộc trước, để nguội)",
+      "2 cốc/ly trong suốt",
+      "Nước ngọt có ga màu sẫm (cô-ca/pepsi) và nước lọc",
+      "Bàn chải đánh răng cũ + kem đánh răng",
+      "Bút lông, giấy dán nhãn \"cola\" / \"water\"",
+      "Thước kẻ, giấy ghi kết quả, đĩa và khăn lau"
+    ],
+    "steps": [
+      {
+        "en": "Look at the eggs. The eggshell is hard and white, a bit like the enamel on your teeth.",
+        "vi": "Quan sát vỏ trứng: cứng, trắng, có canxi – giống men răng."
+      },
+      {
+        "en": "Label two cups: cola and water. Predict: what will happen to each egg?",
+        "vi": "Dán nhãn 2 cốc \"cola\" và \"water\". Đoán xem mỗi quả trứng sẽ ra sao."
+      },
+      {
+        "en": "Put one egg in each cup. Pour in the drinks until the eggs are covered. Leave them overnight.",
+        "vi": "Thả mỗi quả trứng vào một cốc, rót đến ngập trứng, để qua đêm."
+      },
+      {
+        "en": "The next day, take the eggs out. Compare them. The cola egg has a brown stain!",
+        "vi": "Hôm sau vớt trứng ra so sánh – trứng ngâm cô-ca bị ố nâu."
+      },
+      {
+        "en": "Brush the brown egg with toothpaste for two minutes. Does the stain come off?",
+        "vi": "Dùng bàn chải và kem đánh răng chải trứng nâu trong 2 phút – vết ố có hết không?"
+      },
+      {
+        "en": "Think: what do sugary, fizzy drinks do to your teeth? Why do we brush?",
+        "vi": "Suy nghĩ: nước ngọt có ga làm gì với răng? Vì sao cần đánh răng?"
+      }
+    ],
+    "andyExtra": "Andy: (1) Chấm điểm màu vỏ trứng từ 1 (trắng) đến 5 (nâu đậm) trước ngâm, sau ngâm và sau khi chải 2 phút – ghi bảng predict / result. (2) Thêm: chải 1 phút rồi chấm điểm, chải thêm 1 phút rồi chấm lại – chải lâu hơn có sạch hơn không? (3) Đọc nhãn chai nước ngọt cùng ba mẹ: 1 lon 330 ml có khoảng 35 g đường ≈ 8–9 muỗng cà phê – đếm muỗng đường ra đĩa để thấy tận mắt.",
+    "amyExtra": "Amy: chỉ vào từng quả trứng và nói \"Brown egg!\" / \"White egg!\"; cầm bàn chải chải trứng cùng anh và hát \"Brush, brush, brush!\"; tối đó đếm răng của mình trong gương với ba mẹ.",
+    "phrases": [
+      "When I left the egg in cola, it turned ___ .",
+      "The egg in water stayed ___ .",
+      "I brush my teeth because sugar and acid can make ___ ."
+    ],
+    "safety": "Ba mẹ luộc trứng, bé không đứng gần bếp nóng. Không ăn trứng và không uống nước sau thí nghiệm; đổ bỏ và rửa cốc. Dùng bàn chải cũ riêng cho thí nghiệm, không dùng lại để đánh răng. Đặt cốc ở chỗ Amy không với tới qua đêm; lau khô nếu đổ nước ra sàn.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about my teeth and how to keep them strong.",
+      "Children have 20 baby teeth, and big teeth grow when they fall out.",
+      "The hard, white outside of a tooth is called enamel.",
+      "Bacteria in my mouth eat sugar and make acid, so I can get a cavity.",
+      "In my experiment, I left one egg in cola and one egg in water overnight.",
+      "The cola egg had a brown stain, but the water egg stayed white!",
+      "When I brushed the egg with toothpaste, the stain got lighter.",
+      "So I brush for two minutes, two times a day, I floss, and I visit the dentist.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about my teeth.",
+      "This is my mouth. I have little teeth.",
+      "I brush, brush, brush!",
+      "Apples are good. Big smile!",
+      "Thank you!"
+    ]
+  },
+  "next": "Water cycle — mưa trong lọ (kem cạo râu + màu thực phẩm)",
+  "plan": [],
+  "log": []
+}

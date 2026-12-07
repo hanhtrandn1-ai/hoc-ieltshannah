@@ -1,0 +1,595 @@
+{
+  "date": "2027-02-27",
+  "dayLabel": "Thứ Bảy · 27/02/2027",
+  "strand": "Young Engineer",
+  "topic": "Computers and coding",
+  "topicVi": "Máy tính và lập trình",
+  "session": "1 buổi",
+  "bigQuestion": "How do we give instructions to a computer?",
+  "bigQuestionVi": "Làm sao chúng ta ra lệnh cho máy tính?",
+  "clil": {
+    "content": "Máy tính rất nhanh nhưng không tự nghĩ: nó chỉ làm đúng các lệnh (instruction) con người viết ra. Viết lệnh cho máy tính gọi là lập trình (coding); một bộ lệnh hoàn chỉnh là chương trình (program). Lệnh phải rõ ràng và đúng thứ tự (sequence). Khi cần lặp lại một việc nhiều lần, ta dùng vòng lặp (loop) cho ngắn gọn. Lỗi trong chương trình gọi là bug; tìm và sửa lỗi gọi là debug. Ta đưa lệnh vào máy tính qua bàn phím (keyboard), chuột (mouse) và xem kết quả trên màn hình (screen).",
+    "communication": "First go up, then turn right. / We used a loop because it was shorter. / There was a bug in my code, so I fixed it.",
+    "cognition": "Viết dãy lệnh mũi tên đúng thứ tự để đưa đồ chơi tới đích; dự đoán đồ chơi dừng ở đâu trước khi chạy; tìm và sửa lỗi (debug); so sánh chương trình dài và chương trình dùng vòng lặp; đếm số lệnh, tìm đường ngắn nhất.",
+    "culture": "Máy tính có ở khắp nơi: điện thoại, máy giặt, đèn giao thông, máy chụp X-quang ở bệnh viện, máy ATM. Lập trình viên viết chương trình cho tất cả những máy đó. Từ \"bug\" (con bọ) có từ thời máy tính đời đầu – năm 1947 các kỹ sư tìm thấy một con bướm đêm thật bị kẹt trong máy tính!"
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What is a bug?\" / \"Why must instructions be in the right order?\" Với Amy: hát bài trái – phải và làm động tác theo.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz (Dr. Binocs): How do computers work?",
+        "q": "Dr Binocs how do computers work"
+      },
+      {
+        "label": "Code.org: What is coding? (cho trẻ em)",
+        "q": "code.org what is coding for kids"
+      },
+      {
+        "label": "Crash Course Kids / BBC: Sequence and loops",
+        "q": "algorithm sequence loop for kids video"
+      },
+      {
+        "label": "Bài hát trái phải (cho Amy)",
+        "q": "Left and Right song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "First the toy goes up, and then it turns right.",
+      "We used a loop because the program was shorter.",
+      "There was a bug in my code, so I changed one arrow."
+    ],
+    "amy": [
+      "Go!",
+      "Stop!",
+      "Click the mouse!"
+    ]
+  },
+  "words": [
+    {
+      "id": "computer",
+      "en": "computer",
+      "vi": "máy tính",
+      "pic": "💻",
+      "level": "both",
+      "def": "A machine that stores information and follows instructions very fast.",
+      "ex": "A computer follows our instructions."
+    },
+    {
+      "id": "code",
+      "en": "code",
+      "vi": "mã lệnh / viết mã",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"8\" width=\"56\" height=\"48\" rx=\"6\" fill=\"#1e293b\"/><path d=\"M22 22 L12 32 L22 42 M42 22 L52 32 L42 42\" stroke=\"#4ade80\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M36 18 L28 46\" stroke=\"#facc15\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Instructions written in a special language for a computer.",
+      "ex": "I wrote code with arrow cards."
+    },
+    {
+      "id": "instruction",
+      "en": "instruction",
+      "vi": "lệnh, chỉ dẫn",
+      "pic": "📋",
+      "level": "andy",
+      "def": "Words that tell you what to do.",
+      "ex": "A computer needs clear instructions."
+    },
+    {
+      "id": "sequence",
+      "en": "sequence",
+      "vi": "trình tự, thứ tự",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"22\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"23\" y=\"22\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"44\" y=\"22\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"2\"/><circle cx=\"11\" cy=\"31\" r=\"3\" fill=\"#1d4ed8\"/><circle cx=\"29\" cy=\"31\" r=\"3\" fill=\"#15803d\"/><circle cx=\"35\" cy=\"31\" r=\"3\" fill=\"#15803d\"/><circle cx=\"47\" cy=\"31\" r=\"2.5\" fill=\"#a16207\"/><circle cx=\"53\" cy=\"31\" r=\"2.5\" fill=\"#a16207\"/><circle cx=\"59\" cy=\"31\" r=\"2.5\" fill=\"#a16207\"/><path d=\"M8 50 H56 M50 45 l6 5 l-6 5\" stroke=\"#475569\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Things in the right order, one after another.",
+      "ex": "The arrows must be in the right sequence."
+    },
+    {
+      "id": "loop",
+      "en": "loop",
+      "vi": "vòng lặp",
+      "pic": "🔁",
+      "level": "andy",
+      "def": "An instruction that repeats something again and again.",
+      "ex": "Use a loop: go up three times."
+    },
+    {
+      "id": "bug",
+      "en": "bug",
+      "vi": "lỗi (trong chương trình); con bọ",
+      "pic": "🐞",
+      "level": "andy",
+      "def": "A mistake in a computer program.",
+      "ex": "My toy went the wrong way because there was a bug."
+    },
+    {
+      "id": "screen",
+      "en": "screen",
+      "vi": "màn hình",
+      "pic": "🖥️",
+      "level": "both",
+      "def": "The flat part of a computer that shows pictures and words.",
+      "ex": "Look at the screen."
+    },
+    {
+      "id": "keyboard",
+      "en": "keyboard",
+      "vi": "bàn phím",
+      "pic": "⌨️",
+      "level": "andy",
+      "def": "The part with letter keys that you press to type.",
+      "ex": "I typed my name on the keyboard."
+    },
+    {
+      "id": "mouse",
+      "en": "mouse",
+      "vi": "con chuột (máy tính)",
+      "pic": "🖱️",
+      "level": "both",
+      "def": "A small tool you move and click to choose things on the screen.",
+      "ex": "Click the mouse to start the game."
+    },
+    {
+      "id": "program",
+      "en": "program",
+      "vi": "chương trình",
+      "pic": "🧑‍💻",
+      "level": "andy",
+      "def": "A list of instructions that tells a computer what to do.",
+      "ex": "My program had six commands."
+    },
+    {
+      "id": "arrow",
+      "en": "arrow",
+      "vi": "mũi tên",
+      "pic": "➡️",
+      "level": "amy",
+      "def": "A sign that shows which way to go.",
+      "ex": "Follow the arrow!"
+    },
+    {
+      "id": "go",
+      "en": "go",
+      "vi": "đi",
+      "pic": "🟢",
+      "level": "amy",
+      "def": "Start to move. Green means go!",
+      "ex": "Ready, steady, go!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Talking to computers",
+      "paras": [
+        "A computer is very fast, but it cannot think by itself. It follows instructions.",
+        "We write instructions in code. A list of instructions is a program. The instructions must be in the right sequence.",
+        "When we want to do something again and again, we use a loop. It makes the program shorter.",
+        "A mistake in a program is called a bug. Coders find the bug and fix it. Then the program works!"
+      ],
+      "fact": "Science fact: In 1947, engineers found a real moth stuck inside a computer. They taped it in their notebook and wrote \"First actual case of bug being found\"!"
+    },
+    "amy": {
+      "title": "Follow the arrow",
+      "paras": [
+        "This is a computer.",
+        "Look at the screen.",
+        "Click the mouse!",
+        "Follow the arrow. Go!"
+      ],
+      "fact": "Ba mẹ đặt thẻ mũi tên trên sàn, Amy nhảy theo hướng mũi tên và hô \"Go!\" – \"Stop!\". Cho con chỉ vào màn hình, chuột trên máy tính thật và gọi tên."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A 4 by 4 grid. A toy starts bottom left and reaches a star top right with the code up, up, up, right, right, right\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f8fafc\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">Coding: guide the toy to the star</text><rect x=\"20\" y=\"40\" width=\"160\" height=\"160\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"40\" x2=\"20\" y2=\"200\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"40\" x2=\"180\" y2=\"40\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"200\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"80\" x2=\"180\" y2=\"80\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"100\" y1=\"40\" x2=\"100\" y2=\"200\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"120\" x2=\"180\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"40\" x2=\"140\" y2=\"200\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"160\" x2=\"180\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"200\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"200\" x2=\"180\" y2=\"200\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><path d=\"M40 180 V60 H160\" stroke=\"#f97316\" stroke-width=\"3\" stroke-dasharray=\"6 4\" fill=\"none\"/><circle cx=\"40\" cy=\"180\" r=\"12\" fill=\"#ef4444\"/><circle cx=\"36\" cy=\"177\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"44\" cy=\"177\" r=\"2\" fill=\"#ffffff\"/><path d=\"M160 46 L164 56 L175 56 L166 63 L169 74 L160 67 L151 74 L154 63 L145 56 L156 56 Z\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"1.5\"/><text x=\"40\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">START</text><text x=\"160\" y=\"35\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">GOAL</text><text x=\"200\" y=\"52\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">My code:</text><rect x=\"200\" y=\"60\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M215 84 V67 M208 73 l7 -7 l7 7\" stroke=\"#1d4ed8\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"236\" y=\"60\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M251 84 V67 M244 73 l7 -7 l7 7\" stroke=\"#1d4ed8\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"272\" y=\"60\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M287 84 V67 M280 73 l7 -7 l7 7\" stroke=\"#1d4ed8\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"200\" y=\"100\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><path d=\"M206 115 H223 M217 108 l7 7 l-7 7\" stroke=\"#15803d\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"236\" y=\"100\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><path d=\"M242 115 H259 M253 108 l7 7 l-7 7\" stroke=\"#15803d\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"272\" y=\"100\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><path d=\"M278 115 H295 M289 108 l7 7 l-7 7\" stroke=\"#15803d\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"200\" y=\"150\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c3aed\">Loop:</text><text x=\"200\" y=\"164\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c3aed\">repeat 3 times: up</text><text x=\"200\" y=\"178\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c3aed\">repeat 3 times: right</text><text x=\"200\" y=\"200\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#dc2626\">Bug? Find it, fix it!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: read the code ↑ ↑ → → ↓. Where will the toy stop? Point to it before you test!",
+      "Compare: which program is better – six arrow cards, or a loop \"repeat 3 times: up\" + \"repeat 3 times: right\"? Why?",
+      "Explain: why does a computer do the wrong thing when there is a bug? Because …"
+    ],
+    "amy": [
+      "Which way is the arrow? Show me with your hand!",
+      "Where is the mouse? Click, click!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "computer",
+          "mouse",
+          "screen",
+          "arrow",
+          "go"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the mice!",
+        "vi": "Chạm vỡ bong bóng có con chuột máy tính",
+        "target": "mouse",
+        "others": [
+          "💻",
+          "🖥️",
+          "➡️",
+          "🟢",
+          "⌨️"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "computer",
+          "mouse",
+          "screen",
+          "arrow"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Go or stop?",
+        "vi": "Kéo hình vào giỏ ĐI hoặc DỪNG",
+        "cats": [
+          {
+            "id": "go",
+            "label": "go",
+            "pic": "🟢"
+          },
+          {
+            "id": "stop",
+            "label": "stop",
+            "pic": "🔴"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🟢",
+            "label": "green light",
+            "cat": "go"
+          },
+          {
+            "pic": "➡️",
+            "label": "arrow",
+            "cat": "go"
+          },
+          {
+            "pic": "🏃",
+            "label": "run",
+            "cat": "go"
+          },
+          {
+            "pic": "🛑",
+            "label": "stop sign",
+            "cat": "stop"
+          },
+          {
+            "pic": "🔴",
+            "label": "red light",
+            "cat": "stop"
+          },
+          {
+            "pic": "✋",
+            "label": "hand up: stop",
+            "cat": "stop"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Be the robot toy",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "⬆️",
+            "say": "Go forward! One, two, three!"
+          },
+          {
+            "pic": "⬅️",
+            "say": "Turn left!"
+          },
+          {
+            "pic": "➡️",
+            "say": "Turn right!"
+          },
+          {
+            "pic": "🔁",
+            "say": "Jump, jump, jump! Again!"
+          },
+          {
+            "pic": "🛑",
+            "say": "Stop!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "computer",
+          "code",
+          "instruction",
+          "sequence",
+          "loop",
+          "bug",
+          "screen",
+          "keyboard",
+          "mouse",
+          "program"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Debug your program",
+        "vi": "Chạm theo đúng thứ tự viết và sửa chương trình",
+        "steps": [
+          {
+            "pic": "🎯",
+            "t": "Look at the grid and find the goal."
+          },
+          {
+            "pic": "➡️",
+            "t": "Plan the path and lay the arrow cards in order."
+          },
+          {
+            "pic": "🤔",
+            "t": "Predict where the toy will stop."
+          },
+          {
+            "pic": "▶️",
+            "t": "Run the program: move the toy one card at a time."
+          },
+          {
+            "pic": "🐞",
+            "t": "The toy stops in the wrong square, so find the bug."
+          },
+          {
+            "pic": "🔧",
+            "t": "Fix the card and run it again. It works!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ follows our instructions very fast.",
+            "a": "computer"
+          },
+          {
+            "s": "A mistake in a program is called a ___ .",
+            "a": "bug"
+          },
+          {
+            "s": "Use a ___ to repeat the same instruction three times.",
+            "a": "loop"
+          },
+          {
+            "s": "The arrows must be in the right ___ .",
+            "a": "sequence"
+          },
+          {
+            "s": "I typed my name on the ___ .",
+            "a": "keyboard"
+          },
+          {
+            "s": "Click the ___ to start the game.",
+            "a": "mouse"
+          },
+          {
+            "s": "A list of instructions is a ___ .",
+            "a": "program"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Coder check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A computer can think by itself without a program.",
+            "a": false,
+            "why": "A computer only follows the instructions in a program."
+          },
+          {
+            "s": "The order of instructions is important.",
+            "a": true,
+            "why": "A computer does the steps one by one. In the wrong order, a program may not work, like putting on shoes before socks!"
+          },
+          {
+            "s": "A loop repeats instructions.",
+            "a": true,
+            "why": "\"Repeat 3 times: up\" is a loop. It makes code shorter."
+          },
+          {
+            "s": "A bug in a program is always a real insect.",
+            "a": false,
+            "why": "Usually a bug is a mistake in the code. Only once was it a real moth!"
+          },
+          {
+            "s": "We see pictures and words on the screen.",
+            "a": true,
+            "why": "The screen shows us what the computer is doing."
+          },
+          {
+            "s": "Coders never make mistakes.",
+            "a": false,
+            "why": "Everyone makes bugs. Good coders test their code and fix the bugs."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Input or output?",
+        "vi": "Bộ phận này để ĐƯA LỆNH VÀO hay HIỆN KẾT QUẢ RA?",
+        "cats": [
+          {
+            "id": "in",
+            "label": "input: we tell the computer",
+            "pic": "⌨️"
+          },
+          {
+            "id": "out",
+            "label": "output: the computer shows us",
+            "pic": "🖥️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "⌨️",
+            "label": "keyboard",
+            "cat": "in"
+          },
+          {
+            "pic": "🖱️",
+            "label": "mouse",
+            "cat": "in"
+          },
+          {
+            "pic": "🎤",
+            "label": "microphone",
+            "cat": "in"
+          },
+          {
+            "pic": "📷",
+            "label": "camera",
+            "cat": "in"
+          },
+          {
+            "pic": "🖥️",
+            "label": "screen",
+            "cat": "out"
+          },
+          {
+            "pic": "🔊",
+            "label": "speaker",
+            "cat": "out"
+          },
+          {
+            "pic": "🖨️",
+            "label": "printer",
+            "cat": "out"
+          },
+          {
+            "pic": "🎧",
+            "label": "headphones",
+            "cat": "out"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "computer",
+          "loop",
+          "bug",
+          "keyboard",
+          "mouse",
+          "sequence"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "code",
+          "loop",
+          "bug",
+          "screen",
+          "mouse",
+          "computer",
+          "program",
+          "keyboard"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Unplugged coding: arrow cards on a grid",
+    "kind": "Làm thủ công",
+    "time": "30–35 phút",
+    "materials": [
+      "1 tờ giấy to kẻ ô 5×5 (mỗi ô khoảng 5 cm) hoặc kẻ ô bằng băng dính trên sàn nhà",
+      "Bìa cứng cắt thành 15–20 thẻ nhỏ, vẽ mũi tên ↑ → ↓ ←",
+      "Thêm vài thẻ \"repeat 2×\", \"repeat 3×\" (vòng lặp)",
+      "1 đồ chơi nhỏ (xe, thú bông mini) làm \"robot\"",
+      "Vài đồ vật làm chướng ngại vật (cục tẩy, nắp chai) và 1 ngôi sao giấy làm đích"
+    ],
+    "steps": [
+      {
+        "en": "Draw a 5×5 grid. Put the toy on START and a paper star on the GOAL.",
+        "vi": "Kẻ bảng 5×5, đặt đồ chơi ở ô START và ngôi sao ở ô GOAL."
+      },
+      {
+        "en": "Cut cards and draw arrows: up, down, left, right. Each arrow = move one square.",
+        "vi": "Cắt thẻ và vẽ mũi tên lên, xuống, trái, phải. Mỗi mũi tên = đi 1 ô."
+      },
+      {
+        "en": "Write your program: lay the arrow cards in a line, in the right sequence.",
+        "vi": "Viết chương trình: xếp thẻ mũi tên thành hàng theo đúng thứ tự."
+      },
+      {
+        "en": "Run the program: move the toy one square for each card. Did it reach the star?",
+        "vi": "Chạy chương trình: mỗi thẻ đi 1 ô. Đồ chơi có tới ngôi sao không?"
+      },
+      {
+        "en": "Add obstacles. If the toy hits one, find the bug and fix it.",
+        "vi": "Thêm chướng ngại vật. Nếu đồ chơi đụng vào, tìm lỗi và sửa."
+      },
+      {
+        "en": "Make it shorter with loop cards: \"repeat 3 times\" + one arrow.",
+        "vi": "Rút gọn chương trình bằng thẻ vòng lặp: \"repeat 3 times\" + 1 mũi tên."
+      }
+    ],
+    "andyExtra": "Andy: ghi lại mỗi chương trình: số thẻ khi chưa dùng vòng lặp và số thẻ khi dùng vòng lặp – tiết kiệm được mấy thẻ? Đếm có bao nhiêu đường khác nhau đi tới đích với đúng 6 bước. Sau đó Andy viết code cho Amy và ba mẹ chạy thử.",
+    "amyExtra": "Amy: làm \"robot\" đi trên các ô lớn kẻ bằng băng dính trên sàn – anh Andy giơ thẻ mũi tên, Amy bước 1 ô và hô \"Go!\", gặp thẻ dừng thì hô \"Stop!\".",
+    "phrases": [
+      "First ___, then ___.",
+      "My program has ___ cards, but with a loop it has ___ cards.",
+      "The bug was ___, so I changed it to ___."
+    ],
+    "safety": "Ba mẹ cắt bìa bằng kéo/dao rọc giấy. Chướng ngại vật nhỏ (nắp chai, cục tẩy) – không để Amy cho vào miệng, cất ngay sau khi chơi. Dán băng dính trên sàn chắc chắn để không trượt ngã; bóc băng dính ra sau khi chơi.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about computers and coding.",
+      "A computer is very fast, but it only follows instructions.",
+      "A list of instructions is called a program.",
+      "I made a grid and arrow cards, and I wrote code for my toy.",
+      "The arrows must be in the right sequence, or the toy goes the wrong way.",
+      "My toy hit an eraser, so there was a bug, and I fixed it.",
+      "Then I used a loop to make my program shorter.",
+      "When I grow up, I can write programs for computers in hospitals.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about computers.",
+      "This is a computer.",
+      "Click the mouse!",
+      "Follow the arrow. Go!",
+      "Thank you!"
+    ]
+  },
+  "next": "Balance (Little Doctor) — Giữ thăng bằng: thử thách đứng một chân, Andy bấm giờ",
+  "plan": [],
+  "log": []
+}

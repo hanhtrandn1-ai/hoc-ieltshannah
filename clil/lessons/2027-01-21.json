@@ -1,0 +1,608 @@
+{
+  "date": "2027-01-21",
+  "dayLabel": "Thứ Năm · 21/01/2027",
+  "strand": "Little Doctor",
+  "topic": "Colds and flu",
+  "topicVi": "Cảm lạnh và cúm",
+  "session": "1 buổi",
+  "bigQuestion": "Why do we catch colds?",
+  "bigQuestionVi": "Vì sao chúng ta bị cảm lạnh?",
+  "clil": {
+    "content": "Cảm lạnh (cold) và cúm (flu) do VIRUS gây ra – virus còn nhỏ hơn vi khuẩn rất nhiều. Khi người bệnh ho (cough) hoặc hắt hơi (sneeze), hàng nghìn giọt nước li ti chứa virus bay ra xa hơn 1–2 mét, rơi lên tay, đồ chơi, tay nắm cửa. Ta chạm vào rồi đưa tay lên mũi, miệng, mắt là virus vào cơ thể. Triệu chứng: sổ mũi, đau họng, ho; cúm thường nặng hơn (sốt cao, đau mỏi người). Cơ thể tự chống lại virus trong khoảng 1 tuần: cần nghỉ ngơi (rest), uống nước. Kháng sinh không diệt được virus cảm lạnh. Ngăn lây lan (spread): che miệng bằng khăn giấy hoặc khuỷu tay, rửa tay bằng xà phòng 20 giây.",
+    "communication": "When you sneeze, tiny drops fly very far. / The paper with the tissue had fewer spots than the paper without a tissue. / We use a tissue because it stops germs spreading.",
+    "cognition": "Dự đoán giọt nước bay xa bao nhiêu khi \"hắt hơi\" (xịt) có và không có khăn giấy; đo khoảng cách và đếm số chấm màu; so sánh hai tờ giấy; giải thích vì sao phải che miệng khi ho; phân loại việc làm giúp ngăn lây bệnh / làm bệnh lây.",
+    "culture": "Ở Việt Nam, mùa lạnh và lúc giao mùa nhiều bạn bị cảm. Ông bà hay nấu cháo hành, xông lá – nhưng bác sĩ nhắc điều quan trọng nhất là nghỉ ngơi, uống đủ nước, rửa tay, đeo khẩu trang khi bị ho, và đi khám nếu sốt cao. Ở trường, các bạn được dạy hắt hơi vào khuỷu tay. Hằng năm nhiều người tiêm vắc-xin cúm để phòng bệnh."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"How do cold viruses spread?\" / \"What should you do when you sneeze?\" Với Amy: hát bài rửa tay và làm động tác xoa tay theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Common cold",
+        "q": "Dr Binocs common cold Peekaboo Kidz"
+      },
+      {
+        "label": "SciShow Kids: Why do we sneeze?",
+        "q": "SciShow Kids why do we sneeze"
+      },
+      {
+        "label": "Crash Course Kids / Germs spread",
+        "q": "how germs spread for kids sneeze experiment"
+      },
+      {
+        "label": "Bài hát rửa tay (cho Amy)",
+        "q": "wash your hands song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When you sneeze, tiny drops fly very far.",
+      "The paper with the tissue had fewer spots than the paper without a tissue.",
+      "We use a tissue because it stops germs spreading."
+    ],
+    "amy": [
+      "Atchoo! Tissue, please!",
+      "Wash your hands.",
+      "I need to rest."
+    ]
+  },
+  "words": [
+    {
+      "id": "cold",
+      "en": "cold",
+      "vi": "cảm lạnh",
+      "pic": "🤧",
+      "level": "andy",
+      "ex": "I have a cold, so I need lots of tissues.",
+      "def": "A common illness. You have a runny nose and you sneeze."
+    },
+    {
+      "id": "flu",
+      "en": "flu",
+      "vi": "bệnh cúm",
+      "pic": "🤒",
+      "level": "andy",
+      "ex": "When I had the flu, I stayed in bed.",
+      "def": "An illness like a bad cold. You feel hot and tired."
+    },
+    {
+      "id": "virus",
+      "en": "virus",
+      "vi": "vi-rút",
+      "pic": "🦠",
+      "level": "andy",
+      "ex": "A virus gives you a cold.",
+      "def": "A very, very tiny germ. It can make you ill."
+    },
+    {
+      "id": "cough",
+      "en": "cough",
+      "vi": "ho",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"24\" cy=\"32\" r=\"16\" fill=\"#fcd9b6\"/><circle cx=\"19\" cy=\"28\" r=\"2\" fill=\"#1f2937\"/><circle cx=\"29\" cy=\"28\" r=\"2\" fill=\"#1f2937\"/><circle cx=\"30\" cy=\"40\" r=\"4\" fill=\"#7f1d1d\"/><path d=\"M40 34 q6 -4 10 0 M42 42 q8 -2 14 4 M42 26 q8 -4 14 -2\" stroke=\"#94a3b8\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "both",
+      "ex": "Cover your mouth when you cough.",
+      "def": "Push air out of your mouth with a loud noise."
+    },
+    {
+      "id": "sneeze",
+      "en": "sneeze",
+      "vi": "hắt hơi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"22\" cy=\"32\" r=\"16\" fill=\"#fcd9b6\"/><path d=\"M14 28 l5 2 M30 28 l-5 2\" stroke=\"#1f2937\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><ellipse cx=\"26\" cy=\"40\" rx=\"4\" ry=\"3\" fill=\"#7f1d1d\"/><circle cx=\"44\" cy=\"30\" r=\"2.5\" fill=\"#38bdf8\"/><circle cx=\"50\" cy=\"38\" r=\"2\" fill=\"#38bdf8\"/><circle cx=\"56\" cy=\"28\" r=\"2.5\" fill=\"#38bdf8\"/><circle cx=\"48\" cy=\"46\" r=\"2\" fill=\"#38bdf8\"/><circle cx=\"58\" cy=\"42\" r=\"1.8\" fill=\"#38bdf8\"/></svg>",
+      "level": "both",
+      "ex": "Sneeze into your elbow or a tissue.",
+      "def": "Air comes out of your nose suddenly: Atchoo!"
+    },
+    {
+      "id": "runnynose",
+      "en": "runny nose",
+      "vi": "sổ mũi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"30\" r=\"20\" fill=\"#fcd9b6\"/><circle cx=\"25\" cy=\"24\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"39\" cy=\"24\" r=\"2.5\" fill=\"#1f2937\"/><path d=\"M32 26 l-4 10 h8 Z\" fill=\"#f59e9e\"/><path d=\"M29 38 q-1 8 1 12 q2 -4 1 -12\" fill=\"#7dd3fc\"/><path d=\"M26 44 q6 -3 12 0\" stroke=\"#1f2937\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "I have a runny nose and a cough.",
+      "def": "When water comes out of your nose."
+    },
+    {
+      "id": "sorethroat",
+      "en": "sore throat",
+      "vi": "đau họng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"20\" r=\"14\" fill=\"#fcd9b6\"/><circle cx=\"27\" cy=\"17\" r=\"2\" fill=\"#1f2937\"/><circle cx=\"37\" cy=\"17\" r=\"2\" fill=\"#1f2937\"/><path d=\"M27 26 q5 -3 10 0\" stroke=\"#1f2937\" stroke-width=\"2\" fill=\"none\"/><rect x=\"26\" y=\"34\" width=\"12\" height=\"14\" fill=\"#fcd9b6\"/><circle cx=\"32\" cy=\"41\" r=\"5\" fill=\"#ef4444\"/><path d=\"M18 58 q14 -12 28 0\" fill=\"#60a5fa\"/></svg>",
+      "level": "andy",
+      "ex": "Warm water helps my sore throat.",
+      "def": "When the inside of your neck hurts."
+    },
+    {
+      "id": "tissue",
+      "en": "tissue",
+      "vi": "khăn giấy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"10\" y=\"30\" width=\"44\" height=\"26\" rx=\"4\" fill=\"#60a5fa\"/><rect x=\"24\" y=\"30\" width=\"16\" height=\"4\" fill=\"#1e3a8a\"/><path d=\"M24 32 q-4 -18 8 -24 q12 6 8 24 Z\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/></svg>",
+      "level": "both",
+      "ex": "Here is a tissue for your runny nose.",
+      "def": "Soft paper for your nose."
+    },
+    {
+      "id": "rest",
+      "en": "rest",
+      "vi": "nghỉ ngơi",
+      "pic": "🛌",
+      "level": "both",
+      "ex": "When you are ill, you need to rest.",
+      "def": "Stop and lie down so your body can get better."
+    },
+    {
+      "id": "spread",
+      "en": "spread",
+      "vi": "lây lan",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"12\" cy=\"32\" r=\"9\" fill=\"#fcd9b6\"/><circle cx=\"52\" cy=\"32\" r=\"9\" fill=\"#fcd9b6\"/><circle cx=\"24\" cy=\"30\" r=\"2.5\" fill=\"#16a34a\"/><circle cx=\"30\" cy=\"36\" r=\"2.5\" fill=\"#16a34a\"/><circle cx=\"36\" cy=\"28\" r=\"2.5\" fill=\"#16a34a\"/><path d=\"M22 20 h20 M38 16 l4 4 l-4 4\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Wash your hands so germs don't spread.",
+      "def": "Go from one person to more people."
+    },
+    {
+      "id": "wash",
+      "en": "wash",
+      "vi": "rửa (tay)",
+      "pic": "🧼",
+      "level": "andy",
+      "ex": "Wash your hands for twenty seconds.",
+      "def": "Clean with soap and water."
+    },
+    {
+      "id": "nose",
+      "en": "nose",
+      "vi": "cái mũi",
+      "pic": "👃",
+      "level": "amy",
+      "ex": "Blow your nose!",
+      "def": "You smell with it. It is on your face."
+    },
+    {
+      "id": "hands",
+      "en": "hands",
+      "vi": "đôi bàn tay",
+      "pic": "👐",
+      "level": "amy",
+      "ex": "Wash your hands!",
+      "def": "You have two. You clap with them."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Atchoo! Why we catch colds",
+      "paras": [
+        "A cold is caused by a virus. A virus is a very tiny germ.",
+        "When an ill person coughs or sneezes, tiny drops fly into the air. They land on hands and toys. That is how a cold can spread.",
+        "With a cold, you have a runny nose and a sore throat. The flu is worse – you feel hot and tired.",
+        "Use a tissue, wash your hands and rest. Your body will get better!"
+      ],
+      "fact": "Doctor fact: Antibiotics cannot kill cold viruses. Your body fights the cold by itself in about a week – rest and water help it."
+    },
+    "amy": {
+      "title": "Atchoo!",
+      "paras": [
+        "Atchoo! A sneeze!",
+        "Here is a tissue.",
+        "Wash your hands.",
+        "Rest in bed."
+      ],
+      "fact": "Tập cho Amy hắt hơi/ho vào khuỷu tay và lấy khăn giấy lau mũi rồi bỏ vào thùng rác; mỗi lần ba mẹ nói \"Atchoo! Tissue, please!\" – sau đó cùng hát bài rửa tay."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"How a cold virus spreads from one person to another, and how to stop it\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eff6ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">How does a cold spread?</text><rect x=\"10\" y=\"32\" width=\"70\" height=\"86\" rx=\"8\" fill=\"#ffffff\" stroke=\"#93c5fd\" stroke-width=\"2\"/><rect x=\"95\" y=\"32\" width=\"70\" height=\"86\" rx=\"8\" fill=\"#ffffff\" stroke=\"#93c5fd\" stroke-width=\"2\"/><rect x=\"180\" y=\"32\" width=\"70\" height=\"86\" rx=\"8\" fill=\"#ffffff\" stroke=\"#93c5fd\" stroke-width=\"2\"/><rect x=\"265\" y=\"32\" width=\"65\" height=\"86\" rx=\"8\" fill=\"#ffffff\" stroke=\"#93c5fd\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"66\" r=\"16\" fill=\"#fcd9b6\"/><circle cx=\"31\" cy=\"62\" r=\"2\" fill=\"#1f2937\"/><circle cx=\"41\" cy=\"62\" r=\"2\" fill=\"#1f2937\"/><ellipse cx=\"40\" cy=\"74\" rx=\"3\" ry=\"2.5\" fill=\"#7f1d1d\"/><circle cx=\"58\" cy=\"62\" r=\"2.5\" fill=\"#16a34a\"/><circle cx=\"64\" cy=\"70\" r=\"2\" fill=\"#16a34a\"/><circle cx=\"60\" cy=\"78\" r=\"2.5\" fill=\"#16a34a\"/><circle cx=\"70\" cy=\"60\" r=\"2\" fill=\"#16a34a\"/><rect x=\"112\" y=\"64\" width=\"34\" height=\"24\" rx=\"8\" fill=\"#fcd9b6\"/><rect x=\"112\" y=\"50\" width=\"7\" height=\"18\" rx=\"3\" fill=\"#fcd9b6\"/><rect x=\"121\" y=\"47\" width=\"7\" height=\"20\" rx=\"3\" fill=\"#fcd9b6\"/><rect x=\"130\" y=\"48\" width=\"7\" height=\"20\" rx=\"3\" fill=\"#fcd9b6\"/><rect x=\"139\" y=\"52\" width=\"7\" height=\"16\" rx=\"3\" fill=\"#fcd9b6\"/><circle cx=\"122\" cy=\"74\" r=\"2.5\" fill=\"#16a34a\"/><circle cx=\"134\" cy=\"80\" r=\"2.5\" fill=\"#16a34a\"/><circle cx=\"140\" cy=\"72\" r=\"2.5\" fill=\"#16a34a\"/><circle cx=\"215\" cy=\"64\" r=\"16\" fill=\"#fcd9b6\"/><circle cx=\"210\" cy=\"60\" r=\"2\" fill=\"#1f2937\"/><circle cx=\"220\" cy=\"60\" r=\"2\" fill=\"#1f2937\"/><path d=\"M215 62 l-3 8 h6 Z\" fill=\"#f59e9e\"/><rect x=\"222\" y=\"74\" width=\"20\" height=\"10\" rx=\"4\" fill=\"#e9b48f\"/><circle cx=\"228\" cy=\"79\" r=\"2\" fill=\"#16a34a\"/><circle cx=\"296\" cy=\"66\" r=\"16\" fill=\"#fecaca\"/><circle cx=\"291\" cy=\"62\" r=\"2\" fill=\"#1f2937\"/><circle cx=\"301\" cy=\"62\" r=\"2\" fill=\"#1f2937\"/><path d=\"M290 76 q6 -4 12 0\" stroke=\"#1f2937\" stroke-width=\"2\" fill=\"none\"/><rect x=\"306\" y=\"72\" width=\"16\" height=\"4\" rx=\"2\" fill=\"#94a3b8\" transform=\"rotate(-20 306 74)\"/><path d=\"M82 76 h10 M88 72 l4 4 l-4 4\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M167 76 h10 M173 72 l4 4 l-4 4\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M252 76 h10 M258 72 l4 4 l-4 4\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"45\" y=\"108\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">1. sneeze</text><text x=\"130\" y=\"108\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">2. on hands</text><text x=\"215\" y=\"108\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">3. touch nose</text><text x=\"297\" y=\"108\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">4. ill</text><circle cx=\"112\" cy=\"136\" r=\"4\" fill=\"#16a34a\"/><text x=\"122\" y=\"140\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#166534\">= virus (too tiny to see!)</text><line x1=\"20\" y1=\"152\" x2=\"320\" y2=\"152\" stroke=\"#bfdbfe\" stroke-width=\"2\"/><text x=\"170\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">Stop the spread!</text><text x=\"170\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">Sneeze into a tissue or your elbow.</text><text x=\"170\" y=\"208\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">Wash hands with soap for 20 seconds.</text><text x=\"170\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">Rest and drink water to get better.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: how far will the spray drops go – 50 cm, 1 metre or 2 metres? Guess first, then measure!",
+      "Compare: which paper has more spots – the one with a tissue or the one without a tissue?",
+      "Explain: why do doctors say \"Sneeze into your elbow, not your hands\"? Because …"
+    ],
+    "amy": [
+      "Atchoo! What do you need? Show me!",
+      "Point to your nose!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "tissue",
+          "cough",
+          "sneeze",
+          "nose",
+          "rest",
+          "hands"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the tissues!",
+        "vi": "Chạm vỡ bong bóng có khăn giấy",
+        "target": "tissue",
+        "others": [
+          "👃",
+          "🧸",
+          "🍎",
+          "⚽",
+          "🐶"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "tissue",
+          "nose",
+          "rest",
+          "hands"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Clean or dirty?",
+        "vi": "Kéo hình vào giỏ SẠCH hoặc BẨN",
+        "cats": [
+          {
+            "id": "clean",
+            "label": "clean",
+            "pic": "✨"
+          },
+          {
+            "id": "dirty",
+            "label": "dirty",
+            "pic": "💩"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧼",
+            "label": "soap",
+            "cat": "clean"
+          },
+          {
+            "pic": "🛁",
+            "label": "bath",
+            "cat": "clean"
+          },
+          {
+            "pic": "🪥",
+            "label": "toothbrush",
+            "cat": "clean"
+          },
+          {
+            "pic": "🗑️",
+            "label": "bin",
+            "cat": "dirty"
+          },
+          {
+            "pic": "🐷",
+            "label": "muddy pig",
+            "cat": "dirty"
+          },
+          {
+            "pic": "🧦",
+            "label": "smelly sock",
+            "cat": "dirty"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🤧",
+            "say": "Atchoo! Sneeze into your elbow!"
+          },
+          {
+            "pic": "👃",
+            "say": "Touch your nose!"
+          },
+          {
+            "pic": "🧻",
+            "say": "Take a tissue! Blow your nose!"
+          },
+          {
+            "pic": "🧼",
+            "say": "Wash your hands! Rub, rub, rub!"
+          },
+          {
+            "pic": "🛌",
+            "say": "Lie down and rest! Shh!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "cold",
+          "flu",
+          "virus",
+          "cough",
+          "sneeze",
+          "runnynose",
+          "sorethroat",
+          "tissue",
+          "rest",
+          "spread",
+          "wash"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Sneeze spray test",
+        "vi": "Chạm theo đúng thứ tự làm thí nghiệm",
+        "steps": [
+          {
+            "pic": "📄",
+            "t": "Tape a big piece of paper on the wall."
+          },
+          {
+            "pic": "🎨",
+            "t": "Put water and a little food colouring in the spray bottle."
+          },
+          {
+            "pic": "📏",
+            "t": "Stand one metre from the paper."
+          },
+          {
+            "pic": "💦",
+            "t": "\"Sneeze\": spray once at the paper. Count the spots."
+          },
+          {
+            "pic": "🧻",
+            "t": "Hold a tissue in front of the spray and spray again on new paper."
+          },
+          {
+            "pic": "📝",
+            "t": "Compare the spots and write the results."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A cold is caused by a ___ .",
+            "a": "virus"
+          },
+          {
+            "s": "Cover your mouth when you ___ .",
+            "a": "cough"
+          },
+          {
+            "s": "Use a ___ when you have a runny nose.",
+            "a": "tissue"
+          },
+          {
+            "s": "When you are ill, you need to ___ .",
+            "a": "rest"
+          },
+          {
+            "s": "___ your hands with soap for twenty seconds.",
+            "a": "wash"
+          },
+          {
+            "s": "The ___ is like a very bad cold. You feel hot and tired.",
+            "a": "flu"
+          },
+          {
+            "s": "Germs can ___ when people sneeze.",
+            "a": "spread"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Colds are caused by viruses.",
+            "a": true,
+            "why": "A tiny virus gets into your nose or mouth."
+          },
+          {
+            "s": "Sneeze drops can fly more than one metre.",
+            "a": true,
+            "why": "A sneeze is very fast and the tiny drops go far."
+          },
+          {
+            "s": "Antibiotics can cure a cold.",
+            "a": false,
+            "why": "Antibiotics work on bacteria, not on cold viruses."
+          },
+          {
+            "s": "It is better to sneeze into your hands than into your elbow.",
+            "a": false,
+            "why": "Germs on your hands go onto toys and doors. Use a tissue or your elbow."
+          },
+          {
+            "s": "Washing your hands with soap helps stop colds spreading.",
+            "a": true,
+            "why": "Soap and water wash the germs away."
+          },
+          {
+            "s": "Rest and water help your body get better.",
+            "a": true,
+            "why": "Your body uses rest to fight the virus."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Stop it or spread it?",
+        "vi": "Việc làm này ngăn bệnh hay làm bệnh lây?",
+        "cats": [
+          {
+            "id": "stop",
+            "label": "stops germs",
+            "pic": "🛡️"
+          },
+          {
+            "id": "spread",
+            "label": "spreads germs",
+            "pic": "🦠"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧼",
+            "label": "wash hands with soap",
+            "cat": "stop"
+          },
+          {
+            "pic": "🧻",
+            "label": "sneeze into a tissue",
+            "cat": "stop"
+          },
+          {
+            "pic": "😷",
+            "label": "wear a mask when you cough",
+            "cat": "stop"
+          },
+          {
+            "pic": "🗑️",
+            "label": "put tissues in the bin",
+            "cat": "stop"
+          },
+          {
+            "pic": "🤧",
+            "label": "sneeze on a friend",
+            "cat": "spread"
+          },
+          {
+            "pic": "🥤",
+            "label": "share a cup when ill",
+            "cat": "spread"
+          },
+          {
+            "pic": "👃",
+            "label": "pick your nose",
+            "cat": "spread"
+          },
+          {
+            "pic": "🖐️",
+            "label": "cough into your hand",
+            "cat": "spread"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "virus",
+          "sneeze",
+          "cough",
+          "tissue",
+          "runnynose",
+          "sorethroat"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "cold",
+          "flu",
+          "virus",
+          "cough",
+          "rest",
+          "wash",
+          "tissue",
+          "sneeze"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Sneeze spray test",
+    "kind": "Thí nghiệm khoa học",
+    "time": "20–25 phút",
+    "materials": [
+      "1 bình xịt phun sương sạch (loại tưới cây)",
+      "Nước + vài giọt màu thực phẩm",
+      "2–3 tờ giấy to (giấy A3 hoặc giấy báo trắng)",
+      "Băng keo dán giấy lên tường",
+      "Khăn giấy",
+      "Thước dây",
+      "Bút, giấy ghi kết quả; khăn lau"
+    ],
+    "steps": [
+      {
+        "en": "Tape a big paper on the wall. Fill the spray bottle with water and food colouring.",
+        "vi": "Dán tờ giấy to lên tường (hoặc bìa cứng ngoài sân). Đổ nước pha màu vào bình xịt."
+      },
+      {
+        "en": "Stand 1 metre from the paper. Predict: will the drops reach the paper?",
+        "vi": "Đứng cách giấy 1 mét. Đoán: giọt nước có bay tới giấy không?"
+      },
+      {
+        "en": "\"Sneeze\": spray once. Count the coloured spots.",
+        "vi": "\"Hắt hơi\": xịt 1 lần. Đếm số chấm màu trên giấy."
+      },
+      {
+        "en": "Put a new paper. Hold a tissue in front of the spray and spray again.",
+        "vi": "Dán tờ giấy mới. Che khăn giấy trước vòi xịt rồi xịt lại."
+      },
+      {
+        "en": "Compare the two papers. Which one has fewer spots?",
+        "vi": "So sánh hai tờ giấy: tờ nào ít chấm hơn?"
+      },
+      {
+        "en": "Try again from 2 metres. How far can a \"sneeze\" go?",
+        "vi": "Thử lại ở 2 mét. \"Cái hắt hơi\" bay xa được bao nhiêu?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"distance (1 m / 2 m)\" – \"no tissue: spots\" – \"tissue: spots\". Con đếm chấm (hoặc đếm trong 1 ô vuông 10×10 cm vẽ sẵn) và tính tờ không che nhiều hơn tờ có che bao nhiêu chấm. Mở rộng: thử che bằng khuỷu tay (bọc túi nilon) và so sánh.",
+    "amyExtra": "Amy: giả vờ hắt hơi \"Atchoo!\" vào khuỷu tay, đưa khăn giấy cho anh, đếm chấm màu \"one, two, three…\" và cùng rửa tay bằng xà phòng sau thí nghiệm.",
+    "phrases": [
+      "Without a tissue, I counted ___ spots.",
+      "With a tissue, I counted ___ spots.",
+      "We should sneeze into a tissue because ___ ."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Không xịt vào mặt, mắt người khác hoặc vật nuôi. Màu thực phẩm có thể dính quần áo – mặc áo cũ, làm ngoài sân hoặc nhà tắm. Lau khô sàn sau khi làm để không trơn ngã. Rửa tay bằng xà phòng khi xong.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about colds and flu.",
+      "A cold is caused by a virus, and a virus is a very tiny germ.",
+      "When you have a cold, you get a runny nose, a cough and a sore throat.",
+      "When people cough or sneeze, tiny drops fly into the air, and the germs spread.",
+      "I did a sneeze spray test with coloured water.",
+      "The paper with the tissue had fewer spots than the paper without a tissue.",
+      "So please sneeze into a tissue or your elbow and wash your hands.",
+      "If you are ill, you need to rest and drink water.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about sneezes.",
+      "Atchoo!",
+      "Here is a tissue.",
+      "Wash your hands!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Động vật vùng cực (Nature Lab) — Polar animals: thí nghiệm \"găng tay mỡ\" thử cách giữ ấm trong nước đá",
+  "plan": [],
+  "log": []
+}

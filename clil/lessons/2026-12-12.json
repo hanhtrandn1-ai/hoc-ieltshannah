@@ -1,0 +1,633 @@
+{
+  "date": "2026-12-12",
+  "dayLabel": "Thứ Bảy · 12/12/2026",
+  "strand": "Little Doctor",
+  "topic": "Sleep: Why do we need it?",
+  "topicVi": "Giấc ngủ: Vì sao chúng ta cần ngủ?",
+  "session": "1 buổi",
+  "bigQuestion": "Why does my body need sleep?",
+  "bigQuestionVi": "Vì sao cơ thể con cần ngủ?",
+  "clil": {
+    "content": "Ngủ không phải là \"tắt máy\": khi ta ngủ, não sắp xếp lại những gì học trong ngày (nên ngủ đủ giúp nhớ bài lâu hơn), cơ thể tiết hormone tăng trưởng nhiều nhất trong giấc ngủ sâu nên trẻ lớn lên, cơ bắp được phục hồi và năng lượng được nạp lại. Giấc mơ xảy ra nhiều nhất ở giai đoạn ngủ mơ (REM). Trẻ 6–12 tuổi cần khoảng 9–12 tiếng mỗi đêm, trẻ 3–5 tuổi cần 10–13 tiếng (tính cả ngủ trưa). Thiếu ngủ làm ta mệt, ngáp, khó tập trung và dễ cáu. Thói quen trước khi ngủ đều đặn + tắt màn hình trước giờ ngủ giúp dễ ngủ.",
+    "communication": "I need sleep because my body grows at night. / When I go to bed late, I feel tired. / Last night I slept for ten hours and I dreamt about space.",
+    "cognition": "Tính số giờ ngủ từ giờ đi ngủ đến giờ thức dậy bằng đồng hồ giấy; ghi nhật ký giấc ngủ 7 ngày và so sánh đêm ngủ sớm – ngủ muộn (sáng hôm sau thấy thế nào?); sắp xếp các bước của thói quen trước khi ngủ; phân loại việc giúp ngủ ngon / làm khó ngủ; giải thích vì sao bác sĩ khuyên trẻ ngủ đủ giấc.",
+    "culture": "Nhiều gia đình Việt có giấc ngủ trưa, và ở trường mầm non các bé ngủ trưa mỗi ngày. Bà và mẹ hát ru (\"À ơi…\") để em bé dễ ngủ – khắp thế giới cũng có bài hát ru như \"Twinkle, Twinkle, Little Star\". Bác sĩ nhi khoa luôn hỏi \"Con ngủ mấy tiếng?\" khi khám sức khỏe vì giấc ngủ quan trọng như ăn uống."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What does your brain do when you sleep?\" / \"How many hours do children need to sleep?\" Với Amy: nghe bài hát ru, ôm gấu bông và giả vờ ngủ – \"Shh, sleep!\"",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Why do we sleep?",
+        "q": "Dr Binocs why do we sleep"
+      },
+      {
+        "label": "SciShow Kids: Why we need sleep",
+        "q": "SciShow Kids why do we need sleep"
+      },
+      {
+        "label": "Operation Ouch: Sleep",
+        "q": "Operation Ouch why do we need sleep"
+      },
+      {
+        "label": "Bài hát đi ngủ (cho Amy)",
+        "q": "Are you sleeping Brother John Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "I need sleep because my body grows at night.",
+      "When I go to bed late, I feel tired the next day.",
+      "Last night I slept for ten hours and I dreamt about a rocket."
+    ],
+    "amy": [
+      "Good night!",
+      "I'm sleepy.",
+      "Shh! Sleep!"
+    ]
+  },
+  "words": [
+    {
+      "id": "sleep",
+      "en": "sleep",
+      "vi": "ngủ, giấc ngủ",
+      "pic": "😴",
+      "level": "both",
+      "ex": "I sleep for ten hours every night.",
+      "def": "When you close your eyes and rest your body and brain at night."
+    },
+    {
+      "id": "rest",
+      "en": "rest",
+      "vi": "nghỉ ngơi",
+      "pic": "🛋️",
+      "level": "andy",
+      "ex": "After football, my legs need to rest.",
+      "def": "Stop working or playing so your body can feel better."
+    },
+    {
+      "id": "dream",
+      "en": "dream",
+      "vi": "giấc mơ, mơ",
+      "pic": "💭",
+      "level": "andy",
+      "ex": "Last night I dreamt about a rocket.",
+      "def": "Pictures and stories in your head while you sleep."
+    },
+    {
+      "id": "bedtime",
+      "en": "bedtime",
+      "vi": "giờ đi ngủ",
+      "pic": "🛌",
+      "level": "andy",
+      "ex": "My bedtime is half past eight.",
+      "def": "The time when you go to bed every night."
+    },
+    {
+      "id": "tired",
+      "en": "tired",
+      "vi": "mệt, buồn ngủ",
+      "pic": "😪",
+      "level": "andy",
+      "ex": "I was tired because I went to bed late.",
+      "def": "How you feel when you need sleep or rest."
+    },
+    {
+      "id": "energy",
+      "en": "energy",
+      "vi": "năng lượng",
+      "pic": "🔋",
+      "level": "andy",
+      "ex": "Sleep gives my body energy for the next day.",
+      "def": "The power your body needs to move, think and play."
+    },
+    {
+      "id": "grow",
+      "en": "grow",
+      "vi": "lớn lên, phát triển",
+      "pic": "🌱",
+      "level": "andy",
+      "ex": "Children grow when they sleep.",
+      "def": "Get bigger and taller."
+    },
+    {
+      "id": "routine",
+      "en": "routine",
+      "vi": "thói quen (làm theo thứ tự mỗi ngày)",
+      "pic": "📋",
+      "level": "andy",
+      "ex": "My bedtime routine is bath, teeth, story, sleep.",
+      "def": "Things you do in the same order every day."
+    },
+    {
+      "id": "yawn",
+      "en": "yawn",
+      "vi": "ngáp",
+      "pic": "🥱",
+      "level": "andy",
+      "ex": "I yawn when I am sleepy.",
+      "def": "Open your mouth wide and breathe in when you are tired."
+    },
+    {
+      "id": "brain",
+      "en": "brain",
+      "vi": "não bộ",
+      "pic": "🧠",
+      "level": "andy",
+      "ex": "My brain sorts what I learnt while I sleep.",
+      "def": "The part in your head that helps you think, learn and remember."
+    },
+    {
+      "id": "night",
+      "en": "night",
+      "vi": "ban đêm",
+      "pic": "🌃",
+      "level": "andy",
+      "ex": "At night I can see the moon.",
+      "def": "The dark time when the sun is down."
+    },
+    {
+      "id": "bed",
+      "en": "bed",
+      "vi": "giường",
+      "pic": "🛏️",
+      "level": "amy",
+      "ex": "Time for bed!",
+      "def": "You sleep on it."
+    },
+    {
+      "id": "pillow",
+      "en": "pillow",
+      "vi": "cái gối",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 22 Q32 12 56 22 Q61 32 56 42 Q32 52 8 42 Q3 32 8 22 Z\" fill=\"#e0e7ff\" stroke=\"#6366f1\" stroke-width=\"2\"/><path d=\"M20 30 Q32 26 44 30\" stroke=\"#a5b4fc\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "amy",
+      "ex": "My pillow is soft.",
+      "def": "A soft thing for your head in bed."
+    },
+    {
+      "id": "moon",
+      "en": "moon",
+      "vi": "mặt trăng",
+      "pic": "🌙",
+      "level": "amy",
+      "ex": "Good night, moon!",
+      "def": "It shines in the sky at night."
+    },
+    {
+      "id": "blanket",
+      "en": "blanket",
+      "vi": "cái chăn, cái mền",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"12\" width=\"48\" height=\"38\" rx=\"4\" fill=\"#60a5fa\"/><path d=\"M8 25 H56 M8 38 H56 M24 12 V50 M40 12 V50\" stroke=\"#dbeafe\" stroke-width=\"2\"/><path d=\"M8 44 Q32 56 56 44 V50 Q32 60 8 50 Z\" fill=\"#2563eb\"/></svg>",
+      "level": "amy",
+      "ex": "The blanket keeps me warm.",
+      "def": "A big warm cover for your bed."
+    },
+    {
+      "id": "teddy",
+      "en": "teddy",
+      "vi": "gấu bông",
+      "pic": "🧸",
+      "level": "amy",
+      "ex": "I sleep with my teddy.",
+      "def": "A soft toy bear."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "The busy night",
+      "paras": [
+        "Every night, you go to bed and sleep. Your eyes are closed, but your body is very busy!",
+        "Your brain sorts everything you learnt in the day. That is why sleep helps you remember your lessons.",
+        "Your body grows and gets energy for tomorrow. Sometimes you dream, too.",
+        "Children need nine to twelve hours of sleep. When you are tired, you yawn. A good bedtime routine helps you fall asleep."
+      ],
+      "fact": "Doctor fact: Your body makes most of its growing hormone while you are in deep sleep – so you really do grow at night!"
+    },
+    "amy": {
+      "title": "Good night!",
+      "paras": [
+        "The moon is up.",
+        "I go to bed.",
+        "My pillow, my blanket, my teddy.",
+        "Shh… good night!"
+      ],
+      "fact": "Trước khi ngủ, ba mẹ cùng Amy chỉ vào gối, chăn, gấu bông và nói tên tiếng Anh (\"pillow, blanket, teddy\"), rồi tắt đèn và nói \"Good night, moon!\" – lặp lại mỗi tối thành thói quen."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A child sleeping in bed at night; while we sleep the brain sorts what we learnt, the body grows and energy fills up\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eef2ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#312e81\">While you sleep, your body is busy</text><circle cx=\"60\" cy=\"60\" r=\"16\" fill=\"#facc15\"/><circle cx=\"68\" cy=\"54\" r=\"14\" fill=\"#eef2ff\"/><circle cx=\"104\" cy=\"46\" r=\"2.5\" fill=\"#f59e0b\"/><circle cx=\"124\" cy=\"70\" r=\"2\" fill=\"#f59e0b\"/><circle cx=\"30\" cy=\"88\" r=\"2\" fill=\"#f59e0b\"/><text x=\"72\" y=\"104\" text-anchor=\"start\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6d28d9\">Zzz</text><rect x=\"22\" y=\"160\" width=\"6\" height=\"14\" fill=\"#78350f\"/><rect x=\"132\" y=\"160\" width=\"6\" height=\"14\" fill=\"#78350f\"/><rect x=\"20\" y=\"142\" width=\"120\" height=\"20\" rx=\"3\" fill=\"#a16207\"/><rect x=\"24\" y=\"130\" width=\"112\" height=\"13\" rx=\"3\" fill=\"#f1f5f9\"/><ellipse cx=\"40\" cy=\"126\" rx=\"14\" ry=\"6\" fill=\"#ffffff\"/><circle cx=\"44\" cy=\"118\" r=\"9\" fill=\"#fcd9b6\"/><rect x=\"56\" y=\"116\" width=\"80\" height=\"16\" rx=\"6\" fill=\"#3b82f6\"/><text x=\"80\" y=\"196\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">Children: 9–12 hours</text><path d=\"M142 124 L176 64 M142 130 L176 124 M142 136 L176 184\" stroke=\"#6366f1\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M170 64 L177 62 L175 69 Z M170 120 L177 124 L170 128 Z M170 181 L177 185 L171 189 Z\" fill=\"#6366f1\"/><rect x=\"180\" y=\"40\" width=\"148\" height=\"44\" rx=\"8\" fill=\"#ede9fe\"/><text x=\"254\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#5b21b6\">Brain</text><text x=\"254\" y=\"75\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#5b21b6\">sorts what you learnt</text><rect x=\"180\" y=\"100\" width=\"148\" height=\"44\" rx=\"8\" fill=\"#dcfce7\"/><text x=\"254\" y=\"118\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">Body</text><text x=\"254\" y=\"135\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#166534\">grows and repairs</text><rect x=\"180\" y=\"160\" width=\"148\" height=\"44\" rx=\"8\" fill=\"#fef9c3\"/><text x=\"254\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#854d0e\">Energy</text><text x=\"254\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#854d0e\">fills up for tomorrow</text><text x=\"170\" y=\"223\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#312e81\">A bedtime routine helps you fall asleep.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you go to bed two hours late tonight, how will you feel tomorrow morning? Guess first!",
+      "Compare: which is better before bed – reading a book or playing a game on a tablet? Why?",
+      "Explain: why do doctors say children need more sleep than grown-ups? Because …"
+    ],
+    "amy": [
+      "Where is the moon? Is it day or night?",
+      "Show me: how does Teddy sleep?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "bed",
+          "pillow",
+          "moon",
+          "blanket",
+          "sleep",
+          "teddy"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the moons!",
+        "vi": "Chạm vỡ bong bóng có mặt trăng",
+        "target": "moon",
+        "others": [
+          "☀️",
+          "🛏️",
+          "🧸",
+          "⭐",
+          "🍎"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "bed",
+          "moon",
+          "teddy",
+          "pillow"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Day or night?",
+        "vi": "Kéo hình vào giỏ BAN NGÀY hoặc BAN ĐÊM",
+        "cats": [
+          {
+            "id": "day",
+            "label": "day",
+            "pic": "☀️"
+          },
+          {
+            "id": "night",
+            "label": "night",
+            "pic": "🌙"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🏫",
+            "label": "school",
+            "cat": "day"
+          },
+          {
+            "pic": "🛝",
+            "label": "playground",
+            "cat": "day"
+          },
+          {
+            "pic": "🌞",
+            "label": "sun",
+            "cat": "day"
+          },
+          {
+            "pic": "⭐",
+            "label": "stars",
+            "cat": "night"
+          },
+          {
+            "pic": "🛏️",
+            "label": "bed",
+            "cat": "night"
+          },
+          {
+            "pic": "😴",
+            "label": "sleep",
+            "cat": "night"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🥱",
+            "say": "Yawn! Big yawn!"
+          },
+          {
+            "pic": "🙆",
+            "say": "Stretch your arms up high!"
+          },
+          {
+            "pic": "🛏️",
+            "say": "Lie down on your bed!"
+          },
+          {
+            "pic": "😴",
+            "say": "Close your eyes. Shh!"
+          },
+          {
+            "pic": "⏰",
+            "say": "Ring, ring! Wake up!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good morning! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "sleep",
+          "rest",
+          "dream",
+          "bedtime",
+          "tired",
+          "energy",
+          "grow",
+          "routine",
+          "yawn",
+          "brain",
+          "night"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "My bedtime routine",
+        "vi": "Chạm theo đúng thứ tự thói quen trước khi ngủ",
+        "steps": [
+          {
+            "pic": "📵",
+            "t": "Turn off the TV and tablet."
+          },
+          {
+            "pic": "🛁",
+            "t": "Have a bath and put on pyjamas."
+          },
+          {
+            "pic": "🪥",
+            "t": "Brush your teeth."
+          },
+          {
+            "pic": "📖",
+            "t": "Read a story in bed."
+          },
+          {
+            "pic": "💡",
+            "t": "Turn off the light and say good night."
+          },
+          {
+            "pic": "😴",
+            "t": "Close your eyes and fall asleep."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "My ___ sorts what I learnt while I sleep.",
+            "a": "brain"
+          },
+          {
+            "s": "I ___ when I am sleepy and open my mouth wide.",
+            "a": "yawn"
+          },
+          {
+            "s": "Children ___ taller when they sleep.",
+            "a": "grow"
+          },
+          {
+            "s": "Sleep gives my body ___ for the next day.",
+            "a": "energy"
+          },
+          {
+            "s": "Last night I had a funny ___ about a dinosaur.",
+            "a": "dream"
+          },
+          {
+            "s": "My ___ is half past eight.",
+            "a": "bedtime"
+          },
+          {
+            "s": "I was ___ because I went to bed late.",
+            "a": "tired"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Your brain stops working when you sleep.",
+            "a": false,
+            "why": "Your brain is busy. It sorts what you learnt in the day."
+          },
+          {
+            "s": "Children need more sleep than grown-ups.",
+            "a": true,
+            "why": "Children are growing, so they need about 9–12 hours."
+          },
+          {
+            "s": "Your body grows most when you are asleep.",
+            "a": true,
+            "why": "The body makes most of its growing hormone in deep sleep."
+          },
+          {
+            "s": "Playing on a tablet just before bed helps you fall asleep.",
+            "a": false,
+            "why": "The bright screen tells your brain it is still day."
+          },
+          {
+            "s": "When you are tired, you often yawn.",
+            "a": true,
+            "why": "Yawning is a sign that your body needs rest."
+          },
+          {
+            "s": "Going to bed at the same time every night is a good routine.",
+            "a": true,
+            "why": "A routine helps your body know when it is time to sleep."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Good for sleep or not?",
+        "vi": "Việc này giúp ngủ ngon hay làm khó ngủ?",
+        "cats": [
+          {
+            "id": "good",
+            "label": "helps sleep",
+            "pic": "😴"
+          },
+          {
+            "id": "bad",
+            "label": "stops sleep",
+            "pic": "🚫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "📖",
+            "label": "reading a story",
+            "cat": "good"
+          },
+          {
+            "pic": "🛁",
+            "label": "warm bath",
+            "cat": "good"
+          },
+          {
+            "pic": "🌑",
+            "label": "dark, quiet room",
+            "cat": "good"
+          },
+          {
+            "pic": "⏰",
+            "label": "same bedtime every day",
+            "cat": "good"
+          },
+          {
+            "pic": "📱",
+            "label": "tablet in bed",
+            "cat": "bad"
+          },
+          {
+            "pic": "🥤",
+            "label": "cola at night",
+            "cat": "bad"
+          },
+          {
+            "pic": "🔊",
+            "label": "loud TV",
+            "cat": "bad"
+          },
+          {
+            "pic": "🍫",
+            "label": "lots of sweets before bed",
+            "cat": "bad"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "sleep",
+          "dream",
+          "yawn",
+          "brain",
+          "energy",
+          "bedtime"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "sleep",
+          "rest",
+          "dream",
+          "tired",
+          "grow",
+          "yawn",
+          "brain",
+          "night"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Paper bedtime clock and sleep diary",
+    "kind": "Làm thủ công",
+    "time": "30–35 phút",
+    "materials": [
+      "1 tờ giấy bìa cứng (hoặc mặt sau hộp bánh)",
+      "1 cái đĩa hoặc nắp hộp tròn để vẽ vòng tròn",
+      "1 ghim mũ (ghim bấm 2 chân) hoặc đinh ghim + cục tẩy nhỏ chặn phía sau",
+      "Kéo, bút màu, bút chì, thước kẻ",
+      "1 tờ giấy A4 để kẻ nhật ký giấc ngủ"
+    ],
+    "steps": [
+      {
+        "en": "Draw a big circle on the card with a plate. Cut it out.",
+        "vi": "Đặt đĩa lên bìa, vẽ vòng tròn lớn rồi cắt ra."
+      },
+      {
+        "en": "Write the numbers 1 to 12 around the clock. Draw a moon at 8 and a sun at 6.",
+        "vi": "Viết số 1 đến 12 quanh mặt đồng hồ. Vẽ mặt trăng cạnh số 8, mặt trời cạnh số 6."
+      },
+      {
+        "en": "Cut a short hand and a long hand. Ask a grown-up to pin them in the middle.",
+        "vi": "Cắt 1 kim ngắn và 1 kim dài. Nhờ ba mẹ ghim 2 kim vào giữa đồng hồ."
+      },
+      {
+        "en": "Show your bedtime on the clock. Then show your wake-up time.",
+        "vi": "Xoay kim chỉ giờ đi ngủ, rồi chỉ giờ thức dậy."
+      },
+      {
+        "en": "Count the hours from bedtime to wake-up time. Is it 9 to 12 hours?",
+        "vi": "Đếm số giờ từ lúc ngủ đến lúc dậy. Có đủ 9–12 tiếng không?"
+      },
+      {
+        "en": "Make a sleep diary. Every morning, write your hours and how you feel.",
+        "vi": "Kẻ nhật ký giấc ngủ. Mỗi sáng ghi số giờ ngủ và cảm giác của con."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng nhật ký 7 ngày với các cột \"Ngày\" – \"Giờ đi ngủ\" – \"Giờ thức dậy\" – \"Số giờ ngủ\" – \"Sáng nay con thấy 😀/😐/😪\". Dùng đồng hồ giấy đếm giờ (ví dụ 8:30 tối → 6:30 sáng = 10 tiếng). Cuối tuần cộng tổng số giờ, tìm đêm ngủ nhiều nhất và ít nhất, rồi trả lời: đêm ngủ ít, sáng hôm sau con thấy thế nào?",
+    "amyExtra": "Amy: tô màu mặt trăng và mặt trời trên đồng hồ; cùng anh xoay kim đến mặt trăng và nói \"Bedtime!\", xoay đến mặt trời và nói \"Wake up!\"; dán 1 sticker mỗi sáng khi ngủ ngon.",
+    "phrases": [
+      "My bedtime is ___ o'clock.",
+      "Last night I slept for ___ hours.",
+      "When I slept less, I felt ___ ."
+    ],
+    "safety": "Ba mẹ cầm kéo cắt phần bìa dày và tự tay gắn ghim mũ/đinh ghim – đầu ghim nhọn, không để Amy cầm hay cho vào miệng; cất ghim ngay sau khi làm xong. Amy chỉ dùng kéo an toàn đầu tròn khi có ba mẹ ngồi cạnh.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about sleep.",
+      "Sleep is very important for my body and my brain.",
+      "When I sleep, my brain sorts what I learnt in the day.",
+      "My body grows at night and gets energy for tomorrow.",
+      "Children need nine to twelve hours of sleep every night.",
+      "When I go to bed late, I feel tired and I yawn a lot.",
+      "I made a paper bedtime clock with a short hand and a long hand.",
+      "My bedtime is half past eight, so I sleep for ten hours, and I write it in my sleep diary.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about sleep.",
+      "This is my bed.",
+      "This is my pillow and my teddy.",
+      "The moon is up. Good night!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Light & shadows (Young Engineer) — Ánh sáng và bóng: làm rạp múa rối bóng bằng đèn pin",
+  "plan": [],
+  "log": []
+}

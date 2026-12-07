@@ -1,0 +1,626 @@
+{
+  "date": "2027-03-16",
+  "dayLabel": "Thứ Ba · 16/03/2027",
+  "strand": "Earth Scientist",
+  "topic": "Maps and compasses",
+  "topicVi": "Bản đồ và la bàn",
+  "session": "1 buổi",
+  "bigQuestion": "How do maps help us find our way?",
+  "bigQuestionVi": "Bản đồ giúp chúng ta tìm đường như thế nào?",
+  "clil": {
+    "content": "Bản đồ là hình vẽ một nơi nhìn từ trên cao xuống (như chim bay). Bản đồ dùng ký hiệu (symbol) – ô chú giải (key) cho biết mỗi ký hiệu nghĩa là gì. La bàn có kim là một nam châm nhỏ: Trái Đất giống một nam châm khổng lồ nên kim luôn chỉ hướng Bắc – Nam. 4 hướng chính: Bắc (north), Nam (south), Đông (east), Tây (west). Mặt Trời mọc ở hướng Đông, lặn ở hướng Tây. Lộ trình (route) là đường đi từ chỗ này đến chỗ khác. Cọ kim may vào nam châm theo một chiều rồi thả nổi trên nước → kim tự xoay về hướng Bắc – Nam.",
+    "communication": "When I put the needle on the water, it turned to the north. / The sun rises in the east and sets in the west. / The key tells us what the symbols mean.",
+    "cognition": "Dự đoán kim sẽ chỉ hướng nào khi thả nổi; kiểm tra 3 lần và so với la bàn trên điện thoại; vẽ bản đồ nhà nhìn từ trên xuống và tự đặt ký hiệu; lập lộ trình bằng số bước chân và hướng; giải thích vì sao bản đồ cần ô chú giải.",
+    "culture": "La bàn được phát minh ở Trung Quốc thời xưa và giúp các thủy thủ đi biển xa. Ngày nay ba mẹ dùng bản đồ trên điện thoại để chỉ đường khi lái xe. Bản đồ Việt Nam có hình chữ S; ông bà ta hay chọn nhà hướng Nam cho mát. Các nhà thám hiểm, phi công, bác sĩ cấp cứu đều cần đọc bản đồ để đến đúng nơi."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Where does a compass needle point?\" / \"What does the key on a map tell us?\" Với Amy: hát bài đi tìm kho báu và đi theo \"con đường\" quanh phòng.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: How does a compass work?",
+        "q": "Dr Binocs compass for kids"
+      },
+      {
+        "label": "SciShow Kids: Reading a map",
+        "q": "SciShow Kids how to read a map"
+      },
+      {
+        "label": "Peekaboo Kidz: North, south, east, west",
+        "q": "cardinal directions for kids north south east west"
+      },
+      {
+        "label": "Bài hát đi tìm kho báu (cho Amy)",
+        "q": "treasure hunt song for kids"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I put the needle on the water, it turned to the north.",
+      "The sun rises in the east and sets in the west.",
+      "We use a compass because it can show us the way."
+    ],
+    "amy": [
+      "This is a map.",
+      "Walk on the path!",
+      "Find the treasure!"
+    ]
+  },
+  "words": [
+    {
+      "id": "map",
+      "en": "map",
+      "vi": "bản đồ",
+      "pic": "🗺️",
+      "level": "both",
+      "def": "A picture of a place, seen from above.",
+      "ex": "We used a map to find the treasure."
+    },
+    {
+      "id": "compass",
+      "en": "compass",
+      "vi": "la bàn",
+      "pic": "🧭",
+      "level": "andy",
+      "def": "A tool with a needle that always points north.",
+      "ex": "My compass shows me where north is."
+    },
+    {
+      "id": "north",
+      "en": "north",
+      "vi": "hướng Bắc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><polygon points=\"32,5 40,22 24,22\" fill=\"#dc2626\" transform=\"rotate(0 32 32)\"/><circle cx=\"32\" cy=\"32\" r=\"10\" fill=\"#1e3a8a\"/><text x=\"32\" y=\"37\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">N</text></svg>",
+      "level": "both",
+      "def": "The direction a compass needle points to.",
+      "ex": "The needle points north."
+    },
+    {
+      "id": "south",
+      "en": "south",
+      "vi": "hướng Nam",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><polygon points=\"32,5 40,22 24,22\" fill=\"#dc2626\" transform=\"rotate(180 32 32)\"/><circle cx=\"32\" cy=\"32\" r=\"10\" fill=\"#1e3a8a\"/><text x=\"32\" y=\"37\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">S</text></svg>",
+      "level": "andy",
+      "def": "The direction opposite north.",
+      "ex": "Walk five steps south to the kitchen."
+    },
+    {
+      "id": "east",
+      "en": "east",
+      "vi": "hướng Đông",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><polygon points=\"32,5 40,22 24,22\" fill=\"#dc2626\" transform=\"rotate(90 32 32)\"/><circle cx=\"32\" cy=\"32\" r=\"10\" fill=\"#1e3a8a\"/><text x=\"32\" y=\"37\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">E</text></svg>",
+      "level": "andy",
+      "def": "The direction where the sun comes up in the morning.",
+      "ex": "The sun rises in the east."
+    },
+    {
+      "id": "west",
+      "en": "west",
+      "vi": "hướng Tây",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><polygon points=\"32,5 40,22 24,22\" fill=\"#dc2626\" transform=\"rotate(270 32 32)\"/><circle cx=\"32\" cy=\"32\" r=\"10\" fill=\"#1e3a8a\"/><text x=\"32\" y=\"37\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">W</text></svg>",
+      "level": "andy",
+      "def": "The direction where the sun goes down in the evening.",
+      "ex": "The sun sets in the west."
+    },
+    {
+      "id": "key",
+      "en": "key",
+      "vi": "chú giải (bảng ký hiệu của bản đồ)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"6\" width=\"52\" height=\"52\" rx=\"4\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><polygon points=\"16,12 23,24 9,24\" fill=\"#16a34a\"/><line x1=\"28\" y1=\"19\" x2=\"52\" y2=\"19\" stroke=\"#94a3b8\" stroke-width=\"3\"/><rect x=\"10\" y=\"32\" width=\"12\" height=\"9\" fill=\"#f59e0b\"/><polygon points=\"9,32 16,27 23,32\" fill=\"#b91c1c\"/><line x1=\"28\" y1=\"35\" x2=\"52\" y2=\"35\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M11 46 l9 8 M20 46 l-9 8\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"28\" y1=\"50\" x2=\"52\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"3\"/></svg>",
+      "level": "andy",
+      "def": "A small box on a map. It tells you what the symbols mean.",
+      "ex": "The key says a red X is the treasure."
+    },
+    {
+      "id": "route",
+      "en": "route",
+      "vi": "lộ trình, đường đi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"6\" fill=\"#dcfce7\"/><path d=\"M10 52 C 20 30, 40 50, 46 20\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-dasharray=\"5 4\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"10\" cy=\"52\" r=\"5\" fill=\"#16a34a\"/><path d=\"M42 10 l10 10 M52 10 l-10 10\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "The way you go from one place to another.",
+      "ex": "We drew a route from the kitchen to the treasure."
+    },
+    {
+      "id": "symbol",
+      "en": "symbol",
+      "vi": "ký hiệu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"6\" fill=\"#fefce8\"/><polygon points=\"16,8 26,26 6,26\" fill=\"#16a34a\"/><rect x=\"14\" y=\"26\" width=\"4\" height=\"6\" fill=\"#92400e\"/><path d=\"M36 14 q5 -6 10 0 t10 0\" stroke=\"#0284c7\" stroke-width=\"3\" fill=\"none\"/><path d=\"M36 22 q5 -6 10 0 t10 0\" stroke=\"#0284c7\" stroke-width=\"3\" fill=\"none\"/><polygon points=\"20,38 25,48 36,49 28,56 30,62 20,57 10,62 12,56 4,49 15,48\" fill=\"#f59e0b\" transform=\"translate(4 -4) scale(0.9)\"/><rect x=\"38\" y=\"40\" width=\"16\" height=\"14\" fill=\"#fca5a5\"/><polygon points=\"36,40 46,32 56,40\" fill=\"#b91c1c\"/></svg>",
+      "level": "andy",
+      "def": "A small picture on a map that means something real.",
+      "ex": "A small blue line is the symbol for a river."
+    },
+    {
+      "id": "explore",
+      "en": "explore",
+      "vi": "khám phá",
+      "pic": "🥾",
+      "level": "andy",
+      "def": "To travel to a new place to see and learn.",
+      "ex": "Explorers use maps to explore new places."
+    },
+    {
+      "id": "magnet",
+      "en": "magnet",
+      "vi": "nam châm",
+      "pic": "🧲",
+      "level": "andy",
+      "def": "A piece of metal that pulls iron things to it.",
+      "ex": "I rubbed the needle with a magnet."
+    },
+    {
+      "id": "house",
+      "en": "house",
+      "vi": "ngôi nhà",
+      "pic": "🏠",
+      "level": "amy",
+      "def": "A building where a family lives.",
+      "ex": "This is my house on the map."
+    },
+    {
+      "id": "path",
+      "en": "path",
+      "vi": "con đường nhỏ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"6\" fill=\"#86efac\"/><path d=\"M20 62 C 20 44, 46 40, 40 22 C 36 12, 30 8, 32 2\" stroke=\"#d97706\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"12\" cy=\"16\" r=\"5\" fill=\"#15803d\"/><circle cx=\"52\" cy=\"50\" r=\"5\" fill=\"#15803d\"/></svg>",
+      "level": "amy",
+      "def": "A small road for walking.",
+      "ex": "Walk on the path!"
+    },
+    {
+      "id": "find",
+      "en": "find",
+      "vi": "tìm thấy",
+      "pic": "🔍",
+      "level": "amy",
+      "def": "To look and see where something is.",
+      "ex": "Can you find the treasure?"
+    },
+    {
+      "id": "treasure",
+      "en": "treasure",
+      "vi": "kho báu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"30\" width=\"48\" height=\"26\" rx=\"3\" fill=\"#92400e\"/><path d=\"M8 30 Q32 6 56 30 Z\" fill=\"#b45309\"/><rect x=\"8\" y=\"28\" width=\"48\" height=\"5\" fill=\"#facc15\"/><rect x=\"28\" y=\"30\" width=\"8\" height=\"10\" rx=\"1\" fill=\"#facc15\"/><circle cx=\"18\" cy=\"24\" r=\"4\" fill=\"#fde047\"/><circle cx=\"46\" cy=\"24\" r=\"4\" fill=\"#fde047\"/></svg>",
+      "level": "amy",
+      "def": "Gold and special things that people hide or look for.",
+      "ex": "We found the treasure under the bed!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Find the treasure!",
+      "paras": [
+        "A map is a picture of a place from above. It shows houses, roads, rivers and parks.",
+        "Maps use symbols. A small tree can mean a park. The key tells us what each symbol means.",
+        "A compass has a needle. The needle is a magnet, so it points north. The other directions are south, east and west.",
+        "Explorers use a map and a compass to plan a route. Then they can find their way!"
+      ],
+      "fact": "Science fact: A compass needle points north because the Earth is like a giant magnet."
+    },
+    "amy": {
+      "title": "My map",
+      "paras": [
+        "This is a map.",
+        "This is my house.",
+        "Walk on the path.",
+        "Find the treasure!"
+      ],
+      "fact": "Ba mẹ giấu một món đồ chơi làm \"treasure\", vẽ bản đồ thật đơn giản (ngôi nhà, con đường, dấu X) rồi cầm tay Amy đi theo – mỗi lần đến nơi hô \"I find it!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A compass rose with north, east, south and west, and a treasure map with a key\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Maps and compasses help us find our way</text><text x=\"85\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">compass</text><circle cx=\"85\" cy=\"125\" r=\"55\" fill=\"#ffffff\" stroke=\"#0369a1\" stroke-width=\"3\"/><polygon points=\"85,80 93,125 77,125\" fill=\"#dc2626\"/><polygon points=\"85,170 93,125 77,125\" fill=\"#94a3b8\"/><circle cx=\"85\" cy=\"125\" r=\"4\" fill=\"#1e293b\"/><text x=\"85\" y=\"64\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#dc2626\">N</text><text x=\"85\" y=\"196\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">S</text><text x=\"20\" y=\"130\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">W</text><text x=\"151\" y=\"130\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"85\" y=\"220\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">The red needle points north</text><text x=\"257\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">map and key</text><rect x=\"190\" y=\"46\" width=\"135\" height=\"116\" rx=\"4\" fill=\"#ecfccb\" stroke=\"#65a30d\" stroke-width=\"2\"/><path d=\"M190 118 q17 -12 34 0 t34 0 t34 0 t33 -4\" stroke=\"#0284c7\" stroke-width=\"5\" fill=\"none\"/><rect x=\"204\" y=\"64\" width=\"18\" height=\"13\" fill=\"#f59e0b\"/><polygon points=\"201,64 213,55 225,64\" fill=\"#b91c1c\"/><polygon points=\"300,56 309,74 291,74\" fill=\"#16a34a\"/><rect x=\"298\" y=\"74\" width=\"4\" height=\"5\" fill=\"#92400e\"/><path d=\"M214 80 C 222 110, 260 100, 266 128 C 270 142, 280 144, 286 144\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\" fill=\"none\"/><path d=\"M290 138 l12 12 M302 138 l-12 12\" stroke=\"#dc2626\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"190\" y=\"170\" width=\"135\" height=\"54\" rx=\"4\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"198\" y=\"182\" width=\"11\" height=\"8\" fill=\"#f59e0b\"/><polygon points=\"196,182 203.5,176 211,182\" fill=\"#b91c1c\"/><text x=\"216\" y=\"190\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e293b\">house</text><polygon points=\"268,176 274,188 262,188\" fill=\"#16a34a\"/><text x=\"280\" y=\"190\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e293b\">tree</text><path d=\"M199 202 l9 9 M208 202 l-9 9\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"216\" y=\"211\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e293b\">treasure</text><line x1=\"262\" y1=\"207\" x2=\"276\" y2=\"207\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><text x=\"280\" y=\"211\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e293b\">route</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you bring a magnet near your floating compass, what will the needle do? Guess first!",
+      "Compare: which helps more in a big forest – a map or a compass? Why do explorers take both?",
+      "Explain: why does a map need a key? Because …"
+    ],
+    "amy": [
+      "Where is the treasure? Point!",
+      "Where is your house on the map?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "map",
+          "house",
+          "path",
+          "find",
+          "treasure",
+          "north"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the maps!",
+        "vi": "Chạm vỡ bong bóng có tấm bản đồ",
+        "target": "map",
+        "others": [
+          "🏠",
+          "🔍",
+          "🌳",
+          "🚗",
+          "⭐"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "map",
+          "house",
+          "find",
+          "treasure"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "House or park?",
+        "vi": "Kéo hình vào TRONG NHÀ hoặc CÔNG VIÊN",
+        "cats": [
+          {
+            "id": "house",
+            "label": "in the house",
+            "pic": "🏠"
+          },
+          {
+            "id": "park",
+            "label": "in the park",
+            "pic": "🌳"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🛏️",
+            "label": "bed",
+            "cat": "house"
+          },
+          {
+            "pic": "🛋️",
+            "label": "sofa",
+            "cat": "house"
+          },
+          {
+            "pic": "🛁",
+            "label": "bath",
+            "cat": "house"
+          },
+          {
+            "pic": "🛝",
+            "label": "slide",
+            "cat": "park"
+          },
+          {
+            "pic": "🦆",
+            "label": "duck",
+            "cat": "park"
+          },
+          {
+            "pic": "🌷",
+            "label": "flowers",
+            "cat": "park"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🚶",
+            "say": "Walk on the path!"
+          },
+          {
+            "pic": "🔄",
+            "say": "Turn around!"
+          },
+          {
+            "pic": "☝️",
+            "say": "Point to the north!"
+          },
+          {
+            "pic": "🔍",
+            "say": "Look, look! Find the treasure!"
+          },
+          {
+            "pic": "🦶",
+            "say": "Tiptoe, tiptoe!"
+          },
+          {
+            "pic": "🎉",
+            "say": "You found it! Jump!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "map",
+          "compass",
+          "north",
+          "south",
+          "east",
+          "west",
+          "key",
+          "route",
+          "symbol",
+          "explore",
+          "magnet"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a water compass",
+        "vi": "Chạm theo đúng thứ tự làm la bàn nước",
+        "steps": [
+          {
+            "pic": "🧲",
+            "t": "Rub the needle with a magnet 30 times, always in the same direction."
+          },
+          {
+            "pic": "🔘",
+            "t": "Tape the needle on a small plastic lid."
+          },
+          {
+            "pic": "🥣",
+            "t": "Float the lid on a bowl of water."
+          },
+          {
+            "pic": "⏳",
+            "t": "Wait until the lid stops turning."
+          },
+          {
+            "pic": "🧭",
+            "t": "Check with a real compass: the needle points north and south."
+          },
+          {
+            "pic": "📝",
+            "t": "Mark N on the bowl and draw it in your notebook."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is a picture of a place from above.",
+            "a": "map"
+          },
+          {
+            "s": "The needle of a ___ points north.",
+            "a": "compass"
+          },
+          {
+            "s": "The sun rises in the ___ .",
+            "a": "east"
+          },
+          {
+            "s": "The sun sets in the ___ .",
+            "a": "west"
+          },
+          {
+            "s": "The ___ tells us what the symbols mean.",
+            "a": "key"
+          },
+          {
+            "s": "We drew a ___ from the kitchen to the treasure.",
+            "a": "route"
+          },
+          {
+            "s": "A small tree is the ___ for a park.",
+            "a": "symbol"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Explorer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "The sun rises in the west.",
+            "a": false,
+            "why": "The sun rises in the east and sets in the west."
+          },
+          {
+            "s": "A compass needle is a magnet.",
+            "a": true,
+            "why": "That is why it turns to point north."
+          },
+          {
+            "s": "South is opposite north.",
+            "a": true,
+            "why": "North and south are opposite; east and west are opposite."
+          },
+          {
+            "s": "A map shows a place from above.",
+            "a": true,
+            "why": "It is like the view of a bird in the sky."
+          },
+          {
+            "s": "The key on a map opens a door.",
+            "a": false,
+            "why": "A map key tells us what the symbols mean."
+          },
+          {
+            "s": "A compass needle points to the nearest house.",
+            "a": false,
+            "why": "It always points north, because the Earth is like a big magnet."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Compass or map?",
+        "vi": "Cái này thuộc la bàn hay bản đồ?",
+        "cats": [
+          {
+            "id": "compass",
+            "label": "compass",
+            "pic": "🧭"
+          },
+          {
+            "id": "map",
+            "label": "map",
+            "pic": "🗺️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧲",
+            "label": "magnet needle",
+            "cat": "compass"
+          },
+          {
+            "pic": "⬆️",
+            "label": "points north",
+            "cat": "compass"
+          },
+          {
+            "pic": "🔄",
+            "label": "needle turns",
+            "cat": "compass"
+          },
+          {
+            "pic": "🧭",
+            "label": "N, S, E, W letters",
+            "cat": "compass"
+          },
+          {
+            "pic": "📋",
+            "label": "map key",
+            "cat": "map"
+          },
+          {
+            "pic": "🌳",
+            "label": "tree symbol",
+            "cat": "map"
+          },
+          {
+            "pic": "🛣️",
+            "label": "roads",
+            "cat": "map"
+          },
+          {
+            "pic": "🏞️",
+            "label": "rivers and parks",
+            "cat": "map"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "map",
+          "compass",
+          "key",
+          "route",
+          "symbol",
+          "magnet"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "map",
+          "north",
+          "south",
+          "east",
+          "west",
+          "key",
+          "route",
+          "magnet"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Treasure map and water compass",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–35 phút",
+    "materials": [
+      "Giấy A4 và bút màu (vẽ bản đồ)",
+      "1 kim may (ba mẹ giữ)",
+      "1 nam châm tủ lạnh",
+      "1 nắp chai nhựa hoặc nắp hộp nhỏ, băng keo",
+      "1 bát nước",
+      "1 món đồ chơi nhỏ làm \"kho báu\"",
+      "La bàn trên điện thoại của ba mẹ (để kiểm tra)"
+    ],
+    "steps": [
+      {
+        "en": "Draw a map of your house from above. Add symbols and a key.",
+        "vi": "Vẽ bản đồ nhà nhìn từ trên xuống, thêm ký hiệu và ô chú giải."
+      },
+      {
+        "en": "Hide the treasure. Draw a red X and a route with arrows on the map.",
+        "vi": "Giấu kho báu, vẽ dấu X đỏ và lộ trình có mũi tên trên bản đồ."
+      },
+      {
+        "en": "With an adult, rub the needle with the magnet 30 times in one direction.",
+        "vi": "Cùng ba mẹ cọ kim vào nam châm 30 lần theo một chiều."
+      },
+      {
+        "en": "Tape the needle on the lid and float it on the water. Wait. Which way does it point?",
+        "vi": "Dán kim lên nắp, thả nổi trên nước, chờ – kim chỉ hướng nào?"
+      },
+      {
+        "en": "Check north with the phone compass. Mark N, S, E, W on your map.",
+        "vi": "Kiểm tra hướng Bắc bằng la bàn điện thoại, ghi N, S, E, W lên bản đồ."
+      },
+      {
+        "en": "Give the map to your family. Can they follow the route and find the treasure?",
+        "vi": "Đưa bản đồ cho cả nhà – mọi người có theo lộ trình tìm được kho báu không?"
+      }
+    ],
+    "andyExtra": "Andy: đếm bước chân trên lộ trình và ghi lên bản đồ (ví dụ \"5 steps north, 3 steps east\"). Thả la bàn nước 3 lần, mỗi lần xoay nắp đi chỗ khác rồi chờ – ghi vào bảng: lần 1/2/3 kim có chỉ cùng một hướng không? Tính tổng số bước từ cửa đến kho báu.",
+    "amyExtra": "Amy: giấu kho báu cùng anh; cầm bản đồ đi theo \"path\", chỉ vào \"house\" trên bản đồ; tìm thấy thì hô \"I find it!\".",
+    "phrases": [
+      "My needle pointed to the ___.",
+      "Walk ___ steps north to find the treasure.",
+      "The ___ shows what the symbols mean."
+    ],
+    "safety": "Kim may sắc nhọn – ba mẹ giữ kim, dán băng keo kín đầu nhọn và cất ngay sau khi làm. Nam châm nhỏ rất nguy hiểm nếu nuốt – để xa tầm tay Amy. Đặt bát nước trên bàn chắc chắn, lau ngay nước đổ. Khi đi tìm kho báu không chạy, không trèo lên tủ, kệ.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about maps and compasses.",
+      "A map is a picture of a place from above.",
+      "Maps use symbols, and the key tells us what they mean.",
+      "A compass has a magnet needle, so it always points north.",
+      "The sun rises in the east and sets in the west.",
+      "I made a water compass with a needle, a magnet and a lid.",
+      "When I put it on the water, the needle turned to the north.",
+      "Then I drew a treasure map, and my family followed my route to find the treasure.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about maps.",
+      "This is my map.",
+      "This is my house.",
+      "I find the treasure!",
+      "Thank you!"
+    ]
+  },
+  "next": "Review day 10: Science show — Ngày ôn tập 10: Trình diễn khoa học (bé chọn thí nghiệm yêu thích để trình diễn)",
+  "plan": [],
+  "log": []
+}

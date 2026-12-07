@@ -1,0 +1,641 @@
+{
+  "date": "2027-01-16",
+  "dayLabel": "Thứ Bảy · 16/01/2027",
+  "strand": "Review & Science Show",
+  "topic": "Review day 4: Science show",
+  "topicVi": "Ngày ôn tập 4: Trình diễn khoa học",
+  "session": "1 buổi",
+  "bigQuestion": "What was your favourite discovery this time?",
+  "bigQuestionVi": "Phát hiện nào con thích nhất trong 9 ngày qua?",
+  "clil": {
+    "content": "Ôn lại 9 chủ đề (07–15/01/2027): hóa thạch (dấu vết sinh vật cổ trong đá); nước và cơ thể (thận lọc máu, cần uống đủ nước); sông và núi (nước chảy từ nguồn trên núi xuống biển, tạo thác); lớn lên (em bé → trẻ nhỏ → thiếu niên → người lớn); đại dương sâu (tối, áp suất lớn, cá lồng đèn tự phát sáng); vì sao con giống bố mẹ (gen); mây (mây tích, mây tầng, mây ti; mây làm từ giọt nước nhỏ li ti); tế bào (viên gạch nhỏ xây nên cơ thể, có nhân); cầu vồng (ánh sáng trắng bị bẻ cong và tách màu).",
+    "communication": "My favourite discovery was … because … / First I …, then I …, finally I … / When I …, I saw … / Clouds are made of tiny water droplets.",
+    "cognition": "Nhớ lại và kết nối các chủ đề; phân loại từ vựng theo nhóm (Trái Đất & nước / cơ thể / bầu trời & ánh sáng); chọn thí nghiệm yêu thích, làm lại, dự đoán và giải thích kết quả; trả lời câu đố tổng hợp; tự đánh giá: điều gì con nhớ rõ, điều gì cần học lại.",
+    "culture": "Buổi \"Science show\" giống hội chợ khoa học ở trường: các bạn nhỏ trình bày thí nghiệm trước khán giả. Cả nhà làm khán giả, vỗ tay và đặt 1 câu hỏi cho mỗi bé – tập tự tin nói trước đám đông như một nhà khoa học thật."
+  },
+  "video": {
+    "note": "Ba mẹ cho mỗi bé chọn 1 chủ đề yêu thích, bấm ô tìm kiếm và chọn 1 video 3–6 phút xem lại. Dừng 2 lần để hỏi: \"What do you remember about this?\" / \"Can you explain it to me?\" Với Amy: hát bài hát yêu thích và làm động tác.",
+    "searches": [
+      {
+        "label": "Ôn lại: How do fossils form?",
+        "q": "Dr Binocs how are fossils formed"
+      },
+      {
+        "label": "Ôn lại: Deep ocean creatures",
+        "q": "National Geographic Kids deep sea creatures anglerfish"
+      },
+      {
+        "label": "Ôn lại: Clouds and rainbows",
+        "q": "SciShow Kids clouds types for kids"
+      },
+      {
+        "label": "Bài hát ôn tập (cho Amy)",
+        "q": "Baby Shark Dance song Pinkfong"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My favourite discovery was the rainbow because white light has many colours.",
+      "When I poured water on the foil mountain, it flowed down like a river.",
+      "A teenager is older than a child, and an adult is older than a teenager."
+    ],
+    "amy": [
+      "I like dinosaurs!",
+      "Fish swim.",
+      "Look, a rainbow!"
+    ]
+  },
+  "words": [
+    {
+      "id": "fossil",
+      "en": "fossil",
+      "vi": "hóa thạch",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"34\" rx=\"28\" ry=\"24\" fill=\"#d6d3d1\"/><path d=\"M32 34 m0 -3 a3 3 0 1 1 -3 3 a6 6 0 0 1 6 -6 a9 9 0 0 1 9 9 a12 12 0 0 1 -12 12 a15 15 0 0 1 -15 -15 a18 18 0 0 1 18 -18\" stroke=\"#78716c\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "We made a shell fossil with salt dough.",
+      "def": "The shape of a very old plant or animal, saved in rock."
+    },
+    {
+      "id": "kidneys",
+      "en": "kidneys",
+      "vi": "quả thận",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M20 12 C6 12 6 52 20 52 C30 52 28 40 24 32 C28 24 30 12 20 12 Z\" fill=\"#b91c1c\"/><path d=\"M44 12 C58 12 58 52 44 52 C34 52 36 40 40 32 C36 24 34 12 44 12 Z\" fill=\"#b91c1c\"/><path d=\"M24 32 L30 34 V58 M40 32 L34 34 V58\" stroke=\"#facc15\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "My kidneys need water to work well.",
+      "def": "Two bean-shaped organs that clean your blood and make urine."
+    },
+    {
+      "id": "river",
+      "en": "river",
+      "vi": "dòng sông",
+      "pic": "🏞️",
+      "level": "andy",
+      "ex": "The river flows down to the sea.",
+      "def": "Water that flows from the mountains to the sea."
+    },
+    {
+      "id": "waterfall",
+      "en": "waterfall",
+      "vi": "thác nước",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"8\" width=\"22\" height=\"50\" fill=\"#78716c\"/><rect x=\"38\" y=\"8\" width=\"22\" height=\"50\" fill=\"#78716c\"/><rect x=\"24\" y=\"8\" width=\"16\" height=\"44\" fill=\"#38bdf8\"/><path d=\"M28 12 V48 M34 14 V50\" stroke=\"#e0f2fe\" stroke-width=\"2\"/><ellipse cx=\"32\" cy=\"56\" rx=\"22\" ry=\"6\" fill=\"#0ea5e9\"/></svg>",
+      "level": "andy",
+      "ex": "The water fell down the waterfall.",
+      "def": "A place where a river falls down from high rocks."
+    },
+    {
+      "id": "teenager",
+      "en": "teenager",
+      "vi": "thiếu niên (13–19 tuổi)",
+      "pic": "🧑",
+      "level": "andy",
+      "ex": "My cousin is a teenager. She is taller than me.",
+      "def": "A person from 13 to 19 years old."
+    },
+    {
+      "id": "anglerfish",
+      "en": "anglerfish",
+      "vi": "cá lồng đèn (cá vây chân)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#0f172a\"/><ellipse cx=\"34\" cy=\"38\" rx=\"20\" ry=\"14\" fill=\"#64748b\"/><path d=\"M14 38 L4 28 L4 48 Z\" fill=\"#64748b\"/><path d=\"M46 28 Q50 10 38 10\" stroke=\"#94a3b8\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"38\" cy=\"10\" r=\"4\" fill=\"#fde047\"/><circle cx=\"44\" cy=\"34\" r=\"3\" fill=\"#f8fafc\"/><path d=\"M42 44 l3 3 l3 -3 l3 3\" stroke=\"#f8fafc\" stroke-width=\"1.5\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "The anglerfish uses its light to catch food in the dark.",
+      "def": "A deep-sea fish with a glowing light on its head."
+    },
+    {
+      "id": "similar",
+      "en": "similar",
+      "vi": "giống nhau",
+      "pic": "👯",
+      "level": "andy",
+      "ex": "My eyes are similar to my dad's eyes.",
+      "def": "Almost the same."
+    },
+    {
+      "id": "cumulus",
+      "en": "cumulus",
+      "vi": "mây tích (mây bông)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#bae6fd\"/><circle cx=\"22\" cy=\"40\" r=\"11\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"28\" r=\"14\" fill=\"#ffffff\"/><circle cx=\"44\" cy=\"38\" r=\"11\" fill=\"#ffffff\"/><rect x=\"14\" y=\"40\" width=\"38\" height=\"12\" fill=\"#ffffff\"/></svg>",
+      "level": "andy",
+      "ex": "Cumulus clouds look like cotton wool.",
+      "def": "A big, white, fluffy cloud."
+    },
+    {
+      "id": "cell",
+      "en": "cell",
+      "vi": "tế bào",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"27\" ry=\"22\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"30\" r=\"8\" fill=\"#a855f7\"/><circle cx=\"18\" cy=\"38\" r=\"2\" fill=\"#16a34a\"/><circle cx=\"46\" cy=\"42\" r=\"2\" fill=\"#16a34a\"/></svg>",
+      "level": "andy",
+      "ex": "We need a microscope to see a cell.",
+      "def": "A tiny living building block. Our body is made of cells."
+    },
+    {
+      "id": "nucleus",
+      "en": "nucleus",
+      "vi": "nhân tế bào",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"28\" cy=\"36\" rx=\"24\" ry=\"20\" fill=\"#fce7f3\" stroke=\"#f9a8d4\" stroke-width=\"2\"/><circle cx=\"28\" cy=\"36\" r=\"9\" fill=\"#7c3aed\"/><path d=\"M58 6 L38 28 M38 28 l2 -8 M38 28 l8 -2\" stroke=\"#ef4444\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The grape was the nucleus in my jelly cell.",
+      "def": "The control centre inside a cell."
+    },
+    {
+      "id": "prism",
+      "en": "prism",
+      "vi": "lăng kính",
+      "pic": "<svg viewBox=\"0 0 64 64\"><line x1=\"2\" y1=\"34\" x2=\"24\" y2=\"34\" stroke=\"#fbbf24\" stroke-width=\"3\"/><path d=\"M14 52 L32 14 L50 52 Z\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"40\" y1=\"34\" x2=\"62\" y2=\"26\" stroke=\"#ef4444\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"35\" x2=\"62\" y2=\"34\" stroke=\"#22c55e\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"36\" x2=\"62\" y2=\"42\" stroke=\"#8b5cf6\" stroke-width=\"2.5\"/></svg>",
+      "level": "andy",
+      "ex": "A prism makes a spectrum of colours.",
+      "def": "A clear glass shape that splits white light into colours."
+    },
+    {
+      "id": "cloud",
+      "en": "cloud",
+      "vi": "đám mây",
+      "pic": "☁️",
+      "level": "both",
+      "ex": "Grey clouds can bring rain.",
+      "def": "White or grey shape in the sky, made of tiny water drops."
+    },
+    {
+      "id": "dinosaur",
+      "en": "dinosaur",
+      "vi": "khủng long",
+      "pic": "🦕",
+      "level": "amy",
+      "ex": "A big dinosaur! Roar!",
+      "def": "A very big animal from long, long ago."
+    },
+    {
+      "id": "bottle",
+      "en": "bottle",
+      "vi": "chai nước",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"26\" y=\"4\" width=\"12\" height=\"8\" rx=\"2\" fill=\"#2563eb\"/><path d=\"M24 12 H40 L44 20 V58 H20 V20 Z\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2\"/><rect x=\"21\" y=\"30\" width=\"22\" height=\"27\" fill=\"#60a5fa\"/></svg>",
+      "level": "amy",
+      "ex": "My water bottle is blue.",
+      "def": "We put water in it and drink."
+    },
+    {
+      "id": "boat",
+      "en": "boat",
+      "vi": "con thuyền",
+      "pic": "⛵",
+      "level": "amy",
+      "ex": "The boat is on the river.",
+      "def": "It moves on water."
+    },
+    {
+      "id": "fish",
+      "en": "fish",
+      "vi": "con cá",
+      "pic": "🐟",
+      "level": "amy",
+      "ex": "The fish swims.",
+      "def": "It lives and swims in water."
+    },
+    {
+      "id": "rainbow",
+      "en": "rainbow",
+      "vi": "cầu vồng",
+      "pic": "🌈",
+      "level": "amy",
+      "ex": "I see a rainbow!",
+      "def": "Colours in the sky after rain."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "What we learnt this time",
+      "paras": [
+        "A fossil is an old animal or plant saved in rock. Our kidneys need water to clean our blood.",
+        "A river flows from the mountains to the sea, and sometimes it makes a waterfall. Babies grow into children, teenagers and adults.",
+        "In the dark, deep ocean, the anglerfish makes its own light. We look similar to our family because of our genes.",
+        "Cumulus clouds are white and fluffy. Our body is made of tiny cells, and every cell has a nucleus. A prism splits white light into a rainbow."
+      ],
+      "fact": "Science fact: Your body has more than 30 trillion cells – that is more than all the stars you can see at night!"
+    },
+    "amy": {
+      "title": "So many things!",
+      "paras": [
+        "A big dinosaur!",
+        "A fish in the sea.",
+        "A boat on the river.",
+        "A rainbow in the sky!"
+      ],
+      "fact": "Mở lại tranh/đồ thủ công của 9 ngày qua, cho Amy chỉ và gọi tên: dinosaur, fish, boat, cloud, rainbow. Khen con khi con nói được dù chỉ 1 từ."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Review map: nine topics in three groups – Earth and water, my body, sky and light\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fefce8\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">What we learnt this time</text><rect x=\"8\" y=\"32\" width=\"104\" height=\"194\" rx=\"8\" fill=\"#ecfccb\" stroke=\"#65a30d\" stroke-width=\"1.5\"/><rect x=\"118\" y=\"32\" width=\"104\" height=\"194\" rx=\"8\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"228\" y=\"32\" width=\"104\" height=\"194\" rx=\"8\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.5\"/><text x=\"60\" y=\"50\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3f6212\">Earth &amp; water</text><text x=\"170\" y=\"50\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9d174d\">My body</text><text x=\"280\" y=\"50\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#075985\">Sky &amp; light</text><ellipse cx=\"60\" cy=\"82\" rx=\"18\" ry=\"14\" fill=\"#d6d3d1\"/><path d=\"M60 82 m0 -2 a2 2 0 1 1 -2 2 a4 4 0 0 1 4 -4 a7 7 0 0 1 7 7 a10 10 0 0 1 -10 10\" stroke=\"#78716c\" stroke-width=\"2\" fill=\"none\"/><text x=\"60\" y=\"108\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#3f6212\">fossils</text><path d=\"M36 150 L52 124 L68 150 Z\" fill=\"#a8a29e\"/><path d=\"M52 126 Q58 140 80 150\" stroke=\"#38bdf8\" stroke-width=\"3\" fill=\"none\"/><text x=\"60\" y=\"166\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#3f6212\">rivers &amp; mountains</text><rect x=\"40\" y=\"176\" width=\"40\" height=\"22\" fill=\"#1e3a8a\"/><rect x=\"40\" y=\"176\" width=\"40\" height=\"7\" fill=\"#38bdf8\"/><circle cx=\"66\" cy=\"192\" r=\"2\" fill=\"#fde047\"/><text x=\"60\" y=\"212\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#3f6212\">deep ocean</text><path d=\"M162 66 C152 66 152 92 162 92 C168 92 167 84 165 79 C167 74 168 66 162 66 Z\" fill=\"#b91c1c\"/><path d=\"M178 66 C188 66 188 92 178 92 C172 92 173 84 175 79 C173 74 172 66 178 66 Z\" fill=\"#b91c1c\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#9d174d\">water &amp; my body</text><rect x=\"146\" y=\"132\" width=\"6\" height=\"12\" fill=\"#f472b6\"/><rect x=\"156\" y=\"126\" width=\"6\" height=\"18\" fill=\"#f472b6\"/><rect x=\"166\" y=\"120\" width=\"6\" height=\"24\" fill=\"#f472b6\"/><rect x=\"176\" y=\"114\" width=\"6\" height=\"30\" fill=\"#f472b6\"/><circle cx=\"192\" cy=\"134\" r=\"5\" fill=\"#fcd9b6\"/><text x=\"170\" y=\"158\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#9d174d\">growing up · family</text><ellipse cx=\"170\" cy=\"184\" rx=\"20\" ry=\"13\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><circle cx=\"172\" cy=\"183\" r=\"5\" fill=\"#a855f7\"/><text x=\"170\" y=\"212\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#9d174d\">cells</text><circle cx=\"270\" cy=\"84\" r=\"9\" fill=\"#ffffff\"/><circle cx=\"282\" cy=\"78\" r=\"11\" fill=\"#ffffff\"/><circle cx=\"294\" cy=\"85\" r=\"8\" fill=\"#ffffff\"/><rect x=\"262\" y=\"84\" width=\"38\" height=\"8\" fill=\"#ffffff\"/><text x=\"280\" y=\"108\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#075985\">clouds</text><path d=\"M252 160 A28 26 0 0 1 308 160\" stroke=\"#ef4444\" stroke-width=\"4\" fill=\"none\"/><path d=\"M256 160 A24 22 0 0 1 304 160\" stroke=\"#f97316\" stroke-width=\"4\" fill=\"none\"/><path d=\"M260 160 A20 18 0 0 1 300 160\" stroke=\"#eab308\" stroke-width=\"4\" fill=\"none\"/><path d=\"M264 160 A16 14 0 0 1 296 160\" stroke=\"#22c55e\" stroke-width=\"4\" fill=\"none\"/><path d=\"M268 160 A12 10 0 0 1 292 160\" stroke=\"#3b82f6\" stroke-width=\"4\" fill=\"none\"/><path d=\"M272 160 A8 6 0 0 1 288 160\" stroke=\"#8b5cf6\" stroke-width=\"4\" fill=\"none\"/><text x=\"280\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#075985\">rainbows</text><path d=\"M264 208 L280 186 L296 208 Z\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.5\"/><text x=\"280\" y=\"222\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#075985\">prism &amp; light</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you do your favourite experiment again but change one thing, what will happen? Guess first!",
+      "Compare: how is a river like the blood in your body? How are they different?",
+      "Explain: why do we need a microscope to see a cell but not a fossil? Because …"
+    ],
+    "amy": [
+      "Which one lives in water: a fish or a dinosaur?",
+      "What colour is the cloud?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "dinosaur",
+          "bottle",
+          "boat",
+          "fish",
+          "rainbow",
+          "cloud"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the fish!",
+        "vi": "Chạm vỡ bong bóng có con cá",
+        "target": "fish",
+        "others": [
+          "🦕",
+          "⛵",
+          "☁️",
+          "🌈",
+          "🐚"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "dinosaur",
+          "boat",
+          "cloud",
+          "rainbow"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sky or water?",
+        "vi": "Kéo hình vào giỏ BẦU TRỜI hoặc DƯỚI NƯỚC",
+        "cats": [
+          {
+            "id": "sky",
+            "label": "sky",
+            "pic": "☁️"
+          },
+          {
+            "id": "water",
+            "label": "water",
+            "pic": "🌊"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🌈",
+            "label": "rainbow",
+            "cat": "sky"
+          },
+          {
+            "pic": "☀️",
+            "label": "sun",
+            "cat": "sky"
+          },
+          {
+            "pic": "🌧️",
+            "label": "rain cloud",
+            "cat": "sky"
+          },
+          {
+            "pic": "🐟",
+            "label": "fish",
+            "cat": "water"
+          },
+          {
+            "pic": "⛵",
+            "label": "boat",
+            "cat": "water"
+          },
+          {
+            "pic": "🦑",
+            "label": "squid",
+            "cat": "water"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🦕",
+            "say": "Stomp like a dinosaur! Roar!"
+          },
+          {
+            "pic": "🐟",
+            "say": "Swim like a fish!"
+          },
+          {
+            "pic": "🥤",
+            "say": "Drink some water! Gulp, gulp!"
+          },
+          {
+            "pic": "👶",
+            "say": "You are a baby. Now grow, grow, grow – tall!"
+          },
+          {
+            "pic": "🌈",
+            "say": "Draw a big rainbow in the air!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "fossil",
+          "kidneys",
+          "river",
+          "waterfall",
+          "teenager",
+          "anglerfish",
+          "similar",
+          "cumulus",
+          "cell",
+          "nucleus",
+          "prism",
+          "cloud"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "The journey of a river",
+        "vi": "Chạm theo đúng thứ tự hành trình của dòng sông",
+        "steps": [
+          {
+            "pic": "🌧️",
+            "t": "Rain falls on the mountain."
+          },
+          {
+            "pic": "⛰️",
+            "t": "The water starts at the source, high on the mountain."
+          },
+          {
+            "pic": "💧",
+            "t": "Little streams join together."
+          },
+          {
+            "pic": "🏞️",
+            "t": "The river flows down through the valley."
+          },
+          {
+            "pic": "🌊",
+            "t": "The river reaches the sea."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is an old shell or bone saved in rock.",
+            "a": "fossil"
+          },
+          {
+            "s": "Your ___ clean your blood and make urine.",
+            "a": "kidneys"
+          },
+          {
+            "s": "The ___ flows from the mountain to the sea.",
+            "a": "river"
+          },
+          {
+            "s": "The ___ has a glowing light on its head.",
+            "a": "anglerfish"
+          },
+          {
+            "s": "My eyes are ___ to my mum's eyes.",
+            "a": "similar"
+          },
+          {
+            "s": "Every ___ in your body has a nucleus.",
+            "a": "cell"
+          },
+          {
+            "s": "A ___ splits white light into colours.",
+            "a": "prism"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Science quiz",
+        "vi": "Đúng hay sai? (câu hỏi tổng hợp)",
+        "items": [
+          {
+            "s": "Fossils are made of plastic.",
+            "a": false,
+            "why": "Fossils are very old remains of plants or animals, saved in rock."
+          },
+          {
+            "s": "Your body needs water every day.",
+            "a": true,
+            "why": "We lose water when we sweat and go to the toilet, so we must drink."
+          },
+          {
+            "s": "Rivers flow uphill to the mountains.",
+            "a": false,
+            "why": "Water flows downhill, from the mountains to the sea."
+          },
+          {
+            "s": "The deep ocean is very dark.",
+            "a": true,
+            "why": "Sunlight cannot reach that deep, so some fish make their own light."
+          },
+          {
+            "s": "Clouds are made of tiny water droplets.",
+            "a": true,
+            "why": "Millions of tiny drops together make a cloud."
+          },
+          {
+            "s": "You can see a cell with just your eyes.",
+            "a": false,
+            "why": "Most cells are tiny. You need a microscope to see them."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Body or Earth & sky?",
+        "vi": "Từ này thuộc chủ đề CƠ THỂ hay TRÁI ĐẤT & BẦU TRỜI?",
+        "cats": [
+          {
+            "id": "body",
+            "label": "my body",
+            "pic": "🧍"
+          },
+          {
+            "id": "earth",
+            "label": "Earth & sky",
+            "pic": "🌍"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🫘",
+            "label": "kidneys",
+            "cat": "body"
+          },
+          {
+            "pic": "🧬",
+            "label": "genes",
+            "cat": "body"
+          },
+          {
+            "pic": "🔬",
+            "label": "cells",
+            "cat": "body"
+          },
+          {
+            "pic": "🧑",
+            "label": "teenager",
+            "cat": "body"
+          },
+          {
+            "pic": "🦴",
+            "label": "fossil",
+            "cat": "earth"
+          },
+          {
+            "pic": "🏞️",
+            "label": "river",
+            "cat": "earth"
+          },
+          {
+            "pic": "☁️",
+            "label": "cumulus cloud",
+            "cat": "earth"
+          },
+          {
+            "pic": "🌈",
+            "label": "rainbow",
+            "cat": "earth"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "fossil",
+          "waterfall",
+          "anglerfish",
+          "cumulus",
+          "cell",
+          "prism"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "fossil",
+          "river",
+          "cloud",
+          "cell",
+          "prism",
+          "kidneys",
+          "similar",
+          "teenager"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Science show: my favourite experiment",
+    "kind": "Thí nghiệm khoa học",
+    "time": "40–50 phút",
+    "materials": [
+      "Đồ dùng của thí nghiệm bé chọn (xem lại bài của ngày đó)",
+      "Bột mì, muối, nước + vỏ ốc/đồ chơi (hóa thạch bột muối)",
+      "Giấy bạc + nước (núi và sông)",
+      "Hũ thủy tinh, mật ong, nước rửa chén, nước, dầu ăn (các tầng đại dương)",
+      "Túi zip, thạch rau câu, 1 quả nho, vài hạt đậu (mô hình tế bào)",
+      "Cốc nước, gương nhỏ, đèn pin (cầu vồng)",
+      "Giấy, bút để làm bảng tên \"Science show\""
+    ],
+    "steps": [
+      {
+        "en": "Choose one experiment: salt-dough fossil, foil mountain river, ocean layers in a jar, jelly cell, or rainbow in a glass.",
+        "vi": "Chọn 1 thí nghiệm: hóa thạch bột muối, núi giấy bạc và dòng sông, các tầng đại dương trong hũ, mô hình tế bào bằng thạch, hoặc cầu vồng trong cốc nước."
+      },
+      {
+        "en": "Get your materials ready and practise once.",
+        "vi": "Chuẩn bị đồ dùng và làm thử 1 lần."
+      },
+      {
+        "en": "Start the show: say the name of your experiment and ask the family to predict.",
+        "vi": "Bắt đầu buổi diễn: giới thiệu tên thí nghiệm và mời cả nhà dự đoán."
+      },
+      {
+        "en": "Do the experiment step by step: First … Then … Finally …",
+        "vi": "Làm từng bước và nói: First … Then … Finally …"
+      },
+      {
+        "en": "Explain what happened and why.",
+        "vi": "Giải thích chuyện gì đã xảy ra và vì sao."
+      },
+      {
+        "en": "Quiz time! Ask the family 3 questions about our 9 topics.",
+        "vi": "Giờ đố vui! Hỏi cả nhà 3 câu về 9 chủ đề đã học."
+      }
+    ],
+    "andyExtra": "Andy: làm thẻ ghi nhớ (cue card) 3 dòng: tên thí nghiệm – dự đoán – kết quả. Ghi lại 1 con số đo được (ví dụ: số màu cầu vồng, chiều dài dòng sông trên giấy bạc tính bằng cm, số tầng trong hũ). Bấm giờ phần trình bày, cố gắng nói 1–2 phút. Sau đó tự chấm sao (1–3 ⭐) cho: nói to, rõ, giải thích được vì sao.",
+    "amyExtra": "Amy: chọn 1 việc dễ – rót nước lên núi giấy bạc hoặc ấn vỏ ốc vào bột muối; giơ thành phẩm lên và nói \"Look! A fish!\" / \"A dinosaur!\"; cúi chào khán giả.",
+    "phrases": [
+      "My favourite experiment is ___ .",
+      "First I ___ , then I ___ .",
+      "It happened because ___ ."
+    ],
+    "safety": "Ba mẹ ngồi cùng và hỗ trợ suốt buổi diễn. Hũ thủy tinh và gương cầm bằng hai tay, đặt trên khăn để không trượt vỡ; không chiếu đèn pin vào mắt. Không ăn bột muối, mật ong/dầu đã dùng thí nghiệm. Vật nhỏ (hạt đậu, vỏ ốc, nho) không để Amy cho vào miệng. Lau sàn ướt ngay.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about all our topics again, and I did a science show.",
+      "We learnt about fossils, rivers, the deep ocean, clouds, cells and rainbows.",
+      "My favourite discovery was the rainbow in a glass of water.",
+      "First I put a mirror in the water, then I shone a torch on it.",
+      "Finally a rainbow appeared on the white paper!",
+      "It happened because light bends in water, like light in a prism.",
+      "I also remember that the anglerfish makes its own light in the dark ocean.",
+      "Our body is made of tiny cells, and every cell has a nucleus.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about dinosaurs, fish and rainbows.",
+      "Look! A dinosaur! Roar!",
+      "The fish swims in the sea.",
+      "I like the rainbow!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Microscope: Look closer! (Little Doctor) — săn tìm bằng kính lúp: lá cây, muối, đường, vải, dấu vân tay và vẽ lại điều con thấy",
+  "plan": [],
+  "log": []
+}

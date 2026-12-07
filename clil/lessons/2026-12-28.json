@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-28",
+  "dayLabel": "Thứ Hai · 28/12/2026",
+  "strand": "Little Doctor",
+  "topic": "Blood cells: Tiny helpers",
+  "topicVi": "Các tế bào máu – những người giúp việc tí hon",
+  "session": "1 buổi",
+  "bigQuestion": "What is blood made of?",
+  "bigQuestionVi": "Máu của chúng ta được làm từ những gì?",
+  "clil": {
+    "content": "Máu gồm huyết tương (phần lỏng màu vàng nhạt, chủ yếu là nước – hơn một nửa máu) và các tế bào máu. Hồng cầu nhiều nhất, làm máu có màu đỏ, chở ô-xy từ phổi đi khắp cơ thể. Bạch cầu ít hơn rất nhiều, là \"chiến binh\" tìm và tiêu diệt vi trùng. Tiểu cầu là những mảnh rất nhỏ, dính lại với nhau để cầm máu khi bị đứt tay, tạo thành vảy để da mới mọc bên dưới. Tim bơm máu: động mạch đưa máu đi khỏi tim, tĩnh mạch đưa máu về tim. Máu luôn màu đỏ – tĩnh mạch chỉ trông xanh khi nhìn qua da. Các tế bào máu được tạo ra trong tủy xương.",
+    "communication": "Red blood cells carry oxygen because our body needs it. / White blood cells fight germs. / When I cut my knee, platelets made a scab. / There are more red blood cells than white blood cells.",
+    "cognition": "Dự đoán trong lọ máu loại tế bào nào nhiều nhất; đếm và so sánh số lượng (đỏ – trắng – cốm); đo chiều cao lớp \"huyết tương\" trong lọ; giải thích vì sao không nên cạy vảy; phân loại việc nên làm / không nên làm khi bị đứt tay.",
+    "culture": "Bác sĩ, y tá lấy một ít máu để xét nghiệm, xem cơ thể có khỏe không. Người lớn khỏe mạnh có thể hiến máu ở các điểm hiến máu nhân đạo (ngày hội \"Chủ nhật Đỏ\") để giúp người bệnh – một việc làm rất ý nghĩa. Ở nhà luôn có hộp sơ cứu với băng dán cá nhân."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình hoạt hình dễ hiểu (tránh video có hình máu thật đáng sợ). Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What do red blood cells carry?\" / \"Who fights the germs?\" Với Amy: hát bài \"Boo boo\" về miếng băng dán.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Blood",
+        "q": "Dr Binocs blood for kids"
+      },
+      {
+        "label": "SciShow Kids: Blood cells",
+        "q": "SciShow Kids what is blood made of"
+      },
+      {
+        "label": "Peekaboo Kidz: Platelets and scabs",
+        "q": "Peekaboo Kidz how do wounds heal scab for kids"
+      },
+      {
+        "label": "Bài hát băng dán (cho Amy)",
+        "q": "boo boo song Cocomelon"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Red blood cells carry oxygen because our body needs it.",
+      "When I cut my knee, the platelets made a scab.",
+      "There are more red blood cells than white blood cells."
+    ],
+    "amy": [
+      "Blood is red.",
+      "Oops! A plaster!",
+      "Boom, boom! My heart!"
+    ]
+  },
+  "words": [
+    {
+      "id": "redbloodcell",
+      "en": "red blood cell",
+      "vi": "hồng cầu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"24\" ry=\"20\" fill=\"#dc2626\"/><ellipse cx=\"32\" cy=\"32\" rx=\"12\" ry=\"9\" fill=\"#991b1b\"/><path d=\"M14 24 Q20 16 30 14\" stroke=\"#fca5a5\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A tiny red cell in your blood. It carries oxygen around your body.",
+      "ex": "Red blood cells carry oxygen from my lungs."
+    },
+    {
+      "id": "whitebloodcell",
+      "en": "white blood cell",
+      "vi": "bạch cầu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 8 C44 8 56 16 54 28 C58 38 52 54 38 54 C28 58 12 52 12 40 C6 30 14 12 32 8 Z\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><path d=\"M24 28 C28 22 36 22 38 28 C42 32 38 40 32 38 C26 42 20 34 24 28 Z\" fill=\"#8b5cf6\"/><circle cx=\"50\" cy=\"12\" r=\"5\" fill=\"#16a34a\"/><path d=\"M46 8 l-3 -3 M54 8 l3 -3 M50 17 v3\" stroke=\"#16a34a\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "def": "A cell in your blood that finds and fights germs.",
+      "ex": "White blood cells fight germs in my body."
+    },
+    {
+      "id": "platelet",
+      "en": "platelet",
+      "vi": "tiểu cầu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 22 l10 -4 l6 6 l-4 8 l-10 0 Z\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><path d=\"M36 14 l10 2 l2 8 l-8 4 l-6 -6 Z\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><path d=\"M28 40 l10 -2 l6 6 l-6 8 l-10 -2 Z\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><path d=\"M8 46 l6 -4 l6 4 l-4 6 l-6 0 Z\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "def": "A very small piece in your blood. Platelets stick together to stop bleeding.",
+      "ex": "Platelets help to make a scab."
+    },
+    {
+      "id": "plasma",
+      "en": "plasma",
+      "vi": "huyết tương",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"22\" y=\"6\" width=\"20\" height=\"52\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M23 22 H41 V48 A9 9 0 0 1 23 48 Z\" fill=\"#fde047\"/><circle cx=\"30\" cy=\"34\" r=\"2\" fill=\"#ca8a04\"/><circle cx=\"35\" cy=\"42\" r=\"2\" fill=\"#ca8a04\"/></svg>",
+      "level": "andy",
+      "def": "The yellow liquid part of blood. It is mostly water.",
+      "ex": "Plasma carries the blood cells around my body."
+    },
+    {
+      "id": "oxygen",
+      "en": "oxygen",
+      "vi": "khí ô-xy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"20\" y=\"14\" width=\"24\" height=\"44\" rx=\"10\" fill=\"#38bdf8\" stroke=\"#0369a1\" stroke-width=\"2\"/><rect x=\"27\" y=\"6\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#64748b\"/><circle cx=\"12\" cy=\"20\" r=\"4\" fill=\"none\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"14\" r=\"5\" fill=\"none\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><circle cx=\"54\" cy=\"30\" r=\"3\" fill=\"none\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><rect x=\"26\" y=\"30\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#e0f2fe\"/></svg>",
+      "level": "andy",
+      "def": "A gas in the air. We need it to breathe and live.",
+      "ex": "My blood carries oxygen to my brain."
+    },
+    {
+      "id": "germ",
+      "en": "germ",
+      "vi": "vi trùng",
+      "pic": "🦠",
+      "level": "andy",
+      "def": "A very tiny living thing that can make you sick.",
+      "ex": "Wash your hands to get rid of germs."
+    },
+    {
+      "id": "scab",
+      "en": "scab",
+      "vi": "vảy (vết thương)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"12\" width=\"56\" height=\"40\" rx=\"18\" fill=\"#fcd9b6\"/><path d=\"M18 30 C22 24 34 22 44 28 C48 32 42 38 32 38 C24 40 16 36 18 30 Z\" fill=\"#92400e\"/><path d=\"M22 32 L42 31\" stroke=\"#78350f\" stroke-width=\"1.5\"/></svg>",
+      "level": "both",
+      "def": "A dry, hard, brown cover on a cut. New skin grows under it.",
+      "ex": "Don't pick your scab!"
+    },
+    {
+      "id": "heal",
+      "en": "heal",
+      "vi": "lành lại",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"16\" width=\"56\" height=\"34\" rx=\"16\" fill=\"#fcd9b6\"/><path d=\"M14 33 H34\" stroke=\"#f9a8d4\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M38 34 l6 6 l12 -14\" stroke=\"#16a34a\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "level": "andy",
+      "def": "To get better. A cut heals when new skin grows.",
+      "ex": "My cut healed in one week."
+    },
+    {
+      "id": "vein",
+      "en": "vein",
+      "vi": "tĩnh mạch",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"52\" cy=\"32\" r=\"9\" fill=\"#e11d48\"/><path d=\"M4 18 H24 Q32 18 32 26 V32 H40\" stroke=\"#7f1d1d\" stroke-width=\"7\" fill=\"none\"/><path d=\"M40 26 l6 6 l-6 6\" stroke=\"#7f1d1d\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M4 46 H40\" stroke=\"#7f1d1d\" stroke-width=\"7\"/></svg>",
+      "level": "andy",
+      "def": "A tube that carries blood back to your heart.",
+      "ex": "I can see a vein on my wrist."
+    },
+    {
+      "id": "artery",
+      "en": "artery",
+      "vi": "động mạch",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"12\" cy=\"32\" r=\"9\" fill=\"#e11d48\"/><path d=\"M22 32 H44 Q52 32 52 24 V12\" stroke=\"#dc2626\" stroke-width=\"7\" fill=\"none\"/><path d=\"M46 16 l6 -7 l6 7\" stroke=\"#dc2626\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M22 40 H58\" stroke=\"#dc2626\" stroke-width=\"7\"/><path d=\"M52 34 l6 6 l-6 6\" stroke=\"#b91c1c\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A tube that carries blood away from your heart.",
+      "ex": "An artery takes blood from my heart to my arm."
+    },
+    {
+      "id": "heart",
+      "en": "heart",
+      "vi": "trái tim",
+      "pic": "❤️",
+      "level": "both",
+      "def": "It pumps blood around your body. Boom, boom!",
+      "ex": "My heart beats fast when I run."
+    },
+    {
+      "id": "blood",
+      "en": "blood",
+      "vi": "máu",
+      "pic": "🩸",
+      "level": "both",
+      "def": "The red liquid that moves around your body.",
+      "ex": "Blood is red."
+    },
+    {
+      "id": "red",
+      "en": "red",
+      "vi": "màu đỏ",
+      "pic": "🟥",
+      "level": "amy",
+      "def": "The colour of blood and strawberries.",
+      "ex": "Blood is red."
+    },
+    {
+      "id": "white",
+      "en": "white",
+      "vi": "màu trắng",
+      "pic": "⬜",
+      "level": "amy",
+      "def": "The colour of milk and clouds.",
+      "ex": "The marshmallow is white."
+    },
+    {
+      "id": "plaster",
+      "en": "plaster",
+      "vi": "miếng băng dán cá nhân",
+      "pic": "🩹",
+      "level": "amy",
+      "def": "A sticky strip you put on a cut.",
+      "ex": "Oops! A cut. A plaster, please!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Tiny helpers in my blood",
+      "paras": [
+        "Blood is made of a yellow liquid called plasma and millions of tiny cells. Your heart pumps it around your body.",
+        "Red blood cells carry oxygen to every part of your body. They make blood red.",
+        "White blood cells are germ fighters. When a germ gets into your body, they attack it.",
+        "Platelets help when you cut yourself. They stick together and make a scab, so the cut can heal."
+      ],
+      "fact": "Doctor fact: Arteries carry blood away from the heart, and veins carry it back. Your blood goes all the way round your body in about one minute!"
+    },
+    "amy": {
+      "title": "Oops! A cut!",
+      "paras": [
+        "Oops! A cut.",
+        "Red blood.",
+        "A plaster, please!",
+        "All better!"
+      ],
+      "fact": "Cho Amy dán băng cá nhân cho gấu bông và nói \"Oops! A cut! A plaster, please!\". Đặt tay con lên ngực và cùng nói \"Boom, boom! My heart!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Inside a blood vessel: plasma, red blood cells, a white blood cell and platelets; arteries take blood away from the heart and veins bring it back\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fff1f2\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#881337\">What is in our blood?</text><rect x=\"16\" y=\"32\" width=\"308\" height=\"88\" rx=\"40\" fill=\"#fde68a\" stroke=\"#b91c1c\" stroke-width=\"4\"/><text x=\"170\" y=\"52\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">plasma: a yellow liquid</text><ellipse cx=\"48\" cy=\"78\" rx=\"11\" ry=\"8\" fill=\"#dc2626\"/><ellipse cx=\"48\" cy=\"78\" rx=\"5\" ry=\"3\" fill=\"#991b1b\"/><ellipse cx=\"74\" cy=\"96\" rx=\"11\" ry=\"8\" fill=\"#dc2626\"/><ellipse cx=\"74\" cy=\"96\" rx=\"5\" ry=\"3\" fill=\"#991b1b\"/><ellipse cx=\"96\" cy=\"70\" rx=\"11\" ry=\"8\" fill=\"#dc2626\"/><ellipse cx=\"96\" cy=\"70\" rx=\"5\" ry=\"3\" fill=\"#991b1b\"/><ellipse cx=\"120\" cy=\"92\" rx=\"11\" ry=\"8\" fill=\"#dc2626\"/><ellipse cx=\"120\" cy=\"92\" rx=\"5\" ry=\"3\" fill=\"#991b1b\"/><ellipse cx=\"146\" cy=\"74\" rx=\"11\" ry=\"8\" fill=\"#dc2626\"/><ellipse cx=\"146\" cy=\"74\" rx=\"5\" ry=\"3\" fill=\"#991b1b\"/><ellipse cx=\"170\" cy=\"98\" rx=\"11\" ry=\"8\" fill=\"#dc2626\"/><ellipse cx=\"170\" cy=\"98\" rx=\"5\" ry=\"3\" fill=\"#991b1b\"/><ellipse cx=\"192\" cy=\"72\" rx=\"11\" ry=\"8\" fill=\"#dc2626\"/><ellipse cx=\"192\" cy=\"72\" rx=\"5\" ry=\"3\" fill=\"#991b1b\"/><ellipse cx=\"56\" cy=\"102\" rx=\"11\" ry=\"8\" fill=\"#dc2626\"/><ellipse cx=\"56\" cy=\"102\" rx=\"5\" ry=\"3\" fill=\"#991b1b\"/><ellipse cx=\"110\" cy=\"108\" rx=\"11\" ry=\"8\" fill=\"#dc2626\"/><ellipse cx=\"110\" cy=\"108\" rx=\"5\" ry=\"3\" fill=\"#991b1b\"/><circle cx=\"236\" cy=\"82\" r=\"15\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"2\"/><path d=\"M229 80 C232 74 240 74 242 80 C244 86 238 90 234 88 C230 90 226 84 229 80 Z\" fill=\"#8b5cf6\"/><path d=\"M272 74 l7 -3 l4 4 l-3 6 l-7 0 Z\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"1.5\"/><path d=\"M290 90 l7 -3 l4 4 l-3 6 l-7 0 Z\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"1.5\"/><path d=\"M276 100 l7 -3 l4 4 l-3 6 l-7 0 Z\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"1.5\"/><path d=\"M296 70 l7 -3 l4 4 l-3 6 l-7 0 Z\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"1.5\"/><text x=\"72\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">red blood cells</text><text x=\"72\" y=\"151\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">carry oxygen</text><text x=\"190\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6d28d9\">white blood cell</text><text x=\"190\" y=\"151\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#5b21b6\">fights germs</text><text x=\"290\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">platelets</text><text x=\"290\" y=\"151\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#854d0e\">stop bleeding</text><path d=\"M170 214 C140 196 146 174 160 176 C166 177 170 182 170 186 C170 182 174 177 180 176 C194 174 200 196 170 214 Z\" fill=\"#e11d48\"/><path d=\"M30 192 H136\" stroke=\"#7f1d1d\" stroke-width=\"4\"/><path d=\"M130 186 l7 6 l-7 6\" stroke=\"#7f1d1d\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"82\" y=\"183\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7f1d1d\">vein</text><text x=\"82\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">back to the heart</text><path d=\"M204 192 H310\" stroke=\"#dc2626\" stroke-width=\"4\"/><path d=\"M304 186 l7 6 l-7 6\" stroke=\"#dc2626\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"256\" y=\"183\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">artery</text><text x=\"256\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#b91c1c\">away from the heart</text><text x=\"170\" y=\"227\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#881337\">heart</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: in a real drop of blood, are there more red blood cells or more white blood cells? Guess first, then check in our blood jar!",
+      "Compare: how are red blood cells and white blood cells different? Think about their colour and their job.",
+      "Explain: why should you not pick a scab? Because …"
+    ],
+    "amy": [
+      "What colour is blood?",
+      "Oops! A cut! What do you need?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "blood",
+          "red",
+          "white",
+          "plaster",
+          "scab",
+          "heart"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the hearts!",
+        "vi": "Chạm vỡ bong bóng có trái tim",
+        "target": "heart",
+        "others": [
+          "🩹",
+          "🦠",
+          "⬜",
+          "🍓",
+          "🧼"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "blood",
+          "plaster",
+          "heart",
+          "white"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Red or white?",
+        "vi": "Kéo hình vào giỏ MÀU ĐỎ hoặc MÀU TRẮNG",
+        "cats": [
+          {
+            "id": "red",
+            "label": "red",
+            "pic": "🟥"
+          },
+          {
+            "id": "white",
+            "label": "white",
+            "pic": "⬜"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍓",
+            "label": "strawberry",
+            "cat": "red"
+          },
+          {
+            "pic": "🍅",
+            "label": "tomato",
+            "cat": "red"
+          },
+          {
+            "pic": "🩸",
+            "label": "blood",
+            "cat": "red"
+          },
+          {
+            "pic": "🥛",
+            "label": "milk",
+            "cat": "white"
+          },
+          {
+            "pic": "☁️",
+            "label": "cloud",
+            "cat": "white"
+          },
+          {
+            "pic": "🦷",
+            "label": "tooth",
+            "cat": "white"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "❤️",
+            "say": "Hand on your heart! Boom, boom!"
+          },
+          {
+            "pic": "🏃",
+            "say": "Run on the spot! Your heart goes fast!"
+          },
+          {
+            "pic": "🩹",
+            "say": "Oops! A cut! Put on a plaster!"
+          },
+          {
+            "pic": "🦠",
+            "say": "Fight the germs! Punch, punch!"
+          },
+          {
+            "pic": "🧼",
+            "say": "Wash your hands! Scrub, scrub!"
+          },
+          {
+            "pic": "🪑",
+            "say": "Sit down and rest. Shhh."
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "redbloodcell",
+          "whitebloodcell",
+          "platelet",
+          "plasma",
+          "oxygen",
+          "germ",
+          "scab",
+          "heal",
+          "vein",
+          "artery",
+          "heart",
+          "blood"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How a cut heals",
+        "vi": "Chạm theo đúng thứ tự vết đứt lành lại",
+        "steps": [
+          {
+            "pic": "🩸",
+            "t": "You cut your knee, and blood comes out."
+          },
+          {
+            "pic": "🧱",
+            "t": "Platelets stick together and stop the bleeding."
+          },
+          {
+            "pic": "🦠",
+            "t": "White blood cells fight the germs in the cut."
+          },
+          {
+            "pic": "🟤",
+            "t": "The blood gets dry and hard. It is a scab."
+          },
+          {
+            "pic": "✨",
+            "t": "New skin grows under the scab."
+          },
+          {
+            "pic": "🍂",
+            "t": "The scab falls off. The cut has healed!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Blood has a yellow liquid called ___ .",
+            "a": "plasma"
+          },
+          {
+            "s": "Red blood cells carry ___ to every part of the body.",
+            "a": "oxygen"
+          },
+          {
+            "s": "A white blood cell attacks a ___ when it gets into a cut.",
+            "a": "germ"
+          },
+          {
+            "s": "A tiny ___ helps to stop the bleeding.",
+            "a": "platelet"
+          },
+          {
+            "s": "A dry, hard ___ covers the cut.",
+            "a": "scab"
+          },
+          {
+            "s": "Don't pick it! Let the cut ___ .",
+            "a": "heal"
+          },
+          {
+            "s": "A ___ carries blood back to the heart.",
+            "a": "vein"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Blood is made of plasma and tiny cells.",
+            "a": true,
+            "why": "Plasma is the liquid. Red cells, white cells and platelets float in it."
+          },
+          {
+            "s": "The blood in your veins is blue.",
+            "a": false,
+            "why": "Blood is always red. Veins only look blue through your skin."
+          },
+          {
+            "s": "White blood cells fight germs.",
+            "a": true,
+            "why": "They find germs and destroy them."
+          },
+          {
+            "s": "Platelets carry oxygen.",
+            "a": false,
+            "why": "Red blood cells carry oxygen. Platelets help to stop bleeding."
+          },
+          {
+            "s": "Arteries carry blood away from the heart.",
+            "a": true,
+            "why": "Veins bring the blood back to the heart."
+          },
+          {
+            "s": "Picking your scab helps the cut heal faster.",
+            "a": false,
+            "why": "The scab protects the cut while new skin grows under it."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Cut care: yes or no?",
+        "vi": "Khi bị đứt tay: NÊN hay KHÔNG NÊN làm?",
+        "cats": [
+          {
+            "id": "yes",
+            "label": "good idea",
+            "pic": "✅"
+          },
+          {
+            "id": "no",
+            "label": "bad idea",
+            "pic": "❌"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🙋",
+            "label": "tell an adult",
+            "cat": "yes"
+          },
+          {
+            "pic": "🚰",
+            "label": "wash it with clean water",
+            "cat": "yes"
+          },
+          {
+            "pic": "🩹",
+            "label": "put on a clean plaster",
+            "cat": "yes"
+          },
+          {
+            "pic": "😴",
+            "label": "rest and let it heal",
+            "cat": "yes"
+          },
+          {
+            "pic": "🤏",
+            "label": "pick the scab",
+            "cat": "no"
+          },
+          {
+            "pic": "🖐️",
+            "label": "touch it with dirty hands",
+            "cat": "no"
+          },
+          {
+            "pic": "🐶",
+            "label": "let the dog lick it",
+            "cat": "no"
+          },
+          {
+            "pic": "🟫",
+            "label": "put mud on it",
+            "cat": "no"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "redbloodcell",
+          "whitebloodcell",
+          "platelet",
+          "plasma",
+          "scab",
+          "germ"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "blood",
+          "heart",
+          "plasma",
+          "germ",
+          "scab",
+          "heal",
+          "vein",
+          "artery"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Blood in a jar",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 lọ thủy tinh hoặc chai nhựa trong (khoảng 500 ml)",
+      "Nước lọc pha vài giọt màu thực phẩm vàng (hoặc nước pha chút bột nghệ) làm \"huyết tương\"",
+      "1 chén kẹo đỏ nhỏ hoặc hạt nhựa đỏ (hồng cầu)",
+      "2–3 viên kẹo dẻo marshmallow trắng (bạch cầu)",
+      "1 muỗng cốm màu/hạt rắc bánh (tiểu cầu)",
+      "Ca đong, muỗng, thước kẻ, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Fill half of the jar with yellow water. This is the plasma.",
+        "vi": "Đổ nước màu vàng đến nửa lọ – đây là huyết tương."
+      },
+      {
+        "en": "Add lots of red sweets or beads. These are the red blood cells.",
+        "vi": "Cho thật nhiều kẹo/hạt đỏ – đây là hồng cầu."
+      },
+      {
+        "en": "Add only one or two marshmallows. These are the white blood cells.",
+        "vi": "Chỉ thêm 1–2 viên kẹo dẻo trắng – đây là bạch cầu."
+      },
+      {
+        "en": "Add a spoon of sprinkles. These are the platelets.",
+        "vi": "Rắc 1 muỗng cốm màu – đây là tiểu cầu."
+      },
+      {
+        "en": "Close the jar and gently swirl it. Watch the blood cells float and move.",
+        "vi": "Đậy nắp, lắc nhẹ, xem các tế bào máu trôi và di chuyển."
+      },
+      {
+        "en": "Count, measure and tell: which cells are the most? What is each cell's job?",
+        "vi": "Đếm, đo và nói: loại tế bào nào nhiều nhất? Mỗi loại làm nhiệm vụ gì?"
+      }
+    ],
+    "andyExtra": "Andy: đo chiều cao lọ và chiều cao lớp nước vàng (cm) – huyết tương có khoảng một nửa không? Đếm số hạt đỏ (ví dụ 50) và số kẹo trắng (1–2), viết: \"There are ___ red cells and ___ white cells.\" Trong máu thật, cứ khoảng 600 hồng cầu mới có 1 bạch cầu! Vẽ và ghi tên 4 thành phần của máu vào vở.",
+    "amyExtra": "Amy: thả kẹo đỏ vào lọ và đếm cùng anh \"one, two, three…\"; chọn kẹo trắng và nói \"White!\", kẹo đỏ \"Red!\"; dán băng cá nhân cho gấu bông.",
+    "phrases": [
+      "There are ___ red blood cells and ___ white blood cells in my jar.",
+      "The plasma is ___ cm high.",
+      "Red blood cells carry ___ ."
+    ],
+    "safety": "Hạt nhựa, kẹo nhỏ dễ gây hóc – ba mẹ giữ chén hạt, không để Amy cho vào miệng; nếu dùng hạt nhựa thì không ăn kẹo trong lọ. Dùng lọ nhựa nếu sợ vỡ. Màu thực phẩm có thể dính quần áo – mặc áo cũ, lau ngay khi đổ.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about blood cells.",
+      "Blood is made of a yellow liquid called plasma and millions of tiny cells.",
+      "Red blood cells carry oxygen to every part of my body.",
+      "White blood cells are germ fighters.",
+      "Platelets stick together to stop bleeding and make a scab, so a cut can heal.",
+      "Arteries carry blood away from the heart, and veins bring it back.",
+      "I made blood in a jar with yellow water, red sweets, marshmallows and sprinkles.",
+      "There were more red blood cells than white blood cells, just like in real blood.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about blood.",
+      "Blood is red.",
+      "Oops! A cut! A plaster, please!",
+      "Boom, boom! My heart!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Life in space (Space Explorer) — Cuộc sống ngoài không gian: làm túi thức ăn phi hành gia và thử ăn như ở trên trạm vũ trụ",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,606 @@
+{
+  "date": "2027-01-02",
+  "dayLabel": "Thứ Bảy · 02/01/2027",
+  "strand": "Space Explorer",
+  "topic": "Comets, asteroids and meteors",
+  "topicVi": "Sao chổi và tiểu hành tinh",
+  "session": "1 buổi",
+  "bigQuestion": "What are the flying rocks in space?",
+  "bigQuestionVi": "Những tảng đá bay trong vũ trụ là gì?",
+  "clil": {
+    "content": "Sao chổi (comet) là khối băng, bụi và đá bay quanh Mặt Trời; khi tới gần Mặt Trời, băng bốc hơi tạo thành đuôi (tail) sáng dài, luôn hướng ra xa Mặt Trời. Tiểu hành tinh (asteroid) là những khối đá lớn bay quanh Mặt Trời, phần lớn ở vành đai giữa Sao Hỏa và Sao Mộc. Sao băng (meteor) là vệt sáng khi một mẩu đá nhỏ từ vũ trụ lao vào không khí và cháy lên – không phải ngôi sao thật. Nếu mẩu đá rơi tới mặt đất thì gọi là thiên thạch (meteorite). Đá lớn va vào mặt đất tạo thành hố va chạm (crater) – Mặt Trăng có rất nhiều hố như vậy.",
+    "communication": "A comet has a long tail because the ice melts near the Sun. / When I dropped the ball from higher up, the crater was bigger. / An asteroid is bigger than a meteor.",
+    "cognition": "Dự đoán độ cao thả bi ảnh hưởng thế nào tới kích thước hố; đo đường kính hố bằng thước và ghi bảng; so sánh sao chổi – tiểu hành tinh – sao băng – thiên thạch; giải thích vì sao Mặt Trăng có nhiều hố hơn Trái Đất (Mặt Trăng không có không khí làm cháy đá và không có mưa gió xóa hố).",
+    "culture": "Người Việt gọi meteor là \"sao băng\" và hay ước một điều khi thấy nó. Mỗi năm vào giữa tháng 8 (mưa sao băng Anh Tiên) và giữa tháng 12 (mưa sao băng Song Tử) có thể ngắm nhiều sao băng. Các nhà khoa học vũ trụ (NASA) theo dõi tiểu hành tinh và đã thử đẩy lệch một tiểu hành tinh bằng tàu DART năm 2022."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What is a comet made of?\" / \"What is the difference between a meteor and a meteorite?\" Với Amy: hát bài Twinkle Twinkle và chỉ lên bầu trời.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Comets, asteroids, meteors",
+        "q": "Dr Binocs asteroids comets meteors"
+      },
+      {
+        "label": "SciShow Kids: Comets",
+        "q": "SciShow Kids comets"
+      },
+      {
+        "label": "National Geographic Kids: Asteroids",
+        "q": "National Geographic Kids asteroids and meteors"
+      },
+      {
+        "label": "Bài hát ngôi sao (cho Amy)",
+        "q": "Twinkle Twinkle Little Star Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "A comet has a long tail because its ice melts near the Sun.",
+      "When I dropped the marble from higher up, the crater was bigger.",
+      "An asteroid is bigger than a meteor."
+    ],
+    "amy": [
+      "Look at the sky!",
+      "A star!",
+      "Ice is cold."
+    ]
+  },
+  "words": [
+    {
+      "id": "comet",
+      "en": "comet",
+      "vi": "sao chổi",
+      "pic": "☄️",
+      "level": "andy",
+      "def": "A ball of ice, dust and rock that travels around the Sun. Near the Sun it gets a long tail.",
+      "ex": "We saw a comet with a bright tail."
+    },
+    {
+      "id": "asteroid",
+      "en": "asteroid",
+      "vi": "tiểu hành tinh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 22 L26 10 L44 12 L56 26 L52 44 L38 56 L18 52 L8 36 Z\" fill=\"#78716c\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#57534e\"/><circle cx=\"40\" cy=\"40\" r=\"7\" fill=\"#57534e\"/><circle cx=\"44\" cy=\"22\" r=\"3\" fill=\"#57534e\"/></svg>",
+      "level": "andy",
+      "def": "A big space rock that goes around the Sun.",
+      "ex": "Most asteroids are between Mars and Jupiter."
+    },
+    {
+      "id": "meteor",
+      "en": "meteor",
+      "vi": "sao băng",
+      "pic": "🌠",
+      "level": "andy",
+      "def": "A flash of light when a small space rock burns up in the air. People call it a shooting star.",
+      "ex": "I made a wish when I saw a meteor."
+    },
+    {
+      "id": "meteorite",
+      "en": "meteorite",
+      "vi": "thiên thạch (rơi xuống đất)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"44\" width=\"60\" height=\"18\" fill=\"#a16207\"/><ellipse cx=\"32\" cy=\"46\" rx=\"22\" ry=\"6\" fill=\"#713f12\"/><path d=\"M22 44 L26 34 L36 32 L42 40 L40 46 L26 47 Z\" fill=\"#44403c\"/><path d=\"M8 6 L22 26 M14 6 L26 24\" stroke=\"#f97316\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A space rock that falls through the air and lands on the ground.",
+      "ex": "You can see a real meteorite in a museum."
+    },
+    {
+      "id": "tail",
+      "en": "tail",
+      "vi": "cái đuôi (của sao chổi)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#1e293b\"/><path d=\"M14 22 L60 8 L60 36 Z\" fill=\"#7dd3fc\" opacity=\"0.8\"/><path d=\"M14 22 L60 22 L60 44 Z\" fill=\"#fde68a\" opacity=\"0.8\"/><circle cx=\"14\" cy=\"22\" r=\"7\" fill=\"#f8fafc\"/><path d=\"M40 54 h16 M50 49 l6 5 l-6 5\" stroke=\"#f472b6\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "both",
+      "def": "The long, bright part of a comet. It points away from the Sun.",
+      "ex": "The comet's tail is very long."
+    },
+    {
+      "id": "ice",
+      "en": "ice",
+      "vi": "băng, nước đá",
+      "pic": "🧊",
+      "level": "both",
+      "def": "Frozen water. It is cold and hard.",
+      "ex": "A comet is made of ice and rock."
+    },
+    {
+      "id": "rock",
+      "en": "rock",
+      "vi": "đá, hòn đá",
+      "pic": "🪨",
+      "level": "both",
+      "def": "A hard piece of stone.",
+      "ex": "An asteroid is a big rock in space."
+    },
+    {
+      "id": "crater",
+      "en": "crater",
+      "vi": "hố va chạm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"20\" width=\"60\" height=\"42\" rx=\"4\" fill=\"#d6d3d1\"/><ellipse cx=\"32\" cy=\"40\" rx=\"22\" ry=\"12\" fill=\"#a8a29e\"/><ellipse cx=\"32\" cy=\"42\" rx=\"16\" ry=\"8\" fill=\"#78716c\"/><path d=\"M8 40 h4 M52 40 h4 M32 22 v4\" stroke=\"#a8a29e\" stroke-width=\"3\"/></svg>",
+      "level": "andy",
+      "def": "A round hole made when a space rock hits the ground.",
+      "ex": "The Moon has lots of craters."
+    },
+    {
+      "id": "space",
+      "en": "space",
+      "vi": "không gian, vũ trụ",
+      "pic": "🪐",
+      "level": "andy",
+      "def": "Everything outside the Earth's air: planets, stars and more.",
+      "ex": "Comets and asteroids fly through space."
+    },
+    {
+      "id": "orbit",
+      "en": "orbit",
+      "vi": "quỹ đạo, bay quanh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"28\" ry=\"16\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"32\" cy=\"32\" r=\"9\" fill=\"#f59e0b\"/><circle cx=\"58\" cy=\"28\" r=\"5\" fill=\"#3b82f6\"/><path d=\"M50 14 l6 4 l-7 2\" stroke=\"#ef4444\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "The path something takes as it goes around a planet or a star.",
+      "ex": "Comets orbit the Sun."
+    },
+    {
+      "id": "sun",
+      "en": "Sun",
+      "vi": "Mặt Trời",
+      "pic": "☀️",
+      "level": "andy",
+      "def": "The star in the middle of our solar system. It gives us light and heat.",
+      "ex": "The comet's tail points away from the Sun."
+    },
+    {
+      "id": "star",
+      "en": "star",
+      "vi": "ngôi sao",
+      "pic": "⭐",
+      "level": "amy",
+      "def": "A bright light in the night sky.",
+      "ex": "Twinkle, twinkle, little star!"
+    },
+    {
+      "id": "sky",
+      "en": "sky",
+      "vi": "bầu trời",
+      "pic": "🌌",
+      "level": "amy",
+      "def": "What you see above you when you look up.",
+      "ex": "Look at the sky at night!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Rocks that fly in space",
+      "paras": [
+        "Some rocks fly through space. A big rock that orbits the Sun is an asteroid.",
+        "A comet is a ball of ice, dust and rock. Near the Sun, the ice melts and the comet gets a long, bright tail.",
+        "When a small space rock burns up in our air, we see a meteor. People call it a shooting star.",
+        "If the rock lands on the ground, it is a meteorite. Big rocks make a hole called a crater."
+      ],
+      "fact": "Science fact: Halley's Comet comes near the Earth about every 76 years. It will come back in 2061 – Andy will be a grown-up!"
+    },
+    "amy": {
+      "title": "Look up!",
+      "paras": [
+        "Look at the sky!",
+        "A star!",
+        "A rock with a tail.",
+        "Ice and rock. Whoosh!"
+      ],
+      "fact": "Buổi tối trời quang, ba mẹ bế Amy ra ban công hoặc sân nhìn bầu trời, chỉ ngôi sao và Mặt Trăng, nói \"Look at the sky! A star!\". Cho Amy cầm viên đá lạnh và nói \"Ice is cold\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"The Sun, a comet with a tail pointing away from the Sun, asteroids, a meteor in the air and a meteorite in a crater\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#0f172a\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#fde68a\">Flying rocks in space</text><circle cx=\"42\" cy=\"78\" r=\"26\" fill=\"#f59e0b\"/><circle cx=\"42\" cy=\"78\" r=\"18\" fill=\"#fbbf24\"/><text x=\"42\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#fde68a\">Sun</text><path d=\"M142 72 L232 56 L232 88 Z\" fill=\"#7dd3fc\" opacity=\"0.75\"/><circle cx=\"142\" cy=\"72\" r=\"8\" fill=\"#f8fafc\"/><text x=\"142\" y=\"98\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#e0f2fe\">comet</text><text x=\"190\" y=\"42\" text-anchor=\"middle\" font-size=\"9.5\" font-family=\"sans-serif\" fill=\"#7dd3fc\">tail points away from the Sun</text><path d=\"M266 70 l8 -6 l9 2 l3 8 l-6 7 l-10 -1 Z\" fill=\"#a8a29e\"/><path d=\"M296 58 l6 -4 l7 3 l1 7 l-6 4 l-7 -3 Z\" fill=\"#a8a29e\"/><path d=\"M302 84 l9 -5 l9 4 l0 8 l-8 5 l-9 -3 Z\" fill=\"#a8a29e\"/><text x=\"292\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#e7e5e4\">asteroids</text><line x1=\"16\" y1=\"132\" x2=\"324\" y2=\"132\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><rect x=\"10\" y=\"136\" width=\"320\" height=\"52\" fill=\"#1e3a8a\"/><path d=\"M40 142 L110 180\" stroke=\"#fdba74\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"112\" cy=\"181\" r=\"4\" fill=\"#fef3c7\"/><text x=\"130\" y=\"158\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#fde68a\">meteor: burns up in the air</text><rect x=\"10\" y=\"188\" width=\"320\" height=\"34\" fill=\"#a16207\"/><ellipse cx=\"270\" cy=\"194\" rx=\"32\" ry=\"6\" fill=\"#713f12\"/><path d=\"M262 194 l4 -6 l9 -1 l4 6 Z\" fill=\"#44403c\"/><text x=\"270\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#fff7ed\">meteorite in a crater</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you drop the marble from 1 metre instead of 20 cm, will the crater be bigger or smaller? Guess first!",
+      "Compare: what is the difference between a meteor and a meteorite?",
+      "Explain: why does the Moon have more craters than the Earth? Because …"
+    ],
+    "amy": [
+      "Where are the stars? Up in the sky or down on the floor?",
+      "Is ice hot or cold?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "rock",
+          "ice",
+          "tail",
+          "star",
+          "sky"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the stars!",
+        "vi": "Chạm vỡ bong bóng có ngôi sao",
+        "target": "star",
+        "others": [
+          "🪨",
+          "🧊",
+          "🌙",
+          "☀️",
+          "🚀"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "rock",
+          "ice",
+          "star",
+          "sky"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hot or cold?",
+        "vi": "Kéo hình vào giỏ NÓNG hoặc LẠNH",
+        "cats": [
+          {
+            "id": "hot",
+            "label": "hot",
+            "pic": "🔥"
+          },
+          {
+            "id": "cold",
+            "label": "cold",
+            "pic": "❄️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☀️",
+            "label": "Sun",
+            "cat": "hot"
+          },
+          {
+            "pic": "🍲",
+            "label": "soup",
+            "cat": "hot"
+          },
+          {
+            "pic": "☕",
+            "label": "hot drink",
+            "cat": "hot"
+          },
+          {
+            "pic": "🧊",
+            "label": "ice",
+            "cat": "cold"
+          },
+          {
+            "pic": "⛄",
+            "label": "snowman",
+            "cat": "cold"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "cold"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🌌",
+            "say": "Look up at the sky!"
+          },
+          {
+            "pic": "⭐",
+            "say": "Twinkle, twinkle! Open and close your hands!"
+          },
+          {
+            "pic": "☄️",
+            "say": "Zoom like a comet! Whoosh!"
+          },
+          {
+            "pic": "🪨",
+            "say": "Curl up small like a rock!"
+          },
+          {
+            "pic": "🧊",
+            "say": "Freeze like ice! Don't move!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "comet",
+          "asteroid",
+          "meteor",
+          "meteorite",
+          "tail",
+          "ice",
+          "rock",
+          "crater",
+          "space",
+          "orbit",
+          "sun"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "From space rock to crater",
+        "vi": "Chạm theo đúng thứ tự: từ đá vũ trụ đến hố va chạm",
+        "steps": [
+          {
+            "pic": "🪨",
+            "t": "A space rock flies around the Sun."
+          },
+          {
+            "pic": "🌍",
+            "t": "It comes very near the Earth."
+          },
+          {
+            "pic": "🌠",
+            "t": "It enters the air, gets very hot and glows. It is a meteor."
+          },
+          {
+            "pic": "⬇️",
+            "t": "A piece does not burn up and falls to the ground."
+          },
+          {
+            "pic": "🕳️",
+            "t": "It hits the ground and makes a crater."
+          },
+          {
+            "pic": "🏛️",
+            "t": "Scientists find the meteorite and put it in a museum."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is a ball of ice, dust and rock with a long tail.",
+            "a": "comet"
+          },
+          {
+            "s": "A big space rock that orbits the Sun is an ___ .",
+            "a": "asteroid"
+          },
+          {
+            "s": "A ___ is a flash of light. People call it a shooting star.",
+            "a": "meteor"
+          },
+          {
+            "s": "A space rock that lands on the ground is a ___ .",
+            "a": "meteorite"
+          },
+          {
+            "s": "The Moon has lots of round holes. Each one is a ___ .",
+            "a": "crater"
+          },
+          {
+            "s": "The comet's ___ points away from the Sun.",
+            "a": "tail"
+          },
+          {
+            "s": "Comets and asteroids ___ the Sun.",
+            "a": "orbit"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Space check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A shooting star is a real star.",
+            "a": false,
+            "why": "It is a meteor: a small space rock burning up in our air."
+          },
+          {
+            "s": "A comet's tail always points away from the Sun.",
+            "a": true,
+            "why": "Light and wind from the Sun push the gas and dust away."
+          },
+          {
+            "s": "Most asteroids are between Mars and Jupiter.",
+            "a": true,
+            "why": "This place is called the asteroid belt."
+          },
+          {
+            "s": "A comet is made of ice, dust and rock.",
+            "a": true,
+            "why": "Some people call it a dirty snowball."
+          },
+          {
+            "s": "A meteorite is a rock that stays in space.",
+            "a": false,
+            "why": "A meteorite is a space rock that lands on the ground."
+          },
+          {
+            "s": "Bigger and faster rocks make bigger craters.",
+            "a": true,
+            "why": "They hit the ground harder, like the high marble in our test."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Comet or asteroid?",
+        "vi": "Đặc điểm này của sao chổi hay tiểu hành tinh?",
+        "cats": [
+          {
+            "id": "comet",
+            "label": "comet",
+            "pic": "☄️"
+          },
+          {
+            "id": "asteroid",
+            "label": "asteroid",
+            "pic": "🪨"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧊",
+            "label": "made of ice, dust and rock",
+            "cat": "comet"
+          },
+          {
+            "pic": "✨",
+            "label": "has a long, bright tail",
+            "cat": "comet"
+          },
+          {
+            "pic": "☀️",
+            "label": "its ice melts near the Sun",
+            "cat": "comet"
+          },
+          {
+            "pic": "🔭",
+            "label": "Halley's comet",
+            "cat": "comet"
+          },
+          {
+            "pic": "🪨",
+            "label": "mostly rock or metal",
+            "cat": "asteroid"
+          },
+          {
+            "pic": "🚫",
+            "label": "has no tail",
+            "cat": "asteroid"
+          },
+          {
+            "pic": "🔴",
+            "label": "many live between Mars and Jupiter",
+            "cat": "asteroid"
+          },
+          {
+            "pic": "🥔",
+            "label": "looks like a big lumpy potato",
+            "cat": "asteroid"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "comet",
+          "asteroid",
+          "meteor",
+          "meteorite",
+          "crater",
+          "orbit"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "comet",
+          "meteor",
+          "tail",
+          "ice",
+          "rock",
+          "crater",
+          "space",
+          "orbit"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Crater test: space rocks in flour",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30 phút",
+    "materials": [
+      "1 khay nướng bánh hoặc hộp nhựa nông (lót báo cũ bên dưới)",
+      "Bột mì (khoảng 500 g) rải dày 3–4 cm",
+      "2–3 thìa bột cacao (hoặc bột quế, bột ca cao Milo) rắc mỏng lên trên",
+      "Vài viên bi và đá nhỏ có kích thước khác nhau",
+      "Thước kẻ 30 cm và thước dây",
+      "Giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Fill the tray with flour and make it flat. Sprinkle cocoa on top.",
+        "vi": "Đổ bột mì vào khay, gạt phẳng, rắc lớp cacao mỏng lên trên (giống bề mặt Mặt Trăng)."
+      },
+      {
+        "en": "Hold a marble 20 cm above the tray and drop it. Look at the crater.",
+        "vi": "Cầm viên bi cách khay 20 cm và thả – quan sát hố va chạm."
+      },
+      {
+        "en": "Take out the marble carefully. Measure across the crater with a ruler.",
+        "vi": "Nhẹ nhàng lấy bi ra, dùng thước đo bề ngang của hố."
+      },
+      {
+        "en": "Predict, then drop the same marble from 50 cm and from 1 metre. Measure again.",
+        "vi": "Đoán trước, rồi thả cùng viên bi ở độ cao 50 cm và 1 m, đo lại."
+      },
+      {
+        "en": "Try a bigger stone from 50 cm. Is the crater bigger?",
+        "vi": "Thử viên đá to hơn ở độ cao 50 cm – hố có to hơn không?"
+      },
+      {
+        "en": "Look for 'rays': the white flour lines around the crater, like on the Moon.",
+        "vi": "Tìm các \"tia\" bột trắng bắn ra quanh hố – giống hố trên Mặt Trăng."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 3 cột \"height (cm)\" – \"guess\" – \"crater width (cm)\" cho 20 cm, 50 cm, 100 cm; mỗi độ cao thả 2 lần, ghi cả 2 số và khoanh số lớn hơn. Hố ở 100 cm rộng hơn hố ở 20 cm bao nhiêu cm? Vẽ hố to nhất vào vở.",
+    "amyExtra": "Amy: rắc cacao, thả viên đá to (ba mẹ giữ bi nhỏ) và hô \"Whoosh! Boom!\"; đếm số hố \"one, two, three…\"; vẽ ngôi sao trên bột bằng ngón tay.",
+    "phrases": [
+      "When I dropped the marble from ___ cm, the crater was ___ cm wide.",
+      "The crater was bigger when ___ .",
+      "The Moon has lots of craters because ___ ."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Bi và đá nhỏ dễ gây hóc – chỉ cho Amy dùng vật to hơn lòng bàn tay con, cất bi ngay sau khi chơi. Thả bi nhẹ, không ném mạnh, đứng trên sàn (không trèo ghế); không thổi bột để tránh bay vào mắt, mũi. Làm trên báo hoặc ngoài sân, rửa tay sau khi chơi.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about comets, asteroids and meteors.",
+      "A comet is a ball of ice, dust and rock, and near the Sun it gets a long tail.",
+      "An asteroid is a big rock that orbits the Sun.",
+      "When a small space rock burns up in the air, we see a meteor.",
+      "If the rock lands on the ground, it is a meteorite.",
+      "I did a crater test with flour, cocoa and marbles.",
+      "When I dropped the marble from higher up, the crater was bigger.",
+      "The Moon has lots of craters because it has no air to burn up the rocks.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about the sky.",
+      "Look at the sky!",
+      "I see a star.",
+      "A comet has ice and rock.",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai / Next: Fever and the thermometer (Little Doctor) — đọc nhiệt kế với cốc nước ấm và cốc nước lạnh",
+  "plan": [],
+  "log": []
+}

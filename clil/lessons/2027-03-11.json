@@ -1,0 +1,612 @@
+{
+  "date": "2027-03-11",
+  "dayLabel": "Thứ Năm · 11/03/2027",
+  "strand": "Little Doctor",
+  "topic": "Reflexes and nerves",
+  "topicVi": "Phản xạ và dây thần kinh",
+  "session": "1 buổi",
+  "bigQuestion": "How does my body react so fast?",
+  "bigQuestionVi": "Làm sao cơ thể con phản ứng nhanh như vậy?",
+  "clil": {
+    "content": "Dây thần kinh (nerves) giống những sợi dây điện nhỏ chạy khắp cơ thể, chuyển tín hiệu (signal / message) giữa não, tủy sống (spinal cord) và các bộ phận. Phản xạ (reflex) là phản ứng tự động, rất nhanh, không cần suy nghĩ: chớp mắt khi có vật bay tới, rụt tay khi chạm vật nóng, chân đá lên khi bác sĩ gõ nhẹ dưới đầu gối. Với phản xạ đầu gối, tín hiệu chỉ đi tới tủy sống rồi quay lại cơ, não biết sau – vì vậy rất nhanh. Bắt thước rơi là phản ứng (reaction) có dùng não nên chậm hơn và luyện tập sẽ nhanh hơn.",
+    "communication": "When the doctor taps my knee, my leg kicks. / A reflex is faster than thinking. / My eyes blink because they want to stay safe.",
+    "cognition": "Dự đoán chân có đá lên không khi gõ đầu gối; đo phản ứng bằng thước rơi (cm) – số cm càng nhỏ, phản ứng càng nhanh; so sánh tay thuận và tay không thuận, lần 1 và lần 5; phân biệt phản xạ (tự động) và hành động có suy nghĩ; giải thích vì sao phản xạ bảo vệ cơ thể.",
+    "culture": "Khi khám sức khỏe, bác sĩ thần kinh dùng chiếc búa cao su nhỏ gõ đầu gối để kiểm tra dây thần kinh. Thủ môn bóng đá, vận động viên cầu lông, võ sĩ luyện tập hằng ngày để phản ứng nhanh hơn. Trò chơi dân gian như \"đập tay\" hay \"bịt mắt bắt dê\" cũng luyện phản ứng nhanh."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What carries messages in your body?\" / \"Why is a reflex so fast?\" Với Amy: hát bài nhanh – chậm và làm động tác nhanh, chậm theo nhạc.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Reflexes",
+        "q": "Dr Binocs reflex action for kids"
+      },
+      {
+        "label": "SciShow Kids: Nervous system",
+        "q": "SciShow Kids nervous system nerves brain"
+      },
+      {
+        "label": "Peekaboo Kidz: Nervous system",
+        "q": "Peekaboo Kidz nervous system for kids"
+      },
+      {
+        "label": "Bài hát nhanh – chậm (cho Amy)",
+        "q": "fast and slow song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When the doctor taps my knee, my leg kicks up.",
+      "A reflex is faster than thinking.",
+      "I blink because my eyes want to stay safe."
+    ],
+    "amy": [
+      "Fast! Fast!",
+      "Slow, slow.",
+      "Catch it!"
+    ]
+  },
+  "words": [
+    {
+      "id": "reflex",
+      "en": "reflex",
+      "vi": "phản xạ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"22\" width=\"34\" height=\"10\" rx=\"5\" fill=\"#fcd9b6\"/><path d=\"M36 27 L52 50\" stroke=\"#fcd9b6\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M50 30 C58 34 60 42 58 48\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M58 48 l-5 -2 M58 48 l2 -5\" stroke=\"#ef4444\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"26\" y=\"6\" width=\"14\" height=\"7\" rx=\"2\" fill=\"#6b7280\" transform=\"rotate(35 33 9)\"/><path d=\"M30 12 L38 20\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A very fast thing your body does without thinking.",
+      "ex": "Blinking is a reflex."
+    },
+    {
+      "id": "nerve",
+      "en": "nerve",
+      "vi": "dây thần kinh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 32 C18 32 22 20 32 20 C42 20 44 44 58 44\" stroke=\"#f59e0b\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M18 30 L12 20 M18 30 L10 38 M46 40 L52 30 M46 40 L54 52\" stroke=\"#f59e0b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"20\" r=\"6\" fill=\"#fb923c\"/></svg>",
+      "level": "andy",
+      "def": "A thin line in your body that carries messages.",
+      "ex": "Nerves carry messages to the brain."
+    },
+    {
+      "id": "brain",
+      "en": "brain",
+      "vi": "não",
+      "pic": "🧠",
+      "level": "andy",
+      "def": "The organ in your head that thinks and controls your body.",
+      "ex": "My brain helps me think."
+    },
+    {
+      "id": "signal",
+      "en": "signal",
+      "vi": "tín hiệu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 40 C20 40 22 24 34 24 C46 24 48 40 58 40\" stroke=\"#fde047\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M30 10 L22 34 L32 32 L26 56 L44 26 L34 28 L40 10 Z\" fill=\"#2563eb\"/></svg>",
+      "level": "andy",
+      "def": "A very fast message that moves along a nerve.",
+      "ex": "The nerve sends a signal to my leg."
+    },
+    {
+      "id": "fast",
+      "en": "fast",
+      "vi": "nhanh",
+      "pic": "⚡",
+      "level": "both",
+      "def": "Moving very quickly.",
+      "ex": "A reflex is very fast."
+    },
+    {
+      "id": "knee",
+      "en": "knee",
+      "vi": "đầu gối",
+      "pic": "🦵",
+      "level": "both",
+      "def": "The middle of your leg, where it bends.",
+      "ex": "The doctor taps my knee."
+    },
+    {
+      "id": "blink",
+      "en": "blink",
+      "vi": "chớp mắt",
+      "pic": "😉",
+      "level": "both",
+      "def": "Close and open your eyes very quickly.",
+      "ex": "I blink when something comes near my eyes."
+    },
+    {
+      "id": "react",
+      "en": "react",
+      "vi": "phản ứng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"20\" cy=\"14\" r=\"7\" fill=\"#fcd9b6\"/><path d=\"M20 21 V40 M20 40 L12 56 M20 40 L28 56 M20 28 L34 18\" stroke=\"#16a34a\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"12\" r=\"7\" fill=\"#f97316\"/><path d=\"M38 6 L34 2 M38 18 L34 22 M54 6 L58 2\" stroke=\"#ef4444\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Do something because something happened.",
+      "ex": "I react quickly and catch the ruler."
+    },
+    {
+      "id": "spinalcord",
+      "en": "spinal cord",
+      "vi": "tủy sống",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"10\" rx=\"14\" ry=\"8\" fill=\"#f9a8d4\"/><rect x=\"28\" y=\"16\" width=\"8\" height=\"44\" rx=\"4\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"1.5\"/><path d=\"M28 28 L16 34 M36 28 L48 34 M28 42 L16 48 M36 42 L48 48\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A long bundle of nerves inside your backbone. It goes to the brain.",
+      "ex": "The spinal cord sends a quick answer to the leg."
+    },
+    {
+      "id": "message",
+      "en": "message",
+      "vi": "thông điệp, tin nhắn",
+      "pic": "✉️",
+      "level": "andy",
+      "def": "Information that goes from one place to another.",
+      "ex": "Nerves carry messages around the body."
+    },
+    {
+      "id": "muscle",
+      "en": "muscle",
+      "vi": "cơ bắp",
+      "pic": "💪",
+      "level": "andy",
+      "def": "A body part that pulls and makes you move.",
+      "ex": "The leg muscle makes my leg kick."
+    },
+    {
+      "id": "slow",
+      "en": "slow",
+      "vi": "chậm",
+      "pic": "🐢",
+      "level": "amy",
+      "def": "Not fast. A turtle is slow.",
+      "ex": "The turtle is slow."
+    },
+    {
+      "id": "catch",
+      "en": "catch",
+      "vi": "bắt (chụp)",
+      "pic": "🫴",
+      "level": "amy",
+      "def": "Take something in your hands when it is moving.",
+      "ex": "Catch the ball!"
+    },
+    {
+      "id": "eye",
+      "en": "eye",
+      "vi": "con mắt",
+      "pic": "👁️",
+      "level": "amy",
+      "def": "You see with it. You have two.",
+      "ex": "Blink your eyes!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Faster than thinking",
+      "paras": [
+        "Your body has lots of nerves. They carry messages between your brain and every part of your body.",
+        "A signal goes along a nerve very fast. That is why you can react quickly.",
+        "Some actions are reflexes. When the doctor taps your knee, a message goes to your spinal cord and straight back to the muscle. Your leg kicks!",
+        "When something comes near your eyes, you blink. Reflexes keep you safe."
+      ],
+      "fact": "Doctor fact: Some nerve signals travel faster than 100 metres in one second – faster than a car on the motorway!"
+    },
+    "amy": {
+      "title": "Fast and slow",
+      "paras": [
+        "The rabbit is fast.",
+        "The turtle is slow.",
+        "Blink, blink!",
+        "Catch the paper! Fast!"
+      ],
+      "fact": "Ba mẹ thả một tờ giấy từ trên cao, Amy chạy tới bắt – mỗi lần bắt được cùng hô \"Catch!\"; sau đó đi thật chậm như rùa \"Slow, slow\" rồi chạy nhanh như thỏ \"Fast!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Knee-jerk reflex: message goes from the knee along a nerve to the spinal cord and straight back to the leg muscle\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fdf4ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#701a75\">The knee reflex</text><ellipse cx=\"237\" cy=\"50\" rx=\"26\" ry=\"16\" fill=\"#f9a8d4\"/><rect x=\"231\" y=\"70\" width=\"12\" height=\"130\" rx=\"5\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"1.5\"/><path d=\"M237 66 V70\" stroke=\"#a16207\" stroke-width=\"3\"/><rect x=\"30\" y=\"104\" width=\"100\" height=\"16\" rx=\"8\" fill=\"#fcd9b6\"/><path d=\"M128 112 L150 188\" stroke=\"#fcd9b6\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"102\" width=\"50\" height=\"8\" rx=\"4\" fill=\"#fb7185\"/><path d=\"M128 104 Q180 80 231 110\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M231 150 Q180 170 110 112\" stroke=\"#dc2626\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M106 80 L120 96\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"98\" y=\"72\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#6b7280\" transform=\"rotate(40 106 76)\"/><text x=\"82\" y=\"94\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#374151\">1. tap</text><text x=\"178\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">2. message in</text><text x=\"250\" y=\"132\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">3. spinal cord</text><text x=\"250\" y=\"145\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#a16207\">sends a quick answer</text><text x=\"194\" y=\"182\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">4. message out</text><text x=\"60\" y=\"136\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#be123c\">muscle</text><text x=\"164\" y=\"206\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#374151\">5. kick!</text><text x=\"270\" y=\"48\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9d174d\">brain</text><text x=\"270\" y=\"61\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#9d174d\">finds out after</text><text x=\"170\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#475569\">A reflex happens before you can think about it!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: will you catch the ruler faster on your first try or on your fifth try? Guess first!",
+      "Compare: is your right hand or your left hand faster at catching the ruler?",
+      "Explain: why is it good that we pull our hand away from something hot without thinking? Because …"
+    ],
+    "amy": [
+      "Fast or slow? Show me a turtle!",
+      "Can you catch the paper?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "fast",
+          "slow",
+          "catch",
+          "blink",
+          "knee",
+          "eye"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the turtles!",
+        "vi": "Chạm vỡ bong bóng có con rùa",
+        "target": "slow",
+        "others": [
+          "⚡",
+          "🦵",
+          "👁️",
+          "🫴",
+          "🐇"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "fast",
+          "slow",
+          "knee",
+          "eye"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Fast or slow?",
+        "vi": "Kéo hình vào giỏ NHANH hoặc CHẬM",
+        "cats": [
+          {
+            "id": "fast",
+            "label": "fast",
+            "pic": "⚡"
+          },
+          {
+            "id": "slow",
+            "label": "slow",
+            "pic": "🐢"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐇",
+            "label": "rabbit",
+            "cat": "fast"
+          },
+          {
+            "pic": "🚀",
+            "label": "rocket",
+            "cat": "fast"
+          },
+          {
+            "pic": "🐆",
+            "label": "cheetah",
+            "cat": "fast"
+          },
+          {
+            "pic": "🐌",
+            "label": "snail",
+            "cat": "slow"
+          },
+          {
+            "pic": "🐢",
+            "label": "turtle",
+            "cat": "slow"
+          },
+          {
+            "pic": "🦥",
+            "label": "sloth",
+            "cat": "slow"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "😉",
+            "say": "Blink your eyes! Blink, blink!"
+          },
+          {
+            "pic": "🦵",
+            "say": "Touch your knees!"
+          },
+          {
+            "pic": "🐇",
+            "say": "Run fast like a rabbit!"
+          },
+          {
+            "pic": "🐢",
+            "say": "Walk slow like a turtle!"
+          },
+          {
+            "pic": "🫴",
+            "say": "Catch! Clap your hands together!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "reflex",
+          "nerve",
+          "brain",
+          "signal",
+          "fast",
+          "knee",
+          "blink",
+          "react",
+          "spinalcord",
+          "message",
+          "muscle"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "The knee reflex",
+        "vi": "Chạm theo đúng thứ tự phản xạ đầu gối",
+        "steps": [
+          {
+            "pic": "🔨",
+            "t": "The doctor taps just below the knee."
+          },
+          {
+            "pic": "⚡",
+            "t": "A nerve sends a signal from the knee."
+          },
+          {
+            "pic": "🦴",
+            "t": "The signal reaches the spinal cord."
+          },
+          {
+            "pic": "↩️",
+            "t": "The spinal cord sends a message back to the leg muscle."
+          },
+          {
+            "pic": "🦵",
+            "t": "The muscle pulls and the leg kicks."
+          },
+          {
+            "pic": "🧠",
+            "t": "The brain finds out what happened."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Blinking is a ___ .",
+            "a": "reflex"
+          },
+          {
+            "s": "A ___ carries messages around the body.",
+            "a": "nerve"
+          },
+          {
+            "s": "My ___ is in my head. It helps me think.",
+            "a": "brain"
+          },
+          {
+            "s": "The doctor taps my ___ and my leg kicks.",
+            "a": "knee"
+          },
+          {
+            "s": "A nerve sends a ___ to the leg muscle.",
+            "a": "signal"
+          },
+          {
+            "s": "The leg ___ pulls and makes my leg move.",
+            "a": "muscle"
+          },
+          {
+            "s": "I ___ when dust comes near my eyes.",
+            "a": "blink"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Nerves carry messages around the body.",
+            "a": true,
+            "why": "They carry signals between the brain, the spinal cord and the body."
+          },
+          {
+            "s": "You have to think before every reflex.",
+            "a": false,
+            "why": "A reflex happens without thinking. That is why it is so fast."
+          },
+          {
+            "s": "Blinking can protect your eyes.",
+            "a": true,
+            "why": "Your eyelids close quickly when something comes near."
+          },
+          {
+            "s": "In the knee reflex, the message goes to the spinal cord.",
+            "a": true,
+            "why": "The spinal cord sends the answer back to the leg muscle."
+          },
+          {
+            "s": "The spinal cord is in your tummy.",
+            "a": false,
+            "why": "It is inside your backbone."
+          },
+          {
+            "s": "Practice can help you catch a ruler faster.",
+            "a": true,
+            "why": "Catching a ruler uses your brain, and practice helps it react faster."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Reflex or thinking?",
+        "vi": "Đây là phản xạ tự động hay hành động có suy nghĩ?",
+        "cats": [
+          {
+            "id": "reflex",
+            "label": "reflex",
+            "pic": "⚡"
+          },
+          {
+            "id": "think",
+            "label": "I choose to do it",
+            "pic": "🧠"
+          }
+        ],
+        "items": [
+          {
+            "pic": "😉",
+            "label": "blinking when dust comes",
+            "cat": "reflex"
+          },
+          {
+            "pic": "🤧",
+            "label": "sneezing",
+            "cat": "reflex"
+          },
+          {
+            "pic": "🔥",
+            "label": "pulling your hand from a hot pan",
+            "cat": "reflex"
+          },
+          {
+            "pic": "🦵",
+            "label": "knee kick when tapped",
+            "cat": "reflex"
+          },
+          {
+            "pic": "✏️",
+            "label": "writing your name",
+            "cat": "think"
+          },
+          {
+            "pic": "⚽",
+            "label": "kicking a ball to a friend",
+            "cat": "think"
+          },
+          {
+            "pic": "🎹",
+            "label": "playing the piano",
+            "cat": "think"
+          },
+          {
+            "pic": "🧩",
+            "label": "doing a puzzle",
+            "cat": "think"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "reflex",
+          "nerve",
+          "brain",
+          "spinalcord",
+          "knee",
+          "muscle"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "nerve",
+          "brain",
+          "fast",
+          "knee",
+          "blink",
+          "react",
+          "signal",
+          "reflex"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Reflex lab: knee tap, blink and ruler catch",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 thước kẻ 30 cm",
+      "Vài tờ giấy A4",
+      "1 chiếc gối mềm hoặc gấu bông nhỏ",
+      "1 tấm nhựa trong (bìa hồ sơ trong) để thử chớp mắt",
+      "1 chiếc ghế hoặc mép giường cao (ngồi thả chân)",
+      "Giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Knee tap: sit on a high bed with your legs hanging. An adult taps gently just below your knee with the side of a hand. Does your leg kick?",
+        "vi": "Gõ đầu gối: ngồi trên mép giường cao, thả lỏng chân. Ba mẹ gõ thật nhẹ ngay dưới xương bánh chè bằng cạnh bàn tay. Chân có đá lên không?"
+      },
+      {
+        "en": "Blink test: hold the clear plastic in front of your face. An adult throws a soft toy at the plastic. Can you stop your blink?",
+        "vi": "Thử chớp mắt: cầm tấm nhựa trong trước mặt, ba mẹ ném nhẹ gấu bông vào tấm nhựa. Con có giữ mắt mở được không?"
+      },
+      {
+        "en": "Ruler catch: an adult holds the ruler at 30 cm. Put your fingers at 0. Catch it when it drops!",
+        "vi": "Bắt thước: ba mẹ cầm đầu thước số 30, con để ngón tay ở vạch 0, thước rơi là chụp ngay!"
+      },
+      {
+        "en": "Read the number at your fingers. A smaller number means a faster reaction. Try 5 times.",
+        "vi": "Đọc số cm ở chỗ ngón tay – số càng nhỏ phản ứng càng nhanh. Thử 5 lần."
+      },
+      {
+        "en": "Catch the falling paper: drop a sheet of paper from high up and try to catch it.",
+        "vi": "Bắt tờ giấy rơi: thả tờ giấy từ trên cao và thử bắt."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng ghi 5 lần bắt thước bằng tay thuận và 5 lần bằng tay không thuận (đơn vị cm). Tìm số nhỏ nhất, số lớn nhất và so sánh lần 1 với lần 5. Đố ba mẹ cùng thi – ai có số cm nhỏ nhất?",
+    "amyExtra": "Amy: bắt tờ giấy rơi và hô \"Catch!\"; chơi trò \"Fast – Slow\": ba mẹ nói \"Fast!\" thì chạy nhanh tại chỗ, \"Slow!\" thì đi thật chậm; chạm vào đầu gối khi nghe \"Knee!\" và chớp mắt khi nghe \"Blink!\".",
+    "phrases": [
+      "When Mum tapped my knee, my leg ___.",
+      "I caught the ruler at ___ cm.",
+      "My ___ hand was faster."
+    ],
+    "safety": "Ba mẹ thực hiện phần gõ đầu gối thật nhẹ bằng cạnh bàn tay (không dùng búa, đồ cứng). Chỉ ném đồ mềm vào tấm nhựa, không ném thẳng vào mặt. Không dùng thước sắt hay vật nhọn. Chơi ở chỗ rộng, dọn đồ trên sàn để Amy chạy không vấp ngã.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about reflexes and nerves.",
+      "Nerves carry messages between my brain and my body.",
+      "A signal moves along a nerve very fast.",
+      "A reflex is something my body does without thinking.",
+      "When Mum tapped my knee, a message went to my spinal cord, and my leg kicked!",
+      "I blink when something comes near my eyes, because blinking keeps my eyes safe.",
+      "I also did the ruler catch test, and a smaller number means a faster reaction.",
+      "I tried five times and wrote my results in a table.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about fast and slow.",
+      "The rabbit is fast.",
+      "The turtle is slow.",
+      "I can catch the paper!",
+      "Thank you!"
+    ]
+  },
+  "next": "Inventions that changed the world (Young Engineer) — Những phát minh thay đổi thế giới: tự thiết kế phát minh từ đồ tái chế",
+  "plan": [],
+  "log": []
+}

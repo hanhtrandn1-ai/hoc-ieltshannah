@@ -1,0 +1,607 @@
+{
+  "date": "2027-01-19",
+  "dayLabel": "Thứ Ba · 19/01/2027",
+  "strand": "Little Doctor",
+  "topic": "Good bacteria: Yogurt helpers",
+  "topicVi": "Vi khuẩn có ích",
+  "session": "1 buổi",
+  "bigQuestion": "Are all bacteria bad?",
+  "bigQuestionVi": "Có phải vi khuẩn nào cũng có hại không?",
+  "clil": {
+    "content": "Vi khuẩn (bacteria) là sinh vật sống cực nhỏ, phải dùng kính hiển vi mới thấy. Có vi khuẩn có hại (làm ta bị bệnh, làm thức ăn bị hỏng) nhưng phần lớn vi khuẩn vô hại hoặc có ích. Trong ruột (tummy) của ta có hàng nghìn tỉ vi khuẩn tốt giúp tiêu hóa (digest) thức ăn. Làm sữa chua: vi khuẩn tốt trong sữa chua ăn đường trong sữa, sinh sôi (grow) trong chỗ ấm (khoảng 40–45°C) và tạo ra axit làm sữa đặc lại và có vị chua. Lạnh làm vi khuẩn phát triển chậm, nên ta cất sữa chua trong tủ lạnh.",
+    "communication": "Good bacteria help us digest our food. / When the milk was warm, the bacteria grew fast. / The yogurt is thicker than the milk.",
+    "cognition": "Dự đoán sau 8 tiếng sữa sẽ thay đổi thế nào (đặc hơn? chua hơn?); so sánh sữa và sữa chua bằng mắt, mũi, lưỡi (độ đặc, mùi, vị); giải thích vì sao phải giữ ấm hũ sữa; phân loại vi khuẩn có ích / có hại.",
+    "culture": "Sữa chua là món quen thuộc của người Việt – nhiều nhà tự làm sữa chua hũ thủy tinh, ủ trong nồi cơm hoặc thùng xốp. Các món lên men khác cũng nhờ vi sinh vật có ích: dưa cải muối, cà muối, nem chua, sữa chua uống. Bác sĩ khuyên ăn sữa chua để tốt cho đường ruột, và rửa tay để tránh vi khuẩn có hại."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Are all bacteria bad?\" / \"How do bacteria help your tummy?\" Với Amy: hát bài ăn uống, vừa hát vừa xoa bụng.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz: Bacteria",
+        "q": "Dr Binocs bacteria Peekaboo Kidz"
+      },
+      {
+        "label": "SciShow Kids: Good germs",
+        "q": "SciShow Kids good bacteria germs"
+      },
+      {
+        "label": "How yogurt is made",
+        "q": "how is yogurt made for kids bacteria"
+      },
+      {
+        "label": "Bài hát ăn uống (cho Amy)",
+        "q": "yes yes eat your food song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Good bacteria help us digest our food.",
+      "When the milk was warm, the bacteria grew fast.",
+      "The yogurt is thicker and more sour than the milk."
+    ],
+    "amy": [
+      "Yummy yogurt!",
+      "Milk, please.",
+      "Good for my tummy!"
+    ]
+  },
+  "words": [
+    {
+      "id": "bacteria",
+      "en": "bacteria",
+      "vi": "vi khuẩn",
+      "pic": "🦠",
+      "level": "andy",
+      "ex": "Some bacteria are good for us.",
+      "def": "Tiny living things. You need a microscope to see them."
+    },
+    {
+      "id": "good",
+      "en": "good",
+      "vi": "tốt, có ích",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"10\" y=\"20\" width=\"44\" height=\"24\" rx=\"12\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"29\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"38\" cy=\"29\" r=\"2.5\" fill=\"#1f2937\"/><path d=\"M25 36 q7 6 14 0\" stroke=\"#1f2937\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M54 30 q6 -2 8 -8\" stroke=\"#1e40af\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "both",
+      "ex": "Yogurt has good bacteria.",
+      "def": "Helpful and nice for you."
+    },
+    {
+      "id": "bad",
+      "en": "bad",
+      "vi": "xấu, có hại",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"18\" fill=\"#a3e635\" stroke=\"#3f6212\" stroke-width=\"2\"/><path d=\"M32 14 v-8 M32 50 v8 M14 32 h-8 M50 32 h8 M19 19 l-6 -6 M45 45 l6 6 M45 19 l6 -6 M19 45 l-6 6\" stroke=\"#3f6212\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 26 l6 3 M40 26 l-6 3\" stroke=\"#1f2937\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M24 42 q8 -6 16 0\" stroke=\"#1f2937\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Bad bacteria can make us ill, so we wash our hands.",
+      "def": "Not good. It can make you ill."
+    },
+    {
+      "id": "yogurt",
+      "en": "yogurt",
+      "vi": "sữa chua",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M16 20 L48 20 L44 56 L20 56 Z\" fill=\"#f9a8d4\"/><rect x=\"12\" y=\"14\" width=\"40\" height=\"8\" rx=\"3\" fill=\"#be185d\"/><path d=\"M18 22 q14 8 28 0\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"40\" r=\"7\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"40\" r=\"3\" fill=\"#f43f5e\"/></svg>",
+      "level": "both",
+      "ex": "I eat yogurt after lunch.",
+      "def": "A thick, white food made from milk by good bacteria."
+    },
+    {
+      "id": "tummy",
+      "en": "tummy",
+      "vi": "cái bụng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"12\" r=\"8\" fill=\"#fcd9b6\"/><rect x=\"18\" y=\"22\" width=\"28\" height=\"34\" rx=\"12\" fill=\"#60a5fa\"/><ellipse cx=\"32\" cy=\"40\" rx=\"9\" ry=\"8\" fill=\"#fca5a5\" stroke=\"#b91c1c\" stroke-width=\"2\"/><circle cx=\"29\" cy=\"39\" r=\"1.6\" fill=\"#16a34a\"/><circle cx=\"35\" cy=\"42\" r=\"1.6\" fill=\"#16a34a\"/></svg>",
+      "level": "both",
+      "ex": "Good bacteria live in my tummy.",
+      "def": "The part of your body where food goes."
+    },
+    {
+      "id": "digest",
+      "en": "digest",
+      "vi": "tiêu hóa",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M26 6 v14 q0 6 6 6 h4 q10 0 10 10 q0 8 -10 8 h-8 q-8 0 -8 8 q0 8 10 8 h12\" stroke=\"#f472b6\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"26\" cy=\"12\" r=\"3\" fill=\"#a16207\"/><circle cx=\"40\" cy=\"36\" r=\"2.5\" fill=\"#a16207\"/><circle cx=\"30\" cy=\"52\" r=\"2\" fill=\"#a16207\"/></svg>",
+      "level": "andy",
+      "ex": "Bacteria help us digest food.",
+      "def": "When your body breaks food into very small pieces to use it."
+    },
+    {
+      "id": "tiny",
+      "en": "tiny",
+      "vi": "rất nhỏ, tí hon",
+      "pic": "🔬",
+      "level": "andy",
+      "ex": "Bacteria are so tiny that we can't see them.",
+      "def": "Very, very small."
+    },
+    {
+      "id": "grow",
+      "en": "grow",
+      "vi": "phát triển, sinh sôi",
+      "pic": "🌱",
+      "level": "andy",
+      "ex": "Bacteria grow fast when it is warm.",
+      "def": "Get bigger or get more."
+    },
+    {
+      "id": "milk",
+      "en": "milk",
+      "vi": "sữa",
+      "pic": "🥛",
+      "level": "both",
+      "ex": "We need warm milk to make yogurt.",
+      "def": "A white drink. It comes from cows."
+    },
+    {
+      "id": "healthy",
+      "en": "healthy",
+      "vi": "khỏe mạnh",
+      "pic": "💪",
+      "level": "andy",
+      "ex": "Yogurt helps keep my tummy healthy.",
+      "def": "Well and strong, not ill."
+    },
+    {
+      "id": "warm",
+      "en": "warm",
+      "vi": "ấm",
+      "pic": "🌡️",
+      "level": "andy",
+      "ex": "Keep the jar warm for eight hours.",
+      "def": "A little hot, but not too hot."
+    },
+    {
+      "id": "spoon",
+      "en": "spoon",
+      "vi": "cái muỗng",
+      "pic": "🥄",
+      "level": "amy",
+      "ex": "One spoon, yum!",
+      "def": "We eat yogurt with it."
+    },
+    {
+      "id": "jar",
+      "en": "jar",
+      "vi": "cái hũ",
+      "pic": "🫙",
+      "level": "amy",
+      "ex": "The yogurt is in the jar.",
+      "def": "A glass pot with a lid."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Tiny helpers in your tummy",
+      "paras": [
+        "Bacteria are tiny living things. You need a microscope to see them.",
+        "Some bacteria are bad. They can make us ill. But many bacteria are good!",
+        "Good bacteria live in your tummy. They help you digest food and stay healthy.",
+        "Good bacteria make yogurt, too. They eat the sugar in warm milk and grow. Then the milk gets thick and sour."
+      ],
+      "fact": "Doctor fact: There are more bacteria in your tummy than people on planet Earth – and most of them are helpers!"
+    },
+    "amy": {
+      "title": "Yummy yogurt",
+      "paras": [
+        "This is milk.",
+        "This is yogurt.",
+        "Yogurt, spoon, yum!",
+        "Good for my tummy!"
+      ],
+      "fact": "Cho Amy cầm muỗng ăn một ít sữa và một ít sữa chua – hỏi \"Milk or yogurt? Which is thick?\" và để con xoa bụng nói \"Good for my tummy!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"How bacteria turn milk into yogurt in four steps\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">How good bacteria make yogurt</text><rect x=\"10\" y=\"40\" width=\"70\" height=\"90\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"2\"/><rect x=\"95\" y=\"40\" width=\"70\" height=\"90\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"2\"/><rect x=\"180\" y=\"40\" width=\"70\" height=\"90\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"2\"/><rect x=\"265\" y=\"40\" width=\"65\" height=\"90\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"2\"/><rect x=\"30\" y=\"62\" width=\"30\" height=\"40\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"32\" y=\"72\" width=\"26\" height=\"28\" rx=\"3\" fill=\"#fef9c3\"/><rect x=\"115\" y=\"62\" width=\"30\" height=\"40\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"117\" y=\"72\" width=\"26\" height=\"28\" rx=\"3\" fill=\"#fef9c3\"/><circle cx=\"123\" cy=\"80\" r=\"2.5\" fill=\"#2563eb\"/><circle cx=\"133\" cy=\"88\" r=\"2.5\" fill=\"#2563eb\"/><circle cx=\"138\" cy=\"78\" r=\"2.5\" fill=\"#2563eb\"/><circle cx=\"126\" cy=\"94\" r=\"2.5\" fill=\"#2563eb\"/><rect x=\"192\" y=\"56\" width=\"46\" height=\"50\" rx=\"6\" fill=\"#fdba74\"/><rect x=\"200\" y=\"66\" width=\"30\" height=\"34\" rx=\"3\" fill=\"#fef9c3\"/><circle cx=\"208\" cy=\"76\" r=\"2.5\" fill=\"#2563eb\"/><circle cx=\"218\" cy=\"84\" r=\"2.5\" fill=\"#2563eb\"/><circle cx=\"224\" cy=\"74\" r=\"2.5\" fill=\"#2563eb\"/><circle cx=\"212\" cy=\"92\" r=\"2.5\" fill=\"#2563eb\"/><circle cx=\"222\" cy=\"94\" r=\"2.5\" fill=\"#2563eb\"/><circle cx=\"206\" cy=\"86\" r=\"2.5\" fill=\"#2563eb\"/><rect x=\"282\" y=\"62\" width=\"30\" height=\"40\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"284\" y=\"68\" width=\"26\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><path d=\"M286 70 q10 -6 22 0\" stroke=\"#cbd5e1\" stroke-width=\"2\" fill=\"none\"/><path d=\"M82 85 h10 M88 81 l4 4 l-4 4\" stroke=\"#16a34a\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M167 85 h10 M173 81 l4 4 l-4 4\" stroke=\"#16a34a\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M252 85 h10 M258 81 l4 4 l-4 4\" stroke=\"#16a34a\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"45\" y=\"118\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">1. warm milk</text><text x=\"130\" y=\"118\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">2. add yogurt</text><text x=\"215\" y=\"118\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">3. keep warm</text><text x=\"297\" y=\"118\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">4. yogurt!</text><text x=\"130\" y=\"146\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">bacteria = blue dots</text><text x=\"215\" y=\"146\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#c2410c\">8 hours</text><line x1=\"20\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"#bbf7d0\" stroke-width=\"2\"/><text x=\"170\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Bacteria eat milk sugar and grow.</text><text x=\"170\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">They make acid, so the milk gets thick and sour.</text><text x=\"170\" y=\"218\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#166534\">Good bacteria in yogurt help your tummy.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what will the milk look like after 8 warm hours? Thick or runny? Guess first!",
+      "Compare: how are milk and yogurt different? Look, smell and taste.",
+      "Explain: why do we keep yogurt in the fridge? Because …"
+    ],
+    "amy": [
+      "Milk or yogurt? Which one is thick?",
+      "Where does the yogurt go? Point to your tummy!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "yogurt",
+          "milk",
+          "tummy",
+          "spoon",
+          "jar",
+          "good"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the milk!",
+        "vi": "Chạm vỡ bong bóng có ly sữa",
+        "target": "milk",
+        "others": [
+          "🥄",
+          "🫙",
+          "🍌",
+          "🍎",
+          "🧀"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "yogurt",
+          "milk",
+          "spoon",
+          "jar"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Yummy or yucky?",
+        "vi": "Kéo hình vào giỏ ĂN ĐƯỢC hoặc KHÔNG ĂN ĐƯỢC",
+        "cats": [
+          {
+            "id": "eat",
+            "label": "food",
+            "pic": "😋"
+          },
+          {
+            "id": "no",
+            "label": "not food",
+            "pic": "🚫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🥛",
+            "label": "milk",
+            "cat": "eat"
+          },
+          {
+            "pic": "🍌",
+            "label": "banana",
+            "cat": "eat"
+          },
+          {
+            "pic": "🧀",
+            "label": "cheese",
+            "cat": "eat"
+          },
+          {
+            "pic": "🧦",
+            "label": "sock",
+            "cat": "no"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy",
+            "cat": "no"
+          },
+          {
+            "pic": "🧽",
+            "label": "sponge",
+            "cat": "no"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🥄",
+            "say": "Pick up your spoon!"
+          },
+          {
+            "pic": "🥛",
+            "say": "Pour the milk! Pour, pour!"
+          },
+          {
+            "pic": "🌀",
+            "say": "Stir, stir, stir!"
+          },
+          {
+            "pic": "😋",
+            "say": "Eat the yogurt! Yum!"
+          },
+          {
+            "pic": "🤲",
+            "say": "Rub your tummy!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "bacteria",
+          "good",
+          "bad",
+          "yogurt",
+          "tummy",
+          "digest",
+          "tiny",
+          "grow",
+          "milk",
+          "healthy",
+          "warm"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make yogurt",
+        "vi": "Chạm theo đúng thứ tự làm sữa chua",
+        "steps": [
+          {
+            "pic": "🥛",
+            "t": "An adult heats the milk and lets it cool until it is warm."
+          },
+          {
+            "pic": "🥄",
+            "t": "Mix in a spoon of yogurt. It has good bacteria."
+          },
+          {
+            "pic": "🫙",
+            "t": "Pour the milk into clean jars and close the lids."
+          },
+          {
+            "pic": "📦",
+            "t": "Keep the jars warm for about 8 hours."
+          },
+          {
+            "pic": "❄️",
+            "t": "Put the yogurt in the fridge."
+          },
+          {
+            "pic": "😋",
+            "t": "Eat your thick, healthy yogurt!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "___ are tiny living things.",
+            "a": "bacteria"
+          },
+          {
+            "s": "Good bacteria help us ___ our food.",
+            "a": "digest"
+          },
+          {
+            "s": "Good bacteria live in your ___ .",
+            "a": "tummy"
+          },
+          {
+            "s": "Bacteria ___ fast when it is warm.",
+            "a": "grow"
+          },
+          {
+            "s": "We need warm ___ to make yogurt.",
+            "a": "milk"
+          },
+          {
+            "s": "Keep the jar ___ for eight hours.",
+            "a": "warm"
+          },
+          {
+            "s": "Some bacteria are ___ and can make us ill.",
+            "a": "bad"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "All bacteria are bad.",
+            "a": false,
+            "why": "Many bacteria are good. They help us digest food and make yogurt."
+          },
+          {
+            "s": "You can see bacteria without a microscope.",
+            "a": false,
+            "why": "Bacteria are too tiny. You need a microscope."
+          },
+          {
+            "s": "Bacteria make milk into yogurt.",
+            "a": true,
+            "why": "They eat the sugar in milk and make it thick and sour."
+          },
+          {
+            "s": "Bacteria grow faster when it is warm.",
+            "a": true,
+            "why": "Warm is good for them. Cold makes them slow."
+          },
+          {
+            "s": "We wash our hands to wash away bad bacteria.",
+            "a": true,
+            "why": "Soap and water clean bad bacteria off our hands."
+          },
+          {
+            "s": "Yogurt is thinner than milk.",
+            "a": false,
+            "why": "Yogurt is thicker than milk."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Helpful or harmful?",
+        "vi": "Vi khuẩn này có ích hay có hại?",
+        "cats": [
+          {
+            "id": "good",
+            "label": "good bacteria",
+            "pic": "😊"
+          },
+          {
+            "id": "bad",
+            "label": "bad bacteria",
+            "pic": "🤢"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🥣",
+            "label": "make yogurt",
+            "cat": "good"
+          },
+          {
+            "pic": "🤲",
+            "label": "help digest food",
+            "cat": "good"
+          },
+          {
+            "pic": "🥬",
+            "label": "make pickles",
+            "cat": "good"
+          },
+          {
+            "pic": "🧀",
+            "label": "make cheese",
+            "cat": "good"
+          },
+          {
+            "pic": "🤒",
+            "label": "make you ill",
+            "cat": "bad"
+          },
+          {
+            "pic": "🦷",
+            "label": "make holes in teeth",
+            "cat": "bad"
+          },
+          {
+            "pic": "🍞",
+            "label": "make food go bad",
+            "cat": "bad"
+          },
+          {
+            "pic": "🩹",
+            "label": "make a cut sore",
+            "cat": "bad"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "bacteria",
+          "yogurt",
+          "tummy",
+          "milk",
+          "grow",
+          "healthy"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "good",
+          "bad",
+          "milk",
+          "tiny",
+          "grow",
+          "warm",
+          "tummy",
+          "yogurt"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Homemade yogurt jars",
+    "kind": "Thí nghiệm khoa học",
+    "time": "20 phút làm + 8 tiếng ủ",
+    "materials": [
+      "1 lít sữa tươi không đường",
+      "1 hũ sữa chua không đường (làm men cái)",
+      "4–6 hũ thủy tinh sạch có nắp (tráng nước sôi – người lớn làm)",
+      "Nồi đun sữa, muỗng, phới",
+      "Nồi cơm điện chế độ ủ ấm hoặc thùng xốp + chai nước ấm",
+      "Nhiệt kế (nếu có), giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "An adult heats the milk, then lets it cool until it is warm (about 40–45°C).",
+        "vi": "Người lớn đun sữa gần sôi rồi để nguội còn ấm (khoảng 40–45°C, nhúng ngón tay thấy ấm, không nóng)."
+      },
+      {
+        "en": "Look at the milk and draw it. Is it thick or runny?",
+        "vi": "Quan sát sữa, vẽ lại: sữa đặc hay loãng?"
+      },
+      {
+        "en": "Mix the yogurt with a little warm milk, then stir it into all the milk.",
+        "vi": "Đánh tan hũ sữa chua với ít sữa ấm, rồi khuấy đều vào toàn bộ sữa."
+      },
+      {
+        "en": "Pour the milk into the jars and close the lids.",
+        "vi": "Rót sữa vào các hũ, đậy nắp."
+      },
+      {
+        "en": "Keep the jars warm for about 8 hours. Don't shake them!",
+        "vi": "Ủ ấm hũ khoảng 8 tiếng, không lắc hũ."
+      },
+      {
+        "en": "Check the yogurt. Tilt a jar: is it thick now? Put it in the fridge.",
+        "vi": "Kiểm tra: nghiêng hũ xem sữa đã đặc chưa, rồi cất tủ lạnh."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"Before / After 8 hours\" với 3 dòng: độ đặc (runny/thick), mùi, vị. Nếu có nhiệt kế, con đọc nhiệt độ sữa và ghi lại. Mở rộng: để 1 hũ nhỏ ở chỗ mát (không ủ) và so sánh – hũ nào đặc hơn? Con tính: bắt đầu ủ lúc mấy giờ, 8 tiếng sau là mấy giờ?",
+    "amyExtra": "Amy: khuấy sữa cùng ba mẹ (\"Stir, stir!\"), đếm hũ \"one, two, three…\", sáng hôm sau cầm muỗng nếm sữa chua và nói \"Yummy yogurt!\".",
+    "phrases": [
+      "Before, the milk was ___ .",
+      "After 8 hours, the yogurt was ___ and sour.",
+      "The bacteria grew because the jar was ___ ."
+    ],
+    "safety": "Chỉ người lớn đun sữa và tráng hũ bằng nước sôi – các con đứng xa bếp. Chờ sữa nguội còn ấm mới cho con khuấy. Hũ thủy tinh dễ vỡ: để trên bàn thấp, người lớn cầm. Nếu sữa chua có mùi lạ, mốc hoặc màu lạ thì bỏ đi, không ăn.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about good bacteria.",
+      "Bacteria are tiny living things, and you need a microscope to see them.",
+      "Some bacteria are bad, but many bacteria are good.",
+      "Good bacteria live in my tummy and help me digest my food.",
+      "I made yogurt with warm milk and a spoon of yogurt.",
+      "We kept the jars warm for eight hours because bacteria grow fast when it is warm.",
+      "After eight hours, the milk was thicker and more sour.",
+      "Yogurt is healthy, so I want to eat it every day!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about yogurt.",
+      "This is milk.",
+      "I stir with my spoon.",
+      "Yummy yogurt! Good for my tummy!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Sa mạc (Nature Lab) — Deserts: thí nghiệm \"xương rồng bọt biển\": cái nào giữ nước lâu hơn?",
+  "plan": [],
+  "log": []
+}

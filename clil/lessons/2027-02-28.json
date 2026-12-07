@@ -1,0 +1,601 @@
+{
+  "date": "2027-02-28",
+  "dayLabel": "Chủ Nhật · 28/02/2027",
+  "strand": "Little Doctor",
+  "topic": "Balance",
+  "topicVi": "Giữ thăng bằng",
+  "session": "1 buổi",
+  "bigQuestion": "How do we keep our balance?",
+  "bigQuestionVi": "Cơ thể mình giữ thăng bằng bằng cách nào?",
+  "clil": {
+    "content": "Giữ thăng bằng là đứng hoặc di chuyển mà không ngã. Não nhận tin nhắn từ 3 \"người giúp\": mắt (nhìn mình đang ở đâu), tai trong (có các ống nhỏ chứa chất lỏng, cảm nhận đầu chuyển động) và cơ + bàn chân (cảm nhận mặt sàn). Khi xoay vòng rồi dừng lại, chất lỏng trong tai trong vẫn còn chuyển động nên ta thấy chóng mặt (dizzy). Nhắm mắt thì mất một \"người giúp\" nên đứng một chân khó hơn. Dang tay, nhìn vào một điểm cố định giúp đứng vững hơn.",
+    "communication": "I can stand on one leg for 20 seconds. / When I closed my eyes, I wobbled more. / I felt dizzy because the liquid in my inner ear kept moving.",
+    "cognition": "Dự đoán đứng một chân được bao lâu khi mở mắt / nhắm mắt; bấm giờ, ghi bảng, so sánh; giải thích vì sao xoay vòng làm chóng mặt; phân loại việc giúp giữ thăng bằng / làm khó giữ thăng bằng.",
+    "culture": "Thăng bằng có ở khắp nơi: đi xe đạp, chơi bập bênh, nhảy dây; vận động viên thể dục dụng cụ đi trên xà thăng bằng; diễn viên xiếc đi trên dây; trò chơi dân gian đi cà kheo, nhảy lò cò. Bác sĩ tai mũi họng khám tai trong khi người bệnh hay bị chóng mặt."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What helps us keep our balance?\" / \"Why do we feel dizzy after spinning?\" Với Amy: mở bài hát và cùng con đi, nhảy lò cò, đứng một chân theo nhạc.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Sense of balance",
+        "q": "Dr Binocs how do we balance inner ear"
+      },
+      {
+        "label": "SciShow Kids: Why do we get dizzy?",
+        "q": "SciShow Kids why do we get dizzy"
+      },
+      {
+        "label": "Peekaboo Kidz: Ears and balance",
+        "q": "Peekaboo Kidz ear and balance for kids"
+      },
+      {
+        "label": "Bài hát đi – nhảy – đứng (cho Amy)",
+        "q": "Walking Walking hop hop Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "I can stand on one leg for 20 seconds.",
+      "When I closed my eyes, I wobbled more than before.",
+      "I felt dizzy because the liquid in my inner ear kept moving."
+    ],
+    "amy": [
+      "Stand on one leg!",
+      "Spin, spin, stop!",
+      "Oops! I fall!"
+    ]
+  },
+  "words": [
+    {
+      "id": "balance",
+      "en": "balance",
+      "vi": "thăng bằng",
+      "pic": "⚖️",
+      "level": "andy",
+      "ex": "I can keep my balance on one leg.",
+      "def": "When you stand or move and do not fall."
+    },
+    {
+      "id": "innerear",
+      "en": "inner ear",
+      "vi": "tai trong",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M20 50 C6 40 8 12 30 8 C50 6 56 26 46 36 C40 42 38 46 36 54 C34 60 24 58 20 50 Z\" fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"28\" r=\"6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3\"/><circle cx=\"40\" cy=\"22\" r=\"5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><circle cx=\"30\" cy=\"22\" r=\"4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/></svg>",
+      "level": "andy",
+      "ex": "My inner ear helps me balance.",
+      "def": "A small part deep inside your ear. It feels when your head moves."
+    },
+    {
+      "id": "dizzy",
+      "en": "dizzy",
+      "vi": "chóng mặt",
+      "pic": "😵‍💫",
+      "level": "andy",
+      "ex": "I feel dizzy after I spin.",
+      "def": "When everything seems to spin and you cannot stand well."
+    },
+    {
+      "id": "spin",
+      "en": "spin",
+      "vi": "xoay vòng",
+      "pic": "🌀",
+      "level": "both",
+      "ex": "Spin slowly, then stop!",
+      "def": "Turn round and round fast."
+    },
+    {
+      "id": "stand",
+      "en": "stand",
+      "vi": "đứng",
+      "pic": "🧍",
+      "level": "both",
+      "ex": "Stand up tall!",
+      "def": "Be on your feet and not move."
+    },
+    {
+      "id": "wobble",
+      "en": "wobble",
+      "vi": "lảo đảo, chao đảo",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"54\" width=\"48\" height=\"5\" fill=\"#a3a3a3\"/><circle cx=\"32\" cy=\"14\" r=\"7\" fill=\"#fcd9b6\"/><path d=\"M32 21 L32 40 M32 40 L32 54 M32 26 L16 22 M32 26 L48 30 M32 40 L42 46\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M10 14 q-4 6 0 12 M54 14 q4 6 0 12\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "I wobble when I close my eyes.",
+      "def": "Move a little from side to side, like you will fall."
+    },
+    {
+      "id": "steady",
+      "en": "steady",
+      "vi": "vững, không lung lay",
+      "pic": "🧘",
+      "level": "andy",
+      "ex": "Hold your arms out and stay steady.",
+      "def": "Not moving or shaking. Strong and still."
+    },
+    {
+      "id": "gymnast",
+      "en": "gymnast",
+      "vi": "vận động viên thể dục dụng cụ",
+      "pic": "🤸",
+      "level": "andy",
+      "ex": "The gymnast walks on a narrow beam.",
+      "def": "A sports person who jumps, turns and balances."
+    },
+    {
+      "id": "focus",
+      "en": "focus",
+      "vi": "tập trung",
+      "pic": "🎯",
+      "level": "andy",
+      "ex": "Focus on one spot on the wall.",
+      "def": "Look and think carefully about one thing."
+    },
+    {
+      "id": "fall",
+      "en": "fall",
+      "vi": "ngã",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"54\" width=\"56\" height=\"5\" fill=\"#a3a3a3\"/><circle cx=\"44\" cy=\"40\" r=\"7\" fill=\"#fcd9b6\"/><path d=\"M38 44 L18 50 M28 47 L22 36 M28 47 L34 58 M18 50 L8 42 M18 50 L10 56\" stroke=\"#ef4444\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M50 14 q6 6 0 12 M56 10 q8 10 0 20\" stroke=\"#f59e0b\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "both",
+      "ex": "Be careful! Don't fall!",
+      "def": "Go down to the ground when you do not want to."
+    },
+    {
+      "id": "oneleg",
+      "en": "one leg",
+      "vi": "một chân",
+      "pic": "🦩",
+      "level": "amy",
+      "ex": "Stand on one leg like a flamingo!",
+      "def": "Stand on one foot, like a flamingo."
+    },
+    {
+      "id": "walk",
+      "en": "walk",
+      "vi": "đi bộ",
+      "pic": "🚶",
+      "level": "amy",
+      "ex": "Walk on the line.",
+      "def": "Move on your feet, one step and then the next."
+    },
+    {
+      "id": "eyes",
+      "en": "eyes",
+      "vi": "đôi mắt",
+      "pic": "👀",
+      "level": "amy",
+      "ex": "Close your eyes!",
+      "def": "We see with them."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Three balance helpers",
+      "paras": [
+        "Balance means you can stand or move and not fall. Your brain gets messages from three helpers.",
+        "Your eyes see where you are. Your inner ear feels when your head moves. Your feet and muscles feel the floor.",
+        "When you spin, the liquid in your inner ear keeps moving after you stop. That is why you feel dizzy and wobble.",
+        "A gymnast stays steady because she practises a lot. She looks at one spot to focus."
+      ],
+      "fact": "Doctor fact: Dancers and ice skaters \"spot\" when they turn – they look at one place and turn their head fast – so they feel less dizzy."
+    },
+    "amy": {
+      "title": "Like a flamingo",
+      "paras": [
+        "I stand.",
+        "I stand on one leg.",
+        "I spin, spin, spin!",
+        "Oops! I fall. Ha ha!"
+      ],
+      "fact": "Cho Amy đứng một chân như con hồng hạc (flamingo) trong lúc ba mẹ đếm \"one, two, three…\" – mỗi ngày đếm thêm 1 số. Đứng trên thảm mềm, ba mẹ đứng gần để đỡ."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A child standing on one leg with eyes, inner ear, muscles and feet helping balance\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#ecfeff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#155e75\">Three helpers send messages to the brain</text><text x=\"170\" y=\"38\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#155e75\">The brain mixes them and keeps you steady</text><rect x=\"60\" y=\"196\" width=\"220\" height=\"6\" rx=\"2\" fill=\"#a3a3a3\"/><circle cx=\"170\" cy=\"70\" r=\"18\" fill=\"#fcd9b6\"/><circle cx=\"163\" cy=\"66\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"187\" cy=\"72\" r=\"4\" fill=\"#f472b6\"/><path d=\"M170 88 L170 140 M170 100 L130 96 M170 100 L210 96 M170 140 L170 196 M170 140 L190 158 L178 170\" stroke=\"#2563eb\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"128\" y1=\"62\" x2=\"158\" y2=\"65\" stroke=\"#0f766e\" stroke-width=\"1.5\"/><text x=\"12\" y=\"60\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f766e\">Eyes see</text><text x=\"12\" y=\"73\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0f766e\">where you are</text><line x1=\"192\" y1=\"72\" x2=\"244\" y2=\"68\" stroke=\"#be185d\" stroke-width=\"1.5\"/><text x=\"248\" y=\"64\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be185d\">Inner ear feels</text><text x=\"248\" y=\"77\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#be185d\">your head move</text><line x1=\"100\" y1=\"124\" x2=\"164\" y2=\"124\" stroke=\"#7c2d12\" stroke-width=\"1.5\"/><text x=\"12\" y=\"121\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c2d12\">Muscles hold</text><text x=\"12\" y=\"134\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">you steady</text><text x=\"222\" y=\"104\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">Arms out help!</text><text x=\"214\" y=\"166\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">Eyes closed =</text><text x=\"214\" y=\"179\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#b91c1c\">much harder!</text><text x=\"170\" y=\"220\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">Feet feel the floor</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: how long can you stand on one leg with your eyes closed? More or less time than with your eyes open? Guess first!",
+      "Compare: is it easier to stand on one leg with your arms out or with your arms down?",
+      "Explain: why do you feel dizzy after you spin and stop? Because …"
+    ],
+    "amy": [
+      "Can you stand on one leg? Show me!",
+      "Eyes open or eyes closed – which is easy?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "stand",
+          "oneleg",
+          "spin",
+          "fall",
+          "walk",
+          "eyes"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the flamingos!",
+        "vi": "Chạm vỡ bong bóng có con hồng hạc đứng một chân",
+        "target": "oneleg",
+        "others": [
+          "🚶",
+          "👀",
+          "🧍",
+          "🌀",
+          "🐶"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "stand",
+          "oneleg",
+          "walk",
+          "eyes"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Spin or not spin?",
+        "vi": "Kéo hình vào giỏ QUAY TRÒN hoặc KHÔNG QUAY",
+        "cats": [
+          {
+            "id": "spin",
+            "label": "spins",
+            "pic": "🌀"
+          },
+          {
+            "id": "still",
+            "label": "does not spin",
+            "pic": "🧱"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🎡",
+            "label": "big wheel",
+            "cat": "spin"
+          },
+          {
+            "pic": "🪀",
+            "label": "yo-yo",
+            "cat": "spin"
+          },
+          {
+            "pic": "🛞",
+            "label": "wheel",
+            "cat": "spin"
+          },
+          {
+            "pic": "📕",
+            "label": "book",
+            "cat": "still"
+          },
+          {
+            "pic": "🪨",
+            "label": "rock",
+            "cat": "still"
+          },
+          {
+            "pic": "🪑",
+            "label": "chair",
+            "cat": "still"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🧍",
+            "say": "Stand up tall!"
+          },
+          {
+            "pic": "🦩",
+            "say": "Stand on one leg!"
+          },
+          {
+            "pic": "🌀",
+            "say": "Spin around slowly. Stop!"
+          },
+          {
+            "pic": "🚶",
+            "say": "Walk on the line!"
+          },
+          {
+            "pic": "👀",
+            "say": "Close your eyes. Open your eyes!"
+          },
+          {
+            "pic": "👏",
+            "say": "Sit down. Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "balance",
+          "innerear",
+          "dizzy",
+          "spin",
+          "stand",
+          "wobble",
+          "steady",
+          "gymnast",
+          "focus",
+          "fall"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Why do we feel dizzy?",
+        "vi": "Chạm theo đúng thứ tự: vì sao xoay vòng làm ta chóng mặt",
+        "steps": [
+          {
+            "pic": "🌀",
+            "t": "You spin round and round."
+          },
+          {
+            "pic": "💧",
+            "t": "The liquid in your inner ear starts to move."
+          },
+          {
+            "pic": "🛑",
+            "t": "You stop spinning."
+          },
+          {
+            "pic": "🌊",
+            "t": "The liquid keeps moving for a few seconds."
+          },
+          {
+            "pic": "🧠",
+            "t": "Your brain gets mixed-up messages."
+          },
+          {
+            "pic": "😵‍💫",
+            "t": "You feel dizzy and wobble."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Your ___ helps you feel when your head moves.",
+            "a": "innerear"
+          },
+          {
+            "s": "After I spin, I feel ___ .",
+            "a": "dizzy"
+          },
+          {
+            "s": "When I close my eyes, I ___ more.",
+            "a": "wobble"
+          },
+          {
+            "s": "Hold your arms out to stay ___ .",
+            "a": "steady"
+          },
+          {
+            "s": "A ___ can walk on a narrow beam.",
+            "a": "gymnast"
+          },
+          {
+            "s": "Look at one spot and ___ on it.",
+            "a": "focus"
+          },
+          {
+            "s": "Be careful or you will ___ .",
+            "a": "fall"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Your inner ear helps you balance.",
+            "a": true,
+            "why": "It feels when your head moves and tells your brain."
+          },
+          {
+            "s": "It is easier to stand on one leg with your eyes closed.",
+            "a": false,
+            "why": "Your eyes help you balance. Without them it is harder."
+          },
+          {
+            "s": "You feel dizzy after spinning because the liquid in your ear keeps moving.",
+            "a": true,
+            "why": "Your brain thinks you are still turning."
+          },
+          {
+            "s": "Holding your arms out can help you stay steady.",
+            "a": true,
+            "why": "Your arms help you move your weight back to the middle."
+          },
+          {
+            "s": "Gymnasts never practise balance.",
+            "a": false,
+            "why": "They practise a lot every day."
+          },
+          {
+            "s": "Looking at one spot helps you focus and balance.",
+            "a": true,
+            "why": "Your eyes have a steady place to look at."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Easier or harder?",
+        "vi": "Việc này giúp giữ thăng bằng DỄ HƠN hay KHÓ HƠN?",
+        "cats": [
+          {
+            "id": "easy",
+            "label": "easier to balance",
+            "pic": "🧘"
+          },
+          {
+            "id": "hard",
+            "label": "harder to balance",
+            "pic": "😵‍💫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "👐",
+            "label": "arms out",
+            "cat": "easy"
+          },
+          {
+            "pic": "👀",
+            "label": "eyes open",
+            "cat": "easy"
+          },
+          {
+            "pic": "🎯",
+            "label": "look at one spot",
+            "cat": "easy"
+          },
+          {
+            "pic": "👣",
+            "label": "feet apart",
+            "cat": "easy"
+          },
+          {
+            "pic": "🙈",
+            "label": "eyes closed",
+            "cat": "hard"
+          },
+          {
+            "pic": "🌀",
+            "label": "after spinning",
+            "cat": "hard"
+          },
+          {
+            "pic": "🦩",
+            "label": "on one leg",
+            "cat": "hard"
+          },
+          {
+            "pic": "🛋️",
+            "label": "on a soft cushion",
+            "cat": "hard"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "balance",
+          "innerear",
+          "dizzy",
+          "wobble",
+          "gymnast",
+          "focus"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "balance",
+          "dizzy",
+          "spin",
+          "stand",
+          "wobble",
+          "steady",
+          "focus",
+          "fall"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Balance challenges",
+    "kind": "Thí nghiệm khoa học",
+    "time": "20–25 phút",
+    "materials": [
+      "Đồng hồ bấm giờ (điện thoại)",
+      "1 sợi dây dài 2–3 m hoặc băng dính dán thẳng trên sàn",
+      "Thảm tập hoặc chăn mềm trải sàn",
+      "Giấy và bút ghi kết quả",
+      "(Mở rộng) 1 quyển sách mỏng để đội lên đầu"
+    ],
+    "steps": [
+      {
+        "en": "Make a clear space with a soft mat. Put the string in a straight line on the floor.",
+        "vi": "Dọn chỗ trống, trải thảm mềm. Đặt sợi dây thành đường thẳng trên sàn."
+      },
+      {
+        "en": "Stand on one leg with your eyes open. A partner times you. Write the seconds.",
+        "vi": "Đứng một chân, mở mắt. Người khác bấm giờ. Ghi số giây."
+      },
+      {
+        "en": "Predict, then try again with your eyes closed. How many seconds now?",
+        "vi": "Đoán trước, rồi thử lại khi nhắm mắt. Giờ được bao nhiêu giây?"
+      },
+      {
+        "en": "Try with your arms out and with your arms down. Which is steadier?",
+        "vi": "Thử dang tay và thả tay xuôi. Cách nào vững hơn?"
+      },
+      {
+        "en": "Walk heel to toe on the string. Then try with a book on your head!",
+        "vi": "Đi gót chạm mũi trên sợi dây. Rồi thử đội quyển sách lên đầu!"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 4 dòng (mở mắt / nhắm mắt / dang tay / thả tay) × 3 lần thử. Bấm giờ, ghi giây, khoanh tròn lần lâu nhất. Tính: mở mắt hơn nhắm mắt bao nhiêu giây? Thử thêm: nhìn chằm chằm vào một điểm trên tường (focus) có đứng lâu hơn không?",
+    "amyExtra": "Amy: đứng một chân như hồng hạc trong khi anh Andy đếm \"one, two, three…\"; đi trên sợi dây như diễn viên xiếc; ba mẹ nắm tay con lúc đầu.",
+    "phrases": [
+      "With my eyes open, I stood on one leg for ___ seconds.",
+      "With my eyes closed, I stood for ___ seconds.",
+      "It was easier with my arms ___ ."
+    ],
+    "safety": "Chơi trên thảm mềm, chỗ rộng, xa cạnh bàn ghế và đồ dễ vỡ. Không xoay vòng nhiều hoặc nhanh; nếu chóng mặt thì ngồi xuống nghỉ. Ba mẹ đứng cạnh Amy để đỡ khi con lảo đảo. Không đứng một chân trên ghế, giường hay chỗ cao.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about balance.",
+      "Balance means you can stand or move and not fall.",
+      "My eyes, my inner ear and my feet send messages to my brain.",
+      "I did balance challenges, and my mum timed me.",
+      "I stood on one leg for ___ seconds with my eyes open.",
+      "When I closed my eyes, I wobbled more and stood for a shorter time.",
+      "Holding my arms out helped me stay steady.",
+      "When you spin, you feel dizzy because the liquid in your inner ear keeps moving.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about balance.",
+      "I stand on one leg.",
+      "I am a flamingo!",
+      "Oops! I fall!",
+      "Thank you!"
+    ]
+  },
+  "next": "Bridges (Young Engineer) — Những cây cầu: thử thách cầu giấy giữ được bao nhiêu đồng xu",
+  "plan": [],
+  "log": []
+}

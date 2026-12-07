@@ -1,0 +1,597 @@
+{
+  "date": "2027-01-30",
+  "dayLabel": "Thứ Bảy · 30/01/2027",
+  "strand": "Little Doctor",
+  "topic": "At the hospital",
+  "topicVi": "Ở bệnh viện",
+  "session": "1 buổi",
+  "bigQuestion": "Who works in a hospital and what do they do?",
+  "bigQuestionVi": "Ai làm việc ở bệnh viện và họ làm những việc gì?",
+  "clil": {
+    "content": "Bệnh viện (hospital) là nơi chăm sóc người bệnh (patient). Bác sĩ (doctor) khám bệnh (check-up), nghe tim phổi bằng ống nghe (stethoscope), tìm ra bệnh và kê thuốc (medicine). Y tá/điều dưỡng (nurse) đo nhiệt độ, cho uống thuốc, băng vết thương và chăm sóc (care) bệnh nhân suốt ngày đêm. Bác sĩ phẫu thuật (surgeon) mổ trong phòng mổ để chữa bên trong cơ thể. Máy X-quang (X-ray) chụp được xương bên trong cơ thể. Người bệnh nằm ở phòng bệnh (ward) đến khi khỏe. Thuốc chỉ uống khi bác sĩ kê và người lớn đưa.",
+    "communication": "A nurse takes your temperature when you are ill. / When I was ill, a doctor gave me a check-up. / An X-ray can show the bones inside your body.",
+    "cognition": "Ghép nghề với công việc (doctor – nurse – surgeon); sắp xếp các bước một lần đi khám; đo chiều cao, cân nặng của gấu bông và ghi vào phiếu bệnh án; so sánh gấu cao hơn/nặng hơn; giải thích vì sao trẻ không được tự uống thuốc.",
+    "culture": "Ở Việt Nam có các bệnh viện dành cho trẻ em như Nhi Đồng 1, Nhi Đồng 2 (TP.HCM), Bệnh viện Nhi Trung ương (Hà Nội) và bệnh viện nhi ở nhiều tỉnh. Ngày 27/2 là Ngày Thầy thuốc Việt Nam – học sinh tặng hoa cảm ơn bác sĩ, điều dưỡng. Trong mùa dịch COVID-19, rất nhiều bác sĩ và điều dưỡng đã làm việc ngày đêm để chăm sóc bệnh nhân. Andy muốn làm bác sĩ: bác sĩ cần học giỏi, tốt bụng và biết lắng nghe."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What does a nurse do?\" / \"What can an X-ray show?\" Với Amy: hát bài đi khám bác sĩ, há miệng 'Ahh' và nghe tim 'boom, boom'.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: How do X-rays work?",
+        "q": "Dr Binocs X-ray for kids"
+      },
+      {
+        "label": "Going to the hospital (for kids)",
+        "q": "going to the hospital for kids doctors nurses video"
+      },
+      {
+        "label": "Community helpers: Doctors & nurses",
+        "q": "community helpers doctor nurse for kids"
+      },
+      {
+        "label": "Bài hát đi khám bác sĩ (cho Amy)",
+        "q": "doctor checkup song for kids"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I was ill, a doctor gave me a check-up.",
+      "A nurse helps patients because they need care.",
+      "An X-ray can show the bones inside your body."
+    ],
+    "amy": [
+      "I am a doctor!",
+      "Open your mouth. Ahh!",
+      "Lie on the bed."
+    ]
+  },
+  "words": [
+    {
+      "id": "hospital",
+      "en": "hospital",
+      "vi": "bệnh viện",
+      "pic": "🏥",
+      "level": "both",
+      "ex": "My friend stayed in hospital for two days.",
+      "def": "A big building where doctors and nurses look after ill people."
+    },
+    {
+      "id": "doctor",
+      "en": "doctor",
+      "vi": "bác sĩ",
+      "pic": "🧑‍⚕️",
+      "level": "both",
+      "ex": "The doctor listened to my heart.",
+      "def": "A person who checks ill people and helps them get better."
+    },
+    {
+      "id": "nurse",
+      "en": "nurse",
+      "vi": "y tá, điều dưỡng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"16\" y=\"38\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#bfdbfe\"/><circle cx=\"32\" cy=\"26\" r=\"11\" fill=\"#fcd9b6\"/><path d=\"M20 18 H44 L41 8 H23 Z\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><path d=\"M32 10 v6 M29 13 h6\" stroke=\"#ef4444\" stroke-width=\"2.5\"/><circle cx=\"28\" cy=\"26\" r=\"1.5\" fill=\"#111827\"/><circle cx=\"36\" cy=\"26\" r=\"1.5\" fill=\"#111827\"/><path d=\"M28 31 Q32 34 36 31\" stroke=\"#111827\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M32 44 v10 M27 49 h10\" stroke=\"#ef4444\" stroke-width=\"3\"/></svg>",
+      "level": "both",
+      "ex": "The nurse took my temperature.",
+      "def": "A person who looks after patients in a hospital."
+    },
+    {
+      "id": "patient",
+      "en": "patient",
+      "vi": "bệnh nhân, người bệnh",
+      "pic": "🤒",
+      "level": "andy",
+      "ex": "The patient is resting in bed.",
+      "def": "A person who is ill and gets help from a doctor."
+    },
+    {
+      "id": "ward",
+      "en": "ward",
+      "vi": "phòng bệnh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"6\" width=\"60\" height=\"54\" rx=\"4\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"8\" y=\"30\" width=\"22\" height=\"8\" fill=\"#60a5fa\"/><rect x=\"8\" y=\"24\" width=\"3\" height=\"20\" fill=\"#475569\"/><ellipse cx=\"15\" cy=\"28\" rx=\"4\" ry=\"2.5\" fill=\"#ffffff\"/><rect x=\"34\" y=\"30\" width=\"22\" height=\"8\" fill=\"#60a5fa\"/><rect x=\"34\" y=\"24\" width=\"3\" height=\"20\" fill=\"#475569\"/><ellipse cx=\"41\" cy=\"28\" rx=\"4\" ry=\"2.5\" fill=\"#ffffff\"/><path d=\"M32 10 v8 M28 14 h8\" stroke=\"#ef4444\" stroke-width=\"3\"/></svg>",
+      "level": "andy",
+      "ex": "There are six beds in the children's ward.",
+      "def": "A big room in a hospital with beds for patients."
+    },
+    {
+      "id": "xray",
+      "en": "X-ray",
+      "vi": "phim X-quang",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"4\" width=\"52\" height=\"56\" rx=\"4\" fill=\"#1e293b\"/><rect x=\"22\" y=\"28\" width=\"20\" height=\"8\" fill=\"#f8fafc\"/><circle cx=\"21\" cy=\"28\" r=\"5\" fill=\"#f8fafc\"/><circle cx=\"21\" cy=\"36\" r=\"5\" fill=\"#f8fafc\"/><circle cx=\"43\" cy=\"28\" r=\"5\" fill=\"#f8fafc\"/><circle cx=\"43\" cy=\"36\" r=\"5\" fill=\"#f8fafc\"/></svg>",
+      "level": "andy",
+      "ex": "The X-ray showed a broken arm.",
+      "def": "A special picture that shows the bones inside your body."
+    },
+    {
+      "id": "surgeon",
+      "en": "surgeon",
+      "vi": "bác sĩ phẫu thuật",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"14\" y=\"42\" width=\"36\" height=\"20\" rx=\"6\" fill=\"#14b8a6\"/><circle cx=\"32\" cy=\"28\" r=\"13\" fill=\"#fcd9b6\"/><path d=\"M19 24 C19 10 45 10 45 24 Z\" fill=\"#14b8a6\"/><rect x=\"21\" y=\"30\" width=\"22\" height=\"11\" rx=\"3\" fill=\"#99f6e4\"/><circle cx=\"27\" cy=\"26\" r=\"1.6\" fill=\"#111827\"/><circle cx=\"37\" cy=\"26\" r=\"1.6\" fill=\"#111827\"/></svg>",
+      "level": "andy",
+      "ex": "The surgeon fixed the boy's broken leg.",
+      "def": "A doctor who does operations to fix the inside of the body."
+    },
+    {
+      "id": "checkup",
+      "en": "check-up",
+      "vi": "buổi khám sức khỏe",
+      "pic": "📋",
+      "level": "andy",
+      "ex": "I go to the doctor for a check-up every year.",
+      "def": "When a doctor looks at your body to see if you are healthy."
+    },
+    {
+      "id": "medicine",
+      "en": "medicine",
+      "vi": "thuốc",
+      "pic": "💊",
+      "level": "both",
+      "ex": "Only take medicine from a grown-up.",
+      "def": "Something you take to get better when you are ill."
+    },
+    {
+      "id": "care",
+      "en": "care",
+      "vi": "chăm sóc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 52 C10 38 8 24 18 18 C24 14 30 18 32 24 C34 18 40 14 46 18 C56 24 54 38 32 52 Z\" fill=\"#f43f5e\"/><path d=\"M4 50 Q16 60 32 58 Q48 60 60 50\" stroke=\"#f59e0b\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Nurses take care of patients day and night.",
+      "def": "Looking after someone so they feel safe and get better."
+    },
+    {
+      "id": "stethoscope",
+      "en": "stethoscope",
+      "vi": "ống nghe",
+      "pic": "🩺",
+      "level": "andy",
+      "ex": "The doctor used a stethoscope to listen to my heart.",
+      "def": "A doctor's tool for listening to your heart and lungs."
+    },
+    {
+      "id": "bed",
+      "en": "bed",
+      "vi": "cái giường",
+      "pic": "🛏️",
+      "level": "amy",
+      "ex": "Teddy lies on the bed.",
+      "def": "You sleep on it."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "A day at the hospital",
+      "paras": [
+        "A hospital is a busy place. Doctors, nurses and surgeons work there to care for patients.",
+        "A doctor gives you a check-up. She listens to your heart with a stethoscope.",
+        "If you hurt your arm, an X-ray can show your bones. A surgeon can fix a very bad break.",
+        "Nurses look after patients in the ward. They give medicine and help them get better."
+      ],
+      "fact": "Doctor fact: The first X-ray picture of a person was taken in 1895. It showed the bones in a woman's hand – and her ring!"
+    },
+    "amy": {
+      "title": "Teddy is ill",
+      "paras": [
+        "Teddy is ill.",
+        "Here is the doctor.",
+        "Lie on the bed, Teddy.",
+        "Teddy is better now!"
+      ],
+      "fact": "Cho Amy làm bác sĩ cho gấu bông: nghe tim \"boom, boom\", dán băng cá nhân. Nhắc con: thuốc chỉ uống khi ba mẹ đưa – không tự lấy thuốc."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A visit to the hospital: check-up, X-ray, ward, home\"><defs><marker id=\"ha\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 Z\" fill=\"#2563eb\"/></marker></defs><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eff6ff\"/><text x=\"170\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">A visit to the hospital</text><circle cx=\"50\" cy=\"86\" r=\"26\" fill=\"#dbeafe\" stroke=\"#3b82f6\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"86\" r=\"26\" fill=\"#1e293b\" stroke=\"#3b82f6\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"86\" r=\"26\" fill=\"#e0e7ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"86\" r=\"26\" fill=\"#dcfce7\" stroke=\"#3b82f6\" stroke-width=\"2\"/><path d=\"M40 70 v10 a10 10 0 0 0 20 0 v-10\" stroke=\"#334155\" stroke-width=\"3\" fill=\"none\"/><path d=\"M50 90 v8 q0 6 8 6\" stroke=\"#334155\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"60\" cy=\"104\" r=\"4\" fill=\"#64748b\"/><circle cx=\"40\" cy=\"70\" r=\"2.5\" fill=\"#334155\"/><circle cx=\"60\" cy=\"70\" r=\"2.5\" fill=\"#334155\"/><rect x=\"116\" y=\"82\" width=\"28\" height=\"8\" fill=\"#f8fafc\"/><circle cx=\"116\" cy=\"82\" r=\"5\" fill=\"#f8fafc\"/><circle cx=\"116\" cy=\"90\" r=\"5\" fill=\"#f8fafc\"/><circle cx=\"144\" cy=\"82\" r=\"5\" fill=\"#f8fafc\"/><circle cx=\"144\" cy=\"90\" r=\"5\" fill=\"#f8fafc\"/><rect x=\"192\" y=\"74\" width=\"4\" height=\"26\" fill=\"#475569\"/><rect x=\"196\" y=\"86\" width=\"32\" height=\"8\" fill=\"#60a5fa\"/><rect x=\"224\" y=\"94\" width=\"4\" height=\"6\" fill=\"#475569\"/><ellipse cx=\"202\" cy=\"84\" rx=\"5\" ry=\"3\" fill=\"#ffffff\"/><circle cx=\"203\" cy=\"79\" r=\"4\" fill=\"#fcd9b6\"/><rect x=\"207\" y=\"80\" width=\"21\" height=\"6\" fill=\"#93c5fd\"/><path d=\"M272 86 L290 68 L308 86 Z\" fill=\"#ef4444\"/><rect x=\"276\" y=\"86\" width=\"28\" height=\"18\" fill=\"#fde68a\"/><rect x=\"286\" y=\"92\" width=\"8\" height=\"12\" fill=\"#92400e\"/><path d=\"M78 86 H100\" stroke=\"#2563eb\" stroke-width=\"2.5\" marker-end=\"url(#ha)\"/><path d=\"M158 86 H180\" stroke=\"#2563eb\" stroke-width=\"2.5\" marker-end=\"url(#ha)\"/><path d=\"M238 86 H260\" stroke=\"#2563eb\" stroke-width=\"2.5\" marker-end=\"url(#ha)\"/><text x=\"50\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">1 check-up</text><text x=\"50\" y=\"144\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">doctor listens</text><text x=\"130\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">2 X-ray</text><text x=\"130\" y=\"144\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">see the bones</text><text x=\"210\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">3 ward</text><text x=\"210\" y=\"144\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">nurse cares</text><text x=\"290\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">4 home</text><text x=\"290\" y=\"144\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">well again!</text><text x=\"170\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">Doctors, nurses and surgeons</text><text x=\"170\" y=\"198\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" fill=\"#1e3a8a\">work together to care for patients.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: you fell and your arm hurts a lot. Will the doctor use an X-ray or a stethoscope? Why?",
+      "Compare: how is a nurse's job different from a surgeon's job? How are they the same?",
+      "Explain: why should children never take medicine by themselves? Because …"
+    ],
+    "amy": [
+      "Where does Teddy sleep?",
+      "Can you say 'Ahh' like at the doctor?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "hospital",
+          "doctor",
+          "nurse",
+          "medicine",
+          "bed"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the doctors!",
+        "vi": "Chạm vỡ bong bóng có bác sĩ",
+        "target": "doctor",
+        "others": [
+          "🛏️",
+          "💊",
+          "🏥",
+          "🧸",
+          "🩹"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "doctor",
+          "nurse",
+          "bed",
+          "medicine"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Doctor's things or toys?",
+        "vi": "Kéo hình vào giỏ ĐỒ BÁC SĨ hoặc ĐỒ CHƠI",
+        "cats": [
+          {
+            "id": "doc",
+            "label": "doctor's things",
+            "pic": "🩺"
+          },
+          {
+            "id": "toy",
+            "label": "toys",
+            "pic": "🧸"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🌡️",
+            "label": "thermometer",
+            "cat": "doc"
+          },
+          {
+            "pic": "💊",
+            "label": "medicine",
+            "cat": "doc"
+          },
+          {
+            "pic": "🩹",
+            "label": "plaster",
+            "cat": "doc"
+          },
+          {
+            "pic": "⚽",
+            "label": "ball",
+            "cat": "toy"
+          },
+          {
+            "pic": "🪀",
+            "label": "yo-yo",
+            "cat": "toy"
+          },
+          {
+            "pic": "🧩",
+            "label": "puzzle",
+            "cat": "toy"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👄",
+            "say": "Open your mouth. Say 'Ahh!'"
+          },
+          {
+            "pic": "🛏️",
+            "say": "Lie on the bed!"
+          },
+          {
+            "pic": "❤️",
+            "say": "Listen to your heart. Boom, boom!"
+          },
+          {
+            "pic": "🤧",
+            "say": "Cough, cough! Cover your mouth!"
+          },
+          {
+            "pic": "🩹",
+            "say": "Put a plaster on Teddy!"
+          },
+          {
+            "pic": "👋",
+            "say": "Wave bye-bye to the doctor!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "hospital",
+          "doctor",
+          "nurse",
+          "patient",
+          "ward",
+          "xray",
+          "surgeon",
+          "checkup",
+          "medicine",
+          "care",
+          "stethoscope"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "A visit to the doctor",
+        "vi": "Chạm theo đúng thứ tự một lần đi khám bệnh",
+        "steps": [
+          {
+            "pic": "🏥",
+            "t": "Go to the hospital with a grown-up."
+          },
+          {
+            "pic": "📝",
+            "t": "Tell the nurse your name and age."
+          },
+          {
+            "pic": "🌡️",
+            "t": "The nurse takes your temperature."
+          },
+          {
+            "pic": "🩺",
+            "t": "The doctor listens to your heart and lungs."
+          },
+          {
+            "pic": "💊",
+            "t": "The doctor writes down the medicine you need."
+          },
+          {
+            "pic": "🏠",
+            "t": "Go home, rest and get better."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ looks after patients in the ward.",
+            "a": "nurse"
+          },
+          {
+            "s": "The doctor listens to my heart with a ___ .",
+            "a": "stethoscope"
+          },
+          {
+            "s": "A ___ does operations.",
+            "a": "surgeon"
+          },
+          {
+            "s": "The ___ is resting in bed.",
+            "a": "patient"
+          },
+          {
+            "s": "There are six beds in the children's ___ .",
+            "a": "ward"
+          },
+          {
+            "s": "Only take ___ from a grown-up.",
+            "a": "medicine"
+          },
+          {
+            "s": "Nurses take ___ of patients day and night.",
+            "a": "care"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "An X-ray can show the bones inside your body.",
+            "a": true,
+            "why": "X-rays pass through skin easily, but bones stop more of them."
+          },
+          {
+            "s": "A surgeon does operations.",
+            "a": true,
+            "why": "Surgeons fix the inside of the body in an operating room."
+          },
+          {
+            "s": "It is OK to take medicine you find at home by yourself.",
+            "a": false,
+            "why": "Medicine is only safe when a grown-up gives you the right amount."
+          },
+          {
+            "s": "A stethoscope helps a doctor listen to your heart.",
+            "a": true,
+            "why": "It makes the sounds of your heart and lungs louder."
+          },
+          {
+            "s": "Nurses only clean the hospital.",
+            "a": false,
+            "why": "Nurses care for patients: they check temperatures, give medicine and help them."
+          },
+          {
+            "s": "You only go to the doctor when you are very ill.",
+            "a": false,
+            "why": "A check-up helps you stay healthy, even when you feel well."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "People or things?",
+        "vi": "Trong bệnh viện: đây là người hay đồ vật?",
+        "cats": [
+          {
+            "id": "people",
+            "label": "people",
+            "pic": "🧑‍⚕️"
+          },
+          {
+            "id": "things",
+            "label": "things",
+            "pic": "🧰"
+          }
+        ],
+        "items": [
+          {
+            "pic": "👩‍⚕️",
+            "label": "doctor",
+            "cat": "people"
+          },
+          {
+            "pic": "👨‍⚕️",
+            "label": "nurse",
+            "cat": "people"
+          },
+          {
+            "pic": "🤒",
+            "label": "patient",
+            "cat": "people"
+          },
+          {
+            "pic": "😷",
+            "label": "surgeon",
+            "cat": "people"
+          },
+          {
+            "pic": "🩺",
+            "label": "stethoscope",
+            "cat": "things"
+          },
+          {
+            "pic": "🌡️",
+            "label": "thermometer",
+            "cat": "things"
+          },
+          {
+            "pic": "💊",
+            "label": "medicine",
+            "cat": "things"
+          },
+          {
+            "pic": "🩻",
+            "label": "X-ray",
+            "cat": "things"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "hospital",
+          "nurse",
+          "patient",
+          "xray",
+          "surgeon",
+          "stethoscope"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "doctor",
+          "nurse",
+          "patient",
+          "ward",
+          "surgeon",
+          "medicine",
+          "care",
+          "hospital"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Teddy hospital role-play",
+    "kind": "Làm thủ công",
+    "time": "30–40 phút",
+    "materials": [
+      "Bộ đồ chơi bác sĩ (hoặc tự làm: ống nghe từ sợi dây + nắp chai, nhiệt kế bằng que kem)",
+      "2–3 gấu bông, búp bê làm bệnh nhân",
+      "Giấy bìa cứng làm thẻ bệnh nhân và phiếu bệnh án",
+      "Giấy đen + phấn trắng hoặc bút màu trắng (vẽ 'phim X-quang')",
+      "Băng cá nhân, băng gạc hoặc khăn giấy để băng bó",
+      "Thước dây hoặc thước kẻ, cân nhà bếp (nếu có), bút chì"
+    ],
+    "steps": [
+      {
+        "en": "Make 3 patient cards: draw each teddy and write the problem, for example 'sore arm', 'cough' or 'fever'.",
+        "vi": "Làm 3 thẻ bệnh nhân: vẽ gấu bông và ghi bệnh (đau tay, ho, sốt)."
+      },
+      {
+        "en": "Set up the hospital: a check-up desk, an X-ray room and a ward with beds made of cushions or boxes.",
+        "vi": "Bày bệnh viện: bàn khám, phòng X-quang, phòng bệnh có giường làm bằng gối hoặc hộp giấy."
+      },
+      {
+        "en": "The nurse measures each patient and writes it on the chart.",
+        "vi": "Y tá đo chiều cao, cân nặng của 'bệnh nhân' và ghi vào phiếu."
+      },
+      {
+        "en": "The doctor gives a check-up: listen to the heart, look in the mouth and decide what to do.",
+        "vi": "Bác sĩ khám: nghe tim, xem họng và quyết định cách chữa."
+      },
+      {
+        "en": "Draw an 'X-ray' of the sore arm on black paper with white chalk, then bandage the arm.",
+        "vi": "Vẽ 'phim X-quang' cánh tay đau bằng phấn trắng trên giấy đen rồi băng tay lại."
+      },
+      {
+        "en": "Swap jobs: doctor, nurse and patient. Ask: 'How are you feeling today?'",
+        "vi": "Đổi vai bác sĩ – y tá – bệnh nhân, hỏi: \"How are you feeling today?\""
+      }
+    ],
+    "andyExtra": "Andy làm phiếu bệnh án (patient chart) cho mỗi gấu bông: tên, chiều cao (cm), cân nặng (g, nếu có cân), 'nhiệt độ' (con tự chọn số: khoảng 37 °C là bình thường, từ 38 °C trở lên là sốt). So sánh: gấu nào cao nhất, nặng nhất, cao hơn gấu kia bao nhiêu cm? Viết 1 câu kết luận tiếng Anh cho mỗi bệnh nhân.",
+    "amyExtra": "Amy làm y tá nhỏ: dán băng cá nhân cho gấu, cho gấu nằm lên giường và đắp chăn, nói \"Lie on the bed!\", \"Open your mouth. Ahh!\".",
+    "phrases": [
+      "Teddy is ___ cm tall.",
+      "The patient has a sore ___ .",
+      "The doctor uses a ___ to listen to the heart."
+    ],
+    "safety": "Chỉ dùng đồ chơi hoặc đồ tự làm – không dùng thuốc thật, kim tiêm, nhiệt kế thủy ngân hay vỉ thuốc trong nhà để chơi. Ba mẹ cất tủ thuốc trên cao, có khóa. Không quấn băng gạc quanh cổ. Nhắc các con: thuốc thật chỉ uống khi ba mẹ đưa.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about the hospital.",
+      "Many people work in a hospital to care for patients.",
+      "A doctor gives you a check-up and listens to your heart with a stethoscope.",
+      "A nurse takes your temperature and gives you medicine in the ward.",
+      "A surgeon does operations to fix the inside of the body.",
+      "An X-ray can show the bones inside your body.",
+      "I made a teddy hospital, and I was the doctor.",
+      "I measured my teddies and wrote their height on a patient chart.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about the hospital.",
+      "I am a doctor.",
+      "Teddy is ill.",
+      "Lie on the bed, Teddy!",
+      "Thank you!"
+    ]
+  },
+  "next": "Birds: Feathers and beaks (Nature Lab) — thử thách 'mỏ chim' với nhíp, muỗng, đũa",
+  "plan": [],
+  "log": []
+}

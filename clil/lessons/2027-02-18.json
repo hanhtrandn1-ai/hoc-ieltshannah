@@ -1,0 +1,606 @@
+{
+  "date": "2027-02-18",
+  "dayLabel": "Thứ Năm · 18/02/2027",
+  "strand": "Young Engineer",
+  "topic": "Sound: Vibrations",
+  "topicVi": "Âm thanh và rung động",
+  "session": "1 buổi",
+  "bigQuestion": "How is sound made?",
+  "bigQuestionVi": "Âm thanh được tạo ra như thế nào?",
+  "clil": {
+    "content": "Âm thanh (sound) được tạo ra khi vật rung (vibrate): mặt trống, dây đàn, dây thanh quản trong cổ họng. Rung động đi qua không khí thành sóng âm (sound wave) đến tai ta. Rung nhanh → âm cao (high pitch); rung chậm → âm trầm (low pitch). Dây chun căng hơn hoặc mảnh hơn → âm cao hơn. Gõ cốc: cốc ít nước → âm cao, cốc nhiều nước → âm trầm. Rung mạnh → tiếng to (loud), rung nhẹ → tiếng nhỏ (quiet). Tiếng vang (echo) là âm thanh dội lại từ bức tường cứng. Ngoài vũ trụ không có không khí nên không nghe được âm thanh.",
+    "communication": "When I plucked the rubber band, it vibrated. / The glass with less water makes a higher sound than the glass with more water. / A tight rubber band can make a high sound.",
+    "cognition": "Dự đoán cốc nào cho âm cao nhất; đo mực nước (cm) và xếp cốc từ trầm đến cao; so sánh dây chun mảnh – dày, căng – chùng; phân loại âm thanh cao / trầm; giải thích vì sao đặt tay lên cổ khi hát thấy rung.",
+    "culture": "Nhạc cụ dân tộc Việt Nam: đàn bầu chỉ có 1 dây, đàn tranh có nhiều dây, trống cơm, đàn đá Tây Nguyên (gõ thanh đá dài ngắn khác nhau cho âm cao thấp). Bác sĩ dùng ống nghe để nghe tiếng tim và phổi; bác sĩ tai mũi họng khám tai và kiểm tra thính lực. Tiếng quá to (loa lớn, pháo) có thể làm hại tai – nên bịt tai và giữ khoảng cách."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What happens to a drum when it makes a sound?\" / \"Why does a tight rubber band make a higher sound?\" Với Amy: hát bài nhạc cụ, giả vờ đánh trống, gảy đàn và hát to – hát nhỏ theo bài.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Sound",
+        "q": "Dr Binocs what is sound for kids"
+      },
+      {
+        "label": "SciShow Kids: Vibrations",
+        "q": "SciShow Kids sound vibrations"
+      },
+      {
+        "label": "National Geographic Kids: Water xylophone",
+        "q": "water glass xylophone experiment for kids"
+      },
+      {
+        "label": "Bài hát nhạc cụ (cho Amy)",
+        "q": "musical instruments song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I plucked the rubber band, it vibrated.",
+      "The glass with less water makes a higher sound than the glass with more water.",
+      "A tight rubber band can make a high sound."
+    ],
+    "amy": [
+      "Bang the drum!",
+      "Loud! Loud!",
+      "Quiet, quiet…"
+    ]
+  },
+  "words": [
+    {
+      "id": "sound",
+      "en": "sound",
+      "vi": "âm thanh",
+      "pic": "🔊",
+      "level": "andy",
+      "ex": "I can hear the sound of the rain.",
+      "def": "Something you hear with your ears."
+    },
+    {
+      "id": "vibrate",
+      "en": "vibrate",
+      "vi": "rung",
+      "pic": "📳",
+      "level": "andy",
+      "ex": "The rubber band vibrates when I pluck it.",
+      "def": "To move back and forth very fast."
+    },
+    {
+      "id": "high",
+      "en": "high",
+      "vi": "cao (âm cao)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 56 V14 M6 22 L14 10 L22 22\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"20\" r=\"6\" fill=\"#7c3aed\"/><rect x=\"44\" y=\"4\" width=\"3\" height=\"16\" fill=\"#7c3aed\"/><path d=\"M30 56 h28\" stroke=\"#cbd5e1\" stroke-width=\"3\"/></svg>",
+      "level": "andy",
+      "ex": "The small glass makes a high sound.",
+      "def": "A high sound is thin, like a bird singing."
+    },
+    {
+      "id": "low",
+      "en": "low",
+      "vi": "trầm (âm trầm)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 8 V50 M6 42 L14 54 L22 42\" stroke=\"#ea580c\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"50\" r=\"6\" fill=\"#7c3aed\"/><rect x=\"44\" y=\"34\" width=\"3\" height=\"16\" fill=\"#7c3aed\"/><path d=\"M30 8 h28\" stroke=\"#cbd5e1\" stroke-width=\"3\"/></svg>",
+      "level": "andy",
+      "ex": "Thunder makes a low sound.",
+      "def": "A low sound is deep, like a big drum."
+    },
+    {
+      "id": "pitch",
+      "en": "pitch",
+      "vi": "cao độ",
+      "pic": "🎵",
+      "level": "andy",
+      "ex": "Less water gives a higher pitch.",
+      "def": "How high or low a sound is."
+    },
+    {
+      "id": "loud",
+      "en": "loud",
+      "vi": "to, ầm ĩ",
+      "pic": "📢",
+      "level": "both",
+      "ex": "The drum is loud!",
+      "def": "Very easy to hear. Big sound!"
+    },
+    {
+      "id": "quiet",
+      "en": "quiet",
+      "vi": "nhỏ, yên lặng",
+      "pic": "🤫",
+      "level": "both",
+      "ex": "Be quiet, the baby is sleeping.",
+      "def": "Not loud. Hard to hear."
+    },
+    {
+      "id": "echo",
+      "en": "echo",
+      "vi": "tiếng vang",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"50\" y=\"4\" width=\"10\" height=\"56\" fill=\"#78716c\"/><circle cx=\"10\" cy=\"32\" r=\"6\" fill=\"#fcd9b6\"/><path d=\"M20 22 a14 14 0 0 1 0 20 M28 16 a22 22 0 0 1 0 32\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M44 24 a14 14 0 0 0 0 16\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M36 30 l-6 2 l6 2\" stroke=\"#f59e0b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "I shouted in the cave and heard an echo.",
+      "def": "A sound that bounces back from a wall or a cave."
+    },
+    {
+      "id": "instrument",
+      "en": "instrument",
+      "vi": "nhạc cụ",
+      "pic": "🎻",
+      "level": "andy",
+      "ex": "The violin is my favourite instrument.",
+      "def": "A thing we play to make music."
+    },
+    {
+      "id": "wave",
+      "en": "wave",
+      "vi": "sóng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 32 C 10 10, 16 10, 20 32 S 30 54, 36 32 S 46 10, 52 32 S 58 46, 60 32\" stroke=\"#0891b2\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Sound waves go into my ears.",
+      "def": "Sound moves through the air in waves, like ripples in water."
+    },
+    {
+      "id": "drum",
+      "en": "drum",
+      "vi": "cái trống",
+      "pic": "🥁",
+      "level": "both",
+      "ex": "Bang, bang! I play the drum.",
+      "def": "An instrument you hit with your hands or sticks."
+    },
+    {
+      "id": "guitar",
+      "en": "guitar",
+      "vi": "đàn ghi-ta",
+      "pic": "🎸",
+      "level": "amy",
+      "ex": "My brother plays the guitar.",
+      "def": "An instrument with strings. You pluck them."
+    },
+    {
+      "id": "sing",
+      "en": "sing",
+      "vi": "hát",
+      "pic": "🎤",
+      "level": "amy",
+      "ex": "I sing a song!",
+      "def": "Make music with your voice."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Good vibrations",
+      "paras": [
+        "Every sound starts with a vibration. When you hit a drum, it moves back and forth very fast.",
+        "The sound travels through the air in waves. The waves go into your ears, and you hear it!",
+        "Fast vibrations make a high pitch. Slow vibrations make a low pitch. Big vibrations are loud, small ones are quiet.",
+        "An echo is a sound that bounces back from a hard wall."
+      ],
+      "fact": "Science fact: Sound travels faster in water than in air, so whales can hear each other from very far away!"
+    },
+    "amy": {
+      "title": "Bang and sing",
+      "paras": [
+        "This is a drum.",
+        "Bang! Loud!",
+        "Tap… quiet.",
+        "I sing la, la, la!"
+      ],
+      "fact": "Cho Amy gõ nồi/hộp bằng muỗng gỗ: ba mẹ nói \"Loud!\" thì gõ mạnh, \"Quiet!\" thì gõ nhẹ. Đặt tay con lên cổ ba mẹ khi hát để con cảm nhận rung."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A drum vibrates and sends sound waves to an ear; glasses with less water make a higher sound\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f5f3ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#4c1d95\">Sound is made when things vibrate</text><rect x=\"40\" y=\"72\" width=\"64\" height=\"32\" fill=\"#dc2626\"/><ellipse cx=\"72\" cy=\"72\" rx=\"32\" ry=\"9\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><ellipse cx=\"72\" cy=\"104\" rx=\"32\" ry=\"6\" fill=\"#b91c1c\"/><path d=\"M48 60 l-6 -6 M72 56 v-8 M96 60 l6 -6\" stroke=\"#f59e0b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"72\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#991b1b\">drum vibrates</text><path d=\"M122 66 a22 22 0 0 1 0 30 M140 58 a32 32 0 0 1 0 46 M158 50 a42 42 0 0 1 0 62\" stroke=\"#7c3aed\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"150\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6d28d9\">sound waves in the air</text><path d=\"M222 60 C 248 54, 256 78, 244 92 C 236 102, 240 110, 228 112 C 216 112, 214 100, 220 96\" fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"2\"/><path d=\"M230 72 C 238 70, 242 80, 234 86\" stroke=\"#c2410c\" stroke-width=\"2\" fill=\"none\"/><text x=\"266\" y=\"86\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9a3412\">ear</text><line x1=\"20\" y1=\"136\" x2=\"320\" y2=\"136\" stroke=\"#ddd6fe\" stroke-width=\"2\"/><rect x=\"40\" y=\"150\" width=\"30\" height=\"50\" rx=\"3\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"42\" y=\"188\" width=\"26\" height=\"10\" fill=\"#38bdf8\"/><rect x=\"90\" y=\"150\" width=\"30\" height=\"50\" rx=\"3\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"92\" y=\"174\" width=\"26\" height=\"24\" fill=\"#38bdf8\"/><rect x=\"140\" y=\"150\" width=\"30\" height=\"50\" rx=\"3\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"142\" y=\"160\" width=\"26\" height=\"38\" fill=\"#38bdf8\"/><text x=\"55\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">high</text><text x=\"155\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#c2410c\">low</text><text x=\"196\" y=\"160\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">Tap with a spoon:</text><text x=\"196\" y=\"178\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">less water = high pitch</text><text x=\"196\" y=\"194\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#c2410c\">more water = low pitch</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which glass will make the highest sound – the glass with a little water or the glass with a lot of water? Guess first!",
+      "Compare: which rubber band makes a higher sound – a thin one or a thick one?",
+      "Explain: why can you feel your throat move when you sing? Because …"
+    ],
+    "amy": [
+      "Drum or guitar? Which one do you bang?",
+      "Is a lion loud or quiet?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "drum",
+          "guitar",
+          "loud",
+          "quiet",
+          "sing"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the drums!",
+        "vi": "Chạm vỡ bong bóng có cái trống",
+        "target": "drum",
+        "others": [
+          "🎸",
+          "🎤",
+          "🎺",
+          "🎹",
+          "🔔"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "drum",
+          "guitar",
+          "sing",
+          "loud"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Loud or quiet?",
+        "vi": "Kéo hình vào giỏ TO hoặc NHỎ",
+        "cats": [
+          {
+            "id": "loud",
+            "label": "loud",
+            "pic": "📢"
+          },
+          {
+            "id": "quiet",
+            "label": "quiet",
+            "pic": "🤫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🦁",
+            "label": "lion",
+            "cat": "loud"
+          },
+          {
+            "pic": "🚒",
+            "label": "fire engine",
+            "cat": "loud"
+          },
+          {
+            "pic": "🥁",
+            "label": "drum",
+            "cat": "loud"
+          },
+          {
+            "pic": "🐭",
+            "label": "mouse",
+            "cat": "quiet"
+          },
+          {
+            "pic": "🐛",
+            "label": "caterpillar",
+            "cat": "quiet"
+          },
+          {
+            "pic": "😴",
+            "label": "sleeping baby",
+            "cat": "quiet"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🥁",
+            "say": "Bang the drum! Bang, bang!"
+          },
+          {
+            "pic": "🎸",
+            "say": "Play the guitar! Strum, strum!"
+          },
+          {
+            "pic": "🎤",
+            "say": "Sing! La, la, la!"
+          },
+          {
+            "pic": "📢",
+            "say": "Clap loud! Clap, clap!"
+          },
+          {
+            "pic": "🤫",
+            "say": "Shh! Tiptoe quietly!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "sound",
+          "vibrate",
+          "high",
+          "low",
+          "pitch",
+          "loud",
+          "quiet",
+          "echo",
+          "instrument",
+          "wave",
+          "drum"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a water xylophone",
+        "vi": "Chạm theo đúng thứ tự làm đàn cốc nước",
+        "steps": [
+          {
+            "pic": "🥛",
+            "t": "Put 4 glasses in a line on the table."
+          },
+          {
+            "pic": "💧",
+            "t": "Pour a little water in glass 1 and more water in each next glass."
+          },
+          {
+            "pic": "📏",
+            "t": "Measure the water in each glass with a ruler."
+          },
+          {
+            "pic": "🥄",
+            "t": "Tap each glass gently with a spoon."
+          },
+          {
+            "pic": "👂",
+            "t": "Listen: which glass is high and which is low?"
+          },
+          {
+            "pic": "🎶",
+            "t": "Play a tune from low to high!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Sound is made when things ___ .",
+            "a": "vibrate"
+          },
+          {
+            "s": "Sound moves through the air like a ___ .",
+            "a": "wave"
+          },
+          {
+            "s": "How high or low a sound is, is its ___ .",
+            "a": "pitch"
+          },
+          {
+            "s": "Thunder makes a ___ sound.",
+            "a": "low"
+          },
+          {
+            "s": "A sound that bounces back from a wall is an ___ .",
+            "a": "echo"
+          },
+          {
+            "s": "Be ___ , the baby is sleeping.",
+            "a": "quiet"
+          },
+          {
+            "s": "A guitar is a musical ___ .",
+            "a": "instrument"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Sound scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Sound is made when things vibrate.",
+            "a": true,
+            "why": "A drum, a string or your throat moves back and forth."
+          },
+          {
+            "s": "You can hear sounds in space.",
+            "a": false,
+            "why": "There is no air in space, so sound waves cannot travel."
+          },
+          {
+            "s": "A tight rubber band makes a higher sound than a loose one.",
+            "a": true,
+            "why": "It vibrates faster, so the pitch is higher."
+          },
+          {
+            "s": "An echo is a sound that bounces back from a hard wall.",
+            "a": true,
+            "why": "Caves and big empty rooms give good echoes."
+          },
+          {
+            "s": "A big drum makes a higher sound than a small drum.",
+            "a": false,
+            "why": "A big drum vibrates slowly, so it makes a lower sound."
+          },
+          {
+            "s": "Very loud sounds can hurt your ears.",
+            "a": true,
+            "why": "Cover your ears and move away from very loud noises."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "High or low?",
+        "vi": "Âm thanh này CAO hay TRẦM?",
+        "cats": [
+          {
+            "id": "high",
+            "label": "high",
+            "pic": "🐦"
+          },
+          {
+            "id": "low",
+            "label": "low",
+            "pic": "🦁"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐦",
+            "label": "bird singing",
+            "cat": "high"
+          },
+          {
+            "pic": "🐭",
+            "label": "mouse squeak",
+            "cat": "high"
+          },
+          {
+            "pic": "🔔",
+            "label": "small bell",
+            "cat": "high"
+          },
+          {
+            "pic": "😗",
+            "label": "whistle",
+            "cat": "high"
+          },
+          {
+            "pic": "🦁",
+            "label": "lion roar",
+            "cat": "low"
+          },
+          {
+            "pic": "🥁",
+            "label": "big drum",
+            "cat": "low"
+          },
+          {
+            "pic": "⛈️",
+            "label": "thunder",
+            "cat": "low"
+          },
+          {
+            "pic": "🐄",
+            "label": "cow moo",
+            "cat": "low"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "vibrate",
+          "pitch",
+          "echo",
+          "wave",
+          "instrument",
+          "drum"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "sound",
+          "high",
+          "low",
+          "loud",
+          "quiet",
+          "echo",
+          "wave",
+          "drum"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Water-glass xylophone and rubber-band guitar",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–35 phút",
+    "materials": [
+      "4–5 cốc thủy tinh dày hoặc hũ thủy tinh giống nhau",
+      "Nước (có thể nhỏ màu thực phẩm cho đẹp)",
+      "1 muỗng kim loại và 1 đôi đũa gỗ",
+      "1 hộp giấy (hộp khăn giấy hoặc hộp giày không nắp)",
+      "4–5 dây chun (thun) dày mỏng khác nhau",
+      "Thước kẻ, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Put the glasses in a line. Pour a little water in the first glass and more in each next glass.",
+        "vi": "Xếp cốc thành hàng; rót ít nước vào cốc đầu, các cốc sau nhiều nước dần."
+      },
+      {
+        "en": "Measure the water in each glass with a ruler (cm).",
+        "vi": "Dùng thước đo mực nước mỗi cốc (cm)."
+      },
+      {
+        "en": "Predict which glass is the highest. Tap each glass gently and listen.",
+        "vi": "Đoán cốc nào cho âm cao nhất, rồi gõ nhẹ từng cốc và nghe."
+      },
+      {
+        "en": "Stretch rubber bands around the box. Pluck each one and watch it vibrate.",
+        "vi": "Căng dây chun quanh hộp giấy, gảy từng dây và nhìn dây rung."
+      },
+      {
+        "en": "Compare thin and thick bands. Pull one band tighter. Which sound is higher?",
+        "vi": "So sánh dây mảnh – dây dày; kéo căng một dây. Âm nào cao hơn?"
+      },
+      {
+        "en": "Play a song for the family on your instruments!",
+        "vi": "Chơi một bài hát cho cả nhà nghe bằng nhạc cụ tự làm!"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"Cốc – Mực nước (cm) – Đoán – Cao/Trầm\" và xếp các cốc từ trầm đến cao. Tìm quy luật: nước càng nhiều thì âm thế nào? Với đàn dây chun: ghi \"mảnh/dày\" và \"cao/trầm\" cho từng dây. Thử chỉnh nước để chơi được 3 nốt đầu bài \"Twinkle, Twinkle\".",
+    "amyExtra": "Amy: gõ cốc bằng đũa gỗ (ba mẹ giữ cốc), gõ to – gõ nhỏ theo lệnh \"Loud!\" / \"Quiet!\"; gảy đàn dây chun và hát \"la, la, la\".",
+    "phrases": [
+      "The glass with ___ water made the highest sound.",
+      "The ___ rubber band made a higher sound.",
+      "When I plucked the band, it ___ ."
+    ],
+    "safety": "Dùng cốc/hũ thủy tinh dày, đặt trên khăn trên bàn; chỉ gõ thật nhẹ – ba mẹ giữ cốc khi Amy gõ, Amy dùng đũa gỗ. Nếu cốc mẻ/vỡ, ba mẹ dọn ngay, trẻ không nhặt. Dây chun có thể bật đứt – giữ xa mắt, không kéo quá căng. Lau nước đổ để không trơn ngã.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about sound and vibrations.",
+      "Every sound starts when something vibrates.",
+      "Sound travels through the air in waves to our ears.",
+      "I made a water-glass xylophone and measured the water with a ruler.",
+      "The glass with less water made a higher sound than the glass with more water.",
+      "Then I made a rubber-band guitar with a box.",
+      "When I plucked a thin, tight band, the pitch was high.",
+      "An echo is a sound that bounces back, and loud sounds can hurt our ears.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about sound.",
+      "This is my drum.",
+      "Bang! Loud!",
+      "Tap… quiet. I sing la, la, la!",
+      "Thank you!"
+    ]
+  },
+  "next": "Exercise and fitness (Little Doctor) — Vận động và thể lực: vòng tập thể lực cả nhà, Andy bấm giờ và đếm số lần",
+  "plan": [],
+  "log": []
+}

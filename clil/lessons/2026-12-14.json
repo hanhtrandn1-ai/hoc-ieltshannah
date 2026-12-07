@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-14",
+  "dayLabel": "Thứ Hai · 14/12/2026",
+  "strand": "Little Doctor",
+  "topic": "Eyes: How do we see?",
+  "topicVi": "Đôi mắt: Chúng ta nhìn thấy như thế nào?",
+  "session": "1 buổi",
+  "bigQuestion": "How do our eyes see colours and shapes?",
+  "bigQuestionVi": "Đôi mắt của chúng ta nhìn thấy màu sắc và hình dạng như thế nào?",
+  "clil": {
+    "content": "Ta nhìn thấy nhờ ánh sáng: ánh sáng chiếu vào đồ vật rồi dội vào mắt. Ánh sáng đi qua con ngươi (pupil – lỗ đen giữa mắt), thấu kính (lens) hội tụ ánh sáng thành hình ở đáy mắt (back of eye/retina), rồi dây thần kinh gửi tín hiệu lên não – não \"vẽ\" ra hình ảnh và màu sắc. Mống mắt (iris – phần có màu) làm con ngươi to ra khi tối và nhỏ lại khi sáng. Mí mắt, lông mi và việc chớp mắt (blink) bảo vệ mắt, giữ mắt ướt và sạch. Kính mắt giúp người cận/viễn nhìn rõ hơn.",
+    "communication": "When the light was bright, my pupils got smaller. / In the dark, my pupils are bigger than in the light. / We blink because it keeps our eyes wet and clean.",
+    "cognition": "Quan sát con ngươi trong gương khi tối – sáng và mô tả thay đổi; dự đoán con ngươi to hay nhỏ; đếm số lần chớp mắt trong 1 phút và so sánh; sắp xếp đúng thứ tự đường đi của ánh sáng vào mắt; phân loại nơi sáng / nơi tối.",
+    "culture": "Bác sĩ nhãn khoa (eye doctor) khám mắt bằng bảng chữ cái và đèn nhỏ. Nhiều bạn học sinh Việt Nam bị cận thị vì xem điện thoại, máy tính bảng quá gần và quá lâu – quy tắc 20-20-20: cứ 20 phút nhìn xa 20 bước chân (khoảng 6 m) trong 20 giây. Người khiếm thị đọc chữ nổi Braille bằng ngón tay và đi lại với gậy trắng."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Where does light go into your eye?\" / \"What happens to your pupil in the dark?\" Với Amy: hát bài các bộ phận khuôn mặt và chỉ vào mắt, mũi, miệng.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: How do we see?",
+        "q": "Dr Binocs how do we see eyes for kids"
+      },
+      {
+        "label": "SciShow Kids: Your eyes",
+        "q": "SciShow Kids how do your eyes work"
+      },
+      {
+        "label": "Peekaboo Kidz: Human eye",
+        "q": "Peekaboo Kidz human eye Dr Binocs"
+      },
+      {
+        "label": "Bài hát mắt mũi miệng (cho Amy)",
+        "q": "eyes nose mouth song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When the light was bright, my pupils got smaller.",
+      "In the dark, my pupils are bigger than in the light.",
+      "We blink because it keeps our eyes wet and clean."
+    ],
+    "amy": [
+      "I can see!",
+      "Open your eyes!",
+      "It's dark!"
+    ]
+  },
+  "words": [
+    {
+      "id": "eye",
+      "en": "eye",
+      "vi": "mắt",
+      "pic": "👁️",
+      "level": "both",
+      "ex": "I have two eyes.",
+      "def": "The part of your body that you see with."
+    },
+    {
+      "id": "pupil",
+      "en": "pupil",
+      "vi": "con ngươi (đồng tử)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"28\" ry=\"17\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"13\" fill=\"#93c5fd\"/><circle cx=\"32\" cy=\"32\" r=\"7\" fill=\"#111827\"/><path d=\"M52 52 L36 37\" stroke=\"#ef4444\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"37\" r=\"2.5\" fill=\"#ef4444\"/></svg>",
+      "level": "andy",
+      "ex": "My pupil got smaller in the bright light.",
+      "def": "The black hole in the middle of your eye. Light goes in here."
+    },
+    {
+      "id": "iris",
+      "en": "iris",
+      "vi": "mống mắt (lòng đen)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"28\" ry=\"17\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"13\" fill=\"#16a34a\"/><circle cx=\"32\" cy=\"32\" r=\"5\" fill=\"#111827\"/><path d=\"M50 10 L40 22\" stroke=\"#ef4444\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"22\" r=\"2.5\" fill=\"#ef4444\"/></svg>",
+      "level": "andy",
+      "ex": "My iris is dark brown.",
+      "def": "The coloured circle around the pupil. It makes the pupil big or small."
+    },
+    {
+      "id": "eyelid",
+      "en": "eyelid",
+      "vi": "mí mắt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"36\" rx=\"28\" ry=\"15\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"38\" r=\"10\" fill=\"#92400e\"/><circle cx=\"32\" cy=\"38\" r=\"4\" fill=\"#111827\"/><path d=\"M4 36 Q32 6 60 36 Q32 26 4 36 Z\" fill=\"#fcd9b6\" stroke=\"#b45309\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "ex": "My eyelids close when I sleep.",
+      "def": "The skin that closes over your eye."
+    },
+    {
+      "id": "eyelash",
+      "en": "eyelash",
+      "vi": "lông mi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 36 Q32 58 58 36\" fill=\"none\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M12 42 L6 52 M20 47 L16 58 M28 49 L27 60 M36 49 L37 60 M44 47 L48 58 M52 42 L58 52\" stroke=\"#111827\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M6 30 Q32 14 58 30\" fill=\"none\" stroke=\"#a16207\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Eyelashes keep dust out of my eyes.",
+      "def": "The short hairs on your eyelid. They stop dust going into your eye."
+    },
+    {
+      "id": "light",
+      "en": "light",
+      "vi": "ánh sáng",
+      "pic": "💡",
+      "level": "both",
+      "ex": "We need light to see.",
+      "def": "It comes from the sun or a lamp. It helps us see."
+    },
+    {
+      "id": "lens",
+      "en": "lens",
+      "vi": "thấu kính (thủy tinh thể)",
+      "pic": "🔍",
+      "level": "andy",
+      "ex": "The lens puts the picture on the back of my eye.",
+      "def": "A clear part that bends light. Your eye has a lens inside."
+    },
+    {
+      "id": "blink",
+      "en": "blink",
+      "vi": "chớp mắt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"18\" cy=\"32\" rx=\"14\" ry=\"9\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"18\" cy=\"32\" r=\"5\" fill=\"#111827\"/><path d=\"M36 32 Q48 40 60 32\" fill=\"none\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M40 37 L38 42 M48 39 L48 45 M56 37 L58 42\" stroke=\"#111827\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M30 14 h6 M33 11 v6\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "I blink about 15 times a minute.",
+      "def": "Close and open your eyes very quickly."
+    },
+    {
+      "id": "glasses",
+      "en": "glasses",
+      "vi": "kính mắt",
+      "pic": "👓",
+      "level": "both",
+      "ex": "My grandma wears glasses to read.",
+      "def": "Two lenses in a frame. They help some people see clearly."
+    },
+    {
+      "id": "blind",
+      "en": "blind",
+      "vi": "khiếm thị, mù",
+      "pic": "🦯",
+      "level": "andy",
+      "ex": "A blind person can read with their fingers.",
+      "def": "Not able to see."
+    },
+    {
+      "id": "colour",
+      "en": "colour",
+      "vi": "màu sắc",
+      "pic": "🌈",
+      "level": "andy",
+      "ex": "Our eyes can see many colours.",
+      "def": "Red, blue, green and yellow are colours."
+    },
+    {
+      "id": "see",
+      "en": "see",
+      "vi": "nhìn thấy",
+      "pic": "👀",
+      "level": "both",
+      "ex": "I can see a bird!",
+      "def": "Know what is there by using your eyes."
+    },
+    {
+      "id": "dark",
+      "en": "dark",
+      "vi": "tối",
+      "pic": "🌑",
+      "level": "amy",
+      "ex": "It is dark at night.",
+      "def": "When there is no light."
+    },
+    {
+      "id": "torch",
+      "en": "torch",
+      "vi": "đèn pin",
+      "pic": "🔦",
+      "level": "amy",
+      "ex": "Turn on the torch!",
+      "def": "A small light you hold in your hand."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Two amazing eyes",
+      "paras": [
+        "We see with our eyes. We need light to see. Light goes from a ball or a tree into our eyes.",
+        "Light goes in through the pupil. The coloured iris makes the pupil big in the dark and small in bright light.",
+        "Inside the eye, the lens puts a picture on the back of the eye. Then the brain tells us what we can see.",
+        "Eyelids and eyelashes keep dust out. We blink to keep our eyes wet. Some people wear glasses to see clearly."
+      ],
+      "fact": "Doctor fact: The picture on the back of your eye is upside down! Your brain turns it the right way up, so you see the world correctly."
+    },
+    "amy": {
+      "title": "I can see",
+      "paras": [
+        "This is my eye.",
+        "I can see a light.",
+        "Now it's dark!",
+        "Open your eyes. Peekaboo!"
+      ],
+      "fact": "Chơi \"ú òa\" với Amy: con che mắt (close your eyes), ba mẹ hô \"Open your eyes!\" rồi hỏi \"What can you see?\" – con chỉ vào đồ vật, ba mẹ nói tên tiếng Anh."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"How we see: light from a ball goes through the pupil and lens to the back of the eye, then a message goes to the brain\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eff6ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">How do we see?</text><circle cx=\"38\" cy=\"115\" r=\"14\" fill=\"#ef4444\"/><text x=\"38\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">ball</text><path d=\"M52 109 L141 113 M52 121 L141 117\" stroke=\"#f59e0b\" stroke-width=\"2.5\" fill=\"none\"/><text x=\"95\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">light</text><circle cx=\"200\" cy=\"115\" r=\"60\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M236 67 A60 60 0 0 1 236 163\" stroke=\"#ec4899\" stroke-width=\"5\" fill=\"none\"/><path d=\"M161 113 L254 132 M161 117 L254 98\" stroke=\"#f59e0b\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"4 3\"/><rect x=\"141\" y=\"91\" width=\"6\" height=\"17\" fill=\"#2563eb\"/><rect x=\"141\" y=\"122\" width=\"6\" height=\"17\" fill=\"#2563eb\"/><ellipse cx=\"155\" cy=\"115\" rx=\"6\" ry=\"17\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.5\"/><path d=\"M141 98 Q152 62 196 55\" stroke=\"#f59e0b\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M259 125 Q290 140 296 170\" stroke=\"#f472b6\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"300\" cy=\"188\" rx=\"26\" ry=\"16\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"120\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">eyelid</text><text x=\"104\" y=\"150\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#111827\">pupil</text><path d=\"M106 146 L139 118\" stroke=\"#111827\" stroke-width=\"1\" fill=\"none\"/><text x=\"122\" y=\"198\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">iris</text><path d=\"M126 188 L143 141\" stroke=\"#1d4ed8\" stroke-width=\"1\" fill=\"none\"/><text x=\"168\" y=\"198\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">lens</text><path d=\"M166 188 L157 134\" stroke=\"#0369a1\" stroke-width=\"1\" fill=\"none\"/><text x=\"244\" y=\"48\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be185d\">back of eye</text><path d=\"M252 52 L242 70\" stroke=\"#be185d\" stroke-width=\"1\" fill=\"none\"/><text x=\"300\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9d174d\">brain</text><text x=\"12\" y=\"222\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">light → pupil → lens → back of eye → brain</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you sit in a dark room for one minute and then turn on the light, will your pupils get bigger or smaller? Guess first!",
+      "Compare: do you blink more when you are talking or when you are watching a video? Count and see!",
+      "Explain: why can't we see anything in a very dark room? Because …"
+    ],
+    "amy": [
+      "Close your eyes! Can you see? Open your eyes! What can you see?",
+      "Where are your eyes? Point to them!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "eye",
+          "glasses",
+          "light",
+          "dark",
+          "see",
+          "torch"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the eyes!",
+        "vi": "Chạm vỡ bong bóng có con mắt",
+        "target": "eye",
+        "others": [
+          "👓",
+          "💡",
+          "🔦",
+          "🌑",
+          "🌈"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "eye",
+          "glasses",
+          "torch",
+          "dark"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Light or no light?",
+        "vi": "Kéo hình vào giỏ PHÁT SÁNG hoặc KHÔNG PHÁT SÁNG",
+        "cats": [
+          {
+            "id": "light",
+            "label": "gives light",
+            "pic": "💡"
+          },
+          {
+            "id": "nolight",
+            "label": "no light",
+            "pic": "🪨"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☀️",
+            "label": "sun",
+            "cat": "light"
+          },
+          {
+            "pic": "🔦",
+            "label": "torch",
+            "cat": "light"
+          },
+          {
+            "pic": "⭐",
+            "label": "star",
+            "cat": "light"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy",
+            "cat": "nolight"
+          },
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "nolight"
+          },
+          {
+            "pic": "📕",
+            "label": "book",
+            "cat": "nolight"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👁️",
+            "say": "Point to your eyes!"
+          },
+          {
+            "pic": "😴",
+            "say": "Close your eyes!"
+          },
+          {
+            "pic": "👀",
+            "say": "Open your eyes! Look at me!"
+          },
+          {
+            "pic": "😉",
+            "say": "Blink, blink, blink!"
+          },
+          {
+            "pic": "👓",
+            "say": "Make glasses with your hands!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "eye",
+          "pupil",
+          "iris",
+          "eyelid",
+          "eyelash",
+          "light",
+          "lens",
+          "blink",
+          "glasses",
+          "blind",
+          "colour",
+          "see"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How do we see?",
+        "vi": "Chạm theo đúng thứ tự đường đi của ánh sáng",
+        "steps": [
+          {
+            "pic": "☀️",
+            "t": "Light shines on a ball."
+          },
+          {
+            "pic": "⚽",
+            "t": "The light bounces off the ball and goes to your eye."
+          },
+          {
+            "pic": "⚫",
+            "t": "The light goes in through the pupil."
+          },
+          {
+            "pic": "🔍",
+            "t": "The lens puts a picture on the back of the eye."
+          },
+          {
+            "pic": "🧠",
+            "t": "A message goes to the brain, and you see the ball!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Light goes into the eye through the ___ .",
+            "a": "pupil"
+          },
+          {
+            "s": "The ___ is the coloured part of the eye.",
+            "a": "iris"
+          },
+          {
+            "s": "The ___ puts a picture on the back of the eye.",
+            "a": "lens"
+          },
+          {
+            "s": "My ___ closes when I sleep.",
+            "a": "eyelid"
+          },
+          {
+            "s": "We ___ to keep our eyes wet and clean.",
+            "a": "blink"
+          },
+          {
+            "s": "My grandma wears ___ to read.",
+            "a": "glasses"
+          },
+          {
+            "s": "We need ___ to see.",
+            "a": "light"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Your pupils get bigger in the dark.",
+            "a": true,
+            "why": "A bigger pupil lets more light into the eye."
+          },
+          {
+            "s": "We can see very well with no light at all.",
+            "a": false,
+            "why": "Our eyes need light to see. In total darkness we cannot see."
+          },
+          {
+            "s": "The iris is the coloured part of the eye.",
+            "a": true,
+            "why": "It can be brown, blue, green or grey."
+          },
+          {
+            "s": "Eyelashes help to keep dust out of your eyes.",
+            "a": true,
+            "why": "They catch dust before it goes into the eye."
+          },
+          {
+            "s": "Your brain does not help you see.",
+            "a": false,
+            "why": "The eye sends a message to the brain, and the brain makes the picture."
+          },
+          {
+            "s": "It is OK to look straight at the sun.",
+            "a": false,
+            "why": "The sun is very bright. It can hurt your eyes."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Small pupil or big pupil?",
+        "vi": "Ở nơi này con ngươi nhỏ lại (sáng) hay to ra (tối)?",
+        "cats": [
+          {
+            "id": "small",
+            "label": "small pupil (bright)",
+            "pic": "☀️"
+          },
+          {
+            "id": "big",
+            "label": "big pupil (dark)",
+            "pic": "🌙"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🏖️",
+            "label": "sunny beach",
+            "cat": "small"
+          },
+          {
+            "pic": "💡",
+            "label": "bright lamp",
+            "cat": "small"
+          },
+          {
+            "pic": "🛝",
+            "label": "playground at midday",
+            "cat": "small"
+          },
+          {
+            "pic": "🏔️",
+            "label": "snow in the sun",
+            "cat": "small"
+          },
+          {
+            "pic": "🌃",
+            "label": "night sky",
+            "cat": "big"
+          },
+          {
+            "pic": "🎬",
+            "label": "dark cinema",
+            "cat": "big"
+          },
+          {
+            "pic": "🛏️",
+            "label": "bedroom with lights off",
+            "cat": "big"
+          },
+          {
+            "pic": "🦇",
+            "label": "dark cave",
+            "cat": "big"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "pupil",
+          "iris",
+          "eyelid",
+          "eyelash",
+          "lens",
+          "glasses"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "eye",
+          "pupil",
+          "iris",
+          "eyelid",
+          "light",
+          "lens",
+          "blink",
+          "glasses"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Pupil watch and paper eye with a moving iris",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 cái gương (gương cầm tay hoặc gương tủ)",
+      "1 đèn pin (chỉ chiếu lên trần hoặc tường, KHÔNG chiếu vào mắt)",
+      "2 tờ giấy bìa cứng (bìa hộp cũ cũng được)",
+      "Bút màu, bút đen",
+      "1 cái ghim mũ (ghim xòe 2 chân)",
+      "Kéo (ba mẹ cắt giúp), compa hoặc nắp cốc/nắp lọ để vẽ hình tròn",
+      "Đồng hồ hoặc điện thoại bấm giờ, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Sit in a dim room for one minute. Look at your pupils in the mirror. Are they big or small?",
+        "vi": "Ngồi trong phòng hơi tối 1 phút, soi gương xem con ngươi to hay nhỏ."
+      },
+      {
+        "en": "Turn on the room light (or point the torch at the wall). Watch your pupils again. What happens?",
+        "vi": "Bật đèn phòng (hoặc chiếu đèn pin lên tường), quan sát lại con ngươi – chuyện gì xảy ra?"
+      },
+      {
+        "en": "Draw a big eye shape on the card and cut a round hole in the middle.",
+        "vi": "Vẽ hình con mắt to lên bìa, ba mẹ khoét một lỗ tròn ở giữa."
+      },
+      {
+        "en": "Draw a circle on the second card. Colour two irises on it: one with a big pupil, one with a small pupil.",
+        "vi": "Vẽ một hình tròn lớn trên bìa thứ hai, tô 2 mống mắt: một cái con ngươi to, một cái con ngươi nhỏ."
+      },
+      {
+        "en": "Put the circle behind the eye and join them with the split pin in the middle.",
+        "vi": "Đặt hình tròn sau con mắt, ghim ghim mũ ở tâm để xoay được."
+      },
+      {
+        "en": "Turn the wheel: show a big pupil for 'dark' and a small pupil for 'bright'.",
+        "vi": "Xoay bánh: tối thì hiện con ngươi to, sáng thì hiện con ngươi nhỏ."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"Nơi – Đoán – Con ngươi to/nhỏ\" cho 2 lần (tối, sáng). Sau đó bấm giờ 1 phút đếm số lần chớp mắt của mình khi nói chuyện và khi đọc sách (ba mẹ đếm giúp), ghi 2 con số và tính: lần nào nhiều hơn, nhiều hơn mấy lần? Đo đường kính hình tròn mống mắt bằng thước (cm).",
+    "amyExtra": "Amy: tô màu mống mắt theo màu mắt của mình; chơi \"Light on – Light off\": ba mẹ bật/tắt đèn, con hô \"Light!\" hoặc \"Dark!\"; nhắm mắt – mở mắt theo lệnh \"Close your eyes! Open your eyes!\".",
+    "phrases": [
+      "In the dark, my pupils were ___ .",
+      "When the light was on, my pupils got ___ .",
+      "I blinked ___ times in one minute."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. KHÔNG chiếu đèn pin thẳng vào mắt và không nhìn vào mặt trời. Ba mẹ cầm kéo và khoét lỗ giúp; ghim mũ có đầu nhọn – không để Amy cầm hay cho vào miệng, cất ngay sau khi làm. Không tắt đèn hoàn toàn khi các con đang đi lại để tránh va vấp.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about our eyes.",
+      "We need light to see.",
+      "Light goes into the eye through the pupil.",
+      "The lens puts a picture on the back of the eye, and the brain tells us what we see.",
+      "I looked at my pupils in a mirror.",
+      "In the dark, my pupils were bigger than in the bright light.",
+      "I made a paper eye with a moving iris.",
+      "We blink because it keeps our eyes wet and clean, and eyelashes keep dust out.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about eyes.",
+      "This is my eye.",
+      "I can see the light.",
+      "Now it's dark!",
+      "Thank you!"
+    ]
+  },
+  "next": "Recycling (Earth Scientist) — Tái chế: làm đồ chơi từ chai nhựa, hộp giấy cũ và phân loại rác",
+  "plan": [],
+  "log": []
+}

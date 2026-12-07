@@ -1,0 +1,624 @@
+{
+  "date": "2026-12-04",
+  "dayLabel": "Thứ Sáu · 04/12/2026",
+  "strand": "Little Doctor",
+  "topic": "My brain: The boss of my body",
+  "topicVi": "Bộ não: Ông chủ của cơ thể",
+  "session": "1 buổi",
+  "bigQuestion": "How does my brain know what my hands are touching?",
+  "bigQuestionVi": "Làm sao bộ não biết tay mình đang chạm vào cái gì?",
+  "clil": {
+    "content": "Bộ não nằm trong hộp sọ, điều khiển mọi hoạt động: suy nghĩ, ghi nhớ, cảm xúc, cử động, cả nhịp thở và nhịp tim. Các giác quan (mắt, tai, mũi, lưỡi, da) nhận thông tin → dây thần kinh gửi tín hiệu về não qua tủy sống → não xử lý, nhận ra vật và gửi lệnh ngược lại cho cơ bắp. Tín hiệu thần kinh đi rất nhanh (có loại hơn 100 m mỗi giây). Bảo vệ não: đội mũ bảo hiểm, ngủ đủ (trẻ 6–12 tuổi cần 9–12 tiếng), ăn uống lành mạnh, vận động.",
+    "communication": "My brain is the boss because it tells my body what to do. / My right hand was faster than my left hand. / When I touched the brush, it felt rough.",
+    "cognition": "Đoán đồ vật trong hộp chỉ bằng xúc giác và miêu tả (soft, hard, rough, smooth); dự đoán và đo thời gian phản xạ bằng thước (cm); so sánh tay phải – tay trái, con – ba mẹ; giải thích vì sao số cm nhỏ hơn nghĩa là phản xạ nhanh hơn; sắp xếp đường đi của một tín hiệu thần kinh.",
+    "culture": "Ở Việt Nam, luật bắt buộc trẻ em từ 6 tuổi trở lên đội mũ bảo hiểm khi ngồi xe máy – mũ bảo hiểm bảo vệ hộp sọ và bộ não. Bác sĩ thần kinh (neurologist) chuyên chữa bệnh về não và dây thần kinh; bác sĩ còn gõ búa nhỏ vào đầu gối để kiểm tra phản xạ."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What does your brain do?\" / \"How do messages get to your brain?\" Với Amy: hát và chỉ vào mắt, tai, mũi, đầu theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Human brain",
+        "q": "Dr Binocs human brain for kids"
+      },
+      {
+        "label": "SciShow Kids: Your amazing brain",
+        "q": "SciShow Kids brain nervous system"
+      },
+      {
+        "label": "Peekaboo Kidz: Nervous system",
+        "q": "Peekaboo Kidz nervous system for kids"
+      },
+      {
+        "label": "Bài hát giác quan (cho Amy)",
+        "q": "head shoulders knees and toes eyes and ears song Super Simple"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My brain is the boss because it tells my body what to do.",
+      "My right hand was faster than my left hand.",
+      "When I touched the brush, it felt rough."
+    ],
+    "amy": [
+      "This is my nose.",
+      "I can see!",
+      "Night night, sleep!"
+    ]
+  },
+  "words": [
+    {
+      "id": "brain",
+      "en": "brain",
+      "vi": "bộ não",
+      "pic": "🧠",
+      "level": "both",
+      "ex": "My brain helps me think and move.",
+      "def": "The soft, clever part inside your head. It controls your whole body."
+    },
+    {
+      "id": "nerve",
+      "en": "nerve",
+      "vi": "dây thần kinh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><g stroke=\"#a855f7\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M18 28L6 14M18 28L4 30M18 28L10 46M22 26L26 8\"/><path d=\"M24 32L50 44\"/><path d=\"M50 44L60 38M50 44L58 54M50 44L46 58\"/></g><circle cx=\"20\" cy=\"29\" r=\"8\" fill=\"#c084fc\"/><circle cx=\"20\" cy=\"29\" r=\"3\" fill=\"#6b21a8\"/><g fill=\"#facc15\"><circle cx=\"32\" cy=\"36\" r=\"3\"/><circle cx=\"41\" cy=\"40\" r=\"3\"/></g></svg>",
+      "level": "andy",
+      "ex": "Nerves carry messages very fast.",
+      "def": "A thin line in your body that carries messages to and from your brain."
+    },
+    {
+      "id": "message",
+      "en": "message",
+      "vi": "tin nhắn / tín hiệu",
+      "pic": "📨",
+      "level": "andy",
+      "ex": "My fingers send a message to my brain.",
+      "def": "Information that goes from one place to another."
+    },
+    {
+      "id": "think",
+      "en": "think",
+      "vi": "suy nghĩ",
+      "pic": "🤔",
+      "level": "andy",
+      "ex": "I think it is a spoon!",
+      "def": "Use your brain to have ideas or solve a problem."
+    },
+    {
+      "id": "remember",
+      "en": "remember",
+      "vi": "nhớ",
+      "pic": "💭",
+      "level": "andy",
+      "ex": "I remember my first day at school.",
+      "def": "Keep something in your brain and bring it back later."
+    },
+    {
+      "id": "senses",
+      "en": "senses",
+      "vi": "các giác quan",
+      "pic": "👀",
+      "level": "andy",
+      "ex": "We have five senses.",
+      "def": "Seeing, hearing, smelling, tasting and touching. They tell your brain about the world."
+    },
+    {
+      "id": "skull",
+      "en": "skull",
+      "vi": "hộp sọ",
+      "pic": "💀",
+      "level": "andy",
+      "ex": "My skull protects my brain.",
+      "def": "The hard bone around your brain. It keeps your brain safe."
+    },
+    {
+      "id": "reaction",
+      "en": "reaction time",
+      "vi": "thời gian phản xạ",
+      "pic": "⏱️",
+      "level": "andy",
+      "ex": "My reaction time was faster than Dad's!",
+      "def": "How fast you move after you see, hear or feel something."
+    },
+    {
+      "id": "rough",
+      "en": "rough",
+      "vi": "nhám, sần sùi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"12\" width=\"48\" height=\"40\" rx=\"4\" fill=\"#d6a75c\"/><g fill=\"#92400e\"><circle cx=\"16\" cy=\"20\" r=\"2\"/><circle cx=\"26\" cy=\"24\" r=\"1.6\"/><circle cx=\"36\" cy=\"18\" r=\"2\"/><circle cx=\"48\" cy=\"22\" r=\"1.6\"/><circle cx=\"14\" cy=\"34\" r=\"1.6\"/><circle cx=\"24\" cy=\"38\" r=\"2\"/><circle cx=\"34\" cy=\"32\" r=\"1.6\"/><circle cx=\"44\" cy=\"36\" r=\"2\"/><circle cx=\"20\" cy=\"46\" r=\"1.6\"/><circle cx=\"32\" cy=\"44\" r=\"2\"/><circle cx=\"46\" cy=\"46\" r=\"1.6\"/><circle cx=\"50\" cy=\"30\" r=\"2\"/></g></svg>",
+      "level": "andy",
+      "ex": "The brush feels rough.",
+      "def": "Not smooth. It feels bumpy when you touch it."
+    },
+    {
+      "id": "smooth",
+      "en": "smooth",
+      "vi": "trơn, nhẵn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"36\" rx=\"24\" ry=\"16\" fill=\"#94a3b8\"/><ellipse cx=\"24\" cy=\"30\" rx=\"8\" ry=\"4\" fill=\"#e2e8f0\"/><path d=\"M8 54h48\" stroke=\"#64748b\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The stone is smooth and cold.",
+      "def": "Flat and even, with no bumps."
+    },
+    {
+      "id": "helmet",
+      "en": "helmet",
+      "vi": "mũ bảo hiểm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 40a24 22 0 0 1 48 0z\" fill=\"#ef4444\"/><g fill=\"#ffffff\"><rect x=\"20\" y=\"22\" width=\"5\" height=\"12\" rx=\"2\"/><rect x=\"30\" y=\"19\" width=\"5\" height=\"15\" rx=\"2\"/><rect x=\"40\" y=\"22\" width=\"5\" height=\"12\" rx=\"2\"/></g><rect x=\"6\" y=\"38\" width=\"52\" height=\"5\" rx=\"2\" fill=\"#991b1b\"/><path d=\"M16 43q16 18 32 0\" stroke=\"#1f2937\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "both",
+      "ex": "Put on your helmet before you ride your bike.",
+      "def": "A hard hat that keeps your head and brain safe."
+    },
+    {
+      "id": "sleep",
+      "en": "sleep",
+      "vi": "ngủ",
+      "pic": "😴",
+      "level": "both",
+      "ex": "I sleep for ten hours every night.",
+      "def": "Rest with your eyes closed. Your brain needs it every night."
+    },
+    {
+      "id": "eye",
+      "en": "eye",
+      "vi": "con mắt",
+      "pic": "👁️",
+      "level": "amy",
+      "ex": "Close your eyes.",
+      "def": "We see with our eyes."
+    },
+    {
+      "id": "ear",
+      "en": "ear",
+      "vi": "cái tai",
+      "pic": "👂",
+      "level": "amy",
+      "ex": "Touch your ear.",
+      "def": "We hear with our ears."
+    },
+    {
+      "id": "nose",
+      "en": "nose",
+      "vi": "cái mũi",
+      "pic": "👃",
+      "level": "amy",
+      "ex": "Touch your nose.",
+      "def": "We smell with our nose."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "The boss in your head",
+      "paras": [
+        "Your brain lives inside your head. A hard skull keeps it safe.",
+        "Your brain is the boss of your body. It helps you think, remember and move.",
+        "Your senses send messages to your brain along nerves. The messages travel very fast!",
+        "Your brain sends messages back, like \"Catch!\" To keep your brain healthy, wear a helmet, eat well and sleep for ten hours."
+      ],
+      "fact": "Doctor fact: Your brain is only about 2% of your body weight, but it uses about 20% of your body's energy. Even when you sleep, your brain is busy!"
+    },
+    "amy": {
+      "title": "My head",
+      "paras": [
+        "This is my head.",
+        "I see with my eyes.",
+        "I smell with my nose.",
+        "Night night. Sleep!"
+      ],
+      "fact": "Khi đọc từng câu, cho Amy chỉ vào đầu, mắt, mũi; câu cuối hai mẹ con nhắm mắt, áp tay lên má làm động tác ngủ."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"How a message travels: eyes see, brain thinks, message goes down the nerves, fingers catch the ruler\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#faf5ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#581c87\">How a message travels</text><circle cx=\"90\" cy=\"95\" r=\"50\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"3\"/><ellipse cx=\"88\" cy=\"80\" rx=\"32\" ry=\"22\" fill=\"#f9a8d4\"/><path d=\"M68 78q8 -10 16 0t16 0\" stroke=\"#be185d\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"116\" cy=\"110\" r=\"7\" fill=\"#ffffff\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><circle cx=\"118\" cy=\"110\" r=\"3\" fill=\"#1f2937\"/><path d=\"M112 103 L100 96\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><text x=\"30\" y=\"45\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">skull</text><text x=\"152\" y=\"82\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be185d\">2 brain thinks</text><text x=\"152\" y=\"116\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">1 eyes see</text><path d=\"M90 145 V215\" stroke=\"#a855f7\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82\" y=\"205\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7e22ce\">spinal cord</text><path d=\"M90 172 H232\" stroke=\"#a855f7\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M230 165 L242 172 L230 179 Z\" fill=\"#a855f7\"/><text x=\"100\" y=\"163\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7e22ce\">3 message on nerves</text><rect x=\"246\" y=\"156\" width=\"28\" height=\"30\" rx=\"8\" fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"305\" y=\"60\" width=\"16\" height=\"150\" rx=\"2\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"1.5\"/><g stroke=\"#a16207\" stroke-width=\"1.5\"><path d=\"M305 75h6M305 90h8M305 105h6M305 120h8M305 135h6M305 150h8M305 165h6M305 180h8M305 195h6\"/></g><text x=\"313\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">ruler</text><path d=\"M276 171 H302\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><text x=\"250\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#c2410c\">4 fingers catch!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which hand will catch the ruler faster, your right hand or your left hand? Guess first, then test!",
+      "Compare: how does a stone feel? How does a sponge feel? Which is rough, which is smooth, which is soft?",
+      "Explain: why do we wear a helmet when we ride a bike or a motorbike? Because …"
+    ],
+    "amy": [
+      "Touch your nose! Where are your eyes?",
+      "Soft or hard? Touch it and tell me!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "brain",
+          "eye",
+          "ear",
+          "nose",
+          "helmet",
+          "sleep"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the brain!",
+        "vi": "Chạm vỡ bong bóng có hình bộ não",
+        "target": "brain",
+        "others": [
+          "👁️",
+          "👂",
+          "👃",
+          "😴",
+          "🍎"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "brain",
+          "eye",
+          "ear",
+          "nose"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Soft or hard?",
+        "vi": "Kéo hình vào giỏ MỀM hoặc CỨNG",
+        "cats": [
+          {
+            "id": "soft",
+            "label": "soft",
+            "pic": "☁️"
+          },
+          {
+            "id": "hard",
+            "label": "hard",
+            "pic": "🪨"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧸",
+            "label": "teddy bear",
+            "cat": "soft"
+          },
+          {
+            "pic": "🪶",
+            "label": "feather",
+            "cat": "soft"
+          },
+          {
+            "pic": "🧶",
+            "label": "wool",
+            "cat": "soft"
+          },
+          {
+            "pic": "🧱",
+            "label": "brick",
+            "cat": "hard"
+          },
+          {
+            "pic": "🥄",
+            "label": "spoon",
+            "cat": "hard"
+          },
+          {
+            "pic": "🪵",
+            "label": "wood",
+            "cat": "hard"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👃",
+            "say": "Touch your nose!"
+          },
+          {
+            "pic": "👁️",
+            "say": "Blink your eyes! Blink, blink!"
+          },
+          {
+            "pic": "👂",
+            "say": "Cup your ears! Listen!"
+          },
+          {
+            "pic": "🧠",
+            "say": "Tap your head! Think, think, think!"
+          },
+          {
+            "pic": "⛑️",
+            "say": "Put on your helmet!"
+          },
+          {
+            "pic": "😴",
+            "say": "Close your eyes. Sleep! Shh!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "brain",
+          "nerve",
+          "message",
+          "think",
+          "remember",
+          "senses",
+          "skull",
+          "reaction",
+          "rough",
+          "smooth",
+          "helmet",
+          "sleep"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "What is in the box?",
+        "vi": "Chạm theo đúng thứ tự đường đi của tín hiệu",
+        "steps": [
+          {
+            "pic": "✋",
+            "t": "Your fingers touch something rough in the box."
+          },
+          {
+            "pic": "⚡",
+            "t": "Nerves send a message to your brain."
+          },
+          {
+            "pic": "🧠",
+            "t": "Your brain thinks about the message."
+          },
+          {
+            "pic": "💭",
+            "t": "Your brain remembers: it feels like a brush!"
+          },
+          {
+            "pic": "📨",
+            "t": "Your brain sends a message to your mouth."
+          },
+          {
+            "pic": "🗣️",
+            "t": "You say: \"It's a brush!\""
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The ___ is the boss of my body.",
+            "a": "brain"
+          },
+          {
+            "s": "A hard ___ keeps my brain safe.",
+            "a": "skull"
+          },
+          {
+            "s": "A ___ carries messages to my brain.",
+            "a": "nerve"
+          },
+          {
+            "s": "I use my brain to ___ about a puzzle.",
+            "a": "think"
+          },
+          {
+            "s": "Can you ___ my birthday?",
+            "a": "remember"
+          },
+          {
+            "s": "Wear a ___ when you ride a bike.",
+            "a": "helmet"
+          },
+          {
+            "s": "The sandpaper feels ___ , but the glass feels smooth.",
+            "a": "rough"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Brain detective",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Your brain is inside your skull.",
+            "a": true,
+            "why": "The hard skull bone protects the soft brain."
+          },
+          {
+            "s": "Your brain stops working when you sleep.",
+            "a": false,
+            "why": "Your brain is busy all night. It keeps you breathing and helps you remember."
+          },
+          {
+            "s": "Nerves carry messages between your body and your brain.",
+            "a": true,
+            "why": "Messages travel along nerves very, very fast."
+          },
+          {
+            "s": "In the ruler game, a bigger number of cm means a faster reaction.",
+            "a": false,
+            "why": "A small number means you caught it fast. The ruler did not fall far."
+          },
+          {
+            "s": "A helmet helps keep your brain safe.",
+            "a": true,
+            "why": "It protects your head if you fall."
+          },
+          {
+            "s": "Your senses tell your brain about the world.",
+            "a": true,
+            "why": "Eyes, ears, nose, tongue and skin send messages to the brain."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Good or bad for my brain?",
+        "vi": "Thói quen TỐT hay KHÔNG TỐT cho bộ não?",
+        "cats": [
+          {
+            "id": "good",
+            "label": "good for my brain",
+            "pic": "👍"
+          },
+          {
+            "id": "bad",
+            "label": "bad for my brain",
+            "pic": "👎"
+          }
+        ],
+        "items": [
+          {
+            "pic": "😴",
+            "label": "sleep for ten hours",
+            "cat": "good"
+          },
+          {
+            "pic": "⛑️",
+            "label": "wear a helmet",
+            "cat": "good"
+          },
+          {
+            "pic": "🥦",
+            "label": "eat healthy food",
+            "cat": "good"
+          },
+          {
+            "pic": "🧩",
+            "label": "do puzzles and read books",
+            "cat": "good"
+          },
+          {
+            "pic": "🚲",
+            "label": "ride a bike with no helmet",
+            "cat": "bad"
+          },
+          {
+            "pic": "🌙",
+            "label": "go to bed very late",
+            "cat": "bad"
+          },
+          {
+            "pic": "📱",
+            "label": "play on a phone all day",
+            "cat": "bad"
+          },
+          {
+            "pic": "🍭",
+            "label": "eat lots of sweets",
+            "cat": "bad"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "brain",
+          "nerve",
+          "skull",
+          "helmet",
+          "rough",
+          "smooth"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "brain",
+          "nerve",
+          "think",
+          "skull",
+          "sleep",
+          "rough",
+          "smooth",
+          "helmet"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Mystery touch box & ruler catch game",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 hộp giày có nắp (ba mẹ khoét 1 lỗ vừa bàn tay ở cạnh hộp)",
+      "6–8 đồ vật an toàn: bông gòn, đá cuội nhẵn, bàn chải/miếng giấy nhám, muỗng, miếng bọt biển, quả chanh, khối Lego, khăn",
+      "Thước kẻ 30 cm",
+      "Giấy, bút để ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "A grown-up puts one object in the box. Don't look!",
+        "vi": "Ba mẹ bỏ 1 đồ vật vào hộp – con không được nhìn!"
+      },
+      {
+        "en": "Put your hand in the hole. Touch the object. Is it soft, hard, rough or smooth?",
+        "vi": "Thò tay vào lỗ, sờ đồ vật: mềm, cứng, nhám hay trơn?"
+      },
+      {
+        "en": "Describe it, then guess: \"It feels rough and hard. I think it's a brush!\"",
+        "vi": "Miêu tả rồi đoán bằng tiếng Anh."
+      },
+      {
+        "en": "Ruler game: a grown-up holds the ruler at the top. Put your thumb and finger at 0 cm, but don't touch it.",
+        "vi": "Trò thước: ba mẹ cầm đầu thước; con đặt ngón cái và ngón trỏ ở vạch 0 cm, không chạm vào thước."
+      },
+      {
+        "en": "The grown-up drops the ruler without warning. Catch it as fast as you can!",
+        "vi": "Ba mẹ thả thước bất ngờ – con bắt thật nhanh!"
+      },
+      {
+        "en": "Read the number at your fingers and write it down. A smaller number means a faster brain message!",
+        "vi": "Đọc số cm ở chỗ ngón tay và ghi lại – số càng nhỏ, phản xạ càng nhanh."
+      }
+    ],
+    "andyExtra": "Andy: (1) Hộp bí ẩn: đếm số lần đoán đúng / tổng số lần (ví dụ 6/8). (2) Thước: bắt 5 lần bằng tay phải, 5 lần bằng tay trái, ghi bảng cm; tìm số nhỏ nhất (best) và tính tổng chia 5 (trung bình) với sự giúp đỡ của ba mẹ. (3) So sánh với ba/mẹ: ai nhanh hơn? (4) Thử lần nữa khi nhắm mắt và ba mẹ hô \"Now!\" – nghe có nhanh hơn nhìn không? (Gợi ý: khoảng 20 cm ≈ 0,2 giây.)",
+    "amyExtra": "Amy: sờ đồ vật trong hộp và nói \"Soft!\" hoặc \"Hard!\"; chơi bắt khăn tay ba mẹ thả rơi thay cho thước; chỉ vào mắt, tai, mũi và nói tên.",
+    "phrases": [
+      "It feels ___ and ___ . I think it's a ___ !",
+      "My best catch was ___ cm.",
+      "My ___ hand was faster than my ___ hand."
+    ],
+    "safety": "Chỉ bỏ vào hộp đồ vật an toàn: không vật sắc nhọn, kéo, kim, đồ nóng hay con vật sống. Ba mẹ khoét lỗ hộp bằng dao rọc giấy, không để bé tự cắt. Với Amy, không dùng vật nhỏ có thể nuốt (hạt, viên bi, pin). Trò thước: thả thẳng xuống, không vung thước gần mắt.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about my brain.",
+      "My brain is the boss of my body, and a hard skull keeps it safe.",
+      "My senses send messages to my brain along my nerves.",
+      "My brain helps me think, remember and move.",
+      "In the mystery box, I touched something rough and hard, and I guessed it was a brush!",
+      "In the ruler game, my best catch was 18 cm, so my reaction time was fast.",
+      "My right hand was faster than my left hand.",
+      "To keep my brain healthy, I wear a helmet and I sleep for ten hours every night.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about my head.",
+      "This is my brain.",
+      "I see with my eyes.",
+      "I smell with my nose.",
+      "Thank you!"
+    ]
+  },
+  "next": "Plants drink water — cần tây/bông hoa trắng ngâm nước màu",
+  "plan": [],
+  "log": []
+}

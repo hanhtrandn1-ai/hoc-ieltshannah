@@ -1,0 +1,604 @@
+{
+  "date": "2027-03-13",
+  "dayLabel": "Thứ Bảy · 13/03/2027",
+  "strand": "Little Doctor",
+  "topic": "Screens and healthy eyes",
+  "topicVi": "Màn hình và mắt khỏe",
+  "session": "1 buổi",
+  "bigQuestion": "How much screen time is healthy?",
+  "bigQuestionVi": "Dùng màn hình bao lâu thì tốt cho sức khỏe?",
+  "clil": {
+    "content": "Khi nhìn màn hình gần và lâu, mắt phải điều tiết liên tục và ta chớp mắt ít hơn, nên mắt dễ mỏi, khô. Cách giữ mắt khỏe: để màn hình xa khoảng một cánh tay; quy tắc 20-20-20 (cứ 20 phút, nhìn xa 20 feet ≈ 6 mét trong 20 giây); chớp mắt thường xuyên; đặt đồng hồ hẹn giờ; chơi ngoài trời mỗi ngày (ánh sáng ban ngày giúp giảm nguy cơ cận thị); tắt màn hình ít nhất 1 giờ trước khi ngủ để ngủ ngon. Các bác sĩ nhi khuyên trẻ 2–5 tuổi dùng màn hình không quá 1 giờ/ngày; trẻ lớn hơn cần giới hạn rõ ràng do ba mẹ đặt ra.",
+    "communication": "When the timer rings, I take a break. / Playing outside is better for my eyes than watching a screen. / I keep the tablet far from my eyes because it is healthier.",
+    "cognition": "Đếm và so sánh số lần chớp mắt trong 1 phút khi nói chuyện và khi xem màn hình; đo 6 mét bằng thước dây; tính tổng thời gian dùng màn hình trong ngày; phân loại hoạt động tốt cho mắt / làm mắt mỏi; giải thích vì sao cần giờ nghỉ.",
+    "culture": "Ở Việt Nam, rất nhiều bạn học sinh phải đeo kính cận từ tiểu học. Bác sĩ mắt khuyên các bạn ra ngoài trời chơi nhiều hơn: đá cầu, nhảy dây, đạp xe, chơi ô ăn quan ở sân. Cả nhà có thể cùng làm \"giờ không màn hình\" vào bữa cơm tối."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ (xem ở khoảng cách xa, đúng chủ đề hôm nay!). Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What is the 20-20-20 rule?\" / \"Why should we play outside?\" Với Amy: hát bài về đôi mắt, chỉ vào mắt khi hát.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz: How do our eyes work?",
+        "q": "Dr Binocs how do eyes work"
+      },
+      {
+        "label": "SciShow Kids: Your eyes",
+        "q": "SciShow Kids eyes how we see"
+      },
+      {
+        "label": "Screen time for kids",
+        "q": "screen time for kids healthy habits video"
+      },
+      {
+        "label": "Bài hát đôi mắt cho Amy",
+        "q": "eyes nose mouth song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When the timer rings, I stop and take a break.",
+      "Playing outside is better for my eyes than playing on a tablet.",
+      "I can see far because I look away from the screen every 20 minutes."
+    ],
+    "amy": [
+      "Bye-bye, screen!",
+      "I play outside.",
+      "Blink, blink!"
+    ]
+  },
+  "words": [
+    {
+      "id": "screen",
+      "en": "screen",
+      "vi": "màn hình",
+      "pic": "🖥️",
+      "level": "both",
+      "def": "The flat glass part of a TV, tablet or phone where you see pictures.",
+      "ex": "Don't sit too close to the screen."
+    },
+    {
+      "id": "tablet",
+      "en": "tablet",
+      "vi": "máy tính bảng",
+      "pic": "📲",
+      "level": "andy",
+      "def": "A small flat computer that you touch with your fingers.",
+      "ex": "I watch science videos on the tablet."
+    },
+    {
+      "id": "distance",
+      "en": "distance",
+      "vi": "khoảng cách",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"10\" cy=\"30\" r=\"7\" fill=\"#fcd9b6\"/><circle cx=\"12\" cy=\"29\" r=\"1.8\" fill=\"#1f2937\"/><rect x=\"48\" y=\"16\" width=\"12\" height=\"28\" rx=\"2\" fill=\"#334155\"/><rect x=\"50\" y=\"19\" width=\"8\" height=\"22\" fill=\"#7dd3fc\"/><path d=\"M20 52 H44 M20 52 l5 -4 M20 52 l5 4 M44 52 l-5 -4 M44 52 l-5 4\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "How far it is from one thing to another.",
+      "ex": "Keep a long distance between your eyes and the screen."
+    },
+    {
+      "id": "blink",
+      "en": "blink",
+      "vi": "chớp mắt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 24 Q32 4 58 24 Q32 44 6 24 Z\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.5\"/><circle cx=\"32\" cy=\"24\" r=\"8\" fill=\"#0ea5e9\"/><circle cx=\"32\" cy=\"24\" r=\"3.5\" fill=\"#0f172a\"/><path d=\"M6 48 Q32 60 58 48\" stroke=\"#334155\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M16 53 l-3 5 M32 56 v6 M48 53 l3 5\" stroke=\"#334155\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Close and open your eyes very quickly.",
+      "ex": "We blink less when we look at a screen."
+    },
+    {
+      "id": "break",
+      "en": "break",
+      "vi": "giờ nghỉ",
+      "pic": "⏸️",
+      "level": "andy",
+      "def": "A short time when you stop and rest.",
+      "ex": "After 20 minutes, take a break."
+    },
+    {
+      "id": "20-20-20",
+      "en": "20-20-20 rule",
+      "vi": "quy tắc 20-20-20",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"13\" cy=\"32\" r=\"11\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><path d=\"M13 32 V25 M13 32 h5\" stroke=\"#b45309\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M27 32 Q32 26 37 32 Q32 38 27 32 Z\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"2.5\" fill=\"#2563eb\"/><path d=\"M45 22 h12 l-6 10 l6 10 h-12 l6 -10 Z\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "def": "Every 20 minutes, look at something 20 feet (6 metres) away for 20 seconds.",
+      "ex": "I use the 20-20-20 rule when I read on the tablet."
+    },
+    {
+      "id": "eyes",
+      "en": "eyes",
+      "vi": "đôi mắt",
+      "pic": "👀",
+      "level": "both",
+      "def": "We see with them.",
+      "ex": "I have two eyes."
+    },
+    {
+      "id": "sleep",
+      "en": "sleep",
+      "vi": "ngủ",
+      "pic": "😴",
+      "level": "andy",
+      "def": "Rest with your eyes closed, usually at night.",
+      "ex": "No screens before sleep, so I can sleep well."
+    },
+    {
+      "id": "outdoor",
+      "en": "outdoor",
+      "vi": "ngoài trời",
+      "pic": "🌳",
+      "level": "andy",
+      "def": "Outside, not in a building.",
+      "ex": "Outdoor play is good for our eyes."
+    },
+    {
+      "id": "timer",
+      "en": "timer",
+      "vi": "đồng hồ hẹn giờ",
+      "pic": "⏲️",
+      "level": "andy",
+      "def": "A clock that rings when the time is finished.",
+      "ex": "The timer rang, so I stopped watching."
+    },
+    {
+      "id": "play",
+      "en": "play",
+      "vi": "chơi",
+      "pic": "🧸",
+      "level": "amy",
+      "def": "Have fun with toys and games.",
+      "ex": "Let's play with the ball!"
+    },
+    {
+      "id": "outside",
+      "en": "outside",
+      "vi": "bên ngoài",
+      "pic": "🏞️",
+      "level": "amy",
+      "def": "Not in the house. You can see the sky.",
+      "ex": "I run outside."
+    },
+    {
+      "id": "time",
+      "en": "time",
+      "vi": "thời gian / giờ",
+      "pic": "⏰",
+      "level": "amy",
+      "def": "The clock tells us the time.",
+      "ex": "Time to stop! Bye-bye, screen."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Look after your eyes",
+      "paras": [
+        "Screens are everywhere: TVs, phones and tablets. Our eyes work hard when we look at a screen.",
+        "We blink less when we watch a screen, so our eyes get dry and tired. Keep a long distance from the screen.",
+        "Use the 20-20-20 rule. Every 20 minutes, look at something 20 feet away for 20 seconds. A timer can help.",
+        "Outdoor play is great for your eyes. Switch off screens before sleep, and your body can rest."
+      ],
+      "fact": "Doctor fact: We usually blink about 15 times a minute, but when we look at a screen we can blink only half as often. Blinking cleans our eyes!"
+    },
+    "amy": {
+      "title": "Bye-bye, screen",
+      "paras": [
+        "I see with my eyes.",
+        "Time to stop!",
+        "Bye-bye, screen!",
+        "I play outside!"
+      ],
+      "fact": "Mỗi lần Amy xem màn hình, ba mẹ đặt hẹn giờ ngắn; khi chuông kêu cả nhà cùng nói \"Time to stop! Bye-bye, screen!\" rồi ra ban công/sân nhìn cây xa và chơi."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Keep the tablet an arm's length away and follow the 20-20-20 rule\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Healthy eyes and screens</text><path d=\"M20 80 Q40 64 60 80 Q40 96 20 80 Z\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"80\" r=\"7\" fill=\"#0ea5e9\"/><circle cx=\"40\" cy=\"80\" r=\"3\" fill=\"#0f172a\"/><text x=\"40\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">blink!</text><rect x=\"92\" y=\"60\" width=\"22\" height=\"40\" rx=\"3\" fill=\"#334155\"/><rect x=\"95\" y=\"64\" width=\"16\" height=\"32\" fill=\"#7dd3fc\"/><text x=\"103\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">tablet</text><rect x=\"286\" y=\"94\" width=\"8\" height=\"18\" fill=\"#92400e\"/><circle cx=\"290\" cy=\"80\" r=\"18\" fill=\"#22c55e\"/><text x=\"290\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">tree</text><path d=\"M28 118 H100 M28 118 l6 -4 M28 118 l6 4 M100 118 l-6 -4 M100 118 l-6 4\" stroke=\"#ef4444\" stroke-width=\"2\" fill=\"none\"/><text x=\"64\" y=\"134\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">arm's length</text><path d=\"M122 118 H284\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"5 4\" fill=\"none\"/><line x1=\"270.0\" y1=\"118.0\" x2=\"282.0\" y2=\"118.0\" stroke=\"#16a34a\" stroke-width=\"2\"/><path d=\"M290.0 118.0 L282.0 123.0 L282.0 113.0 Z\" fill=\"#16a34a\"/><text x=\"205\" y=\"134\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">look far: 6 m (20 feet)</text><line x1=\"20\" y1=\"148\" x2=\"320\" y2=\"148\" stroke=\"#bbf7d0\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"176\" r=\"15\" fill=\"#fde68a\"/><path d=\"M70 176 V166 M70 176 h7\" stroke=\"#b45309\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"176\" r=\"15\" fill=\"#bfdbfe\"/><path d=\"M158 176 Q170 166 182 176 Q170 186 158 176 Z\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"176\" r=\"3\" fill=\"#1d4ed8\"/><circle cx=\"270\" cy=\"176\" r=\"15\" fill=\"#bbf7d0\"/><path d=\"M263 167 h14 l-7 9 l7 9 h-14 l7 -9 Z\" fill=\"#fef9c3\" stroke=\"#15803d\" stroke-width=\"2\"/><line x1=\"92.0\" y1=\"176.0\" x2=\"140.0\" y2=\"176.0\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M148.0 176.0 L140.0 181.0 L140.0 171.0 Z\" fill=\"#94a3b8\"/><line x1=\"192.0\" y1=\"176.0\" x2=\"240.0\" y2=\"176.0\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M248.0 176.0 L240.0 181.0 L240.0 171.0 Z\" fill=\"#94a3b8\"/><text x=\"70\" y=\"208\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">every 20 minutes</text><text x=\"170\" y=\"208\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e40af\">look 20 feet away</text><text x=\"270\" y=\"208\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">for 20 seconds</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: will you blink more when you talk to Mum or when you watch a video? Count and see!",
+      "Compare: which is better for your eyes – reading a book outside or playing on a tablet in a dark room?",
+      "Explain: why should we switch off screens one hour before sleep? Because …"
+    ],
+    "amy": [
+      "Where are your eyes? Show me!",
+      "Screen or ball? What do we play outside?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "screen",
+          "eyes",
+          "play",
+          "outside",
+          "time"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the eyes!",
+        "vi": "Chạm vỡ bong bóng có đôi mắt",
+        "target": "eyes",
+        "others": [
+          "🖥️",
+          "🧸",
+          "⏰",
+          "🏞️",
+          "⚽"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "screen",
+          "eyes",
+          "play",
+          "time"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Screen or outside?",
+        "vi": "Kéo hình vào MÀN HÌNH hoặc NGOÀI TRỜI",
+        "cats": [
+          {
+            "id": "screen",
+            "label": "screen",
+            "pic": "📺"
+          },
+          {
+            "id": "out",
+            "label": "outside",
+            "pic": "🌳"
+          }
+        ],
+        "items": [
+          {
+            "pic": "📱",
+            "label": "phone",
+            "cat": "screen"
+          },
+          {
+            "pic": "💻",
+            "label": "laptop",
+            "cat": "screen"
+          },
+          {
+            "pic": "🎮",
+            "label": "video game",
+            "cat": "screen"
+          },
+          {
+            "pic": "⚽",
+            "label": "ball",
+            "cat": "out"
+          },
+          {
+            "pic": "🪁",
+            "label": "kite",
+            "cat": "out"
+          },
+          {
+            "pic": "🚲",
+            "label": "bike",
+            "cat": "out"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👀",
+            "say": "Touch your eyes gently."
+          },
+          {
+            "pic": "😉",
+            "say": "Blink, blink, blink!"
+          },
+          {
+            "pic": "🌳",
+            "say": "Look far away at the tree!"
+          },
+          {
+            "pic": "🙈",
+            "say": "Close your eyes. Count to five!"
+          },
+          {
+            "pic": "🏃",
+            "say": "Run outside! Run, run!"
+          },
+          {
+            "pic": "😴",
+            "say": "Time to sleep. Shh!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "screen",
+          "tablet",
+          "distance",
+          "blink",
+          "break",
+          "20-20-20",
+          "eyes",
+          "sleep",
+          "outdoor",
+          "timer"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Healthy screen time",
+        "vi": "Chạm theo đúng thứ tự dùng màn hình lành mạnh",
+        "steps": [
+          {
+            "pic": "⏲️",
+            "t": "Ask Mum to set a timer for 20 minutes."
+          },
+          {
+            "pic": "📲",
+            "t": "Hold the tablet an arm's length from your eyes."
+          },
+          {
+            "pic": "🔔",
+            "t": "The timer rings: stop and take a break."
+          },
+          {
+            "pic": "🌳",
+            "t": "Look at a tree 6 metres away for 20 seconds."
+          },
+          {
+            "pic": "😉",
+            "t": "Blink ten times to clean your eyes."
+          },
+          {
+            "pic": "🏃",
+            "t": "Go and play outdoors!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "We ___ less when we look at a screen.",
+            "a": "blink"
+          },
+          {
+            "s": "Keep a long ___ between your eyes and the screen.",
+            "a": "distance"
+          },
+          {
+            "s": "The ___ rang, so I stopped watching.",
+            "a": "timer"
+          },
+          {
+            "s": "After 20 minutes, take a ___ .",
+            "a": "break"
+          },
+          {
+            "s": "___ play in the sunlight is good for our eyes.",
+            "a": "outdoor"
+          },
+          {
+            "s": "No screens before bed, so I can ___ well.",
+            "a": "sleep"
+          },
+          {
+            "s": "I watch a science video on the ___ .",
+            "a": "tablet"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "We blink more when we look at a screen.",
+            "a": false,
+            "why": "We blink less, so our eyes can get dry."
+          },
+          {
+            "s": "The 20-20-20 rule means looking far away for 20 seconds every 20 minutes.",
+            "a": true,
+            "why": "Looking far lets the eye muscles relax."
+          },
+          {
+            "s": "It is healthy to hold the tablet very close to your nose.",
+            "a": false,
+            "why": "Keep it about an arm's length away."
+          },
+          {
+            "s": "Playing outdoors is good for children's eyes.",
+            "a": true,
+            "why": "Daylight and looking far help eyes grow healthy."
+          },
+          {
+            "s": "Watching a screen in bed helps you sleep.",
+            "a": false,
+            "why": "Screen light tells the brain to stay awake."
+          },
+          {
+            "s": "A timer can help us stop on time.",
+            "a": true,
+            "why": "When it rings, we know it is time for a break."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Happy eyes or tired eyes?",
+        "vi": "Thói quen này làm mắt KHỎE hay MỎI?",
+        "cats": [
+          {
+            "id": "happy",
+            "label": "happy eyes",
+            "pic": "😊"
+          },
+          {
+            "id": "tired",
+            "label": "tired eyes",
+            "pic": "😫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🌳",
+            "label": "looking at trees far away",
+            "cat": "happy"
+          },
+          {
+            "pic": "⚽",
+            "label": "playing football outside",
+            "cat": "happy"
+          },
+          {
+            "pic": "😴",
+            "label": "sleeping 10 hours",
+            "cat": "happy"
+          },
+          {
+            "pic": "😉",
+            "label": "blinking often",
+            "cat": "happy"
+          },
+          {
+            "pic": "🌑",
+            "label": "tablet in a dark room",
+            "cat": "tired"
+          },
+          {
+            "pic": "🎮",
+            "label": "games for 3 hours",
+            "cat": "tired"
+          },
+          {
+            "pic": "📱",
+            "label": "phone very close to your nose",
+            "cat": "tired"
+          },
+          {
+            "pic": "🛏️",
+            "label": "videos in bed at night",
+            "cat": "tired"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "screen",
+          "tablet",
+          "blink",
+          "timer",
+          "outdoor",
+          "sleep"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "screen",
+          "tablet",
+          "blink",
+          "break",
+          "eyes",
+          "sleep",
+          "timer",
+          "outdoor"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Screen-time timer chart and 20-20-20 practice",
+    "kind": "Làm thủ công",
+    "time": "25–30 phút",
+    "materials": [
+      "Giấy A4 hoặc bìa cứng",
+      "Bút màu, thước kẻ",
+      "Đồng hồ hẹn giờ (đồng hồ bếp hoặc hẹn giờ trên điện thoại của ba mẹ)",
+      "Thước dây (để đo 6 mét)",
+      "Nhãn dán hoặc bút để đánh dấu"
+    ],
+    "steps": [
+      {
+        "en": "Draw a chart with 7 days. Draw a clock and a tree at the top.",
+        "vi": "Kẻ bảng 7 ngày, vẽ đồng hồ và cái cây ở đầu bảng."
+      },
+      {
+        "en": "Agree on a screen-time limit with Mum or Dad and write it on the chart.",
+        "vi": "Cùng ba mẹ thống nhất giới hạn thời gian màn hình mỗi ngày và ghi lên bảng."
+      },
+      {
+        "en": "Measure 6 metres with a tape measure. Put a sticker on the far spot.",
+        "vi": "Dùng thước dây đo 6 mét, dán nhãn ở điểm xa – đó là điểm nhìn 20 feet."
+      },
+      {
+        "en": "Practise 20-20-20: set the timer, look at the sticker for 20 seconds and blink.",
+        "vi": "Tập 20-20-20: hẹn giờ, nhìn vào nhãn dán trong 20 giây và chớp mắt."
+      },
+      {
+        "en": "Count your blinks in 1 minute while talking, then while watching a video.",
+        "vi": "Đếm số lần chớp mắt trong 1 phút khi nói chuyện, rồi khi xem video."
+      },
+      {
+        "en": "Each day, colour a star when you stop on time.",
+        "vi": "Mỗi ngày, tô một ngôi sao khi con dừng màn hình đúng giờ."
+      }
+    ],
+    "andyExtra": "Andy: ghi bảng \"số lần chớp mắt/1 phút\": khi nói chuyện – khi đọc sách – khi xem video (nhờ ba mẹ đếm). Tính hiệu số. Đo 6 m bằng thước dây và đổi ra bước chân (bao nhiêu bước = 6 m?). Cuối tuần cộng tổng số phút dùng màn hình của 7 ngày.",
+    "amyExtra": "Amy: tô màu ngôi sao trên bảng; khi chuông hẹn giờ kêu, Amy hô \"Time to stop!\" và chạy ra nhìn cây; tập chớp mắt \"blink, blink\" theo ba mẹ.",
+    "phrases": [
+      "When I talk, I blink ___ times in one minute.",
+      "When I watch a video, I blink ___ times in one minute.",
+      "My screen-time limit is ___ minutes a day."
+    ],
+    "safety": "Ba mẹ giữ điện thoại/máy tính bảng và kiểm soát thời gian xem. Khi đo 6 mét, chỉ đi trong nhà hoặc sân an toàn, không ra đường xe chạy. Không nhìn thẳng vào mặt trời khi tập nhìn xa.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about screens and healthy eyes.",
+      "When we look at a screen, we blink less and our eyes get tired.",
+      "I counted my blinks: I blinked more when I talked than when I watched a video.",
+      "We should keep a long distance between our eyes and the screen.",
+      "I know the 20-20-20 rule: every 20 minutes, look 20 feet away for 20 seconds.",
+      "I measured 6 metres with a tape measure and practised looking far away.",
+      "I made a timer chart, and when the timer rings, I take a break.",
+      "Outdoor play is better for my eyes than a tablet, and good sleep helps too.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about my eyes.",
+      "I have two eyes.",
+      "Blink, blink!",
+      "Bye-bye, screen! I play outside.",
+      "Thank you!"
+    ]
+  },
+  "next": "Clean energy (Earth Scientist) — làm guồng nước bằng đĩa giấy và cốc giấy",
+  "plan": [],
+  "log": []
+}

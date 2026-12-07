@@ -1,0 +1,604 @@
+{
+  "date": "2027-01-20",
+  "dayLabel": "Thứ Tư · 20/01/2027",
+  "strand": "Nature Lab",
+  "topic": "Deserts",
+  "topicVi": "Sa mạc",
+  "session": "1 buổi",
+  "bigQuestion": "How do plants and animals live in the desert?",
+  "bigQuestionVi": "Cây cối và động vật sống ở sa mạc như thế nào?",
+  "clil": {
+    "content": "Sa mạc là nơi rất khô (dry), mỗi năm mưa rất ít. Nhiều sa mạc ban ngày rất nóng nhưng ban đêm lại lạnh vì cát không giữ được hơi ấm. Xương rồng (cactus) sống sót nhờ: thân dày trữ nước, lớp vỏ sáp giảm mất nước, gai (spines) thay cho lá nên ít bốc hơi và bảo vệ cây, rễ dài/rộng hút nước mưa thật nhanh. Lạc đà (camel): bướu chứa MỠ (không phải nước) để dùng làm năng lượng, lông mi dài và mũi khép lại để chắn cát, có thể nhịn uống nước nhiều ngày. Ốc đảo (oasis) là nơi có nước giữa sa mạc.",
+    "communication": "A cactus can survive in the desert because it stores water in its stem. / The wrapped sponge kept more water than the open sponge. / Deserts are hot in the day, but the nights are cold.",
+    "cognition": "Dự đoán miếng bọt biển nào giữ nước lâu hơn (bọc giấy nến hay để trần); cân và ghi khối lượng theo giờ; so sánh hai miếng và tính số gam nước bị mất; giải thích vì sao lớp sáp của xương rồng giống giấy nến; phân loại con vật/cây sống ở sa mạc và không sống ở sa mạc.",
+    "culture": "Việt Nam có những đồi cát lớn ở Mũi Né (Bình Thuận) và Ninh Thuận – vùng khô nhất nước, có nhiều xương rồng và cây thanh long (họ hàng của xương rồng!). Trên thế giới có sa mạc Sahara (châu Phi), sa mạc Gobi (Mông Cổ). Người dân sa mạc dùng lạc đà để chở hàng và mặc áo dài rộng che nắng."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Where does a cactus keep water?\" / \"What is in a camel's hump?\" Với Amy: hát bài về con vật và làm động tác lạc đà đi chậm.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Deserts",
+        "q": "Dr Binocs desert for kids"
+      },
+      {
+        "label": "National Geographic Kids: Desert animals",
+        "q": "National Geographic Kids desert animals"
+      },
+      {
+        "label": "SciShow Kids: Cactus",
+        "q": "SciShow Kids how cactus survive desert"
+      },
+      {
+        "label": "Bài hát lạc đà (cho Amy)",
+        "q": "camel song for kids animal songs preschool"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "A cactus can survive in the desert because it stores water in its stem.",
+      "Deserts are hot in the day, but the nights are cold.",
+      "The wrapped sponge kept more water than the open sponge."
+    ],
+    "amy": [
+      "Hot, hot sun!",
+      "A big camel.",
+      "Ouch! A cactus!"
+    ]
+  },
+  "words": [
+    {
+      "id": "desert",
+      "en": "desert",
+      "vi": "sa mạc",
+      "pic": "🏜️",
+      "level": "andy",
+      "ex": "The Sahara is a big, hot desert.",
+      "def": "A very dry place with very little rain."
+    },
+    {
+      "id": "sand",
+      "en": "sand",
+      "vi": "cát",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M2 50 q16 -22 32 -6 q14 -14 28 0 V62 H2 Z\" fill=\"#fcd34d\"/><circle cx=\"18\" cy=\"52\" r=\"1.5\" fill=\"#b45309\"/><circle cx=\"30\" cy=\"56\" r=\"1.5\" fill=\"#b45309\"/><circle cx=\"46\" cy=\"54\" r=\"1.5\" fill=\"#b45309\"/><circle cx=\"52\" cy=\"14\" r=\"8\" fill=\"#f59e0b\"/></svg>",
+      "level": "both",
+      "ex": "The camel walks on the sand.",
+      "def": "Very small yellow bits on the beach and in the desert."
+    },
+    {
+      "id": "dry",
+      "en": "dry",
+      "vi": "khô",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"24\" width=\"56\" height=\"34\" rx=\"4\" fill=\"#d6a756\"/><path d=\"M10 34 l10 6 l-4 8 M28 30 l6 10 l10 -4 l6 10 M20 52 l12 -4\" stroke=\"#7c4a12\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"12\" r=\"7\" fill=\"#f59e0b\"/></svg>",
+      "level": "andy",
+      "ex": "The desert is very dry.",
+      "def": "With no water in it."
+    },
+    {
+      "id": "cactus",
+      "en": "cactus",
+      "vi": "cây xương rồng",
+      "pic": "🌵",
+      "level": "both",
+      "ex": "A cactus stores water in its stem.",
+      "def": "A desert plant with a thick stem and spines."
+    },
+    {
+      "id": "camel",
+      "en": "camel",
+      "vi": "con lạc đà",
+      "pic": "🐫",
+      "level": "both",
+      "ex": "A camel can walk for days without water.",
+      "def": "A big desert animal with a hump on its back."
+    },
+    {
+      "id": "hot",
+      "en": "hot",
+      "vi": "nóng",
+      "pic": "🥵",
+      "level": "both",
+      "ex": "The desert is hot in the day.",
+      "def": "Very warm. The sun makes it hot."
+    },
+    {
+      "id": "coldnight",
+      "en": "cold night",
+      "vi": "đêm lạnh",
+      "pic": "🌙",
+      "level": "andy",
+      "ex": "After a hot day, the desert has a cold night.",
+      "def": "At night the desert sand loses its heat, so it gets cold."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "andy",
+      "ex": "There is very little water in the desert.",
+      "def": "Plants and animals need it to live."
+    },
+    {
+      "id": "oasis",
+      "en": "oasis",
+      "vi": "ốc đảo",
+      "pic": "🏝️",
+      "level": "andy",
+      "ex": "The camels drank water at the oasis.",
+      "def": "A place in the desert with water and trees."
+    },
+    {
+      "id": "survive",
+      "en": "survive",
+      "vi": "sống sót",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 58 q28 -14 56 0 Z\" fill=\"#fcd34d\"/><rect x=\"28\" y=\"14\" width=\"10\" height=\"40\" rx=\"5\" fill=\"#16a34a\"/><rect x=\"16\" y=\"26\" width=\"8\" height=\"16\" rx=\"4\" fill=\"#16a34a\"/><rect x=\"18\" y=\"36\" width=\"12\" height=\"6\" fill=\"#16a34a\"/><path d=\"M50 10 q6 8 0 12 q-6 -4 0 -12 Z\" fill=\"#38bdf8\"/><path d=\"M44 30 l4 4 l8 -10\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "A cactus can survive with very little water.",
+      "def": "Stay alive in a hard place."
+    },
+    {
+      "id": "spine",
+      "en": "spine",
+      "vi": "gai (xương rồng)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"24\" y=\"8\" width=\"16\" height=\"52\" rx=\"8\" fill=\"#16a34a\"/><path d=\"M24 18 l-8 -4 M24 30 l-8 -2 M24 42 l-8 -4 M40 18 l8 -4 M40 30 l8 -2 M40 42 l8 -4 M32 8 v-6\" stroke=\"#facc15\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Don't touch the spines on the cactus!",
+      "def": "A sharp, thin point on a cactus. It is a kind of leaf."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "amy",
+      "ex": "The sun is hot!",
+      "def": "It is hot and bright in the sky."
+    },
+    {
+      "id": "lizard",
+      "en": "lizard",
+      "vi": "con thằn lằn",
+      "pic": "🦎",
+      "level": "amy",
+      "ex": "The lizard runs on the sand.",
+      "def": "A small animal with four legs and a long tail."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Life in the desert",
+      "paras": [
+        "A desert is a very dry place. There is lots of sand and very little water.",
+        "Deserts are hot in the day, but they can have a cold night.",
+        "A cactus can survive here. It stores water in its thick stem, and its spines are its leaves.",
+        "A camel can walk for days without water. Its hump stores fat, not water. Camels drink at an oasis."
+      ],
+      "fact": "Science fact: The biggest desert on Earth is not hot – it is Antarctica! A desert is any place with very little rain or snow."
+    },
+    "amy": {
+      "title": "Hot desert",
+      "paras": [
+        "The sun is hot.",
+        "This is sand.",
+        "Look! A camel!",
+        "Ouch! A cactus!"
+      ],
+      "fact": "Cho Amy sờ cát (hoặc đường/muối trong khay) và một cây xương rồng nhỏ từ xa – ba mẹ nói \"Hot sun! Dry sand! Don't touch the cactus – ouch!\" và cùng con bắt chước lạc đà đi chậm."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Desert day and night, a cactus with spines, stem and roots, and a camel with a hump\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fffbeb\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">How do plants and animals live in the desert?</text><rect x=\"10\" y=\"30\" width=\"155\" height=\"62\" rx=\"8\" fill=\"#fde68a\"/><circle cx=\"36\" cy=\"61\" r=\"13\" fill=\"#f59e0b\"/><text x=\"100\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">DAY:</text><text x=\"100\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">very hot</text><rect x=\"175\" y=\"30\" width=\"155\" height=\"62\" rx=\"8\" fill=\"#1e3a8a\"/><circle cx=\"202\" cy=\"61\" r=\"12\" fill=\"#fef9c3\"/><circle cx=\"208\" cy=\"56\" r=\"10\" fill=\"#1e3a8a\"/><text x=\"268\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#f8fafc\">NIGHT:</text><text x=\"268\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#f8fafc\">cold</text><rect x=\"10\" y=\"170\" width=\"320\" height=\"50\" rx=\"6\" fill=\"#fcd34d\"/><rect x=\"62\" y=\"112\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#16a34a\"/><rect x=\"46\" y=\"124\" width=\"9\" height=\"22\" rx=\"4\" fill=\"#16a34a\"/><rect x=\"48\" y=\"140\" width=\"16\" height=\"7\" fill=\"#16a34a\"/><path d=\"M78 122 l6 -2 M78 134 l6 -2 M62 150 l-5 2\" stroke=\"#a16207\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M70 170 v26 M70 182 l-14 10 M70 182 l16 12\" stroke=\"#78350f\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"92\" y=\"122\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">spines</text><text x=\"92\" y=\"146\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">stem stores water</text><text x=\"96\" y=\"204\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">long roots</text><ellipse cx=\"262\" cy=\"142\" rx=\"30\" ry=\"13\" fill=\"#c2853d\"/><ellipse cx=\"258\" cy=\"128\" rx=\"14\" ry=\"10\" fill=\"#c2853d\"/><path d=\"M288 138 l10 -16\" stroke=\"#c2853d\" stroke-width=\"7\" stroke-linecap=\"round\"/><ellipse cx=\"302\" cy=\"120\" rx=\"8\" ry=\"5\" fill=\"#c2853d\"/><circle cx=\"304\" cy=\"118\" r=\"1.5\" fill=\"#1f2937\"/><path d=\"M240 152 v18 M250 152 v18 M274 152 v18 M284 152 v18\" stroke=\"#a16207\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"258\" y=\"110\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c2d12\">hump stores fat</text><text x=\"255\" y=\"200\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">sand: dry, very little rain</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which sponge will keep more water after 3 hours – the open one or the one wrapped in baking paper? Guess first!",
+      "Compare: how is a cactus different from a mango tree? Think about leaves, stem and water.",
+      "Explain: why are desert nights cold? Because …"
+    ],
+    "amy": [
+      "Where is the camel? Point!",
+      "Is the sun hot or cold?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "sand",
+          "cactus",
+          "camel",
+          "hot",
+          "sun",
+          "lizard"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the camels!",
+        "vi": "Chạm vỡ bong bóng có con lạc đà",
+        "target": "camel",
+        "others": [
+          "🌵",
+          "☀️",
+          "🦎",
+          "🐘",
+          "🐟"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "cactus",
+          "camel",
+          "sun",
+          "lizard"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hot or cold?",
+        "vi": "Kéo hình vào giỏ NÓNG hoặc LẠNH",
+        "cats": [
+          {
+            "id": "hot",
+            "label": "hot",
+            "pic": "☀️"
+          },
+          {
+            "id": "cold",
+            "label": "cold",
+            "pic": "❄️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🔥",
+            "label": "fire",
+            "cat": "hot"
+          },
+          {
+            "pic": "🏜️",
+            "label": "desert",
+            "cat": "hot"
+          },
+          {
+            "pic": "🍜",
+            "label": "soup",
+            "cat": "hot"
+          },
+          {
+            "pic": "🧊",
+            "label": "ice",
+            "cat": "cold"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "cold"
+          },
+          {
+            "pic": "⛄",
+            "label": "snowman",
+            "cat": "cold"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🐫",
+            "say": "Walk like a camel! Slow, slow!"
+          },
+          {
+            "pic": "🌵",
+            "say": "Stand tall like a cactus! Arms up!"
+          },
+          {
+            "pic": "☀️",
+            "say": "It's hot! Fan your face!"
+          },
+          {
+            "pic": "🦎",
+            "say": "Run like a lizard! Quick, quick!"
+          },
+          {
+            "pic": "💧",
+            "say": "Drink some water! Gulp, gulp!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "desert",
+          "sand",
+          "dry",
+          "cactus",
+          "camel",
+          "hot",
+          "coldnight",
+          "water",
+          "oasis",
+          "survive",
+          "spine"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Sponge cactus test",
+        "vi": "Chạm theo đúng thứ tự làm thí nghiệm",
+        "steps": [
+          {
+            "pic": "🧽",
+            "t": "Wet two sponges with the same amount of water."
+          },
+          {
+            "pic": "⚖️",
+            "t": "Weigh each sponge and write the numbers."
+          },
+          {
+            "pic": "📜",
+            "t": "Wrap one sponge in baking paper. Leave the other one open."
+          },
+          {
+            "pic": "☀️",
+            "t": "Put both sponges in a sunny place."
+          },
+          {
+            "pic": "⏰",
+            "t": "Weigh them again after 3 hours."
+          },
+          {
+            "pic": "📝",
+            "t": "Compare: which sponge kept more water?"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is a very dry place.",
+            "a": "desert"
+          },
+          {
+            "s": "A ___ stores water in its thick stem.",
+            "a": "cactus"
+          },
+          {
+            "s": "The ___ has a hump on its back.",
+            "a": "camel"
+          },
+          {
+            "s": "Camels drink water at an ___ .",
+            "a": "oasis"
+          },
+          {
+            "s": "Don't touch the sharp ___ on a cactus!",
+            "a": "spine"
+          },
+          {
+            "s": "Deserts are very ___ because there is little rain.",
+            "a": "dry"
+          },
+          {
+            "s": "A cactus can ___ with very little water.",
+            "a": "survive"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Desert explorer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A camel's hump is full of water.",
+            "a": false,
+            "why": "The hump stores fat. The camel uses it for energy."
+          },
+          {
+            "s": "Deserts can be cold at night.",
+            "a": true,
+            "why": "Sand loses its heat fast when the sun goes down."
+          },
+          {
+            "s": "Cactus spines are a kind of leaf.",
+            "a": true,
+            "why": "Thin spines lose less water than big leaves."
+          },
+          {
+            "s": "It rains a lot in the desert.",
+            "a": false,
+            "why": "Deserts get very little rain. That is why they are dry."
+          },
+          {
+            "s": "An oasis is a place with water in the desert.",
+            "a": true,
+            "why": "Trees grow there, and animals come to drink."
+          },
+          {
+            "s": "All deserts are hot.",
+            "a": false,
+            "why": "Antarctica is a cold desert because it gets very little snow or rain."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Desert or not?",
+        "vi": "Cây/con vật này sống ở sa mạc hay không?",
+        "cats": [
+          {
+            "id": "desert",
+            "label": "lives in the desert",
+            "pic": "🏜️"
+          },
+          {
+            "id": "no",
+            "label": "does not live in the desert",
+            "pic": "🌳"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐫",
+            "label": "camel",
+            "cat": "desert"
+          },
+          {
+            "pic": "🌵",
+            "label": "cactus",
+            "cat": "desert"
+          },
+          {
+            "pic": "🦂",
+            "label": "scorpion",
+            "cat": "desert"
+          },
+          {
+            "pic": "🦎",
+            "label": "lizard",
+            "cat": "desert"
+          },
+          {
+            "pic": "🐧",
+            "label": "penguin",
+            "cat": "no"
+          },
+          {
+            "pic": "🐸",
+            "label": "frog",
+            "cat": "no"
+          },
+          {
+            "pic": "🐳",
+            "label": "whale",
+            "cat": "no"
+          },
+          {
+            "pic": "🪷",
+            "label": "lotus",
+            "cat": "no"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "desert",
+          "cactus",
+          "camel",
+          "oasis",
+          "spine",
+          "coldnight"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "sand",
+          "dry",
+          "hot",
+          "camel",
+          "cactus",
+          "water",
+          "desert",
+          "oasis"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Sponge cactus experiment",
+    "kind": "Thí nghiệm khoa học",
+    "time": "20 phút + kiểm tra sau 3 giờ",
+    "materials": [
+      "2 miếng bọt biển rửa chén giống nhau",
+      "Giấy nến (giấy nướng bánh) – giống lớp sáp của xương rồng",
+      "Nước, 1 cốc đong",
+      "Cân nhà bếp",
+      "Dây thun hoặc kẹp",
+      "2 đĩa nhỏ",
+      "Giấy, bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Wet both sponges with the same amount of water. Don't squeeze them.",
+        "vi": "Đổ cùng một lượng nước vào 2 miếng bọt biển, không vắt."
+      },
+      {
+        "en": "Weigh each sponge and write the numbers in your table.",
+        "vi": "Cân từng miếng và ghi số gam vào bảng."
+      },
+      {
+        "en": "Wrap one sponge in baking paper like a cactus skin. Leave the other one open.",
+        "vi": "Bọc kín 1 miếng bằng giấy nến (như vỏ sáp xương rồng), miếng kia để trần."
+      },
+      {
+        "en": "Put both sponges on plates in a sunny, windy place.",
+        "vi": "Đặt 2 miếng lên đĩa ở chỗ có nắng, thoáng gió."
+      },
+      {
+        "en": "After 3 hours, unwrap and weigh them again. Which sponge kept more water?",
+        "vi": "Sau 3 giờ, mở giấy và cân lại. Miếng nào giữ nước nhiều hơn?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 3 cột: \"sponge\" – \"start (g)\" – \"after 3 hours (g)\". Con lấy số đầu trừ số sau để tính mỗi miếng mất bao nhiêu gam nước. Mở rộng: cân thêm lần nữa sau 6 giờ và vẽ biểu đồ cột. Con trả lời: lớp giấy nến giúp miếng bọt biển giống xương rồng ở điểm nào?",
+    "amyExtra": "Amy: đổ nước vào bọt biển (\"Pour, pour!\"), sờ xem miếng nào ướt (wet), miếng nào khô (dry); bắt chước lạc đà đi chậm và đếm \"one, two\" hai miếng bọt biển.",
+    "phrases": [
+      "The open sponge lost ___ grams of water.",
+      "The wrapped sponge kept more water because ___ .",
+      "A cactus is like the ___ sponge."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Không để Amy cắn hoặc ngậm bọt biển. Lau khô nước đổ trên sàn để không trơn ngã. Nếu có cây xương rồng thật, chỉ nhìn – không sờ vào gai.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about deserts.",
+      "A desert is a very dry place with lots of sand and very little water.",
+      "Deserts are hot in the day, but they can have a cold night.",
+      "A cactus can survive in the desert because it stores water in its thick stem.",
+      "Its spines are its leaves, and they help it keep water.",
+      "A camel's hump stores fat, not water!",
+      "I did a sponge experiment with baking paper.",
+      "The wrapped sponge kept more water than the open sponge, just like a cactus.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about the desert.",
+      "The sun is hot.",
+      "This is a camel. Slow, slow!",
+      "Ouch! A cactus!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Cảm lạnh và cúm (Little Doctor) — Colds and flu: thí nghiệm \"hắt hơi\" xịt nước lên giấy có và không có khăn giấy",
+  "plan": [],
+  "log": []
+}

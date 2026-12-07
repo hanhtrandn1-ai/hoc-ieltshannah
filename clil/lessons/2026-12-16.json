@@ -1,0 +1,618 @@
+{
+  "date": "2026-12-16",
+  "dayLabel": "Thứ Tư · 16/12/2026",
+  "strand": "Little Doctor",
+  "topic": "Ears: How do we hear?",
+  "topicVi": "Đôi tai",
+  "session": "1 buổi",
+  "bigQuestion": "How does sound travel into our ears?",
+  "bigQuestionVi": "Âm thanh đi vào tai chúng ta như thế nào?",
+  "clil": {
+    "content": "Âm thanh được tạo ra khi vật rung (vibrate). Rung động truyền qua không khí (và truyền tốt hơn qua dây căng, gỗ, nước) tới tai. Vành tai (outer ear) hứng âm thanh → ống tai → màng nhĩ (eardrum) rung → 3 xương nhỏ xíu (búa, đe, bàn đạp) → ốc tai (cochlea) hình con ốc chứa chất lỏng và tế bào lông → dây thần kinh gửi tín hiệu lên não, não cho ta biết đó là tiếng gì. Âm thanh đập vào bề mặt cứng và dội lại gọi là tiếng vang (echo). Tiếng ồn quá to, kéo dài có thể làm hỏng thính giác – vì vậy có nút bịt tai (earplugs).",
+    "communication": "When I hit the drum, the rice jumped because the drum vibrated. / The sound through the string is louder than the sound through the air. / Workers wear earplugs because the noise is very loud.",
+    "cognition": "Dự đoán điện thoại cốc giấy có nghe được không khi dây chùng / dây căng; so sánh nghe qua dây và nghe qua không khí; quan sát hạt gạo nảy trên \"trống\" khi gõ mạnh – gõ nhẹ; giải thích đường đi của âm thanh vào tai; phân loại âm thanh to / nhỏ.",
+    "culture": "Bác sĩ tai mũi họng (ENT doctor) khám tai bằng đèn soi tai; trẻ sơ sinh ở Việt Nam được sàng lọc thính lực ngay ở bệnh viện. Người khiếm thính dùng máy trợ thính hoặc ngôn ngữ ký hiệu. Quanh ta: trống trường báo giờ vào lớp, tiếng còi xe máy trên phố (tiếng ồn), tiếng vang khi hô trong hang động ở Phong Nha. Không ngoáy tai bằng vật nhọn – tai tự làm sạch."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What vibrates inside your ear?\" / \"Why do we hear an echo in a cave?\" Với Amy: hát bài nhạc cụ, khi nghe to thì dậm chân, khi nghe nhỏ thì đi rón rén.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: How do we hear?",
+        "q": "Dr Binocs how do we hear for kids"
+      },
+      {
+        "label": "SciShow Kids: Sound & vibrations",
+        "q": "SciShow Kids what is sound vibrations"
+      },
+      {
+        "label": "Peekaboo Kidz / Nat Geo Kids: The ear",
+        "q": "Peekaboo Kidz human ear how we hear"
+      },
+      {
+        "label": "Bài hát to – nhỏ (cho Amy)",
+        "q": "loud and quiet song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I hit the drum, the rice jumped because the drum vibrated.",
+      "The sound through the string was louder than the sound through the air.",
+      "I can hear an echo in a big empty room."
+    ],
+    "amy": [
+      "Boom, boom! Loud!",
+      "Shh! Quiet.",
+      "I can hear the bell."
+    ]
+  },
+  "words": [
+    {
+      "id": "ear",
+      "en": "ear",
+      "vi": "tai",
+      "pic": "👂",
+      "level": "both",
+      "ex": "I have two ears.",
+      "def": "The part of your body that hears sounds."
+    },
+    {
+      "id": "eardrum",
+      "en": "eardrum",
+      "vi": "màng nhĩ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 26 H40 V38 H4 Z\" fill=\"#fcd9b6\" stroke=\"#b45309\" stroke-width=\"2\"/><ellipse cx=\"42\" cy=\"32\" rx=\"4\" ry=\"14\" fill=\"#f472b6\" stroke=\"#9d174d\" stroke-width=\"2\"/><path d=\"M50 22 q5 10 0 20 M56 18 q7 14 0 28\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Sound makes my eardrum vibrate.",
+      "def": "A thin skin inside your ear. It moves when sound comes in."
+    },
+    {
+      "id": "sound",
+      "en": "sound",
+      "vi": "âm thanh",
+      "pic": "🔊",
+      "level": "andy",
+      "ex": "Sound travels through the air into my ear.",
+      "def": "Something you hear. It is made when things vibrate."
+    },
+    {
+      "id": "vibrate",
+      "en": "vibrate",
+      "vi": "rung",
+      "pic": "📳",
+      "level": "andy",
+      "ex": "When I hit the drum, it vibrates.",
+      "def": "Move very fast, back and forward, many times."
+    },
+    {
+      "id": "loud",
+      "en": "loud",
+      "vi": "to, ồn",
+      "pic": "📢",
+      "level": "both",
+      "ex": "The drum is loud!",
+      "def": "Making a big sound."
+    },
+    {
+      "id": "quiet",
+      "en": "quiet",
+      "vi": "nhỏ, yên lặng",
+      "pic": "🤫",
+      "level": "both",
+      "ex": "Be quiet, the baby is sleeping.",
+      "def": "Making a very small sound, or no sound."
+    },
+    {
+      "id": "hearing",
+      "en": "hearing",
+      "vi": "thính giác (khả năng nghe)",
+      "pic": "🦻",
+      "level": "andy",
+      "ex": "Very loud music can hurt your hearing.",
+      "def": "Your sense that lets you know about sounds."
+    },
+    {
+      "id": "echo",
+      "en": "echo",
+      "vi": "tiếng vang",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M40 4 H60 V60 H40 Z\" fill=\"#78716c\"/><circle cx=\"10\" cy=\"32\" r=\"6\" fill=\"#fcd9b6\"/><path d=\"M18 24 q5 8 0 16 M26 20 q7 12 0 24\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M36 26 q-4 6 0 12\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M30 14 l-6 0 M26 10 l-4 4 l4 4\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "I shouted in the cave and heard an echo.",
+      "def": "A sound that hits a hard wall and comes back to you."
+    },
+    {
+      "id": "earplugs",
+      "en": "earplugs",
+      "vi": "nút bịt tai",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"10\" y=\"22\" width=\"18\" height=\"26\" rx=\"9\" fill=\"#f97316\"/><rect x=\"36\" y=\"22\" width=\"18\" height=\"26\" rx=\"9\" fill=\"#f97316\"/><path d=\"M28 30 Q32 14 36 30\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "Workers wear earplugs because the machines are noisy.",
+      "def": "Small soft things you put in your ears to stop loud sounds."
+    },
+    {
+      "id": "noise",
+      "en": "noise",
+      "vi": "tiếng ồn",
+      "pic": "🙉",
+      "level": "andy",
+      "ex": "The noise from the street was louder than the TV.",
+      "def": "A loud sound that is not nice to hear."
+    },
+    {
+      "id": "string",
+      "en": "string",
+      "vi": "sợi dây",
+      "pic": "🧶",
+      "level": "andy",
+      "ex": "Sound can travel along a tight string.",
+      "def": "A long thin piece of thread or wool."
+    },
+    {
+      "id": "drum",
+      "en": "drum",
+      "vi": "cái trống",
+      "pic": "🥁",
+      "level": "amy",
+      "ex": "Boom, boom! I play the drum.",
+      "def": "You hit it and it goes boom, boom!"
+    },
+    {
+      "id": "bell",
+      "en": "bell",
+      "vi": "cái chuông",
+      "pic": "🔔",
+      "level": "amy",
+      "ex": "Ring, ring! The bell is ringing.",
+      "def": "It goes ding-dong or ring-ring."
+    },
+    {
+      "id": "cup",
+      "en": "cup",
+      "vi": "cái cốc",
+      "pic": "🥤",
+      "level": "amy",
+      "ex": "Hello! I talk into the cup.",
+      "def": "We drink from it."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Sound on a journey",
+      "paras": [
+        "Every sound starts with a vibration. When you hit a drum, it vibrates very fast.",
+        "The sound travels through the air into your ear. Inside, your eardrum vibrates too, like a tiny drum.",
+        "Tiny bones and the cochlea send a message to your brain. Now you know: it is a drum!",
+        "A loud noise can hurt your hearing, so wear earplugs near loud machines. In a cave, sound comes back: that is an echo."
+      ],
+      "fact": "Doctor fact: The smallest bone in your body is in your ear. It is called the stirrup, and it is smaller than a grain of rice!"
+    },
+    "amy": {
+      "title": "Listen!",
+      "paras": [
+        "This is my ear.",
+        "Boom, boom! The drum is loud.",
+        "Ring, ring! The bell.",
+        "Shh! Quiet."
+      ],
+      "fact": "Ba mẹ gõ trống (bát úp) lúc to lúc nhỏ: to thì Amy giơ tay cao và nói \"Loud!\", nhỏ thì đặt tay lên môi nói \"Quiet!\". Nhắc con không cho đồ vật vào tai."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"How we hear: sound waves go into the ear, the eardrum vibrates, tiny bones and the cochlea send a message to the brain\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eff6ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">How does sound get to my brain?</text><rect x=\"14\" y=\"104\" width=\"30\" height=\"32\" rx=\"4\" fill=\"#ef4444\"/><ellipse cx=\"29\" cy=\"104\" rx=\"15\" ry=\"5\" fill=\"#fecaca\"/><path d=\"M54 106 q6 14 0 28 M66 100 q9 20 0 40 M78 94 q12 26 0 52\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"29\" y=\"160\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">drum</text><text x=\"66\" y=\"172\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">sound waves</text><path d=\"M128 70 C 92 66 90 120 104 140 C 112 156 124 168 132 166 L132 130 L128 70 Z\" fill=\"#fcd9b6\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"112\" y=\"190\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">outer ear</text><rect x=\"130\" y=\"112\" width=\"52\" height=\"16\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"156\" y=\"102\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">ear canal</text><ellipse cx=\"186\" cy=\"120\" rx=\"3\" ry=\"13\" fill=\"#f472b6\" stroke=\"#9d174d\" stroke-width=\"1.5\"/><text x=\"186\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9d174d\">eardrum</text><path d=\"M186 160 L186 136\" stroke=\"#9d174d\" stroke-width=\"1\" fill=\"none\"/><circle cx=\"196\" cy=\"116\" r=\"3.5\" fill=\"#f5f5f4\" stroke=\"#57534e\" stroke-width=\"1.5\"/><circle cx=\"204\" cy=\"122\" r=\"3.5\" fill=\"#f5f5f4\" stroke=\"#57534e\" stroke-width=\"1.5\"/><circle cx=\"212\" cy=\"118\" r=\"3.5\" fill=\"#f5f5f4\" stroke=\"#57534e\" stroke-width=\"1.5\"/><text x=\"214\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#44403c\">tiny bones</text><path d=\"M206 92 L204 112\" stroke=\"#44403c\" stroke-width=\"1\" fill=\"none\"/><circle cx=\"240\" cy=\"120\" r=\"17\" fill=\"#c4b5fd\" stroke=\"#5b21b6\" stroke-width=\"2\"/><path d=\"M240 120 m0 -10 a10 10 0 1 1 -9 6 a6 6 0 1 1 6 -2\" stroke=\"#5b21b6\" stroke-width=\"2\" fill=\"none\"/><text x=\"244\" y=\"160\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#5b21b6\">cochlea</text><path d=\"M256 112 C 272 104 278 92 290 84\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"292\" y=\"120\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">nerve</text><ellipse cx=\"306\" cy=\"70\" rx=\"24\" ry=\"16\" fill=\"#fbcfe8\" stroke=\"#be185d\" stroke-width=\"2\"/><path d=\"M294 66 q6 -8 12 0 q6 8 12 0\" stroke=\"#be185d\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"306\" y=\"46\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be185d\">brain</text><text x=\"170\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">vibrations → eardrum → tiny bones → cochlea → nerve → brain</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: will the cup telephone work if the string is loose? What about when it is tight? Guess first!",
+      "Compare: which is louder – your friend's voice through the string or through the air?",
+      "Explain: why do workers on a building site wear earplugs? Because …"
+    ],
+    "amy": [
+      "Drum or bell? Which one is loud?",
+      "Touch your ears! How many ears have you got?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "ear",
+          "drum",
+          "bell",
+          "cup",
+          "loud",
+          "quiet"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the bells!",
+        "vi": "Chạm vỡ bong bóng có cái chuông",
+        "target": "bell",
+        "others": [
+          "🥁",
+          "👂",
+          "🥤",
+          "🎺",
+          "🎸"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "ear",
+          "drum",
+          "bell",
+          "cup"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Loud or quiet?",
+        "vi": "Kéo hình vào giỏ TO hoặc NHỎ",
+        "cats": [
+          {
+            "id": "loud",
+            "label": "loud",
+            "pic": "📢"
+          },
+          {
+            "id": "quiet",
+            "label": "quiet",
+            "pic": "🤫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🥁",
+            "label": "drum",
+            "cat": "loud"
+          },
+          {
+            "pic": "🚒",
+            "label": "fire engine",
+            "cat": "loud"
+          },
+          {
+            "pic": "🦁",
+            "label": "lion",
+            "cat": "loud"
+          },
+          {
+            "pic": "🐭",
+            "label": "mouse",
+            "cat": "quiet"
+          },
+          {
+            "pic": "🍃",
+            "label": "leaf",
+            "cat": "quiet"
+          },
+          {
+            "pic": "😴",
+            "label": "sleeping baby",
+            "cat": "quiet"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👂",
+            "say": "Touch your ears!"
+          },
+          {
+            "pic": "🥁",
+            "say": "Play the drum! Boom, boom!"
+          },
+          {
+            "pic": "🔔",
+            "say": "Ring the bell! Ring, ring!"
+          },
+          {
+            "pic": "🤫",
+            "say": "Shh! Be quiet. Tiptoe, tiptoe."
+          },
+          {
+            "pic": "🙉",
+            "say": "Cover your ears!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "ear",
+          "eardrum",
+          "sound",
+          "vibrate",
+          "loud",
+          "quiet",
+          "hearing",
+          "echo",
+          "earplugs",
+          "noise",
+          "string"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How we hear",
+        "vi": "Chạm theo đúng thứ tự đường đi của âm thanh",
+        "steps": [
+          {
+            "pic": "🥁",
+            "t": "Something vibrates and makes a sound."
+          },
+          {
+            "pic": "〰️",
+            "t": "The sound travels through the air."
+          },
+          {
+            "pic": "👂",
+            "t": "The outer ear catches the sound."
+          },
+          {
+            "pic": "📳",
+            "t": "The eardrum vibrates."
+          },
+          {
+            "pic": "🐌",
+            "t": "Tiny bones and the cochlea pass on the message."
+          },
+          {
+            "pic": "🧠",
+            "t": "A nerve sends the message to the brain."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "When I hit the drum, it starts to ___ .",
+            "a": "vibrate"
+          },
+          {
+            "s": "Inside my ear, the ___ moves like a tiny drum.",
+            "a": "eardrum"
+          },
+          {
+            "s": "I shouted in the cave and heard an ___ .",
+            "a": "echo"
+          },
+          {
+            "s": "Workers wear ___ because the machines are loud.",
+            "a": "earplugs"
+          },
+          {
+            "s": "Sound can travel along a tight ___ .",
+            "a": "string"
+          },
+          {
+            "s": "Be ___ , the baby is sleeping.",
+            "a": "quiet"
+          },
+          {
+            "s": "Very loud music can hurt your ___ .",
+            "a": "hearing"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Sound is made when things vibrate.",
+            "a": true,
+            "why": "A drum, a bell and your voice all vibrate to make sound."
+          },
+          {
+            "s": "The eardrum is outside your ear.",
+            "a": false,
+            "why": "It is inside, at the end of the ear canal."
+          },
+          {
+            "s": "Sound can travel along a tight string.",
+            "a": true,
+            "why": "That is how the cup telephone works."
+          },
+          {
+            "s": "An echo is a sound that bounces back from a hard wall.",
+            "a": true,
+            "why": "Hard walls in a cave or an empty room send the sound back."
+          },
+          {
+            "s": "It is a good idea to put a pencil in your ear to clean it.",
+            "a": false,
+            "why": "Sharp things can hurt the eardrum. Ears clean themselves."
+          },
+          {
+            "s": "Very loud noise for a long time can hurt your hearing.",
+            "a": true,
+            "why": "That is why people wear earplugs near loud machines."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Loud or quiet?",
+        "vi": "Âm thanh này to hay nhỏ?",
+        "cats": [
+          {
+            "id": "loud",
+            "label": "loud",
+            "pic": "📢"
+          },
+          {
+            "id": "quiet",
+            "label": "quiet",
+            "pic": "🤫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "✈️",
+            "label": "aeroplane",
+            "cat": "loud"
+          },
+          {
+            "pic": "🚨",
+            "label": "siren",
+            "cat": "loud"
+          },
+          {
+            "pic": "⛈️",
+            "label": "thunder",
+            "cat": "loud"
+          },
+          {
+            "pic": "🏍️",
+            "label": "motorbike horn",
+            "cat": "loud"
+          },
+          {
+            "pic": "🤫",
+            "label": "whisper",
+            "cat": "quiet"
+          },
+          {
+            "pic": "🐈",
+            "label": "cat walking",
+            "cat": "quiet"
+          },
+          {
+            "pic": "⏱️",
+            "label": "clock ticking",
+            "cat": "quiet"
+          },
+          {
+            "pic": "🍂",
+            "label": "falling leaf",
+            "cat": "quiet"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "ear",
+          "eardrum",
+          "echo",
+          "earplugs",
+          "sound",
+          "noise"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "ear",
+          "sound",
+          "loud",
+          "quiet",
+          "echo",
+          "noise",
+          "string",
+          "hearing"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Cup telephone and rice drum",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "2 cốc giấy",
+      "1 sợi dây len hoặc dây cước dài 3–5 m",
+      "1 cây tăm hoặc kẹp giấy (giữ đầu dây)",
+      "1 cái bát (tô)",
+      "Màng bọc thực phẩm và 1 sợi chun (dây thun)",
+      "Vài hạt gạo",
+      "1 cái thìa hoặc nồi nhỏ để gõ",
+      "Thước dây, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Make a small hole in the bottom of each cup. Put the string through and tie it to a toothpick inside.",
+        "vi": "Ba mẹ dùi lỗ nhỏ ở đáy mỗi cốc, luồn dây vào và buộc vào tăm ở trong cốc."
+      },
+      {
+        "en": "Walk apart until the string is tight. One person talks into a cup, the other listens.",
+        "vi": "Hai người đi xa nhau đến khi dây căng. Một người nói vào cốc, người kia áp cốc vào tai nghe."
+      },
+      {
+        "en": "Now make the string loose. Predict, then test: can you still hear?",
+        "vi": "Giờ để dây chùng. Đoán trước rồi thử: còn nghe được không?"
+      },
+      {
+        "en": "Make a drum: put cling film tight over the bowl and hold it with a rubber band. Put some rice on top.",
+        "vi": "Làm trống: bọc màng thực phẩm thật căng lên miệng bát, giữ bằng chun, rắc vài hạt gạo lên trên."
+      },
+      {
+        "en": "Bang a pot near the drum, softly and then loudly. Watch the rice jump!",
+        "vi": "Gõ nồi gần \"trống\", lúc nhẹ lúc mạnh. Quan sát hạt gạo nảy lên!"
+      },
+      {
+        "en": "Tap the cling film gently. The film vibrates – just like your eardrum.",
+        "vi": "Gõ nhẹ lên màng bọc – màng rung giống màng nhĩ của con."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"Điện thoại cốc giấy\": cột độ dài dây (1 m, 2 m, 3 m…) – dây căng hay chùng – \"đoán\" – \"nghe rõ: có / không\". Đo bằng thước dây. Bảng 2 \"Trống gạo\": gõ nhẹ / gõ mạnh – đếm số hạt gạo bị nảy ra khỏi màng. Con trả lời: gõ mạnh thì hạt gạo nảy nhiều hơn bao nhiêu hạt? Vì sao?",
+    "amyExtra": "Amy: nói \"Hello, Andy!\" vào cốc và áp cốc vào tai nghe anh trả lời; gõ trống to (\"Loud!\") rồi nhỏ (\"Quiet!\"); đếm hạt gạo cùng anh \"one, two, three…\".",
+    "phrases": [
+      "When the string was tight, I could hear ___ .",
+      "When I banged the pot loudly, ___ grains of rice jumped.",
+      "The sound through the string was ___ than the sound through the air."
+    ],
+    "safety": "Ba mẹ dùi lỗ cốc bằng vật nhọn, không để trẻ tự làm. Hạt gạo, tăm và chun nhỏ – không để Amy cho vào miệng, mũi, tai. Không hét hoặc gõ quá to sát tai ai; khi nói vào cốc giấy chỉ nói bình thường. Dây dài: không quấn quanh cổ, cất ngay sau khi chơi.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about ears and how we hear.",
+      "Every sound starts when something vibrates.",
+      "The sound travels through the air into my ear.",
+      "Inside my ear, the eardrum vibrates like a tiny drum, and a nerve sends a message to my brain.",
+      "I made a cup telephone with two paper cups and a long string.",
+      "When the string was tight, I could hear my mum, but when it was loose, I couldn't.",
+      "Then I made a rice drum, and the rice jumped when I banged a pot loudly.",
+      "Loud noise can hurt our hearing, so workers wear earplugs.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about ears.",
+      "This is my ear.",
+      "Boom, boom! The drum is loud.",
+      "Shh! Quiet.",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Review day 1: Science show — Ngày ôn tập 1: Trình diễn khoa học (chọn thí nghiệm yêu thích và biểu diễn cho cả nhà)",
+  "plan": [],
+  "log": []
+}

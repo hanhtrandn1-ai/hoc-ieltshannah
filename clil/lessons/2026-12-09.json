@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-09",
+  "dayLabel": "Thứ Tư · 09/12/2026",
+  "strand": "Earth Scientist",
+  "topic": "Earthquakes",
+  "topicVi": "Động đất",
+  "session": "1 buổi",
+  "bigQuestion": "Why does the ground shake?",
+  "bigQuestionVi": "Vì sao mặt đất lại rung lắc?",
+  "clil": {
+    "content": "Lớp vỏ ngoài của Trái Đất không liền một khối mà chia thành nhiều mảng rất lớn (plates). Các mảng di chuyển cực chậm – chỉ vài cm mỗi năm, gần bằng tốc độ móng tay mọc. Có lúc hai mảng kẹt vào nhau, lực dồn lại, rồi đột ngột trượt đi: năng lượng lan ra thành sóng làm mặt đất rung lắc – đó là động đất. Động đất mạnh có thể làm nứt đường, đổ nhà. Kỹ sư xây nhà chống động đất bằng móng rộng, khung có hình tam giác và vật liệu chắc. Khi có động đất: Drop – Cover – Hold on (cúi xuống, núp dưới bàn chắc, che đầu và bám chặt), tránh xa cửa kính.",
+    "communication": "When the plates move, the ground shakes. / The tower with a wide base was stronger than the tall thin tower. / We hide under a strong table because it keeps us safe.",
+    "cognition": "Dự đoán tháp nào đổ trước khi lắc khay thạch; đo chiều cao tháp và bấm giờ tháp đứng được bao lâu; so sánh tháp hình vuông với tháp có tam giác và móng rộng; giải thích vì sao núp dưới bàn an toàn; phân loại việc nên làm / không nên làm khi có động đất.",
+    "culture": "Ở Việt Nam thường chỉ có động đất nhỏ, ví dụ ở Kon Tum, Sơn La, Điện Biên – nhiều lúc người dân chỉ thấy bàn ghế rung nhẹ. Nhật Bản có rất nhiều động đất nên học sinh tập diễn tập \"Drop, cover, hold on\" ở trường và nhà cao tầng được thiết kế để rung mà không đổ. Đội cứu hộ, lính cứu hỏa và bác sĩ cùng nhau giúp người dân sau động đất."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ, tránh video có cảnh người bị thương. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What moves under the ground?\" / \"What should you do in an earthquake?\" Với Amy: hát và lắc người theo bài hát, khi nhạc dừng thì đứng im.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Earthquakes",
+        "q": "Dr Binocs earthquake for kids"
+      },
+      {
+        "label": "SciShow Kids: Why the ground shakes",
+        "q": "SciShow Kids earthquakes"
+      },
+      {
+        "label": "National Geographic Kids: Earthquake facts",
+        "q": "National Geographic Kids earthquakes facts"
+      },
+      {
+        "label": "Bài hát lắc lư (cho Amy)",
+        "q": "shake your sillies out song for kids"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When the plates move, the ground shakes.",
+      "The tower with a wide base was stronger than the tall thin tower.",
+      "We hide under a strong table because it keeps us safe."
+    ],
+    "amy": [
+      "Shake, shake, shake!",
+      "Stop!",
+      "Under the table!"
+    ]
+  },
+  "words": [
+    {
+      "id": "earthquake",
+      "en": "earthquake",
+      "vi": "động đất",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"44\" width=\"56\" height=\"16\" fill=\"#a16207\"/><path d=\"M32 44 L28 50 L34 54 L30 60\" stroke=\"#1f2937\" stroke-width=\"2.5\" fill=\"none\"/><rect x=\"20\" y=\"22\" width=\"22\" height=\"22\" fill=\"#fde68a\" transform=\"rotate(-8 31 33)\"/><path d=\"M16 24 L31 10 L46 22 Z\" fill=\"#dc2626\" transform=\"rotate(-8 31 17)\"/><path d=\"M6 20 q3 -3 6 0 t6 0 M46 34 q3 -3 6 0 t6 0\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "When the ground suddenly shakes because huge plates under it move.",
+      "ex": "The earthquake made the house shake."
+    },
+    {
+      "id": "ground",
+      "en": "ground",
+      "vi": "mặt đất",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"20\" width=\"56\" height=\"6\" fill=\"#22c55e\"/><rect x=\"4\" y=\"26\" width=\"56\" height=\"14\" fill=\"#a16207\"/><rect x=\"4\" y=\"40\" width=\"56\" height=\"18\" fill=\"#78350f\"/><circle cx=\"18\" cy=\"34\" r=\"2.5\" fill=\"#d6d3d1\"/><circle cx=\"44\" cy=\"48\" r=\"3\" fill=\"#d6d3d1\"/><path d=\"M30 20 v-10 M30 14 l-5 -4 M30 12 l5 -4\" stroke=\"#16a34a\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "The land under our feet.",
+      "ex": "The ground started to shake."
+    },
+    {
+      "id": "shake",
+      "en": "shake",
+      "vi": "rung, lắc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"20\" y=\"30\" width=\"24\" height=\"24\" fill=\"#fde68a\"/><path d=\"M14 30 L32 14 L50 30 Z\" fill=\"#dc2626\"/><rect x=\"28\" y=\"42\" width=\"8\" height=\"12\" fill=\"#92400e\"/><path d=\"M4 26 q3 -4 6 0 t6 0 M48 42 q3 -4 6 0 t6 0 M4 44 q3 -4 6 0 t6 0\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "both",
+      "def": "Move quickly from side to side or up and down.",
+      "ex": "Shake, shake, shake!"
+    },
+    {
+      "id": "crack",
+      "en": "crack",
+      "vi": "vết nứt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"16\" width=\"56\" height=\"34\" rx=\"3\" fill=\"#9ca3af\"/><path d=\"M30 16 L24 26 L34 32 L26 42 L32 50\" stroke=\"#1f2937\" stroke-width=\"3.5\" fill=\"none\" stroke-linejoin=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A long thin line where something has broken.",
+      "ex": "There is a big crack in the road."
+    },
+    {
+      "id": "plate",
+      "en": "plate",
+      "vi": "mảng (vỏ Trái Đất)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"22\" width=\"28\" height=\"24\" fill=\"#b45309\"/><rect x=\"32\" y=\"22\" width=\"28\" height=\"24\" fill=\"#78350f\"/><path d=\"M8 34 H24 M20 30 L24 34 L20 38 M56 34 H40 M44 30 L40 34 L44 38\" stroke=\"#ffffff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A huge piece of the Earth's outside layer. Plates move very slowly.",
+      "ex": "Two plates pushed and slipped."
+    },
+    {
+      "id": "building",
+      "en": "building",
+      "vi": "tòa nhà",
+      "pic": "🏢",
+      "level": "andy",
+      "def": "A house, school or tower with walls and a roof.",
+      "ex": "Tall buildings can shake in an earthquake."
+    },
+    {
+      "id": "safe",
+      "en": "safe",
+      "vi": "an toàn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"18\" width=\"52\" height=\"6\" rx=\"2\" fill=\"#a16207\"/><rect x=\"8\" y=\"24\" width=\"5\" height=\"32\" fill=\"#a16207\"/><rect x=\"51\" y=\"24\" width=\"5\" height=\"32\" fill=\"#a16207\"/><circle cx=\"28\" cy=\"38\" r=\"6\" fill=\"#fcd9b6\"/><path d=\"M22 34 q6 -8 12 0\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\"/><ellipse cx=\"32\" cy=\"50\" rx=\"10\" ry=\"5\" fill=\"#2563eb\"/><path d=\"M50 4 l4 4 l8 -8\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" transform=\"translate(-4 6)\"/></svg>",
+      "level": "both",
+      "def": "Not in danger. Nothing can hurt you.",
+      "ex": "I am safe under the table."
+    },
+    {
+      "id": "strong",
+      "en": "strong",
+      "vi": "chắc chắn, khỏe",
+      "pic": "💪",
+      "level": "andy",
+      "def": "Not easy to break or knock down.",
+      "ex": "The tower with triangles was stronger."
+    },
+    {
+      "id": "tremble",
+      "en": "tremble",
+      "vi": "run rẩy, rung nhẹ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 52 Q12 26 32 22 Q52 26 50 52 Z\" fill=\"#f87171\"/><ellipse cx=\"32\" cy=\"53\" rx=\"20\" ry=\"4\" fill=\"#fecaca\"/><path d=\"M6 30 q2 -4 4 0 t4 0 M50 30 q2 -4 4 0 t4 0 M6 42 q2 -4 4 0 t4 0 M50 42 q2 -4 4 0 t4 0\" stroke=\"#7f1d1d\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "Shake a little, again and again.",
+      "ex": "The jelly trembled when I tapped the tray."
+    },
+    {
+      "id": "rescue",
+      "en": "rescue",
+      "vi": "cứu hộ",
+      "pic": "🚑",
+      "level": "andy",
+      "def": "Help someone get out of danger.",
+      "ex": "Rescue workers helped the people."
+    },
+    {
+      "id": "triangle",
+      "en": "triangle",
+      "vi": "hình tam giác",
+      "pic": "🔺",
+      "level": "andy",
+      "def": "A shape with three sides. It makes towers strong.",
+      "ex": "Engineers use triangles to make buildings strong."
+    },
+    {
+      "id": "house",
+      "en": "house",
+      "vi": "ngôi nhà",
+      "pic": "🏠",
+      "level": "amy",
+      "def": "A building where a family lives.",
+      "ex": "This is my house."
+    },
+    {
+      "id": "table",
+      "en": "table",
+      "vi": "cái bàn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"22\" width=\"52\" height=\"7\" rx=\"2\" fill=\"#a16207\"/><rect x=\"10\" y=\"29\" width=\"5\" height=\"27\" fill=\"#92400e\"/><rect x=\"49\" y=\"29\" width=\"5\" height=\"27\" fill=\"#92400e\"/><circle cx=\"40\" cy=\"16\" r=\"5\" fill=\"#ef4444\"/><rect x=\"18\" y=\"12\" width=\"12\" height=\"10\" rx=\"2\" fill=\"#3b82f6\"/></svg>",
+      "level": "amy",
+      "def": "We eat and draw on it. It has four legs.",
+      "ex": "Under the table!"
+    },
+    {
+      "id": "block",
+      "en": "block",
+      "vi": "khối gỗ (đồ chơi)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 24 L32 14 L50 24 L32 34 Z\" fill=\"#fde047\"/><path d=\"M14 24 L32 34 L32 56 L14 46 Z\" fill=\"#ef4444\"/><path d=\"M50 24 L32 34 L32 56 L50 46 Z\" fill=\"#3b82f6\"/></svg>",
+      "level": "amy",
+      "def": "A toy cube. You can build a tower with it.",
+      "ex": "One block, two blocks, a tower!"
+    },
+    {
+      "id": "jelly",
+      "en": "jelly",
+      "vi": "thạch rau câu",
+      "pic": "🍮",
+      "level": "amy",
+      "def": "A soft, wobbly food. It shakes!",
+      "ex": "The jelly wobbles."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "When the ground shakes",
+      "paras": [
+        "The ground under our feet is not one big piece. It is made of huge pieces called plates.",
+        "The plates move very slowly. Sometimes they get stuck and then suddenly slip. The ground starts to shake. This is an earthquake.",
+        "A big earthquake can crack roads and break buildings. Strong buildings have a wide base and triangles.",
+        "In an earthquake, hide under a strong table to stay safe. Rescue workers help people afterwards."
+      ],
+      "fact": "Science fact: The Earth's plates move about as fast as your fingernails grow – only a few centimetres a year!"
+    },
+    "amy": {
+      "title": "Shake and stop",
+      "paras": [
+        "This is a house.",
+        "Shake, shake, shake!",
+        "Under the table.",
+        "I am safe!"
+      ],
+      "fact": "Chơi trò \"Shake and stop\": ba mẹ hô \"Shake!\" thì Amy lắc người, hô \"Stop!\" thì đứng im; hô \"Under the table!\" thì con chui xuống gầm bàn và ôm đầu. Nói nhẹ nhàng để con thấy vui, không sợ."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Two plates under the ground push and slip, the ground shakes and buildings tremble\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fefce8\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">Why does the ground shake?</text><text x=\"170\" y=\"46\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">the ground shakes</text><path d=\"M150 58 q5 -5 10 0 t10 0 t10 0 t10 0\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M150 72 q5 -5 10 0 t10 0 t10 0 t10 0\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M150 86 q5 -5 10 0 t10 0 t10 0 t10 0\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\"/><rect x=\"62\" y=\"76\" width=\"38\" height=\"28\" fill=\"#fde68a\"/><path d=\"M56 76 L81 56 L106 76 Z\" fill=\"#dc2626\"/><rect x=\"76\" y=\"88\" width=\"10\" height=\"16\" fill=\"#92400e\"/><rect x=\"232\" y=\"50\" width=\"32\" height=\"54\" fill=\"#93c5fd\"/><rect x=\"238\" y=\"58\" width=\"8\" height=\"8\" fill=\"#ffffff\"/><rect x=\"250\" y=\"58\" width=\"8\" height=\"8\" fill=\"#ffffff\"/><rect x=\"238\" y=\"74\" width=\"8\" height=\"8\" fill=\"#ffffff\"/><rect x=\"250\" y=\"74\" width=\"8\" height=\"8\" fill=\"#ffffff\"/><rect x=\"20\" y=\"104\" width=\"300\" height=\"6\" fill=\"#22c55e\"/><rect x=\"20\" y=\"110\" width=\"150\" height=\"80\" fill=\"#b45309\"/><rect x=\"170\" y=\"110\" width=\"150\" height=\"80\" fill=\"#78350f\"/><path d=\"M170 104 L164 114 L174 122 L166 132\" stroke=\"#1f2937\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M45 150 H120 M110 142 L120 150 L110 158\" stroke=\"#ffffff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M295 150 H220 M230 142 L220 150 L230 158\" stroke=\"#ffffff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M170 156 l4 8 l9 1 l-7 6 l2 9 l-8 -5 l-8 5 l2 -9 l-7 -6 l9 -1 Z\" fill=\"#facc15\"/><text x=\"95\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">plate</text><text x=\"245\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">plate</text><text x=\"170\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">Plates get stuck, then slip suddenly = earthquake</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: when you shake the jelly, will the tall thin tower or the short wide tower fall first? Guess first!",
+      "Compare: which tower is stronger – a tower with squares or a tower with triangles?",
+      "Explain: why should you hide under a strong table in an earthquake? Because …"
+    ],
+    "amy": [
+      "Shake the jelly! Did the tower fall?",
+      "Big tower or small tower? Which one falls?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "shake",
+          "house",
+          "table",
+          "safe",
+          "block",
+          "jelly"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the blocks!",
+        "vi": "Chạm vỡ bong bóng có khối gỗ",
+        "target": "block",
+        "others": [
+          "🏠",
+          "🍮",
+          "🧸",
+          "⚽",
+          "🚗"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "house",
+          "table",
+          "block",
+          "jelly"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hard or soft?",
+        "vi": "Kéo hình vào giỏ CỨNG hoặc MỀM",
+        "cats": [
+          {
+            "id": "hard",
+            "label": "hard",
+            "pic": "🪨"
+          },
+          {
+            "id": "soft",
+            "label": "soft",
+            "pic": "🧸"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧱",
+            "label": "brick",
+            "cat": "hard"
+          },
+          {
+            "pic": "🪨",
+            "label": "rock",
+            "cat": "hard"
+          },
+          {
+            "pic": "🪑",
+            "label": "chair",
+            "cat": "hard"
+          },
+          {
+            "pic": "🍮",
+            "label": "jelly",
+            "cat": "soft"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy",
+            "cat": "soft"
+          },
+          {
+            "pic": "🧽",
+            "label": "sponge",
+            "cat": "soft"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "💃",
+            "say": "Shake, shake, shake your body!"
+          },
+          {
+            "pic": "✋",
+            "say": "Stop! Freeze!"
+          },
+          {
+            "pic": "⬇️",
+            "say": "Drop down to the floor!"
+          },
+          {
+            "pic": "🙆",
+            "say": "Cover your head!"
+          },
+          {
+            "pic": "🪑",
+            "say": "Hold on to the table leg!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! You are safe!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "earthquake",
+          "ground",
+          "shake",
+          "crack",
+          "plate",
+          "building",
+          "safe",
+          "strong",
+          "tremble",
+          "rescue",
+          "triangle"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "What happens in an earthquake?",
+        "vi": "Chạm theo đúng thứ tự xảy ra động đất",
+        "steps": [
+          {
+            "pic": "🌍",
+            "t": "Huge plates under the ground push slowly."
+          },
+          {
+            "pic": "🔒",
+            "t": "The plates get stuck."
+          },
+          {
+            "pic": "⚡",
+            "t": "Suddenly the plates slip."
+          },
+          {
+            "pic": "〰️",
+            "t": "Waves of shaking move through the ground."
+          },
+          {
+            "pic": "🏚️",
+            "t": "The ground shakes and buildings tremble."
+          },
+          {
+            "pic": "🚑",
+            "t": "Rescue workers help people."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "An ___ makes the ground shake.",
+            "a": "earthquake"
+          },
+          {
+            "s": "Each huge piece of the Earth's outside is called a ___ .",
+            "a": "plate"
+          },
+          {
+            "s": "The earthquake made a big ___ in the road.",
+            "a": "crack"
+          },
+          {
+            "s": "A tower with triangles is more ___ .",
+            "a": "strong"
+          },
+          {
+            "s": "Hide under a strong table to stay ___ .",
+            "a": "safe"
+          },
+          {
+            "s": "After the earthquake, ___ workers helped people.",
+            "a": "rescue"
+          },
+          {
+            "s": "Tall ___ can shake in an earthquake.",
+            "a": "building"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Earth scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "The plates under the ground move very slowly.",
+            "a": true,
+            "why": "They move only a few centimetres a year."
+          },
+          {
+            "s": "An earthquake can happen when plates suddenly slip.",
+            "a": true,
+            "why": "The plates get stuck, then slip, and the ground shakes."
+          },
+          {
+            "s": "In an earthquake, you should stand near a window.",
+            "a": false,
+            "why": "Glass can break. Hide under a strong table away from windows."
+          },
+          {
+            "s": "A wide base makes a tower stronger.",
+            "a": true,
+            "why": "A wide base keeps the tower steady when it shakes."
+          },
+          {
+            "s": "Earthquakes only happen in the sea.",
+            "a": false,
+            "why": "They happen on land and under the sea."
+          },
+          {
+            "s": "Triangles help make buildings strong.",
+            "a": true,
+            "why": "A triangle keeps its shape when you push it."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Safe or not safe?",
+        "vi": "Khi có động đất: việc này an toàn hay không an toàn?",
+        "cats": [
+          {
+            "id": "safe",
+            "label": "safe",
+            "pic": "✅"
+          },
+          {
+            "id": "unsafe",
+            "label": "not safe",
+            "pic": "❌"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🪑",
+            "label": "hide under a strong table",
+            "cat": "safe"
+          },
+          {
+            "pic": "🙆",
+            "label": "cover your head",
+            "cat": "safe"
+          },
+          {
+            "pic": "✊",
+            "label": "hold on",
+            "cat": "safe"
+          },
+          {
+            "pic": "🌳",
+            "label": "outside, far from buildings",
+            "cat": "safe"
+          },
+          {
+            "pic": "🪟",
+            "label": "stand near a window",
+            "cat": "unsafe"
+          },
+          {
+            "pic": "🛗",
+            "label": "use the lift",
+            "cat": "unsafe"
+          },
+          {
+            "pic": "🏃",
+            "label": "run down the stairs while it shakes",
+            "cat": "unsafe"
+          },
+          {
+            "pic": "💡",
+            "label": "stand under a hanging lamp",
+            "cat": "unsafe"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "earthquake",
+          "crack",
+          "plate",
+          "building",
+          "strong",
+          "rescue"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "shake",
+          "crack",
+          "plate",
+          "ground",
+          "safe",
+          "strong",
+          "rescue",
+          "building"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Jelly earthquake tray",
+    "kind": "Thí nghiệm khoa học",
+    "time": "35–40 phút (ba mẹ nấu thạch trước 2 giờ)",
+    "materials": [
+      "1 khay nhựa hoặc hộp nông",
+      "1 gói bột rau câu (ba mẹ nấu và để nguội, đông trong tủ lạnh)",
+      "20–30 cây tăm (ba mẹ bẻ bớt đầu nhọn) hoặc que kem nhỏ",
+      "Kẹo dẻo marshmallow hoặc đất nặn viên nhỏ",
+      "Điện thoại bấm giờ",
+      "Thước kẻ, giấy và bút ghi kết quả",
+      "Khối gỗ / Lego cho Amy"
+    ],
+    "steps": [
+      {
+        "en": "Build a square tower with toothpicks and marshmallows.",
+        "vi": "Xây 1 tháp hình vuông bằng tăm và kẹo dẻo."
+      },
+      {
+        "en": "Build a second tower with triangles and a wide base.",
+        "vi": "Xây tháp thứ hai có hình tam giác và móng rộng."
+      },
+      {
+        "en": "Measure each tower with a ruler. Put both towers on the jelly.",
+        "vi": "Đo chiều cao mỗi tháp bằng thước, đặt cả hai lên mặt thạch."
+      },
+      {
+        "en": "Predict which tower will fall first. Then shake the tray gently.",
+        "vi": "Đoán tháp nào đổ trước, rồi lắc khay nhẹ nhàng."
+      },
+      {
+        "en": "Shake harder and count the seconds. Which tower stands longer?",
+        "vi": "Lắc mạnh hơn và đếm giây: tháp nào đứng được lâu hơn?"
+      },
+      {
+        "en": "Make the weak tower stronger and test it again.",
+        "vi": "Sửa tháp yếu cho chắc hơn rồi thử lại."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 4 cột: \"tháp\" – \"cao (cm)\" – \"số tăm\" – \"đứng được bao nhiêu giây\". Thử mỗi tháp 3 lần, ghi lại, khoanh tròn lần lâu nhất. Con trả lời: tháp tam giác đứng lâu hơn tháp vuông bao nhiêu giây?",
+    "amyExtra": "Amy: xây tháp khối gỗ trên bàn, ba mẹ lắc bàn nhẹ và hô \"Shake, shake… Stop!\"; chạm vào thạch xem nó rung rinh (\"Wobble, wobble!\"); tập \"Drop, cover, hold on\" dưới gầm bàn cùng anh.",
+    "phrases": [
+      "The tower with triangles stood for ___ seconds.",
+      "The ___ tower fell first because it was tall and thin.",
+      "My tower is ___ cm tall."
+    ],
+    "safety": "Ba mẹ nấu thạch (nước nóng), các con không tự làm. Tăm nhọn: ba mẹ bẻ bớt đầu nhọn và ngồi cạnh Andy; Amy chơi khối gỗ, không dùng tăm. Kẹo dẻo nhỏ có thể gây hóc – Amy chỉ ăn khi ngồi yên có người lớn bên cạnh. Lắc khay trên bàn thấp, không lắc bàn ghế thật mạnh.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about earthquakes.",
+      "The ground is made of huge plates, and they move very slowly.",
+      "When the plates get stuck and suddenly slip, the ground shakes.",
+      "A big earthquake can crack roads and break buildings.",
+      "I made a jelly earthquake tray and built two towers.",
+      "When I shook the tray, the square tower fell first.",
+      "The tower with triangles and a wide base was stronger than the square tower.",
+      "In an earthquake, we hide under a strong table because it keeps us safe.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about earthquakes.",
+      "The jelly shakes!",
+      "My block tower fell down.",
+      "Under the table! I am safe!",
+      "Thank you!"
+    ]
+  },
+  "next": "Skin: My body's raincoat (Little Doctor) — Làn da: áo mưa của cơ thể, in hình bằng ánh nắng",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,651 @@
+{
+  "date": "2026-12-27",
+  "dayLabel": "Chủ Nhật · 27/12/2026",
+  "strand": "Review & Science Show",
+  "topic": "Review day 2: Science show",
+  "topicVi": "Ngày ôn tập 2: Trình diễn khoa học",
+  "session": "1 buổi",
+  "bigQuestion": "What was your favourite discovery this time?",
+  "bigQuestionVi": "Phát hiện khoa học nào con thích nhất trong đợt vừa rồi?",
+  "clil": {
+    "content": "Ôn lại 9 chủ đề (18–26/12): Mặt Trời (ngôi sao gần nhất, cho ánh sáng, nhiệt, năng lượng); cái mũi (không khí vào lỗ mũi, mũi gửi tín hiệu mùi lên não); ngày và đêm (Trái Đất tự quay, phía hướng về Mặt Trời là ngày); cái lưỡi (ngọt, mặn, chua, đắng; nước bọt giúp nếm; khứu giác giúp cảm nhận hương vị); các mùa (trục Trái Đất nghiêng khi quay quanh Mặt Trời); cơ bắp (cơ co lại kéo xương, cơ tim không bao giờ nghỉ); các vì sao và chòm sao (sao là những mặt trời ở rất xa, chòm sao là hình do sao tạo thành); khớp xương (nơi hai xương gặp nhau, khớp gối và khuỷu tay gập như bản lề); Sao Hỏa (hành tinh đỏ, lạnh, không có ô-xy, xe tự hành khám phá).",
+    "communication": "My favourite experiment was … because … / First, I … Then, I … Finally, I … / I predicted … and I found that … / The … was brighter/faster/farther than the …",
+    "cognition": "Nhớ lại và chọn thí nghiệm yêu thích; dự đoán – làm lại – so sánh với lần trước; trình bày theo thứ tự First / Then / Finally; giải thích bằng because; phân loại từ vựng theo chủ đề Cơ thể / Vũ trụ; trả lời đố vui đúng/sai trộn tất cả chủ đề.",
+    "culture": "Nhà khoa học thật luôn làm lại thí nghiệm để kiểm tra kết quả và chia sẻ cho người khác – giống hội chợ khoa học (science fair) ở trường. Hôm nay Chủ Nhật cả nhà là khán giả: ông bà, ba mẹ vỗ tay và đặt 1 câu hỏi cho \"nhà khoa học nhí\"."
+  },
+  "video": {
+    "note": "Ba mẹ cho các con chọn 1 chủ đề yêu thích, bấm ô tìm kiếm và chọn 1 video 3–6 phút (có thể xem lại video cũ). Lần 2 dừng lại hỏi: \"What do you remember about this?\" / \"Which experiment did we do for this topic?\" Với Amy: hát bài ngôi sao và làm tay lấp lánh.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Day and night",
+        "q": "Dr Binocs day and night for kids"
+      },
+      {
+        "label": "SciShow Kids: Muscles & joints",
+        "q": "SciShow Kids how muscles and bones work together"
+      },
+      {
+        "label": "Nat Geo Kids: Mars",
+        "q": "National Geographic Kids Mars for kids"
+      },
+      {
+        "label": "Bài hát ngôi sao (cho Amy)",
+        "q": "twinkle twinkle little star Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My favourite experiment was the Mars rover because I could measure how far it went.",
+      "When I pinched my nose, the apple and the potato tasted the same.",
+      "First, I shone the torch on the ball. Then, I turned the ball. Finally, I saw day and night."
+    ],
+    "amy": [
+      "I like stars!",
+      "Sniff, sniff! Lemon!",
+      "Look at my show!"
+    ]
+  },
+  "words": [
+    {
+      "id": "energy",
+      "en": "energy",
+      "vi": "năng lượng",
+      "pic": "⚡",
+      "level": "andy",
+      "def": "The power to make things move, grow, get warm or light up.",
+      "ex": "The Sun gives us light and heat energy."
+    },
+    {
+      "id": "nostril",
+      "en": "nostril",
+      "vi": "lỗ mũi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 6 C26 20 18 34 14 44 C12 52 20 56 26 52 C28 56 36 56 38 52 C44 56 52 52 50 44 C46 34 38 20 32 6 Z\" fill=\"#fcd9b6\" stroke=\"#b45309\" stroke-width=\"2\"/><ellipse cx=\"24\" cy=\"48\" rx=\"4\" ry=\"3\" fill=\"#78350f\"/><ellipse cx=\"40\" cy=\"48\" rx=\"4\" ry=\"3\" fill=\"#78350f\"/></svg>",
+      "level": "andy",
+      "def": "One of the two holes in your nose.",
+      "ex": "Air goes into my nose through my nostrils."
+    },
+    {
+      "id": "rotate",
+      "en": "rotate",
+      "vi": "tự quay (quanh trục)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"16\" fill=\"#3b82f6\"/><path d=\"M24 26 q6 -6 12 0 q4 6 -2 10 q-6 2 -10 -4 Z\" fill=\"#22c55e\"/><path d=\"M8 32 A24 24 0 0 1 52 18\" stroke=\"#ef4444\" stroke-width=\"3\" fill=\"none\"/><path d=\"M52 18 l-8 -2 M52 18 l-2 8\" stroke=\"#ef4444\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "To turn round and round, like a spinning top.",
+      "ex": "The Earth rotates, so we have day and night."
+    },
+    {
+      "id": "saliva",
+      "en": "saliva",
+      "vi": "nước bọt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 28 Q32 50 56 28 Q32 62 8 28 Z\" fill=\"#ef4444\"/><path d=\"M18 34 Q32 44 46 34 Q32 52 18 34 Z\" fill=\"#f9a8d4\"/><path d=\"M32 6 C26 16 24 20 24 24 a8 8 0 0 0 16 0 C40 20 38 16 32 6 Z\" fill=\"#7dd3fc\" stroke=\"#0284c7\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "def": "The water in your mouth. It helps you taste and swallow.",
+      "ex": "Saliva makes my food wet and soft."
+    },
+    {
+      "id": "season",
+      "en": "season",
+      "vi": "mùa",
+      "pic": "🍂",
+      "level": "andy",
+      "def": "A part of the year: spring, summer, autumn or winter.",
+      "ex": "My favourite season is summer."
+    },
+    {
+      "id": "tilt",
+      "en": "tilt",
+      "vi": "nghiêng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"18\" fill=\"#3b82f6\"/><path d=\"M22 24 q8 -6 14 2 q2 8 -8 8 Z\" fill=\"#22c55e\"/><path d=\"M22 6 L42 58\" stroke=\"#1f2937\" stroke-width=\"3\" stroke-dasharray=\"4 3\"/><path d=\"M8 32 H56\" stroke=\"#94a3b8\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "def": "To lean to one side, not straight up.",
+      "ex": "The Earth has a tilt, so we have seasons."
+    },
+    {
+      "id": "muscle",
+      "en": "muscle",
+      "vi": "cơ bắp",
+      "pic": "💪",
+      "level": "andy",
+      "def": "A soft part of your body that pulls your bones to make you move.",
+      "ex": "My muscles help me run and jump."
+    },
+    {
+      "id": "contract",
+      "en": "contract",
+      "vi": "co lại",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M10 40 Q32 8 54 40 Z\" fill=\"#ef4444\"/><path d=\"M10 40 H54\" stroke=\"#b91c1c\" stroke-width=\"2\"/><path d=\"M4 50 h14 M14 46 l4 4 l-4 4 M60 50 h-14 M50 46 l-4 4 l4 4\" stroke=\"#1d4ed8\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "When a muscle gets shorter and fatter to pull a bone.",
+      "ex": "When my bicep contracts, my arm bends."
+    },
+    {
+      "id": "constellation",
+      "en": "constellation",
+      "vi": "chòm sao",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#1e1b4b\"/><path d=\"M10 44 L22 30 L34 36 L46 18 L56 26\" stroke=\"#a5b4fc\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"10\" cy=\"44\" r=\"3\" fill=\"#fde047\"/><circle cx=\"22\" cy=\"30\" r=\"3\" fill=\"#fde047\"/><circle cx=\"34\" cy=\"36\" r=\"3\" fill=\"#fde047\"/><circle cx=\"46\" cy=\"18\" r=\"3\" fill=\"#fde047\"/><circle cx=\"56\" cy=\"26\" r=\"3\" fill=\"#fde047\"/></svg>",
+      "level": "andy",
+      "def": "A group of stars that makes a picture in the night sky.",
+      "ex": "The Big Dipper is a famous star pattern in a constellation."
+    },
+    {
+      "id": "joint",
+      "en": "joint",
+      "vi": "khớp",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"28\" width=\"22\" height=\"8\" rx=\"4\" fill=\"#f5f5f4\" stroke=\"#78716c\" stroke-width=\"2\"/><rect x=\"36\" y=\"16\" width=\"22\" height=\"8\" rx=\"4\" fill=\"#f5f5f4\" stroke=\"#78716c\" stroke-width=\"2\" transform=\"rotate(-30 47 20)\"/><circle cx=\"32\" cy=\"32\" r=\"7\" fill=\"#f59e0b\" stroke=\"#b45309\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "def": "A place where two bones meet so your body can bend.",
+      "ex": "My elbow is a joint."
+    },
+    {
+      "id": "hinge",
+      "en": "hinge",
+      "vi": "bản lề",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"10\" width=\"20\" height=\"44\" rx=\"2\" fill=\"#a16207\"/><rect x=\"36\" y=\"10\" width=\"20\" height=\"44\" rx=\"2\" fill=\"#ca8a04\"/><rect x=\"28\" y=\"14\" width=\"8\" height=\"10\" fill=\"#64748b\"/><rect x=\"28\" y=\"40\" width=\"8\" height=\"10\" fill=\"#64748b\"/><path d=\"M32 8 V56\" stroke=\"#334155\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "def": "A part that lets a door open and close in one direction.",
+      "ex": "My knee bends like a door hinge."
+    },
+    {
+      "id": "rover",
+      "en": "rover",
+      "vi": "xe tự hành (xe robot thám hiểm)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"10\" y=\"26\" width=\"40\" height=\"14\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M42 26 V12\" stroke=\"#334155\" stroke-width=\"3\"/><rect x=\"36\" y=\"6\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#334155\"/><rect x=\"12\" y=\"20\" width=\"18\" height=\"6\" fill=\"#2563eb\"/><circle cx=\"16\" cy=\"46\" r=\"6\" fill=\"#1f2937\"/><circle cx=\"30\" cy=\"46\" r=\"6\" fill=\"#1f2937\"/><circle cx=\"44\" cy=\"46\" r=\"6\" fill=\"#1f2937\"/><rect x=\"0\" y=\"52\" width=\"64\" height=\"12\" fill=\"#c2410c\"/></svg>",
+      "level": "andy",
+      "def": "A robot car that drives on another planet and studies it.",
+      "ex": "A rover drives on Mars and studies the rocks."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "🌞",
+      "level": "amy",
+      "def": "It is hot and bright. It gives us day.",
+      "ex": "Hello, sun!"
+    },
+    {
+      "id": "nose",
+      "en": "nose",
+      "vi": "cái mũi",
+      "pic": "👃",
+      "level": "amy",
+      "def": "We smell with it. Sniff, sniff!",
+      "ex": "Touch your nose!"
+    },
+    {
+      "id": "moon",
+      "en": "moon",
+      "vi": "mặt trăng",
+      "pic": "🌙",
+      "level": "amy",
+      "def": "We can see it in the sky at night.",
+      "ex": "Good night, moon!"
+    },
+    {
+      "id": "lemon",
+      "en": "lemon",
+      "vi": "quả chanh",
+      "pic": "🍋",
+      "level": "amy",
+      "def": "A yellow fruit. It tastes sour!",
+      "ex": "The lemon is sour!"
+    },
+    {
+      "id": "star",
+      "en": "star",
+      "vi": "ngôi sao",
+      "pic": "⭐",
+      "level": "amy",
+      "def": "A tiny bright light in the night sky.",
+      "ex": "Twinkle, twinkle, little star!"
+    },
+    {
+      "id": "rocket",
+      "en": "rocket",
+      "vi": "tên lửa",
+      "pic": "🚀",
+      "level": "amy",
+      "def": "It flies up into space. Whoosh!",
+      "ex": "3, 2, 1… blast off, rocket!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "What we learnt this time",
+      "paras": [
+        "The Sun is our star and gives us energy. Air goes into our nostrils, and our nose smells it. The Earth rotates, so we have day and night.",
+        "Saliva helps our tongue taste food. The tilt of the Earth gives us the seasons.",
+        "When a muscle contracts, it pulls a bone. A constellation is a picture made of stars.",
+        "A joint is where two bones meet, and the knee bends like a hinge. A rover studies Mars."
+      ],
+      "fact": "Science fact: Real scientists repeat their experiments many times to check that the results are right – just like you today!"
+    },
+    "amy": {
+      "title": "My science show",
+      "paras": [
+        "Hello, sun!",
+        "Sniff, sniff! A lemon!",
+        "Good night, moon and stars!",
+        "Look at my show!"
+      ],
+      "fact": "Ba mẹ đưa các đồ vật quen (quả chanh, đèn pin, quả bóng, tên lửa đồ chơi…) và hỏi \"What's this?\" – Amy gọi tên và làm động tác. Khen con bằng tiếng Anh: \"Well done, scientist!\""
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Nine topics we learnt: the Sun, nose and smell, day and night, tongue and taste, seasons, muscles, stars, joints, Mars\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fefce8\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">What we learnt this time: 9 topics</text><path d=\"M115 32 V226 M225 32 V226 M10 102 H330 M10 164 H330\" stroke=\"#fde68a\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"60\" cy=\"62\" r=\"12\" fill=\"#facc15\"/><path d=\"M60 42 v6 M60 76 v6 M40 62 h6 M74 62 h6\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"60\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">the Sun</text><path d=\"M170 44 C164 56 160 66 158 72 C158 78 164 80 168 77 C170 80 176 80 178 77 C182 80 186 76 184 72 C180 64 176 56 170 44 Z\" fill=\"#fcd9b6\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"170\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">nose & smell</text><circle cx=\"280\" cy=\"62\" r=\"14\" fill=\"#1e3a8a\"/><path d=\"M280 48 A14 14 0 0 1 280 76 Z\" fill=\"#60a5fa\"/><circle cx=\"252\" cy=\"62\" r=\"5\" fill=\"#facc15\"/><text x=\"280\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">day & night</text><path d=\"M48 108 Q60 104 72 108 L72 120 Q72 136 60 136 Q48 136 48 120 Z\" fill=\"#f472b6\"/><path d=\"M60 110 V128\" stroke=\"#be185d\" stroke-width=\"1.5\"/><text x=\"60\" y=\"158\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">tongue & taste</text><circle cx=\"170\" cy=\"122\" r=\"12\" fill=\"#3b82f6\"/><path d=\"M162 106 L178 138\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-dasharray=\"3 2\"/><path d=\"M188 112 l6 -4 l2 6 Z\" fill=\"#f97316\"/><text x=\"170\" y=\"158\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">seasons</text><path d=\"M262 132 L262 118 Q270 104 284 112 Q296 116 298 124 L298 132 Z\" fill=\"#fcd9b6\" stroke=\"#b45309\" stroke-width=\"1.5\"/><ellipse cx=\"278\" cy=\"118\" rx=\"8\" ry=\"5\" fill=\"#ef4444\"/><text x=\"280\" y=\"158\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">muscles</text><circle cx=\"44\" cy=\"186\" r=\"2.5\" fill=\"#ca8a04\"/><circle cx=\"56\" cy=\"176\" r=\"2.5\" fill=\"#ca8a04\"/><circle cx=\"68\" cy=\"184\" r=\"2.5\" fill=\"#ca8a04\"/><circle cx=\"78\" cy=\"172\" r=\"2.5\" fill=\"#ca8a04\"/><path d=\"M44 186 L56 176 L68 184 L78 172\" stroke=\"#a16207\" stroke-width=\"1\" fill=\"none\"/><text x=\"60\" y=\"220\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">stars</text><rect x=\"146\" y=\"184\" width=\"20\" height=\"6\" rx=\"3\" fill=\"#e7e5e4\" stroke=\"#78716c\" stroke-width=\"1.5\"/><rect x=\"174\" y=\"176\" width=\"20\" height=\"6\" rx=\"3\" fill=\"#e7e5e4\" stroke=\"#78716c\" stroke-width=\"1.5\" transform=\"rotate(-30 184 179)\"/><circle cx=\"170\" cy=\"186\" r=\"5\" fill=\"#f59e0b\"/><text x=\"170\" y=\"220\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">joints</text><circle cx=\"280\" cy=\"182\" r=\"14\" fill=\"#dc2626\"/><circle cx=\"275\" cy=\"177\" r=\"3\" fill=\"#991b1b\"/><circle cx=\"286\" cy=\"188\" r=\"4\" fill=\"#b91c1c\"/><text x=\"280\" y=\"220\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">Mars</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you do your favourite experiment again, will you get the same result? Guess first, then check!",
+      "Compare: how is the Sun different from the other stars we see at night?",
+      "Explain: why can your knee bend only one way, like a door? Because …"
+    ],
+    "amy": [
+      "Where is the sun? Where is the moon?",
+      "Is a lemon sweet or sour?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "sun",
+          "nose",
+          "moon",
+          "lemon",
+          "star",
+          "rocket"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the stars!",
+        "vi": "Chạm vỡ bong bóng có ngôi sao",
+        "target": "star",
+        "others": [
+          "🌞",
+          "🌙",
+          "🍋",
+          "👃",
+          "🚀"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "sun",
+          "moon",
+          "star",
+          "rocket"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Day or night?",
+        "vi": "Kéo hình vào giỏ BAN NGÀY hoặc BAN ĐÊM",
+        "cats": [
+          {
+            "id": "day",
+            "label": "day",
+            "pic": "🌞"
+          },
+          {
+            "id": "night",
+            "label": "night",
+            "pic": "🌙"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☀️",
+            "label": "sun",
+            "cat": "day"
+          },
+          {
+            "pic": "🥣",
+            "label": "breakfast",
+            "cat": "day"
+          },
+          {
+            "pic": "🚌",
+            "label": "school bus",
+            "cat": "day"
+          },
+          {
+            "pic": "⭐",
+            "label": "star",
+            "cat": "night"
+          },
+          {
+            "pic": "🦉",
+            "label": "owl",
+            "cat": "night"
+          },
+          {
+            "pic": "🛌",
+            "label": "sleep",
+            "cat": "night"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👃",
+            "say": "Sniff, sniff! Smell the flower!"
+          },
+          {
+            "pic": "👅",
+            "say": "Show me your tongue! Ahh!"
+          },
+          {
+            "pic": "🌍",
+            "say": "Spin like the Earth! Round and round!"
+          },
+          {
+            "pic": "💪",
+            "say": "Show me your strong arms!"
+          },
+          {
+            "pic": "🦵",
+            "say": "Bend your knees! Now jump!"
+          },
+          {
+            "pic": "⭐",
+            "say": "Twinkle, twinkle with your fingers!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "energy",
+          "nostril",
+          "rotate",
+          "saliva",
+          "season",
+          "tilt",
+          "muscle",
+          "contract",
+          "constellation",
+          "joint",
+          "hinge",
+          "rover"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Be a scientist",
+        "vi": "Chạm theo đúng thứ tự làm việc như nhà khoa học",
+        "steps": [
+          {
+            "pic": "❓",
+            "t": "Ask a question."
+          },
+          {
+            "pic": "🤔",
+            "t": "Make a prediction."
+          },
+          {
+            "pic": "🧪",
+            "t": "Do the experiment."
+          },
+          {
+            "pic": "📏",
+            "t": "Measure and write the results."
+          },
+          {
+            "pic": "💡",
+            "t": "Explain why with because."
+          },
+          {
+            "pic": "🎤",
+            "t": "Present it to the family."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The Sun gives us light and heat ___ .",
+            "a": "energy"
+          },
+          {
+            "s": "Air goes into my nose through my ___ .",
+            "a": "nostril"
+          },
+          {
+            "s": "Every day the Earth turns round once. We say the Earth can ___ .",
+            "a": "rotate"
+          },
+          {
+            "s": "___ makes my food wet, so I can taste it.",
+            "a": "saliva"
+          },
+          {
+            "s": "The ___ of the Earth gives us summer and winter.",
+            "a": "tilt"
+          },
+          {
+            "s": "A ___ is a picture made of stars.",
+            "a": "constellation"
+          },
+          {
+            "s": "My knee bends like a door ___ .",
+            "a": "hinge"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Science quiz",
+        "vi": "Đúng hay sai? (trộn tất cả chủ đề)",
+        "items": [
+          {
+            "s": "The Sun is a star.",
+            "a": true,
+            "why": "It is the star closest to Earth, so it looks very big and bright."
+          },
+          {
+            "s": "We have day and night because the Sun goes around the Earth.",
+            "a": false,
+            "why": "The Earth rotates. The side facing the Sun has day."
+          },
+          {
+            "s": "Food tastes different when you pinch your nose.",
+            "a": true,
+            "why": "Smell helps us taste the flavour of food."
+          },
+          {
+            "s": "When a muscle contracts, it pushes the bone away.",
+            "a": false,
+            "why": "Muscles can only pull. When they contract, they pull the bone."
+          },
+          {
+            "s": "Your elbow and your knee are joints.",
+            "a": true,
+            "why": "They are places where two bones meet, so they can bend."
+          },
+          {
+            "s": "Mars is hot and has lots of oxygen.",
+            "a": false,
+            "why": "Mars is very cold and has almost no oxygen."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Body or space?",
+        "vi": "Từ này thuộc chủ đề Cơ thể hay Vũ trụ?",
+        "cats": [
+          {
+            "id": "body",
+            "label": "my body",
+            "pic": "🧍"
+          },
+          {
+            "id": "space",
+            "label": "space",
+            "pic": "🌌"
+          }
+        ],
+        "items": [
+          {
+            "pic": "👃",
+            "label": "nostril",
+            "cat": "body"
+          },
+          {
+            "pic": "👅",
+            "label": "saliva",
+            "cat": "body"
+          },
+          {
+            "pic": "💪",
+            "label": "muscle",
+            "cat": "body"
+          },
+          {
+            "pic": "🦵",
+            "label": "knee joint",
+            "cat": "body"
+          },
+          {
+            "pic": "🌞",
+            "label": "the Sun",
+            "cat": "space"
+          },
+          {
+            "pic": "✨",
+            "label": "constellation",
+            "cat": "space"
+          },
+          {
+            "pic": "🌍",
+            "label": "the Earth rotates",
+            "cat": "space"
+          },
+          {
+            "pic": "🔴",
+            "label": "Mars rover",
+            "cat": "space"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "energy",
+          "nostril",
+          "tilt",
+          "muscle",
+          "joint",
+          "rover"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "energy",
+          "nostril",
+          "rotate",
+          "saliva",
+          "tilt",
+          "muscle",
+          "joint",
+          "rover"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Science show",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–40 phút",
+    "materials": [
+      "Đồ dùng của thí nghiệm mà con chọn (xem các bài 18–26/12)",
+      "Ví dụ: đèn pin + quả cam (ngày và đêm, các mùa), hũ nhỏ + bông gòn + chanh, quế (đoán mùi), táo + khoai tây (nếm khi bịt mũi), bìa + dây chun (cánh tay cơ bắp), cốc giấy + tăm (chòm sao), ống hút + băng dính (ngón tay có khớp), hộp + nắp chai (xe tự hành)",
+      "1 tờ giấy to làm bảng \"Science show\" và bút màu",
+      "Thước dây hoặc thước kẻ, giấy ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Choose one favourite experiment: solar oven, smell jars, torch and ball day and night, nose-pinch taste test, season wheel, paper-arm muscle, constellation cups, straw finger or Mars rover.",
+        "vi": "Chọn 1 thí nghiệm yêu thích: lò nướng mặt trời (có người lớn), hũ đoán mùi, đèn pin + quả bóng (ngày đêm), nếm khi bịt mũi, vòng xoay các mùa, cánh tay cơ bắp bằng giấy, cốc chòm sao, ngón tay ống hút hoặc xe tự hành Sao Hỏa."
+      },
+      {
+        "en": "Get your materials ready and make a poster with the name of your experiment.",
+        "vi": "Chuẩn bị đồ dùng và làm 1 tấm bảng ghi tên thí nghiệm."
+      },
+      {
+        "en": "Tell the family your question and your prediction.",
+        "vi": "Nói cho cả nhà câu hỏi và dự đoán của con."
+      },
+      {
+        "en": "Do the experiment again. Use First, Then, Finally.",
+        "vi": "Làm lại thí nghiệm, vừa làm vừa nói First, Then, Finally."
+      },
+      {
+        "en": "Show your results and explain why with because.",
+        "vi": "Trình bày kết quả và giải thích bằng because."
+      },
+      {
+        "en": "Ask the audience one quiz question. Take a bow!",
+        "vi": "Đố khán giả 1 câu hỏi. Cúi chào!"
+      }
+    ],
+    "andyExtra": "Andy: làm lại thí nghiệm và đo lại 1 con số (ví dụ: rover đi được bao nhiêu cm, đoán đúng mấy/5 hũ mùi, cánh tay giấy gập được bao nhiêu độ so với lần trước). Ghi vào bảng \"Lần 1 – Lần 2\" và nói kết quả giống hay khác, vì sao. Sau đó làm quizmaster: đọc 5 câu đố đúng/sai cho cả nhà và đếm điểm.",
+    "amyExtra": "Amy: chọn 1 trò dễ (đoán mùi chanh/cam bằng mũi, hoặc đèn pin chiếu quả bóng \"day – night\") và trình diễn cùng anh; nói 1 câu \"Look! A star!\" / \"Sniff, sniff! Lemon!\" rồi cúi chào.",
+    "phrases": [
+      "My favourite experiment was ___ because …",
+      "I predicted ___ and I found that …",
+      "This time the result was ___ ."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Lò nướng mặt trời: chỉ làm khi có người lớn, không nhìn thẳng vào Mặt Trời. Que xiên, tăm, kéo do ba mẹ cầm. Hũ mùi: chỉ ngửi nhẹ, không hít mạnh, không dùng ớt, dầu gió. Đồ nhỏ (nắp chai, hạt) – không để Amy cho vào miệng.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about all my science topics again, and this is my science show.",
+      "My favourite discovery was why we have day and night.",
+      "The Earth rotates, and it takes one day to spin round once.",
+      "First, I put a sticker on a ball. That was Vietnam.",
+      "Then, I shone a torch on the ball, like the Sun.",
+      "Finally, I turned the ball slowly, and the sticker went from light to dark.",
+      "When the sticker faced the torch, it was day, and when it was in the dark, it was night.",
+      "I also remember that muscles contract to pull our bones and that Mars is very cold.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about the sun and the moon.",
+      "This is the sun. Hello, sun!",
+      "This is the moon. Good night!",
+      "Twinkle, twinkle, little star!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Blood cells: Tiny helpers (Little Doctor) — Các tế bào máu: làm \"lọ máu\" bằng nước màu vàng, hạt đỏ, kẹo dẻo trắng và cốm màu",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,592 @@
+{
+  "date": "2027-02-23",
+  "dayLabel": "Thứ Ba · 23/02/2027",
+  "strand": "Little Doctor",
+  "topic": "My voice",
+  "topicVi": "Giọng nói",
+  "session": "1 buổi",
+  "bigQuestion": "How do we make sounds with our voice?",
+  "bigQuestionVi": "Chúng ta tạo ra âm thanh bằng giọng nói như thế nào?",
+  "clil": {
+    "content": "Giọng nói bắt đầu từ phổi: ta thở ra, không khí đi lên khí quản trong cổ họng (throat), qua hộp thanh quản có 2 dây thanh âm (vocal cords). Khi nói hoặc hát, hai dây thanh khép lại và rung (vibrate) rất nhanh, tạo ra âm thanh; miệng, lưỡi, môi biến âm thanh thành chữ. Dây thanh căng và rung nhanh → giọng cao; chùng hơn, rung chậm → giọng thấp. Thở ra mạnh hơn → tiếng to (loud). Khi nói thì thầm (whisper), dây thanh gần như không rung. La hét nhiều làm đau họng – cần giữ gìn giọng nói.",
+    "communication": "When I sing, my throat vibrates. / A whisper is softer than a shout. / The thin rubber band makes a higher sound because it vibrates faster.",
+    "cognition": "Đặt tay lên cổ cảm nhận rung khi nói \"aaa\" và khi thì thầm, so sánh; dự đoán dây chun mỏng hay dày kêu cao hơn rồi thử; sắp xếp dây chun từ âm thấp đến âm cao; giải thích vì sao la hét nhiều bị khàn giọng; phân loại âm thanh to/nhỏ.",
+    "culture": "Ca sĩ, thầy cô giáo, MC dùng giọng nói cả ngày nên phải uống đủ nước và giữ giọng. Ở Việt Nam có hát ru, hát quan họ, cải lương – mỗi kiểu hát dùng giọng khác nhau. Bác sĩ tai mũi họng (ENT doctor) khám cổ họng và dây thanh khi ta bị khàn tiếng."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Where are your vocal cords?\" / \"What happens to your vocal cords when you whisper?\" Với Amy: hát bài to – nhỏ, hát to rồi hát thật nhỏ.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: How do we speak",
+        "q": "Dr Binocs how do we speak voice box"
+      },
+      {
+        "label": "SciShow Kids: Your voice",
+        "q": "SciShow Kids how does your voice work"
+      },
+      {
+        "label": "Peekaboo Kidz: Vocal cords",
+        "q": "Peekaboo Kidz vocal cords how we talk"
+      },
+      {
+        "label": "Bài hát to – nhỏ (cho Amy)",
+        "q": "loud and quiet song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I sing, my throat vibrates.",
+      "A whisper is softer than a shout.",
+      "The thin rubber band makes a higher sound because it vibrates faster."
+    ],
+    "amy": [
+      "Sing loud!",
+      "Sing soft.",
+      "La, la, la!"
+    ]
+  },
+  "words": [
+    {
+      "id": "voice",
+      "en": "voice",
+      "vi": "giọng nói",
+      "pic": "🗣️",
+      "level": "andy",
+      "ex": "My voice comes from my throat.",
+      "def": "The sound you make when you speak or sing."
+    },
+    {
+      "id": "vocalcords",
+      "en": "vocal cords",
+      "vi": "dây thanh âm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"26\" ry=\"28\" fill=\"#fecaca\"/><path d=\"M32 10 L20 54 L30 54 Z\" fill=\"#f8fafc\" stroke=\"#be123c\" stroke-width=\"2\"/><path d=\"M32 10 L44 54 L34 54 Z\" fill=\"#f8fafc\" stroke=\"#be123c\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "ex": "My vocal cords vibrate when I sing.",
+      "def": "Two small folds in your throat that vibrate to make your voice."
+    },
+    {
+      "id": "throat",
+      "en": "throat",
+      "vi": "cổ họng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"16\" r=\"12\" fill=\"#fcd9b6\"/><rect x=\"25\" y=\"26\" width=\"14\" height=\"18\" fill=\"#fcd9b6\"/><path d=\"M14 60 Q32 40 50 60 Z\" fill=\"#60a5fa\"/><ellipse cx=\"32\" cy=\"35\" rx=\"5\" ry=\"4\" fill=\"#f87171\"/></svg>",
+      "level": "both",
+      "ex": "Touch your throat and say \"aaa\".",
+      "def": "The inside of your neck, behind your mouth."
+    },
+    {
+      "id": "vibrate",
+      "en": "vibrate",
+      "vi": "rung",
+      "pic": "📳",
+      "level": "andy",
+      "ex": "The rubber band vibrates and makes a sound.",
+      "def": "Move back and forward very fast."
+    },
+    {
+      "id": "loud",
+      "en": "loud",
+      "vi": "to (tiếng)",
+      "pic": "🔊",
+      "level": "both",
+      "ex": "The drum is very loud!",
+      "def": "A big sound. Easy to hear."
+    },
+    {
+      "id": "soft",
+      "en": "soft",
+      "vi": "nhỏ, nhẹ (tiếng)",
+      "pic": "🔈",
+      "level": "both",
+      "ex": "Sing a soft song to the baby.",
+      "def": "A small, quiet sound."
+    },
+    {
+      "id": "sing",
+      "en": "sing",
+      "vi": "hát",
+      "pic": "🎤",
+      "level": "both",
+      "ex": "I like to sing songs.",
+      "def": "Make music with your voice."
+    },
+    {
+      "id": "whisper",
+      "en": "whisper",
+      "vi": "nói thì thầm",
+      "pic": "🤫",
+      "level": "andy",
+      "ex": "Whisper a secret in my ear.",
+      "def": "Speak very quietly, with no voice."
+    },
+    {
+      "id": "shout",
+      "en": "shout",
+      "vi": "la hét",
+      "pic": "📢",
+      "level": "andy",
+      "ex": "Don't shout too much, or your throat will hurt.",
+      "def": "Speak very loudly."
+    },
+    {
+      "id": "air",
+      "en": "air",
+      "vi": "không khí",
+      "pic": "💨",
+      "level": "andy",
+      "ex": "Air from my lungs makes my vocal cords vibrate.",
+      "def": "The invisible gas all around us. We breathe it."
+    },
+    {
+      "id": "lungs",
+      "en": "lungs",
+      "vi": "phổi",
+      "pic": "🫁",
+      "level": "andy",
+      "ex": "My lungs push air up to my throat.",
+      "def": "Two soft bags in your chest that fill with air."
+    },
+    {
+      "id": "mouth",
+      "en": "mouth",
+      "vi": "miệng",
+      "pic": "👄",
+      "level": "amy",
+      "ex": "Open your mouth and sing!",
+      "def": "You eat, talk and sing with it."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Where does my voice come from?",
+      "paras": [
+        "Put your hand on your throat and say \"aaa\". Can you feel it vibrate?",
+        "Air comes up from your lungs. It goes past your vocal cords in your throat and they vibrate. That makes your voice!",
+        "More air makes a loud sound, like a shout. Less air makes a soft sound.",
+        "When you whisper, your vocal cords don't vibrate. Shouting too much can hurt your throat."
+      ],
+      "fact": "Doctor fact: Your vocal cords are very small – only about 1–2 cm long in children – but when you sing, they can vibrate hundreds of times every second!"
+    },
+    "amy": {
+      "title": "La, la, la!",
+      "paras": [
+        "This is my mouth.",
+        "I sing. La, la, la!",
+        "Loud! LA, LA, LA!",
+        "Soft… la, la, la."
+      ],
+      "fact": "Cho Amy đặt tay lên cổ ba mẹ khi ba mẹ hát \"aaa\" để con cảm nhận rung; rồi chơi hát to (giơ tay cao) – hát nhỏ (thu tay lại)."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Air goes from the lungs up the throat; vocal cords vibrate and sound comes out of the mouth\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fdf2f8\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#831843\">How your voice works</text><ellipse cx=\"128\" cy=\"180\" rx=\"24\" ry=\"32\" fill=\"#f9a8d4\"/><ellipse cx=\"172\" cy=\"180\" rx=\"24\" ry=\"32\" fill=\"#f9a8d4\"/><rect x=\"145\" y=\"84\" width=\"10\" height=\"72\" fill=\"#fca5a5\"/><rect x=\"141\" y=\"108\" width=\"18\" height=\"5\" rx=\"2\" fill=\"#7c3aed\"/><circle cx=\"150\" cy=\"58\" r=\"26\" fill=\"#fcd9b6\"/><ellipse cx=\"166\" cy=\"68\" rx=\"6\" ry=\"3\" fill=\"#dc2626\"/><path d=\"M184 58 Q190 68 184 78 M192 52 Q200 68 192 84 M200 46 Q210 68 200 90\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M118 142 V96 M112 104 l6 -8 l6 8\" stroke=\"#0891b2\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"108\" y=\"118\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0e7490\">air from</text><text x=\"108\" y=\"131\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0e7490\">the lungs</text><path d=\"M161 110 H198\" stroke=\"#64748b\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"202\" y=\"114\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6d28d9\">vocal cords vibrate</text><path d=\"M157 138 H198\" stroke=\"#64748b\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"202\" y=\"142\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9f1239\">throat</text><text x=\"202\" y=\"185\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be185d\">lungs</text><text x=\"214\" y=\"72\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">sound!</text><text x=\"170\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#831843\">Air + vibrating vocal cords = your voice</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: will the thin rubber band or the thick rubber band make a higher sound? Guess first, then pluck!",
+      "Compare: put your hand on your throat. What is different when you whisper and when you sing?",
+      "Explain: why does your throat hurt after you shout a lot at a football match? Because …"
+    ],
+    "amy": [
+      "Sing loud! Now sing soft!",
+      "Where is your mouth? Where is your throat?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "sing",
+          "loud",
+          "soft",
+          "mouth",
+          "throat"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the microphones!",
+        "vi": "Chạm vỡ bong bóng có cái micro",
+        "target": "sing",
+        "others": [
+          "👄",
+          "🔊",
+          "🥁",
+          "🎸",
+          "🐶"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "sing",
+          "mouth",
+          "loud",
+          "soft"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Loud or soft?",
+        "vi": "Kéo hình vào giỏ TIẾNG TO hoặc TIẾNG NHỎ",
+        "cats": [
+          {
+            "id": "loud",
+            "label": "loud",
+            "pic": "🔊"
+          },
+          {
+            "id": "soft",
+            "label": "soft",
+            "pic": "🔈"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🥁",
+            "label": "drum",
+            "cat": "loud"
+          },
+          {
+            "pic": "🚒",
+            "label": "fire engine",
+            "cat": "loud"
+          },
+          {
+            "pic": "🦁",
+            "label": "lion",
+            "cat": "loud"
+          },
+          {
+            "pic": "🐭",
+            "label": "mouse",
+            "cat": "soft"
+          },
+          {
+            "pic": "🐱",
+            "label": "kitten",
+            "cat": "soft"
+          },
+          {
+            "pic": "😴",
+            "label": "sleeping baby",
+            "cat": "soft"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👄",
+            "say": "Open your mouth! Ahhh!"
+          },
+          {
+            "pic": "✋",
+            "say": "Touch your throat!"
+          },
+          {
+            "pic": "🔊",
+            "say": "Sing loud! Arms up!"
+          },
+          {
+            "pic": "🔈",
+            "say": "Sing soft. Arms down."
+          },
+          {
+            "pic": "🤫",
+            "say": "Shh! Whisper!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "voice",
+          "vocalcords",
+          "throat",
+          "vibrate",
+          "loud",
+          "soft",
+          "sing",
+          "whisper",
+          "shout",
+          "air",
+          "lungs"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How a voice is made",
+        "vi": "Chạm theo đúng thứ tự để tạo ra giọng nói",
+        "steps": [
+          {
+            "pic": "🫁",
+            "t": "You breathe in and your lungs fill with air."
+          },
+          {
+            "pic": "💨",
+            "t": "You breathe out. Air goes up to your throat."
+          },
+          {
+            "pic": "〰️",
+            "t": "The air goes past your vocal cords and they vibrate."
+          },
+          {
+            "pic": "🔊",
+            "t": "The vibration makes a sound."
+          },
+          {
+            "pic": "👄",
+            "t": "Your mouth, tongue and lips make the sound into words."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "My ___ comes from my throat.",
+            "a": "voice"
+          },
+          {
+            "s": "Air comes up from my ___ .",
+            "a": "lungs"
+          },
+          {
+            "s": "Put your hand on your ___ and say \"aaa\".",
+            "a": "throat"
+          },
+          {
+            "s": "The rubber band ___ and makes a sound.",
+            "a": "vibrate"
+          },
+          {
+            "s": "Please ___ a secret in my ear.",
+            "a": "whisper"
+          },
+          {
+            "s": "Don't ___ too much, or your throat will hurt.",
+            "a": "shout"
+          },
+          {
+            "s": "A drum is very ___ .",
+            "a": "loud"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Your vocal cords are in your throat.",
+            "a": true,
+            "why": "They are in your voice box, in the middle of your neck."
+          },
+          {
+            "s": "Your voice starts with air from your lungs.",
+            "a": true,
+            "why": "Air pushes past the vocal cords and makes them vibrate."
+          },
+          {
+            "s": "Your vocal cords vibrate a lot when you whisper.",
+            "a": false,
+            "why": "When you whisper, they don't vibrate. That's why it is so quiet."
+          },
+          {
+            "s": "Shouting all day is good for your throat.",
+            "a": false,
+            "why": "It can make your throat sore and your voice croaky."
+          },
+          {
+            "s": "A thin, tight rubber band makes a higher sound than a thick one.",
+            "a": true,
+            "why": "It vibrates faster, so the sound is higher."
+          },
+          {
+            "s": "Drinking water helps to look after your voice.",
+            "a": true,
+            "why": "Water keeps your throat and vocal cords wet and healthy."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Loud or soft?",
+        "vi": "Âm thanh này to hay nhỏ?",
+        "cats": [
+          {
+            "id": "loud",
+            "label": "loud",
+            "pic": "🔊"
+          },
+          {
+            "id": "soft",
+            "label": "soft",
+            "pic": "🔈"
+          }
+        ],
+        "items": [
+          {
+            "pic": "📢",
+            "label": "a shout",
+            "cat": "loud"
+          },
+          {
+            "pic": "🚑",
+            "label": "ambulance siren",
+            "cat": "loud"
+          },
+          {
+            "pic": "🥁",
+            "label": "drum",
+            "cat": "loud"
+          },
+          {
+            "pic": "⛈️",
+            "label": "thunder",
+            "cat": "loud"
+          },
+          {
+            "pic": "🤫",
+            "label": "a whisper",
+            "cat": "soft"
+          },
+          {
+            "pic": "🍃",
+            "label": "leaves in the wind",
+            "cat": "soft"
+          },
+          {
+            "pic": "🐈",
+            "label": "a cat walking",
+            "cat": "soft"
+          },
+          {
+            "pic": "🎶",
+            "label": "a lullaby",
+            "cat": "soft"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "vocalcords",
+          "throat",
+          "lungs",
+          "whisper",
+          "shout",
+          "vibrate"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "voice",
+          "throat",
+          "loud",
+          "soft",
+          "sing",
+          "shout",
+          "lungs",
+          "air"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Feel your voice and rubber-band vocal cords box",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 hộp giấy nhỏ không nắp (hộp khăn giấy hoặc hộp bánh)",
+      "4–5 dây chun nhiều cỡ (mỏng, dày, ngắn, dài)",
+      "2 cây bút chì (kê dưới dây chun làm cầu)",
+      "Kéo (ba mẹ dùng) nếu cần khoét lỗ hộp",
+      "Giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Put your hand on your throat. Say \"aaa\", then whisper \"aaa\". What is different?",
+        "vi": "Đặt tay lên cổ, nói \"aaa\" rồi thì thầm \"aaa\" – khác nhau thế nào?"
+      },
+      {
+        "en": "Sing a high note and a low note. Feel your throat again.",
+        "vi": "Hát nốt cao, nốt thấp, cảm nhận cổ họng lần nữa."
+      },
+      {
+        "en": "Stretch 4 rubber bands around the open box.",
+        "vi": "Căng 4 dây chun quanh hộp không nắp."
+      },
+      {
+        "en": "Put a pencil under the bands at each end.",
+        "vi": "Kê bút chì dưới dây chun ở hai đầu hộp."
+      },
+      {
+        "en": "Pluck each band. Watch it vibrate and listen. Which is high? Which is low?",
+        "vi": "Gảy từng dây, nhìn dây rung và nghe: dây nào kêu cao, dây nào kêu thấp?"
+      },
+      {
+        "en": "Put the bands in order from the lowest sound to the highest sound.",
+        "vi": "Xếp các dây theo thứ tự từ âm thấp nhất đến âm cao nhất."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"dây chun (mỏng/dày) – đoán cao/thấp – kết quả\". Xếp hạng dây 1→4 theo độ cao. Thêm: con hít sâu và nói \"aaaa\" thật dài, ba mẹ bấm giờ – thử 3 lần, ghi số giây và tìm lần dài nhất (phổi chứa nhiều không khí thì giọng kéo dài hơn).",
+    "amyExtra": "Amy: gảy dây chun cùng anh và hô \"loud!\" hoặc \"soft!\"; đặt tay lên cổ khi hát \"la la la\"; chơi hát to – hát nhỏ theo tay ba mẹ.",
+    "phrases": [
+      "The ___ rubber band makes the highest sound.",
+      "When I whisper, my throat ___ vibrate.",
+      "I can say \"aaaa\" for ___ seconds."
+    ],
+    "safety": "Ba mẹ căng dây chun giúp các con và nhắc không kéo dây chun về phía mặt, mắt; dây chun bị đứt có thể bật vào mắt. Không để Amy ngậm dây chun. Hát to vừa phải, không la hét để bảo vệ cổ họng; uống nước sau khi hát.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about my voice.",
+      "My voice starts with air from my lungs.",
+      "The air goes up my throat, and my vocal cords vibrate to make a sound.",
+      "I put my hand on my throat and felt it vibrate when I sang.",
+      "When I whispered, my vocal cords didn't vibrate, so the sound was soft.",
+      "I made a box with rubber bands, and the bands vibrated when I plucked them.",
+      "The thin band made a higher sound than the thick band.",
+      "Shouting too much can hurt your throat, so drink water and look after your voice.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about singing.",
+      "This is my mouth.",
+      "I sing loud! LA, LA, LA!",
+      "I sing soft… la, la, la.",
+      "Thank you!"
+    ]
+  },
+  "next": "Robots (Young Engineer) — Người máy: làm robot bằng hộp giấy và trò \"lập trình ba mẹ\"",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,634 @@
+{
+  "date": "2027-01-14",
+  "dayLabel": "Thứ Năm · 14/01/2027",
+  "strand": "Little Doctor",
+  "topic": "Cells: Tiny building blocks",
+  "topicVi": "Tế bào",
+  "session": "1 buổi",
+  "bigQuestion": "What is my body made of?",
+  "bigQuestionVi": "Cơ thể con được làm từ gì?",
+  "clil": {
+    "content": "Mọi sinh vật sống đều được tạo nên từ tế bào – những 'viên gạch' rất nhỏ, phải dùng kính hiển vi mới thấy. Cơ thể người có khoảng 30 nghìn tỉ tế bào và có nhiều loại: tế bào da, tế bào máu, tế bào xương, tế bào thần kinh… Mỗi tế bào có màng bao bên ngoài (giữ mọi thứ bên trong), phần chất lỏng như thạch ở trong, và nhân tế bào – 'trung tâm chỉ huy' chứa gen. Tế bào lớn lên rồi phân chia thành 2 tế bào mới: nhờ vậy con lớn lên và vết thương lành lại. Da luôn tạo tế bào mới và rụng tế bào cũ mỗi ngày.",
+    "communication": "My body is made of tiny cells. / The nucleus is the control centre, so it tells the cell what to do. / One cell divides into two, and then two cells divide into four.",
+    "cognition": "Dùng mô hình để giải thích các phần của tế bào (túi = màng, thạch = bên trong, nho = nhân); so sánh tế bào với viên gạch xây nhà; tính nhân đôi 1 → 2 → 4 → 8 → 16 khi tế bào phân chia; phân loại vật sống (có tế bào) / vật không sống.",
+    "culture": "Bác sĩ và nhà khoa học trong bệnh viện dùng kính hiển vi để xem tế bào máu khi xét nghiệm máu – đó là cách họ biết người bệnh có khỏe không. Nhà khoa học Robert Hooke đã nhìn thấy và đặt tên 'cell' (tế bào) hơn 350 năm trước khi soi miếng nút bần dưới kính hiển vi."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What is the nucleus?\" / \"How do cells help you grow?\" Với Amy: hát bài các bộ phận cơ thể và chạm vào từng bộ phận theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Cells",
+        "q": "Dr Binocs what are cells for kids"
+      },
+      {
+        "label": "SciShow Kids: Cells",
+        "q": "SciShow Kids what are cells made of"
+      },
+      {
+        "label": "Peekaboo Kidz: Human cells",
+        "q": "Peekaboo Kidz cells human body"
+      },
+      {
+        "label": "Bài hát cơ thể (cho Amy)",
+        "q": "Head Shoulders Knees and Toes Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My body is made of millions of tiny cells.",
+      "When one cell divides, it makes two new cells.",
+      "A skin cell is smaller than a grain of sand."
+    ],
+    "amy": [
+      "Big!",
+      "Small!",
+      "One block, two blocks!"
+    ]
+  },
+  "words": [
+    {
+      "id": "cell",
+      "en": "cell",
+      "vi": "tế bào",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"28\" ry=\"22\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"2.5\"/><circle cx=\"30\" cy=\"31\" r=\"8\" fill=\"#7e22ce\"/><ellipse cx=\"14\" cy=\"26\" rx=\"4\" ry=\"2.5\" fill=\"#f97316\"/><ellipse cx=\"46\" cy=\"38\" rx=\"4\" ry=\"2.5\" fill=\"#f97316\"/><ellipse cx=\"44\" cy=\"22\" rx=\"3\" ry=\"2\" fill=\"#16a34a\"/></svg>",
+      "level": "andy",
+      "ex": "My body is made of millions of cells.",
+      "def": "The tiny living building block of every living thing."
+    },
+    {
+      "id": "tiny",
+      "en": "tiny",
+      "vi": "rất nhỏ, tí hon",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"40\" cy=\"40\" r=\"18\" fill=\"#bfdbfe\"/><circle cx=\"18\" cy=\"18\" r=\"3\" fill=\"#ef4444\"/><path d=\"M8 28 l4 -4 M28 8 l-4 4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "A cell is so tiny that you cannot see it with your eyes.",
+      "def": "Very, very small."
+    },
+    {
+      "id": "microscope",
+      "en": "microscope",
+      "vi": "kính hiển vi",
+      "pic": "🔬",
+      "level": "andy",
+      "ex": "Scientists look at cells with a microscope.",
+      "def": "A tool that makes tiny things look much bigger."
+    },
+    {
+      "id": "skincell",
+      "en": "skin cell",
+      "vi": "tế bào da",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 12 h18 v14 h-18 z M22 12 h18 v14 h-18 z M40 12 h20 v14 h-20 z M4 26 h26 v14 h-26 z M30 26 h30 v14 h-30 z M4 40 h16 v14 h-16 z M20 40 h22 v14 h-22 z M42 40 h18 v14 h-18 z\" fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"1.5\"/><circle cx=\"13\" cy=\"19\" r=\"2.5\" fill=\"#9a3412\"/><circle cx=\"31\" cy=\"19\" r=\"2.5\" fill=\"#9a3412\"/><circle cx=\"50\" cy=\"19\" r=\"2.5\" fill=\"#9a3412\"/><circle cx=\"17\" cy=\"33\" r=\"2.5\" fill=\"#9a3412\"/><circle cx=\"45\" cy=\"33\" r=\"2.5\" fill=\"#9a3412\"/><circle cx=\"12\" cy=\"47\" r=\"2.5\" fill=\"#9a3412\"/><circle cx=\"31\" cy=\"47\" r=\"2.5\" fill=\"#9a3412\"/><circle cx=\"51\" cy=\"47\" r=\"2.5\" fill=\"#9a3412\"/></svg>",
+      "level": "andy",
+      "ex": "Your skin makes new skin cells every day.",
+      "def": "One of the tiny cells that make your skin."
+    },
+    {
+      "id": "nucleus",
+      "en": "nucleus",
+      "vi": "nhân tế bào",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"28\" ry=\"22\" fill=\"#fde68a\" stroke=\"#ca8a04\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"13\" fill=\"#7e22ce\" stroke=\"#facc15\" stroke-width=\"3\"/><circle cx=\"28\" cy=\"28\" r=\"3.5\" fill=\"#c084fc\"/></svg>",
+      "level": "andy",
+      "ex": "The grape is the nucleus in my cell model.",
+      "def": "The control centre of a cell. It tells the cell what to do."
+    },
+    {
+      "id": "membrane",
+      "en": "membrane",
+      "vi": "màng tế bào",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"27\" ry=\"21\" fill=\"#ecfeff\" stroke=\"#0ea5e9\" stroke-width=\"5\"/><circle cx=\"32\" cy=\"32\" r=\"6\" fill=\"#cbd5e1\"/></svg>",
+      "level": "andy",
+      "ex": "The zip bag is like the cell membrane.",
+      "def": "The thin skin around a cell. It holds everything inside."
+    },
+    {
+      "id": "grow",
+      "en": "grow",
+      "vi": "lớn lên",
+      "pic": "🌱",
+      "level": "andy",
+      "ex": "Children grow because their bodies make new cells.",
+      "def": "To get bigger."
+    },
+    {
+      "id": "divide",
+      "en": "divide",
+      "vi": "phân chia (tách đôi)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"12\" cy=\"32\" r=\"9\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"2\"/><circle cx=\"12\" cy=\"32\" r=\"3\" fill=\"#7e22ce\"/><path d=\"M24 32 h8 M29 28 l4 4 l-4 4\" stroke=\"#334155\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"20\" r=\"9\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"2\"/><circle cx=\"48\" cy=\"20\" r=\"3\" fill=\"#7e22ce\"/><circle cx=\"48\" cy=\"44\" r=\"9\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"2\"/><circle cx=\"48\" cy=\"44\" r=\"3\" fill=\"#7e22ce\"/></svg>",
+      "level": "andy",
+      "ex": "One cell divides into two new cells.",
+      "def": "To split into two parts."
+    },
+    {
+      "id": "living",
+      "en": "living",
+      "vi": "sống, có sự sống",
+      "pic": "🌿",
+      "level": "andy",
+      "ex": "Plants and animals are living things.",
+      "def": "Alive. It can grow, eat and breathe."
+    },
+    {
+      "id": "body",
+      "en": "body",
+      "vi": "cơ thể",
+      "pic": "🧍",
+      "level": "both",
+      "ex": "My body is made of cells.",
+      "def": "All of you, from your head to your toes."
+    },
+    {
+      "id": "buildingblock",
+      "en": "building block",
+      "vi": "viên gạch xây dựng (đơn vị cơ bản)",
+      "pic": "🧱",
+      "level": "andy",
+      "ex": "Cells are the building blocks of my body.",
+      "def": "A small part used to build something big."
+    },
+    {
+      "id": "small",
+      "en": "small",
+      "vi": "nhỏ",
+      "pic": "🐜",
+      "level": "amy",
+      "ex": "The ant is small.",
+      "def": "Not big. Little."
+    },
+    {
+      "id": "big",
+      "en": "big",
+      "vi": "to, lớn",
+      "pic": "🐘",
+      "level": "amy",
+      "ex": "The elephant is big.",
+      "def": "Not small. Large."
+    },
+    {
+      "id": "block",
+      "en": "block",
+      "vi": "khối xếp hình",
+      "pic": "🧊",
+      "level": "amy",
+      "ex": "One block, two blocks – a tower!",
+      "def": "A toy cube you can build with."
+    },
+    {
+      "id": "egg",
+      "en": "egg",
+      "vi": "quả trứng",
+      "pic": "🥚",
+      "level": "amy",
+      "ex": "This is an egg.",
+      "def": "Birds and chickens come from eggs."
+    },
+    {
+      "id": "grape",
+      "en": "grape",
+      "vi": "quả nho",
+      "pic": "🍇",
+      "level": "amy",
+      "ex": "The grape is purple.",
+      "def": "A small, round, sweet fruit."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Tiny building blocks",
+      "paras": [
+        "A house is made of many bricks. Your body is made of cells. Cells are the building blocks of all living things.",
+        "Cells are tiny. You need a microscope to see them.",
+        "A cell has a thin membrane around it. Inside, the nucleus is the control centre.",
+        "Cells can divide: one cell makes two new cells. That is how you grow, and how a cut heals!"
+      ],
+      "fact": "Doctor fact: Your body has about 30 trillion cells. Your skin loses thousands of old skin cells every minute and makes new ones all the time!"
+    },
+    "amy": {
+      "title": "Big and small",
+      "paras": [
+        "This is a block.",
+        "Small block, small block.",
+        "Many blocks make a big tower!",
+        "My body is big!"
+      ],
+      "fact": "Cho Amy xếp thật nhiều khối nhỏ thành một tòa tháp lớn và nói \"small… small… BIG!\" – ba mẹ giải thích: cơ thể mình cũng được xây từ rất nhiều \"khối\" tí hon gọi là tế bào."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Jelly cell model: zip bag is the membrane, jelly is the inside of the cell, grape is the nucleus, beans are tiny cell parts\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">A cell model you can make</text><ellipse cx=\"128\" cy=\"122\" rx=\"95\" ry=\"68\" fill=\"#fef9c3\" stroke=\"#0ea5e9\" stroke-width=\"4\"/><circle cx=\"118\" cy=\"118\" r=\"22\" fill=\"#7e22ce\"/><circle cx=\"111\" cy=\"111\" r=\"5\" fill=\"#c084fc\"/><ellipse cx=\"68\" cy=\"98\" rx=\"9\" ry=\"5\" fill=\"#b45309\" transform=\"rotate(-20 68 98)\"/><ellipse cx=\"76\" cy=\"150\" rx=\"9\" ry=\"5\" fill=\"#b45309\" transform=\"rotate(15 76 150)\"/><ellipse cx=\"160\" cy=\"80\" rx=\"9\" ry=\"5\" fill=\"#b45309\"/><ellipse cx=\"176\" cy=\"160\" rx=\"9\" ry=\"5\" fill=\"#b45309\" transform=\"rotate(-25 176 160)\"/><ellipse cx=\"120\" cy=\"172\" rx=\"9\" ry=\"5\" fill=\"#b45309\"/><path d=\"M201 79 L240 66\" stroke=\"#0369a1\" stroke-width=\"1.5\"/><path d=\"M196 118 L240 116\" stroke=\"#a16207\" stroke-width=\"1.5\"/><path d=\"M140 124 L240 164\" stroke=\"#6b21a8\" stroke-width=\"1.5\"/><path d=\"M80 156 L96 202\" stroke=\"#92400e\" stroke-width=\"1.5\"/><text x=\"244\" y=\"62\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">Zip bag</text><text x=\"244\" y=\"75\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0369a1\">= membrane</text><text x=\"244\" y=\"113\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">Jelly</text><text x=\"244\" y=\"126\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#a16207\">= inside of cell</text><text x=\"244\" y=\"163\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6b21a8\">Grape</text><text x=\"244\" y=\"176\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#6b21a8\">= nucleus (boss)</text><text x=\"100\" y=\"214\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">Beans = tiny working parts</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: one cell divides into 2, then 4, then 8. How many cells after the next divide? And the next? Guess, then count!",
+      "Compare: how is a cell like a brick in a house? How is it different?",
+      "Explain: why does a small cut on your knee heal after a few days? Because …"
+    ],
+    "amy": [
+      "Which one is big? Which one is small?",
+      "Can you build a tower with blocks?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "small",
+          "big",
+          "block",
+          "egg",
+          "grape",
+          "body"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the grapes!",
+        "vi": "Chạm vỡ bong bóng có quả nho",
+        "target": "grape",
+        "others": [
+          "🥚",
+          "🧊",
+          "🍎",
+          "🍌",
+          "🐘"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "egg",
+          "grape",
+          "block",
+          "big"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Big or small?",
+        "vi": "Kéo hình vào giỏ TO hoặc NHỎ",
+        "cats": [
+          {
+            "id": "big",
+            "label": "big",
+            "pic": "🐘"
+          },
+          {
+            "id": "small",
+            "label": "small",
+            "pic": "🐜"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🦒",
+            "label": "giraffe",
+            "cat": "big"
+          },
+          {
+            "pic": "🐳",
+            "label": "whale",
+            "cat": "big"
+          },
+          {
+            "pic": "🚌",
+            "label": "bus",
+            "cat": "big"
+          },
+          {
+            "pic": "🐞",
+            "label": "ladybird",
+            "cat": "small"
+          },
+          {
+            "pic": "🍇",
+            "label": "grape",
+            "cat": "small"
+          },
+          {
+            "pic": "🐭",
+            "label": "mouse",
+            "cat": "small"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🐜",
+            "say": "Be small! Curl up tiny!"
+          },
+          {
+            "pic": "🐘",
+            "say": "Be big! Stretch up tall!"
+          },
+          {
+            "pic": "🧊",
+            "say": "Build a tower! One block, two blocks!"
+          },
+          {
+            "pic": "🥚",
+            "say": "Be an egg! Now hatch! Crack, crack!"
+          },
+          {
+            "pic": "🌱",
+            "say": "Grow, grow, grow! Stand up slowly."
+          },
+          {
+            "pic": "🧍",
+            "say": "Touch your body: head, tummy, toes!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "cell",
+          "tiny",
+          "microscope",
+          "skincell",
+          "nucleus",
+          "membrane",
+          "grow",
+          "divide",
+          "living",
+          "body",
+          "buildingblock"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How one cell becomes many",
+        "vi": "Chạm theo đúng thứ tự: một tế bào thành nhiều tế bào",
+        "steps": [
+          {
+            "pic": "🔵",
+            "t": "A cell takes in food and grows bigger."
+          },
+          {
+            "pic": "🧬",
+            "t": "The nucleus makes a copy of its genes."
+          },
+          {
+            "pic": "✂️",
+            "t": "The cell pinches in the middle and divides into two cells."
+          },
+          {
+            "pic": "2️⃣",
+            "t": "Now there are two new cells. Each has a nucleus."
+          },
+          {
+            "pic": "4️⃣",
+            "t": "The two cells grow and divide again: four cells!"
+          },
+          {
+            "pic": "🧒",
+            "t": "Millions of new cells help the body grow and heal."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is a tiny building block of my body.",
+            "a": "cell"
+          },
+          {
+            "s": "We need a ___ to see cells.",
+            "a": "microscope"
+          },
+          {
+            "s": "The ___ is the control centre of the cell.",
+            "a": "nucleus"
+          },
+          {
+            "s": "The thin skin around a cell is the ___ .",
+            "a": "membrane"
+          },
+          {
+            "s": "One cell can ___ into two new cells.",
+            "a": "divide"
+          },
+          {
+            "s": "Cells are so ___ that we cannot see them with our eyes.",
+            "a": "tiny"
+          },
+          {
+            "s": "Plants and animals are ___ things, so they have cells.",
+            "a": "living"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Little doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "All living things are made of cells.",
+            "a": true,
+            "why": "Plants, animals and people are all made of cells."
+          },
+          {
+            "s": "You can see one skin cell easily with your eyes.",
+            "a": false,
+            "why": "Skin cells are tiny. You need a microscope."
+          },
+          {
+            "s": "The nucleus is the control centre of a cell.",
+            "a": true,
+            "why": "It holds the genes that tell the cell what to do."
+          },
+          {
+            "s": "A rock is made of living cells.",
+            "a": false,
+            "why": "A rock is not a living thing, so it has no cells."
+          },
+          {
+            "s": "Cells divide to help you grow and heal.",
+            "a": true,
+            "why": "One cell makes two new cells, again and again."
+          },
+          {
+            "s": "Your body has only one hundred cells.",
+            "a": false,
+            "why": "Your body has about 30 trillion cells!"
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Living or not living?",
+        "vi": "Vật này có tế bào sống hay không?",
+        "cats": [
+          {
+            "id": "living",
+            "label": "living (has cells)",
+            "pic": "🌿"
+          },
+          {
+            "id": "notliving",
+            "label": "not living",
+            "pic": "🪨"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐶",
+            "label": "dog",
+            "cat": "living"
+          },
+          {
+            "pic": "🌳",
+            "label": "tree",
+            "cat": "living"
+          },
+          {
+            "pic": "🍄",
+            "label": "mushroom",
+            "cat": "living"
+          },
+          {
+            "pic": "🧒",
+            "label": "child",
+            "cat": "living"
+          },
+          {
+            "pic": "🪨",
+            "label": "rock",
+            "cat": "notliving"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy bear",
+            "cat": "notliving"
+          },
+          {
+            "pic": "🚗",
+            "label": "car",
+            "cat": "notliving"
+          },
+          {
+            "pic": "💧",
+            "label": "water",
+            "cat": "notliving"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "cell",
+          "nucleus",
+          "membrane",
+          "microscope",
+          "divide",
+          "skincell"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "cell",
+          "tiny",
+          "grow",
+          "body",
+          "living",
+          "divide",
+          "nucleus",
+          "microscope"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Jelly cell model in a bag",
+    "kind": "Làm thủ công",
+    "time": "25–30 phút (ba mẹ nấu thạch trước)",
+    "materials": [
+      "1 túi zip trong (cỡ vừa)",
+      "Thạch rau câu màu nhạt (ba mẹ nấu sẵn và để nguội, hoặc thạch mua sẵn)",
+      "1 quả nho to (làm nhân tế bào)",
+      "Một nắm đậu khô các loại (đậu đỏ, đậu xanh) và vài viên kẹo dẻo",
+      "Thìa, đĩa, khăn lau",
+      "Giấy, bút, giấy ghi chú nhỏ để dán nhãn"
+    ],
+    "steps": [
+      {
+        "en": "Look at the zip bag. It is the membrane – it holds everything inside.",
+        "vi": "Nhìn túi zip – đây là màng tế bào, giữ mọi thứ ở bên trong."
+      },
+      {
+        "en": "Spoon the jelly into the bag. This is the inside of the cell.",
+        "vi": "Múc thạch vào túi – đây là phần bên trong tế bào."
+      },
+      {
+        "en": "Push the grape into the middle. It is the nucleus, the control centre.",
+        "vi": "Ấn quả nho vào giữa – đây là nhân tế bào, trung tâm chỉ huy."
+      },
+      {
+        "en": "Add beans and jelly sweets. They are the tiny parts that work in the cell.",
+        "vi": "Thêm đậu và kẹo dẻo – đây là các bộ phận nhỏ làm việc trong tế bào."
+      },
+      {
+        "en": "Close the bag carefully. Squeeze it gently and look at the parts.",
+        "vi": "Kéo kín túi, bóp nhẹ và quan sát các phần."
+      },
+      {
+        "en": "Draw your cell model and label: membrane, nucleus, jelly.",
+        "vi": "Vẽ lại mô hình và ghi tên: màng, nhân, thạch."
+      }
+    ],
+    "andyExtra": "Andy: trò \"tế bào phân chia\" – lấy 1 hạt đậu, mỗi lượt nhân đôi số đậu (1 → 2 → 4 → 8 → 16 → 32) và ghi vào bảng \"lần chia – số tế bào\". Hỏi: sau 6 lần chia có bao nhiêu tế bào? Mở rộng: dùng thước đo túi zip dài bao nhiêu cm và so sánh: tế bào thật nhỏ hơn rất nhiều – khoảng 30–40 tế bào da xếp thành hàng mới dài được 1 mm.",
+    "amyExtra": "Amy: múc thạch vào túi cùng anh; cầm quả nho và nói \"grape\"; xếp đậu thành hàng \"small, small, small\"; bóp túi nhẹ nhàng và nói \"squish!\".",
+    "phrases": [
+      "The grape is the ___ of my cell.",
+      "The zip bag is like the ___ .",
+      "After 5 divides there were ___ cells."
+    ],
+    "safety": "Ba mẹ nấu thạch (dùng nước nóng) – các con không tự nấu. Nho, đậu và kẹo dẻo có thể gây hóc: KHÔNG để Amy cho đậu vào miệng, mũi, tai; nếu cho Amy ăn nho thì cắt làm 4. Không ăn thạch, nho, kẹo đã cho vào túi chơi. Kiểm tra túi zip kín trước khi bóp. Rửa tay sau khi làm và cất hết hạt nhỏ.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about cells.",
+      "Cells are the building blocks of all living things, and my body is made of about 30 trillion cells.",
+      "Cells are tiny, so we need a microscope to see them.",
+      "A cell has a membrane around it and a nucleus inside.",
+      "The nucleus is the control centre because it tells the cell what to do.",
+      "When a cell divides, it makes two new cells, so my body can grow and heal.",
+      "I made a jelly cell model in a zip bag with a grape nucleus and beans.",
+      "Then I counted: one cell, two, four, eight, sixteen, thirty-two!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about big and small.",
+      "This is a small block.",
+      "Many blocks make a big tower!",
+      "My body is big!",
+      "Thank you!"
+    ]
+  },
+  "next": "Rainbows: Colours of light (Young Engineer) — Cầu vồng: tạo cầu vồng bằng cốc nước, gương và đĩa CD",
+  "plan": [],
+  "log": []
+}

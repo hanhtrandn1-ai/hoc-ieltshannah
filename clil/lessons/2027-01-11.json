@@ -1,0 +1,627 @@
+{
+  "date": "2027-01-11",
+  "dayLabel": "Thứ Hai · 11/01/2027",
+  "strand": "Nature Lab",
+  "topic": "The deep ocean",
+  "topicVi": "Đại dương sâu thẳm",
+  "session": "1 buổi",
+  "bigQuestion": "What lives at the bottom of the ocean?",
+  "bigQuestionVi": "Ở đáy đại dương có những con vật nào sống?",
+  "clil": {
+    "content": "Đại dương được chia thành nhiều tầng theo độ sâu. Tầng ánh sáng (0–200 m) có nhiều ánh sáng nên có san hô, cá, rùa biển. Càng xuống sâu càng tối, càng lạnh và áp suất nước càng lớn (nước đè lên mọi phía). Dưới khoảng 1.000 m là tối hoàn toàn – nhiều con vật tự phát sáng (cá lồng đèn dùng 'đèn' trên đầu để dụ mồi). Mực khổng lồ có đôi mắt to nhất thế giới động vật. Con người khám phá đáy biển bằng tàu ngầm rất chắc. Chỗ sâu nhất là rãnh Mariana, sâu khoảng 11 km.",
+    "communication": "The deeper you go, the darker it is. / The anglerfish glows because it wants to catch food. / Honey is heavier than water, so it sinks to the bottom.",
+    "cognition": "So sánh các tầng đại dương (ánh sáng, nhiệt độ, áp suất); dự đoán chất lỏng nào nằm dưới đáy lọ; đo chiều cao từng lớp (cm) và ghi bảng; giải thích vì sao con vật ở đáy biển cần phát sáng; phân loại con vật sống ở tầng sáng / tầng tối.",
+    "culture": "Việt Nam có bờ biển dài hơn 3.000 km và Biển Đông rất rộng. Ngư dân đi biển xa, các nhà khoa học trên thế giới dùng tàu ngầm và robot để khám phá đáy đại dương – nơi con người biết còn ít hơn cả bề mặt Mặt Trăng."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Why is the deep ocean so dark?\" / \"How does the anglerfish catch food?\" Với Amy: hát bài về biển và bơi tay như cá theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Ocean zones",
+        "q": "Dr Binocs layers of the ocean for kids"
+      },
+      {
+        "label": "SciShow Kids: Deep sea animals",
+        "q": "SciShow Kids deep sea creatures"
+      },
+      {
+        "label": "National Geographic Kids: Anglerfish",
+        "q": "National Geographic Kids anglerfish deep sea"
+      },
+      {
+        "label": "Bài hát biển cả (cho Amy)",
+        "q": "Baby Shark song Pinkfong under the sea for toddlers"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "The deeper you go, the darker and colder it is.",
+      "The anglerfish has a light on its head because it wants to catch food.",
+      "When I poured the oil, it floated on the water."
+    ],
+    "amy": [
+      "Swim, fish, swim!",
+      "It is dark.",
+      "Look! A light!"
+    ]
+  },
+  "words": [
+    {
+      "id": "ocean",
+      "en": "ocean",
+      "vi": "đại dương",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"14\" width=\"60\" height=\"46\" rx=\"4\" fill=\"#0369a1\"/><path d=\"M2 18 q7 -6 15 0 t15 0 t15 0 t15 0\" stroke=\"#7dd3fc\" stroke-width=\"4\" fill=\"none\"/><path d=\"M22 40 q10 -10 20 0 q-10 8 -20 0 z M42 40 l8 -6 v12 z\" fill=\"#e0f2fe\"/></svg>",
+      "level": "andy",
+      "ex": "The Pacific Ocean is the biggest ocean.",
+      "def": "A very big area of salty water."
+    },
+    {
+      "id": "deep",
+      "en": "deep",
+      "vi": "sâu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"4\" width=\"56\" height=\"18\" fill=\"#7dd3fc\"/><rect x=\"4\" y=\"22\" width=\"56\" height=\"18\" fill=\"#0284c7\"/><rect x=\"4\" y=\"40\" width=\"56\" height=\"20\" fill=\"#0c2d5a\"/><path d=\"M32 10 V52 M24 44 l8 8 l8 -8\" stroke=\"#fde047\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The ocean is very deep.",
+      "def": "Going a long way down."
+    },
+    {
+      "id": "dark",
+      "en": "dark",
+      "vi": "tối",
+      "pic": "🌑",
+      "level": "both",
+      "ex": "It is very dark at the bottom of the sea.",
+      "def": "With no light, like night."
+    },
+    {
+      "id": "light",
+      "en": "light",
+      "vi": "ánh sáng",
+      "pic": "💡",
+      "level": "both",
+      "ex": "There is lots of light near the top of the sea.",
+      "def": "It helps us see. The sun gives us light."
+    },
+    {
+      "id": "pressure",
+      "en": "pressure",
+      "vi": "áp suất (sức ép của nước)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#0369a1\"/><circle cx=\"32\" cy=\"32\" r=\"11\" fill=\"#f97316\"/><path d=\"M32 4 v12 M28 12 l4 4 l4 -4 M32 60 v-12 M28 52 l4 -4 l4 4 M4 32 h12 M12 28 l4 4 l-4 4 M60 32 h-12 M52 28 l-4 4 l4 4\" stroke=\"#f8fafc\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Deep water has very high pressure.",
+      "def": "When something pushes hard on all sides."
+    },
+    {
+      "id": "anglerfish",
+      "en": "anglerfish",
+      "vi": "cá lồng đèn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"30\" cy=\"38\" rx=\"20\" ry=\"14\" fill=\"#334155\"/><path d=\"M48 38 L60 28 L60 48 Z\" fill=\"#334155\"/><path d=\"M14 40 l8 4 l-8 4\" stroke=\"#f8fafc\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"22\" cy=\"32\" r=\"3\" fill=\"#f8fafc\"/><path d=\"M26 25 Q24 10 12 12\" stroke=\"#64748b\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"#fde047\"/></svg>",
+      "level": "andy",
+      "ex": "The anglerfish uses its light to catch small fish.",
+      "def": "A deep-sea fish with a light on its head to catch food."
+    },
+    {
+      "id": "squid",
+      "en": "squid",
+      "vi": "con mực",
+      "pic": "🦑",
+      "level": "andy",
+      "ex": "The giant squid has the biggest eyes of any animal.",
+      "def": "A sea animal with ten arms and very big eyes."
+    },
+    {
+      "id": "submarine",
+      "en": "submarine",
+      "vi": "tàu ngầm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#bae6fd\"/><ellipse cx=\"32\" cy=\"38\" rx=\"24\" ry=\"11\" fill=\"#facc15\"/><rect x=\"26\" y=\"20\" width=\"12\" height=\"10\" rx=\"2\" fill=\"#facc15\"/><rect x=\"31\" y=\"12\" width=\"3\" height=\"9\" fill=\"#a16207\"/><circle cx=\"22\" cy=\"38\" r=\"4\" fill=\"#38bdf8\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"34\" cy=\"38\" r=\"4\" fill=\"#38bdf8\" stroke=\"#a16207\" stroke-width=\"1.5\"/><path d=\"M56 38 l6 -6 v12 z\" fill=\"#a16207\"/></svg>",
+      "level": "andy",
+      "ex": "Scientists go down in a strong submarine.",
+      "def": "A boat that can go deep under the water."
+    },
+    {
+      "id": "glow",
+      "en": "glow",
+      "vi": "phát sáng",
+      "pic": "✨",
+      "level": "andy",
+      "ex": "Some deep-sea animals can glow in the dark.",
+      "def": "To give out a soft light."
+    },
+    {
+      "id": "layer",
+      "en": "layer",
+      "vi": "lớp, tầng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"16\" y=\"6\" width=\"32\" height=\"6\" rx=\"2\" fill=\"#64748b\"/><rect x=\"14\" y=\"12\" width=\"36\" height=\"48\" rx=\"5\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"16\" y=\"22\" width=\"32\" height=\"9\" fill=\"#fde68a\"/><rect x=\"16\" y=\"31\" width=\"32\" height=\"9\" fill=\"#38bdf8\"/><rect x=\"16\" y=\"40\" width=\"32\" height=\"9\" fill=\"#22c55e\"/><rect x=\"16\" y=\"49\" width=\"32\" height=\"9\" rx=\"3\" fill=\"#b45309\"/></svg>",
+      "level": "andy",
+      "ex": "My jar has four layers of liquid.",
+      "def": "One level that lies on top of another."
+    },
+    {
+      "id": "explore",
+      "en": "explore",
+      "vi": "khám phá",
+      "pic": "🧭",
+      "level": "andy",
+      "ex": "I want to explore the deep ocean one day.",
+      "def": "To go to a new place to find out about it."
+    },
+    {
+      "id": "fish",
+      "en": "fish",
+      "vi": "con cá",
+      "pic": "🐟",
+      "level": "amy",
+      "ex": "The fish swims in the sea.",
+      "def": "It lives in water and swims."
+    },
+    {
+      "id": "sea",
+      "en": "sea",
+      "vi": "biển",
+      "pic": "🌊",
+      "level": "amy",
+      "ex": "I can see the sea!",
+      "def": "Big blue salty water."
+    },
+    {
+      "id": "boat",
+      "en": "boat",
+      "vi": "con thuyền",
+      "pic": "⛵",
+      "level": "amy",
+      "ex": "The boat is on the sea.",
+      "def": "It goes on the water."
+    },
+    {
+      "id": "whale",
+      "en": "whale",
+      "vi": "cá voi",
+      "pic": "🐳",
+      "level": "amy",
+      "ex": "The whale is big!",
+      "def": "A very big animal that lives in the sea."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Down, down to the dark",
+      "paras": [
+        "The ocean is very big and very deep. Near the top there is lots of light, so fish and coral live there.",
+        "The deeper you go, the darker and colder it is. Below 1,000 metres, it is completely dark.",
+        "Deep water pushes hard on everything. This is called pressure. People explore the deep ocean in a strong submarine.",
+        "Some animals can glow! The anglerfish has a light on its head to catch food. The giant squid has huge eyes."
+      ],
+      "fact": "Science fact: The deepest place in the ocean, the Mariana Trench, is about 11 km deep. Mount Everest could fit inside it!"
+    },
+    "amy": {
+      "title": "In the sea",
+      "paras": [
+        "This is the sea.",
+        "Fish swim in the sea.",
+        "Down, down. It is dark!",
+        "Look! A little light!"
+      ],
+      "fact": "Tắt đèn phòng, cho Amy cầm đèn pin làm \"cá lồng đèn\" bơi trong bóng tối. Ba mẹ hỏi \"Dark or light?\" để con trả lời và bật/tắt đèn pin."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Ocean zones from the sunlight zone to the deep trench\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Deeper = darker, colder, more pressure</text><rect x=\"20\" y=\"32\" width=\"130\" height=\"48\" fill=\"#7dd3fc\"/><rect x=\"20\" y=\"80\" width=\"130\" height=\"46\" fill=\"#0284c7\"/><rect x=\"20\" y=\"126\" width=\"130\" height=\"46\" fill=\"#0c2d5a\"/><rect x=\"20\" y=\"172\" width=\"130\" height=\"48\" fill=\"#020617\"/><circle cx=\"132\" cy=\"44\" r=\"7\" fill=\"#fde047\"/><path d=\"M40 60 q8 -8 16 0 q-8 8 -16 0 z M56 60 l6 -5 v10 z\" fill=\"#f97316\"/><path d=\"M80 100 q10 -6 20 0 q-10 6 -20 0 z\" fill=\"#e0f2fe\"/><path d=\"M100 100 l10 -4 M100 100 l10 4\" stroke=\"#e0f2fe\" stroke-width=\"2\"/><ellipse cx=\"70\" cy=\"150\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><path d=\"M66 142 q-4 -10 6 -14\" stroke=\"#94a3b8\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"73\" cy=\"128\" r=\"3.5\" fill=\"#fef08a\"/><path d=\"M30 220 L55 196 L75 212 L95 190 L120 214 L140 200 L150 220 Z\" fill=\"#475569\"/><text x=\"160\" y=\"50\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Sunlight zone</text><text x=\"160\" y=\"64\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0c4a6e\">0–200 m: light, fish, coral</text><text x=\"160\" y=\"98\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#075985\">Twilight zone</text><text x=\"160\" y=\"112\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0c4a6e\">200–1,000 m: dim, squid</text><text x=\"160\" y=\"144\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Midnight zone</text><text x=\"160\" y=\"158\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0c4a6e\">1,000–4,000 m: dark, glow</text><text x=\"160\" y=\"192\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Abyss and trench</text><text x=\"160\" y=\"206\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0c4a6e\">down to 11,000 m: very cold</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: you pour honey, dish soap, water and oil into a jar. Which one will go to the bottom? Which one will float on top?",
+      "Compare: how is the sunlight zone different from the midnight zone? Think about light, cold and animals.",
+      "Explain: why do many deep-sea animals glow? Because …"
+    ],
+    "amy": [
+      "Where does the fish live?",
+      "Is it dark or light at the bottom of the sea?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "fish",
+          "sea",
+          "boat",
+          "whale",
+          "light",
+          "dark"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the fish!",
+        "vi": "Chạm vỡ bong bóng có con cá",
+        "target": "fish",
+        "others": [
+          "🐳",
+          "⛵",
+          "🦑",
+          "🐙",
+          "🦀"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "fish",
+          "boat",
+          "whale",
+          "sea"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sea or land?",
+        "vi": "Kéo con vật vào giỏ SỐNG Ở BIỂN hoặc SỐNG TRÊN CẠN",
+        "cats": [
+          {
+            "id": "sea",
+            "label": "sea",
+            "pic": "🌊"
+          },
+          {
+            "id": "land",
+            "label": "land",
+            "pic": "🌳"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐟",
+            "label": "fish",
+            "cat": "sea"
+          },
+          {
+            "pic": "🐙",
+            "label": "octopus",
+            "cat": "sea"
+          },
+          {
+            "pic": "🦀",
+            "label": "crab",
+            "cat": "sea"
+          },
+          {
+            "pic": "🐶",
+            "label": "dog",
+            "cat": "land"
+          },
+          {
+            "pic": "🐱",
+            "label": "cat",
+            "cat": "land"
+          },
+          {
+            "pic": "🐘",
+            "label": "elephant",
+            "cat": "land"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🐟",
+            "say": "Swim like a fish!"
+          },
+          {
+            "pic": "🐳",
+            "say": "Be a big whale! Open your mouth wide!"
+          },
+          {
+            "pic": "⬇️",
+            "say": "Go down, down, deep! Squat down low."
+          },
+          {
+            "pic": "🌑",
+            "say": "It is dark! Close your eyes."
+          },
+          {
+            "pic": "✨",
+            "say": "Make a light with your hands! Open, close!"
+          },
+          {
+            "pic": "⛵",
+            "say": "Row the boat! Row, row, row!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "ocean",
+          "deep",
+          "dark",
+          "light",
+          "pressure",
+          "anglerfish",
+          "squid",
+          "submarine",
+          "glow",
+          "layer",
+          "explore"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make ocean layers in a jar",
+        "vi": "Chạm theo đúng thứ tự làm lọ tầng đại dương",
+        "steps": [
+          {
+            "pic": "🍯",
+            "t": "Pour honey into the jar. It goes to the bottom."
+          },
+          {
+            "pic": "🧴",
+            "t": "Slowly pour dish soap on top of the honey."
+          },
+          {
+            "pic": "💧",
+            "t": "Slowly pour blue water down the side of the jar."
+          },
+          {
+            "pic": "🫒",
+            "t": "Pour oil on top. It floats on the water."
+          },
+          {
+            "pic": "👀",
+            "t": "Wait and look at the four layers."
+          },
+          {
+            "pic": "🏷️",
+            "t": "Label the layers like the ocean zones."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The ___ is very big and very deep.",
+            "a": "ocean"
+          },
+          {
+            "s": "At the bottom of the ocean it is very ___ .",
+            "a": "dark"
+          },
+          {
+            "s": "The ___ has a light on its head.",
+            "a": "anglerfish"
+          },
+          {
+            "s": "Some deep-sea animals can ___ in the dark.",
+            "a": "glow"
+          },
+          {
+            "s": "Deep water pushes hard. This is called ___ .",
+            "a": "pressure"
+          },
+          {
+            "s": "A ___ can go deep under the water.",
+            "a": "submarine"
+          },
+          {
+            "s": "The honey made the bottom ___ in my jar.",
+            "a": "layer"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Ocean explorer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Sunlight reaches the bottom of the deepest ocean.",
+            "a": false,
+            "why": "Below about 1,000 metres there is no sunlight. It is completely dark."
+          },
+          {
+            "s": "The deeper you go, the higher the pressure.",
+            "a": true,
+            "why": "There is more water on top pushing down."
+          },
+          {
+            "s": "An anglerfish uses a glowing light to catch food.",
+            "a": true,
+            "why": "Small fish swim to the light, then the anglerfish eats them."
+          },
+          {
+            "s": "Giant squid have very small eyes.",
+            "a": false,
+            "why": "Giant squid have the biggest eyes of any animal."
+          },
+          {
+            "s": "Oil floats on top of water.",
+            "a": true,
+            "why": "Oil is lighter than the same amount of water."
+          },
+          {
+            "s": "People can swim to the bottom of the deepest ocean without a submarine.",
+            "a": false,
+            "why": "The pressure is too high and it is too dark and cold. People need a strong submarine."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sunlight zone or deep zone?",
+        "vi": "Con vật này sống ở tầng có ánh sáng hay tầng sâu tối?",
+        "cats": [
+          {
+            "id": "sun",
+            "label": "sunlight zone",
+            "pic": "☀️"
+          },
+          {
+            "id": "deep",
+            "label": "deep, dark zone",
+            "pic": "🌑"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐬",
+            "label": "dolphin",
+            "cat": "sun"
+          },
+          {
+            "pic": "🐢",
+            "label": "sea turtle",
+            "cat": "sun"
+          },
+          {
+            "pic": "🪸",
+            "label": "coral",
+            "cat": "sun"
+          },
+          {
+            "pic": "🐠",
+            "label": "clownfish",
+            "cat": "sun"
+          },
+          {
+            "pic": "🦑",
+            "label": "giant squid",
+            "cat": "deep"
+          },
+          {
+            "pic": "🐙",
+            "label": "dumbo octopus",
+            "cat": "deep"
+          },
+          {
+            "pic": "🐡",
+            "label": "anglerfish",
+            "cat": "deep"
+          },
+          {
+            "pic": "🪱",
+            "label": "giant tube worm",
+            "cat": "deep"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "anglerfish",
+          "squid",
+          "submarine",
+          "layer",
+          "pressure",
+          "deep"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "deep",
+          "ocean",
+          "dark",
+          "squid",
+          "glow",
+          "layer",
+          "light",
+          "explore"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Ocean layers in a jar",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 lọ thủy tinh hoặc chai nhựa trong (cao, miệng rộng)",
+      "Mật ong (khoảng nửa cốc nhỏ)",
+      "Nước rửa chén (màu xanh lá càng đẹp)",
+      "Nước pha 2–3 giọt màu thực phẩm xanh dương",
+      "Dầu ăn",
+      "Cốc có vạch đo (ml), thìa, thước kẻ",
+      "Vài vật nhỏ để thả thử: nho khô, nắp chai nhựa, cà chua bi",
+      "Khăn lau, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Predict: which liquid will go to the bottom? Write your guess.",
+        "vi": "Đoán trước: chất lỏng nào sẽ chìm xuống đáy? Ghi lại dự đoán."
+      },
+      {
+        "en": "Pour the honey into the middle of the jar. Do not touch the sides.",
+        "vi": "Đổ mật ong vào giữa lọ, không để dính thành lọ."
+      },
+      {
+        "en": "Slowly pour the dish soap on top of the honey.",
+        "vi": "Từ từ đổ nước rửa chén lên trên lớp mật ong."
+      },
+      {
+        "en": "Slowly pour the blue water down the side of the jar.",
+        "vi": "Từ từ rót nước màu xanh dọc theo thành lọ."
+      },
+      {
+        "en": "Pour the oil on top. Look: four layers, like the ocean zones!",
+        "vi": "Đổ dầu ăn lên trên cùng. Nhìn xem: 4 lớp giống các tầng đại dương!"
+      },
+      {
+        "en": "Drop in small things. Where does each one stop?",
+        "vi": "Thả nhẹ từng vật nhỏ vào lọ. Mỗi vật dừng lại ở lớp nào?"
+      }
+    ],
+    "andyExtra": "Andy: đong mỗi chất lỏng 50 ml bằng cốc có vạch. Sau khi xong, dùng thước đo chiều cao từng lớp (cm) và ghi vào bảng: \"chất lỏng – lớp thứ mấy từ dưới lên – cao bao nhiêu cm\". Dán nhãn các lớp: sunlight zone (dầu), twilight zone (nước), midnight zone (nước rửa chén), trench (mật ong). Thả 3 vật nhỏ, đoán trước rồi ghi vật dừng ở lớp nào. Đây chỉ là mô hình: tầng đại dương thật đều là nước biển, khác nhau ở ánh sáng, nhiệt độ và áp suất.",
+    "amyExtra": "Amy: nhỏ màu vào nước và gọi tên màu \"blue!\"; đếm các lớp cùng anh \"one, two, three, four\"; cho cá đồ chơi \"bơi\" quanh lọ và nói \"Swim, fish, swim!\".",
+    "phrases": [
+      "The ___ went to the bottom of the jar.",
+      "The oil layer is ___ cm tall.",
+      "The ___ stopped on the water layer."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Đây là thí nghiệm để nhìn, không uống hay nếm (có nước rửa chén). Nếu dùng lọ thủy tinh, ba mẹ cầm và rót giúp; dùng chai nhựa thì an toàn hơn. Nho khô, cà chua bi là vật nhỏ – không để Amy cho vào miệng. Lau ngay dầu bị đổ để không trơn ngã. Rửa tay bằng xà phòng sau khi làm.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about the deep ocean.",
+      "The ocean has layers, called zones.",
+      "Near the top there is lots of light, but the deeper you go, the darker and colder it is.",
+      "Deep water has very high pressure, so people explore it in a strong submarine.",
+      "The anglerfish can glow because it has a light on its head to catch food.",
+      "The giant squid has the biggest eyes of any animal.",
+      "I made ocean layers in a jar with honey, dish soap, water and oil.",
+      "The honey went to the bottom and the oil floated on top.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about the sea.",
+      "Fish swim in the sea.",
+      "Down, down, it is dark!",
+      "Look! A little light!",
+      "Thank you!"
+    ]
+  },
+  "next": "Why I look like my family (Little Doctor) — Vì sao con giống ba mẹ: làm bảng so sánh khuôn mặt cả nhà và vẽ biểu đồ",
+  "plan": [],
+  "log": []
+}

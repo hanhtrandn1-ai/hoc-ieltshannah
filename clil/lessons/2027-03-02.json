@@ -1,0 +1,597 @@
+{
+  "date": "2027-03-02",
+  "dayLabel": "Thứ Ba · 02/03/2027",
+  "strand": "Little Doctor",
+  "topic": "Sweat and body temperature",
+  "topicVi": "Mồ hôi và thân nhiệt",
+  "session": "1 buổi",
+  "bigQuestion": "Why do we sweat when we are hot?",
+  "bigQuestionVi": "Vì sao khi nóng chúng ta lại đổ mồ hôi?",
+  "clil": {
+    "content": "Thân nhiệt bình thường khoảng 37 °C. Khi chạy nhảy hoặc trời nóng, cơ thể nóng lên; tuyến mồ hôi trong da tiết mồ hôi (chủ yếu là nước, có chút muối). Mồ hôi bay hơi (evaporate) và mang nhiệt đi nên da mát lại. Quạt giúp mồ hôi bay hơi nhanh hơn nên ta thấy mát. Khi lạnh, cơ run lên (shiver) để tạo nhiệt. Sốt (fever) là thân nhiệt cao hơn bình thường – cần báo người lớn. Đổ mồ hôi làm mất nước nên phải uống đủ nước.",
+    "communication": "My wet hand felt cooler than my dry hand. / We sweat because our body is too hot. / When I am cold, I shiver.",
+    "cognition": "Dự đoán tay ướt hay tay khô mát hơn trước quạt; so sánh chai bọc tất ướt và tất khô (sờ hoặc đo nhiệt độ, ghi bảng); giải thích vì sao mồ hôi làm mát cơ thể; phân loại việc làm ta nóng hơn / mát hơn.",
+    "culture": "Việt Nam là nước nhiệt đới, mùa hè rất nóng nên ai cũng đổ mồ hôi: mọi người quạt tay, uống nước mát, đội nón lá, ngồi dưới bóng cây. Bác sĩ, y tá dùng nhiệt kế đo thân nhiệt khi con bị sốt. Chó không đổ mồ hôi nhiều qua da nên thè lưỡi thở hổn hển để làm mát."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Why do we sweat?\" / \"What happens to our body when we are cold?\" Với Amy: hát bài nóng – lạnh, làm động tác quạt tay và run \"brrr\".",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Why do we sweat?",
+        "q": "Dr Binocs why do we sweat"
+      },
+      {
+        "label": "SciShow Kids: Sweat and staying cool",
+        "q": "SciShow Kids why do we sweat"
+      },
+      {
+        "label": "Peekaboo Kidz: Body temperature",
+        "q": "Peekaboo Kidz body temperature for kids"
+      },
+      {
+        "label": "Bài hát nóng và lạnh (cho Amy)",
+        "q": "hot and cold song for kids opposites"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "We sweat because our body is too hot.",
+      "My wet hand felt cooler than my dry hand.",
+      "When I am cold, I shiver."
+    ],
+    "amy": [
+      "I am hot!",
+      "I am cold! Brrr!",
+      "Fan, fan, fan!"
+    ]
+  },
+  "words": [
+    {
+      "id": "sweat",
+      "en": "sweat",
+      "vi": "mồ hôi",
+      "pic": "💦",
+      "level": "both",
+      "ex": "I sweat when I run.",
+      "def": "Water that comes out of your skin when you are hot."
+    },
+    {
+      "id": "temperature",
+      "en": "temperature",
+      "vi": "nhiệt độ, thân nhiệt",
+      "pic": "🌡️",
+      "level": "andy",
+      "ex": "My body temperature is about 37 °C.",
+      "def": "How hot or cold something is."
+    },
+    {
+      "id": "cooldown",
+      "en": "cool down",
+      "vi": "làm mát, hạ nhiệt",
+      "pic": "🌬️",
+      "level": "andy",
+      "ex": "Sweat helps your body cool down.",
+      "def": "Become less hot."
+    },
+    {
+      "id": "hot",
+      "en": "hot",
+      "vi": "nóng",
+      "pic": "🥵",
+      "level": "both",
+      "ex": "It is hot today!",
+      "def": "Very warm, like the sun in summer."
+    },
+    {
+      "id": "skin",
+      "en": "skin",
+      "vi": "da",
+      "pic": "✋",
+      "level": "andy",
+      "ex": "Sweat comes out of my skin.",
+      "def": "The outside cover of your body."
+    },
+    {
+      "id": "evaporate",
+      "en": "evaporate",
+      "vi": "bay hơi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"50\" width=\"56\" height=\"10\" rx=\"2\" fill=\"#fcd9b6\"/><path d=\"M32 30 C26 38 26 46 32 46 C38 46 38 38 32 30 Z\" fill=\"#60a5fa\"/><path d=\"M20 26 q-4 -6 0 -12 q4 -6 0 -12 M32 22 q-4 -5 0 -10 q4 -5 0 -10 M44 26 q-4 -6 0 -12 q4 -6 0 -12\" stroke=\"#94a3b8\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Sweat evaporates and takes heat away.",
+      "def": "When water changes into a gas and goes into the air."
+    },
+    {
+      "id": "shiver",
+      "en": "shiver",
+      "vi": "run (vì lạnh)",
+      "pic": "🫨",
+      "level": "andy",
+      "ex": "I shiver when I come out of the pool.",
+      "def": "Shake because you are cold. Your muscles make heat."
+    },
+    {
+      "id": "warm",
+      "en": "warm",
+      "vi": "ấm",
+      "pic": "🧣",
+      "level": "both",
+      "ex": "My scarf keeps me warm.",
+      "def": "A little hot, nice and cosy."
+    },
+    {
+      "id": "fan",
+      "en": "fan",
+      "vi": "cái quạt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"24\" r=\"20\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2.5\"/><ellipse cx=\"32\" cy=\"14\" rx=\"5\" ry=\"9\" fill=\"#38bdf8\"/><ellipse cx=\"41\" cy=\"29\" rx=\"9\" ry=\"5\" fill=\"#38bdf8\" transform=\"rotate(30 41 29)\"/><ellipse cx=\"23\" cy=\"29\" rx=\"9\" ry=\"5\" fill=\"#38bdf8\" transform=\"rotate(-30 23 29)\"/><circle cx=\"32\" cy=\"24\" r=\"4\" fill=\"#0369a1\"/><rect x=\"29\" y=\"44\" width=\"6\" height=\"12\" fill=\"#64748b\"/><rect x=\"18\" y=\"56\" width=\"28\" height=\"5\" rx=\"2\" fill=\"#475569\"/></svg>",
+      "level": "both",
+      "ex": "Turn on the fan, please.",
+      "def": "A machine that moves the air to make you cool."
+    },
+    {
+      "id": "fever",
+      "en": "fever",
+      "vi": "sốt",
+      "pic": "🤒",
+      "level": "andy",
+      "ex": "If you have a fever, tell an adult.",
+      "def": "When your body temperature is higher than normal because you are ill."
+    },
+    {
+      "id": "cold",
+      "en": "cold",
+      "vi": "lạnh",
+      "pic": "🥶",
+      "level": "amy",
+      "ex": "Brrr! I am cold!",
+      "def": "Not hot at all, like ice."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "amy",
+      "ex": "The sun is hot.",
+      "def": "It is big and hot in the sky."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Your body's cool trick",
+      "paras": [
+        "Your body temperature is about 37 °C. When you run or the day is hot, your body gets too warm.",
+        "Then your skin makes sweat. Sweat is mostly water with a little salt.",
+        "The sweat evaporates. It takes heat away from your skin, so you cool down. A fan helps sweat evaporate faster.",
+        "When you are cold, you shiver. Your muscles shake to make heat. If you have a fever, tell an adult."
+      ],
+      "fact": "Doctor fact: Dogs cannot sweat much through their skin, so they pant with their tongues out to cool down."
+    },
+    "amy": {
+      "title": "Hot and cold",
+      "paras": [
+        "The sun is hot.",
+        "I am hot. I sweat!",
+        "Fan, fan, fan. Ahh!",
+        "Ice is cold. Brrr!"
+      ],
+      "fact": "Cho Amy sờ cốc nước ấm (không nóng) và cục đá, ba mẹ nói \"warm\" / \"cold\"; sau đó con cầm quạt giấy quạt cho cả nhà và nói \"Fan, fan, fan!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Skin with sweat glands; sweat comes out onto the skin and evaporates, taking heat away\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fff7ed\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c2d12\">How sweat cools you down</text><text x=\"170\" y=\"36\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">Normal body temperature: about 37 °C</text><rect x=\"20\" y=\"120\" width=\"180\" height=\"30\" fill=\"#fcd9b6\"/><rect x=\"20\" y=\"150\" width=\"180\" height=\"52\" fill=\"#fecdd3\"/><path d=\"M80 182 V120\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"75\" cy=\"186\" r=\"6\" fill=\"#60a5fa\"/><circle cx=\"85\" cy=\"186\" r=\"6\" fill=\"#60a5fa\"/><circle cx=\"80\" cy=\"192\" r=\"6\" fill=\"#60a5fa\"/><path d=\"M80 102 C74 110 74 118 80 118 C86 118 86 110 80 102 Z\" fill=\"#3b82f6\"/><path d=\"M72 94 q-4 -6 0 -12 q4 -6 0 -12 M88 94 q-4 -6 0 -12 q4 -6 0 -12\" stroke=\"#94a3b8\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150 182 V120\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"145\" cy=\"186\" r=\"6\" fill=\"#60a5fa\"/><circle cx=\"155\" cy=\"186\" r=\"6\" fill=\"#60a5fa\"/><circle cx=\"150\" cy=\"192\" r=\"6\" fill=\"#60a5fa\"/><path d=\"M150 102 C144 110 144 118 150 118 C156 118 156 110 150 102 Z\" fill=\"#3b82f6\"/><path d=\"M142 94 q-4 -6 0 -12 q4 -6 0 -12 M158 94 q-4 -6 0 -12 q4 -6 0 -12\" stroke=\"#94a3b8\" stroke-width=\"2\" fill=\"none\"/><text x=\"22\" y=\"114\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9a3412\">skin</text><line x1=\"166\" y1=\"84\" x2=\"210\" y2=\"84\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"214\" y=\"81\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">3. Sweat evaporates</text><text x=\"214\" y=\"94\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">and takes heat away</text><line x1=\"160\" y1=\"112\" x2=\"210\" y2=\"116\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"214\" y=\"119\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">2. Sweat comes out</text><text x=\"214\" y=\"132\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">onto the skin</text><line x1=\"164\" y1=\"188\" x2=\"210\" y2=\"182\" stroke=\"#be123c\" stroke-width=\"1.5\"/><text x=\"214\" y=\"180\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be123c\">1. Sweat glands</text><text x=\"214\" y=\"193\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#be123c\">make sweat</text><text x=\"170\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">Your skin cools down!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: you hold a wet hand and a dry hand in front of a fan. Which hand will feel cooler? Guess first!",
+      "Compare: which bottle will be cooler after 20 minutes – the one in a wet sock or the one in a dry sock?",
+      "Explain: why do we sweat more when we play football in the sun? Because …"
+    ],
+    "amy": [
+      "Is the sun hot or cold?",
+      "Show me: I am cold! What do you do?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "hot",
+          "cold",
+          "fan",
+          "sweat",
+          "warm",
+          "sun"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the hot faces!",
+        "vi": "Chạm vỡ bong bóng có khuôn mặt đang nóng",
+        "target": "hot",
+        "others": [
+          "🥶",
+          "☀️",
+          "💦",
+          "🧣",
+          "🐱"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "hot",
+          "cold",
+          "sun",
+          "fan"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hot or cold?",
+        "vi": "Kéo hình vào giỏ NÓNG hoặc LẠNH",
+        "cats": [
+          {
+            "id": "hot",
+            "label": "hot",
+            "pic": "🔥"
+          },
+          {
+            "id": "cold",
+            "label": "cold",
+            "pic": "❄️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☀️",
+            "label": "sun",
+            "cat": "hot"
+          },
+          {
+            "pic": "🍲",
+            "label": "soup",
+            "cat": "hot"
+          },
+          {
+            "pic": "☕",
+            "label": "tea",
+            "cat": "hot"
+          },
+          {
+            "pic": "🧊",
+            "label": "ice",
+            "cat": "cold"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "cold"
+          },
+          {
+            "pic": "⛄",
+            "label": "snowman",
+            "cat": "cold"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🥵",
+            "say": "I am hot! Fan your face!"
+          },
+          {
+            "pic": "💦",
+            "say": "Wipe your sweat!"
+          },
+          {
+            "pic": "🥤",
+            "say": "Drink some water!"
+          },
+          {
+            "pic": "🥶",
+            "say": "I am cold! Shiver! Brrr!"
+          },
+          {
+            "pic": "🤗",
+            "say": "Hug yourself. Warm!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "sweat",
+          "temperature",
+          "cooldown",
+          "hot",
+          "skin",
+          "evaporate",
+          "shiver",
+          "warm",
+          "fan",
+          "fever"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How sweat cools you",
+        "vi": "Chạm theo đúng thứ tự: mồ hôi làm mát cơ thể thế nào",
+        "steps": [
+          {
+            "pic": "⚽",
+            "t": "You run and play in the sun."
+          },
+          {
+            "pic": "🥵",
+            "t": "Your body gets too hot."
+          },
+          {
+            "pic": "💧",
+            "t": "Sweat glands in your skin make sweat."
+          },
+          {
+            "pic": "💦",
+            "t": "Sweat comes out onto your skin."
+          },
+          {
+            "pic": "🌬️",
+            "t": "The sweat evaporates and takes heat away."
+          },
+          {
+            "pic": "😌",
+            "t": "Your body cools down."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Normal body ___ is about 37 °C.",
+            "a": "temperature"
+          },
+          {
+            "s": "Sweat comes out of your ___ .",
+            "a": "skin"
+          },
+          {
+            "s": "Sweat ___ and takes heat away.",
+            "a": "evaporate"
+          },
+          {
+            "s": "Sweat helps your body ___ .",
+            "a": "cooldown"
+          },
+          {
+            "s": "When I am cold, I ___ .",
+            "a": "shiver"
+          },
+          {
+            "s": "A ___ moves air and helps sweat evaporate.",
+            "a": "fan"
+          },
+          {
+            "s": "If you have a ___ , tell an adult.",
+            "a": "fever"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Normal body temperature is about 37 °C.",
+            "a": true,
+            "why": "Doctors use a thermometer to check it."
+          },
+          {
+            "s": "Sweat makes your body hotter.",
+            "a": false,
+            "why": "When sweat evaporates, it takes heat away, so you cool down."
+          },
+          {
+            "s": "A fan helps sweat evaporate faster.",
+            "a": true,
+            "why": "Moving air carries the water away from your skin."
+          },
+          {
+            "s": "We shiver to make heat when we are cold.",
+            "a": true,
+            "why": "Your muscles shake, and shaking makes heat."
+          },
+          {
+            "s": "When we sweat a lot, we do not need to drink water.",
+            "a": false,
+            "why": "Sweat is mostly water, so we must drink more."
+          },
+          {
+            "s": "Dogs pant with their tongues out to cool down.",
+            "a": true,
+            "why": "They cannot sweat much through their skin."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hotter or cooler?",
+        "vi": "Việc này làm ta NÓNG HƠN hay MÁT HƠN?",
+        "cats": [
+          {
+            "id": "hot",
+            "label": "makes you hotter",
+            "pic": "🥵"
+          },
+          {
+            "id": "cool",
+            "label": "cools you down",
+            "pic": "😌"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🏃",
+            "label": "running fast",
+            "cat": "hot"
+          },
+          {
+            "pic": "☀️",
+            "label": "standing in the sun",
+            "cat": "hot"
+          },
+          {
+            "pic": "🧥",
+            "label": "a thick coat",
+            "cat": "hot"
+          },
+          {
+            "pic": "🍲",
+            "label": "hot soup",
+            "cat": "hot"
+          },
+          {
+            "pic": "🪭",
+            "label": "a fan",
+            "cat": "cool"
+          },
+          {
+            "pic": "🥤",
+            "label": "a cool drink",
+            "cat": "cool"
+          },
+          {
+            "pic": "🌳",
+            "label": "sitting in the shade",
+            "cat": "cool"
+          },
+          {
+            "pic": "🧽",
+            "label": "a wet towel",
+            "cat": "cool"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "sweat",
+          "temperature",
+          "evaporate",
+          "shiver",
+          "fan",
+          "fever"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "sweat",
+          "hot",
+          "skin",
+          "shiver",
+          "warm",
+          "fan",
+          "fever",
+          "cold"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Wet sock, cool bottle",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–35 phút (có 20 phút chờ)",
+    "materials": [
+      "1 cái quạt điện (hoặc quạt giấy)",
+      "1 khăn ướt hoặc bát nước nhỏ",
+      "2 chai nhựa giống nhau",
+      "Nước ấm (ba mẹ pha nước ấm vừa tay, KHÔNG dùng nước sôi)",
+      "2 chiếc tất giống nhau: 1 nhúng nước vắt ráo, 1 để khô",
+      "Nhiệt kế (nếu có), đồng hồ, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Wet one hand with water. Keep the other hand dry. Predict: which hand will feel cooler?",
+        "vi": "Làm ướt một tay, tay kia để khô. Đoán xem tay nào sẽ thấy mát hơn?"
+      },
+      {
+        "en": "Hold both hands in front of the fan. Which hand feels cooler? Why?",
+        "vi": "Đưa cả hai tay trước quạt. Tay nào mát hơn? Vì sao?"
+      },
+      {
+        "en": "An adult fills two bottles with the same warm water.",
+        "vi": "Ba mẹ rót cùng một lượng nước ấm vào 2 chai."
+      },
+      {
+        "en": "Put a wet sock on one bottle and a dry sock on the other bottle.",
+        "vi": "Bọc 1 chai bằng tất ướt, chai kia bằng tất khô."
+      },
+      {
+        "en": "Put both bottles in front of the fan for 20 minutes.",
+        "vi": "Đặt cả 2 chai trước quạt 20 phút."
+      },
+      {
+        "en": "Touch or measure the bottles. The wet sock works like sweat!",
+        "vi": "Sờ hoặc đo 2 chai. Chiếc tất ướt giống như mồ hôi trên da!"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng (phút 0 / 10 / 20) × (tất ướt / tất khô). Nếu có nhiệt kế, đo nhiệt độ nước trong mỗi chai và ghi °C; tính chai tất ướt mát hơn bao nhiêu độ. Nếu không có nhiệt kế: sờ và xếp hạng \"cooler / warmer\". Mở rộng: con chạy tại chỗ 1 phút rồi sờ trán – có mồ hôi không?",
+    "amyExtra": "Amy: sờ tay ướt trước quạt và nói \"cold!\"; sờ chai ấm và nói \"warm!\"; cầm quạt giấy quạt cho anh Andy.",
+    "phrases": [
+      "My wet hand felt ___ than my dry hand.",
+      "After 20 minutes, the bottle in the wet sock was ___ .",
+      "Sweat helps us cool down because it ___ ."
+    ],
+    "safety": "Chỉ dùng nước ấm vừa tay, ba mẹ pha và rót – không dùng nước sôi. Không thò ngón tay hay đồ vật vào quạt điện; để quạt ở chế độ nhẹ, đặt vững trên sàn. Lau khô nước đổ ra sàn để không trơn trượt. Ba mẹ ngồi cùng các con.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about sweat and body temperature.",
+      "My normal body temperature is about 37 °C.",
+      "When I am too hot, my skin makes sweat.",
+      "The sweat evaporates and takes heat away, so I cool down.",
+      "I did an experiment with a fan.",
+      "My wet hand felt cooler than my dry hand.",
+      "The bottle in the wet sock was cooler than the bottle in the dry sock, just like sweat on my skin.",
+      "When I am cold, I shiver to make heat, and if I have a fever, I tell an adult.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about hot and cold.",
+      "The sun is hot.",
+      "I am hot. I sweat!",
+      "Fan, fan, fan!",
+      "Thank you!"
+    ]
+  },
+  "next": "Solids, liquids and gases (Young Engineer) — Chất rắn, lỏng, khí: làm oobleck – rắn hay lỏng?",
+  "plan": [],
+  "log": []
+}

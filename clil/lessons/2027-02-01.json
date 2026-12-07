@@ -1,0 +1,597 @@
+{
+  "date": "2027-02-01",
+  "dayLabel": "Thứ Hai · 01/02/2027",
+  "strand": "Little Doctor",
+  "topic": "Emergency! Call 115",
+  "topicVi": "Cấp cứu 115",
+  "session": "1 buổi",
+  "bigQuestion": "What should we do in an emergency?",
+  "bigQuestionVi": "Khi có tình huống khẩn cấp, chúng ta nên làm gì?",
+  "clil": {
+    "content": "Tình huống khẩn cấp (emergency) là khi có người bị thương nặng, bất tỉnh, khó thở, bị ngã đau không dậy được, hoặc có cháy. Ở Việt Nam: 115 = cấp cứu (xe cứu thương), 114 = cứu hỏa, 113 = công an; gọi miễn phí, kể cả từ điện thoại hết tiền. Các bước: (1) bình tĩnh, giữ mình an toàn, gọi người lớn gần nhất; (2) nếu không có người lớn, gọi 115; (3) nói chuyện gì xảy ra; (4) nói rõ địa chỉ nhà; (5) trả lời câu hỏi và không cúp máy trước. Không bao giờ gọi 115 để đùa – xe cứu thương có thể đang cần cho người khác.",
+    "communication": "My grandma fell down and she can't get up. / My address is … / I stayed calm because the paramedic needed to understand me.",
+    "cognition": "Phân biệt tình huống khẩn cấp và không khẩn cấp (đứt tay nhẹ vs. ngất xỉu); sắp xếp các bước gọi cấp cứu; ghi nhớ và đọc lưu loát địa chỉ nhà; giải thích vì sao phải bình tĩnh và nói chậm; so sánh 113 – 114 – 115.",
+    "culture": "Ở Việt Nam, khi nghe còi hú xe cứu thương, các xe khác phải tránh sang bên nhường đường. Các y bác sĩ cấp cứu 115 làm việc cả ngày lẫn đêm, kể cả dịp Tết. Mỗi gia đình nên dán số khẩn cấp và địa chỉ nhà gần điện thoại hoặc trên tủ lạnh."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ, không có cảnh máu me đáng sợ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Is this an emergency?\" / \"What must you tell the person on the phone?\" Nhắc con: số ở Việt Nam là 115 (video nước ngoài có thể nói 911 hoặc 999). Với Amy: hát bài xe cứu thương và kêu \"nee-naw\" theo bài.",
+    "searches": [
+      {
+        "label": "Kids: How to call for an ambulance",
+        "q": "how to make an emergency call for kids"
+      },
+      {
+        "label": "Peekaboo Kidz: Emergency safety",
+        "q": "Peekaboo Kidz emergency safety tips for kids"
+      },
+      {
+        "label": "Inside an ambulance for kids",
+        "q": "inside an ambulance paramedic for kids"
+      },
+      {
+        "label": "Bài hát xe cứu thương (cho Amy)",
+        "q": "ambulance song for kids nursery rhyme"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When someone is badly hurt, I can call 115.",
+      "I stayed calm because the paramedic needed to understand me.",
+      "My address is number ___, ___ Street."
+    ],
+    "amy": [
+      "Help!",
+      "Call the ambulance!",
+      "Nee-naw, nee-naw!"
+    ]
+  },
+  "words": [
+    {
+      "id": "emergency",
+      "en": "emergency",
+      "vi": "tình huống khẩn cấp",
+      "pic": "🚨",
+      "level": "andy",
+      "ex": "If someone is badly hurt, it is an emergency.",
+      "def": "A very dangerous or serious problem. We need help fast."
+    },
+    {
+      "id": "ambulance",
+      "en": "ambulance",
+      "vi": "xe cứu thương",
+      "pic": "🚑",
+      "level": "both",
+      "ex": "The ambulance came in ten minutes.",
+      "def": "A car that takes sick or hurt people to hospital fast."
+    },
+    {
+      "id": "call",
+      "en": "call",
+      "vi": "gọi (điện thoại)",
+      "pic": "📞",
+      "level": "both",
+      "ex": "Call 115 for an ambulance.",
+      "def": "Use a phone to talk to someone."
+    },
+    {
+      "id": "number",
+      "en": "number",
+      "vi": "số (điện thoại)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"10\" y=\"6\" width=\"44\" height=\"52\" rx=\"6\" fill=\"#1f2937\"/><g fill=\"#e5e7eb\"><circle cx=\"22\" cy=\"18\" r=\"4\"/><circle cx=\"32\" cy=\"18\" r=\"4\"/><circle cx=\"42\" cy=\"18\" r=\"4\"/><circle cx=\"22\" cy=\"29\" r=\"4\"/><circle cx=\"32\" cy=\"29\" r=\"4\"/><circle cx=\"42\" cy=\"29\" r=\"4\"/><circle cx=\"22\" cy=\"40\" r=\"4\"/><circle cx=\"32\" cy=\"40\" r=\"4\"/><circle cx=\"42\" cy=\"40\" r=\"4\"/></g><circle cx=\"32\" cy=\"51\" r=\"4\" fill=\"#ef4444\"/></svg>",
+      "level": "andy",
+      "ex": "The emergency number for an ambulance in Vietnam is 115.",
+      "def": "The numbers you press on a phone to call someone."
+    },
+    {
+      "id": "address",
+      "en": "address",
+      "vi": "địa chỉ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 30 L32 10 L56 30 Z\" fill=\"#ef4444\"/><rect x=\"14\" y=\"30\" width=\"36\" height=\"26\" fill=\"#fde68a\"/><rect x=\"28\" y=\"40\" width=\"9\" height=\"16\" fill=\"#a16207\"/><rect x=\"18\" y=\"35\" width=\"7\" height=\"7\" fill=\"#93c5fd\"/><rect x=\"40\" y=\"35\" width=\"7\" height=\"7\" fill=\"#93c5fd\"/><rect x=\"40\" y=\"46\" width=\"12\" height=\"9\" rx=\"1\" fill=\"#2563eb\"/><rect x=\"42\" y=\"49\" width=\"8\" height=\"2\" fill=\"#ffffff\"/></svg>",
+      "level": "andy",
+      "ex": "I can say my address: number 12, Le Loi Street.",
+      "def": "The number of your house and the name of your street and town."
+    },
+    {
+      "id": "help",
+      "en": "help",
+      "vi": "giúp đỡ, cứu",
+      "pic": "🆘",
+      "level": "both",
+      "ex": "Help! My grandpa fell down!",
+      "def": "Do something for a person who has a problem."
+    },
+    {
+      "id": "siren",
+      "en": "siren",
+      "vi": "còi hú",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"12\" y=\"44\" width=\"40\" height=\"10\" rx=\"3\" fill=\"#475569\"/><path d=\"M18 44 V30 Q18 16 32 16 Q46 16 46 30 V44 Z\" fill=\"#3b82f6\"/><path d=\"M24 30 Q24 22 32 22\" stroke=\"#bfdbfe\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M8 18 L14 22 M56 18 L50 22 M32 4 V10 M14 8 L18 13 M50 8 L46 13\" stroke=\"#ef4444\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+      "level": "both",
+      "ex": "When we hear a siren, cars move to the side.",
+      "def": "A very loud sound from an ambulance or fire engine."
+    },
+    {
+      "id": "paramedic",
+      "en": "paramedic",
+      "vi": "nhân viên cấp cứu",
+      "pic": "🧑‍⚕️",
+      "level": "andy",
+      "ex": "The paramedic checked his breathing.",
+      "def": "A person who helps sick or hurt people in an ambulance."
+    },
+    {
+      "id": "safe",
+      "en": "safe",
+      "vi": "an toàn",
+      "pic": "✅",
+      "level": "andy",
+      "ex": "First, make sure you are safe.",
+      "def": "Not in danger."
+    },
+    {
+      "id": "calm",
+      "en": "calm",
+      "vi": "bình tĩnh",
+      "pic": "😌",
+      "level": "andy",
+      "ex": "Stay calm and speak slowly.",
+      "def": "Quiet and not scared or angry."
+    },
+    {
+      "id": "hospital",
+      "en": "hospital",
+      "vi": "bệnh viện",
+      "pic": "🏥",
+      "level": "both",
+      "ex": "The ambulance took her to the hospital.",
+      "def": "A big building where doctors and nurses help sick people."
+    },
+    {
+      "id": "phone",
+      "en": "phone",
+      "vi": "điện thoại",
+      "pic": "📱",
+      "level": "amy",
+      "ex": "Hello! This is my phone.",
+      "def": "We use it to call people."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Call 115!",
+      "paras": [
+        "An emergency is a big problem. Someone is badly hurt or very sick and needs help fast.",
+        "First, stay calm and be safe. Shout for an adult. If no adult is there, call 115.",
+        "Say what happened and say your address slowly. Don't hang up. Listen to the questions.",
+        "An ambulance comes with its siren on. Paramedics help the person and take them to hospital."
+      ],
+      "fact": "Doctor fact: In Vietnam, 115 is free to call, even from a phone with no money on it. But never call it for fun – the ambulance might be needed by someone else!"
+    },
+    "amy": {
+      "title": "Nee-naw!",
+      "paras": [
+        "Oh no! Help!",
+        "Call on the phone.",
+        "The ambulance comes. Nee-naw!",
+        "The doctor helps."
+      ],
+      "fact": "Dạy Amy câu đơn giản nhất: khi có chuyện, con chạy đi gọi người lớn và nói \"Help!\" / \"Mẹ ơi, cứu!\". Ba mẹ cho con tập nói tên ba mẹ và số nhà."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Four steps of an emergency call to 115\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fef2f2\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#991b1b\">Emergency? Four steps to get help</text><rect x=\"10\" y=\"36\" width=\"150\" height=\"64\" rx=\"10\" fill=\"#ffffff\" stroke=\"#ef4444\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"68\" r=\"12\" fill=\"#ef4444\"/><text x=\"30\" y=\"73\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">1</text><text x=\"50\" y=\"65\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">Calm and safe</text><text x=\"50\" y=\"80\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">Get an adult.</text><rect x=\"180\" y=\"36\" width=\"150\" height=\"64\" rx=\"10\" fill=\"#ffffff\" stroke=\"#ef4444\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"68\" r=\"12\" fill=\"#ef4444\"/><text x=\"200\" y=\"73\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">2</text><text x=\"220\" y=\"65\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">Call 115</text><text x=\"220\" y=\"80\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">Ambulance number</text><rect x=\"180\" y=\"120\" width=\"150\" height=\"64\" rx=\"10\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"152\" r=\"12\" fill=\"#2563eb\"/><text x=\"200\" y=\"157\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">3</text><text x=\"220\" y=\"149\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">Say what happened</text><text x=\"220\" y=\"164\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">\"My grandma fell.\"</text><rect x=\"10\" y=\"120\" width=\"150\" height=\"64\" rx=\"10\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"152\" r=\"12\" fill=\"#2563eb\"/><text x=\"30\" y=\"157\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">4</text><text x=\"50\" y=\"149\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">Say your address</text><text x=\"50\" y=\"164\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">House no. + street</text><path d=\"M162 68 H174\" stroke=\"#64748b\" stroke-width=\"3\" fill=\"none\"/><path d=\"M172 62 L178 68 L172 74 Z\" fill=\"#64748b\"/><path d=\"M255 102 V114\" stroke=\"#64748b\" stroke-width=\"3\" fill=\"none\"/><path d=\"M249 112 L255 118 L261 112 Z\" fill=\"#64748b\"/><path d=\"M178 152 H166\" stroke=\"#64748b\" stroke-width=\"3\" fill=\"none\"/><path d=\"M168 146 L162 152 L168 158 Z\" fill=\"#64748b\"/><text x=\"170\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#991b1b\">Stay on the phone until they say goodbye.</text><text x=\"170\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">Vietnam: 115 ambulance · 114 fire · 113 police</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what questions will the 115 operator ask you? Guess three!",
+      "Compare: which is an emergency – a small cut on your finger or grandpa falling and not waking up? Why?",
+      "Explain: why is it important to say your address slowly and clearly? Because …"
+    ],
+    "amy": [
+      "Oh no! Who do you call? Mummy or Daddy?",
+      "What does the ambulance say? Nee-naw!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "ambulance",
+          "phone",
+          "help",
+          "siren",
+          "call",
+          "hospital"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the ambulances!",
+        "vi": "Chạm vỡ bong bóng có xe cứu thương",
+        "target": "ambulance",
+        "others": [
+          "🚗",
+          "🚌",
+          "🚲",
+          "🚒",
+          "🚓"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "ambulance",
+          "phone",
+          "hospital",
+          "siren"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Doctor things or toys?",
+        "vi": "Kéo hình vào giỏ ĐỒ BÁC SĨ hoặc ĐỒ CHƠI",
+        "cats": [
+          {
+            "id": "doc",
+            "label": "doctor things",
+            "pic": "🧑‍⚕️"
+          },
+          {
+            "id": "toy",
+            "label": "toys",
+            "pic": "🧸"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🚑",
+            "label": "ambulance",
+            "cat": "doc"
+          },
+          {
+            "pic": "🩺",
+            "label": "stethoscope",
+            "cat": "doc"
+          },
+          {
+            "pic": "🩹",
+            "label": "plaster",
+            "cat": "doc"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy",
+            "cat": "toy"
+          },
+          {
+            "pic": "⚽",
+            "label": "ball",
+            "cat": "toy"
+          },
+          {
+            "pic": "🪁",
+            "label": "kite",
+            "cat": "toy"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "📱",
+            "say": "Pick up the phone! Hello?"
+          },
+          {
+            "pic": "🆘",
+            "say": "Shout \"Help!\""
+          },
+          {
+            "pic": "🚑",
+            "say": "Drive the ambulance! Nee-naw, nee-naw!"
+          },
+          {
+            "pic": "😌",
+            "say": "Breathe in… breathe out. Be calm."
+          },
+          {
+            "pic": "🏠",
+            "say": "Point to our house!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "emergency",
+          "ambulance",
+          "call",
+          "number",
+          "address",
+          "help",
+          "siren",
+          "paramedic",
+          "safe",
+          "calm",
+          "hospital"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make an emergency call",
+        "vi": "Chạm theo đúng thứ tự các bước gọi cấp cứu",
+        "steps": [
+          {
+            "pic": "😌",
+            "t": "Stay calm and make sure you are safe."
+          },
+          {
+            "pic": "🗣️",
+            "t": "Shout for an adult to help."
+          },
+          {
+            "pic": "📞",
+            "t": "If no adult can come, call 115."
+          },
+          {
+            "pic": "🤕",
+            "t": "Say what happened: \"My grandpa fell and he can't get up.\""
+          },
+          {
+            "pic": "🏠",
+            "t": "Say your address slowly and clearly."
+          },
+          {
+            "pic": "🚑",
+            "t": "Stay on the phone and wait for the ambulance."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Someone is badly hurt. It is an ___ !",
+            "a": "emergency"
+          },
+          {
+            "s": "Call 115 for an ___ .",
+            "a": "ambulance"
+          },
+          {
+            "s": "Say your ___ so the ambulance can find your house.",
+            "a": "address"
+          },
+          {
+            "s": "Stay ___ and speak slowly.",
+            "a": "calm"
+          },
+          {
+            "s": "The ___ helps sick people in the ambulance.",
+            "a": "paramedic"
+          },
+          {
+            "s": "We hear the loud ___ of the ambulance.",
+            "a": "siren"
+          },
+          {
+            "s": "The ambulance takes people to the ___ .",
+            "a": "hospital"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Emergency check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "In Vietnam, the ambulance number is 115.",
+            "a": true,
+            "why": "115 is for ambulances, 114 for fire and 113 for police."
+          },
+          {
+            "s": "It's OK to call 115 for fun.",
+            "a": false,
+            "why": "The ambulance might be needed by a really sick person."
+          },
+          {
+            "s": "You should tell them your address.",
+            "a": true,
+            "why": "The ambulance needs to know where to go."
+          },
+          {
+            "s": "You should shout and talk very fast on the phone.",
+            "a": false,
+            "why": "Stay calm and speak slowly so they can understand you."
+          },
+          {
+            "s": "Hang up as soon as you say your address.",
+            "a": false,
+            "why": "Stay on the phone until they tell you to hang up."
+          },
+          {
+            "s": "A small cut on your finger is usually not an emergency.",
+            "a": true,
+            "why": "Wash it and ask an adult for a plaster."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Emergency or not?",
+        "vi": "Gọi 115 hay chỉ cần nhờ người lớn giúp?",
+        "cats": [
+          {
+            "id": "call",
+            "label": "emergency: call 115",
+            "pic": "🚑"
+          },
+          {
+            "id": "adult",
+            "label": "not an emergency",
+            "pic": "🩹"
+          }
+        ],
+        "items": [
+          {
+            "pic": "😵",
+            "label": "Grandpa fell and won't wake up",
+            "cat": "call"
+          },
+          {
+            "pic": "😮‍💨",
+            "label": "Someone can't breathe",
+            "cat": "call"
+          },
+          {
+            "pic": "🤕",
+            "label": "A bad bang on the head with lots of blood",
+            "cat": "call"
+          },
+          {
+            "pic": "🛵",
+            "label": "A bad motorbike accident",
+            "cat": "call"
+          },
+          {
+            "pic": "🩹",
+            "label": "A small cut on a finger",
+            "cat": "adult"
+          },
+          {
+            "pic": "🤧",
+            "label": "A runny nose",
+            "cat": "adult"
+          },
+          {
+            "pic": "🦟",
+            "label": "A mosquito bite",
+            "cat": "adult"
+          },
+          {
+            "pic": "😢",
+            "label": "I lost my toy",
+            "cat": "adult"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "ambulance",
+          "siren",
+          "paramedic",
+          "address",
+          "calm",
+          "hospital"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "call",
+          "help",
+          "safe",
+          "calm",
+          "siren",
+          "number",
+          "address",
+          "hospital"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "My emergency card and toy phone practice",
+    "kind": "Làm thủ công",
+    "time": "25–30 phút",
+    "materials": [
+      "1 tờ bìa cứng hoặc giấy A5",
+      "Bút chì, bút màu, thước kẻ",
+      "Điện thoại đồ chơi (hoặc điện thoại cũ đã tắt nguồn)",
+      "Băng dính hoặc nam châm để dán thẻ lên tủ lạnh",
+      "Giấy ghi sẵn địa chỉ nhà và số điện thoại của ba mẹ (ba mẹ viết mẫu)"
+    ],
+    "steps": [
+      {
+        "en": "Draw an ambulance, a fire engine and a police car on your card.",
+        "vi": "Vẽ xe cứu thương, xe cứu hỏa và xe công an lên thẻ."
+      },
+      {
+        "en": "Write the numbers: 115 ambulance, 114 fire, 113 police.",
+        "vi": "Viết số: 115 cấp cứu, 114 cứu hỏa, 113 công an."
+      },
+      {
+        "en": "Copy your home address and Mum's or Dad's phone number.",
+        "vi": "Chép địa chỉ nhà và số điện thoại của ba hoặc mẹ."
+      },
+      {
+        "en": "Practise with the toy phone: \"Hello, I need an ambulance. My grandma fell down. My address is …\"",
+        "vi": "Tập gọi bằng điện thoại đồ chơi: \"A lô, cháu cần xe cấp cứu. Bà cháu bị ngã. Địa chỉ nhà cháu là …\""
+      },
+      {
+        "en": "Swap: Mum or Dad is the child, you are the 115 operator. Ask the questions.",
+        "vi": "Đổi vai: ba mẹ làm người gọi, con làm tổng đài 115 và đặt câu hỏi."
+      },
+      {
+        "en": "Stick the card near the phone or on the fridge.",
+        "vi": "Dán thẻ gần điện thoại hoặc lên tủ lạnh."
+      }
+    ],
+    "andyExtra": "Andy: dùng thước kẻ chia thẻ thành 3 ô bằng nhau (đo chiều dài thẻ rồi chia 3). Bấm giờ: con đọc địa chỉ nhà rõ ràng mất bao nhiêu giây? Tập 3 lần, ghi thời gian và xem lần nào vừa rõ vừa không quá nhanh. Đếm: 115 + 114 + 113 = ?",
+    "amyExtra": "Amy: tô màu xe cứu thương, cầm điện thoại đồ chơi nói \"Hello! Help!\"; tập nói tên ba mẹ và \"Nhà con ở …\"; kêu \"nee-naw\" khi lái xe cứu thương đồ chơi.",
+    "phrases": [
+      "Hello, I need an ___ .",
+      "My ___ fell down and he can't get up.",
+      "My address is ___ ."
+    ],
+    "safety": "Chỉ tập với điện thoại đồ chơi hoặc điện thoại đã tắt nguồn – KHÔNG bấm số 115 thật khi tập. Ba mẹ giải thích: gọi 115 thật chỉ khi có người lớn bảo hoặc khi thật sự khẩn cấp mà không có người lớn. Dùng kéo cần có người lớn ngồi cạnh.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about emergencies.",
+      "An emergency is when someone is badly hurt or very sick.",
+      "In Vietnam, we call 115 for an ambulance.",
+      "First, stay calm and make sure you are safe, and shout for an adult.",
+      "On the phone, say what happened and say your address slowly.",
+      "I made an emergency card with 115, 114, 113 and my address on it.",
+      "Then I practised an emergency call with a toy phone.",
+      "Paramedics come in the ambulance with the siren on and take people to hospital.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about the ambulance.",
+      "Oh no! Help!",
+      "I call on the phone.",
+      "Nee-naw, nee-naw!",
+      "Thank you!"
+    ]
+  },
+  "next": "Food chains (Nature Lab) — Chuỗi thức ăn: làm chuỗi xích giấy và chơi trò \"ai ăn ai\"",
+  "plan": [],
+  "log": []
+}

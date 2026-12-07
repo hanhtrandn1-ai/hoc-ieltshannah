@@ -1,0 +1,612 @@
+{
+  "date": "2027-02-08",
+  "dayLabel": "Thứ Hai · 08/02/2027",
+  "strand": "Little Doctor",
+  "topic": "Vets: Animal doctors",
+  "topicVi": "Bác sĩ thú y",
+  "session": "1 buổi",
+  "bigQuestion": "How do vets help animals?",
+  "bigQuestionVi": "Bác sĩ thú y giúp các con vật như thế nào?",
+  "clil": {
+    "content": "Bác sĩ thú y (vet) là bác sĩ chữa bệnh cho động vật: thú cưng (chó, mèo, thỏ), vật nuôi ở trang trại (bò, heo, gà) và cả thú ở sở thú. Khám cho con vật gồm: nhìn (mắt, tai, lông, răng), nghe tim phổi bằng ống nghe, cân và đo nhiệt độ, rồi chữa: băng vết thương (bandage), cho thuốc, tiêm vắc-xin (ví dụ vắc-xin dại cho chó mèo). Con vật không nói được nên bác sĩ phải quan sát kỹ. Một thú cưng khỏe mạnh cần thức ăn phù hợp, nước sạch, vận động, tình thương và đi khám định kỳ.",
+    "communication": "A vet is a doctor for animals. / When my dog was injured, the vet put a bandage on its leg. / Vets check animals because animals can't tell us when they are ill.",
+    "cognition": "Quan sát thú bông và nêu dấu hiệu 'bị thương'; sắp xếp các bước khám thú y theo đúng thứ tự; cân và đo chiều dài thú bông, ghi vào thẻ sức khỏe; so sánh bác sĩ người và bác sĩ thú y (giống/khác); phân loại việc tốt / không tốt cho thú cưng.",
+    "culture": "Ở Việt Nam nhiều nhà nuôi chó, mèo, gà; các phòng khám thú y có ở khắp nơi. Bác sĩ thú y còn làm việc ở trang trại bò sữa, trại heo, và ở Thảo Cầm Viên chăm sóc voi, hổ. Ngày 28/9 là Ngày thế giới phòng chống bệnh dại – nhắc ta tiêm phòng cho chó mèo và không chạm vào chó mèo lạ."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What does the vet check first?\" / \"Why can't animals tell us they are ill?\" Với Amy: hát bài về thú cưng và bắt chước tiếng kêu của chó, mèo.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz: What does a vet do?",
+        "q": "what does a vet do for kids"
+      },
+      {
+        "label": "SciShow Kids: Taking care of pets",
+        "q": "SciShow Kids pets care"
+      },
+      {
+        "label": "National Geographic Kids: Zoo vets",
+        "q": "zoo vet checks animals for kids"
+      },
+      {
+        "label": "Bài hát thú cưng (cho Amy)",
+        "q": "Super Simple Songs pets song I have a pet"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When my dog was injured, the vet put a bandage on its leg.",
+      "Vets check animals carefully because animals can't talk.",
+      "A healthy pet can run and play every day."
+    ],
+    "amy": [
+      "This is a dog.",
+      "The cat is ill.",
+      "I can care for my rabbit."
+    ]
+  },
+  "words": [
+    {
+      "id": "vet",
+      "en": "vet",
+      "vi": "bác sĩ thú y",
+      "pic": "🧑‍⚕️",
+      "level": "both",
+      "ex": "The vet looked at my cat's ears.",
+      "def": "A doctor for animals."
+    },
+    {
+      "id": "pet",
+      "en": "pet",
+      "vi": "thú cưng",
+      "pic": "🐾",
+      "level": "andy",
+      "ex": "My pet is a little rabbit.",
+      "def": "An animal that lives with a family at home."
+    },
+    {
+      "id": "animal",
+      "en": "animal",
+      "vi": "động vật, con vật",
+      "pic": "🦁",
+      "level": "andy",
+      "ex": "A vet can help any animal.",
+      "def": "A living thing that can move and eat, like a dog, a fish or a bird."
+    },
+    {
+      "id": "injured",
+      "en": "injured",
+      "vi": "bị thương",
+      "pic": "🤕",
+      "level": "andy",
+      "ex": "The injured bird could not fly.",
+      "def": "Hurt. A part of the body has a cut or is broken."
+    },
+    {
+      "id": "bandage",
+      "en": "bandage",
+      "vi": "băng gạc",
+      "pic": "🩹",
+      "level": "both",
+      "ex": "The vet put a bandage on the dog's leg.",
+      "def": "A soft strip we put on a cut to keep it clean."
+    },
+    {
+      "id": "healthy",
+      "en": "healthy",
+      "vi": "khỏe mạnh",
+      "pic": "💪",
+      "level": "andy",
+      "ex": "A healthy dog has bright eyes and a wet nose.",
+      "def": "Well and strong, not ill."
+    },
+    {
+      "id": "check",
+      "en": "check",
+      "vi": "kiểm tra, khám",
+      "pic": "🩺",
+      "level": "andy",
+      "ex": "The vet checks the cat's heart.",
+      "def": "Look at something carefully to see if it is OK."
+    },
+    {
+      "id": "food",
+      "en": "food",
+      "vi": "thức ăn",
+      "pic": "🥣",
+      "level": "andy",
+      "ex": "Give your pet the right food every day.",
+      "def": "What animals and people eat to live and grow."
+    },
+    {
+      "id": "care",
+      "en": "care",
+      "vi": "chăm sóc",
+      "pic": "🫶",
+      "level": "both",
+      "ex": "I take care of my fish.",
+      "def": "Look after someone and keep them safe and well."
+    },
+    {
+      "id": "clinic",
+      "en": "clinic",
+      "vi": "phòng khám",
+      "pic": "🏥",
+      "level": "andy",
+      "ex": "We took our dog to the vet clinic.",
+      "def": "A place where doctors or vets see patients."
+    },
+    {
+      "id": "vaccine",
+      "en": "vaccine",
+      "vi": "vắc-xin, mũi tiêm phòng",
+      "pic": "💉",
+      "level": "andy",
+      "ex": "Dogs and cats need a vaccine to stop rabies.",
+      "def": "A medicine, often an injection, that stops you getting ill."
+    },
+    {
+      "id": "dog",
+      "en": "dog",
+      "vi": "con chó",
+      "pic": "🐕",
+      "level": "amy",
+      "ex": "Woof, woof! I am a dog.",
+      "def": "A pet that barks: woof, woof!"
+    },
+    {
+      "id": "cat",
+      "en": "cat",
+      "vi": "con mèo",
+      "pic": "🐈",
+      "level": "amy",
+      "ex": "Meow! The cat drinks milk.",
+      "def": "A soft pet that says meow."
+    },
+    {
+      "id": "rabbit",
+      "en": "rabbit",
+      "vi": "con thỏ",
+      "pic": "🐇",
+      "level": "amy",
+      "ex": "The rabbit has long ears.",
+      "def": "A small animal with long ears. It hops."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "A day with the vet",
+      "paras": [
+        "A vet is a doctor for animals. Vets help pets like dogs, cats and rabbits, and big animals on farms too.",
+        "Animals can't talk, so the vet checks them carefully. She looks at the eyes, ears and teeth and listens to the heart.",
+        "Today an injured dog came to the clinic. The vet cleaned its leg and put on a bandage.",
+        "A healthy pet needs good food, clean water and lots of care."
+      ],
+      "fact": "Doctor fact: A dog's normal body temperature is about 38–39 °C – a little warmer than yours (about 37 °C)!"
+    },
+    "amy": {
+      "title": "My pets",
+      "paras": [
+        "This is a dog. Woof!",
+        "This is a cat. Meow!",
+        "The rabbit is ill.",
+        "The vet can help. I care!"
+      ],
+      "fact": "Cho Amy bế thú bông, làm 'bác sĩ thú y': chạm tai, mắt, mũi của thú bông và nói \"ears, eyes, nose\". Nhắc con: chỉ vuốt thú cưng nhà mình, không chạm chó mèo lạ, rửa tay sau khi chơi."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A vet check-up in four steps: look, listen, weigh, help\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">A vet check-up: 4 steps</text><circle cx=\"50\" cy=\"85\" r=\"28\" fill=\"#dbeafe\"/><circle cx=\"130\" cy=\"85\" r=\"28\" fill=\"#fee2e2\"/><circle cx=\"210\" cy=\"85\" r=\"28\" fill=\"#fef3c7\"/><circle cx=\"290\" cy=\"85\" r=\"28\" fill=\"#ede9fe\"/><ellipse cx=\"50\" cy=\"85\" rx=\"17\" ry=\"10\" fill=\"#ffffff\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"85\" r=\"5\" fill=\"#1e3a8a\"/><path d=\"M130 99 L116 85 A7 7 0 0 1 130 77 A7 7 0 0 1 144 85 Z\" fill=\"#dc2626\"/><rect x=\"194\" y=\"92\" width=\"32\" height=\"8\" rx=\"2\" fill=\"#92400e\"/><rect x=\"200\" y=\"72\" width=\"20\" height=\"16\" rx=\"3\" fill=\"#ffffff\" stroke=\"#92400e\" stroke-width=\"2\"/><path d=\"M210 84 L215 77\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"272\" y=\"79\" width=\"36\" height=\"13\" rx=\"6\" fill=\"#fdba74\" transform=\"rotate(-30 290 85)\"/><rect x=\"284\" y=\"79\" width=\"12\" height=\"13\" fill=\"#fed7aa\" transform=\"rotate(-30 290 85)\"/><path d=\"M81 85 H97 M92 80 L98 85 L92 90\" stroke=\"#16a34a\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M161 85 H177 M172 80 L178 85 L172 90\" stroke=\"#16a34a\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M241 85 H257 M252 80 L258 85 L252 90\" stroke=\"#16a34a\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"50\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">1. Look</text><text x=\"50\" y=\"146\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#1e3a8a\">eyes and fur</text><text x=\"130\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#991b1b\">2. Listen</text><text x=\"130\" y=\"146\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#991b1b\">heart, lungs</text><text x=\"210\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">3. Weigh</text><text x=\"210\" y=\"146\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#92400e\">on a scale</text><text x=\"290\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#5b21b6\">4. Help</text><text x=\"290\" y=\"146\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#5b21b6\">bandage</text><line x1=\"20\" y1=\"166\" x2=\"320\" y2=\"166\" stroke=\"#bbf7d0\" stroke-width=\"2\"/><text x=\"170\" y=\"190\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">A healthy pet needs:</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#166534\">good food + clean water + exercise + love + check-ups</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: a cat stops eating and sleeps all day. What will the vet check first? Why?",
+      "Compare: how is a vet like a doctor for people? How is a vet different?",
+      "Explain: why do vets need to look so carefully at animals? Because …"
+    ],
+    "amy": [
+      "Is the dog happy or sad? Show me!",
+      "The rabbit has a cut. What do we need?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "dog",
+          "cat",
+          "rabbit",
+          "vet",
+          "bandage",
+          "care"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the dogs!",
+        "vi": "Chạm vỡ bong bóng có chú chó",
+        "target": "dog",
+        "others": [
+          "🐈",
+          "🐇",
+          "🩹",
+          "🐟",
+          "🐦"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "dog",
+          "cat",
+          "rabbit",
+          "bandage"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Home or zoo?",
+        "vi": "Kéo con vật vào NHÀ hoặc SỞ THÚ",
+        "cats": [
+          {
+            "id": "home",
+            "label": "pet at home",
+            "pic": "🏠"
+          },
+          {
+            "id": "zoo",
+            "label": "zoo animal",
+            "pic": "🦒"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐕",
+            "label": "dog",
+            "cat": "home"
+          },
+          {
+            "pic": "🐈",
+            "label": "cat",
+            "cat": "home"
+          },
+          {
+            "pic": "🐇",
+            "label": "rabbit",
+            "cat": "home"
+          },
+          {
+            "pic": "🦁",
+            "label": "lion",
+            "cat": "zoo"
+          },
+          {
+            "pic": "🐘",
+            "label": "elephant",
+            "cat": "zoo"
+          },
+          {
+            "pic": "🦒",
+            "label": "giraffe",
+            "cat": "zoo"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🐕",
+            "say": "Walk like a dog! Woof, woof!"
+          },
+          {
+            "pic": "🐈",
+            "say": "Stretch like a cat! Meow!"
+          },
+          {
+            "pic": "🐇",
+            "say": "Hop like a rabbit! Hop, hop!"
+          },
+          {
+            "pic": "🩺",
+            "say": "Listen to teddy's heart! Boom, boom!"
+          },
+          {
+            "pic": "🩹",
+            "say": "Put a bandage on teddy's leg!"
+          },
+          {
+            "pic": "🫶",
+            "say": "Give teddy a big hug!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "vet",
+          "pet",
+          "animal",
+          "injured",
+          "bandage",
+          "healthy",
+          "check",
+          "food",
+          "care",
+          "clinic",
+          "vaccine"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "At the vet clinic",
+        "vi": "Chạm theo đúng thứ tự một lần khám thú y",
+        "steps": [
+          {
+            "pic": "🏥",
+            "t": "Take your pet to the vet clinic."
+          },
+          {
+            "pic": "👀",
+            "t": "The vet looks at the eyes, ears and teeth."
+          },
+          {
+            "pic": "🩺",
+            "t": "The vet listens to the heart and lungs."
+          },
+          {
+            "pic": "⚖️",
+            "t": "The vet weighs the pet on a scale."
+          },
+          {
+            "pic": "🩹",
+            "t": "The vet cleans the cut and puts on a bandage."
+          },
+          {
+            "pic": "🏠",
+            "t": "Go home, give medicine and care for your pet."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is a doctor for animals.",
+            "a": "vet"
+          },
+          {
+            "s": "The vet put a ___ on the dog's leg.",
+            "a": "bandage"
+          },
+          {
+            "s": "The ___ bird could not fly.",
+            "a": "injured"
+          },
+          {
+            "s": "We took our cat to the vet ___ .",
+            "a": "clinic"
+          },
+          {
+            "s": "A ___ dog has bright eyes and lots of energy.",
+            "a": "healthy"
+          },
+          {
+            "s": "Dogs need a ___ to stop rabies.",
+            "a": "vaccine"
+          },
+          {
+            "s": "Vets ___ animals carefully because animals can't talk.",
+            "a": "check"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Vet check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A vet is a doctor for animals.",
+            "a": true,
+            "why": "Vets help pets, farm animals and zoo animals."
+          },
+          {
+            "s": "Animals can tell the vet where it hurts.",
+            "a": false,
+            "why": "Animals can't talk, so the vet must check carefully."
+          },
+          {
+            "s": "Chocolate is a good snack for dogs.",
+            "a": false,
+            "why": "Chocolate is poison for dogs. Give them dog food."
+          },
+          {
+            "s": "A healthy pet needs clean water every day.",
+            "a": true,
+            "why": "All animals need water to live."
+          },
+          {
+            "s": "A dog is a little warmer inside than a person.",
+            "a": true,
+            "why": "A dog is about 38–39 °C; we are about 37 °C."
+          },
+          {
+            "s": "It is OK to touch any street dog you see.",
+            "a": false,
+            "why": "Street dogs can bite and may carry rabies. Ask an adult first."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Good or bad for my pet?",
+        "vi": "Việc này TỐT hay KHÔNG TỐT cho thú cưng?",
+        "cats": [
+          {
+            "id": "good",
+            "label": "good care",
+            "pic": "✅"
+          },
+          {
+            "id": "bad",
+            "label": "bad for pets",
+            "pic": "❌"
+          }
+        ],
+        "items": [
+          {
+            "pic": "💧",
+            "label": "clean water",
+            "cat": "good"
+          },
+          {
+            "pic": "🥣",
+            "label": "pet food",
+            "cat": "good"
+          },
+          {
+            "pic": "🦮",
+            "label": "a walk every day",
+            "cat": "good"
+          },
+          {
+            "pic": "🩺",
+            "label": "check-up at the vet",
+            "cat": "good"
+          },
+          {
+            "pic": "🍫",
+            "label": "chocolate",
+            "cat": "bad"
+          },
+          {
+            "pic": "🍬",
+            "label": "sweets",
+            "cat": "bad"
+          },
+          {
+            "pic": "🚗",
+            "label": "left in a hot car",
+            "cat": "bad"
+          },
+          {
+            "pic": "🚫",
+            "label": "no water all day",
+            "cat": "bad"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "vet",
+          "bandage",
+          "injured",
+          "clinic",
+          "vaccine",
+          "check"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "vet",
+          "pet",
+          "animal",
+          "bandage",
+          "healthy",
+          "check",
+          "food",
+          "care"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Toy vet clinic and pet health card",
+    "kind": "Làm thủ công",
+    "time": "25–30 phút",
+    "materials": [
+      "2–3 thú bông (chó, mèo, thỏ…)",
+      "Băng gạc cuộn hoặc dải vải mềm, băng keo giấy",
+      "Giấy bìa cứng khổ A5 làm thẻ sức khỏe",
+      "Bút, bút màu",
+      "Cân nhà bếp (hoặc cân sức khỏe) và thước dây",
+      "Hộp giấy làm 'giường khám', khăn nhỏ"
+    ],
+    "steps": [
+      {
+        "en": "Set up your vet clinic: a box for a bed, a towel and the bandage.",
+        "vi": "Dựng phòng khám: hộp giấy làm giường, khăn và băng gạc."
+      },
+      {
+        "en": "Look at your toy animal: eyes, ears, teeth and legs. Which part is injured?",
+        "vi": "Khám thú bông: mắt, tai, răng, chân. Chỗ nào bị thương?"
+      },
+      {
+        "en": "Weigh the animal on the scale and measure it from nose to tail.",
+        "vi": "Cân thú bông và đo chiều dài từ mũi đến đuôi."
+      },
+      {
+        "en": "Wrap a bandage around the injured leg – not too tight!",
+        "vi": "Quấn băng quanh chân bị thương – đừng quấn quá chặt!"
+      },
+      {
+        "en": "Make a health card: name, animal, weight, length and what you did.",
+        "vi": "Làm thẻ sức khỏe: tên, loài, cân nặng, chiều dài và việc đã làm."
+      }
+    ],
+    "andyExtra": "Andy: khám 3 thú bông, ghi bảng gồm cột tên – cân nặng (g) – chiều dài (cm). Con nào nặng nhất? Con nào dài nhất? Nặng hơn con nhẹ nhất bao nhiêu gam? Vẽ thêm lịch 'tiêm vắc-xin' cho thú cưng: mũi 1, mũi 2 cách nhau 4 tuần – nếu mũi 1 ngày 08/02 thì mũi 2 ngày nào?",
+    "amyExtra": "Amy: làm 'y tá thú y' – đưa băng cho anh, ôm thú bông, nói \"Good dog!\", \"Poor cat!\"; bắt chước tiếng kêu của từng con vật.",
+    "phrases": [
+      "My ___ weighs ___ grams.",
+      "It was injured, so I put a ___ on its leg.",
+      "A healthy pet needs ___ and ___."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Chỉ băng thú bông, không quấn băng lên thú cưng thật hay lên cổ người. Ba mẹ cắt băng bằng kéo. Nhắc các con: không chạm chó mèo lạ, luôn rửa tay bằng xà phòng sau khi chơi với thú cưng.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about vets.",
+      "A vet is a doctor for animals.",
+      "Animals can't talk, so vets check them very carefully.",
+      "The vet looks at the eyes, ears and teeth, and listens to the heart.",
+      "I made a toy vet clinic at home.",
+      "My teddy dog was injured, so I put a bandage on its leg.",
+      "I weighed my dog and measured it, and I wrote a health card.",
+      "A healthy pet needs good food, clean water, a vaccine and lots of care.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about vets.",
+      "This is my dog.",
+      "The vet can help.",
+      "I care for my rabbit.",
+      "Thank you!"
+    ]
+  },
+  "next": "Trees (Nature Lab) — Cây xanh: in vân vỏ cây và lá bằng bút sáp, đếm vòng gỗ",
+  "plan": [],
+  "log": []
+}

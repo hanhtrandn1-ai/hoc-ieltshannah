@@ -1,0 +1,620 @@
+{
+  "date": "2026-12-10",
+  "dayLabel": "Thứ Năm · 10/12/2026",
+  "strand": "Little Doctor",
+  "topic": "Skin: My body's raincoat",
+  "topicVi": "Làn da: áo mưa của cơ thể",
+  "session": "1 buổi",
+  "bigQuestion": "How does skin protect us?",
+  "bigQuestionVi": "Làn da bảo vệ chúng ta như thế nào?",
+  "clil": {
+    "content": "Da là cơ quan lớn nhất của cơ thể, giống như chiếc áo mưa: giữ nước bên trong và chặn vi trùng (germs) bên ngoài. Da có nhiều lớp: lớp trên (biểu bì) mỏng, luôn thay mới; lớp dưới (bì) có mạch máu, tuyến mồ hôi, chân lông; dưới cùng là lớp mỡ giữ ấm. Khi nóng, da tiết mồ hôi (sweat) – mồ hôi bay hơi làm mát cơ thể. Tia UV trong ánh nắng có thể làm da cháy nắng (sunburn); kem chống nắng, mũ, áo dài tay và bóng râm giúp bảo vệ da. Vết bầm (bruise) là máu từ mạch máu nhỏ bị vỡ dưới da; tàn nhang (freckle) là đốm sắc tố, đậm hơn khi ra nắng.",
+    "communication": "My skin protects me because it keeps germs out. / It is cooler in the shade than in the sun. / I got a bruise when I fell off my bike.",
+    "cognition": "Dự đoán phần giấy nào bị phai màu khi phơi nắng; so sánh giấy dưới nắng – dưới đồ vật – dưới nhựa bôi kem chống nắng; quan sát và ghi kết quả; giải thích vì sao cần kem chống nắng và bóng râm; phân loại việc làm tốt / chưa tốt cho làn da.",
+    "culture": "Ở Việt Nam nắng rất gắt, nhất là 10 giờ sáng – 4 giờ chiều: người dân đội nón lá, mặc áo chống nắng, đeo khẩu trang khi chạy xe máy. Các bác sĩ da liễu (dermatologist) khuyên trẻ em bôi kem chống nắng và đội mũ rộng vành khi ra ngoài chơi."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"How does skin protect us?\" / \"Why do we sweat?\" Với Amy: hát bài mặt trời, đội mũ và đeo kính râm theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Skin",
+        "q": "Dr Binocs skin for kids"
+      },
+      {
+        "label": "SciShow Kids: Sunburn & sunscreen",
+        "q": "SciShow Kids sunburn sunscreen"
+      },
+      {
+        "label": "Peekaboo Kidz: Why do we sweat?",
+        "q": "Peekaboo Kidz why do we sweat"
+      },
+      {
+        "label": "Bài hát mặt trời (cho Amy)",
+        "q": "Mr Golden Sun song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My skin protects me because it keeps germs out.",
+      "It is cooler in the shade than in the sun.",
+      "When I played in the sun, I put on sunscreen."
+    ],
+    "amy": [
+      "Hello, sun!",
+      "Put on your hat!",
+      "I'm in the shade."
+    ]
+  },
+  "words": [
+    {
+      "id": "skin",
+      "en": "skin",
+      "vi": "làn da",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"14\" width=\"52\" height=\"12\" fill=\"#f5c6a5\"/><rect x=\"6\" y=\"26\" width=\"52\" height=\"16\" fill=\"#f9d9c4\"/><rect x=\"6\" y=\"42\" width=\"52\" height=\"12\" fill=\"#fde68a\"/><path d=\"M20 14 V4\" stroke=\"#78350f\" stroke-width=\"2\" fill=\"none\"/><path d=\"M8 34 Q20 30 32 34 T56 34\" stroke=\"#dc2626\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "My skin keeps germs out of my body.",
+      "def": "The soft cover on the outside of your body."
+    },
+    {
+      "id": "layer",
+      "en": "layer",
+      "vi": "lớp",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"12\" width=\"48\" height=\"12\" rx=\"2\" fill=\"#fca5a5\"/><rect x=\"8\" y=\"26\" width=\"48\" height=\"12\" rx=\"2\" fill=\"#fdba74\"/><rect x=\"8\" y=\"40\" width=\"48\" height=\"12\" rx=\"2\" fill=\"#fde68a\"/></svg>",
+      "level": "andy",
+      "ex": "Skin has a top layer and a lower layer.",
+      "def": "One part that lies on top of another part."
+    },
+    {
+      "id": "protect",
+      "en": "protect",
+      "vi": "bảo vệ",
+      "pic": "🛡️",
+      "level": "andy",
+      "ex": "A hat can protect my face from the sun.",
+      "def": "Keep someone or something safe."
+    },
+    {
+      "id": "germ",
+      "en": "germ",
+      "vi": "vi trùng",
+      "pic": "🦠",
+      "level": "andy",
+      "ex": "Skin is a wall that stops germs.",
+      "def": "A very small living thing that can make you ill."
+    },
+    {
+      "id": "sweat",
+      "en": "sweat",
+      "vi": "mồ hôi",
+      "pic": "💦",
+      "level": "andy",
+      "ex": "When I run, I sweat and my body cools down.",
+      "def": "Salty water that comes out of your skin when you are hot."
+    },
+    {
+      "id": "sunlight",
+      "en": "sunlight",
+      "vi": "ánh nắng mặt trời",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"16\" r=\"10\" fill=\"#facc15\"/><path d=\"M22 30 L14 50 M32 30 L32 52 M42 30 L50 50\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"4\" y=\"54\" width=\"56\" height=\"6\" fill=\"#84cc16\"/></svg>",
+      "level": "andy",
+      "ex": "Strong sunlight can hurt your skin.",
+      "def": "The light that comes from the sun."
+    },
+    {
+      "id": "sunburn",
+      "en": "sunburn",
+      "vi": "cháy nắng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"14\" cy=\"14\" r=\"9\" fill=\"#facc15\"/><path d=\"M24 22 L30 28 M14 26 L14 32 M26 12 L32 12\" stroke=\"#f59e0b\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"10\" y=\"38\" width=\"48\" height=\"16\" rx=\"8\" fill=\"#fcd9b6\"/><ellipse cx=\"34\" cy=\"46\" rx=\"14\" ry=\"6\" fill=\"#ef4444\"/></svg>",
+      "level": "andy",
+      "ex": "I got sunburn because I didn't wear a hat.",
+      "def": "Red, sore skin after too much time in the sun."
+    },
+    {
+      "id": "sunscreen",
+      "en": "sunscreen",
+      "vi": "kem chống nắng",
+      "pic": "🧴",
+      "level": "andy",
+      "ex": "Put on sunscreen before you go to the beach.",
+      "def": "A cream you put on your skin to protect it from the sun."
+    },
+    {
+      "id": "shade",
+      "en": "shade",
+      "vi": "bóng râm",
+      "pic": "🌳",
+      "level": "both",
+      "ex": "It is cooler in the shade.",
+      "def": "A cool, dark place where the sun does not shine."
+    },
+    {
+      "id": "freckle",
+      "en": "freckle",
+      "vi": "tàn nhang",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"24\" fill=\"#fcd9b6\"/><circle cx=\"23\" cy=\"27\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"41\" cy=\"27\" r=\"3\" fill=\"#1f2937\"/><path d=\"M24 42 Q32 48 40 42\" stroke=\"#b45309\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"35\" r=\"1.6\" fill=\"#a16207\"/><circle cx=\"22\" cy=\"37\" r=\"1.6\" fill=\"#a16207\"/><circle cx=\"19\" cy=\"39\" r=\"1.6\" fill=\"#a16207\"/><circle cx=\"46\" cy=\"35\" r=\"1.6\" fill=\"#a16207\"/><circle cx=\"42\" cy=\"37\" r=\"1.6\" fill=\"#a16207\"/><circle cx=\"45\" cy=\"39\" r=\"1.6\" fill=\"#a16207\"/></svg>",
+      "level": "andy",
+      "ex": "My friend has freckles on her nose.",
+      "def": "A small brown spot on your skin."
+    },
+    {
+      "id": "bruise",
+      "en": "bruise",
+      "vi": "vết bầm tím",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"22\" width=\"56\" height=\"22\" rx=\"11\" fill=\"#fcd9b6\"/><ellipse cx=\"32\" cy=\"33\" rx=\"11\" ry=\"7\" fill=\"#7c3aed\"/><ellipse cx=\"32\" cy=\"33\" rx=\"6\" ry=\"4\" fill=\"#4c1d95\"/></svg>",
+      "level": "andy",
+      "ex": "I fell off my bike and got a bruise.",
+      "def": "A purple mark on your skin after you hit something."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "amy",
+      "ex": "Hello, sun!",
+      "def": "It is big and hot. It shines in the sky."
+    },
+    {
+      "id": "hat",
+      "en": "hat",
+      "vi": "cái mũ",
+      "pic": "👒",
+      "level": "amy",
+      "ex": "Put on your hat!",
+      "def": "You wear it on your head."
+    },
+    {
+      "id": "sunglasses",
+      "en": "sunglasses",
+      "vi": "kính râm",
+      "pic": "🕶️",
+      "level": "amy",
+      "ex": "I wear my sunglasses.",
+      "def": "Dark glasses for sunny days."
+    },
+    {
+      "id": "hand",
+      "en": "hand",
+      "vi": "bàn tay",
+      "pic": "✋",
+      "level": "amy",
+      "ex": "Wave your hand!",
+      "def": "It is at the end of your arm. It has five fingers."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "My body's raincoat",
+      "paras": [
+        "Your skin is like a raincoat. It keeps water in and germs out.",
+        "Skin has layers. The top layer is thin. The lower layer has blood and sweat. A bruise is blood under your skin.",
+        "When you are hot, you sweat. The sweat dries on your skin and helps your body cool down.",
+        "Strong sunlight can give you sunburn. Wear a hat, put on sunscreen and play in the shade to protect your skin."
+      ],
+      "fact": "Doctor fact: Skin is the biggest organ of your body. Your top layer of skin makes new cells all the time and changes about every month!"
+    },
+    "amy": {
+      "title": "Sun, sun!",
+      "paras": [
+        "The sun is hot.",
+        "Put on your hat.",
+        "Put on your sunglasses.",
+        "Sit in the shade. Ahh!"
+      ],
+      "fact": "Trước khi ra ngoài, cho Amy tự đội mũ và đeo kính râm, ba mẹ hỏi \"Where is your hat?\" – con chỉ và nói \"Hat!\"; tìm bóng cây và nói \"Shade!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Skin layers with sunlight, sweat, hair, blood vessel and fat layer\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fff7ed\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c2d12\">Skin: layers that protect you</text><circle cx=\"120\" cy=\"47\" r=\"13\" fill=\"#facc15\"/><path d=\"M110 64 L102 84 M120 65 L120 84 M130 64 L138 84\" stroke=\"#f59e0b\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><line x1=\"136\" y1=\"47\" x2=\"218\" y2=\"47\" stroke=\"#d97706\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><rect x=\"20\" y=\"90\" width=\"190\" height=\"20\" fill=\"#f5c6a5\"/><rect x=\"20\" y=\"110\" width=\"190\" height=\"65\" fill=\"#f9d9c4\"/><rect x=\"20\" y=\"175\" width=\"190\" height=\"30\" fill=\"#fde68a\"/><ellipse cx=\"50\" cy=\"138\" rx=\"5\" ry=\"9\" fill=\"#92400e\"/><path d=\"M50 129 L50 66\" stroke=\"#78350f\" stroke-width=\"2\" fill=\"none\"/><path d=\"M180 92 L180 144\" stroke=\"#2563eb\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"180\" cy=\"150\" r=\"6\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M180 72 Q174 82 180 88 Q186 82 180 72 Z\" fill=\"#60a5fa\"/><line x1=\"188\" y1=\"80\" x2=\"218\" y2=\"80\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M20 166 Q50 158 80 166 T140 166 T200 166\" stroke=\"#dc2626\" stroke-width=\"3\" fill=\"none\"/><text x=\"224\" y=\"51\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">sunlight (UV)</text><text x=\"224\" y=\"84\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">sweat cools you</text><text x=\"218\" y=\"104\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9a3412\">top layer</text><text x=\"218\" y=\"136\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9a3412\">lower layer</text><text x=\"218\" y=\"170\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">blood vessel</text><text x=\"218\" y=\"194\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">fat layer (warm)</text><text x=\"58\" y=\"74\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#78350f\">hair</text><text x=\"170\" y=\"223\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" fill=\"#7c2d12\">Skin keeps germs out and water in.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: after 2 hours in the sun, which part of the dark paper will change colour – the part under the coin or the part in the sunlight? Guess first!",
+      "Compare: where is it cooler – in the sun or in the shade? Feel the ground in both places.",
+      "Explain: why do we sweat when we play football? Because …"
+    ],
+    "amy": [
+      "Where is the sun? Point up!",
+      "Hat or sunglasses? What do you wear on your head?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "sun",
+          "hat",
+          "sunglasses",
+          "shade",
+          "hand"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the suns!",
+        "vi": "Chạm vỡ bong bóng có mặt trời",
+        "target": "sun",
+        "others": [
+          "🌙",
+          "⭐",
+          "☁️",
+          "🌈",
+          "🎈"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "sun",
+          "hat",
+          "sunglasses",
+          "hand"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sunny or rainy?",
+        "vi": "Kéo hình vào giỏ NGÀY NẮNG hoặc NGÀY MƯA",
+        "cats": [
+          {
+            "id": "sunny",
+            "label": "sunny day",
+            "pic": "☀️"
+          },
+          {
+            "id": "rainy",
+            "label": "rainy day",
+            "pic": "🌧️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🕶️",
+            "label": "sunglasses",
+            "cat": "sunny"
+          },
+          {
+            "pic": "👒",
+            "label": "sun hat",
+            "cat": "sunny"
+          },
+          {
+            "pic": "🧴",
+            "label": "sunscreen",
+            "cat": "sunny"
+          },
+          {
+            "pic": "☔",
+            "label": "umbrella",
+            "cat": "rainy"
+          },
+          {
+            "pic": "🥾",
+            "label": "boots",
+            "cat": "rainy"
+          },
+          {
+            "pic": "🌧️",
+            "label": "rain",
+            "cat": "rainy"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👒",
+            "say": "Put on your hat!"
+          },
+          {
+            "pic": "🕶️",
+            "say": "Put on your sunglasses!"
+          },
+          {
+            "pic": "🌳",
+            "say": "Run to the shade!"
+          },
+          {
+            "pic": "🧴",
+            "say": "Rub cream on your arms!"
+          },
+          {
+            "pic": "🧼",
+            "say": "Wash your hands! Rub, rub!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap your hands!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "skin",
+          "layer",
+          "protect",
+          "germ",
+          "sweat",
+          "sunlight",
+          "sunburn",
+          "sunscreen",
+          "shade",
+          "freckle",
+          "bruise"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a sun print",
+        "vi": "Chạm theo đúng thứ tự làm tranh in nắng",
+        "steps": [
+          {
+            "pic": "📄",
+            "t": "Put dark paper on a tray."
+          },
+          {
+            "pic": "🧴",
+            "t": "Paint sunscreen on one half of a clear plastic bag."
+          },
+          {
+            "pic": "🛍️",
+            "t": "Lay the plastic bag over the paper."
+          },
+          {
+            "pic": "🔑",
+            "t": "Put a coin, a key and a leaf on top."
+          },
+          {
+            "pic": "☀️",
+            "t": "Leave the tray in the sunlight for 2–3 hours."
+          },
+          {
+            "pic": "👀",
+            "t": "Take everything off and look at the colours."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "My ___ keeps germs out of my body.",
+            "a": "skin"
+          },
+          {
+            "s": "When I am hot, I ___ and my body cools down.",
+            "a": "sweat"
+          },
+          {
+            "s": "Put on ___ before you play in the sun.",
+            "a": "sunscreen"
+          },
+          {
+            "s": "It is cooler in the ___ under a big tree.",
+            "a": "shade"
+          },
+          {
+            "s": "Too much sun can give you ___ .",
+            "a": "sunburn"
+          },
+          {
+            "s": "I fell off my bike and got a purple ___ .",
+            "a": "bruise"
+          },
+          {
+            "s": "Skin has a top ___ and a lower layer.",
+            "a": "layer"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Skin is the biggest organ of the body.",
+            "a": true,
+            "why": "It covers your whole body."
+          },
+          {
+            "s": "Sweat makes your body hotter.",
+            "a": false,
+            "why": "Sweat dries on your skin and helps you cool down."
+          },
+          {
+            "s": "You can get sunburn on a cloudy day.",
+            "a": true,
+            "why": "Some sunlight (UV) can go through clouds."
+          },
+          {
+            "s": "A bruise is purple because of blood under the skin.",
+            "a": true,
+            "why": "Tiny blood vessels break and the blood stays under the skin."
+          },
+          {
+            "s": "Skin lets germs come into the body easily.",
+            "a": false,
+            "why": "Skin is like a wall. It keeps most germs out."
+          },
+          {
+            "s": "Playing in the shade helps protect your skin.",
+            "a": true,
+            "why": "In the shade, less strong sunlight reaches your skin."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Good or bad for skin?",
+        "vi": "Việc này tốt hay không tốt cho làn da?",
+        "cats": [
+          {
+            "id": "good",
+            "label": "good for skin",
+            "pic": "👍"
+          },
+          {
+            "id": "bad",
+            "label": "bad for skin",
+            "pic": "👎"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧴",
+            "label": "wearing sunscreen",
+            "cat": "good"
+          },
+          {
+            "pic": "👒",
+            "label": "wearing a hat",
+            "cat": "good"
+          },
+          {
+            "pic": "🧼",
+            "label": "washing with soap",
+            "cat": "good"
+          },
+          {
+            "pic": "🌳",
+            "label": "playing in the shade",
+            "cat": "good"
+          },
+          {
+            "pic": "🥵",
+            "label": "staying in hot sun at noon",
+            "cat": "bad"
+          },
+          {
+            "pic": "💅",
+            "label": "biting your nails",
+            "cat": "bad"
+          },
+          {
+            "pic": "🦟",
+            "label": "scratching mosquito bites",
+            "cat": "bad"
+          },
+          {
+            "pic": "🩹",
+            "label": "touching a cut with dirty hands",
+            "cat": "bad"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "skin",
+          "sweat",
+          "sunscreen",
+          "shade",
+          "freckle",
+          "bruise"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "skin",
+          "sweat",
+          "shade",
+          "germ",
+          "layer",
+          "bruise",
+          "sunburn",
+          "protect"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Sun print: does sunscreen work?",
+    "kind": "Thí nghiệm khoa học",
+    "time": "20 phút làm + 2–3 giờ phơi nắng",
+    "materials": [
+      "2 tờ giấy màu sẫm (giấy bìa màu xanh đậm, đỏ hoặc đen)",
+      "Vài đồ vật nhỏ: đồng xu, chìa khóa, chiếc lá, nắp chai",
+      "Kem chống nắng của nhà",
+      "1 túi nhựa trong (túi zip hoặc túi đựng thực phẩm)",
+      "1 khay hoặc tấm bìa cứng, vài cục đá nhỏ hoặc băng keo để giữ giấy không bay",
+      "Bút và giấy ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Put the dark paper on the tray. Tape the corners so it does not fly away.",
+        "vi": "Đặt giấy sẫm màu lên khay, dán góc để giấy không bay."
+      },
+      {
+        "en": "Paint sunscreen on one half of the plastic bag. Write \"S\" on that half.",
+        "vi": "Bôi kem chống nắng lên một nửa túi nhựa, ghi chữ \"S\" ở nửa đó."
+      },
+      {
+        "en": "Lay the bag over the paper. Put a coin, a key and a leaf on the other half.",
+        "vi": "Đặt túi lên giấy; đặt đồng xu, chìa khóa, chiếc lá lên nửa còn lại."
+      },
+      {
+        "en": "Predict: which parts will fade? Leave the tray in strong sunlight for 2–3 hours.",
+        "vi": "Đoán xem phần nào sẽ phai màu. Để khay dưới nắng to 2–3 giờ."
+      },
+      {
+        "en": "Take everything off. Compare the paper in the sun, under the objects and under the sunscreen.",
+        "vi": "Bỏ đồ vật và túi ra, so sánh giấy dưới nắng – dưới đồ vật – dưới kem chống nắng."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 3 cột: \"chỗ trên giấy\" (nắng trực tiếp / dưới đồ vật / dưới kem chống nắng) – \"đoán\" – \"kết quả\" (tô màu đậm, vừa, nhạt). Đo bằng thước: hình đồng xu in trên giấy rộng bao nhiêu cm? Ghi giờ bắt đầu và giờ kết thúc, tính con đã phơi bao nhiêu phút.",
+    "amyExtra": "Amy: chọn đồ vật đặt lên giấy và gọi tên \"coin, key, leaf\"; đội mũ, đeo kính râm khi mang khay ra nắng (cùng ba mẹ) và chỉ bóng râm \"Shade!\".",
+    "phrases": [
+      "The paper in the sunlight was ___ .",
+      "The paper under the sunscreen was ___ than the paper in the sun.",
+      "Sunscreen can ___ our skin."
+    ],
+    "safety": "Ba mẹ mang khay ra nắng cùng các con; các con đội mũ, không đứng ngoài nắng lâu, chỉ ra kiểm tra rồi vào bóng râm. Không nhìn thẳng vào mặt trời. Kem chống nắng không để vào mắt, miệng; rửa tay sau khi bôi. Đồ vật nhỏ (xu, chìa khóa) không để Amy cho vào miệng. Túi nhựa không trùm lên đầu.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about skin.",
+      "My skin is like a raincoat because it keeps water in and germs out.",
+      "Skin has layers: a thin top layer and a lower layer with blood and sweat.",
+      "When I am hot, I sweat, and the sweat helps me cool down.",
+      "Strong sunlight can give us sunburn.",
+      "I made a sun print with dark paper, a coin, a key and some sunscreen.",
+      "The paper in the sunlight faded, but the paper under the sunscreen faded less.",
+      "So I always wear a hat, put on sunscreen and play in the shade to protect my skin.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about the sun.",
+      "The sun is hot.",
+      "I put on my hat and my sunglasses.",
+      "I sit in the shade.",
+      "Thank you!"
+    ]
+  },
+  "next": "Rainforest animals (Nature Lab) — Động vật rừng mưa nhiệt đới: làm mặt nạ con vật và poster các tầng rừng mưa",
+  "plan": [],
+  "log": []
+}

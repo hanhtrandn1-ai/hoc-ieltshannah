@@ -1,0 +1,1844 @@
+{
+ "topics": [
+  {
+   "date": "2026-11-04",
+   "topic": "The Solar System",
+   "words": [
+    {
+     "id": "sun",
+     "en": "Sun",
+     "vi": "Mặt Trời",
+     "pic": "☀️",
+     "level": "andy"
+    },
+    {
+     "id": "star",
+     "en": "star",
+     "vi": "ngôi sao",
+     "pic": "⭐",
+     "level": "andy"
+    },
+    {
+     "id": "planet",
+     "en": "planet",
+     "vi": "hành tinh",
+     "pic": "🪐",
+     "level": "andy"
+    },
+    {
+     "id": "earth",
+     "en": "Earth",
+     "vi": "Trái Đất",
+     "pic": "🌍",
+     "level": "andy"
+    },
+    {
+     "id": "moon",
+     "en": "Moon",
+     "vi": "Mặt Trăng",
+     "pic": "🌙",
+     "level": "andy"
+    },
+    {
+     "id": "solarsystem",
+     "en": "solar system",
+     "vi": "hệ Mặt Trời",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"8\" fill=\"#facc15\"/><circle cx=\"32\" cy=\"32\" r=\"16\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><circle cx=\"32\" cy=\"32\" r=\"26\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><circle cx=\"48\" cy=\"32\" r=\"3.5\" fill=\"#3b82f6\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"#ef4444\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "hot",
+     "en": "hot",
+     "vi": "nóng",
+     "pic": "🥵",
+     "level": "amy"
+    },
+    {
+     "id": "cold",
+     "en": "cold",
+     "vi": "lạnh",
+     "pic": "🥶",
+     "level": "amy"
+    },
+    {
+     "id": "night",
+     "en": "night",
+     "vi": "ban đêm",
+     "pic": "🌃",
+     "level": "amy"
+    },
+    {
+     "id": "sky",
+     "en": "sky",
+     "vi": "bầu trời",
+     "pic": "🌌",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "What is the Sun?",
+     "a": "A star. It is a big ball of hot gas."
+    },
+    {
+     "q": "What goes around the Sun?",
+     "a": "The planets, like Earth."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "What colour is the Sun?",
+     "a": "Yellow"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "topic": "The Planets (1/2): near the Sun",
+   "words": [
+    {
+     "id": "mercury",
+     "en": "Mercury",
+     "vi": "Sao Thủy",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"22\" fill=\"#9ca3af\"/><circle cx=\"24\" cy=\"26\" r=\"4\" fill=\"#6b7280\"/><circle cx=\"38\" cy=\"40\" r=\"3\" fill=\"#6b7280\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "venus",
+     "en": "Venus",
+     "vi": "Sao Kim",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"22\" fill=\"#fcd34d\"/><path d=\"M14 28q18 -6 36 0\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "earth",
+     "en": "Earth",
+     "vi": "Trái Đất",
+     "pic": "🌏",
+     "level": "andy"
+    },
+    {
+     "id": "mars",
+     "en": "Mars",
+     "vi": "Sao Hỏa",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"22\" fill=\"#dc2626\"/><circle cx=\"26\" cy=\"28\" r=\"4\" fill=\"#991b1b\"/><circle cx=\"40\" cy=\"38\" r=\"3\" fill=\"#991b1b\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "rocky",
+     "en": "rocky",
+     "vi": "có nhiều đá",
+     "pic": "🪨",
+     "level": "andy"
+    },
+    {
+     "id": "near",
+     "en": "near",
+     "vi": "gần",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"20\" cy=\"32\" r=\"14\" fill=\"#facc15\"/><circle cx=\"40\" cy=\"32\" r=\"5\" fill=\"#9ca3af\"/><path d=\"M4 54 h56\" stroke=\"#64748b\" stroke-width=\"2\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "red",
+     "en": "red",
+     "vi": "màu đỏ",
+     "pic": "🔴",
+     "level": "amy"
+    },
+    {
+     "id": "small",
+     "en": "small",
+     "vi": "nhỏ",
+     "pic": "🐭",
+     "level": "amy"
+    },
+    {
+     "id": "sun",
+     "en": "sun",
+     "vi": "mặt trời",
+     "pic": "☀️",
+     "level": "amy"
+    },
+    {
+     "id": "fire",
+     "en": "fire",
+     "vi": "lửa",
+     "pic": "🔥",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "Which planet is closest to the Sun?",
+     "a": "Mercury."
+    },
+    {
+     "q": "Why is Mars red?",
+     "a": "Its rocks and dust have rust in them."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "What colour is Mars?",
+     "a": "Red"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "topic": "The Planets (2/2): far from the Sun",
+   "words": [
+    {
+     "id": "jupiter",
+     "en": "Jupiter",
+     "vi": "Sao Mộc",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"22\" fill=\"#f5d0a9\"/><rect x=\"10\" y=\"22\" width=\"44\" height=\"5\" fill=\"#c2410c\"/><rect x=\"10\" y=\"34\" width=\"44\" height=\"4\" fill=\"#ea580c\"/><ellipse cx=\"40\" cy=\"42\" rx=\"5\" ry=\"3\" fill=\"#b91c1c\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "saturn",
+     "en": "Saturn",
+     "vi": "Sao Thổ",
+     "pic": "🪐",
+     "level": "andy"
+    },
+    {
+     "id": "uranus",
+     "en": "Uranus",
+     "vi": "Sao Thiên Vương",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"22\" fill=\"#67e8f9\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "neptune",
+     "en": "Neptune",
+     "vi": "Sao Hải Vương",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"22\" fill=\"#2563eb\"/><path d=\"M14 36q18 6 36 0\" stroke=\"#93c5fd\" stroke-width=\"2\" fill=\"none\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "ring",
+     "en": "ring",
+     "vi": "vành đai",
+     "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"28\" ry=\"9\" fill=\"none\" stroke=\"#d6b97b\" stroke-width=\"5\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "far",
+     "en": "far",
+     "vi": "xa",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"10\" cy=\"32\" r=\"7\" fill=\"#facc15\"/><circle cx=\"56\" cy=\"32\" r=\"5\" fill=\"#2563eb\"/><path d=\"M20 32 h28 M42 26 l6 6 l-6 6\" stroke=\"#64748b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "big",
+     "en": "big",
+     "vi": "to",
+     "pic": "🐘",
+     "level": "amy"
+    },
+    {
+     "id": "blue",
+     "en": "blue",
+     "vi": "màu xanh dương",
+     "pic": "🔵",
+     "level": "amy"
+    },
+    {
+     "id": "ball",
+     "en": "ball",
+     "vi": "quả bóng",
+     "pic": "⚽",
+     "level": "amy"
+    },
+    {
+     "id": "ice",
+     "en": "ice",
+     "vi": "băng, đá lạnh",
+     "pic": "🧊",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "Which planet is the biggest?",
+     "a": "Jupiter."
+    },
+    {
+     "q": "What are Saturn's rings made of?",
+     "a": "Ice and rock."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "What colour is Neptune?",
+     "a": "Blue"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "topic": "Space travel",
+   "words": [
+    {
+     "id": "rocket",
+     "en": "rocket",
+     "vi": "tên lửa",
+     "pic": "🚀",
+     "level": "andy"
+    },
+    {
+     "id": "astronaut",
+     "en": "astronaut",
+     "vi": "phi hành gia",
+     "pic": "🧑‍🚀",
+     "level": "andy"
+    },
+    {
+     "id": "spaceship",
+     "en": "spaceship",
+     "vi": "tàu vũ trụ",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 4 L42 22 L42 46 L22 46 L22 22 Z\" fill=\"#e5e7eb\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M22 34 L10 50 L22 46 Z M42 34 L54 50 L42 46 Z\" fill=\"#3b82f6\"/><circle cx=\"32\" cy=\"24\" r=\"5\" fill=\"#93c5fd\"/><path d=\"M26 48 L32 60 L38 48 Z\" fill=\"#f97316\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "space",
+     "en": "space",
+     "vi": "không gian, vũ trụ",
+     "pic": "🌌",
+     "level": "andy"
+    },
+    {
+     "id": "spacesuit",
+     "en": "spacesuit",
+     "vi": "bộ đồ du hành",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"14\" r=\"11\" fill=\"#e5e7eb\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"25\" y=\"9\" width=\"14\" height=\"9\" rx=\"4\" fill=\"#1e3a8a\"/><rect x=\"18\" y=\"26\" width=\"28\" height=\"22\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"28\" y=\"30\" width=\"8\" height=\"6\" fill=\"#ef4444\"/><rect x=\"20\" y=\"48\" width=\"9\" height=\"12\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"35\" y=\"48\" width=\"9\" height=\"12\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "land",
+     "en": "land",
+     "vi": "hạ cánh",
+     "pic": "🛬",
+     "level": "andy"
+    },
+    {
+     "id": "helmet",
+     "en": "helmet",
+     "vi": "mũ bảo hiểm",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"24\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"3\"/><rect x=\"16\" y=\"22\" width=\"32\" height=\"20\" rx=\"9\" fill=\"#1e3a8a\"/><path d=\"M22 28 q4 -4 8 -2\" stroke=\"#93c5fd\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+     "level": "amy"
+    },
+    {
+     "id": "moon",
+     "en": "moon",
+     "vi": "mặt trăng",
+     "pic": "🌕",
+     "level": "amy"
+    },
+    {
+     "id": "star",
+     "en": "star",
+     "vi": "ngôi sao",
+     "pic": "🌟",
+     "level": "amy"
+    },
+    {
+     "id": "fly",
+     "en": "fly",
+     "vi": "bay",
+     "pic": "🛫",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "Who flies in a rocket to space?",
+     "a": "An astronaut."
+    },
+    {
+     "q": "Why do astronauts wear a spacesuit?",
+     "a": "There is no air to breathe in space."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "Where does a rocket go?",
+     "a": "Space"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-08",
+   "topic": "Weather (1/2)",
+   "words": [
+    {
+     "id": "weather",
+     "en": "weather",
+     "vi": "thời tiết",
+     "pic": "🌦️",
+     "level": "andy"
+    },
+    {
+     "id": "sunny",
+     "en": "sunny",
+     "vi": "nắng",
+     "pic": "☀️",
+     "level": "andy"
+    },
+    {
+     "id": "rainy",
+     "en": "rainy",
+     "vi": "mưa",
+     "pic": "🌧️",
+     "level": "andy"
+    },
+    {
+     "id": "cloudy",
+     "en": "cloudy",
+     "vi": "nhiều mây",
+     "pic": "☁️",
+     "level": "andy"
+    },
+    {
+     "id": "windy",
+     "en": "windy",
+     "vi": "có gió",
+     "pic": "🌬️",
+     "level": "andy"
+    },
+    {
+     "id": "snowy",
+     "en": "snowy",
+     "vi": "có tuyết",
+     "pic": "❄️",
+     "level": "andy"
+    },
+    {
+     "id": "rainbow",
+     "en": "rainbow",
+     "vi": "cầu vồng",
+     "pic": "🌈",
+     "level": "amy"
+    },
+    {
+     "id": "sun",
+     "en": "sun",
+     "vi": "mặt trời",
+     "pic": "🌞",
+     "level": "amy"
+    },
+    {
+     "id": "rain",
+     "en": "rain",
+     "vi": "mưa",
+     "pic": "💧",
+     "level": "amy"
+    },
+    {
+     "id": "snowman",
+     "en": "snowman",
+     "vi": "người tuyết",
+     "pic": "⛄",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "When can we see a rainbow?",
+     "a": "When the sun shines after rain."
+    },
+    {
+     "q": "What is the weather like when the trees move a lot?",
+     "a": "It is windy."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "Is snow hot or cold?",
+     "a": "Cold"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-09",
+   "topic": "Weather (2/2): storms",
+   "words": [
+    {
+     "id": "storm",
+     "en": "storm",
+     "vi": "cơn bão, giông",
+     "pic": "⛈️",
+     "level": "andy"
+    },
+    {
+     "id": "thunder",
+     "en": "thunder",
+     "vi": "sấm",
+     "pic": "💥",
+     "level": "andy"
+    },
+    {
+     "id": "lightning",
+     "en": "lightning",
+     "vi": "tia chớp",
+     "pic": "⚡",
+     "level": "andy"
+    },
+    {
+     "id": "raincoat",
+     "en": "raincoat",
+     "vi": "áo mưa",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M22 8 h20 l12 14 l-6 4 v32 h-32 v-32 l-6 -4 Z\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><path d=\"M32 12 v46\" stroke=\"#a16207\" stroke-width=\"2\"/><circle cx=\"28\" cy=\"24\" r=\"2\" fill=\"#a16207\"/><circle cx=\"28\" cy=\"36\" r=\"2\" fill=\"#a16207\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "wear",
+     "en": "wear",
+     "vi": "mặc, mang",
+     "pic": "👕",
+     "level": "andy"
+    },
+    {
+     "id": "inside",
+     "en": "inside",
+     "vi": "ở trong nhà",
+     "pic": "🏠",
+     "level": "andy"
+    },
+    {
+     "id": "umbrella",
+     "en": "umbrella",
+     "vi": "cái ô",
+     "pic": "☂️",
+     "level": "amy"
+    },
+    {
+     "id": "boots",
+     "en": "boots",
+     "vi": "ủng",
+     "pic": "🥾",
+     "level": "amy"
+    },
+    {
+     "id": "cloud",
+     "en": "cloud",
+     "vi": "đám mây",
+     "pic": "☁️",
+     "level": "amy"
+    },
+    {
+     "id": "wet",
+     "en": "wet",
+     "vi": "ướt",
+     "pic": "💦",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "What do we see first, lightning or thunder?",
+     "a": "Lightning. We hear the thunder after."
+    },
+    {
+     "q": "What should you do in a storm?",
+     "a": "Go inside a building."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "What do you hold in the rain?",
+     "a": "Umbrella"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "topic": "Ocean animals (1/2)",
+   "words": [
+    {
+     "id": "sea",
+     "en": "sea",
+     "vi": "biển",
+     "pic": "🌊",
+     "level": "andy"
+    },
+    {
+     "id": "shark",
+     "en": "shark",
+     "vi": "cá mập",
+     "pic": "🦈",
+     "level": "andy"
+    },
+    {
+     "id": "whale",
+     "en": "whale",
+     "vi": "cá voi",
+     "pic": "🐋",
+     "level": "andy"
+    },
+    {
+     "id": "dolphin",
+     "en": "dolphin",
+     "vi": "cá heo",
+     "pic": "🐬",
+     "level": "andy"
+    },
+    {
+     "id": "octopus",
+     "en": "octopus",
+     "vi": "bạch tuộc",
+     "pic": "🐙",
+     "level": "andy"
+    },
+    {
+     "id": "swim",
+     "en": "swim",
+     "vi": "bơi",
+     "pic": "🏊",
+     "level": "andy"
+    },
+    {
+     "id": "fish",
+     "en": "fish",
+     "vi": "con cá",
+     "pic": "🐟",
+     "level": "amy"
+    },
+    {
+     "id": "crab",
+     "en": "crab",
+     "vi": "con cua",
+     "pic": "🦀",
+     "level": "amy"
+    },
+    {
+     "id": "boat",
+     "en": "boat",
+     "vi": "thuyền",
+     "pic": "⛵",
+     "level": "amy"
+    },
+    {
+     "id": "beach",
+     "en": "beach",
+     "vi": "bãi biển",
+     "pic": "🏖️",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "How many arms does an octopus have?",
+     "a": "Eight."
+    },
+    {
+     "q": "Is a whale a fish?",
+     "a": "No. A whale is a mammal and it breathes air."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "What colour is the sea?",
+     "a": "Blue"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "topic": "Ocean animals (2/2)",
+   "words": [
+    {
+     "id": "turtle",
+     "en": "turtle",
+     "vi": "con rùa",
+     "pic": "🐢",
+     "level": "andy"
+    },
+    {
+     "id": "starfish",
+     "en": "starfish",
+     "vi": "sao biển",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 4 L39 24 L60 24 L43 37 L49 58 L32 45 L15 58 L21 37 L4 24 L25 24 Z\" fill=\"#fb923c\" stroke=\"#c2410c\" stroke-width=\"2\"/><g fill=\"#fed7aa\"><circle cx=\"32\" cy=\"18\" r=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"2.5\"/><circle cx=\"44\" cy=\"30\" r=\"2\"/><circle cx=\"20\" cy=\"30\" r=\"2\"/></g></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "jellyfish",
+     "en": "jellyfish",
+     "vi": "con sứa",
+     "pic": "🪼",
+     "level": "andy"
+    },
+    {
+     "id": "seahorse",
+     "en": "seahorse",
+     "vi": "cá ngựa",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M30 6 q14 0 14 12 q0 6 -6 8 q8 6 6 16 q-2 10 -10 12 q-8 2 -8 -4 q0 -4 5 -4 q4 0 4 -5 q0 -6 -8 -10 q-6 -4 -4 -12 l-10 2 q2 -6 8 -8 q2 -6 9 -7 z\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"14\" r=\"2\" fill=\"#1f2937\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "rock",
+     "en": "rock",
+     "vi": "hòn đá",
+     "pic": "🪨",
+     "level": "andy"
+    },
+    {
+     "id": "under",
+     "en": "under",
+     "vi": "ở dưới",
+     "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"0\" y=\"18\" width=\"64\" height=\"46\" fill=\"#7dd3fc\"/><path d=\"M0 18 q8 -6 16 0 t16 0 t16 0 t16 0\" fill=\"none\" stroke=\"#0369a1\" stroke-width=\"3\"/><ellipse cx=\"30\" cy=\"44\" rx=\"11\" ry=\"6\" fill=\"#f97316\"/><path d=\"M41 44 l8 -6 v12 z\" fill=\"#f97316\"/><circle cx=\"25\" cy=\"42\" r=\"1.8\" fill=\"#1f2937\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "shell",
+     "en": "shell",
+     "vi": "vỏ sò",
+     "pic": "🐚",
+     "level": "amy"
+    },
+    {
+     "id": "sand",
+     "en": "sand",
+     "vi": "cát",
+     "pic": "🏝️",
+     "level": "amy"
+    },
+    {
+     "id": "fish",
+     "en": "fish",
+     "vi": "con cá",
+     "pic": "🐠",
+     "level": "amy"
+    },
+    {
+     "id": "coral",
+     "en": "coral",
+     "vi": "san hô",
+     "pic": "🪸",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "Where does a sea turtle lay its eggs?",
+     "a": "In the sand on the beach."
+    },
+    {
+     "q": "Does a jellyfish have bones?",
+     "a": "No, it has no bones."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "Is a turtle slow or fast?",
+     "a": "Slow"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "topic": "Plants (1/2): parts of a plant",
+   "words": [
+    {
+     "id": "plant",
+     "en": "plant",
+     "vi": "cây",
+     "pic": "🪴",
+     "level": "andy"
+    },
+    {
+     "id": "seed",
+     "en": "seed",
+     "vi": "hạt giống",
+     "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"34\" rx=\"12\" ry=\"18\" fill=\"#a16207\" transform=\"rotate(20 32 34)\"/><path d=\"M28 22 q6 10 4 24\" stroke=\"#fde68a\" stroke-width=\"2\" fill=\"none\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "root",
+     "en": "root",
+     "vi": "rễ",
+     "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"0\" y=\"0\" width=\"64\" height=\"24\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"24\" width=\"64\" height=\"40\" fill=\"#92400e\"/><path d=\"M32 4 v20\" stroke=\"#16a34a\" stroke-width=\"4\"/><path d=\"M32 24 v26 M32 32 l-12 12 M32 32 l12 14 M32 42 l-8 12 M32 42 l9 10\" stroke=\"#fef3c7\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "stem",
+     "en": "stem",
+     "vi": "thân cây",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 60 V14\" stroke=\"#16a34a\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M32 34 q-16 -4 -18 -14 q14 0 18 14 z\" fill=\"#4ade80\"/><circle cx=\"32\" cy=\"12\" r=\"7\" fill=\"#f472b6\"/><path d=\"M50 26 h-12 M42 22 l-4 4 l4 4\" stroke=\"#dc2626\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "leaf",
+     "en": "leaf",
+     "vi": "lá",
+     "pic": "🍃",
+     "level": "andy"
+    },
+    {
+     "id": "grow",
+     "en": "grow",
+     "vi": "lớn lên, mọc",
+     "pic": "🌱",
+     "level": "andy"
+    },
+    {
+     "id": "flower",
+     "en": "flower",
+     "vi": "bông hoa",
+     "pic": "🌸",
+     "level": "amy"
+    },
+    {
+     "id": "water",
+     "en": "water",
+     "vi": "nước",
+     "pic": "💧",
+     "level": "amy"
+    },
+    {
+     "id": "sun",
+     "en": "sun",
+     "vi": "mặt trời",
+     "pic": "☀️",
+     "level": "amy"
+    },
+    {
+     "id": "bee",
+     "en": "bee",
+     "vi": "con ong",
+     "pic": "🐝",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "What do roots do?",
+     "a": "They hold the plant and drink water from the soil."
+    },
+    {
+     "q": "What does a plant need to grow?",
+     "a": "Water, sunlight and air."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "What colour is a leaf?",
+     "a": "Green"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "topic": "Plants (2/2): where food grows",
+   "words": [
+    {
+     "id": "tree",
+     "en": "tree",
+     "vi": "cái cây",
+     "pic": "🌳",
+     "level": "andy"
+    },
+    {
+     "id": "fruit",
+     "en": "fruit",
+     "vi": "trái cây",
+     "pic": "🍇",
+     "level": "andy"
+    },
+    {
+     "id": "vegetables",
+     "en": "vegetables",
+     "vi": "rau củ",
+     "pic": "🥦",
+     "level": "andy"
+    },
+    {
+     "id": "carrot",
+     "en": "carrot",
+     "vi": "cà rốt",
+     "pic": "🥕",
+     "level": "andy"
+    },
+    {
+     "id": "sunflower",
+     "en": "sunflower",
+     "vi": "hoa hướng dương",
+     "pic": "🌻",
+     "level": "andy"
+    },
+    {
+     "id": "ground",
+     "en": "ground",
+     "vi": "mặt đất, đất",
+     "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"0\" y=\"0\" width=\"64\" height=\"30\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"30\" width=\"64\" height=\"34\" fill=\"#92400e\"/><g fill=\"#78350f\"><circle cx=\"12\" cy=\"42\" r=\"3\"/><circle cx=\"40\" cy=\"50\" r=\"3\"/><circle cx=\"54\" cy=\"38\" r=\"2\"/><circle cx=\"24\" cy=\"56\" r=\"2\"/></g><path d=\"M30 30 q-4 -14 -10 -16 M34 30 q4 -14 10 -16\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "apple",
+     "en": "apple",
+     "vi": "quả táo",
+     "pic": "🍎",
+     "level": "amy"
+    },
+    {
+     "id": "banana",
+     "en": "banana",
+     "vi": "quả chuối",
+     "pic": "🍌",
+     "level": "amy"
+    },
+    {
+     "id": "orange",
+     "en": "orange",
+     "vi": "quả cam",
+     "pic": "🍊",
+     "level": "amy"
+    },
+    {
+     "id": "corn",
+     "en": "corn",
+     "vi": "bắp ngô",
+     "pic": "🌽",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "Where does a carrot grow?",
+     "a": "Under the ground."
+    },
+    {
+     "q": "Where do apples grow?",
+     "a": "On trees."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "What colour is a banana?",
+     "a": "Yellow"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "topic": "My five senses",
+   "words": [
+    {
+     "id": "see",
+     "en": "see",
+     "vi": "nhìn, thấy",
+     "pic": "🔍",
+     "level": "andy"
+    },
+    {
+     "id": "hear",
+     "en": "hear",
+     "vi": "nghe",
+     "pic": "🔔",
+     "level": "andy"
+    },
+    {
+     "id": "smell",
+     "en": "smell",
+     "vi": "ngửi",
+     "pic": "🌹",
+     "level": "andy"
+    },
+    {
+     "id": "taste",
+     "en": "taste",
+     "vi": "nếm",
+     "pic": "👅",
+     "level": "andy"
+    },
+    {
+     "id": "touch",
+     "en": "touch",
+     "vi": "chạm, sờ",
+     "pic": "✋",
+     "level": "andy"
+    },
+    {
+     "id": "senses",
+     "en": "senses",
+     "vi": "giác quan",
+     "pic": "🧠",
+     "level": "andy"
+    },
+    {
+     "id": "eyes",
+     "en": "eyes",
+     "vi": "đôi mắt",
+     "pic": "👀",
+     "level": "amy"
+    },
+    {
+     "id": "ears",
+     "en": "ears",
+     "vi": "đôi tai",
+     "pic": "👂",
+     "level": "amy"
+    },
+    {
+     "id": "nose",
+     "en": "nose",
+     "vi": "cái mũi",
+     "pic": "👃",
+     "level": "amy"
+    },
+    {
+     "id": "mouth",
+     "en": "mouth",
+     "vi": "cái miệng",
+     "pic": "👄",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "What do you smell with?",
+     "a": "My nose."
+    },
+    {
+     "q": "How many senses do we have?",
+     "a": "Five."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "What do you see with?",
+     "a": "Eyes"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-15",
+   "topic": "My body (1/2)",
+   "words": [
+    {
+     "id": "shoulders",
+     "en": "shoulders",
+     "vi": "vai",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"12\" r=\"8\" fill=\"#fcd9b6\"/><rect x=\"22\" y=\"21\" width=\"20\" height=\"22\" rx=\"5\" fill=\"#60a5fa\"/><path d=\"M22 24 L12 40 M42 24 L52 40 M27 43 L25 60 M37 43 L39 60\" stroke=\"#fcd9b6\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"22\" cy=\"24\" r=\"6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "knees",
+     "en": "knees",
+     "vi": "đầu gối",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"12\" r=\"8\" fill=\"#fcd9b6\"/><rect x=\"22\" y=\"21\" width=\"20\" height=\"22\" rx=\"5\" fill=\"#60a5fa\"/><path d=\"M22 24 L12 40 M42 24 L52 40 M27 43 L25 60 M37 43 L39 60\" stroke=\"#fcd9b6\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"26\" cy=\"52\" r=\"5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "tummy",
+     "en": "tummy",
+     "vi": "bụng",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"12\" r=\"8\" fill=\"#fcd9b6\"/><rect x=\"22\" y=\"21\" width=\"20\" height=\"22\" rx=\"5\" fill=\"#60a5fa\"/><path d=\"M22 24 L12 40 M42 24 L52 40 M27 43 L25 60 M37 43 L39 60\" stroke=\"#fcd9b6\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"32\" cy=\"36\" r=\"7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "back",
+     "en": "back",
+     "vi": "lưng",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"12\" r=\"8\" fill=\"#1f2937\"/><rect x=\"20\" y=\"21\" width=\"24\" height=\"26\" rx=\"5\" fill=\"#60a5fa\"/><path d=\"M32 23 v22\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><rect x=\"20\" y=\"21\" width=\"24\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M26 47 v14 M38 47 v14\" stroke=\"#fcd9b6\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "body",
+     "en": "body",
+     "vi": "cơ thể",
+     "pic": "🧍",
+     "level": "andy"
+    },
+    {
+     "id": "bend",
+     "en": "bend",
+     "vi": "cúi, gập",
+     "pic": "🙇",
+     "level": "andy"
+    },
+    {
+     "id": "head",
+     "en": "head",
+     "vi": "cái đầu",
+     "pic": "👦",
+     "level": "amy"
+    },
+    {
+     "id": "arms",
+     "en": "arms",
+     "vi": "cánh tay",
+     "pic": "💪",
+     "level": "amy"
+    },
+    {
+     "id": "legs",
+     "en": "legs",
+     "vi": "chân",
+     "pic": "🦵",
+     "level": "amy"
+    },
+    {
+     "id": "feet",
+     "en": "feet",
+     "vi": "bàn chân",
+     "pic": "🦶",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "Which part helps you bend your leg?",
+     "a": "My knee."
+    },
+    {
+     "q": "What do you walk with?",
+     "a": "My legs and feet."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "How many legs do you have?",
+     "a": "Two"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "topic": "My body (2/2)",
+   "words": [
+    {
+     "id": "neck",
+     "en": "neck",
+     "vi": "cổ",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"12\" r=\"8\" fill=\"#fcd9b6\"/><rect x=\"22\" y=\"21\" width=\"20\" height=\"22\" rx=\"5\" fill=\"#60a5fa\"/><path d=\"M22 24 L12 40 M42 24 L52 40 M27 43 L25 60 M37 43 L39 60\" stroke=\"#fcd9b6\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"32\" cy=\"21\" r=\"5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "fingers",
+     "en": "fingers",
+     "vi": "ngón tay",
+     "pic": "🖐️",
+     "level": "andy"
+    },
+    {
+     "id": "toes",
+     "en": "toes",
+     "vi": "ngón chân",
+     "pic": "🦶",
+     "level": "andy"
+    },
+    {
+     "id": "teeth",
+     "en": "teeth",
+     "vi": "răng",
+     "pic": "🦷",
+     "level": "andy"
+    },
+    {
+     "id": "clap",
+     "en": "clap",
+     "vi": "vỗ tay",
+     "pic": "👏",
+     "level": "andy"
+    },
+    {
+     "id": "wave",
+     "en": "wave",
+     "vi": "vẫy tay",
+     "pic": "👋",
+     "level": "andy"
+    },
+    {
+     "id": "hair",
+     "en": "hair",
+     "vi": "tóc",
+     "pic": "💇",
+     "level": "amy"
+    },
+    {
+     "id": "face",
+     "en": "face",
+     "vi": "khuôn mặt",
+     "pic": "🙂",
+     "level": "amy"
+    },
+    {
+     "id": "hand",
+     "en": "hand",
+     "vi": "bàn tay",
+     "pic": "✋",
+     "level": "amy"
+    },
+    {
+     "id": "toothbrush",
+     "en": "toothbrush",
+     "vi": "bàn chải đánh răng",
+     "pic": "🪥",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "How many fingers do you have?",
+     "a": "Ten."
+    },
+    {
+     "q": "What do you use to bite food?",
+     "a": "My teeth."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "What do you brush every day?",
+     "a": "Teeth"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "topic": "Dinosaurs",
+   "words": [
+    {
+     "id": "dinosaur",
+     "en": "dinosaur",
+     "vi": "khủng long",
+     "pic": "🦕",
+     "level": "andy"
+    },
+    {
+     "id": "claws",
+     "en": "claws",
+     "vi": "móng vuốt",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M10 20 q22 -8 44 0 v14 q-22 8 -44 0 z\" fill=\"#65a30d\"/><path d=\"M16 34 q-2 12 -8 20 M30 36 q0 12 -4 22 M44 34 q2 12 8 20\" stroke=\"#f8fafc\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M16 34 q-2 12 -8 20 M30 36 q0 12 -4 22 M44 34 q2 12 8 20\" stroke=\"#78716c\" stroke-width=\"1.5\" fill=\"none\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "horns",
+     "en": "horns",
+     "vi": "sừng",
+     "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"34\" cy=\"38\" rx=\"22\" ry=\"16\" fill=\"#16a34a\"/><path d=\"M40 24 L58 8 L46 28 Z M28 26 L34 6 L36 26 Z M12 40 L2 34 L12 34 Z\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"38\" r=\"2.5\" fill=\"#1f2937\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "bones",
+     "en": "bones",
+     "vi": "xương",
+     "pic": "🦴",
+     "level": "andy"
+    },
+    {
+     "id": "meat",
+     "en": "meat",
+     "vi": "thịt",
+     "pic": "🍖",
+     "level": "andy"
+    },
+    {
+     "id": "roar",
+     "en": "roar",
+     "vi": "gầm",
+     "pic": "🦖",
+     "level": "andy"
+    },
+    {
+     "id": "egg",
+     "en": "egg",
+     "vi": "quả trứng",
+     "pic": "🥚",
+     "level": "amy"
+    },
+    {
+     "id": "tail",
+     "en": "tail",
+     "vi": "cái đuôi",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 40 q20 -24 40 -10 q8 6 16 4 q-4 10 -18 8 q-14 -2 -24 6 z\" fill=\"#4ade80\" stroke=\"#15803d\" stroke-width=\"2\"/><path d=\"M50 30 l8 4 l-8 4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>",
+     "level": "amy"
+    },
+    {
+     "id": "plants",
+     "en": "plants",
+     "vi": "cây cỏ",
+     "pic": "🌿",
+     "level": "amy"
+    },
+    {
+     "id": "footprint",
+     "en": "footprint",
+     "vi": "dấu chân",
+     "pic": "👣",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "What did T. rex eat?",
+     "a": "Meat."
+    },
+    {
+     "q": "How do we know about dinosaurs today?",
+     "a": "We find their bones (fossils)."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "Where do baby dinosaurs come from?",
+     "a": "Eggs"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "topic": "Your amazing heart",
+   "words": [
+    {
+     "id": "muscle",
+     "en": "muscle",
+     "vi": "cơ, bắp thịt",
+     "pic": "💪",
+     "level": "andy"
+    },
+    {
+     "id": "pump",
+     "en": "pump",
+     "vi": "bơm",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 56 C8 40 6 22 18 14 C26 9 32 16 32 20 C32 16 38 9 46 14 C58 22 56 40 32 56 Z\" fill=\"#ef4444\"/><path d=\"M4 30 h10 M10 26 l4 4 l-4 4 M50 30 h10 M56 26 l4 4 l-4 4\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "pulse",
+     "en": "pulse",
+     "vi": "mạch đập",
+     "pic": "💓",
+     "level": "andy"
+    },
+    {
+     "id": "vessels",
+     "en": "blood vessels",
+     "vi": "mạch máu",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 4 V60\" stroke=\"#dc2626\" stroke-width=\"6\"/><path d=\"M32 20 L12 36 M32 20 L52 34 M32 40 L16 56 M32 40 L50 54\" stroke=\"#dc2626\" stroke-width=\"4\" fill=\"none\"/><path d=\"M12 36 L6 46 M52 34 L58 42\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "oxygen",
+     "en": "oxygen",
+     "vi": "khí ô-xy",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"24\" fill=\"#bae6fd\"/><text x=\"30\" y=\"40\" text-anchor=\"middle\" font-size=\"22\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">O</text><text x=\"44\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">2</text></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "stethoscope",
+     "en": "stethoscope",
+     "vi": "ống nghe",
+     "pic": "🩺",
+     "level": "andy"
+    },
+    {
+     "id": "heart",
+     "en": "heart",
+     "vi": "trái tim",
+     "pic": "❤️",
+     "level": "amy"
+    },
+    {
+     "id": "blood",
+     "en": "blood",
+     "vi": "máu",
+     "pic": "🩸",
+     "level": "amy"
+    },
+    {
+     "id": "doctor",
+     "en": "doctor",
+     "vi": "bác sĩ",
+     "pic": "🧑‍⚕️",
+     "level": "amy"
+    },
+    {
+     "id": "fast",
+     "en": "fast",
+     "vi": "nhanh",
+     "pic": "🏃",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "What does your heart do?",
+     "a": "It pumps blood around the body."
+    },
+    {
+     "q": "What happens to your heartbeat when you run?",
+     "a": "It gets faster."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "What colour is blood?",
+     "a": "Red"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "topic": "Lungs: Breathe in, breathe out",
+   "words": [
+    {
+     "id": "lungs",
+     "en": "lungs",
+     "vi": "phổi",
+     "pic": "🫁",
+     "level": "andy"
+    },
+    {
+     "id": "breathe",
+     "en": "breathe",
+     "vi": "thở",
+     "pic": "😮‍💨",
+     "level": "andy"
+    },
+    {
+     "id": "air",
+     "en": "air",
+     "vi": "không khí",
+     "pic": "🌬️",
+     "level": "andy"
+    },
+    {
+     "id": "oxygen",
+     "en": "oxygen",
+     "vi": "khí ô-xy",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"24\" fill=\"#bae6fd\"/><text x=\"30\" y=\"40\" text-anchor=\"middle\" font-size=\"22\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">O</text><text x=\"44\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">2</text></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "chest",
+     "en": "chest",
+     "vi": "ngực",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"12\" r=\"8\" fill=\"#fcd9b6\"/><rect x=\"22\" y=\"21\" width=\"20\" height=\"22\" rx=\"5\" fill=\"#60a5fa\"/><path d=\"M22 24 L12 40 M42 24 L52 40 M27 43 L25 60 M37 43 L39 60\" stroke=\"#fcd9b6\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"32\" cy=\"28\" r=\"8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "windpipe",
+     "en": "windpipe",
+     "vi": "khí quản",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"10\" r=\"8\" fill=\"#fcd9b6\"/><rect x=\"29\" y=\"18\" width=\"6\" height=\"18\" fill=\"#f9a8d4\" stroke=\"#be185d\" stroke-width=\"1.5\"/><path d=\"M32 36 L20 42 M32 36 L44 42\" stroke=\"#be185d\" stroke-width=\"3\"/><ellipse cx=\"18\" cy=\"48\" rx=\"9\" ry=\"12\" fill=\"#fb7185\"/><ellipse cx=\"46\" cy=\"48\" rx=\"9\" ry=\"12\" fill=\"#fb7185\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "nose",
+     "en": "nose",
+     "vi": "cái mũi",
+     "pic": "👃",
+     "level": "amy"
+    },
+    {
+     "id": "mouth",
+     "en": "mouth",
+     "vi": "cái miệng",
+     "pic": "👄",
+     "level": "amy"
+    },
+    {
+     "id": "balloon",
+     "en": "balloon",
+     "vi": "bóng bay",
+     "pic": "🎈",
+     "level": "amy"
+    },
+    {
+     "id": "bubble",
+     "en": "bubble",
+     "vi": "bong bóng",
+     "pic": "🫧",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "What do your lungs take from the air?",
+     "a": "Oxygen."
+    },
+    {
+     "q": "Where are your lungs?",
+     "a": "In my chest, inside my ribs."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "What do you breathe with?",
+     "a": "Nose"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "topic": "Volcanoes: Mountains of fire",
+   "words": [
+    {
+     "id": "volcano",
+     "en": "volcano",
+     "vi": "núi lửa",
+     "pic": "🌋",
+     "level": "andy"
+    },
+    {
+     "id": "lava",
+     "en": "lava",
+     "vi": "dung nham",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M2 50 q12 -8 20 -2 t20 -4 t20 2 v18 h-60 z\" fill=\"#f97316\"/><path d=\"M8 54 q10 -4 18 0 t18 -2\" stroke=\"#facc15\" stroke-width=\"3\" fill=\"none\"/><path d=\"M30 6 q4 10 -2 18 q6 4 4 12\" stroke=\"#ea580c\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "erupt",
+     "en": "erupt",
+     "vi": "phun trào",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 60 L24 26 L40 26 L60 60 Z\" fill=\"#78716c\"/><path d=\"M28 26 q-4 -10 -12 -18 M32 26 v-22 M36 26 q4 -10 12 -18\" stroke=\"#f97316\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"8\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"48\" cy=\"8\" r=\"3\" fill=\"#dc2626\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "magma",
+     "en": "magma",
+     "vi": "mắc-ma",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M10 22 L24 4 L40 4 L54 22 Z\" fill=\"#78716c\"/><rect x=\"0\" y=\"22\" width=\"64\" height=\"42\" fill=\"#a8a29e\"/><ellipse cx=\"32\" cy=\"46\" rx=\"20\" ry=\"11\" fill=\"#ef4444\"/><path d=\"M32 35 V8\" stroke=\"#f97316\" stroke-width=\"5\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "crater",
+     "en": "crater",
+     "vi": "miệng núi lửa",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M2 60 L22 24 L42 24 L62 60 Z\" fill=\"#78716c\"/><ellipse cx=\"32\" cy=\"24\" rx=\"11\" ry=\"4\" fill=\"#dc2626\"/><circle cx=\"32\" cy=\"24\" r=\"14\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "ash",
+     "en": "ash",
+     "vi": "tro",
+     "pic": "<svg viewBox=\"0 0 64 64\"><g fill=\"#6b7280\"><circle cx=\"20\" cy=\"18\" r=\"10\"/><circle cx=\"34\" cy=\"14\" r=\"12\"/><circle cx=\"46\" cy=\"22\" r=\"9\"/></g><g fill=\"#374151\"><circle cx=\"16\" cy=\"40\" r=\"2\"/><circle cx=\"28\" cy=\"48\" r=\"2\"/><circle cx=\"40\" cy=\"38\" r=\"2\"/><circle cx=\"48\" cy=\"52\" r=\"2\"/><circle cx=\"22\" cy=\"58\" r=\"2\"/><circle cx=\"36\" cy=\"58\" r=\"2\"/></g></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "mountain",
+     "en": "mountain",
+     "vi": "ngọn núi",
+     "pic": "⛰️",
+     "level": "amy"
+    },
+    {
+     "id": "fire",
+     "en": "fire",
+     "vi": "lửa",
+     "pic": "🔥",
+     "level": "amy"
+    },
+    {
+     "id": "smoke",
+     "en": "smoke",
+     "vi": "khói",
+     "pic": "💨",
+     "level": "amy"
+    },
+    {
+     "id": "rock",
+     "en": "rock",
+     "vi": "hòn đá",
+     "pic": "🪨",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "What is magma?",
+     "a": "Hot melted rock under the ground."
+    },
+    {
+     "q": "What do we call magma when it comes out of a volcano?",
+     "a": "Lava."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "Is lava hot or cold?",
+     "a": "Hot"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "topic": "Bones: My skeleton",
+   "words": [
+    {
+     "id": "skeleton",
+     "en": "skeleton",
+     "vi": "bộ xương",
+     "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"10\" r=\"7\" fill=\"#f5f5f4\" stroke=\"#57534e\" stroke-width=\"1.5\"/><path d=\"M32 17 V42\" stroke=\"#f5f5f4\" stroke-width=\"4\"/><path d=\"M24 22 h16 M23 27 h18 M24 32 h16 M20 20 L12 38 M44 20 L52 38 M32 42 L24 60 M32 42 L40 60\" stroke=\"#e7e5e4\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"0\" y=\"0\" width=\"64\" height=\"64\" fill=\"none\"/><path d=\"M32 17 V42 M24 22 h16 M23 27 h18 M24 32 h16 M20 20 L12 38 M44 20 L52 38 M32 42 L24 60 M32 42 L40 60\" stroke=\"#57534e\" stroke-width=\"1\" fill=\"none\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "skull",
+     "en": "skull",
+     "vi": "hộp sọ",
+     "pic": "💀",
+     "level": "andy"
+    },
+    {
+     "id": "ribs",
+     "en": "ribs",
+     "vi": "xương sườn",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 6 V58\" stroke=\"#a8a29e\" stroke-width=\"5\"/><g stroke=\"#f5f5f4\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M32 14 q-20 2 -20 12 M32 14 q20 2 20 12\"/><path d=\"M32 24 q-22 2 -22 13 M32 24 q22 2 22 13\"/><path d=\"M32 34 q-20 2 -20 12 M32 34 q20 2 20 12\"/></g><g stroke=\"#78716c\" stroke-width=\"1\" fill=\"none\"><path d=\"M32 14 q-20 2 -20 12 M32 14 q20 2 20 12 M32 24 q-22 2 -22 13 M32 24 q22 2 22 13 M32 34 q-20 2 -20 12 M32 34 q20 2 20 12\"/></g></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "spine",
+     "en": "spine",
+     "vi": "xương sống",
+     "pic": "<svg viewBox=\"0 0 64 64\"><g fill=\"#f5f5f4\" stroke=\"#78716c\" stroke-width=\"1.5\"><rect x=\"24\" y=\"4\" width=\"16\" height=\"7\" rx=\"3\"/><rect x=\"24\" y=\"14\" width=\"16\" height=\"7\" rx=\"3\"/><rect x=\"24\" y=\"24\" width=\"16\" height=\"7\" rx=\"3\"/><rect x=\"24\" y=\"34\" width=\"16\" height=\"7\" rx=\"3\"/><rect x=\"24\" y=\"44\" width=\"16\" height=\"7\" rx=\"3\"/><rect x=\"24\" y=\"54\" width=\"16\" height=\"7\" rx=\"3\"/></g></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "joint",
+     "en": "joint",
+     "vi": "khớp",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 12 L30 32 L52 18\" stroke=\"#f5f5f4\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M8 12 L30 32 L52 18\" stroke=\"#78716c\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"30\" cy=\"32\" r=\"8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "calcium",
+     "en": "calcium",
+     "vi": "can-xi",
+     "pic": "🥛",
+     "level": "andy"
+    },
+    {
+     "id": "bone",
+     "en": "bone",
+     "vi": "khúc xương",
+     "pic": "🦴",
+     "level": "amy"
+    },
+    {
+     "id": "arm",
+     "en": "arm",
+     "vi": "cánh tay",
+     "pic": "💪",
+     "level": "amy"
+    },
+    {
+     "id": "leg",
+     "en": "leg",
+     "vi": "cái chân",
+     "pic": "🦵",
+     "level": "amy"
+    },
+    {
+     "id": "cheese",
+     "en": "cheese",
+     "vi": "phô mai",
+     "pic": "🧀",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "What protects your brain?",
+     "a": "My skull."
+    },
+    {
+     "q": "What helps your bones grow strong?",
+     "a": "Calcium, from milk, yoghurt and cheese."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "Is a bone hard or soft?",
+     "a": "Hard"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "topic": "Magnets: The invisible pull",
+   "words": [
+    {
+     "id": "magnet",
+     "en": "magnet",
+     "vi": "nam châm",
+     "pic": "🧲",
+     "level": "andy"
+    },
+    {
+     "id": "attract",
+     "en": "attract",
+     "vi": "hút",
+     "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 20 h14 v24 h-14 z\" fill=\"#ef4444\"/><path d=\"M44 20 h14 v24 h-14 z\" fill=\"#2563eb\"/><path d=\"M24 32 h4 M24 28 l-2 4 l2 4 M40 32 h-4 M40 28 l2 4 l-2 4\" stroke=\"#334155\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M28 32 h8\" stroke=\"#334155\" stroke-width=\"2.5\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "repel",
+     "en": "repel",
+     "vi": "đẩy ra",
+     "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"14\" y=\"20\" width=\"12\" height=\"24\" fill=\"#ef4444\"/><rect x=\"38\" y=\"20\" width=\"12\" height=\"24\" fill=\"#ef4444\"/><path d=\"M12 32 h-8 M8 28 l-4 4 l4 4 M52 32 h8 M56 28 l4 4 l-4 4\" stroke=\"#334155\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "pole",
+     "en": "pole",
+     "vi": "cực (Bắc/Nam)",
+     "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"22\" width=\"26\" height=\"20\" fill=\"#ef4444\"/><rect x=\"32\" y=\"22\" width=\"26\" height=\"20\" fill=\"#2563eb\"/><text x=\"19\" y=\"37\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">N</text><text x=\"45\" y=\"37\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">S</text></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "iron",
+     "en": "iron",
+     "vi": "sắt",
+     "pic": "🔩",
+     "level": "andy"
+    },
+    {
+     "id": "north",
+     "en": "north",
+     "vi": "hướng Bắc",
+     "pic": "🧭",
+     "level": "andy"
+    },
+    {
+     "id": "paperclip",
+     "en": "paper clip",
+     "vi": "kẹp giấy",
+     "pic": "📎",
+     "level": "amy"
+    },
+    {
+     "id": "scissors",
+     "en": "scissors",
+     "vi": "cái kéo",
+     "pic": "✂️",
+     "level": "amy"
+    },
+    {
+     "id": "fridge",
+     "en": "fridge",
+     "vi": "tủ lạnh",
+     "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"16\" y=\"4\" width=\"32\" height=\"56\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M16 24 h32\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"42\" y=\"10\" width=\"2.5\" height=\"9\" fill=\"#64748b\"/><rect x=\"42\" y=\"30\" width=\"2.5\" height=\"12\" fill=\"#64748b\"/><circle cx=\"26\" cy=\"36\" r=\"4\" fill=\"#ef4444\"/><rect x=\"28\" y=\"44\" width=\"8\" height=\"6\" fill=\"#facc15\"/></svg>",
+     "level": "amy"
+    },
+    {
+     "id": "paper",
+     "en": "paper",
+     "vi": "tờ giấy",
+     "pic": "📄",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "What does a magnet attract?",
+     "a": "Some metals, like iron and steel."
+    },
+    {
+     "q": "What happens when two north poles meet?",
+     "a": "They repel. They push away."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "Does a magnet pick up paper?",
+     "a": "No"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "topic": "Germs & hand-washing",
+   "words": [
+    {
+     "id": "germ",
+     "en": "germ",
+     "vi": "vi trùng / mầm bệnh",
+     "pic": "<svg viewBox=\"0 0 64 64\"><g stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M32 6v10M32 48v10M6 32h10M48 32h10M13 13l7 7M44 44l7 7M51 13l-7 7M20 44l-7 7\"/></g><circle cx=\"32\" cy=\"32\" r=\"16\" fill=\"#4ade80\"/><circle cx=\"26\" cy=\"29\" r=\"3\" fill=\"#14532d\"/><circle cx=\"38\" cy=\"29\" r=\"3\" fill=\"#14532d\"/><path d=\"M25 39q7 -5 14 0\" stroke=\"#14532d\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "soap",
+     "en": "soap",
+     "vi": "xà phòng",
+     "pic": "🧼",
+     "level": "andy"
+    },
+    {
+     "id": "scrub",
+     "en": "scrub",
+     "vi": "chà, kỳ cọ",
+     "pic": "<svg viewBox=\"0 0 64 64\"><g fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"2\"><rect x=\"10\" y=\"22\" width=\"22\" height=\"30\" rx=\"10\"/><rect x=\"32\" y=\"16\" width=\"22\" height=\"30\" rx=\"10\"/></g><g fill=\"#e0f2fe\" stroke=\"#38bdf8\" stroke-width=\"2\"><circle cx=\"14\" cy=\"14\" r=\"5\"/><circle cx=\"26\" cy=\"9\" r=\"4\"/><circle cx=\"50\" cy=\"54\" r=\"5\"/></g><path d=\"M8 58q24 -8 48 0\" stroke=\"#7c3aed\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "rinse",
+     "en": "rinse",
+     "vi": "xả, rửa sạch",
+     "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"24\" y=\"4\" width=\"22\" height=\"8\" rx=\"3\" fill=\"#64748b\"/><rect x=\"38\" y=\"10\" width=\"8\" height=\"12\" fill=\"#64748b\"/><g fill=\"#38bdf8\"><path d=\"M40 26q3 5 0 8q-3 -3 0 -8z\"/><path d=\"M36 36q3 5 0 8q-3 -3 0 -8z\"/><path d=\"M44 36q3 5 0 8q-3 -3 0 -8z\"/></g><rect x=\"18\" y=\"46\" width=\"34\" height=\"12\" rx=\"6\" fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"2\"/></svg>",
+     "level": "andy"
+    },
+    {
+     "id": "bacteria",
+     "en": "bacteria",
+     "vi": "vi khuẩn",
+     "pic": "🦠",
+     "level": "andy"
+    },
+    {
+     "id": "sneeze",
+     "en": "sneeze",
+     "vi": "hắt hơi",
+     "pic": "🤧",
+     "level": "andy"
+    },
+    {
+     "id": "hand",
+     "en": "hand",
+     "vi": "bàn tay",
+     "pic": "🖐️",
+     "level": "amy"
+    },
+    {
+     "id": "water",
+     "en": "water",
+     "vi": "nước",
+     "pic": "💧",
+     "level": "amy"
+    },
+    {
+     "id": "towel",
+     "en": "towel",
+     "vi": "khăn tắm / khăn lau",
+     "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"8\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#64748b\"/><rect x=\"14\" y=\"14\" width=\"36\" height=\"42\" rx=\"3\" fill=\"#f472b6\"/><rect x=\"14\" y=\"44\" width=\"36\" height=\"5\" fill=\"#fbcfe8\"/><rect x=\"14\" y=\"20\" width=\"36\" height=\"3\" fill=\"#fbcfe8\"/></svg>",
+     "level": "amy"
+    },
+    {
+     "id": "bubble",
+     "en": "bubble",
+     "vi": "bong bóng",
+     "pic": "🫧",
+     "level": "amy"
+    }
+   ],
+   "recall": [
+    {
+     "q": "Can we see germs with our eyes?",
+     "a": "No. They are too small. We need a microscope."
+    },
+    {
+     "q": "How long should you scrub your hands?",
+     "a": "For 20 seconds, with soap and water."
+    }
+   ],
+   "amyq": [
+    {
+     "q": "What makes bubbles when you wash your hands?",
+     "a": "Soap"
+    }
+   ]
+  }
+ ]
+}

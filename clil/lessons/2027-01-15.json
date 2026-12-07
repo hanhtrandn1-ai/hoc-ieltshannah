@@ -1,0 +1,631 @@
+{
+  "date": "2027-01-15",
+  "dayLabel": "Thứ Sáu · 15/01/2027",
+  "strand": "Young Engineer",
+  "topic": "Rainbows: Colours of light",
+  "topicVi": "Cầu vồng: màu sắc của ánh sáng",
+  "session": "1 buổi",
+  "bigQuestion": "Where do rainbow colours come from?",
+  "bigQuestionVi": "Màu sắc của cầu vồng đến từ đâu?",
+  "clil": {
+    "content": "Ánh sáng trắng (ánh nắng, đèn pin) thật ra là hỗn hợp nhiều màu. Khi ánh sáng đi xuyên qua nước hoặc thủy tinh, nó bị bẻ cong (khúc xạ – bend); mỗi màu bị bẻ cong một chút khác nhau (đỏ ít nhất, tím nhiều nhất) nên các màu tách ra thành một dải gọi là quang phổ (spectrum): đỏ, cam, vàng, lục, lam, chàm, tím. Cầu vồng trên trời: ánh nắng đi vào hàng triệu giọt mưa, bị bẻ cong, phản chiếu (reflect) ở mặt sau giọt nước rồi đi ra – mỗi giọt mưa như một lăng kính nhỏ. Muốn thấy cầu vồng: mặt trời ở sau lưng, mưa ở phía trước.",
+    "communication": "White light is made of many colours. / Light bends when it goes through water. / Violet light bends more than red light. / When I put the mirror in the water, I saw a rainbow on the wall.",
+    "cognition": "Dự đoán cầu vồng sẽ hiện ở đâu khi chiếu đèn pin vào gương trong cốc nước; quan sát và ghi thứ tự màu; so sánh cầu vồng từ cốc nước và từ đĩa CD; giải thích vì sao phải quay lưng về phía mặt trời mới thấy cầu vồng; phân loại vật tạo được cầu vồng / không tạo được.",
+    "culture": "Ở Việt Nam, sau cơn mưa rào chiều mùa hè rất hay thấy cầu vồng. Ta cũng thấy cầu vồng nhỏ ở vòi phun nước công viên, khi tưới cây bằng vòi xịt, trên bong bóng xà phòng và mặt sau đĩa CD. Nhà khoa học Isaac Newton là người dùng lăng kính để chứng minh ánh sáng trắng gồm nhiều màu."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What colours are in white light?\" / \"Where must the sun be when we see a rainbow?\" Với Amy: hát bài cầu vồng và chỉ vào từng màu.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: How is a rainbow formed?",
+        "q": "Dr Binocs how is a rainbow formed"
+      },
+      {
+        "label": "SciShow Kids: Rainbows",
+        "q": "SciShow Kids where do rainbows come from"
+      },
+      {
+        "label": "Peekaboo Kidz / NatGeo Kids: Light and prisms",
+        "q": "prism white light colours for kids science"
+      },
+      {
+        "label": "Bài hát cầu vồng (cho Amy)",
+        "q": "I can sing a rainbow song for kids Super Simple"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I put the mirror in the water, I saw a rainbow on the wall.",
+      "Violet light bends more than red light.",
+      "We can see a rainbow because sunlight bends in the raindrops."
+    ],
+    "amy": [
+      "Red, yellow, blue!",
+      "I see a rainbow!",
+      "It's green!"
+    ]
+  },
+  "words": [
+    {
+      "id": "rainbow",
+      "en": "rainbow",
+      "vi": "cầu vồng",
+      "pic": "🌈",
+      "level": "both",
+      "ex": "After the rain, we saw a big rainbow.",
+      "def": "An arc of colours in the sky when sun shines on rain."
+    },
+    {
+      "id": "light",
+      "en": "light",
+      "vi": "ánh sáng",
+      "pic": "💡",
+      "level": "andy",
+      "ex": "Sunlight looks white, but it has many colours.",
+      "def": "It comes from the sun or a lamp, and it helps us see."
+    },
+    {
+      "id": "colour",
+      "en": "colour",
+      "vi": "màu sắc",
+      "pic": "🎨",
+      "level": "andy",
+      "ex": "My favourite colour in the rainbow is green.",
+      "def": "Red, blue and green are colours."
+    },
+    {
+      "id": "prism",
+      "en": "prism",
+      "vi": "lăng kính",
+      "pic": "<svg viewBox=\"0 0 64 64\"><line x1=\"2\" y1=\"34\" x2=\"24\" y2=\"34\" stroke=\"#fbbf24\" stroke-width=\"3\"/><path d=\"M14 52 L32 14 L50 52 Z\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"40\" y1=\"34\" x2=\"62\" y2=\"26\" stroke=\"#ef4444\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"35\" x2=\"62\" y2=\"34\" stroke=\"#22c55e\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"36\" x2=\"62\" y2=\"42\" stroke=\"#8b5cf6\" stroke-width=\"2.5\"/></svg>",
+      "level": "andy",
+      "ex": "The prism made a rainbow on the wall.",
+      "def": "A clear glass shape that splits white light into colours."
+    },
+    {
+      "id": "red",
+      "en": "red",
+      "vi": "màu đỏ",
+      "pic": "🔴",
+      "level": "both",
+      "ex": "Red is at the top of the rainbow.",
+      "def": "The colour of a tomato. It is at the top of a rainbow."
+    },
+    {
+      "id": "orange",
+      "en": "orange",
+      "vi": "màu cam",
+      "pic": "🟠",
+      "level": "andy",
+      "ex": "Orange comes after red in a rainbow.",
+      "def": "The colour between red and yellow."
+    },
+    {
+      "id": "violet",
+      "en": "violet",
+      "vi": "màu tím",
+      "pic": "🟣",
+      "level": "andy",
+      "ex": "Violet light bends more than red light.",
+      "def": "A purple colour. It is at the bottom of a rainbow."
+    },
+    {
+      "id": "reflect",
+      "en": "reflect",
+      "vi": "phản chiếu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"50\" width=\"52\" height=\"6\" fill=\"#94a3b8\"/><rect x=\"6\" y=\"48\" width=\"52\" height=\"2\" fill=\"#e0f2fe\"/><path d=\"M10 10 L32 46 L54 10\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M48 12 L54 10 L54 17\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The mirror can reflect the light onto the wall.",
+      "def": "When light hits something shiny and bounces back."
+    },
+    {
+      "id": "bend",
+      "en": "bend",
+      "vi": "bẻ cong (ánh sáng bị khúc xạ)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"32\" width=\"56\" height=\"28\" fill=\"#7dd3fc\"/><path d=\"M10 6 L30 32 L38 58\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"4\" y1=\"32\" x2=\"60\" y2=\"32\" stroke=\"#0284c7\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "ex": "Light bends when it goes through water.",
+      "def": "Change direction. Light bends when it goes into water."
+    },
+    {
+      "id": "spectrum",
+      "en": "spectrum",
+      "vi": "quang phổ (dải màu)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"12\" width=\"8\" height=\"40\" fill=\"#ef4444\"/><rect x=\"12\" y=\"12\" width=\"8\" height=\"40\" fill=\"#f97316\"/><rect x=\"20\" y=\"12\" width=\"8\" height=\"40\" fill=\"#eab308\"/><rect x=\"28\" y=\"12\" width=\"8\" height=\"40\" fill=\"#22c55e\"/><rect x=\"36\" y=\"12\" width=\"8\" height=\"40\" fill=\"#3b82f6\"/><rect x=\"44\" y=\"12\" width=\"8\" height=\"40\" fill=\"#4f46e5\"/><rect x=\"52\" y=\"12\" width=\"8\" height=\"40\" fill=\"#8b5cf6\"/></svg>",
+      "level": "andy",
+      "ex": "We saw a spectrum on the white paper.",
+      "def": "All the colours of light in a line: red, orange, yellow, green, blue, indigo, violet."
+    },
+    {
+      "id": "raindrop",
+      "en": "raindrop",
+      "vi": "giọt mưa",
+      "pic": "💧",
+      "level": "andy",
+      "ex": "Each raindrop works like a tiny prism.",
+      "def": "One small drop of rain."
+    },
+    {
+      "id": "mirror",
+      "en": "mirror",
+      "vi": "cái gương",
+      "pic": "🪞",
+      "level": "andy",
+      "ex": "I put a mirror in the glass of water.",
+      "def": "A piece of shiny glass. You can see yourself in it."
+    },
+    {
+      "id": "blue",
+      "en": "blue",
+      "vi": "màu xanh dương",
+      "pic": "🔵",
+      "level": "amy",
+      "ex": "The sky is blue.",
+      "def": "The colour of the sky on a sunny day."
+    },
+    {
+      "id": "yellow",
+      "en": "yellow",
+      "vi": "màu vàng",
+      "pic": "🟡",
+      "level": "amy",
+      "ex": "The sun is yellow.",
+      "def": "The colour of a banana."
+    },
+    {
+      "id": "green",
+      "en": "green",
+      "vi": "màu xanh lá",
+      "pic": "🟢",
+      "level": "amy",
+      "ex": "The leaf is green.",
+      "def": "The colour of leaves and grass."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "amy",
+      "ex": "Hello, sun!",
+      "def": "It is in the sky. It gives us light."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "The secret colours of light",
+      "paras": [
+        "Sunlight looks white, but it is a mix of many colours.",
+        "When light goes through water or a prism, it bends. Each colour bends a little differently, so the colours spread out.",
+        "Now we can see a spectrum: red, orange, yellow, green, blue, indigo and violet. Red is at the top and violet is at the bottom.",
+        "In the sky, every raindrop bends and reflects sunlight. Stand with the sun behind you and look at the rain – you may see a rainbow!"
+      ],
+      "fact": "Science fact: From an aeroplane, people can sometimes see a rainbow as a full circle, not just an arc!"
+    },
+    "amy": {
+      "title": "My rainbow",
+      "paras": [
+        "Look! A rainbow!",
+        "It is red.",
+        "It is yellow, green and blue.",
+        "Hello, sun!"
+      ],
+      "fact": "Cho Amy xếp bút màu theo thứ tự cầu vồng; ba mẹ nói tên từng màu bằng tiếng Anh và để con chỉ: \"Where is red?\""
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"White light goes into a prism and comes out as a spectrum; a rainbow forms when the sun is behind you and raindrops are in front\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">White light is a mix of many colours</text><rect x=\"14\" y=\"70\" width=\"34\" height=\"20\" rx=\"3\" fill=\"#475569\"/><rect x=\"48\" y=\"66\" width=\"8\" height=\"28\" rx=\"2\" fill=\"#facc15\"/><line x1=\"56\" y1=\"80\" x2=\"132\" y2=\"90\" stroke=\"#fbbf24\" stroke-width=\"5\"/><path d=\"M110 125 L150 52 L190 125 Z\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"172\" y1=\"92\" x2=\"300\" y2=\"72\" stroke=\"#ef4444\" stroke-width=\"3\"/><line x1=\"172\" y1=\"92\" x2=\"300\" y2=\"81\" stroke=\"#f97316\" stroke-width=\"3\"/><line x1=\"172\" y1=\"92\" x2=\"300\" y2=\"90\" stroke=\"#eab308\" stroke-width=\"3\"/><line x1=\"172\" y1=\"92\" x2=\"300\" y2=\"99\" stroke=\"#22c55e\" stroke-width=\"3\"/><line x1=\"172\" y1=\"92\" x2=\"300\" y2=\"108\" stroke=\"#3b82f6\" stroke-width=\"3\"/><line x1=\"172\" y1=\"92\" x2=\"300\" y2=\"117\" stroke=\"#4f46e5\" stroke-width=\"3\"/><line x1=\"172\" y1=\"92\" x2=\"300\" y2=\"126\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"36\" y=\"110\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">white light</text><text x=\"150\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">prism</text><text x=\"150\" y=\"44\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0369a1\">light bends</text><text x=\"240\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">spectrum</text><text x=\"305\" y=\"75\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">red</text><text x=\"305\" y=\"130\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6d28d9\">violet</text><line x1=\"20\" y1=\"152\" x2=\"320\" y2=\"152\" stroke=\"#bae6fd\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"180\" r=\"12\" fill=\"#facc15\"/><circle cx=\"92\" cy=\"176\" r=\"6\" fill=\"#fcd9b6\"/><path d=\"M92 182 V202 M92 202 L86 212 M92 202 L98 212 M92 188 L100 194\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M140 210 A60 50 0 0 1 260 210\" stroke=\"#ef4444\" stroke-width=\"4\" fill=\"none\"/><path d=\"M144 210 A56 46 0 0 1 256 210\" stroke=\"#f97316\" stroke-width=\"4\" fill=\"none\"/><path d=\"M148 210 A52 42 0 0 1 252 210\" stroke=\"#eab308\" stroke-width=\"4\" fill=\"none\"/><path d=\"M152 210 A48 38 0 0 1 248 210\" stroke=\"#22c55e\" stroke-width=\"4\" fill=\"none\"/><path d=\"M156 210 A44 34 0 0 1 244 210\" stroke=\"#3b82f6\" stroke-width=\"4\" fill=\"none\"/><path d=\"M160 210 A40 30 0 0 1 240 210\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\"/><path d=\"M164 210 A36 26 0 0 1 236 210\" stroke=\"#8b5cf6\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"280\" cy=\"165\" r=\"3\" fill=\"#60a5fa\"/><circle cx=\"300\" cy=\"172\" r=\"3\" fill=\"#60a5fa\"/><circle cx=\"320\" cy=\"163\" r=\"3\" fill=\"#60a5fa\"/><circle cx=\"288\" cy=\"186\" r=\"3\" fill=\"#60a5fa\"/><circle cx=\"312\" cy=\"190\" r=\"3\" fill=\"#60a5fa\"/><circle cx=\"326\" cy=\"178\" r=\"3\" fill=\"#60a5fa\"/><circle cx=\"296\" cy=\"200\" r=\"3\" fill=\"#60a5fa\"/><text x=\"200\" y=\"206\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">rainbow</text><text x=\"36\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#92400e\">sun behind you</text><text x=\"92\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">you</text><text x=\"302\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">raindrops</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you shine the torch on the mirror in the water, where will the rainbow appear? Guess first, then test!",
+      "Compare: which rainbow is brighter – the one from the glass of water or the one from the CD?",
+      "Explain: why can we only see a rainbow when the sun is behind us and the rain is in front? Because …"
+    ],
+    "amy": [
+      "Look at the rainbow! Where is red?",
+      "Is the sky blue or green?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "red",
+          "blue",
+          "yellow",
+          "green",
+          "rainbow",
+          "sun"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the rainbows!",
+        "vi": "Chạm vỡ bong bóng có cầu vồng",
+        "target": "rainbow",
+        "others": [
+          "☀️",
+          "☁️",
+          "🔴",
+          "🔵",
+          "🟡"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "red",
+          "blue",
+          "yellow",
+          "green"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Red or blue?",
+        "vi": "Kéo hình vào giỏ MÀU ĐỎ hoặc MÀU XANH DƯƠNG",
+        "cats": [
+          {
+            "id": "red",
+            "label": "red",
+            "pic": "🔴"
+          },
+          {
+            "id": "blue",
+            "label": "blue",
+            "pic": "🔵"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "red"
+          },
+          {
+            "pic": "🍓",
+            "label": "strawberry",
+            "cat": "red"
+          },
+          {
+            "pic": "🚒",
+            "label": "fire engine",
+            "cat": "red"
+          },
+          {
+            "pic": "🐳",
+            "label": "whale",
+            "cat": "blue"
+          },
+          {
+            "pic": "🫐",
+            "label": "blueberries",
+            "cat": "blue"
+          },
+          {
+            "pic": "🧢",
+            "label": "cap",
+            "cat": "blue"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🌈",
+            "say": "Draw a big rainbow in the air!"
+          },
+          {
+            "pic": "🔴",
+            "say": "Touch something red!"
+          },
+          {
+            "pic": "🔵",
+            "say": "Touch something blue!"
+          },
+          {
+            "pic": "☀️",
+            "say": "Make a big sun with your arms!"
+          },
+          {
+            "pic": "🌧️",
+            "say": "Rain, rain! Wiggle your fingers down!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "rainbow",
+          "light",
+          "colour",
+          "prism",
+          "red",
+          "orange",
+          "violet",
+          "reflect",
+          "bend",
+          "spectrum",
+          "raindrop",
+          "mirror"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a rainbow in a glass",
+        "vi": "Chạm theo đúng thứ tự tạo cầu vồng",
+        "steps": [
+          {
+            "pic": "🥛",
+            "t": "Fill a clear glass with water."
+          },
+          {
+            "pic": "🪞",
+            "t": "Put a small mirror in the water. Lean it on the side of the glass."
+          },
+          {
+            "pic": "🔦",
+            "t": "Turn off the lights and shine a torch on the mirror."
+          },
+          {
+            "pic": "📄",
+            "t": "Hold white paper in front. Move it until you see colours."
+          },
+          {
+            "pic": "🌈",
+            "t": "Look at the spectrum and find red and violet."
+          },
+          {
+            "pic": "📝",
+            "t": "Draw the colours in order in your notebook."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Red, green and blue: each one is a ___ .",
+            "a": "colour"
+          },
+          {
+            "s": "A ___ is a glass shape that splits white light.",
+            "a": "prism"
+          },
+          {
+            "s": "Light can ___ when it goes into water.",
+            "a": "bend"
+          },
+          {
+            "s": "A mirror can ___ light.",
+            "a": "reflect"
+          },
+          {
+            "s": "___ is at the top of a rainbow.",
+            "a": "red"
+          },
+          {
+            "s": "___ is at the bottom of a rainbow.",
+            "a": "violet"
+          },
+          {
+            "s": "Every ___ works like a tiny prism.",
+            "a": "raindrop"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "White light is a mix of many colours.",
+            "a": true,
+            "why": "A prism splits white light into the colours of a spectrum."
+          },
+          {
+            "s": "You see a rainbow when you look at the sun.",
+            "a": false,
+            "why": "The sun must be behind you and the rain in front of you. Never look at the sun!"
+          },
+          {
+            "s": "Light bends when it goes from air into water.",
+            "a": true,
+            "why": "That is why a straw in a glass of water looks broken."
+          },
+          {
+            "s": "A rainbow has only three colours.",
+            "a": false,
+            "why": "It has seven main colours: red, orange, yellow, green, blue, indigo, violet."
+          },
+          {
+            "s": "Violet light bends more than red light.",
+            "a": true,
+            "why": "So violet ends up at one side of the spectrum and red at the other."
+          },
+          {
+            "s": "A CD can make rainbow colours.",
+            "a": true,
+            "why": "Its tiny lines split the light into colours."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Can it make a rainbow?",
+        "vi": "Vật này có tạo được cầu vồng không?",
+        "cats": [
+          {
+            "id": "yes",
+            "label": "makes rainbows",
+            "pic": "🌈"
+          },
+          {
+            "id": "no",
+            "label": "no rainbow",
+            "pic": "🚫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "💧",
+            "label": "raindrops",
+            "cat": "yes"
+          },
+          {
+            "pic": "💿",
+            "label": "CD",
+            "cat": "yes"
+          },
+          {
+            "pic": "🫧",
+            "label": "soap bubbles",
+            "cat": "yes"
+          },
+          {
+            "pic": "⛲",
+            "label": "fountain spray",
+            "cat": "yes"
+          },
+          {
+            "pic": "🧱",
+            "label": "brick",
+            "cat": "no"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy",
+            "cat": "no"
+          },
+          {
+            "pic": "📕",
+            "label": "book",
+            "cat": "no"
+          },
+          {
+            "pic": "🪵",
+            "label": "wood",
+            "cat": "no"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "rainbow",
+          "prism",
+          "spectrum",
+          "mirror",
+          "raindrop",
+          "bend"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "rainbow",
+          "light",
+          "colour",
+          "red",
+          "orange",
+          "violet",
+          "bend",
+          "mirror"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Rainbow in a glass of water",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 cốc thủy tinh trong (hoặc ly nhựa trong), đổ nước gần đầy",
+      "1 gương nhỏ (gương bỏ túi, không vỡ cạnh)",
+      "1 đèn pin (hoặc ánh nắng qua cửa sổ)",
+      "1 đĩa CD cũ",
+      "2–3 tờ giấy trắng",
+      "Bút màu, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Fill the glass with water. Put the mirror in the water and lean it on the side.",
+        "vi": "Đổ nước vào cốc, đặt gương vào trong nước, dựa nghiêng vào thành cốc."
+      },
+      {
+        "en": "Make the room dark. Shine the torch on the mirror through the water.",
+        "vi": "Tắt bớt đèn cho phòng tối, chiếu đèn pin xuyên qua nước vào gương."
+      },
+      {
+        "en": "Hold the white paper in front. Move it slowly until you see a rainbow.",
+        "vi": "Cầm tờ giấy trắng phía trước, di chuyển từ từ đến khi thấy cầu vồng."
+      },
+      {
+        "en": "Name the colours. Where is red? Where is violet?",
+        "vi": "Gọi tên các màu. Màu đỏ ở đâu? Màu tím ở đâu?"
+      },
+      {
+        "en": "Now shine the torch on the CD. Compare the two rainbows.",
+        "vi": "Giờ chiếu đèn vào mặt sau đĩa CD và so sánh hai cầu vồng."
+      }
+    ],
+    "andyExtra": "Andy: vẽ lại cầu vồng thấy được và đếm có mấy màu. Kẻ bảng 3 cột: \"cách làm\" (cốc nước / CD) – \"số màu thấy được\" – \"sáng hay mờ\". Thử đặt giấy cách cốc 10 cm, 20 cm, 30 cm (đo bằng thước): cầu vồng to lên hay nhỏ đi? Ghi kết quả.",
+    "amyExtra": "Amy: cầm tờ giấy trắng \"bắt\" cầu vồng; chỉ và nói \"red\", \"yellow\", \"green\", \"blue\"; tô một cầu vồng bằng bút màu.",
+    "phrases": [
+      "When I moved the paper to ___ cm, the rainbow was bigger.",
+      "I saw ___ colours in my rainbow.",
+      "The rainbow from the ___ was brighter."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Không bao giờ nhìn thẳng vào mặt trời hoặc chiếu đèn pin, ánh gương vào mắt người khác. Dùng gương nhỏ không sứt cạnh, cầm cẩn thận; lau khô nước đổ ra sàn để không trơn ngã. Amy chỉ cầm giấy và đĩa CD dưới sự trông của người lớn.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about rainbows and the colours of light.",
+      "Sunlight looks white, but it is a mix of many colours.",
+      "When light goes through water or a prism, it bends.",
+      "Each colour bends a little differently, so we can see a spectrum.",
+      "I put a mirror in a glass of water and shone a torch on it.",
+      "When I held white paper in front, I saw a rainbow on it!",
+      "Red was at the top and violet was at the bottom.",
+      "In the sky, every raindrop bends and reflects sunlight, so we see a rainbow when the sun is behind us.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about rainbows.",
+      "Look! A rainbow!",
+      "It is red, yellow, green and blue.",
+      "I like the rainbow!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Review day 4: Science show (Review & Science Show) — mỗi bé chọn 1 thí nghiệm yêu thích trong 9 ngày qua để làm lại và trình diễn cho cả nhà",
+  "plan": [],
+  "log": []
+}

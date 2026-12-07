@@ -1,0 +1,612 @@
+{
+  "date": "2027-01-26",
+  "dayLabel": "Thứ Ba · 26/01/2027",
+  "strand": "Review & Science Show",
+  "topic": "Review day 5: Science show",
+  "topicVi": "Ngày ôn tập 5: Trình diễn khoa học",
+  "session": "1 buổi",
+  "bigQuestion": "What was your favourite discovery this time?",
+  "bigQuestionVi": "Khám phá nào con thích nhất trong đợt học này?",
+  "clil": {
+    "content": "Ôn lại 9 chủ đề (17/1–25/1): kính hiển vi và kính lúp phóng to vật nhỏ; gió là không khí chuyển động (thả diều, chong chóng); vi khuẩn có ích biến sữa thành sữa chua; xương rồng sống được ở sa mạc khô nóng vì trữ nước trong thân; cảm lạnh do virus, lây khi hắt hơi; động vật vùng cực giữ ấm nhờ lớp mỡ dày (blubber); cảm xúc hiện trên mặt và cơ thể; vòng đời con bướm: trứng – sâu – nhộng – bướm; thở chậm giúp nhịp tim chậm lại và bình tĩnh. Hôm nay mỗi bé chọn 1 thí nghiệm yêu thích, làm lại và trình bày như một nhà khoa học.",
+    "communication": "My favourite experiment was … because … / I predicted …, and the result was … / It happened because … / Do you have any questions?",
+    "cognition": "Nhớ lại và nối kiến thức giữa các chủ đề; phân loại theo chủ đề (cơ thể – thiên nhiên); dự đoán rồi so sánh kết quả lần này với lần trước; giải thích nguyên nhân; tự đặt câu hỏi đố cả nhà.",
+    "culture": "Các nhà khoa học luôn trình bày kết quả cho người khác nghe ở hội thảo khoa học. Ở trường Việt Nam có 'Ngày hội khoa học' và 'Rung chuông vàng'. Hôm nay phòng khách là sân khấu: cả nhà là khán giả, vỗ tay, đặt câu hỏi và khen \"Great job, scientist!\"."
+  },
+  "video": {
+    "note": "Ôn tập: ba mẹ cho con chọn 1 ô tìm kiếm về chủ đề con thích nhất, chọn 1 video 3–6 phút. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What do you remember about this?\" / \"Can you explain it in your own words?\" Với Amy: hát bài chim cánh cụt và lạch bạch đi theo.",
+    "searches": [
+      {
+        "label": "SciShow Kids: How penguins stay warm",
+        "q": "SciShow Kids how do penguins stay warm blubber"
+      },
+      {
+        "label": "Dr. Binocs: Cactus & desert plants",
+        "q": "Peekaboo Kidz Dr Binocs desert plants cactus store water"
+      },
+      {
+        "label": "Crash Course Kids / Dr. Binocs: Germs & viruses",
+        "q": "Dr Binocs germs bacteria virus for kids"
+      },
+      {
+        "label": "Bài hát chim cánh cụt (cho Amy)",
+        "q": "penguin song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My favourite experiment was the blubber glove because it was surprising.",
+      "The hand with blubber stayed warmer than the hand without blubber.",
+      "A cactus can live in the desert because it keeps water in its stem."
+    ],
+    "amy": [
+      "Brrr! Cold penguin!",
+      "Achoo! Tissue, please.",
+      "Fly, butterfly!"
+    ]
+  },
+  "words": [
+    {
+      "id": "microscope",
+      "en": "microscope",
+      "vi": "kính hiển vi",
+      "pic": "🔬",
+      "level": "andy",
+      "def": "A tool with lenses that makes tiny things look much bigger.",
+      "ex": "Scientists use a microscope to see bacteria."
+    },
+    {
+      "id": "kite",
+      "en": "kite",
+      "vi": "con diều",
+      "pic": "🪁",
+      "level": "both",
+      "def": "A toy that flies in the wind on a long string.",
+      "ex": "The wind pushed my kite up high."
+    },
+    {
+      "id": "bacteria",
+      "en": "bacteria",
+      "vi": "vi khuẩn",
+      "pic": "🦠",
+      "level": "andy",
+      "def": "Very tiny living things. Some are good and some are bad.",
+      "ex": "Good bacteria turn milk into yogurt."
+    },
+    {
+      "id": "yogurt",
+      "en": "yogurt",
+      "vi": "sữa chua",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 20 L18 56 H46 L50 20 Z\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"12\" y=\"14\" width=\"40\" height=\"7\" rx=\"2\" fill=\"#38bdf8\"/><path d=\"M17 34 H47\" stroke=\"#f472b6\" stroke-width=\"4\"/><path d=\"M40 8 L44 24\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"38\" cy=\"6\" rx=\"4\" ry=\"3\" fill=\"#94a3b8\"/></svg>",
+      "level": "amy",
+      "def": "A soft, white food made from milk.",
+      "ex": "Yummy yogurt!"
+    },
+    {
+      "id": "cactus",
+      "en": "cactus",
+      "vi": "cây xương rồng",
+      "pic": "🌵",
+      "level": "both",
+      "def": "A desert plant with spines. It keeps water inside.",
+      "ex": "A cactus can live in the hot, dry desert."
+    },
+    {
+      "id": "virus",
+      "en": "virus",
+      "vi": "vi-rút",
+      "pic": "<svg viewBox=\"0 0 64 64\"><g stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M32 6 V16 M32 48 V58 M6 32 H16 M48 32 H58 M13 13 L20 20 M44 44 L51 51 M51 13 L44 20 M20 44 L13 51\"/></g><g fill=\"#7c3aed\"><circle cx=\"32\" cy=\"6\" r=\"3\"/><circle cx=\"32\" cy=\"58\" r=\"3\"/><circle cx=\"6\" cy=\"32\" r=\"3\"/><circle cx=\"58\" cy=\"32\" r=\"3\"/><circle cx=\"13\" cy=\"13\" r=\"3\"/><circle cx=\"51\" cy=\"51\" r=\"3\"/><circle cx=\"51\" cy=\"13\" r=\"3\"/><circle cx=\"13\" cy=\"51\" r=\"3\"/></g><circle cx=\"32\" cy=\"32\" r=\"16\" fill=\"#c4b5fd\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"28\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"37\" cy=\"36\" r=\"2.5\" fill=\"#7c3aed\"/></svg>",
+      "level": "andy",
+      "def": "A very tiny germ that can make you ill, like a cold.",
+      "ex": "A cold virus spreads when we sneeze."
+    },
+    {
+      "id": "sneeze",
+      "en": "sneeze",
+      "vi": "hắt hơi",
+      "pic": "🤧",
+      "level": "both",
+      "def": "Air comes out of your nose and mouth very fast. Achoo!",
+      "ex": "Sneeze into a tissue or your elbow."
+    },
+    {
+      "id": "penguin",
+      "en": "penguin",
+      "vi": "chim cánh cụt",
+      "pic": "🐧",
+      "level": "both",
+      "def": "A black and white bird. It swims but cannot fly.",
+      "ex": "Penguins live in Antarctica."
+    },
+    {
+      "id": "blubber",
+      "en": "blubber",
+      "vi": "lớp mỡ dày (dưới da)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"8\" width=\"56\" height=\"12\" rx=\"3\" fill=\"#475569\"/><rect x=\"4\" y=\"20\" width=\"56\" height=\"18\" fill=\"#fde68a\"/><rect x=\"4\" y=\"38\" width=\"56\" height=\"20\" rx=\"3\" fill=\"#fca5a5\"/><path d=\"M10 29 h44\" stroke=\"#f59e0b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"32\" cy=\"48\" r=\"5\" fill=\"#ef4444\"/></svg>",
+      "level": "andy",
+      "def": "A thick layer of fat under the skin that keeps animals warm.",
+      "ex": "Blubber keeps polar bears warm in the ice."
+    },
+    {
+      "id": "feelings",
+      "en": "feelings",
+      "vi": "cảm xúc",
+      "pic": "🎭",
+      "level": "andy",
+      "def": "What you feel inside, like happy or sad.",
+      "ex": "Our faces show our feelings."
+    },
+    {
+      "id": "butterfly",
+      "en": "butterfly",
+      "vi": "con bướm",
+      "pic": "🦋",
+      "level": "both",
+      "def": "An insect with big colourful wings.",
+      "ex": "A caterpillar changes into a butterfly."
+    },
+    {
+      "id": "chrysalis",
+      "en": "chrysalis",
+      "vi": "con nhộng (vỏ nhộng)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 8 H50\" stroke=\"#78350f\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M32 8 V14\" stroke=\"#4d7c0f\" stroke-width=\"2\"/><ellipse cx=\"32\" cy=\"34\" rx=\"11\" ry=\"20\" fill=\"#84cc16\" stroke=\"#3f6212\" stroke-width=\"2\"/><path d=\"M24 30 Q32 34 40 30 M25 40 Q32 44 39 40\" stroke=\"#facc15\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "A hard case. A caterpillar changes into a butterfly inside it.",
+      "ex": "The butterfly came out of the chrysalis."
+    },
+    {
+      "id": "calm",
+      "en": "calm",
+      "vi": "bình tĩnh",
+      "pic": "😌",
+      "level": "andy",
+      "def": "Quiet and relaxed. Not angry or worried.",
+      "ex": "Slow breathing helps me feel calm."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "What we learnt this time",
+      "paras": [
+        "A microscope uses lenses to make tiny things look much bigger.",
+        "Wind is moving air, and it can push a kite or turn a windmill.",
+        "Some bacteria are good: they turn milk into yogurt and help our tummy.",
+        "A cactus can live in the hot, dry desert because it keeps water inside.",
+        "A cold is caused by a virus, and it spreads when we sneeze, so we use a tissue.",
+        "Penguins and polar bears stay warm because they have thick blubber.",
+        "Our faces and bodies show our feelings, and all feelings are OK.",
+        "A caterpillar changes into a butterfly inside a chrysalis.",
+        "Slow breathing makes our heartbeat slower and helps us feel calm."
+      ],
+      "fact": "Science fact: A sneeze can shoot tiny drops more than 2 metres away – that is why we sneeze into a tissue or our elbow!"
+    },
+    "amy": {
+      "title": "Look what we learnt!",
+      "paras": [
+        "A penguin. Brrr, cold!",
+        "A cactus. Hot sun!",
+        "Achoo! Tissue, please.",
+        "A butterfly. Fly, fly!"
+      ],
+      "fact": "Ba mẹ mở lại tranh/ảnh của các bài trước, cho Amy chỉ và nói tên: penguin, cactus, butterfly, kite, yogurt. Khen mỗi lần con nói đúng."
+    },
+    "diagram": ""
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you do your favourite experiment again, will you get the same result? Why or why not?",
+      "Compare: how are a penguin and a cactus different? Think about hot and cold, and how each one survives.",
+      "Explain: why do we sneeze into a tissue or our elbow? Because …"
+    ],
+    "amy": [
+      "Which one is cold – the penguin or the cactus?",
+      "Show me: Achoo! Where is the tissue?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "kite",
+          "cactus",
+          "sneeze",
+          "penguin",
+          "butterfly",
+          "yogurt"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the penguins!",
+        "vi": "Chạm vỡ bong bóng có chim cánh cụt",
+        "target": "penguin",
+        "others": [
+          "🌵",
+          "🦋",
+          "🪁",
+          "🐪",
+          "🐛"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "penguin",
+          "cactus",
+          "butterfly",
+          "kite"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hot or cold?",
+        "vi": "Kéo hình vào giỏ NÓNG hoặc LẠNH",
+        "cats": [
+          {
+            "id": "hot",
+            "label": "hot",
+            "pic": "☀️"
+          },
+          {
+            "id": "cold",
+            "label": "cold",
+            "pic": "❄️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🌵",
+            "label": "cactus",
+            "cat": "hot"
+          },
+          {
+            "pic": "🐪",
+            "label": "camel",
+            "cat": "hot"
+          },
+          {
+            "pic": "☀️",
+            "label": "sun",
+            "cat": "hot"
+          },
+          {
+            "pic": "🐧",
+            "label": "penguin",
+            "cat": "cold"
+          },
+          {
+            "pic": "🧊",
+            "label": "ice",
+            "cat": "cold"
+          },
+          {
+            "pic": "⛄",
+            "label": "snowman",
+            "cat": "cold"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🐧",
+            "say": "Waddle like a penguin!"
+          },
+          {
+            "pic": "🦋",
+            "say": "Fly like a butterfly!"
+          },
+          {
+            "pic": "🌬️",
+            "say": "Blow like the wind! Whoosh!"
+          },
+          {
+            "pic": "🤧",
+            "say": "Achoo! Sneeze into your elbow!"
+          },
+          {
+            "pic": "🎈",
+            "say": "Make a tummy balloon. Breathe in, breathe out."
+          },
+          {
+            "pic": "😊",
+            "say": "Show me a happy face! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "microscope",
+          "kite",
+          "bacteria",
+          "cactus",
+          "virus",
+          "sneeze",
+          "penguin",
+          "blubber",
+          "feelings",
+          "butterfly",
+          "chrysalis",
+          "calm"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How good bacteria make yogurt",
+        "vi": "Chạm theo đúng thứ tự làm sữa chua",
+        "steps": [
+          {
+            "pic": "🥛",
+            "t": "A grown-up warms the milk."
+          },
+          {
+            "pic": "🌡️",
+            "t": "Wait until the milk is warm, not hot."
+          },
+          {
+            "pic": "🥄",
+            "t": "Mix in one spoon of yogurt. The good bacteria go in."
+          },
+          {
+            "pic": "🕗",
+            "t": "Keep the jar warm for about 8 hours."
+          },
+          {
+            "pic": "🦠",
+            "t": "The good bacteria turn the milk into yogurt."
+          },
+          {
+            "pic": "❄️",
+            "t": "Put it in the fridge, then eat it!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ makes tiny things look much bigger.",
+            "a": "microscope"
+          },
+          {
+            "s": "The wind pushed my ___ up into the sky.",
+            "a": "kite"
+          },
+          {
+            "s": "Good ___ turn milk into yogurt.",
+            "a": "bacteria"
+          },
+          {
+            "s": "A ___ keeps water inside its thick stem.",
+            "a": "cactus"
+          },
+          {
+            "s": "A cold is caused by a ___ .",
+            "a": "virus"
+          },
+          {
+            "s": "Penguins have a thick layer of ___ to stay warm.",
+            "a": "blubber"
+          },
+          {
+            "s": "A caterpillar changes inside a ___ .",
+            "a": "chrysalis"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Science quiz",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "All bacteria are bad for us.",
+            "a": false,
+            "why": "Some bacteria are good, like the bacteria in yogurt."
+          },
+          {
+            "s": "A cactus has spines, not big leaves, so it loses less water.",
+            "a": true,
+            "why": "Big leaves lose lots of water in the hot sun."
+          },
+          {
+            "s": "It is best to sneeze into your hand and then touch your friends.",
+            "a": false,
+            "why": "Sneeze into a tissue or your elbow, then wash your hands, so the virus does not spread."
+          },
+          {
+            "s": "Blubber is a thick layer of fat that keeps polar animals warm.",
+            "a": true,
+            "why": "In the blubber glove test, the hand with fat stayed warmer."
+          },
+          {
+            "s": "A caterpillar hatches from a chrysalis.",
+            "a": false,
+            "why": "It hatches from an egg. A butterfly comes out of the chrysalis."
+          },
+          {
+            "s": "Slow breathing can help you feel calm.",
+            "a": true,
+            "why": "It makes your heartbeat slower."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Body or nature?",
+        "vi": "Chủ đề này về CƠ THỂ & SỨC KHỎE hay THIÊN NHIÊN & THỜI TIẾT?",
+        "cats": [
+          {
+            "id": "body",
+            "label": "body & health",
+            "pic": "🩺"
+          },
+          {
+            "id": "nature",
+            "label": "nature & weather",
+            "pic": "🌿"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🤒",
+            "label": "a cold virus",
+            "cat": "body"
+          },
+          {
+            "pic": "🤧",
+            "label": "sneeze",
+            "cat": "body"
+          },
+          {
+            "pic": "🎭",
+            "label": "feelings",
+            "cat": "body"
+          },
+          {
+            "pic": "😌",
+            "label": "calm breathing",
+            "cat": "body"
+          },
+          {
+            "pic": "🌵",
+            "label": "cactus in the desert",
+            "cat": "nature"
+          },
+          {
+            "pic": "🐧",
+            "label": "penguin on the ice",
+            "cat": "nature"
+          },
+          {
+            "pic": "🦋",
+            "label": "butterfly life cycle",
+            "cat": "nature"
+          },
+          {
+            "pic": "🪁",
+            "label": "wind and kites",
+            "cat": "nature"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "microscope",
+          "cactus",
+          "penguin",
+          "butterfly",
+          "sneeze",
+          "kite"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "kite",
+          "cactus",
+          "sneeze",
+          "penguin",
+          "virus",
+          "calm",
+          "blubber",
+          "feelings"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Science show: my favourite experiment",
+    "kind": "Thí nghiệm khoa học",
+    "time": "40–45 phút",
+    "materials": [
+      "Đồ dùng của thí nghiệm bé chọn (xem lại bài của ngày đó)",
+      "1 tờ giấy to làm poster \"My Science Show\"",
+      "Bút màu, thước kẻ",
+      "Giấy và bút ghi kết quả",
+      "Điện thoại để ba mẹ chụp ảnh / quay lại buổi trình diễn"
+    ],
+    "steps": [
+      {
+        "en": "Choose one: magnifying hunt (17/1), paper pinwheel (18/1) or sponge cactus test (20/1).",
+        "vi": "Chọn 1: săn đồ vật bằng kính lúp (17/1), chong chóng giấy (18/1) hoặc thí nghiệm bọt biển xương rồng (20/1)."
+      },
+      {
+        "en": "Or choose: sneeze spray test (21/1), blubber glove (22/1) or feelings face plates (23/1).",
+        "vi": "Hoặc chọn: thí nghiệm xịt hắt hơi (21/1), găng tay mỡ (22/1) hoặc mặt nạ cảm xúc (23/1)."
+      },
+      {
+        "en": "Or choose: pasta life-cycle plate (24/1) or calm-down jar (25/1). Yogurt (19/1) takes 8 hours, so show a photo of it.",
+        "vi": "Hoặc chọn: đĩa vòng đời bằng nui (24/1) hoặc lọ bình tĩnh (25/1). Sữa chua (19/1) cần 8 tiếng nên chỉ cho xem ảnh."
+      },
+      {
+        "en": "Collect the materials. Say your prediction, then do the experiment again and record the result.",
+        "vi": "Chuẩn bị đồ, nói dự đoán, làm lại thí nghiệm và ghi kết quả."
+      },
+      {
+        "en": "Present it: Show what you did, Tell what happened, Explain why.",
+        "vi": "Trình bày: Show (con làm gì) – Tell (điều gì xảy ra) – Explain (vì sao)."
+      },
+      {
+        "en": "Finish with a family quiz: ask three questions from three different topics.",
+        "vi": "Kết thúc bằng câu đố: con hỏi cả nhà 3 câu ở 3 chủ đề khác nhau."
+      }
+    ],
+    "andyExtra": "Andy: vẽ poster gồm 4 ô: Question – Prediction – Result – Why. Kẻ bảng so sánh kết quả \"lần trước\" và \"hôm nay\" (số đo, giây hoặc cm) và tính chênh lệch. Trả lời: kết quả có giống lần trước không? Vì sao? Sau đó làm \"MC\" đọc 6 câu đố Đúng/Sai cho cả nhà.",
+    "amyExtra": "Amy: chọn chong chóng, mặt nạ cảm xúc hoặc lọ bình tĩnh; giơ lên và nói 2–3 từ (\"Look! Wind!\", \"Happy!\", \"Calm\"); cả nhà vỗ tay cho Amy.",
+    "phrases": [
+      "My favourite experiment was ___ .",
+      "I predicted ___ , and the result was ___ .",
+      "It happened because ___ ."
+    ],
+    "safety": "Ba mẹ xem lại phần an toàn của thí nghiệm bé chọn và ngồi cùng suốt buổi. Găng tay mỡ: chỉ để tay trong nước đá ngắn (dưới 1 phút). Xịt hắt hơi: không xịt vào mặt. Chong chóng: người lớn gắn ghim. Nui, kim tuyến, đồ nhỏ: không để Amy cho vào miệng. Không dùng lửa, nước nóng hay dao.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about many science topics again, and this is my science show.",
+      "We learnt about microscopes, wind, good bacteria, deserts, colds, polar animals, feelings, butterflies and calm breathing.",
+      "My favourite discovery was the blubber glove.",
+      "Penguins and polar bears have a thick layer of blubber under their skin.",
+      "I put one hand in a bag of fat and my other hand in the ice water with no fat.",
+      "The hand with blubber stayed warm, but the other hand got very cold.",
+      "So blubber keeps polar animals warm, like a thick coat.",
+      "Next time, I want to look at a butterfly wing with a magnifying glass.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about penguins and butterflies.",
+      "This is a penguin. Brrr, cold!",
+      "This is a butterfly. Fly, fly!",
+      "Achoo! Tissue, please.",
+      "Thank you!"
+    ]
+  },
+  "next": "Frog life cycle (Nature Lab) — vòng đời con ếch: làm ếch đĩa giấy lưỡi bật + bánh xe vòng đời",
+  "plan": [],
+  "log": []
+}

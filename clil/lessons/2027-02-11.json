@@ -1,0 +1,584 @@
+{
+  "date": "2027-02-11",
+  "dayLabel": "Thứ Năm · 11/02/2027",
+  "strand": "Nature Lab",
+  "topic": "Mushrooms and fungi",
+  "topicVi": "Nấm",
+  "session": "1 buổi",
+  "bigQuestion": "Is a mushroom a plant?",
+  "bigQuestionVi": "Cây nấm có phải là thực vật không?",
+  "clil": {
+    "content": "Nấm (fungi) KHÔNG phải thực vật: nấm không có màu xanh lá và không tự làm thức ăn từ ánh nắng. Nấm hút chất dinh dưỡng từ lá rụng, gỗ mục, thức ăn cũ – và phân hủy (decompose) chúng thành đất. Cây nấm ta thấy chỉ là một phần nhỏ; phần lớn là những sợi tơ nấm (mycelium) dưới đất. Nấm gồm mũ nấm (cap), phiến nấm (gills) dưới mũ tạo ra bào tử (spore) – như 'hạt giống' siêu nhỏ bay trong không khí. Mốc (mould) trên bánh mì cũng là nấm; mốc thích nơi ẩm (damp) và ấm. Các nhà khoa học còn phát hiện nấm có họ hàng gần với động vật hơn là thực vật!",
+    "communication": "A mushroom is not a plant because it can't make food from sunlight. / The damp bread grew more mould than the dry bread. / Mould grows faster when it is warm and damp.",
+    "cognition": "Dự đoán túi bánh mì nào sẽ mốc trước (ẩm hay khô); quan sát qua túi kín mỗi ngày, vẽ và đo diện tích mốc (đếm ô vuông); so sánh nấm và cây (giống/khác); giải thích vai trò phân hủy của nấm; phân loại nấm / thực vật.",
+    "culture": "Bữa ăn Việt có nhiều loại nấm: nấm rơm, nấm đông cô (nấm hương), nấm kim châm, mộc nhĩ (nấm mèo) trong chả giò. Men làm bánh mì và nước tương cũng nhờ nấm men. Thuốc kháng sinh penicillin được tìm ra từ một loại mốc. Nhưng nấm mọc dại ngoài vườn, ven đường có thể rất độc – không bao giờ hái ăn."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Is a mushroom a plant? Why not?\" / \"Where does mould like to grow?\" Với Amy: hát bài về nấm, ngồi xổm rồi 'mọc' lên như cây nấm.",
+    "searches": [
+      {
+        "label": "SciShow Kids: Fungi",
+        "q": "SciShow Kids fungus mushrooms"
+      },
+      {
+        "label": "Peekaboo Kidz: What are fungi?",
+        "q": "what are fungi for kids Dr Binocs"
+      },
+      {
+        "label": "Mould time-lapse",
+        "q": "bread mould time lapse for kids"
+      },
+      {
+        "label": "Bài hát cây nấm (cho Amy)",
+        "q": "little mushroom song for kids preschool"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "A mushroom is not a plant because it can't make food from sunlight.",
+      "The damp bread grew more mould than the dry bread.",
+      "When the leaves fell, fungi decomposed them into soil."
+    ],
+    "amy": [
+      "This is a mushroom.",
+      "It has a cap.",
+      "Grow, grow, grow!"
+    ]
+  },
+  "words": [
+    {
+      "id": "fungi",
+      "en": "fungi",
+      "vi": "nấm (các loài nấm)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"54\" width=\"56\" height=\"6\" fill=\"#a16207\"/><path d=\"M8 34 Q18 18 28 34 Z\" fill=\"#b45309\"/><rect x=\"15\" y=\"34\" width=\"6\" height=\"20\" fill=\"#fef3c7\"/><path d=\"M32 24 Q46 6 60 24 Z\" fill=\"#dc2626\"/><circle cx=\"42\" cy=\"18\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"51\" cy=\"19\" r=\"2\" fill=\"#ffffff\"/><rect x=\"43\" y=\"24\" width=\"7\" height=\"30\" fill=\"#fef3c7\"/><path d=\"M28 54 Q32 42 36 54 Z\" fill=\"#d6d3d1\"/></svg>",
+      "level": "andy",
+      "ex": "Mushrooms and mould are fungi.",
+      "def": "Living things like mushrooms and mould. They are not plants or animals."
+    },
+    {
+      "id": "mushroom",
+      "en": "mushroom",
+      "vi": "cây nấm",
+      "pic": "🍄",
+      "level": "both",
+      "ex": "We eat straw mushrooms in soup.",
+      "def": "A fungus with a cap and a stem. Some are food, some are poison."
+    },
+    {
+      "id": "mould",
+      "en": "mould",
+      "vi": "mốc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 30 Q8 10 32 10 Q56 10 56 30 L56 56 L8 56 Z\" fill=\"#e7c79a\" stroke=\"#a16207\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"28\" r=\"6\" fill=\"#4d7c0f\"/><circle cx=\"26\" cy=\"32\" r=\"4\" fill=\"#84cc16\"/><circle cx=\"40\" cy=\"42\" r=\"7\" fill=\"#166534\"/><circle cx=\"44\" cy=\"38\" r=\"3\" fill=\"#a3e635\"/><circle cx=\"20\" cy=\"46\" r=\"3\" fill=\"#475569\"/></svg>",
+      "level": "andy",
+      "ex": "Green mould grew on the old bread.",
+      "def": "A soft, fuzzy fungus that grows on old food."
+    },
+    {
+      "id": "spore",
+      "en": "spore",
+      "vi": "bào tử",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 30 Q32 4 56 30 Z\" fill=\"#b45309\"/><rect x=\"12\" y=\"30\" width=\"40\" height=\"4\" fill=\"#fde68a\"/><circle cx=\"18\" cy=\"42\" r=\"2.5\" fill=\"#78350f\"/><circle cx=\"28\" cy=\"50\" r=\"2.5\" fill=\"#78350f\"/><circle cx=\"38\" cy=\"44\" r=\"2.5\" fill=\"#78350f\"/><circle cx=\"46\" cy=\"54\" r=\"2.5\" fill=\"#78350f\"/><circle cx=\"22\" cy=\"58\" r=\"2.5\" fill=\"#78350f\"/><path d=\"M50 40 q6 3 10 0\" stroke=\"#38bdf8\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "A mushroom makes millions of tiny spores.",
+      "def": "A tiny thing, like a very small seed, that grows into a new fungus."
+    },
+    {
+      "id": "decompose",
+      "en": "decompose",
+      "vi": "phân hủy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M10 40 Q30 8 56 18 Q48 46 10 40 Z\" fill=\"#a16207\"/><circle cx=\"30\" cy=\"28\" r=\"4\" fill=\"#fefce8\"/><circle cx=\"42\" cy=\"26\" r=\"3\" fill=\"#fefce8\"/><circle cx=\"24\" cy=\"36\" r=\"2.5\" fill=\"#fefce8\"/><rect x=\"4\" y=\"50\" width=\"56\" height=\"10\" fill=\"#78350f\"/><path d=\"M38 50 Q44 40 50 50 Z\" fill=\"#d6d3d1\"/></svg>",
+      "level": "andy",
+      "ex": "Fungi decompose dead leaves into soil.",
+      "def": "Slowly break down and turn into soil."
+    },
+    {
+      "id": "damp",
+      "en": "damp",
+      "vi": "ẩm ướt",
+      "pic": "💦",
+      "level": "both",
+      "ex": "Mould likes damp places.",
+      "def": "A little bit wet."
+    },
+    {
+      "id": "cap",
+      "en": "cap",
+      "vi": "mũ nấm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 34 Q32 0 58 34 Z\" fill=\"#dc2626\" stroke=\"#facc15\" stroke-width=\"3\"/><circle cx=\"24\" cy=\"22\" r=\"3\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"18\" r=\"3\" fill=\"#ffffff\"/><rect x=\"27\" y=\"34\" width=\"10\" height=\"24\" rx=\"3\" fill=\"#e5e7eb\"/></svg>",
+      "level": "both",
+      "ex": "The mushroom has a brown cap.",
+      "def": "The round top of a mushroom."
+    },
+    {
+      "id": "stem",
+      "en": "stem",
+      "vi": "chân nấm, thân nấm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 30 Q32 0 58 30 Z\" fill=\"#d6d3d1\"/><rect x=\"25\" y=\"30\" width=\"14\" height=\"28\" rx=\"3\" fill=\"#fef3c7\" stroke=\"#f97316\" stroke-width=\"3\"/></svg>",
+      "level": "andy",
+      "ex": "The stem holds up the cap.",
+      "def": "The long part that holds up a mushroom cap."
+    },
+    {
+      "id": "gills",
+      "en": "gills",
+      "vi": "phiến nấm (dưới mũ)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 28 Q32 6 60 28 Z\" fill=\"#b45309\"/><path d=\"M4 28 Q32 46 60 28 Z\" fill=\"#fde68a\"/><path d=\"M12 30 L28 36 M20 32 L30 38 M52 30 L36 36 M44 32 L34 38\" stroke=\"#a16207\" stroke-width=\"1.5\"/><rect x=\"28\" y=\"36\" width=\"8\" height=\"22\" fill=\"#fef3c7\"/></svg>",
+      "level": "andy",
+      "ex": "The gills under the cap make spores.",
+      "def": "Thin lines under a mushroom cap. Spores come from them."
+    },
+    {
+      "id": "bread",
+      "en": "bread",
+      "vi": "bánh mì",
+      "pic": "🍞",
+      "level": "both",
+      "ex": "We put damp bread in a bag.",
+      "def": "A food made from flour. We eat it for breakfast."
+    },
+    {
+      "id": "grow",
+      "en": "grow",
+      "vi": "lớn lên, mọc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"54\" width=\"56\" height=\"5\" fill=\"#a16207\"/><path d=\"M6 46 Q12 38 18 46 Z\" fill=\"#b45309\"/><rect x=\"11\" y=\"46\" width=\"2\" height=\"8\" fill=\"#fef3c7\"/><path d=\"M22 38 Q31 26 40 38 Z\" fill=\"#b45309\"/><rect x=\"29\" y=\"38\" width=\"4\" height=\"16\" fill=\"#fef3c7\"/><path d=\"M42 26 Q52 10 62 26 Z\" fill=\"#b45309\"/><rect x=\"50\" y=\"26\" width=\"5\" height=\"28\" fill=\"#fef3c7\"/></svg>",
+      "level": "both",
+      "ex": "Mushrooms grow very fast after rain.",
+      "def": "Get bigger."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Not a plant!",
+      "paras": [
+        "A mushroom looks like a plant, but it is a fungus. Fungi can't make food from sunlight like plants.",
+        "Fungi eat dead leaves and old wood. They decompose them and make new soil.",
+        "A mushroom has a cap and a stem. Under the cap are gills. They make tiny spores that fly away and grow into new fungi.",
+        "Mould is a fungus too. It grows on old bread, and it likes damp, warm places."
+      ],
+      "fact": "Science fact: One of the biggest living things on Earth is a honey fungus in the USA. Most of it is under the ground, and it is about 9 square kilometres!"
+    },
+    "amy": {
+      "title": "Little mushroom",
+      "paras": [
+        "This is a mushroom.",
+        "It has a cap.",
+        "It likes damp places.",
+        "Grow, grow, grow!"
+      ],
+      "fact": "Cho Amy xem và sờ cây nấm mua ở chợ (nấm rơm, nấm đông cô), chỉ mũ nấm và nói \"cap\". Dặn con: nấm mọc ngoài vườn không được chạm, không được ăn – có thể có độc."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Parts of a mushroom: cap, gills that make spores, stem, and mycelium threads under the soil\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fefce8\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">Parts of a mushroom</text><text x=\"170\" y=\"36\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#854d0e\">Fungi are not plants: they can't make food from sunlight.</text><path d=\"M120 172 L80 186 L52 196 M120 172 L104 200 L90 214 M120 172 L150 190 L186 198 M120 172 L136 210 M80 186 L70 208 M150 190 L160 212\" stroke=\"#d6d3d1\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"170\" x2=\"200\" y2=\"170\" stroke=\"#78350f\" stroke-width=\"2\"/><rect x=\"108\" y=\"104\" width=\"24\" height=\"66\" rx=\"5\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"98\" width=\"100\" height=\"8\" rx=\"3\" fill=\"#fde68a\"/><path d=\"M80 98 v8 M90 98 v8 M100 98 v8 M140 98 v8 M150 98 v8 M160 98 v8\" stroke=\"#a16207\" stroke-width=\"1.2\"/><path d=\"M60 100 Q120 30 180 100 Z\" fill=\"#b45309\"/><circle cx=\"100\" cy=\"78\" r=\"5\" fill=\"#fcd34d\"/><circle cx=\"135\" cy=\"72\" r=\"4\" fill=\"#fcd34d\"/><circle cx=\"82\" cy=\"116\" r=\"2\" fill=\"#78350f\"/><circle cx=\"74\" cy=\"128\" r=\"2\" fill=\"#78350f\"/><circle cx=\"88\" cy=\"134\" r=\"2\" fill=\"#78350f\"/><circle cx=\"70\" cy=\"144\" r=\"2\" fill=\"#78350f\"/><circle cx=\"84\" cy=\"152\" r=\"2\" fill=\"#78350f\"/><text x=\"14\" y=\"140\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">spores</text><line x1=\"161\" y1=\"80\" x2=\"206\" y2=\"68\" stroke=\"#57534e\" stroke-width=\"1\"/><text x=\"210\" y=\"70\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">cap</text><line x1=\"172\" y1=\"102\" x2=\"206\" y2=\"100\" stroke=\"#57534e\" stroke-width=\"1\"/><text x=\"210\" y=\"102\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">gills</text><text x=\"210\" y=\"115\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#a16207\">make spores</text><line x1=\"134\" y1=\"145\" x2=\"206\" y2=\"143\" stroke=\"#57534e\" stroke-width=\"1\"/><text x=\"210\" y=\"146\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">stem</text><line x1=\"188\" y1=\"197\" x2=\"206\" y2=\"192\" stroke=\"#57534e\" stroke-width=\"1\"/><text x=\"210\" y=\"194\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#57534e\">mycelium</text><text x=\"210\" y=\"207\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#57534e\">threads under the soil</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which bag will grow mould first – the dry bread or the damp bread? What about a bag in the fridge?",
+      "Compare: how is a mushroom different from a plant? Think about leaves, colour and food.",
+      "Explain: what would happen to a forest if there were no fungi to decompose dead leaves? Because …"
+    ],
+    "amy": [
+      "Where is the cap? Show me!",
+      "Big mushroom or small mushroom?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "mushroom",
+          "bread",
+          "damp",
+          "cap",
+          "grow"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the mushrooms!",
+        "vi": "Chạm vỡ bong bóng có cây nấm",
+        "target": "mushroom",
+        "others": [
+          "🍞",
+          "🌳",
+          "🍎",
+          "🌸",
+          "🐌"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "mushroom",
+          "bread",
+          "damp",
+          "grow"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Wet or dry?",
+        "vi": "Kéo hình vào ƯỚT hoặc KHÔ",
+        "cats": [
+          {
+            "id": "wet",
+            "label": "wet",
+            "pic": "💦"
+          },
+          {
+            "id": "dry",
+            "label": "dry",
+            "pic": "☀️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☔",
+            "label": "rain",
+            "cat": "wet"
+          },
+          {
+            "pic": "🌊",
+            "label": "sea",
+            "cat": "wet"
+          },
+          {
+            "pic": "🛁",
+            "label": "bath",
+            "cat": "wet"
+          },
+          {
+            "pic": "🏜️",
+            "label": "desert",
+            "cat": "dry"
+          },
+          {
+            "pic": "🍪",
+            "label": "cookie",
+            "cat": "dry"
+          },
+          {
+            "pic": "🧦",
+            "label": "dry socks",
+            "cat": "dry"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🟤",
+            "say": "You are a tiny spore. Curl up small!"
+          },
+          {
+            "pic": "🌧️",
+            "say": "Rain falls! Pitter-patter with your fingers!"
+          },
+          {
+            "pic": "🍄",
+            "say": "Grow, grow, grow! Stand up tall!"
+          },
+          {
+            "pic": "🧢",
+            "say": "Make a cap! Hands on your head!"
+          },
+          {
+            "pic": "🌬️",
+            "say": "The wind blows the spores. Blow, blow!"
+          },
+          {
+            "pic": "🙅",
+            "say": "Don't eat wild mushrooms! Say no, no, no!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "fungi",
+          "mushroom",
+          "mould",
+          "spore",
+          "decompose",
+          "damp",
+          "cap",
+          "stem",
+          "gills",
+          "bread",
+          "grow"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How a mushroom grows",
+        "vi": "Chạm theo đúng thứ tự cây nấm mọc lên",
+        "steps": [
+          {
+            "pic": "🌬️",
+            "t": "A tiny spore flies in the wind."
+          },
+          {
+            "pic": "🪵",
+            "t": "It lands on damp wood or soil."
+          },
+          {
+            "pic": "🕸️",
+            "t": "Thin threads grow under the ground."
+          },
+          {
+            "pic": "🍄",
+            "t": "A mushroom pushes up and opens its cap."
+          },
+          {
+            "pic": "✨",
+            "t": "The gills make new spores, and they fly away."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The round top of a mushroom is the ___ .",
+            "a": "cap"
+          },
+          {
+            "s": "The ___ holds up the cap.",
+            "a": "stem"
+          },
+          {
+            "s": "Thin ___ under the cap make spores.",
+            "a": "gills"
+          },
+          {
+            "s": "A ___ is like a tiny seed of a fungus.",
+            "a": "spore"
+          },
+          {
+            "s": "Green fuzzy ___ grew on the old bread.",
+            "a": "mould"
+          },
+          {
+            "s": "Mould likes warm, ___ places.",
+            "a": "damp"
+          },
+          {
+            "s": "Fungi ___ dead leaves and make new soil.",
+            "a": "decompose"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Fungi check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A mushroom is a plant.",
+            "a": false,
+            "why": "It is a fungus. It can't make food from sunlight."
+          },
+          {
+            "s": "Mushrooms make spores, not seeds.",
+            "a": true,
+            "why": "The spores come from the gills under the cap."
+          },
+          {
+            "s": "Mould grows faster in damp, warm places.",
+            "a": true,
+            "why": "Fungi need water to grow."
+          },
+          {
+            "s": "Fungi help to decompose dead leaves and wood.",
+            "a": true,
+            "why": "They turn them into new soil for plants."
+          },
+          {
+            "s": "You can eat any mushroom you find in the garden.",
+            "a": false,
+            "why": "Some wild mushrooms are poison. Never touch or eat them."
+          },
+          {
+            "s": "We should open the mould bag to smell it.",
+            "a": false,
+            "why": "Mould spores can make us ill. Keep the bag closed."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Fungus or plant?",
+        "vi": "Đây là NẤM hay THỰC VẬT?",
+        "cats": [
+          {
+            "id": "fungus",
+            "label": "fungus",
+            "pic": "🍄"
+          },
+          {
+            "id": "plant",
+            "label": "plant",
+            "pic": "🌱"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍄",
+            "label": "mushroom",
+            "cat": "fungus"
+          },
+          {
+            "pic": "🍞",
+            "label": "mould on old bread",
+            "cat": "fungus"
+          },
+          {
+            "pic": "🍊",
+            "label": "mould on an old orange",
+            "cat": "fungus"
+          },
+          {
+            "pic": "🫙",
+            "label": "yeast (makes bread rise)",
+            "cat": "fungus"
+          },
+          {
+            "pic": "🌳",
+            "label": "tree",
+            "cat": "plant"
+          },
+          {
+            "pic": "🌻",
+            "label": "sunflower",
+            "cat": "plant"
+          },
+          {
+            "pic": "🌵",
+            "label": "cactus",
+            "cat": "plant"
+          },
+          {
+            "pic": "🌾",
+            "label": "rice",
+            "cat": "plant"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "fungi",
+          "mould",
+          "spore",
+          "cap",
+          "stem",
+          "gills"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "mushroom",
+          "mould",
+          "spore",
+          "damp",
+          "cap",
+          "stem",
+          "bread",
+          "grow"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Mould bread experiment (sealed bags)",
+    "kind": "Thí nghiệm khoa học",
+    "time": "15 phút chuẩn bị + 1–2 phút quan sát mỗi ngày trong 7 ngày",
+    "materials": [
+      "2 lát bánh mì (bánh mì không chất bảo quản cho mốc nhanh hơn)",
+      "2 túi zip",
+      "Bình xịt hoặc muỗng nước",
+      "Nhãn dán / giấy ghi chú, băng keo",
+      "Giấy kẻ ô (hoặc vẽ lưới ô 1 cm lên túi bằng bút lông), bút",
+      "Kính lúp (nếu có)"
+    ],
+    "steps": [
+      {
+        "en": "Label two bags: DRY and DAMP. Predict which bread will grow mould first.",
+        "vi": "Dán nhãn 2 túi: KHÔ và ẨM. Dự đoán lát nào mốc trước."
+      },
+      {
+        "en": "Put one dry slice in the DRY bag. Close it tightly.",
+        "vi": "Cho 1 lát bánh khô vào túi KHÔ, kéo khóa thật kín."
+      },
+      {
+        "en": "Add a few drops of water to the other slice. Put it in the DAMP bag and close it.",
+        "vi": "Nhỏ vài giọt nước lên lát kia, cho vào túi ẨM và kéo kín."
+      },
+      {
+        "en": "Tape the bags shut and put them in a warm, dark place.",
+        "vi": "Dán băng keo kín miệng túi, để nơi ấm và tối."
+      },
+      {
+        "en": "Look every day through the bag. Never open it! Draw what you see.",
+        "vi": "Quan sát qua túi mỗi ngày. Không bao giờ mở túi! Vẽ lại điều con thấy."
+      },
+      {
+        "en": "After 7 days, an adult puts the closed bags in the bin.",
+        "vi": "Sau 7 ngày, người lớn bỏ nguyên túi kín vào thùng rác."
+      }
+    ],
+    "andyExtra": "Andy: vẽ lưới ô vuông 1 cm lên túi, mỗi ngày đếm số ô có mốc và ghi bảng: ngày – túi KHÔ (số ô) – túi ẨM (số ô) – màu mốc. Ngày 7: túi nào nhiều ô mốc hơn và nhiều hơn bao nhiêu ô? Vẽ biểu đồ đường 7 ngày. Mở rộng: thêm túi thứ 3 để trong tủ lạnh và so sánh.",
+    "amyExtra": "Amy: dán nhãn hình giọt nước (damp) và mặt trời (dry) lên túi; mỗi ngày cùng anh nhìn túi và nói \"Look! Mould!\"; xem và sờ nấm mua ở chợ, chỉ \"cap\".",
+    "phrases": [
+      "On day ___, I saw mould on the ___ bread.",
+      "The damp bread had ___ squares of mould, and the dry bread had ___ .",
+      "Mould grows faster when it is ___ ."
+    ],
+    "safety": "Ba mẹ giám sát suốt thí nghiệm. TUYỆT ĐỐI không mở túi, không ngửi, không chạm mốc – bào tử mốc có thể gây dị ứng, khó thở (đặc biệt người bị hen suyễn). Dán băng keo kín túi, để ngoài tầm với của Amy. Hết thí nghiệm, người lớn bỏ nguyên túi kín vào thùng rác. Rửa tay sau khi chạm túi. Không bao giờ hái, chạm hay ăn nấm dại.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about mushrooms and fungi.",
+      "A mushroom is not a plant, because it can't make food from sunlight.",
+      "Fungi decompose dead leaves and wood, and make new soil.",
+      "A mushroom has a cap and a stem, and the gills make tiny spores.",
+      "Mould is a fungus too, and it likes damp, warm places.",
+      "I did an experiment with dry bread and damp bread in sealed bags.",
+      "I predict the damp bread will grow mould first, and I will count the squares every day.",
+      "We must never open the bags, and we must never eat wild mushrooms.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about mushrooms.",
+      "This is a mushroom.",
+      "It has a cap.",
+      "Grow, grow, grow!",
+      "Thank you!"
+    ]
+  },
+  "next": "Protein: Building food (Little Doctor) — Chất đạm: săn tìm thức ăn giàu đạm trong bếp và làm bảng 'cơ bắp khỏe'",
+  "plan": [],
+  "log": []
+}

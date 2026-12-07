@@ -1,0 +1,597 @@
+{
+  "date": "2027-02-24",
+  "dayLabel": "Thứ Tư · 24/02/2027",
+  "strand": "Young Engineer",
+  "topic": "Robots",
+  "topicVi": "Người máy",
+  "session": "1 buổi",
+  "bigQuestion": "What can robots do?",
+  "bigQuestionVi": "Người máy (robot) có thể làm được những gì?",
+  "clil": {
+    "content": "Robot là một cái máy làm việc theo chương trình (program) do con người viết. Robot có 3 phần chính: cảm biến (sensor) để \"nhìn, nghe, chạm\"; bộ điều khiển (máy tính nhỏ) để \"nghĩ\" theo lệnh; động cơ (motor) để cử động tay, chân, bánh xe. Robot cần năng lượng từ pin (battery) hoặc điện. Robot chỉ làm đúng những lệnh (command) được lập trình – nếu lệnh sai, robot làm sai. Robot giúp con người: hút bụi, lắp ráp ô tô, khám phá sao Hỏa, hỗ trợ bác sĩ phẫu thuật.",
+    "communication": "A robot can move because it has a motor. / The sensor helps the robot see the wall. / When I said \"Turn left\", Mum turned left.",
+    "cognition": "Phân biệt robot với máy thường (robot có cảm biến + chương trình); dự đoán robot sẽ làm gì khi lệnh sai; viết dãy lệnh theo đúng thứ tự để đưa ba/mẹ đến đích; đếm số bước và tìm cách ngắn hơn; phân loại việc robot làm giỏi / việc con người làm giỏi hơn.",
+    "culture": "Robot có ở quanh ta: robot hút bụi trong nhà, robot phục vụ bưng đồ ăn ở nhà hàng, cánh tay robot trong nhà máy lắp ráp xe, xe tự hành Perseverance trên sao Hỏa, robot hỗ trợ bác sĩ mổ ở các bệnh viện lớn. Các kỹ sư và lập trình viên thiết kế và \"dạy\" robot làm việc."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What helps the robot see?\" / \"Why does a robot need a program?\" Với Amy: hát bài robot và đi đứng cứng như robot theo nhạc.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz (Dr. Binocs): Robots",
+        "q": "Dr Binocs show robots for kids"
+      },
+      {
+        "label": "SciShow Kids: What is a robot?",
+        "q": "SciShow Kids what is a robot"
+      },
+      {
+        "label": "Nat Geo Kids: Mars rover robot",
+        "q": "National Geographic Kids Mars rover robot"
+      },
+      {
+        "label": "Bài hát robot (cho Amy)",
+        "q": "robot dance song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "A robot can move because it has a motor.",
+      "The sensor helps the robot find the wall.",
+      "When I gave the wrong command, my robot went the wrong way."
+    ],
+    "amy": [
+      "I am a robot!",
+      "Move your arm!",
+      "Beep, beep, stop!"
+    ]
+  },
+  "words": [
+    {
+      "id": "robot",
+      "en": "robot",
+      "vi": "người máy, robot",
+      "pic": "🤖",
+      "level": "both",
+      "def": "A machine that can do jobs by itself because it follows a program.",
+      "ex": "The robot can clean the floor."
+    },
+    {
+      "id": "machine",
+      "en": "machine",
+      "vi": "máy móc",
+      "pic": "⚙️",
+      "level": "andy",
+      "def": "A thing with parts that work together to do a job.",
+      "ex": "A robot is a clever machine."
+    },
+    {
+      "id": "program",
+      "en": "program",
+      "vi": "chương trình (lệnh cho máy)",
+      "pic": "💻",
+      "level": "andy",
+      "def": "A list of instructions that tells a computer or robot what to do.",
+      "ex": "Engineers write a program for the robot."
+    },
+    {
+      "id": "sensor",
+      "en": "sensor",
+      "vi": "cảm biến",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"12\" y=\"22\" width=\"40\" height=\"24\" rx=\"6\" fill=\"#64748b\"/><circle cx=\"25\" cy=\"34\" r=\"7\" fill=\"#e2e8f0\"/><circle cx=\"25\" cy=\"34\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"34\" r=\"7\" fill=\"#e2e8f0\"/><circle cx=\"41\" cy=\"34\" r=\"3\" fill=\"#0f172a\"/><path d=\"M54 26 q6 8 0 16 M58 22 q9 12 0 24\" stroke=\"#22c55e\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A part that helps a robot see, hear or feel things around it.",
+      "ex": "The sensor stops the robot before it hits the wall."
+    },
+    {
+      "id": "motor",
+      "en": "motor",
+      "vi": "động cơ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"10\" y=\"20\" width=\"34\" height=\"26\" rx=\"5\" fill=\"#94a3b8\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"44\" y=\"30\" width=\"12\" height=\"6\" fill=\"#334155\"/><circle cx=\"58\" cy=\"33\" r=\"5\" fill=\"#f59e0b\"/><path d=\"M16 46 v8 M38 46 v8\" stroke=\"#334155\" stroke-width=\"3\"/><path d=\"M20 14 q7 -6 14 0\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M31 10 l3 4 l-5 1\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "A part that uses electricity to make things turn and move.",
+      "ex": "The motor turns the robot's wheels."
+    },
+    {
+      "id": "move",
+      "en": "move",
+      "vi": "di chuyển, cử động",
+      "pic": "🚶",
+      "level": "both",
+      "def": "Go from one place to another, or change position.",
+      "ex": "The robot can move forward and back."
+    },
+    {
+      "id": "command",
+      "en": "command",
+      "vi": "lệnh, mệnh lệnh",
+      "pic": "🗣️",
+      "level": "andy",
+      "def": "An order that tells someone or something what to do.",
+      "ex": "\"Turn left\" is a command."
+    },
+    {
+      "id": "battery",
+      "en": "battery",
+      "vi": "pin",
+      "pic": "🔋",
+      "level": "andy",
+      "def": "A small store of electricity that gives a machine energy.",
+      "ex": "The robot stopped because the battery was empty."
+    },
+    {
+      "id": "arm",
+      "en": "arm",
+      "vi": "cánh tay",
+      "pic": "🦾",
+      "level": "both",
+      "def": "The long part of a body or robot that can pick things up.",
+      "ex": "The robot arm can lift a box."
+    },
+    {
+      "id": "helper",
+      "en": "helper",
+      "vi": "người/vật giúp việc, trợ thủ",
+      "pic": "🤝",
+      "level": "andy",
+      "def": "Someone or something that helps you do a job.",
+      "ex": "A robot can be a helper for doctors."
+    },
+    {
+      "id": "box",
+      "en": "box",
+      "vi": "cái hộp",
+      "pic": "📦",
+      "level": "amy",
+      "def": "You can put things in it. Our robot is made from a box!",
+      "ex": "My robot is a big box."
+    },
+    {
+      "id": "button",
+      "en": "button",
+      "vi": "cái nút bấm",
+      "pic": "🔘",
+      "level": "amy",
+      "def": "You press it to make a machine start or stop.",
+      "ex": "Press the button. Beep!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Meet the robots",
+      "paras": [
+        "A robot is a machine. It can do jobs by itself because it follows a program.",
+        "A robot has sensors. They help it see, hear and feel. The sensor tells the robot: \"Stop! There is a wall!\"",
+        "A robot has motors, too. Motors move its arms and wheels. A battery gives it energy.",
+        "Robots are great helpers. They clean floors, build cars and even explore Mars. But a robot only does what the command tells it!"
+      ],
+      "fact": "Science fact: Robots called rovers have driven on Mars. The rover Perseverance has cameras, sensors and a robot arm, and it is looking for signs of very old life there."
+    },
+    "amy": {
+      "title": "My box robot",
+      "paras": [
+        "This is my robot.",
+        "It is a big box.",
+        "Press the button. Beep!",
+        "Move your arm. Up, up, up!"
+      ],
+      "fact": "Ba mẹ đóng vai robot: Amy bấm \"nút\" trên áo ba mẹ và ra lệnh \"Move your arm!\", \"Stop!\" – ba mẹ cử động cứng như robot, Amy sẽ rất thích."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"How a robot works: sense, think, act, repeat\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eff6ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">How does a robot work?</text><circle cx=\"60\" cy=\"80\" r=\"32\" fill=\"#bbf7d0\"/><ellipse cx=\"60\" cy=\"80\" rx=\"18\" ry=\"10\" fill=\"#ffffff\" stroke=\"#15803d\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"80\" r=\"5\" fill=\"#15803d\"/><circle cx=\"170\" cy=\"80\" r=\"32\" fill=\"#fde68a\"/><rect x=\"154\" y=\"64\" width=\"32\" height=\"32\" rx=\"4\" fill=\"#334155\"/><rect x=\"162\" y=\"72\" width=\"16\" height=\"16\" rx=\"2\" fill=\"#facc15\"/><circle cx=\"280\" cy=\"80\" r=\"32\" fill=\"#fecaca\"/><circle cx=\"280\" cy=\"80\" r=\"14\" fill=\"#94a3b8\" stroke=\"#b91c1c\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><circle cx=\"280\" cy=\"80\" r=\"4\" fill=\"#b91c1c\"/><path d=\"M96 80 H128 M120 73 l8 7 l-8 7\" stroke=\"#1e3a8a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M206 80 H238 M230 73 l8 7 l-8 7\" stroke=\"#1e3a8a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">1. SENSE</text><text x=\"60\" y=\"148\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">sensors see,</text><text x=\"60\" y=\"161\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">hear and feel</text><text x=\"170\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">2. THINK</text><text x=\"170\" y=\"148\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">the computer</text><text x=\"170\" y=\"161\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">follows the program</text><text x=\"280\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">3. ACT</text><text x=\"280\" y=\"148\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">motors move</text><text x=\"280\" y=\"161\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">arms and wheels</text><path d=\"M280 172 V192 H60 V178 M53 186 l7 -8 l7 8\" stroke=\"#64748b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"170\" y=\"212\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#475569\">repeat again and again</text><text x=\"170\" y=\"225\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#475569\">A battery gives energy to every part.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if a robot vacuum has no sensor, what will happen when it gets to the wall? Guess first!",
+      "Compare: which is better at lifting very heavy car parts all day – a person or a robot arm? Which is better at making friends?",
+      "Explain: why does a robot do the wrong thing when we give it the wrong command? Because …"
+    ],
+    "amy": [
+      "Can you move like a robot? Show me!",
+      "Press the button! What does the robot say?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "robot",
+          "arm",
+          "box",
+          "button",
+          "move",
+          "battery"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the robots!",
+        "vi": "Chạm vỡ bong bóng có robot",
+        "target": "robot",
+        "others": [
+          "📦",
+          "🔘",
+          "🦾",
+          "🚗",
+          "🧸"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "robot",
+          "box",
+          "button",
+          "arm"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Robot or animal?",
+        "vi": "Kéo hình vào giỏ MÁY MÓC hoặc CON VẬT",
+        "cats": [
+          {
+            "id": "machine",
+            "label": "machine",
+            "pic": "🤖"
+          },
+          {
+            "id": "animal",
+            "label": "animal",
+            "pic": "🐶"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🚗",
+            "label": "car",
+            "cat": "machine"
+          },
+          {
+            "pic": "💻",
+            "label": "computer",
+            "cat": "machine"
+          },
+          {
+            "pic": "🤖",
+            "label": "robot",
+            "cat": "machine"
+          },
+          {
+            "pic": "🐱",
+            "label": "cat",
+            "cat": "animal"
+          },
+          {
+            "pic": "🐰",
+            "label": "rabbit",
+            "cat": "animal"
+          },
+          {
+            "pic": "🐟",
+            "label": "fish",
+            "cat": "animal"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Robot moves",
+        "vi": "Nghe và làm theo như robot (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🤖",
+            "say": "Be a robot! Beep, beep!"
+          },
+          {
+            "pic": "🦾",
+            "say": "Move your arm up and down!"
+          },
+          {
+            "pic": "🚶",
+            "say": "Walk like a robot!"
+          },
+          {
+            "pic": "🔘",
+            "say": "Press the button on your tummy!"
+          },
+          {
+            "pic": "🛑",
+            "say": "Stop! Don't move!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job, robot! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "robot",
+          "machine",
+          "program",
+          "sensor",
+          "motor",
+          "move",
+          "command",
+          "battery",
+          "arm",
+          "helper"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How a robot vacuum cleans",
+        "vi": "Chạm theo đúng thứ tự robot hút bụi làm việc",
+        "steps": [
+          {
+            "pic": "🔋",
+            "t": "The battery gives the robot energy."
+          },
+          {
+            "pic": "🔘",
+            "t": "Someone presses the start button."
+          },
+          {
+            "pic": "💻",
+            "t": "The program tells the robot to clean the room."
+          },
+          {
+            "pic": "⚙️",
+            "t": "The motors turn the wheels and the robot moves."
+          },
+          {
+            "pic": "👁️",
+            "t": "The sensor finds a wall, so the robot turns."
+          },
+          {
+            "pic": "🏠",
+            "t": "The floor is clean, so the robot goes back to charge."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is a machine that follows a program.",
+            "a": "robot"
+          },
+          {
+            "s": "The ___ helps the robot see the wall.",
+            "a": "sensor"
+          },
+          {
+            "s": "The ___ turns the robot's wheels.",
+            "a": "motor"
+          },
+          {
+            "s": "The robot stopped because the ___ was empty.",
+            "a": "battery"
+          },
+          {
+            "s": "Engineers write a ___ to tell the robot what to do.",
+            "a": "program"
+          },
+          {
+            "s": "\"Turn left\" is a ___ .",
+            "a": "command"
+          },
+          {
+            "s": "The robot ___ can pick up a box.",
+            "a": "arm"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Engineer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A robot follows a program.",
+            "a": true,
+            "why": "People write the program, and the robot follows the instructions."
+          },
+          {
+            "s": "Robots need energy to move.",
+            "a": true,
+            "why": "They get energy from a battery or from electricity."
+          },
+          {
+            "s": "A sensor makes the wheels turn.",
+            "a": false,
+            "why": "A motor turns the wheels. A sensor helps the robot see, hear or feel."
+          },
+          {
+            "s": "A robot always knows what to do, even with no program.",
+            "a": false,
+            "why": "Without a program, a robot does not know what to do."
+          },
+          {
+            "s": "Robots have explored the planet Mars.",
+            "a": true,
+            "why": "Rovers like Perseverance drive on Mars and send photos to Earth."
+          },
+          {
+            "s": "Some robots help doctors in hospitals.",
+            "a": true,
+            "why": "A doctor controls a robot arm to do very small, careful work."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Robot or person?",
+        "vi": "Việc này robot giỏi hơn hay con người giỏi hơn?",
+        "cats": [
+          {
+            "id": "robot",
+            "label": "robots are good at it",
+            "pic": "🤖"
+          },
+          {
+            "id": "person",
+            "label": "people are good at it",
+            "pic": "🧒"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🚗",
+            "label": "building cars all day",
+            "cat": "robot"
+          },
+          {
+            "pic": "🧹",
+            "label": "cleaning the floor every day",
+            "cat": "robot"
+          },
+          {
+            "pic": "🪐",
+            "label": "driving on Mars",
+            "cat": "robot"
+          },
+          {
+            "pic": "📦",
+            "label": "lifting heavy boxes again and again",
+            "cat": "robot"
+          },
+          {
+            "pic": "🤗",
+            "label": "hugging a sad friend",
+            "cat": "person"
+          },
+          {
+            "pic": "🎨",
+            "label": "thinking of a new idea",
+            "cat": "person"
+          },
+          {
+            "pic": "😂",
+            "label": "telling a funny joke",
+            "cat": "person"
+          },
+          {
+            "pic": "🧑‍🏫",
+            "label": "writing a program for a robot",
+            "cat": "person"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "robot",
+          "sensor",
+          "motor",
+          "battery",
+          "arm",
+          "command"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "robot",
+          "motor",
+          "move",
+          "arm",
+          "sensor",
+          "battery",
+          "helper",
+          "machine"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Cardboard robot + Program your parent",
+    "kind": "Làm thủ công",
+    "time": "35–40 phút",
+    "materials": [
+      "1 hộp giấy to (thân robot) và 1 hộp nhỏ (đầu robot)",
+      "Nắp chai nhựa (mắt, nút bấm)",
+      "Giấy bạc (giấy nhôm) để bọc robot",
+      "Ống giấy vệ sinh hoặc giấy cuộn (tay robot)",
+      "Băng dính, keo dán, bút màu",
+      "Giấy, bút để viết thẻ lệnh"
+    ],
+    "steps": [
+      {
+        "en": "Cover the big box and the small box with foil. Stick the small box on top: this is the head.",
+        "vi": "Bọc giấy bạc quanh hộp to và hộp nhỏ, dán hộp nhỏ lên trên làm đầu robot."
+      },
+      {
+        "en": "Stick on bottle caps for eyes (sensors) and buttons. Add two tube arms.",
+        "vi": "Dán nắp chai làm mắt (cảm biến) và nút bấm, gắn 2 ống giấy làm tay."
+      },
+      {
+        "en": "Draw a battery on the back. Give your robot a name and a job.",
+        "vi": "Vẽ cục pin sau lưng robot, đặt tên và chọn \"nghề\" cho robot."
+      },
+      {
+        "en": "Write command cards: FORWARD 1 STEP, TURN LEFT, TURN RIGHT, PICK UP, STOP.",
+        "vi": "Viết thẻ lệnh: FORWARD 1 STEP, TURN LEFT, TURN RIGHT, PICK UP, STOP."
+      },
+      {
+        "en": "Program your parent: put a toy across the room. Lay the cards in order. Your parent is the robot and follows ONLY the cards.",
+        "vi": "\"Lập trình\" ba/mẹ: đặt đồ chơi ở góc phòng, xếp thẻ lệnh theo thứ tự; ba/mẹ làm robot, CHỈ làm đúng theo thẻ."
+      },
+      {
+        "en": "Did the robot reach the toy? If not, find the bug and fix your program.",
+        "vi": "Robot có tới được đồ chơi không? Nếu chưa, tìm lỗi và sửa lại dãy lệnh."
+      }
+    ],
+    "andyExtra": "Andy: đếm và ghi lại số thẻ lệnh mỗi lần thử (lần 1, lần 2, lần 3). Thử tìm đường ngắn nhất – dùng ít thẻ nhất. Đo bằng bước chân: từ chỗ xuất phát tới đồ chơi bao nhiêu bước? Viết câu: \"My program has ___ commands.\"",
+    "amyExtra": "Amy: dán nắp chai, bấm \"nút\" trên robot và nói \"Beep, beep!\"; làm robot đi theo lệnh của anh Andy: \"Move!\", \"Stop!\", \"Arm up!\".",
+    "phrases": [
+      "My robot's name is ___ and its job is ___.",
+      "My program has ___ commands.",
+      "The bug was ___, so I changed it."
+    ],
+    "safety": "Ba mẹ cắt hộp và ống giấy bằng kéo/dao rọc giấy, các con chỉ dán và trang trí. Nắp chai nhỏ – để Amy dán dưới sự quan sát, không cho vào miệng. Khi chơi \"lập trình ba mẹ\", dọn sàn gọn, tránh góc bàn và cầu thang.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about robots.",
+      "A robot is a machine that follows a program.",
+      "Robots have sensors, so they can see, hear and feel things.",
+      "Motors move their arms and wheels, and a battery gives them energy.",
+      "I made a cardboard robot with a box, bottle caps and foil.",
+      "Then I programmed my mum with command cards.",
+      "When I gave the wrong command, she went the wrong way, so I fixed the bug.",
+      "Robots are great helpers, and some even help doctors in hospitals.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about robots.",
+      "This is my robot.",
+      "It is a big box.",
+      "Press the button. Beep, beep!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày ôn tập 8: Trình diễn khoa học (Review day 8: Science show) — chọn thí nghiệm yêu thích và trình diễn cho cả nhà",
+  "plan": [],
+  "log": []
+}

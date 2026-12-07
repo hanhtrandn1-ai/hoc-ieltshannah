@@ -1,0 +1,651 @@
+{
+  "date": "2026-12-17",
+  "dayLabel": "Thứ Năm · 17/12/2026",
+  "strand": "Review & Science Show",
+  "topic": "Review day 1: Science show",
+  "topicVi": "Ngày ôn tập 1: Trình diễn khoa học",
+  "session": "1 buổi",
+  "bigQuestion": "What was your favourite discovery this time?",
+  "bigQuestionVi": "Phát hiện khoa học nào con thích nhất trong đợt vừa rồi?",
+  "clil": {
+    "content": "Ôn lại 9 chủ đề (08–16/12): đĩa ăn cân bằng (các nhóm thực phẩm, năng lượng); động đất (mặt đất rung, nhà vững chắc); làn da (kem chống nắng, bóng râm bảo vệ da); rừng mưa nhiệt đới (môi trường sống, tầng tán); giấc ngủ (não nghỉ ngơi, cơ thể lớn lên); ánh sáng và bóng (vật chắn sáng tạo bóng); đôi mắt (con ngươi co lại khi sáng); tái chế (giảm, tái sử dụng, tái chế); đôi tai (vật rung tạo âm thanh, màng nhĩ rung).",
+    "communication": "My favourite experiment was … because … / First, I … Then, I … Finally, I … / I predicted … and I found that … / The … was bigger/faster/louder than the …",
+    "cognition": "Nhớ lại và chọn thí nghiệm yêu thích; dự đoán – làm lại – so sánh với lần trước; trình bày theo thứ tự First / Then / Finally; giải thích bằng because; phân loại từ vựng theo chủ đề; trả lời đố vui đúng/sai trộn tất cả chủ đề.",
+    "culture": "Nhà khoa học thật luôn làm lại thí nghiệm để kiểm tra kết quả và chia sẻ cho người khác – giống như hội chợ khoa học (science fair) ở trường. Hôm nay cả nhà là khán giả: ông bà, ba mẹ vỗ tay, đặt 1 câu hỏi cho \"nhà khoa học nhí\"."
+  },
+  "video": {
+    "note": "Ba mẹ cho các con chọn 1 chủ đề yêu thích, bấm ô tìm kiếm và chọn 1 video 3–6 phút (có thể xem lại video cũ). Lần 2 dừng lại hỏi: \"What do you remember about this?\" / \"Which experiment did we do for this topic?\" Với Amy: hát và nhảy theo bài hát các bộ phận cơ thể.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Earthquakes",
+        "q": "Dr Binocs earthquake for kids"
+      },
+      {
+        "label": "SciShow Kids: Light & shadows",
+        "q": "SciShow Kids how shadows are made"
+      },
+      {
+        "label": "Nat Geo Kids: Rainforest animals",
+        "q": "National Geographic Kids rainforest animals"
+      },
+      {
+        "label": "Bài hát bộ phận cơ thể (cho Amy)",
+        "q": "head shoulders knees and toes Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My favourite experiment was the cup telephone because I could hear through the string.",
+      "When the torch was closer, the shadow was bigger.",
+      "First, I built a tower. Then, I shook the jelly. Finally, the tower fell down."
+    ],
+    "amy": [
+      "I like monkeys!",
+      "Boom, boom! Drum!",
+      "Look at my show!"
+    ]
+  },
+  "words": [
+    {
+      "id": "balanced",
+      "en": "balanced",
+      "vi": "cân bằng (bữa ăn)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"28\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M32 32 L32 4 A28 28 0 0 1 60 32 Z\" fill=\"#22c55e\"/><path d=\"M32 32 L60 32 A28 28 0 0 1 32 60 Z\" fill=\"#f59e0b\"/><path d=\"M32 32 L32 60 A28 28 0 0 1 4 32 Z\" fill=\"#ef4444\"/><path d=\"M32 32 L4 32 A28 28 0 0 1 32 4 Z\" fill=\"#a855f7\"/></svg>",
+      "level": "andy",
+      "def": "Having the right amount of each food group.",
+      "ex": "A balanced plate has vegetables, grains, protein and fruit."
+    },
+    {
+      "id": "energy",
+      "en": "energy",
+      "vi": "năng lượng",
+      "pic": "⚡",
+      "level": "andy",
+      "def": "The power your body needs to move, grow and think.",
+      "ex": "Rice gives me energy, and sleep gives me energy too."
+    },
+    {
+      "id": "earthquake",
+      "en": "earthquake",
+      "vi": "động đất",
+      "pic": "🫨",
+      "level": "andy",
+      "def": "When the ground shakes because big pieces of the Earth move.",
+      "ex": "Our jelly tower fell down in the earthquake."
+    },
+    {
+      "id": "sunscreen",
+      "en": "sunscreen",
+      "vi": "kem chống nắng",
+      "pic": "🧴",
+      "level": "andy",
+      "def": "A cream that protects your skin from the sun.",
+      "ex": "I put on sunscreen before I play outside."
+    },
+    {
+      "id": "habitat",
+      "en": "habitat",
+      "vi": "môi trường sống",
+      "pic": "🏞️",
+      "level": "andy",
+      "def": "The natural home of an animal or a plant.",
+      "ex": "The rainforest is the habitat of monkeys and parrots."
+    },
+    {
+      "id": "rainforest",
+      "en": "rainforest",
+      "vi": "rừng mưa nhiệt đới",
+      "pic": "🌳",
+      "level": "andy",
+      "def": "A hot, wet forest with very tall trees.",
+      "ex": "It rains a lot in the rainforest."
+    },
+    {
+      "id": "brain",
+      "en": "brain",
+      "vi": "bộ não",
+      "pic": "🧠",
+      "level": "andy",
+      "def": "The part inside your head that thinks and controls your body.",
+      "ex": "My brain rests and grows when I sleep."
+    },
+    {
+      "id": "shadow",
+      "en": "shadow",
+      "vi": "cái bóng",
+      "pic": "👤",
+      "level": "andy",
+      "def": "A dark shape made when something blocks the light.",
+      "ex": "My hand made a dog shadow on the wall."
+    },
+    {
+      "id": "opaque",
+      "en": "opaque",
+      "vi": "chắn sáng (không cho ánh sáng đi qua)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 20 L14 24 L14 40 L6 44 Z\" fill=\"#facc15\"/><path d=\"M14 26 L30 18 M14 32 L30 32 M14 38 L30 46\" stroke=\"#fde047\" stroke-width=\"2\"/><rect x=\"30\" y=\"12\" width=\"8\" height=\"40\" fill=\"#78350f\"/><path d=\"M38 14 L60 6 L60 58 L38 50 Z\" fill=\"#475569\"/></svg>",
+      "level": "andy",
+      "def": "Light cannot go through it.",
+      "ex": "Card is opaque, so it makes a dark shadow."
+    },
+    {
+      "id": "pupil",
+      "en": "pupil",
+      "vi": "con ngươi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 32 Q32 6 60 32 Q32 58 4 32 Z\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.5\"/><circle cx=\"32\" cy=\"32\" r=\"13\" fill=\"#16a34a\"/><circle cx=\"32\" cy=\"32\" r=\"6\" fill=\"#0f172a\"/><circle cx=\"35\" cy=\"28\" r=\"2\" fill=\"#ffffff\"/></svg>",
+      "level": "andy",
+      "def": "The small black hole in the middle of your eye. Light goes in there.",
+      "ex": "My pupil got smaller in the bright light."
+    },
+    {
+      "id": "recycle",
+      "en": "recycle",
+      "vi": "tái chế",
+      "pic": "♻️",
+      "level": "andy",
+      "def": "Make old things into new things.",
+      "ex": "We recycle plastic bottles to help the planet."
+    },
+    {
+      "id": "eardrum",
+      "en": "eardrum",
+      "vi": "màng nhĩ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 26 H40 V38 H4 Z\" fill=\"#fcd9b6\" stroke=\"#b45309\" stroke-width=\"2\"/><ellipse cx=\"42\" cy=\"32\" rx=\"4\" ry=\"14\" fill=\"#f472b6\" stroke=\"#9d174d\" stroke-width=\"2\"/><path d=\"M50 22 q5 10 0 20 M56 18 q7 14 0 28\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A thin skin inside your ear. It moves when sound comes in.",
+      "ex": "Sound makes my eardrum vibrate."
+    },
+    {
+      "id": "carrot",
+      "en": "carrot",
+      "vi": "củ cà rốt",
+      "pic": "🥕",
+      "level": "amy",
+      "def": "An orange vegetable. Rabbits love it!",
+      "ex": "Crunch, crunch! I eat a carrot."
+    },
+    {
+      "id": "monkey",
+      "en": "monkey",
+      "vi": "con khỉ",
+      "pic": "🐒",
+      "level": "amy",
+      "def": "An animal that climbs trees in the rainforest.",
+      "ex": "The monkey jumps in the tree."
+    },
+    {
+      "id": "pillow",
+      "en": "pillow",
+      "vi": "cái gối",
+      "pic": "🛏️",
+      "level": "amy",
+      "def": "A soft thing for your head in bed.",
+      "ex": "Night night! My head is on the pillow."
+    },
+    {
+      "id": "glasses",
+      "en": "glasses",
+      "vi": "cái kính",
+      "pic": "👓",
+      "level": "amy",
+      "def": "We wear them on our eyes to see well.",
+      "ex": "Grandpa wears glasses."
+    },
+    {
+      "id": "bottle",
+      "en": "bottle",
+      "vi": "cái chai",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"26\" y=\"4\" width=\"12\" height=\"8\" rx=\"2\" fill=\"#2563eb\"/><path d=\"M27 12 H37 L44 24 V56 Q44 60 40 60 H24 Q20 60 20 56 V24 Z\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"2\"/><rect x=\"20\" y=\"32\" width=\"24\" height=\"12\" fill=\"#22c55e\"/></svg>",
+      "level": "amy",
+      "def": "We put water or milk in it.",
+      "ex": "Put the bottle in the bin."
+    },
+    {
+      "id": "drum",
+      "en": "drum",
+      "vi": "cái trống",
+      "pic": "🥁",
+      "level": "amy",
+      "def": "You hit it and it goes boom, boom!",
+      "ex": "Boom, boom! I play the drum."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "What we learnt this time",
+      "paras": [
+        "A balanced plate gives us energy. In an earthquake, the ground shakes, so strong buildings keep people safe.",
+        "Sunscreen and shade protect our skin. The rainforest is the habitat of monkeys, parrots and sloths.",
+        "When we sleep, our brain rests and our body grows. An opaque thing blocks light and makes a shadow.",
+        "In bright light, our pupil gets smaller. We recycle bottles to help the planet. When the eardrum vibrates, we hear sounds."
+      ],
+      "fact": "Science fact: Real scientists repeat their experiments many times to check that the results are right – just like you today!"
+    },
+    "amy": {
+      "title": "My science show",
+      "paras": [
+        "I eat a carrot.",
+        "The monkey jumps.",
+        "Boom, boom! My drum!",
+        "Look at my show!"
+      ],
+      "fact": "Ba mẹ đưa các đồ vật quen (cà rốt, gối, kính, chai, trống…) và hỏi \"What's this?\" – Amy gọi tên và làm động tác. Khen con bằng tiếng Anh: \"Well done, scientist!\""
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Nine topics we learnt: food plate, earthquakes, skin, rainforest, sleep, light and shadows, eyes, recycling, ears\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fefce8\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">What we learnt this time: 9 topics</text><path d=\"M120 34 V222 M220 34 V222 M14 98 H326 M14 160 H326\" stroke=\"#fde68a\" stroke-width=\"2\" fill=\"none\"/><text x=\"70\" y=\"66\" text-anchor=\"middle\" font-size=\"24\" font-family=\"sans-serif\" fill=\"#000000\">🥗</text><text x=\"70\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">Food plate</text><text x=\"170\" y=\"66\" text-anchor=\"middle\" font-size=\"24\" font-family=\"sans-serif\" fill=\"#000000\">🫨</text><text x=\"170\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">Earthquakes</text><text x=\"270\" y=\"66\" text-anchor=\"middle\" font-size=\"24\" font-family=\"sans-serif\" fill=\"#000000\">🧴</text><text x=\"270\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#c2410c\">Skin</text><text x=\"70\" y=\"128\" text-anchor=\"middle\" font-size=\"24\" font-family=\"sans-serif\" fill=\"#000000\">🐒</text><text x=\"70\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">Rainforest</text><text x=\"170\" y=\"128\" text-anchor=\"middle\" font-size=\"24\" font-family=\"sans-serif\" fill=\"#000000\">😴</text><text x=\"170\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#4338ca\">Sleep</text><text x=\"270\" y=\"128\" text-anchor=\"middle\" font-size=\"24\" font-family=\"sans-serif\" fill=\"#000000\">🔦</text><text x=\"270\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">Light & shadows</text><text x=\"70\" y=\"190\" text-anchor=\"middle\" font-size=\"24\" font-family=\"sans-serif\" fill=\"#000000\">👁️</text><text x=\"70\" y=\"212\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0e7490\">Eyes</text><text x=\"170\" y=\"190\" text-anchor=\"middle\" font-size=\"24\" font-family=\"sans-serif\" fill=\"#000000\">♻️</text><text x=\"170\" y=\"212\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">Recycling</text><text x=\"270\" y=\"190\" text-anchor=\"middle\" font-size=\"24\" font-family=\"sans-serif\" fill=\"#000000\">👂</text><text x=\"270\" y=\"212\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be185d\">Ears</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you do your favourite experiment again, will you get the same result? Guess first, then test!",
+      "Compare: which topic was the most surprising – the earthquake tower, the shadows or the cup telephone? Why?",
+      "Explain: why do we need sunscreen, sleep and a balanced plate to stay healthy? Because …"
+    ],
+    "amy": [
+      "Monkey or carrot? Which one can jump?",
+      "Show me your favourite! What is it?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "carrot",
+          "monkey",
+          "pillow",
+          "glasses",
+          "bottle",
+          "drum"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the monkeys!",
+        "vi": "Chạm vỡ bong bóng có con khỉ",
+        "target": "monkey",
+        "others": [
+          "🥕",
+          "🦜",
+          "🐸",
+          "👓",
+          "🥁"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "carrot",
+          "monkey",
+          "glasses",
+          "drum"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Eat it or bin it?",
+        "vi": "Kéo hình vào giỏ ĂN ĐƯỢC hoặc BỎ THÙNG TÁI CHẾ",
+        "cats": [
+          {
+            "id": "eat",
+            "label": "eat it",
+            "pic": "🍽️"
+          },
+          {
+            "id": "bin",
+            "label": "recycle it",
+            "pic": "♻️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🥕",
+            "label": "carrot",
+            "cat": "eat"
+          },
+          {
+            "pic": "🐟",
+            "label": "fish",
+            "cat": "eat"
+          },
+          {
+            "pic": "🥚",
+            "label": "egg",
+            "cat": "eat"
+          },
+          {
+            "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"26\" y=\"4\" width=\"12\" height=\"8\" rx=\"2\" fill=\"#2563eb\"/><path d=\"M27 12 H37 L44 24 V56 Q44 60 40 60 H24 Q20 60 20 56 V24 Z\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"2\"/><rect x=\"20\" y=\"32\" width=\"24\" height=\"12\" fill=\"#22c55e\"/></svg>",
+            "label": "bottle",
+            "cat": "bin"
+          },
+          {
+            "pic": "🥫",
+            "label": "can",
+            "cat": "bin"
+          },
+          {
+            "pic": "📦",
+            "label": "box",
+            "cat": "bin"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🫨",
+            "say": "Earthquake! Shake, shake, shake!"
+          },
+          {
+            "pic": "👒",
+            "say": "Put on your sun hat!"
+          },
+          {
+            "pic": "🐒",
+            "say": "Jump like a monkey!"
+          },
+          {
+            "pic": "🥱",
+            "say": "Yawn and sleep on your pillow."
+          },
+          {
+            "pic": "👁️",
+            "say": "Blink your eyes!"
+          },
+          {
+            "pic": "🥁",
+            "say": "Play the drum! Boom, boom!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "balanced",
+          "energy",
+          "earthquake",
+          "sunscreen",
+          "habitat",
+          "rainforest",
+          "brain",
+          "shadow",
+          "opaque",
+          "pupil",
+          "recycle",
+          "eardrum"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Be a scientist",
+        "vi": "Chạm theo đúng thứ tự làm thí nghiệm như nhà khoa học",
+        "steps": [
+          {
+            "pic": "🤔",
+            "t": "Ask a question."
+          },
+          {
+            "pic": "💭",
+            "t": "Predict: guess what will happen."
+          },
+          {
+            "pic": "🧪",
+            "t": "Do the experiment."
+          },
+          {
+            "pic": "👀",
+            "t": "Watch and measure carefully."
+          },
+          {
+            "pic": "📝",
+            "t": "Write down your results."
+          },
+          {
+            "pic": "🎤",
+            "t": "Tell everyone what you found."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ plate has vegetables, grains, protein and fruit.",
+            "a": "balanced"
+          },
+          {
+            "s": "In an ___ , the ground shakes.",
+            "a": "earthquake"
+          },
+          {
+            "s": "Put on ___ to protect your skin from the sun.",
+            "a": "sunscreen"
+          },
+          {
+            "s": "The rainforest is the ___ of monkeys and parrots.",
+            "a": "habitat"
+          },
+          {
+            "s": "Card is ___ , so light cannot go through it.",
+            "a": "opaque"
+          },
+          {
+            "s": "In bright light, your ___ gets smaller.",
+            "a": "pupil"
+          },
+          {
+            "s": "We ___ plastic bottles to help the planet.",
+            "a": "recycle"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Science quiz",
+        "vi": "Đố vui tất cả chủ đề: Đúng hay sai?",
+        "items": [
+          {
+            "s": "Sleep helps your brain rest and your body grow.",
+            "a": true,
+            "why": "Children grow and their brains sort what they learnt while they sleep."
+          },
+          {
+            "s": "Light can go through an opaque thing.",
+            "a": false,
+            "why": "Opaque things block light, so they make a shadow."
+          },
+          {
+            "s": "Sound is made when things vibrate.",
+            "a": true,
+            "why": "A drum, a bell and your voice all vibrate."
+          },
+          {
+            "s": "Your pupil gets bigger in bright sunlight.",
+            "a": false,
+            "why": "It gets smaller to let in less light. It gets bigger in the dark."
+          },
+          {
+            "s": "Sunscreen and shade protect your skin from sunburn.",
+            "a": true,
+            "why": "They stop too much sunlight reaching your skin."
+          },
+          {
+            "s": "We should put plastic bottles in the rubbish with food.",
+            "a": false,
+            "why": "Clean bottles go in the recycling bin, so they can become new things."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Body or planet?",
+        "vi": "Từ này thuộc chủ đề cơ thể (Little Doctor) hay Trái Đất – thiên nhiên?",
+        "cats": [
+          {
+            "id": "body",
+            "label": "my body",
+            "pic": "🩺"
+          },
+          {
+            "id": "earth",
+            "label": "Earth & nature",
+            "pic": "🌍"
+          }
+        ],
+        "items": [
+          {
+            "pic": "👂",
+            "label": "eardrum",
+            "cat": "body"
+          },
+          {
+            "pic": "👁️",
+            "label": "pupil",
+            "cat": "body"
+          },
+          {
+            "pic": "🧠",
+            "label": "brain",
+            "cat": "body"
+          },
+          {
+            "pic": "🧴",
+            "label": "sunscreen for skin",
+            "cat": "body"
+          },
+          {
+            "pic": "🫨",
+            "label": "earthquake",
+            "cat": "earth"
+          },
+          {
+            "pic": "🌳",
+            "label": "rainforest",
+            "cat": "earth"
+          },
+          {
+            "pic": "🦥",
+            "label": "sloth habitat",
+            "cat": "earth"
+          },
+          {
+            "pic": "♻️",
+            "label": "recycling",
+            "cat": "earth"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "earthquake",
+          "sunscreen",
+          "shadow",
+          "pupil",
+          "recycle",
+          "eardrum"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "shadow",
+          "brain",
+          "pupil",
+          "recycle",
+          "habitat",
+          "energy",
+          "balanced",
+          "eardrum"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Science show",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–40 phút",
+    "materials": [
+      "Đồ dùng của thí nghiệm mà con chọn (xem các bài 08–16/12)",
+      "Ví dụ: đèn pin + bìa (bóng), 2 cốc giấy + dây len (điện thoại), khay thạch + tăm + kẹo dẻo (động đất), gương + đèn pin (con ngươi), chai nhựa + hộp giấy (đồ chơi tái chế)",
+      "1 tờ giấy to làm bảng \"Science show\" và bút màu",
+      "Thước dây hoặc thước kẻ, giấy ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Choose one favourite experiment: food plate, jelly earthquake, sun print, rainforest mask, bedtime clock, shadow puppets, pupil watch, recycled toy or cup telephone.",
+        "vi": "Chọn 1 thí nghiệm yêu thích: đĩa ăn cân bằng, động đất trên thạch, in hình bằng nắng, mặt nạ rừng mưa, đồng hồ giờ ngủ, rối bóng, quan sát con ngươi, đồ chơi tái chế hoặc điện thoại cốc giấy."
+      },
+      {
+        "en": "Get your materials ready and make a poster with the name of your experiment.",
+        "vi": "Chuẩn bị đồ dùng và làm 1 tấm bảng ghi tên thí nghiệm."
+      },
+      {
+        "en": "Tell the family your question and your prediction.",
+        "vi": "Nói cho cả nhà câu hỏi và dự đoán của con."
+      },
+      {
+        "en": "Do the experiment again. Use First, Then, Finally.",
+        "vi": "Làm lại thí nghiệm, vừa làm vừa nói First, Then, Finally."
+      },
+      {
+        "en": "Show your results and explain why with because.",
+        "vi": "Trình bày kết quả và giải thích bằng because."
+      },
+      {
+        "en": "Ask the audience one quiz question. Take a bow!",
+        "vi": "Đố khán giả 1 câu hỏi. Cúi chào!"
+      }
+    ],
+    "andyExtra": "Andy: làm lại thí nghiệm và đo lại 1 con số (ví dụ: chiều dài bóng khi đèn ở gần/xa, độ dài dây cốc giấy còn nghe rõ, số giây tháp đứng vững khi lắc). So sánh với kết quả lần trước trong bảng cũ: lớn hơn hay nhỏ hơn bao nhiêu? Vẽ biểu đồ cột đơn giản 2 cột (lần 1 – lần 2) trên tấm bảng.",
+    "amyExtra": "Amy: chọn 1 thứ thích nhất (rối bóng con khỉ, trống gạo, mặt nạ…), giơ lên và nói \"Look! A monkey!\"; làm trợ lý cho anh: cầm đèn pin, đếm \"one, two, three… go!\" và vỗ tay cuối buổi.",
+    "phrases": [
+      "My favourite experiment was ___ because ___ .",
+      "I predicted ___ , and I found that ___ .",
+      "This time the result was ___ than last time."
+    ],
+    "safety": "Ba mẹ ngồi cùng suốt buổi diễn. Chỉ làm lại các thí nghiệm đã làm an toàn trước đó; vật nhọn (kéo, dùi lỗ) do ba mẹ làm. Không nhìn thẳng vào đèn pin hoặc Mặt Trời. Đồ nhỏ (gạo, tăm, kẹo dẻo) – không để Amy cho vào miệng, mũi, tai. Thí nghiệm in hình bằng nắng: chỉ ra nắng ngắn, đội mũ.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about all my science topics again, and this is my science show.",
+      "My favourite discovery was how we hear.",
+      "Every sound starts when something vibrates.",
+      "First, I made a cup telephone with two cups and a long string.",
+      "Then, I made the string tight and talked into the cup.",
+      "Finally, my sister heard me because the sound travelled along the string to her eardrum.",
+      "When the string was loose, she couldn't hear me.",
+      "I also remember that sunscreen protects our skin and opaque things make shadows.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about monkeys and drums.",
+      "This is my monkey mask.",
+      "The monkey jumps!",
+      "Boom, boom! My drum!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: The Sun: Our star (Space Explorer) — Mặt Trời: làm lò nướng năng lượng mặt trời từ hộp pizza (có người lớn)",
+  "plan": [],
+  "log": []
+}

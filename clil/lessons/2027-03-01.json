@@ -1,0 +1,611 @@
+{
+  "date": "2027-03-01",
+  "dayLabel": "Thứ Hai · 01/03/2027",
+  "strand": "Young Engineer",
+  "topic": "Bridges",
+  "topicVi": "Những cây cầu",
+  "session": "1 buổi",
+  "bigQuestion": "How do bridges stay strong?",
+  "bigQuestionVi": "Vì sao những cây cầu lại vững chắc như vậy?",
+  "clil": {
+    "content": "Cầu phải đủ chắc (strong) để chịu tải trọng (load) – người, xe, tàu. Cầu dầm (beam) là một thanh phẳng gác lên 2 trụ: dầm dài và mỏng sẽ võng ở giữa. Cầu vòm (arch) đẩy sức nặng sang hai bên xuống đất nên rất chắc. Hình tam giác không bị méo khi bị ép nên kỹ sư dùng nhiều tam giác (giàn – truss). Gấp giấy thành nếp zig-zag hoặc cuộn thành ống làm giấy cứng hơn nhiều. Kỹ sư luôn thử nghiệm (test) trước khi cho xe đi.",
+    "communication": "The folded paper bridge is stronger than the flat one. / My bridge held 25 coins. / Triangles are strong because their shape does not change.",
+    "cognition": "Dự đoán cầu giấy giữ được bao nhiêu đồng xu; thử 3 kiểu cầu (phẳng, gấp zig-zag, có vòm), đếm và ghi bảng; so sánh và xếp hạng; giải thích vì sao gấp giấy làm cầu chắc hơn; phân loại vật liệu tốt / không tốt để làm cầu.",
+    "culture": "Việt Nam có nhiều cây cầu nổi tiếng: cầu Long Biên (Hà Nội) làm bằng những giàn thép hình tam giác, hơn 120 tuổi; cầu Rồng (Đà Nẵng) có vòm thép hình con rồng; cầu Cần Thơ treo bằng dây cáp; Chùa Cầu (Hội An) bằng gỗ. Ở quê, người dân còn đi cầu khỉ bằng tre."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Which shape makes a bridge strong?\" / \"Why do engineers test a bridge?\" Với Amy: hát bài cây cầu, hai người nắm tay giơ cao làm cầu cho con chui qua.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Bridges",
+        "q": "Dr Binocs bridges for kids"
+      },
+      {
+        "label": "SciShow Kids: Build a strong bridge",
+        "q": "SciShow Kids bridges engineering"
+      },
+      {
+        "label": "Crash Course Kids: Bridge engineering",
+        "q": "Crash Course Kids engineering bridges"
+      },
+      {
+        "label": "Bài hát London Bridge (cho Amy)",
+        "q": "London Bridge is falling down Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "The folded paper bridge is stronger than the flat paper bridge.",
+      "My bridge held 25 coins before it fell down.",
+      "Engineers use triangles because they are very strong."
+    ],
+    "amy": [
+      "A big bridge!",
+      "The car goes on the bridge.",
+      "The boat goes under."
+    ]
+  },
+  "words": [
+    {
+      "id": "bridge",
+      "en": "bridge",
+      "vi": "cây cầu",
+      "pic": "🌉",
+      "level": "both",
+      "ex": "The car goes over the bridge.",
+      "def": "It goes over a river or a road, so we can cross."
+    },
+    {
+      "id": "strong",
+      "en": "strong",
+      "vi": "chắc, khỏe",
+      "pic": "💪",
+      "level": "both",
+      "ex": "My folded bridge is very strong.",
+      "def": "It does not break easily. It can hold heavy things."
+    },
+    {
+      "id": "weak",
+      "en": "weak",
+      "vi": "yếu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"30\" width=\"14\" height=\"28\" fill=\"#a16207\"/><rect x=\"48\" y=\"30\" width=\"14\" height=\"28\" fill=\"#a16207\"/><path d=\"M14 30 Q32 52 50 30\" stroke=\"#e5e7eb\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"32\" cy=\"38\" r=\"4\" fill=\"#f59e0b\"/><path d=\"M28 12 l8 8 M36 12 l-8 8\" stroke=\"#ef4444\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The flat paper bridge is weak.",
+      "def": "It breaks or bends easily."
+    },
+    {
+      "id": "shape",
+      "en": "shape",
+      "vi": "hình dạng",
+      "pic": "🔷",
+      "level": "andy",
+      "ex": "A triangle is a strong shape.",
+      "def": "What something looks like on the outside: round, square, triangle…"
+    },
+    {
+      "id": "triangle",
+      "en": "triangle",
+      "vi": "hình tam giác",
+      "pic": "🔺",
+      "level": "andy",
+      "ex": "The bridge has lots of triangles.",
+      "def": "A shape with three sides and three corners."
+    },
+    {
+      "id": "arch",
+      "en": "arch",
+      "vi": "vòm, hình cung",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"22\" width=\"60\" height=\"6\" fill=\"#78716c\"/><path d=\"M6 58 Q32 4 58 58\" stroke=\"#b45309\" stroke-width=\"6\" fill=\"none\"/><rect x=\"2\" y=\"44\" width=\"60\" height=\"14\" fill=\"#93c5fd\"/></svg>",
+      "level": "andy",
+      "ex": "An arch pushes the load to the sides.",
+      "def": "A curved shape, like a rainbow."
+    },
+    {
+      "id": "beam",
+      "en": "beam",
+      "vi": "dầm (thanh ngang)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"24\" width=\"60\" height=\"7\" fill=\"#475569\"/><rect x=\"8\" y=\"31\" width=\"8\" height=\"27\" fill=\"#a8a29e\"/><rect x=\"48\" y=\"31\" width=\"8\" height=\"27\" fill=\"#a8a29e\"/><rect x=\"16\" y=\"46\" width=\"32\" height=\"12\" fill=\"#93c5fd\"/></svg>",
+      "level": "andy",
+      "ex": "A beam bridge is long and flat.",
+      "def": "A long flat bar. It lies across two supports."
+    },
+    {
+      "id": "load",
+      "en": "load",
+      "vi": "tải trọng, vật nặng",
+      "pic": "📦",
+      "level": "andy",
+      "ex": "Cars and trucks are the load on a bridge.",
+      "def": "The heavy things a bridge must hold."
+    },
+    {
+      "id": "engineer",
+      "en": "engineer",
+      "vi": "kỹ sư",
+      "pic": "👷",
+      "level": "andy",
+      "ex": "An engineer tests a bridge before people use it.",
+      "def": "A person who plans and builds bridges, machines and buildings."
+    },
+    {
+      "id": "test",
+      "en": "test",
+      "vi": "thử nghiệm",
+      "pic": "📋",
+      "level": "andy",
+      "ex": "Let's test the bridge with coins!",
+      "def": "Try something to see if it works."
+    },
+    {
+      "id": "river",
+      "en": "river",
+      "vi": "dòng sông",
+      "pic": "🏞️",
+      "level": "amy",
+      "ex": "The bridge goes over the river.",
+      "def": "Water that moves across the land to the sea."
+    },
+    {
+      "id": "car",
+      "en": "car",
+      "vi": "xe ô tô",
+      "pic": "🚗",
+      "level": "amy",
+      "ex": "The car goes on the bridge.",
+      "def": "It has four wheels. We ride in it."
+    },
+    {
+      "id": "paper",
+      "en": "paper",
+      "vi": "giấy",
+      "pic": "📄",
+      "level": "amy",
+      "ex": "Fold the paper!",
+      "def": "We write and draw on it."
+    },
+    {
+      "id": "boat",
+      "en": "boat",
+      "vi": "con thuyền",
+      "pic": "⛵",
+      "level": "amy",
+      "ex": "The boat goes under the bridge.",
+      "def": "It goes on the water."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Strong bridges",
+      "paras": [
+        "An engineer plans bridges. A bridge must be strong, so it can hold a heavy load, like cars and trucks.",
+        "A flat beam bridge is simple. But a long, thin beam is weak. It bends in the middle.",
+        "An arch pushes the load out to the sides and into the ground. Triangles are strong too, because their shape does not change.",
+        "Engineers test bridges before people use them. Today you can test a paper bridge!"
+      ],
+      "fact": "Science fact: Long Biên Bridge in Hà Nội is made of steel triangles. It is more than 120 years old!"
+    },
+    "amy": {
+      "title": "Over the bridge",
+      "paras": [
+        "Look! A bridge.",
+        "The car goes on the bridge.",
+        "The boat goes under the bridge.",
+        "The bridge is strong!"
+      ],
+      "fact": "Cho Amy lấy sách và 1 tờ giấy làm cầu, rồi cho xe đồ chơi chạy qua \"on the bridge\" và thuyền giấy đi \"under the bridge\"; ba mẹ nói to on / under khi con làm."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Three bridge types: beam, arch and truss, each holding a load\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Three kinds of bridges</text><text x=\"170\" y=\"36\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0c4a6e\">Which shape holds the load best?</text><rect x=\"10\" y=\"150\" width=\"100\" height=\"30\" fill=\"#93c5fd\"/><rect x=\"10\" y=\"120\" width=\"18\" height=\"60\" fill=\"#a16207\"/><rect x=\"92\" y=\"120\" width=\"18\" height=\"60\" fill=\"#a16207\"/><rect x=\"10\" y=\"114\" width=\"100\" height=\"6\" fill=\"#475569\"/><path d=\"M60 62 V108 M55 101 L60 108 L65 101\" stroke=\"#dc2626\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#dc2626\">load</text><text x=\"60\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">beam bridge</text><text x=\"60\" y=\"212\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#475569\">bends in the middle</text><rect x=\"134\" y=\"150\" width=\"72\" height=\"30\" fill=\"#93c5fd\"/><rect x=\"120\" y=\"120\" width=\"14\" height=\"60\" fill=\"#a16207\"/><rect x=\"206\" y=\"120\" width=\"14\" height=\"60\" fill=\"#a16207\"/><path d=\"M134 180 Q170 110 206 180\" stroke=\"#b45309\" stroke-width=\"6\" fill=\"none\"/><rect x=\"120\" y=\"114\" width=\"100\" height=\"6\" fill=\"#475569\"/><path d=\"M170 62 V108 M165 101 L170 108 L175 101\" stroke=\"#dc2626\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"170\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#dc2626\">load</text><text x=\"170\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">arch bridge</text><text x=\"170\" y=\"212\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#475569\">pushes to the sides</text><rect x=\"244\" y=\"150\" width=\"72\" height=\"30\" fill=\"#93c5fd\"/><rect x=\"230\" y=\"120\" width=\"14\" height=\"60\" fill=\"#a16207\"/><rect x=\"316\" y=\"120\" width=\"14\" height=\"60\" fill=\"#a16207\"/><rect x=\"230\" y=\"114\" width=\"100\" height=\"6\" fill=\"#475569\"/><path d=\"M236 114 L252 88 L268 114 L284 88 L300 114 L316 88 L324 114 M252 88 H316\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M284 62 V84 M279 77 L284 84 L289 77\" stroke=\"#dc2626\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"284\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#dc2626\">load</text><text x=\"280\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">truss bridge</text><text x=\"280\" y=\"212\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#475569\">triangles stay strong</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: how many coins can a flat piece of paper hold between two piles of books? And a folded one? Guess first!",
+      "Compare: which is stronger – a flat paper bridge or a zig-zag folded bridge? How many more coins?",
+      "Explain: why do engineers put lots of triangles in bridges? Because …"
+    ],
+    "amy": [
+      "Where is the car? On the bridge or under the bridge?",
+      "Is your paper bridge strong? Push it!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "bridge",
+          "river",
+          "car",
+          "paper",
+          "boat",
+          "strong"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the cars!",
+        "vi": "Chạm vỡ bong bóng có xe ô tô",
+        "target": "car",
+        "others": [
+          "🌉",
+          "📄",
+          "⛵",
+          "🚲",
+          "🏞️"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "bridge",
+          "river",
+          "car",
+          "boat"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "On or under the bridge?",
+        "vi": "Kéo hình: đi TRÊN cầu hay đi DƯỚI cầu?",
+        "cats": [
+          {
+            "id": "on",
+            "label": "on the bridge",
+            "pic": "🌉"
+          },
+          {
+            "id": "under",
+            "label": "under the bridge",
+            "pic": "🌊"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🚗",
+            "label": "car",
+            "cat": "on"
+          },
+          {
+            "pic": "🚲",
+            "label": "bike",
+            "cat": "on"
+          },
+          {
+            "pic": "🚌",
+            "label": "bus",
+            "cat": "on"
+          },
+          {
+            "pic": "⛵",
+            "label": "boat",
+            "cat": "under"
+          },
+          {
+            "pic": "🐟",
+            "label": "fish",
+            "cat": "under"
+          },
+          {
+            "pic": "🚢",
+            "label": "ship",
+            "cat": "under"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🌉",
+            "say": "Make a bridge with your body!"
+          },
+          {
+            "pic": "🚗",
+            "say": "Drive your car! Vroom, vroom!"
+          },
+          {
+            "pic": "🚶",
+            "say": "Walk over the bridge!"
+          },
+          {
+            "pic": "⛵",
+            "say": "Row, row, row your boat!"
+          },
+          {
+            "pic": "💪",
+            "say": "Show me strong arms!"
+          },
+          {
+            "pic": "📄",
+            "say": "Fold the paper. Good job!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "bridge",
+          "strong",
+          "weak",
+          "shape",
+          "triangle",
+          "arch",
+          "beam",
+          "load",
+          "engineer",
+          "test"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Test a paper bridge",
+        "vi": "Chạm theo đúng thứ tự làm thử thách cầu giấy",
+        "steps": [
+          {
+            "pic": "📚",
+            "t": "Make two piles of books, 20 cm apart."
+          },
+          {
+            "pic": "📄",
+            "t": "Put a flat paper beam across the gap."
+          },
+          {
+            "pic": "🪙",
+            "t": "Put coins on the middle, one by one."
+          },
+          {
+            "pic": "📝",
+            "t": "Count the coins when the bridge falls. Write the number."
+          },
+          {
+            "pic": "🪗",
+            "t": "Fold a new paper into a zig-zag and test again."
+          },
+          {
+            "pic": "🏆",
+            "t": "Compare: which bridge was the strongest?"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ has three sides.",
+            "a": "triangle"
+          },
+          {
+            "s": "An ___ pushes the load to the sides.",
+            "a": "arch"
+          },
+          {
+            "s": "A flat ___ bridge bends in the middle.",
+            "a": "beam"
+          },
+          {
+            "s": "The cars and trucks are the ___ .",
+            "a": "load"
+          },
+          {
+            "s": "An ___ plans and builds bridges.",
+            "a": "engineer"
+          },
+          {
+            "s": "The flat paper bridge is ___ .",
+            "a": "weak"
+          },
+          {
+            "s": "Let's ___ the bridge with coins.",
+            "a": "test"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Engineer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Triangles are a strong shape for bridges.",
+            "a": true,
+            "why": "A triangle does not change shape when you push it."
+          },
+          {
+            "s": "A long, thin beam bridge never bends.",
+            "a": false,
+            "why": "It bends in the middle when the load is heavy."
+          },
+          {
+            "s": "An arch pushes the load to the sides and into the ground.",
+            "a": true,
+            "why": "That is why old stone arch bridges can stand for hundreds of years."
+          },
+          {
+            "s": "Folded paper is stronger than flat paper.",
+            "a": true,
+            "why": "The folds make the paper stiff, so it bends less."
+          },
+          {
+            "s": "Engineers build bridges and never test them.",
+            "a": false,
+            "why": "They test them carefully so people are safe."
+          },
+          {
+            "s": "Long Biên Bridge in Hà Nội has lots of steel triangles.",
+            "a": true,
+            "why": "It is a truss bridge made of steel."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Good or bad for a bridge?",
+        "vi": "Vật liệu này TỐT hay KHÔNG TỐT để làm cầu thật?",
+        "cats": [
+          {
+            "id": "good",
+            "label": "good for a bridge",
+            "pic": "✅"
+          },
+          {
+            "id": "bad",
+            "label": "bad for a bridge",
+            "pic": "❌"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🔩",
+            "label": "steel",
+            "cat": "good"
+          },
+          {
+            "pic": "🪨",
+            "label": "stone",
+            "cat": "good"
+          },
+          {
+            "pic": "🧱",
+            "label": "bricks",
+            "cat": "good"
+          },
+          {
+            "pic": "🪵",
+            "label": "wood",
+            "cat": "good"
+          },
+          {
+            "pic": "📄",
+            "label": "paper",
+            "cat": "bad"
+          },
+          {
+            "pic": "🍮",
+            "label": "jelly",
+            "cat": "bad"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "bad"
+          },
+          {
+            "pic": "🍪",
+            "label": "biscuits",
+            "cat": "bad"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "bridge",
+          "triangle",
+          "arch",
+          "beam",
+          "load",
+          "engineer"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "bridge",
+          "strong",
+          "weak",
+          "shape",
+          "arch",
+          "beam",
+          "load",
+          "test"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Paper bridge challenge",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30 phút",
+    "materials": [
+      "4–5 tờ giấy A4",
+      "6–8 quyển sách (chia 2 chồng cao bằng nhau)",
+      "20–40 đồng xu cùng loại (hoặc cục tẩy, viên bi)",
+      "Băng dính",
+      "Thước kẻ, giấy và bút ghi kết quả",
+      "(Mở rộng) 1 xe ô tô đồ chơi nhỏ"
+    ],
+    "steps": [
+      {
+        "en": "Make two piles of books. Measure a 20 cm gap between them.",
+        "vi": "Xếp 2 chồng sách, đo khoảng cách giữa chúng 20 cm."
+      },
+      {
+        "en": "Bridge 1: put a flat sheet of paper across. Predict, then add coins one by one. Count.",
+        "vi": "Cầu 1: đặt tờ giấy phẳng ngang qua. Đoán trước, rồi đặt từng đồng xu. Đếm số xu đến khi cầu sập."
+      },
+      {
+        "en": "Bridge 2: fold a sheet into a zig-zag like a fan. Put it across and test again.",
+        "vi": "Cầu 2: gấp giấy zig-zag như cái quạt, đặt ngang qua và thử lại."
+      },
+      {
+        "en": "Bridge 3: bend a sheet into an arch under a flat sheet. Test again.",
+        "vi": "Cầu 3: uốn 1 tờ thành vòm đặt bên dưới tờ giấy phẳng, thử lại."
+      },
+      {
+        "en": "Compare your numbers. Which bridge is the strongest? Why?",
+        "vi": "So sánh các con số. Cầu nào chắc nhất? Vì sao?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 3 cột (Cầu / Đoán / Số xu thật). Tính cầu chắc nhất giữ nhiều hơn cầu phẳng bao nhiêu xu. Thử thêm: nới khoảng cách lên 30 cm – cầu zig-zag còn giữ được bao nhiêu xu? Tự thiết kế cầu thứ 4 (cuộn giấy thành ống, dán băng dính) và đặt tên cho cầu.",
+    "amyExtra": "Amy: đếm xu cùng anh \"one, two, three…\"; cho xe ô tô chạy trên cầu (on) và thuyền giấy đi dưới cầu (under); hô \"Strong bridge!\" khi cầu không sập.",
+    "phrases": [
+      "The flat bridge held ___ coins.",
+      "The zig-zag bridge held ___ coins.",
+      "The ___ bridge was the strongest."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Đồng xu nhỏ – không để Amy cho vào miệng, đếm và cất ngay sau khi chơi. Xếp chồng sách vững trên bàn hoặc sàn để không đổ vào tay chân.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about bridges.",
+      "A bridge must be strong to hold a heavy load.",
+      "A flat beam bridge is weak because it bends in the middle.",
+      "An arch pushes the load to the sides, and triangles are a strong shape.",
+      "I was an engineer and I made paper bridges.",
+      "I tested them with coins between two piles of books.",
+      "The flat bridge held ___ coins, but the zig-zag bridge held ___ coins.",
+      "The folded bridge was stronger because the folds stop it bending.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about bridges.",
+      "This is my paper bridge.",
+      "The car goes on the bridge.",
+      "It is strong!",
+      "Thank you!"
+    ]
+  },
+  "next": "Sweat and body temperature (Little Doctor) — Mồ hôi và thân nhiệt: thí nghiệm tay ướt / tay khô trước quạt",
+  "plan": [],
+  "log": []
+}

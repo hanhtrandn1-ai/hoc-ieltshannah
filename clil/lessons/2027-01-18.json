@@ -1,0 +1,612 @@
+{
+  "date": "2027-01-18",
+  "dayLabel": "Thứ Hai · 18/01/2027",
+  "strand": "Earth Scientist",
+  "topic": "Wind",
+  "topicVi": "Gió",
+  "session": "1 buổi",
+  "bigQuestion": "What is wind and what can it do?",
+  "bigQuestionVi": "Gió là gì và gió có thể làm được những gì?",
+  "clil": {
+    "content": "Gió là không khí đang chuyển động. Không khí ở khắp quanh ta – không nhìn thấy nhưng cảm nhận được (thổi vào tay, quạt). Mặt trời làm nóng mặt đất không đều: chỗ đất nóng làm không khí ấm bốc lên, không khí mát hơn tràn vào thế chỗ → tạo thành gió. Gió nhẹ (breeze) làm lá cây đung đưa; gió mạnh, bão (storm) có thể làm gãy cây. Gió có hướng (direction) – cờ, lá, chong chóng cho ta biết gió thổi từ đâu. Con người dùng gió: thả diều, phơi khô quần áo, thuyền buồm, cối xay gió ngày xưa và tua-bin gió (turbine) làm ra điện ngày nay.",
+    "communication": "When I blew harder, the pinwheel turned faster. / A strong wind is faster than a gentle breeze. / The wind turns the turbine because the air pushes the blades.",
+    "cognition": "Dự đoán chong chóng quay nhanh hay chậm ở mỗi mức quạt; đếm số vòng quay/đếm giây và ghi bảng; so sánh gió nhẹ – gió mạnh; giải thích vì sao gió làm quay chong chóng và tua-bin; phân loại việc gió làm có ích / gây hại.",
+    "culture": "Việt Nam có nhiều cánh đồng điện gió: tua-bin gió ven biển Bạc Liêu, Ninh Thuận, Bình Thuận. Mùa hè – thu, miền Trung hay có bão (typhoon), cả nhà nghe dự báo thời tiết để chuẩn bị. Trẻ em Việt Nam thả diều trên đê, trên cánh đồng vào mùa gió; chong chóng giấy là đồ chơi dân gian quen thuộc."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What is wind?\" / \"How can wind make electricity?\" Với Amy: hát bài gió và lắc lư như cây trong gió.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: What causes wind?",
+        "q": "Dr Binocs what causes wind"
+      },
+      {
+        "label": "SciShow Kids: Wind",
+        "q": "SciShow Kids where does wind come from"
+      },
+      {
+        "label": "Crash Course Kids / NatGeo Kids: Wind turbines",
+        "q": "how do wind turbines work for kids"
+      },
+      {
+        "label": "Bài hát gió (cho Amy)",
+        "q": "the wind blows song for kids nursery rhyme"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I blew harder, the pinwheel turned faster.",
+      "A storm is stronger than a gentle breeze.",
+      "The turbine turns because the wind pushes its blades."
+    ],
+    "amy": [
+      "Blow, blow!",
+      "The wind is here!",
+      "Fly, kite, fly!"
+    ]
+  },
+  "words": [
+    {
+      "id": "wind",
+      "en": "wind",
+      "vi": "gió",
+      "pic": "🌬️",
+      "level": "both",
+      "ex": "The wind is blowing the trees.",
+      "def": "Air that is moving."
+    },
+    {
+      "id": "air",
+      "en": "air",
+      "vi": "không khí",
+      "pic": "💨",
+      "level": "andy",
+      "ex": "Wind is moving air.",
+      "def": "It is all around us. We cannot see it, but we breathe it."
+    },
+    {
+      "id": "blow",
+      "en": "blow",
+      "vi": "thổi",
+      "pic": "😮‍💨",
+      "level": "both",
+      "ex": "Blow on the pinwheel and it turns.",
+      "def": "Push air out of your mouth, or move air like the wind."
+    },
+    {
+      "id": "breeze",
+      "en": "breeze",
+      "vi": "gió nhẹ, làn gió",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 22 Q20 14 34 22 T60 22 M4 36 Q18 30 30 36 T52 36\" stroke=\"#7dd3fc\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M40 46 Q50 38 58 44 Q50 54 40 46 Z\" fill=\"#22c55e\"/></svg>",
+      "level": "andy",
+      "ex": "A cool breeze comes from the sea.",
+      "def": "A light, gentle wind."
+    },
+    {
+      "id": "storm",
+      "en": "storm",
+      "vi": "cơn bão, giông",
+      "pic": "⛈️",
+      "level": "andy",
+      "ex": "The storm was so strong that a tree fell down.",
+      "def": "Very bad weather with strong wind and heavy rain."
+    },
+    {
+      "id": "kite",
+      "en": "kite",
+      "vi": "con diều",
+      "pic": "🪁",
+      "level": "both",
+      "ex": "My kite flies high when the wind is strong.",
+      "def": "A toy that flies in the wind on a long string."
+    },
+    {
+      "id": "windmill",
+      "en": "windmill",
+      "vi": "cối xay gió",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M26 62 L30 30 H34 L38 62 Z\" fill=\"#a16207\"/><path d=\"M32 30 L32 4 L38 6 L36 28 Z M32 30 L58 30 L56 36 L34 34 Z M32 30 L32 56 L26 54 L28 32 Z M32 30 L6 30 L8 24 L30 26 Z\" fill=\"#e5e7eb\" stroke=\"#475569\" stroke-width=\"1.5\"/><circle cx=\"32\" cy=\"30\" r=\"3\" fill=\"#475569\"/></svg>",
+      "level": "andy",
+      "ex": "Long ago, windmills used the wind to make flour.",
+      "def": "A building with big sails that the wind turns."
+    },
+    {
+      "id": "direction",
+      "en": "direction",
+      "vi": "hướng",
+      "pic": "🧭",
+      "level": "andy",
+      "ex": "The flag shows the direction of the wind.",
+      "def": "The way something moves: north, south, east or west."
+    },
+    {
+      "id": "strong",
+      "en": "strong",
+      "vi": "mạnh",
+      "pic": "💪",
+      "level": "andy",
+      "ex": "A strong wind makes the pinwheel turn faster.",
+      "def": "With a lot of power."
+    },
+    {
+      "id": "gentle",
+      "en": "gentle",
+      "vi": "nhẹ nhàng",
+      "pic": "🪶",
+      "level": "andy",
+      "ex": "A gentle wind moves the leaves slowly.",
+      "def": "Soft and not strong."
+    },
+    {
+      "id": "pinwheel",
+      "en": "pinwheel",
+      "vi": "chong chóng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"30\" y=\"30\" width=\"4\" height=\"32\" fill=\"#16a34a\"/><path d=\"M32 30 L32 4 L46 18 Z\" fill=\"#ef4444\"/><path d=\"M32 30 L58 30 L44 44 Z\" fill=\"#3b82f6\"/><path d=\"M32 30 L32 56 L18 42 Z\" fill=\"#eab308\"/><path d=\"M32 30 L6 30 L20 16 Z\" fill=\"#a855f7\"/><circle cx=\"32\" cy=\"30\" r=\"3\" fill=\"#1f2937\"/></svg>",
+      "level": "andy",
+      "ex": "I made a pinwheel with paper and a straw.",
+      "def": "A paper toy with blades that spin when air blows on it."
+    },
+    {
+      "id": "turbine",
+      "en": "turbine",
+      "vi": "tua-bin gió",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#bae6fd\"/><path d=\"M30 26 H34 L36 62 H28 Z\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1\"/><path d=\"M32 24 L30 2 L35 3 Z M32 24 L52 36 L49 40 Z M32 24 L12 36 L14 40 Z\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"1\"/><circle cx=\"32\" cy=\"24\" r=\"3\" fill=\"#64748b\"/></svg>",
+      "level": "andy",
+      "ex": "Wind turbines make electricity for our homes.",
+      "def": "A tall machine with blades. The wind turns it to make electricity."
+    },
+    {
+      "id": "fan",
+      "en": "fan",
+      "vi": "cái quạt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"29\" y=\"40\" width=\"6\" height=\"16\" fill=\"#64748b\"/><rect x=\"16\" y=\"54\" width=\"32\" height=\"6\" rx=\"3\" fill=\"#475569\"/><circle cx=\"32\" cy=\"26\" r=\"20\" fill=\"#e0f2fe\" stroke=\"#475569\" stroke-width=\"2.5\"/><path d=\"M32 26 Q30 12 38 10 Q40 20 32 26 Z M32 26 Q46 24 46 32 Q38 34 32 26 Z M32 26 Q34 40 26 40 Q24 32 32 26 Z M32 26 Q18 28 18 20 Q26 18 32 26 Z\" fill=\"#3b82f6\"/><circle cx=\"32\" cy=\"26\" r=\"3\" fill=\"#1e3a8a\"/></svg>",
+      "level": "amy",
+      "ex": "Turn on the fan. It's windy!",
+      "def": "It goes round and makes wind."
+    },
+    {
+      "id": "leaf",
+      "en": "leaf",
+      "vi": "chiếc lá",
+      "pic": "🍃",
+      "level": "amy",
+      "ex": "The wind blows the leaf.",
+      "def": "It is green. It grows on a tree."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "The invisible push",
+      "paras": [
+        "We cannot see air, but we can feel it. Wind is moving air.",
+        "The sun warms the land. Warm air goes up, and cool air moves in. That moving air is wind!",
+        "A gentle breeze moves the leaves. A strong storm can push down trees. A flag shows the direction of the wind.",
+        "Wind can help us. It flies a kite, turns a windmill and spins a turbine to make electricity."
+      ],
+      "fact": "Science fact: The strongest wind ever measured near the ground was over 400 km per hour – faster than a racing car!"
+    },
+    "amy": {
+      "title": "Hello, wind!",
+      "paras": [
+        "Blow, blow!",
+        "The wind blows the leaf.",
+        "The kite flies up!",
+        "The fan makes wind too."
+      ],
+      "fact": "Cho Amy thổi vào lòng bàn tay, đứng trước quạt và cầm chong chóng; mỗi lần ba mẹ nói \"Blow!\" để con thổi phù phù."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"The sun warms the land, warm air rises, cool air moves in to take its place: that moving air is wind, and it turns a pinwheel\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Wind is moving air</text><circle cx=\"60\" cy=\"60\" r=\"20\" fill=\"#facc15\"/><line x1=\"86\" y1=\"60\" x2=\"94\" y2=\"60\" stroke=\"#f59e0b\" stroke-width=\"3\"/><line x1=\"34\" y1=\"60\" x2=\"26\" y2=\"60\" stroke=\"#f59e0b\" stroke-width=\"3\"/><line x1=\"60\" y1=\"86\" x2=\"60\" y2=\"94\" stroke=\"#f59e0b\" stroke-width=\"3\"/><line x1=\"60\" y1=\"34\" x2=\"60\" y2=\"26\" stroke=\"#f59e0b\" stroke-width=\"3\"/><line x1=\"78.2\" y1=\"78.2\" x2=\"83.8\" y2=\"83.8\" stroke=\"#f59e0b\" stroke-width=\"3\"/><line x1=\"41.8\" y1=\"78.2\" x2=\"36.2\" y2=\"83.8\" stroke=\"#f59e0b\" stroke-width=\"3\"/><line x1=\"78.2\" y1=\"41.8\" x2=\"83.8\" y2=\"36.2\" stroke=\"#f59e0b\" stroke-width=\"3\"/><line x1=\"41.8\" y1=\"41.8\" x2=\"36.2\" y2=\"36.2\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"60\" y=\"108\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">sun</text><rect x=\"10\" y=\"180\" width=\"320\" height=\"38\" fill=\"#a3e635\"/><rect x=\"10\" y=\"180\" width=\"140\" height=\"38\" fill=\"#d97706\"/><text x=\"80\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">warm land</text><text x=\"250\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#365314\">cooler land</text><path d=\"M110 170 V126\" stroke=\"#ef4444\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M102 134 L110 124 L118 134\" stroke=\"#ef4444\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"120\" y=\"140\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">warm air rises</text><path d=\"M290 160 H170\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180 152 L170 160 L180 168\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"174\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">cool air moves in = wind</text><rect x=\"268\" y=\"96\" width=\"4\" height=\"60\" fill=\"#16a34a\"/><path d=\"M270 96 L270 70 L284 84 Z\" fill=\"#ef4444\"/><path d=\"M270 96 L296 96 L282 110 Z\" fill=\"#3b82f6\"/><path d=\"M270 96 L270 122 L256 108 Z\" fill=\"#eab308\"/><path d=\"M270 96 L244 96 L258 82 Z\" fill=\"#a855f7\"/><circle cx=\"270\" cy=\"96\" r=\"3\" fill=\"#1f2937\"/><text x=\"270\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">pinwheel spins</text><path d=\"M176 60 Q190 52 204 60 T232 60 M176 76 Q190 68 204 76 T232 76\" stroke=\"#7dd3fc\" stroke-width=\"3\" fill=\"none\"/><text x=\"204\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0369a1\">breeze</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: will your pinwheel turn faster with the fan on speed 1 or speed 3? Guess first!",
+      "Compare: how is a gentle breeze different from a storm?",
+      "Explain: why do people build wind turbines near the sea? Because …"
+    ],
+    "amy": [
+      "Blow on your hand! Can you feel the wind?",
+      "Is the kite up or down?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "wind",
+          "kite",
+          "blow",
+          "fan",
+          "leaf"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the kites!",
+        "vi": "Chạm vỡ bong bóng có con diều",
+        "target": "kite",
+        "others": [
+          "🍃",
+          "🌬️",
+          "☁️",
+          "🎈",
+          "☀️"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "wind",
+          "kite",
+          "fan",
+          "leaf"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Can the wind blow it?",
+        "vi": "Kéo hình vào giỏ GIÓ THỔI BAY hoặc KHÔNG BAY",
+        "cats": [
+          {
+            "id": "fly",
+            "label": "wind blows it",
+            "pic": "🌬️"
+          },
+          {
+            "id": "stay",
+            "label": "too heavy",
+            "pic": "🪨"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍃",
+            "label": "leaf",
+            "cat": "fly"
+          },
+          {
+            "pic": "🎈",
+            "label": "balloon",
+            "cat": "fly"
+          },
+          {
+            "pic": "🪶",
+            "label": "feather",
+            "cat": "fly"
+          },
+          {
+            "pic": "🪨",
+            "label": "rock",
+            "cat": "stay"
+          },
+          {
+            "pic": "🚗",
+            "label": "car",
+            "cat": "stay"
+          },
+          {
+            "pic": "🏠",
+            "label": "house",
+            "cat": "stay"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "😮‍💨",
+            "say": "Blow! Blow like the wind!"
+          },
+          {
+            "pic": "🌳",
+            "say": "Be a tree. Wave your arms in the wind!"
+          },
+          {
+            "pic": "🍃",
+            "say": "You are a leaf. Fly and fall down!"
+          },
+          {
+            "pic": "🪁",
+            "say": "Fly like a kite! Up, up, up!"
+          },
+          {
+            "pic": "🌀",
+            "say": "Spin round like a pinwheel!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "wind",
+          "air",
+          "blow",
+          "breeze",
+          "storm",
+          "kite",
+          "windmill",
+          "direction",
+          "strong",
+          "gentle",
+          "pinwheel",
+          "turbine"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a paper pinwheel",
+        "vi": "Chạm theo đúng thứ tự làm chong chóng",
+        "steps": [
+          {
+            "pic": "🟥",
+            "t": "Draw two lines from corner to corner on square paper."
+          },
+          {
+            "pic": "✂️",
+            "t": "Cut along each line, but stop before the middle."
+          },
+          {
+            "pic": "📄",
+            "t": "Fold every other point to the middle."
+          },
+          {
+            "pic": "📍",
+            "t": "An adult pushes a pin through the middle into the straw."
+          },
+          {
+            "pic": "😮‍💨",
+            "t": "Blow on it and watch it spin!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Wind is moving ___ .",
+            "a": "air"
+          },
+          {
+            "s": "A ___ is a gentle wind.",
+            "a": "breeze"
+          },
+          {
+            "s": "The ___ was so strong that a tree fell down.",
+            "a": "storm"
+          },
+          {
+            "s": "My ___ flies high on a long string.",
+            "a": "kite"
+          },
+          {
+            "s": "A flag shows the ___ of the wind.",
+            "a": "direction"
+          },
+          {
+            "s": "The wind turns a ___ to make electricity.",
+            "a": "turbine"
+          },
+          {
+            "s": "A ___ wind makes the pinwheel spin fast.",
+            "a": "strong"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Weather check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Wind is moving air.",
+            "a": true,
+            "why": "We cannot see air, but we can feel it when it moves."
+          },
+          {
+            "s": "Warm air goes down and cool air goes up.",
+            "a": false,
+            "why": "Warm air rises, and cool air moves in to take its place."
+          },
+          {
+            "s": "Wind turbines can make electricity.",
+            "a": true,
+            "why": "The wind turns the blades, and a machine inside makes electricity."
+          },
+          {
+            "s": "A breeze is stronger than a storm.",
+            "a": false,
+            "why": "A breeze is gentle. A storm has very strong wind."
+          },
+          {
+            "s": "A pinwheel spins faster in a strong wind.",
+            "a": true,
+            "why": "More moving air pushes the blades harder."
+          },
+          {
+            "s": "We can see the wind.",
+            "a": false,
+            "why": "We see what the wind moves, like leaves and kites, but not the air."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Helpful or harmful wind?",
+        "vi": "Gió làm việc CÓ ÍCH hay GÂY HẠI?",
+        "cats": [
+          {
+            "id": "help",
+            "label": "helpful",
+            "pic": "👍"
+          },
+          {
+            "id": "harm",
+            "label": "harmful",
+            "pic": "⚠️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🪁",
+            "label": "flies a kite",
+            "cat": "help"
+          },
+          {
+            "pic": "⛵",
+            "label": "moves a sailing boat",
+            "cat": "help"
+          },
+          {
+            "pic": "👕",
+            "label": "dries clothes",
+            "cat": "help"
+          },
+          {
+            "pic": "⚡",
+            "label": "turns turbines for electricity",
+            "cat": "help"
+          },
+          {
+            "pic": "🌳",
+            "label": "pushes trees down",
+            "cat": "harm"
+          },
+          {
+            "pic": "🏚️",
+            "label": "breaks roofs",
+            "cat": "harm"
+          },
+          {
+            "pic": "🌊",
+            "label": "makes huge waves",
+            "cat": "harm"
+          },
+          {
+            "pic": "🌪️",
+            "label": "tornado",
+            "cat": "harm"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "breeze",
+          "storm",
+          "windmill",
+          "pinwheel",
+          "turbine",
+          "direction"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "wind",
+          "air",
+          "blow",
+          "kite",
+          "storm",
+          "strong",
+          "gentle",
+          "breeze"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Paper pinwheel test",
+    "kind": "Làm thủ công",
+    "time": "30 phút",
+    "materials": [
+      "1 tờ giấy hình vuông 15 × 15 cm (giấy màu hoặc giấy bìa mỏng)",
+      "1 ghim mũ (đinh ghim có đầu tròn)",
+      "1 ống hút cứng (hoặc bút chì có cục tẩy ở đầu)",
+      "Kéo, thước kẻ, bút chì",
+      "Quạt điện (có 3 số)",
+      "Đồng hồ hoặc điện thoại bấm giờ, giấy bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Draw two lines from corner to corner on the square paper.",
+        "vi": "Kẻ 2 đường chéo nối các góc của tờ giấy vuông."
+      },
+      {
+        "en": "Cut along each line from the corner. Stop 2 cm before the middle.",
+        "vi": "Cắt theo đường chéo từ mỗi góc vào, dừng lại cách tâm 2 cm."
+      },
+      {
+        "en": "Fold every other point into the middle. Hold them with your finger.",
+        "vi": "Gập cách một mũi nhọn vào giữa tâm, giữ bằng ngón tay."
+      },
+      {
+        "en": "An adult pushes the pin through the middle and into the straw.",
+        "vi": "Người lớn đâm ghim qua tâm giấy và cắm vào ống hút."
+      },
+      {
+        "en": "Test it: blow gently, blow hard, then use the fan on speed 1, 2 and 3.",
+        "vi": "Thử: thổi nhẹ, thổi mạnh, rồi đặt trước quạt số 1, 2, 3."
+      },
+      {
+        "en": "Take it outside. Which direction does the wind come from?",
+        "vi": "Mang ra ngoài trời: gió thổi từ hướng nào tới?"
+      }
+    ],
+    "andyExtra": "Andy: đánh 1 chấm bút lên một cánh chong chóng để dễ đếm. Đếm số vòng quay trong 10 giây ở quạt số 1, 2, 3 (nhờ ba mẹ bấm giờ), ghi bảng và vẽ biểu đồ cột. Thử đứng cách quạt 50 cm và 1 m (đo bằng thước dây): xa hơn thì quay nhanh hay chậm?",
+    "amyExtra": "Amy: tô màu tờ giấy trước khi gấp; cầm chong chóng thổi \"blow, blow!\"; chạy quanh sân để chong chóng quay; nói \"wind!\" khi nó quay.",
+    "phrases": [
+      "On speed 3, my pinwheel turned ___ times in 10 seconds.",
+      "When I blew harder, the pinwheel turned ___ .",
+      "The wind comes from the ___ ."
+    ],
+    "safety": "Người lớn cầm kéo cắt phần khó và tự tay ghim đinh mũ; cất ghim ngay sau khi làm, không để Amy cầm ghim. Giữ ngón tay và tóc xa cánh quạt điện, không thò tay qua lồng quạt. Chạy chơi ngoài trời ở nơi bằng phẳng, tránh xa đường xe.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about wind.",
+      "Wind is moving air, and we cannot see it, but we can feel it.",
+      "The sun warms the land, warm air rises and cool air moves in – that is wind!",
+      "A gentle breeze moves the leaves, but a strong storm can push down trees.",
+      "I made a paper pinwheel with a square of paper and a straw.",
+      "When I blew harder, the pinwheel turned faster.",
+      "In front of the fan on speed 3, it turned more times than on speed 1.",
+      "Wind turbines use the wind to make electricity for our homes.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about wind.",
+      "Blow, blow!",
+      "The wind blows the leaf.",
+      "My pinwheel goes round and round!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Good bacteria: Yogurt helpers (Little Doctor) — cùng ba mẹ làm sữa chua tại nhà và kiểm tra sau 8 tiếng",
+  "plan": [],
+  "log": []
+}

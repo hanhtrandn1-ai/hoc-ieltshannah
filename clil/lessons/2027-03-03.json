@@ -1,0 +1,603 @@
+{
+  "date": "2027-03-03",
+  "dayLabel": "Thứ Tư · 03/03/2027",
+  "strand": "Young Engineer",
+  "topic": "Solids, liquids and gases",
+  "topicVi": "Chất rắn, lỏng, khí",
+  "session": "1 buổi",
+  "bigQuestion": "Is it a solid, a liquid or a gas?",
+  "bigQuestionVi": "Đây là chất rắn, chất lỏng hay chất khí?",
+  "clil": {
+    "content": "Mọi vật quanh ta có 3 trạng thái (state) chính: chất rắn giữ nguyên hình dạng (đá, cục nước đá, cái thìa); chất lỏng chảy được, rót được và có hình dạng của vật chứa (nước, sữa, nước ép); chất khí lan ra lấp đầy chỗ trống (không khí trong bóng bay, hơi nước). Nước có đủ cả 3 trạng thái: nước đá tan (melt) thành nước, nước sôi hóa thành hơi nước; hơi nước gặp lạnh lại thành giọt nước. Oobleck (bột năng/bột bắp + nước) rất lạ: bóp mạnh thì cứng như chất rắn, để yên thì chảy như chất lỏng.",
+    "communication": "Ice is a solid because it keeps its shape. / Water is a liquid, so we can pour it. / When I squeezed the oobleck, it felt like a solid.",
+    "cognition": "Phân loại đồ vật rắn / lỏng / khí; dự đoán oobleck sẽ thế nào khi đấm nhanh và khi ấn chậm; đong tỉ lệ bột – nước, quan sát và ghi kết quả; giải thích vì sao nước có thể thay đổi trạng thái.",
+    "culture": "Trong bếp Việt Nam có đủ 3 trạng thái: đá viên trong ly trà đá, nước mắm và nước canh, hơi nước bốc lên từ nồi cơm. Bột năng dùng nấu chè, làm trân châu – hôm nay mình dùng nó để làm oobleck. Kỹ sư cần biết vật liệu rắn hay lỏng để chọn đúng chất làm đường, cầu, ống nước."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Is ice a solid or a liquid?\" / \"What happens when water boils?\" Với Amy: hát bài về mưa và nước, cho con cầm cục đá lạnh và cốc nước.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: States of matter",
+        "q": "Dr Binocs states of matter solid liquid gas"
+      },
+      {
+        "label": "SciShow Kids: Solids, liquids, gases",
+        "q": "SciShow Kids solid liquid gas"
+      },
+      {
+        "label": "Oobleck experiment for kids",
+        "q": "oobleck experiment for kids solid or liquid"
+      },
+      {
+        "label": "Bài hát mưa và nước (cho Amy)",
+        "q": "Rain Rain Go Away Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Ice is a solid because it keeps its shape.",
+      "Water is a liquid, so we can pour it into a cup.",
+      "When I squeezed the oobleck, it felt harder than a liquid."
+    ],
+    "amy": [
+      "Ice is cold.",
+      "Pour the water!",
+      "Yummy juice!"
+    ]
+  },
+  "words": [
+    {
+      "id": "solid",
+      "en": "solid",
+      "vi": "chất rắn",
+      "pic": "🧱",
+      "level": "andy",
+      "ex": "Ice is a solid.",
+      "def": "A thing that keeps its own shape, like a rock or ice."
+    },
+    {
+      "id": "liquid",
+      "en": "liquid",
+      "vi": "chất lỏng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M16 10 L20 58 L44 58 L48 10 Z\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"2.5\"/><path d=\"M18.5 30 L20.7 56 L43.3 56 L45.5 30 Z\" fill=\"#38bdf8\"/><path d=\"M22 34 q10 -4 20 0\" stroke=\"#e0f2fe\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "Milk is a liquid.",
+      "def": "A thing that can flow and takes the shape of its cup."
+    },
+    {
+      "id": "gas",
+      "en": "gas",
+      "vi": "chất khí",
+      "pic": "💨",
+      "level": "andy",
+      "ex": "There is gas inside a balloon.",
+      "def": "A thing that spreads out to fill all the space, like air."
+    },
+    {
+      "id": "shape",
+      "en": "shape",
+      "vi": "hình dạng",
+      "pic": "🔷",
+      "level": "andy",
+      "ex": "A liquid takes the shape of its cup.",
+      "def": "What something looks like on the outside."
+    },
+    {
+      "id": "pour",
+      "en": "pour",
+      "vi": "rót, đổ",
+      "pic": "🫗",
+      "level": "andy",
+      "ex": "Pour the water into the bowl.",
+      "def": "Make a liquid flow out of a cup or bottle."
+    },
+    {
+      "id": "steam",
+      "en": "steam",
+      "vi": "hơi nước",
+      "pic": "♨️",
+      "level": "both",
+      "ex": "Steam comes out of the hot pot.",
+      "def": "The white cloud above very hot water."
+    },
+    {
+      "id": "ice",
+      "en": "ice",
+      "vi": "nước đá",
+      "pic": "🧊",
+      "level": "both",
+      "ex": "The ice melts in the sun.",
+      "def": "Water that is frozen. It is hard and cold."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "both",
+      "ex": "Water is a liquid.",
+      "def": "A clear liquid. We drink it."
+    },
+    {
+      "id": "change",
+      "en": "change",
+      "vi": "thay đổi, biến đổi",
+      "pic": "🔄",
+      "level": "andy",
+      "ex": "Ice can change into water.",
+      "def": "Become different."
+    },
+    {
+      "id": "state",
+      "en": "state",
+      "vi": "trạng thái",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"20\" width=\"18\" height=\"24\" fill=\"#e0f2fe\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"23\" y=\"20\" width=\"18\" height=\"24\" fill=\"#e0f2fe\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"44\" y=\"20\" width=\"18\" height=\"24\" fill=\"#e0f2fe\" stroke=\"#334155\" stroke-width=\"1.5\"/><g fill=\"#2563eb\"><circle cx=\"7\" cy=\"26\" r=\"2.5\"/><circle cx=\"15\" cy=\"26\" r=\"2.5\"/><circle cx=\"7\" cy=\"33\" r=\"2.5\"/><circle cx=\"15\" cy=\"33\" r=\"2.5\"/><circle cx=\"7\" cy=\"40\" r=\"2.5\"/><circle cx=\"15\" cy=\"40\" r=\"2.5\"/><circle cx=\"27\" cy=\"38\" r=\"2.5\"/><circle cx=\"33\" cy=\"40\" r=\"2.5\"/><circle cx=\"37\" cy=\"34\" r=\"2.5\"/><circle cx=\"29\" cy=\"31\" r=\"2.5\"/><circle cx=\"48\" cy=\"24\" r=\"2.5\"/><circle cx=\"58\" cy=\"30\" r=\"2.5\"/><circle cx=\"50\" cy=\"40\" r=\"2.5\"/></g></svg>",
+      "level": "andy",
+      "ex": "Water can be in three states.",
+      "def": "Solid, liquid or gas – the three main forms of things."
+    },
+    {
+      "id": "cup",
+      "en": "cup",
+      "vi": "cái cốc",
+      "pic": "🥤",
+      "level": "amy",
+      "ex": "Water in a cup.",
+      "def": "We drink from it."
+    },
+    {
+      "id": "juice",
+      "en": "juice",
+      "vi": "nước ép",
+      "pic": "🧃",
+      "level": "amy",
+      "ex": "I like orange juice.",
+      "def": "A sweet drink from fruit."
+    },
+    {
+      "id": "balloon",
+      "en": "balloon",
+      "vi": "bóng bay",
+      "pic": "🎈",
+      "level": "amy",
+      "ex": "Blow up the balloon!",
+      "def": "A toy we fill with air."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Solid, liquid or gas?",
+      "paras": [
+        "Things around us can be in three states: solid, liquid or gas.",
+        "A solid keeps its shape, like ice or a rock. A liquid can pour and takes the shape of its cup, like water or juice.",
+        "A gas spreads out to fill all the space, like the air in a balloon.",
+        "Water can change state. Ice melts into water. When water boils, it changes into a gas called water vapour."
+      ],
+      "fact": "Science fact: The white cloud above a kettle is called steam, but it is really tiny drops of water. Real water vapour is a gas, and we cannot see it!"
+    },
+    "amy": {
+      "title": "Ice and water",
+      "paras": [
+        "Ice is cold.",
+        "Ice is hard.",
+        "Water in a cup.",
+        "Pour, pour, pour!"
+      ],
+      "fact": "Cho Amy đặt 1 cục đá vào lòng bàn tay và xem nó tan thành nước; ba mẹ nói \"Ice… water!\". Sau đó cho con rót nước từ cốc này sang cốc khác và nói \"Pour!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Particles in ice, water and steam, with arrows for melt, freeze, boil and cool\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f8fafc\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Water can be a solid, a liquid or a gas</text><rect x=\"20\" y=\"60\" width=\"80\" height=\"80\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"96\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"36\" cy=\"112\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"36\" cy=\"128\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"52\" cy=\"96\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"52\" cy=\"112\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"52\" cy=\"128\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"68\" cy=\"96\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"68\" cy=\"112\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"68\" cy=\"128\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"84\" cy=\"96\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"84\" cy=\"112\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"84\" cy=\"128\" r=\"6\" fill=\"#2563eb\"/><text x=\"60\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">solid: ice</text><text x=\"60\" y=\"156\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">keeps its shape</text><rect x=\"130\" y=\"60\" width=\"80\" height=\"80\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><circle cx=\"144\" cy=\"128\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"158\" cy=\"130\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"174\" cy=\"128\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"190\" cy=\"130\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"200\" cy=\"118\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"150\" cy=\"115\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"166\" cy=\"116\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"182\" cy=\"114\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"194\" cy=\"104\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"160\" cy=\"104\" r=\"6\" fill=\"#2563eb\"/><text x=\"170\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">liquid: water</text><text x=\"170\" y=\"156\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">takes the cup's shape</text><rect x=\"240\" y=\"60\" width=\"80\" height=\"80\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><circle cx=\"254\" cy=\"74\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"300\" cy=\"80\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"276\" cy=\"100\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"256\" cy=\"126\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"306\" cy=\"126\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"286\" cy=\"122\" r=\"6\" fill=\"#2563eb\"/><text x=\"280\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">gas: water vapour</text><text x=\"280\" y=\"156\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">spreads out</text><path d=\"M103 92 H127 M120 87 L127 92 L120 97\" stroke=\"#dc2626\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"115\" y=\"84\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#dc2626\">melt</text><path d=\"M127 110 H103 M110 105 L103 110 L110 115\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"115\" y=\"124\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#2563eb\">freeze</text><path d=\"M213 92 H237 M230 87 L237 92 L230 97\" stroke=\"#dc2626\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"225\" y=\"84\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#dc2626\">boil</text><path d=\"M237 110 H213 M220 105 L213 110 L220 115\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"225\" y=\"124\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#2563eb\">cool</text><text x=\"170\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c2d12\">Oobleck is a puzzle!</text><text x=\"170\" y=\"202\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">Squeeze it fast: it feels solid.</text><text x=\"170\" y=\"217\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">Hold it gently: it flows like a liquid.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what will happen if you punch the oobleck fast? What if you push your finger in slowly? Guess first!",
+      "Compare: how are ice and water the same? How are they different?",
+      "Explain: why does an ice cube in your hand change into water? Because …"
+    ],
+    "amy": [
+      "Is ice hot or cold?",
+      "Can you pour the water? Show me!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "ice",
+          "water",
+          "steam",
+          "cup",
+          "juice",
+          "balloon"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the ice!",
+        "vi": "Chạm vỡ bong bóng có cục nước đá",
+        "target": "ice",
+        "others": [
+          "💧",
+          "🧃",
+          "🎈",
+          "🥤",
+          "🐟"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "ice",
+          "water",
+          "juice",
+          "balloon"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hard or runny?",
+        "vi": "Kéo hình vào giỏ CỨNG hoặc CHẢY ĐƯỢC",
+        "cats": [
+          {
+            "id": "hard",
+            "label": "hard",
+            "pic": "🧊"
+          },
+          {
+            "id": "runny",
+            "label": "runny",
+            "pic": "💧"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🪨",
+            "label": "rock",
+            "cat": "hard"
+          },
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "hard"
+          },
+          {
+            "pic": "🥄",
+            "label": "spoon",
+            "cat": "hard"
+          },
+          {
+            "pic": "🥛",
+            "label": "milk",
+            "cat": "runny"
+          },
+          {
+            "pic": "🧃",
+            "label": "juice",
+            "cat": "runny"
+          },
+          {
+            "pic": "🌊",
+            "label": "sea water",
+            "cat": "runny"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🧊",
+            "say": "Be ice! Stand still and hard!"
+          },
+          {
+            "pic": "💧",
+            "say": "Melt! Melt down to the floor!"
+          },
+          {
+            "pic": "🫗",
+            "say": "Pour the water!"
+          },
+          {
+            "pic": "🎈",
+            "say": "Blow up a big balloon! Pfff!"
+          },
+          {
+            "pic": "♨️",
+            "say": "Be steam! Float up high!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "solid",
+          "liquid",
+          "gas",
+          "shape",
+          "pour",
+          "steam",
+          "ice",
+          "water",
+          "change",
+          "state"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make oobleck",
+        "vi": "Chạm theo đúng thứ tự làm oobleck",
+        "steps": [
+          {
+            "pic": "🥣",
+            "t": "Put 1 cup of starch in a bowl."
+          },
+          {
+            "pic": "💧",
+            "t": "Add half a cup of water, a little at a time."
+          },
+          {
+            "pic": "🎨",
+            "t": "Add one drop of food colouring."
+          },
+          {
+            "pic": "🥄",
+            "t": "Mix slowly with your hands or a spoon."
+          },
+          {
+            "pic": "👊",
+            "t": "Tap it fast. It feels hard like a solid!"
+          },
+          {
+            "pic": "🫳",
+            "t": "Lift it up gently. It drips like a liquid!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A rock is a ___ .",
+            "a": "solid"
+          },
+          {
+            "s": "Milk is a ___ .",
+            "a": "liquid"
+          },
+          {
+            "s": "The air in a balloon is a ___ .",
+            "a": "gas"
+          },
+          {
+            "s": "A solid keeps its ___ .",
+            "a": "shape"
+          },
+          {
+            "s": "You can ___ water into a cup.",
+            "a": "pour"
+          },
+          {
+            "s": "Ice can ___ into water.",
+            "a": "change"
+          },
+          {
+            "s": "Solid, liquid or gas: each one is a ___ of matter.",
+            "a": "state"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Ice is a solid.",
+            "a": true,
+            "why": "It keeps its shape until it melts."
+          },
+          {
+            "s": "A liquid always keeps its own shape.",
+            "a": false,
+            "why": "A liquid takes the shape of its cup."
+          },
+          {
+            "s": "A gas spreads out to fill all the space.",
+            "a": true,
+            "why": "The air spreads out to fill the whole balloon."
+          },
+          {
+            "s": "Water can be a solid, a liquid and a gas.",
+            "a": true,
+            "why": "Ice, water and water vapour are all water."
+          },
+          {
+            "s": "When ice gets warm, it melts into water.",
+            "a": true,
+            "why": "Heat changes the solid into a liquid."
+          },
+          {
+            "s": "Oobleck feels hard when you push it slowly.",
+            "a": false,
+            "why": "It feels hard when you hit it fast. Slowly, it flows."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Solid or liquid?",
+        "vi": "Kéo vào CHẤT RẮN hoặc CHẤT LỎNG",
+        "cats": [
+          {
+            "id": "solid",
+            "label": "solid",
+            "pic": "🧱"
+          },
+          {
+            "id": "liquid",
+            "label": "liquid",
+            "pic": "💧"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🪨",
+            "label": "rock",
+            "cat": "solid"
+          },
+          {
+            "pic": "🧊",
+            "label": "ice cube",
+            "cat": "solid"
+          },
+          {
+            "pic": "🥄",
+            "label": "spoon",
+            "cat": "solid"
+          },
+          {
+            "pic": "🪙",
+            "label": "coin",
+            "cat": "solid"
+          },
+          {
+            "pic": "🥛",
+            "label": "milk",
+            "cat": "liquid"
+          },
+          {
+            "pic": "🧃",
+            "label": "juice",
+            "cat": "liquid"
+          },
+          {
+            "pic": "🍯",
+            "label": "honey",
+            "cat": "liquid"
+          },
+          {
+            "pic": "🌊",
+            "label": "sea water",
+            "cat": "liquid"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "solid",
+          "liquid",
+          "gas",
+          "steam",
+          "ice",
+          "pour"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "solid",
+          "liquid",
+          "gas",
+          "shape",
+          "pour",
+          "steam",
+          "ice",
+          "water"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Oobleck: solid or liquid?",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 cốc bột năng hoặc bột bắp",
+      "Khoảng 1/2 cốc nước",
+      "1–2 giọt màu thực phẩm (không bắt buộc)",
+      "1 cái khay hoặc bát to",
+      "Thìa, cốc đong",
+      "Khăn lau, áo cũ hoặc tạp dề",
+      "Giấy và bút ghi kết quả; (mở rộng) 1 viên nước đá, đồng hồ"
+    ],
+    "steps": [
+      {
+        "en": "Put 1 cup of starch in the tray. Add water a little at a time and mix.",
+        "vi": "Đổ 1 cốc bột năng vào khay, thêm nước từ từ và trộn."
+      },
+      {
+        "en": "Stop when it is thick. Predict: is it a solid or a liquid?",
+        "vi": "Dừng khi hỗn hợp sệt lại. Đoán: đây là chất rắn hay chất lỏng?"
+      },
+      {
+        "en": "Tap it fast with your finger. How does it feel?",
+        "vi": "Gõ nhanh bằng ngón tay. Con thấy thế nào?"
+      },
+      {
+        "en": "Push your finger in slowly. What happens now?",
+        "vi": "Ấn ngón tay vào thật chậm. Giờ thì sao?"
+      },
+      {
+        "en": "Squeeze some into a ball, then open your hand. Watch it drip!",
+        "vi": "Bóp một nắm thành viên tròn rồi mở tay ra – xem nó chảy xuống!"
+      }
+    ],
+    "andyExtra": "Andy: ghi lại tỉ lệ đã dùng (bao nhiêu thìa bột, bao nhiêu thìa nước). Kẻ bảng \"Việc làm / Đoán / Kết quả: giống rắn hay lỏng\" cho 4 thử nghiệm (gõ nhanh, ấn chậm, bóp viên, thả viên đá nhỏ lên mặt). Mở rộng: đặt 1 viên nước đá vào cốc, bấm giờ xem bao nhiêu phút thì tan hết – đá đổi từ trạng thái nào sang trạng thái nào?",
+    "amyExtra": "Amy: nhúng tay vào oobleck và nói \"hard!\" khi bóp, \"runny!\" khi chảy; cầm viên đá và nói \"Ice is cold!\"; rót nước từ cốc này sang cốc kia: \"Pour!\".",
+    "phrases": [
+      "When I tapped it fast, it felt like a ___ .",
+      "When I pushed slowly, it felt like a ___ .",
+      "Ice can change into ___ ."
+    ],
+    "safety": "Bột năng an toàn nhưng không ăn oobleck; Amy chơi khi có ba mẹ ngồi cạnh, không đưa tay lên mắt, miệng. Trải khay, mặc áo cũ, rửa tay sau khi chơi. KHÔNG đổ oobleck xuống bồn rửa hay toilet (dễ tắc ống) – để khô rồi bỏ vào thùng rác. Không dùng ấm nước sôi trong bài này.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about solids, liquids and gases.",
+      "A solid keeps its shape, like ice or a rock.",
+      "A liquid can pour and takes the shape of its cup, like water or juice.",
+      "A gas spreads out to fill the space, like the air in a balloon.",
+      "Water can change state: ice melts into water, and boiling water changes into a gas.",
+      "I made oobleck with starch and water.",
+      "When I tapped it fast, it felt like a solid.",
+      "When I pushed my finger in slowly, it flowed like a liquid!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about ice and water.",
+      "Ice is cold and hard.",
+      "Ice melts. Now it is water!",
+      "I pour the water.",
+      "Thank you!"
+    ]
+  },
+  "next": "Kitchen safety: Hot things (Little Doctor) — An toàn trong bếp: phân loại đồ nóng/lạnh và các bước sơ cứu bỏng bằng nước mát",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,638 @@
+{
+  "date": "2027-02-25",
+  "dayLabel": "Thứ Năm · 25/02/2027",
+  "strand": "Review & Science Show",
+  "topic": "Review day 8: Science show",
+  "topicVi": "Ngày ôn tập 8: Trình diễn khoa học",
+  "session": "1 buổi",
+  "bigQuestion": "What was your favourite discovery this time?",
+  "bigQuestionVi": "Lần này điều con khám phá thích nhất là gì?",
+  "clil": {
+    "content": "Ôn lại 9 chủ đề (16–24/02): mạch điện (pin – dây – bóng đèn thành vòng kín thì đèn sáng); bữa sáng năng lượng; âm thanh do rung động (nhiều nước trong cốc → âm trầm hơn); vận động giúp tim, phổi, cơ khỏe; nổi và chìm (hình dạng và không khí giúp thuyền nổi); tư thế đúng bảo vệ cột sống; áp suất không khí (không khí vô hình nhưng đẩy được vật); giọng nói (dây thanh quản rung); robot (cảm biến – chương trình – động cơ).",
+    "communication": "My favourite experiment was … because … / First I …, then I … / I predicted …, and I found that …",
+    "cognition": "Nhớ lại và phân loại từ vựng theo chủ đề (cơ thể / máy móc – lực); so sánh 2 thí nghiệm có cùng ý tưởng (rung động: cốc nước & dây thanh quản); giải thích kết quả bằng \"because\"; tự chọn, chuẩn bị và trình bày một thí nghiệm theo thứ tự: câu hỏi – dự đoán – làm – kết quả.",
+    "culture": "Trình diễn khoa học cho cả nhà như một nhà khoa học nhí: mời ông bà, ba mẹ làm khán giả, nói to rõ, cảm ơn người nghe. Các nhà khoa học thật cũng trình bày phát hiện của mình trước mọi người ở hội thảo khoa học."
+  },
+  "video": {
+    "note": "Ba mẹ cho con chọn 1 chủ đề con thích nhất, bấm ô tìm kiếm và chọn 1 video 3–6 phút để \"ôn bằng mắt\" trước buổi trình diễn. Dừng lại 2 lần hỏi: \"What do you remember about this?\" / \"Can you explain it in your own words?\" Với Amy: hát bài vận động và nhảy theo.",
+    "searches": [
+      {
+        "label": "Ôn lại: Mạch điện (Dr. Binocs)",
+        "q": "Dr Binocs electricity and circuits for kids"
+      },
+      {
+        "label": "Ôn lại: Âm thanh & rung động (SciShow Kids)",
+        "q": "SciShow Kids sound vibrations"
+      },
+      {
+        "label": "Ôn lại: Nổi và chìm (Crash Course Kids)",
+        "q": "Crash Course Kids float or sink"
+      },
+      {
+        "label": "Bài hát vận động (cho Amy)",
+        "q": "Walking Walking song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My favourite experiment was the balloon rocket because it was very fast.",
+      "When the circuit was closed, the bulb lit up.",
+      "The foil boat floated better than the ball of foil because of its shape."
+    ],
+    "amy": [
+      "Look at my boat!",
+      "It floats!",
+      "Bang the drum!"
+    ]
+  },
+  "words": [
+    {
+      "id": "circuit",
+      "en": "circuit",
+      "vi": "mạch điện",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"10\" y=\"14\" width=\"44\" height=\"36\" rx=\"4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"4\" y=\"26\" width=\"12\" height=\"14\" rx=\"2\" fill=\"#334155\"/><rect x=\"7\" y=\"23\" width=\"6\" height=\"3\" fill=\"#334155\"/><circle cx=\"54\" cy=\"32\" r=\"8\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "def": "A closed loop that electricity goes round.",
+      "ex": "The bulb lights up when the circuit is closed."
+    },
+    {
+      "id": "battery",
+      "en": "battery",
+      "vi": "pin",
+      "pic": "🔋",
+      "level": "andy",
+      "def": "A small store of electricity that gives a machine energy.",
+      "ex": "The battery makes the LED light up."
+    },
+    {
+      "id": "energy",
+      "en": "energy",
+      "vi": "năng lượng",
+      "pic": "⚡",
+      "level": "andy",
+      "def": "What we need to move, work and grow. Food gives our body energy.",
+      "ex": "A good breakfast gives me energy for school."
+    },
+    {
+      "id": "vibrate",
+      "en": "vibrate",
+      "vi": "rung",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"28\" y=\"8\" width=\"8\" height=\"48\" rx=\"4\" fill=\"#7c3aed\"/><path d=\"M20 18 q-6 14 0 28 M12 12 q-10 20 0 40 M44 18 q6 14 0 28 M52 12 q10 20 0 40\" stroke=\"#a78bfa\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Move very fast, backwards and forwards. It makes sound.",
+      "ex": "When I sing, my vocal cords vibrate."
+    },
+    {
+      "id": "pitch",
+      "en": "pitch",
+      "vi": "cao độ (âm cao, âm trầm)",
+      "pic": "🎼",
+      "level": "andy",
+      "def": "How high or low a sound is.",
+      "ex": "The glass with less water has a higher pitch."
+    },
+    {
+      "id": "exercise",
+      "en": "exercise",
+      "vi": "tập thể dục, vận động",
+      "pic": "🤸",
+      "level": "andy",
+      "def": "Moving your body to keep it strong and healthy.",
+      "ex": "Exercise makes my heart and muscles strong."
+    },
+    {
+      "id": "float",
+      "en": "float",
+      "vi": "nổi",
+      "pic": "🛟",
+      "level": "andy",
+      "def": "Stay on top of water.",
+      "ex": "The foil boat floats on the water."
+    },
+    {
+      "id": "sink",
+      "en": "sink",
+      "vi": "chìm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"16\" width=\"56\" height=\"44\" rx=\"4\" fill=\"#7dd3fc\"/><path d=\"M4 16 q7 -5 14 0 t14 0 t14 0 t14 0\" stroke=\"#0284c7\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"32\" cy=\"52\" rx=\"10\" ry=\"6\" fill=\"#57534e\"/><path d=\"M32 22 v18 M26 34 l6 6 l6 -6\" stroke=\"#1e3a8a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Go down under water.",
+      "ex": "The stone sinks to the bottom."
+    },
+    {
+      "id": "spine",
+      "en": "spine",
+      "vi": "cột sống",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"26\" y=\"4\" width=\"12\" height=\"7\" rx=\"3\" fill=\"#e7e5e4\" stroke=\"#78716c\" stroke-width=\"1.5\"/><rect x=\"25\" y=\"13\" width=\"14\" height=\"7\" rx=\"3\" fill=\"#e7e5e4\" stroke=\"#78716c\" stroke-width=\"1.5\"/><rect x=\"24\" y=\"22\" width=\"16\" height=\"7\" rx=\"3\" fill=\"#e7e5e4\" stroke=\"#78716c\" stroke-width=\"1.5\"/><rect x=\"24\" y=\"31\" width=\"16\" height=\"7\" rx=\"3\" fill=\"#e7e5e4\" stroke=\"#78716c\" stroke-width=\"1.5\"/><rect x=\"23\" y=\"40\" width=\"18\" height=\"8\" rx=\"3\" fill=\"#e7e5e4\" stroke=\"#78716c\" stroke-width=\"1.5\"/><path d=\"M22 50 L42 50 L32 60 Z\" fill=\"#e7e5e4\" stroke=\"#78716c\" stroke-width=\"1.5\"/></svg>",
+      "level": "andy",
+      "def": "The line of bones down the middle of your back.",
+      "ex": "Sit up tall to keep your spine straight."
+    },
+    {
+      "id": "pressure",
+      "en": "air pressure",
+      "vi": "áp suất không khí",
+      "pic": "🎈",
+      "level": "andy",
+      "def": "The push of air on everything around us.",
+      "ex": "Air pressure holds the card on the cup of water."
+    },
+    {
+      "id": "vocalcords",
+      "en": "vocal cords",
+      "vi": "dây thanh quản",
+      "pic": "🗣️",
+      "level": "andy",
+      "def": "Two small bands in your throat that vibrate when you talk or sing.",
+      "ex": "My vocal cords vibrate when I hum."
+    },
+    {
+      "id": "robot",
+      "en": "robot",
+      "vi": "người máy, robot",
+      "pic": "🤖",
+      "level": "both",
+      "def": "A machine that can do jobs by itself because it follows a program.",
+      "ex": "My robot has sensors and a motor."
+    },
+    {
+      "id": "lamp",
+      "en": "lamp",
+      "vi": "cái đèn",
+      "pic": "💡",
+      "level": "amy",
+      "def": "It gives us light. Click! On!",
+      "ex": "Switch on the lamp."
+    },
+    {
+      "id": "egg",
+      "en": "egg",
+      "vi": "quả trứng",
+      "pic": "🥚",
+      "level": "amy",
+      "def": "A good food for breakfast.",
+      "ex": "I eat an egg for breakfast."
+    },
+    {
+      "id": "drum",
+      "en": "drum",
+      "vi": "cái trống",
+      "pic": "🥁",
+      "level": "amy",
+      "def": "Hit it and it goes boom, boom!",
+      "ex": "Bang the drum! Boom!"
+    },
+    {
+      "id": "boat",
+      "en": "boat",
+      "vi": "con thuyền",
+      "pic": "⛵",
+      "level": "amy",
+      "def": "It floats on the water.",
+      "ex": "My boat floats."
+    },
+    {
+      "id": "balloon",
+      "en": "balloon",
+      "vi": "bóng bay",
+      "pic": "🎈",
+      "level": "amy",
+      "def": "Blow air in and it gets big!",
+      "ex": "Blow up the balloon!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "What we learnt this time",
+      "paras": [
+        "Electricity goes round a closed circuit, so the bulb lights up. A healthy breakfast gives us energy, and exercise makes our heart, lungs and muscles strong.",
+        "Sound comes when things vibrate. When we talk, our vocal cords vibrate. A glass with less water has a higher pitch.",
+        "A foil boat floats because of its shape and the air inside, but a stone sinks. Air pressure can hold a card on a cup of water!",
+        "Good posture keeps our spine healthy. And a robot uses sensors, a program and motors to do jobs."
+      ],
+      "fact": "Science fact: Sound travels through air at about 340 metres every second. That is faster than a plane!"
+    },
+    "amy": {
+      "title": "My favourite things",
+      "paras": [
+        "Bang the drum! Boom!",
+        "My boat floats.",
+        "Blow the balloon. Big!",
+        "My robot says beep!"
+      ],
+      "fact": "Ba mẹ cho Amy chọn 1 trò con thích nhất (thả thuyền, đánh trống bằng cốc nước, thổi bóng bay…) để làm lại và \"trình diễn\" cho cả nhà – vỗ tay thật to sau khi con nói xong."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Nine topics we learnt: circuits, breakfast, sound, exercise, float and sink, posture, air pressure, my voice, robots\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">What we learnt this time: 9 topics</text><circle cx=\"60\" cy=\"50\" r=\"16\" fill=\"#facc15\" stroke=\"#1e3a8a\" stroke-width=\"3\"/><text x=\"60\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">Circuits</text><circle cx=\"170\" cy=\"50\" r=\"16\" fill=\"#fb923c\" stroke=\"#9f1239\" stroke-width=\"3\"/><text x=\"170\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">Breakfast</text><circle cx=\"280\" cy=\"50\" r=\"16\" fill=\"#a78bfa\" stroke=\"#1e3a8a\" stroke-width=\"3\"/><text x=\"280\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">Sound</text><circle cx=\"60\" cy=\"115\" r=\"16\" fill=\"#f87171\" stroke=\"#9f1239\" stroke-width=\"3\"/><text x=\"60\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">Exercise</text><circle cx=\"170\" cy=\"115\" r=\"16\" fill=\"#38bdf8\" stroke=\"#1e3a8a\" stroke-width=\"3\"/><text x=\"170\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">Float & sink</text><circle cx=\"280\" cy=\"115\" r=\"16\" fill=\"#4ade80\" stroke=\"#9f1239\" stroke-width=\"3\"/><text x=\"280\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">Posture</text><circle cx=\"60\" cy=\"180\" r=\"16\" fill=\"#93c5fd\" stroke=\"#1e3a8a\" stroke-width=\"3\"/><text x=\"60\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">Air pressure</text><circle cx=\"170\" cy=\"180\" r=\"16\" fill=\"#f472b6\" stroke=\"#9f1239\" stroke-width=\"3\"/><text x=\"170\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">My voice</text><circle cx=\"280\" cy=\"180\" r=\"16\" fill=\"#94a3b8\" stroke=\"#1e3a8a\" stroke-width=\"3\"/><text x=\"280\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">Robots</text><circle cx=\"80\" cy=\"222\" r=\"5\" fill=\"#ffffff\" stroke=\"#1e3a8a\" stroke-width=\"3\"/><text x=\"90\" y=\"226\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#1e3a8a\">Young Engineer</text><circle cx=\"200\" cy=\"222\" r=\"5\" fill=\"#ffffff\" stroke=\"#9f1239\" stroke-width=\"3\"/><text x=\"210\" y=\"226\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#9f1239\">Little Doctor</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you put more water in the glass, will the note be higher or lower? Guess, then test it!",
+      "Compare: how are a rubber-band guitar and your vocal cords the same? How are they different?",
+      "Explain: which experiment was your favourite, and why did it work? Because …"
+    ],
+    "amy": [
+      "Float or sink? Show me with your hands: up or down!",
+      "Which is loud – the drum or a whisper?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "lamp",
+          "egg",
+          "drum",
+          "boat",
+          "balloon",
+          "robot"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the balloons!",
+        "vi": "Chạm vỡ bong bóng có quả bóng bay",
+        "target": "balloon",
+        "others": [
+          "🥁",
+          "⛵",
+          "🥚",
+          "💡",
+          "🤖"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "drum",
+          "boat",
+          "egg",
+          "lamp"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Float or sink?",
+        "vi": "Kéo hình vào giỏ NỔI hoặc CHÌM",
+        "cats": [
+          {
+            "id": "float",
+            "label": "floats",
+            "pic": "⛵"
+          },
+          {
+            "id": "sink",
+            "label": "sinks",
+            "pic": "🪨"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🦆",
+            "label": "rubber duck",
+            "cat": "float"
+          },
+          {
+            "pic": "⛵",
+            "label": "boat",
+            "cat": "float"
+          },
+          {
+            "pic": "🍃",
+            "label": "leaf",
+            "cat": "float"
+          },
+          {
+            "pic": "🪨",
+            "label": "stone",
+            "cat": "sink"
+          },
+          {
+            "pic": "🔑",
+            "label": "key",
+            "cat": "sink"
+          },
+          {
+            "pic": "🪙",
+            "label": "coin",
+            "cat": "sink"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Science show moves",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🥁",
+            "say": "Bang the drum! Boom, boom!"
+          },
+          {
+            "pic": "🎈",
+            "say": "Blow like a balloon! Whoosh!"
+          },
+          {
+            "pic": "🤸",
+            "say": "Jump, jump, jump!"
+          },
+          {
+            "pic": "🧍",
+            "say": "Stand up tall!"
+          },
+          {
+            "pic": "🤖",
+            "say": "Walk like a robot! Beep!"
+          },
+          {
+            "pic": "👏",
+            "say": "Take a bow! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "circuit",
+          "battery",
+          "energy",
+          "vibrate",
+          "pitch",
+          "exercise",
+          "float",
+          "sink",
+          "spine",
+          "pressure",
+          "vocalcords",
+          "robot"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Be a scientist: give a science show",
+        "vi": "Chạm theo đúng thứ tự trình diễn một thí nghiệm",
+        "steps": [
+          {
+            "pic": "❓",
+            "t": "Say your question: What happens if …?"
+          },
+          {
+            "pic": "🤔",
+            "t": "Say your prediction: I think …"
+          },
+          {
+            "pic": "🧰",
+            "t": "Show your materials."
+          },
+          {
+            "pic": "🧪",
+            "t": "Do the experiment step by step."
+          },
+          {
+            "pic": "📊",
+            "t": "Tell everyone the result and why it happened."
+          },
+          {
+            "pic": "🙇",
+            "t": "Say \"Thank you for listening!\" and answer questions."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The bulb lights up when the ___ is closed.",
+            "a": "circuit"
+          },
+          {
+            "s": "A healthy breakfast gives me ___ for school.",
+            "a": "energy"
+          },
+          {
+            "s": "When I sing, my vocal cords ___ .",
+            "a": "vibrate"
+          },
+          {
+            "s": "A glass with less water has a higher ___ .",
+            "a": "pitch"
+          },
+          {
+            "s": "The stone will ___ to the bottom.",
+            "a": "sink"
+          },
+          {
+            "s": "Sit up tall to keep your ___ straight.",
+            "a": "spine"
+          },
+          {
+            "s": "The motor and sensors help the ___ move.",
+            "a": "robot"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Science quiz: all topics",
+        "vi": "Đúng hay sai? (câu hỏi của cả 9 chủ đề)",
+        "items": [
+          {
+            "s": "A bulb lights up even if the circuit has a gap.",
+            "a": false,
+            "why": "Electricity needs a closed loop. A gap stops it."
+          },
+          {
+            "s": "Sound is made when things vibrate.",
+            "a": true,
+            "why": "Drums, guitar strings and our vocal cords all vibrate."
+          },
+          {
+            "s": "Heavy things always sink.",
+            "a": false,
+            "why": "Big heavy ships float because of their shape and the air inside."
+          },
+          {
+            "s": "Exercise makes your heart stronger.",
+            "a": true,
+            "why": "The heart is a muscle, and exercise makes it work and grow strong."
+          },
+          {
+            "s": "Air is invisible, but it can push things.",
+            "a": true,
+            "why": "Air pushed our balloon rocket along the string."
+          },
+          {
+            "s": "Carrying a very heavy bag on one shoulder is good for your spine.",
+            "a": false,
+            "why": "It pulls your back to one side. Use both straps and pack light."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Body or machine?",
+        "vi": "Từ này thuộc chủ đề CƠ THỂ hay MÁY MÓC – LỰC?",
+        "cats": [
+          {
+            "id": "body",
+            "label": "Little Doctor: my body",
+            "pic": "🩺"
+          },
+          {
+            "id": "engineer",
+            "label": "Young Engineer: machines & forces",
+            "pic": "🔧"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🗣️",
+            "label": "vocal cords",
+            "cat": "body"
+          },
+          {
+            "pic": "🦴",
+            "label": "spine",
+            "cat": "body"
+          },
+          {
+            "pic": "🥣",
+            "label": "breakfast",
+            "cat": "body"
+          },
+          {
+            "pic": "❤️",
+            "label": "heart and exercise",
+            "cat": "body"
+          },
+          {
+            "pic": "🔋",
+            "label": "battery and circuit",
+            "cat": "engineer"
+          },
+          {
+            "pic": "⛵",
+            "label": "float and sink",
+            "cat": "engineer"
+          },
+          {
+            "pic": "🎈",
+            "label": "air pressure",
+            "cat": "engineer"
+          },
+          {
+            "pic": "🤖",
+            "label": "robot",
+            "cat": "engineer"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "circuit",
+          "vibrate",
+          "float",
+          "sink",
+          "spine",
+          "robot"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "battery",
+          "energy",
+          "pitch",
+          "float",
+          "sink",
+          "spine",
+          "exercise",
+          "robot"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Science show: my favourite experiment",
+    "kind": "Thí nghiệm khoa học",
+    "time": "40–45 phút",
+    "materials": [
+      "Đồ dùng của thí nghiệm bé chọn (xem các lựa chọn trong các bước)",
+      "Giấy to và bút màu để làm \"bảng trình bày\"",
+      "Đồng hồ hẹn giờ hoặc điện thoại",
+      "Ghế xếp cho \"khán giả\" (ông bà, ba mẹ)"
+    ],
+    "steps": [
+      {
+        "en": "Choose ONE favourite experiment: (1) LED circuit (with an adult), (2) water-glass xylophone, (3) rubber-band guitar or vocal cords box, (4) foil boat challenge, (5) balloon rocket or card-on-cup trick, (6) cardboard robot and command cards.",
+        "vi": "Chọn MỘT thí nghiệm yêu thích: (1) mạch đèn LED (có người lớn), (2) đàn cốc nước, (3) đàn dây chun / hộp dây thanh quản, (4) thử thách thuyền giấy bạc, (5) tên lửa bóng bay hoặc trò úp bìa lên cốc nước, (6) robot hộp giấy và thẻ lệnh."
+      },
+      {
+        "en": "Get your materials and practise the experiment once.",
+        "vi": "Chuẩn bị đồ dùng và làm thử một lần."
+      },
+      {
+        "en": "Make a poster: question, prediction, result and a picture.",
+        "vi": "Làm bảng trình bày: câu hỏi, dự đoán, kết quả và một hình vẽ."
+      },
+      {
+        "en": "Give your science show to the family. Explain each step.",
+        "vi": "Trình diễn cho cả nhà, giải thích từng bước."
+      },
+      {
+        "en": "Ask your audience 3 quiz questions from different topics.",
+        "vi": "Đặt 3 câu đố cho khán giả về các chủ đề khác nhau."
+      }
+    ],
+    "andyExtra": "Andy: thêm số liệu vào bảng trình bày – ví dụ đếm số đồng xu thuyền giấy bạc chở được trước khi chìm, đo quãng đường tên lửa bóng bay (cm), hoặc đếm số lệnh của chương trình robot. Bấm giờ phần trình bày: cố gắng nói 2–3 phút.",
+    "amyExtra": "Amy: chọn trò dễ (đánh \"trống\" cốc nước, thả đồ vật xem nổi hay chìm, thổi bóng bay) và nói 1–2 câu: \"Look! It floats!\", \"Boom, boom!\". Làm trợ lý giơ đồ dùng cho anh Andy.",
+    "phrases": [
+      "My favourite experiment was ___ because ___.",
+      "I predicted ___, and the result was ___.",
+      "It worked because ___."
+    ],
+    "safety": "Ba mẹ quan sát suốt buổi. Pin AA và đế pin do người lớn lắp và cất ngay sau khi chơi – tuyệt đối không để Amy chạm vào hay cho vào miệng (nuốt pin rất nguy hiểm). Cốc thủy tinh đặt trên bàn vững; lau khô nước tràn để không trơn ngã. Bóng bay vỡ – nhặt hết mảnh vụn ngay.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about my favourite discovery from the last nine days.",
+      "We learnt about circuits, sound, floating, air pressure, robots and our body.",
+      "My favourite experiment was the balloon rocket.",
+      "I blew up a balloon and taped it to a straw on a string.",
+      "When I let go, the air pushed out and the balloon zoomed along the string.",
+      "I measured how far it went, and it went 3 metres!",
+      "It worked because air can push things, even when we cannot see it.",
+      "Next time I want to try a bigger balloon to see if it goes farther.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about boats.",
+      "This is my boat.",
+      "It floats!",
+      "The stone sinks. Splash!",
+      "Thank you!"
+    ]
+  },
+  "next": "Hair and nails (Little Doctor) — Tóc và móng: soi tóc bằng kính lúp và đo móng tay mọc",
+  "plan": [],
+  "log": []
+}

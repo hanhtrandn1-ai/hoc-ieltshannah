@@ -1,0 +1,593 @@
+{
+  "date": "2027-01-29",
+  "dayLabel": "Thứ Sáu · 29/01/2027",
+  "strand": "Nature Lab",
+  "topic": "Bees and pollination",
+  "topicVi": "Ong và thụ phấn",
+  "session": "1 buổi",
+  "bigQuestion": "Why are bees so important?",
+  "bigQuestionVi": "Vì sao loài ong lại quan trọng đến vậy?",
+  "clil": {
+    "content": "Ong là côn trùng (insect): 6 chân, 3 phần cơ thể, 4 cánh. Ong bay đến hoa (flower) để hút mật hoa (nectar) và lấy phấn hoa (pollen) làm thức ăn. Phấn hoa dính vào lông trên người ong; khi ong bay sang bông hoa khác, một ít phấn rơi lên hoa đó – gọi là thụ phấn (pollinate). Hoa được thụ phấn mới tạo hạt và quả (fruit). Ong mật mang mật hoa về tổ (hive) và biến nó thành mật ong (honey). Tiếng 'vo ve' (buzz) là do cánh vỗ rất nhanh. Rất nhiều loại trái cây, rau củ ta ăn cần ong và côn trùng thụ phấn.",
+    "communication": "Bees visit flowers because they need nectar. / When a bee lands on a flower, pollen sticks to its body. / A bee's wings move faster than our eyes can see.",
+    "cognition": "Mô phỏng thụ phấn và quan sát 'phấn' dính sang bông khác; chấm điểm lượng phấn ở từng bông, so sánh tăm bông khô và ẩm; dự đoán điều gì xảy ra nếu không còn ong; phân loại đặc điểm của ong và của hoa; giải thích vì sao ong giúp có trái cây.",
+    "culture": "Việt Nam có nghề nuôi ong lấy mật: mật ong hoa nhãn ở Hưng Yên, mật ong hoa cà phê ở Tây Nguyên, mật ong rừng U Minh (Cà Mau). Vườn nhãn, xoài, cà phê ở Đồng Nai và miền Đông cũng nhờ ong, côn trùng thụ phấn. Ông bà hay pha nước chanh mật ong khi bị ho – nhưng bác sĩ dặn: không cho trẻ dưới 1 tuổi ăn mật ong."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What sticks to the bee's body?\" / \"What do bees make from nectar?\" Với Amy: hát bài con ong, giang tay bay vo ve 'buzz, buzz'.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Bees & pollination",
+        "q": "Dr Binocs bees pollination for kids"
+      },
+      {
+        "label": "SciShow Kids: How bees make honey",
+        "q": "SciShow Kids how bees make honey"
+      },
+      {
+        "label": "Peekaboo Kidz: Pollination",
+        "q": "Peekaboo Kidz pollination for kids"
+      },
+      {
+        "label": "Bài hát con ong (cho Amy)",
+        "q": "Here is the beehive song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When a bee lands on a flower, pollen sticks to its body.",
+      "Bees visit flowers because they need nectar.",
+      "A bee's wings move faster than our eyes can see."
+    ],
+    "amy": [
+      "Buzz, buzz, bee!",
+      "A yellow flower.",
+      "Yummy honey!"
+    ]
+  },
+  "words": [
+    {
+      "id": "bee",
+      "en": "bee",
+      "vi": "con ong",
+      "pic": "🐝",
+      "level": "both",
+      "ex": "The bee is on the flower.",
+      "def": "A small flying insect. Honeybees make honey."
+    },
+    {
+      "id": "pollen",
+      "en": "pollen",
+      "vi": "phấn hoa",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"12\" fill=\"#f59e0b\"/><circle cx=\"14\" cy=\"16\" r=\"5\" fill=\"#facc15\"/><circle cx=\"50\" cy=\"14\" r=\"4\" fill=\"#facc15\"/><circle cx=\"52\" cy=\"48\" r=\"5\" fill=\"#facc15\"/><circle cx=\"12\" cy=\"48\" r=\"4\" fill=\"#facc15\"/><circle cx=\"32\" cy=\"8\" r=\"3\" fill=\"#facc15\"/><circle cx=\"32\" cy=\"56\" r=\"3\" fill=\"#facc15\"/><circle cx=\"28\" cy=\"28\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"36\" cy=\"34\" r=\"2\" fill=\"#fde68a\"/></svg>",
+      "level": "andy",
+      "ex": "Pollen sticks to the bee's hairy legs.",
+      "def": "Yellow dust in a flower. Flowers need it to make seeds."
+    },
+    {
+      "id": "nectar",
+      "en": "nectar",
+      "vi": "mật hoa",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"20\" cy=\"30\" r=\"10\" fill=\"#f472b6\"/><circle cx=\"44\" cy=\"30\" r=\"10\" fill=\"#f472b6\"/><circle cx=\"32\" cy=\"18\" r=\"10\" fill=\"#f472b6\"/><circle cx=\"32\" cy=\"42\" r=\"10\" fill=\"#f472b6\"/><circle cx=\"32\" cy=\"30\" r=\"8\" fill=\"#facc15\"/><path d=\"M50 44 C50 44 42 54 46 58 C48 61 54 61 56 58 C58 54 50 44 50 44 Z\" fill=\"#fb923c\"/></svg>",
+      "level": "andy",
+      "ex": "Bees drink nectar from flowers.",
+      "def": "A sweet juice inside flowers. Bees drink it."
+    },
+    {
+      "id": "flower",
+      "en": "flower",
+      "vi": "bông hoa",
+      "pic": "🌻",
+      "level": "both",
+      "ex": "The bee flies to the flower.",
+      "def": "The colourful part of a plant. It makes seeds."
+    },
+    {
+      "id": "honey",
+      "en": "honey",
+      "vi": "mật ong",
+      "pic": "🍯",
+      "level": "both",
+      "ex": "Bees make honey from nectar.",
+      "def": "A sweet, sticky food made by bees."
+    },
+    {
+      "id": "hive",
+      "en": "hive",
+      "vi": "tổ ong",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 4 v6\" stroke=\"#78350f\" stroke-width=\"3\"/><ellipse cx=\"32\" cy=\"16\" rx=\"12\" ry=\"7\" fill=\"#f59e0b\"/><ellipse cx=\"32\" cy=\"27\" rx=\"18\" ry=\"8\" fill=\"#fbbf24\"/><ellipse cx=\"32\" cy=\"39\" rx=\"21\" ry=\"8\" fill=\"#f59e0b\"/><ellipse cx=\"32\" cy=\"50\" rx=\"18\" ry=\"8\" fill=\"#fbbf24\"/><ellipse cx=\"32\" cy=\"46\" rx=\"5\" ry=\"4\" fill=\"#78350f\"/></svg>",
+      "level": "andy",
+      "ex": "Thousands of bees live in a hive.",
+      "def": "A home where lots of bees live together."
+    },
+    {
+      "id": "pollinate",
+      "en": "pollinate",
+      "vi": "thụ phấn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 40 V60 M50 40 V60\" stroke=\"#16a34a\" stroke-width=\"3\"/><circle cx=\"14\" cy=\"34\" r=\"9\" fill=\"#f472b6\"/><circle cx=\"14\" cy=\"34\" r=\"4\" fill=\"#facc15\"/><circle cx=\"50\" cy=\"34\" r=\"9\" fill=\"#a78bfa\"/><circle cx=\"50\" cy=\"34\" r=\"4\" fill=\"#facc15\"/><path d=\"M18 22 Q32 2 46 22\" stroke=\"#f59e0b\" stroke-width=\"2.5\" stroke-dasharray=\"3 3\" fill=\"none\"/><path d=\"M41 20 L46 22 L46 16\" stroke=\"#f59e0b\" stroke-width=\"2.5\" fill=\"none\"/><ellipse cx=\"32\" cy=\"12\" rx=\"5\" ry=\"3.5\" fill=\"#facc15\" stroke=\"#111827\" stroke-width=\"1.5\"/></svg>",
+      "level": "andy",
+      "ex": "Bees pollinate the flowers on the longan tree.",
+      "def": "Move pollen from one flower to another, so plants can make seeds and fruit."
+    },
+    {
+      "id": "buzz",
+      "en": "buzz",
+      "vi": "tiếng vo ve",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"24\" cy=\"24\" rx=\"7\" ry=\"5\" fill=\"#e0f2fe\"/><ellipse cx=\"34\" cy=\"22\" rx=\"7\" ry=\"5\" fill=\"#e0f2fe\"/><ellipse cx=\"28\" cy=\"36\" rx=\"14\" ry=\"9\" fill=\"#facc15\"/><path d=\"M24 28 v16 M32 28 v16\" stroke=\"#111827\" stroke-width=\"3\"/><circle cx=\"44\" cy=\"36\" r=\"5\" fill=\"#111827\"/><path d=\"M52 26 q6 10 0 20 M57 22 q8 14 0 28\" stroke=\"#f59e0b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "both",
+      "ex": "Buzz, buzz! Here comes a bee.",
+      "def": "The sound a bee makes with its wings."
+    },
+    {
+      "id": "fruit",
+      "en": "fruit",
+      "vi": "trái cây, quả",
+      "pic": "🍎",
+      "level": "andy",
+      "ex": "After pollination, the flower can grow into a fruit.",
+      "def": "The part of a plant with seeds inside. Many fruits are good to eat."
+    },
+    {
+      "id": "insect",
+      "en": "insect",
+      "vi": "côn trùng",
+      "pic": "🐞",
+      "level": "andy",
+      "ex": "A bee is an insect.",
+      "def": "A small animal with six legs and three body parts."
+    },
+    {
+      "id": "wings",
+      "en": "wings",
+      "vi": "đôi cánh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"20\" cy=\"26\" rx=\"16\" ry=\"11\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"2\" transform=\"rotate(-20 20 26)\"/><ellipse cx=\"44\" cy=\"26\" rx=\"16\" ry=\"11\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"2\" transform=\"rotate(20 44 26)\"/><ellipse cx=\"22\" cy=\"44\" rx=\"10\" ry=\"7\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><ellipse cx=\"42\" cy=\"44\" rx=\"10\" ry=\"7\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"29\" y=\"18\" width=\"6\" height=\"40\" rx=\"3\" fill=\"#111827\"/></svg>",
+      "level": "andy",
+      "ex": "A bee has four wings.",
+      "def": "The parts an animal uses to fly."
+    },
+    {
+      "id": "yellow",
+      "en": "yellow",
+      "vi": "màu vàng",
+      "pic": "🟡",
+      "level": "amy",
+      "ex": "The flower is yellow.",
+      "def": "The colour of the sun and of pollen."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Busy bees",
+      "paras": [
+        "A bee is an insect. It has six legs and four wings. Its wings move so fast that they buzz.",
+        "Bees fly to flowers to drink sweet nectar. Yellow pollen sticks to their hairy bodies.",
+        "When a bee visits the next flower, some pollen falls off. This is how bees pollinate flowers. Then the flowers can make seeds and fruit.",
+        "Honeybees take nectar back to the hive and make honey."
+      ],
+      "fact": "Science fact: A honeybee flaps its wings more than 200 times every second – that is what makes the buzz!"
+    },
+    "amy": {
+      "title": "Buzz, buzz!",
+      "paras": [
+        "This is a bee.",
+        "Buzz, buzz!",
+        "The bee likes the yellow flower.",
+        "Yummy honey!"
+      ],
+      "fact": "Cho Amy làm 'con ong' bay vo ve quanh nhà, đậu lên các bông hoa giấy. Dặn con: thấy ong thật thì đứng yên, không đập, không chạm vào ong."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A bee carries pollen from flower 1 to flower 2\"><defs><marker id=\"ba\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 Z\" fill=\"#b45309\"/></marker></defs><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fffbeb\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">How bees pollinate flowers</text><rect x=\"68\" y=\"140\" width=\"4\" height=\"70\" fill=\"#16a34a\"/><ellipse cx=\"82\" cy=\"180\" rx=\"10\" ry=\"5\" fill=\"#22c55e\"/><circle cx=\"56\" cy=\"130\" r=\"11\" fill=\"#f472b6\"/><circle cx=\"84\" cy=\"130\" r=\"11\" fill=\"#f472b6\"/><circle cx=\"70\" cy=\"116\" r=\"11\" fill=\"#f472b6\"/><circle cx=\"70\" cy=\"144\" r=\"11\" fill=\"#f472b6\"/><circle cx=\"70\" cy=\"130\" r=\"9\" fill=\"#facc15\"/><rect x=\"268\" y=\"140\" width=\"4\" height=\"70\" fill=\"#16a34a\"/><ellipse cx=\"258\" cy=\"180\" rx=\"10\" ry=\"5\" fill=\"#22c55e\"/><circle cx=\"256\" cy=\"130\" r=\"11\" fill=\"#a78bfa\"/><circle cx=\"284\" cy=\"130\" r=\"11\" fill=\"#a78bfa\"/><circle cx=\"270\" cy=\"116\" r=\"11\" fill=\"#a78bfa\"/><circle cx=\"270\" cy=\"144\" r=\"11\" fill=\"#a78bfa\"/><circle cx=\"270\" cy=\"130\" r=\"9\" fill=\"#facc15\"/><ellipse cx=\"162\" cy=\"60\" rx=\"8\" ry=\"6\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1\"/><ellipse cx=\"176\" cy=\"60\" rx=\"8\" ry=\"6\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1\"/><ellipse cx=\"170\" cy=\"72\" rx=\"20\" ry=\"11\" fill=\"#facc15\"/><path d=\"M164 63 v18 M174 63 v18\" stroke=\"#111827\" stroke-width=\"3\"/><circle cx=\"193\" cy=\"72\" r=\"6\" fill=\"#111827\"/><circle cx=\"160\" cy=\"82\" r=\"2.2\" fill=\"#f59e0b\"/><circle cx=\"170\" cy=\"83\" r=\"2.2\" fill=\"#f59e0b\"/><circle cx=\"179\" cy=\"81\" r=\"2.2\" fill=\"#f59e0b\"/><text x=\"40\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">pollen</text><path d=\"M96 104 Q112 60 146 68\" stroke=\"#b45309\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\" fill=\"none\" marker-end=\"url(#ba)\"/><path d=\"M202 64 Q244 58 264 100\" stroke=\"#b45309\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\" fill=\"none\" marker-end=\"url(#ba)\"/><text x=\"170\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#78350f\">pollen sticks to</text><text x=\"170\" y=\"125\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#78350f\">the bee's hairy body</text><text x=\"170\" y=\"165\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">Pollinated flowers make</text><text x=\"170\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">seeds and fruit.</text><text x=\"170\" y=\"200\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#b45309\">Bees turn nectar into honey.</text><text x=\"70\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be185d\">flower 1</text><text x=\"270\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6d28d9\">flower 2</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if there were no bees, what would happen to watermelons and pumpkins? Guess first!",
+      "Compare: how is a bee different from a butterfly? How are they the same?",
+      "Explain: why is a hairy body useful for a bee? Because …"
+    ],
+    "amy": [
+      "What colour is the bee?",
+      "What do bees make? Yummy …?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "bee",
+          "flower",
+          "honey",
+          "buzz",
+          "yellow"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the bees!",
+        "vi": "Chạm vỡ bong bóng có con ong",
+        "target": "bee",
+        "others": [
+          "🦋",
+          "🌻",
+          "🍯",
+          "🐞",
+          "🌼"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "bee",
+          "flower",
+          "honey",
+          "yellow"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Can it fly?",
+        "vi": "Kéo con vật vào giỏ BAY ĐƯỢC hoặc KHÔNG BAY",
+        "cats": [
+          {
+            "id": "fly",
+            "label": "can fly",
+            "pic": "☁️"
+          },
+          {
+            "id": "nofly",
+            "label": "cannot fly",
+            "pic": "🐾"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐝",
+            "label": "bee",
+            "cat": "fly"
+          },
+          {
+            "pic": "🦋",
+            "label": "butterfly",
+            "cat": "fly"
+          },
+          {
+            "pic": "🐦",
+            "label": "bird",
+            "cat": "fly"
+          },
+          {
+            "pic": "🐌",
+            "label": "snail",
+            "cat": "nofly"
+          },
+          {
+            "pic": "🐛",
+            "label": "caterpillar",
+            "cat": "nofly"
+          },
+          {
+            "pic": "🐢",
+            "label": "turtle",
+            "cat": "nofly"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🐝",
+            "say": "Fly like a bee! Buzz, buzz!"
+          },
+          {
+            "pic": "🌻",
+            "say": "Stand tall like a flower!"
+          },
+          {
+            "pic": "👃",
+            "say": "Smell the flower. Mmm!"
+          },
+          {
+            "pic": "🍯",
+            "say": "Pretend to taste the honey. Yummy!"
+          },
+          {
+            "pic": "🧍",
+            "say": "A bee! Stand very still."
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "bee",
+          "pollen",
+          "nectar",
+          "flower",
+          "honey",
+          "hive",
+          "pollinate",
+          "buzz",
+          "fruit",
+          "insect",
+          "wings"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "From flower to fruit",
+        "vi": "Chạm theo đúng thứ tự: từ hoa thành quả",
+        "steps": [
+          {
+            "pic": "🐝",
+            "t": "A bee flies to a flower to drink nectar."
+          },
+          {
+            "pic": "🟡",
+            "t": "Pollen sticks to the bee's hairy body."
+          },
+          {
+            "pic": "🌸",
+            "t": "The bee flies to another flower."
+          },
+          {
+            "pic": "✨",
+            "t": "Some pollen falls onto the new flower – it is pollinated!"
+          },
+          {
+            "pic": "🌱",
+            "t": "The flower starts to make seeds."
+          },
+          {
+            "pic": "🍎",
+            "t": "The flower grows into a fruit with seeds inside."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A bee drinks sweet ___ from flowers.",
+            "a": "nectar"
+          },
+          {
+            "s": "Yellow ___ sticks to the bee's body.",
+            "a": "pollen"
+          },
+          {
+            "s": "Bees ___ flowers when they move pollen.",
+            "a": "pollinate"
+          },
+          {
+            "s": "Bees make ___ from nectar.",
+            "a": "honey"
+          },
+          {
+            "s": "Lots of bees live together in a ___ .",
+            "a": "hive"
+          },
+          {
+            "s": "A bee is an ___ with six legs.",
+            "a": "insect"
+          },
+          {
+            "s": "After pollination, a flower can grow into a ___ .",
+            "a": "fruit"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Nature check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A bee is an insect with six legs.",
+            "a": true,
+            "why": "All insects have six legs and three body parts."
+          },
+          {
+            "s": "Bees make honey from pollen.",
+            "a": false,
+            "why": "Bees make honey from nectar. They eat pollen too."
+          },
+          {
+            "s": "Pollen sticks to the hairs on a bee's body.",
+            "a": true,
+            "why": "That is how bees carry pollen to the next flower."
+          },
+          {
+            "s": "Flowers need pollination to make seeds and fruit.",
+            "a": true,
+            "why": "Pollen from another flower helps the flower make seeds."
+          },
+          {
+            "s": "We do not need bees at all.",
+            "a": false,
+            "why": "Without bees, many fruits and vegetables would not grow well."
+          },
+          {
+            "s": "The buzz comes from the bee's wings.",
+            "a": true,
+            "why": "Its wings flap very, very fast."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Bee or flower?",
+        "vi": "Đặc điểm này của con ong hay của bông hoa?",
+        "cats": [
+          {
+            "id": "bee",
+            "label": "bee",
+            "pic": "🐝"
+          },
+          {
+            "id": "flower",
+            "label": "flower",
+            "pic": "🌸"
+          }
+        ],
+        "items": [
+          {
+            "pic": "✈️",
+            "label": "four wings",
+            "cat": "bee"
+          },
+          {
+            "pic": "🦵",
+            "label": "six legs",
+            "cat": "bee"
+          },
+          {
+            "pic": "🧸",
+            "label": "a hairy body",
+            "cat": "bee"
+          },
+          {
+            "pic": "🍯",
+            "label": "makes honey",
+            "cat": "bee"
+          },
+          {
+            "pic": "🌺",
+            "label": "colourful petals",
+            "cat": "flower"
+          },
+          {
+            "pic": "💧",
+            "label": "sweet nectar inside",
+            "cat": "flower"
+          },
+          {
+            "pic": "🟡",
+            "label": "makes pollen",
+            "cat": "flower"
+          },
+          {
+            "pic": "🌿",
+            "label": "a green stem",
+            "cat": "flower"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "bee",
+          "pollen",
+          "nectar",
+          "hive",
+          "honey",
+          "insect"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "bee",
+          "honey",
+          "hive",
+          "buzz",
+          "fruit",
+          "flower",
+          "pollen",
+          "insect"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Cheese-puff pollination",
+    "kind": "Thí nghiệm khoa học",
+    "time": "20–25 phút",
+    "materials": [
+      "1 gói bánh snack phô mai có bột màu cam (bánh que hoặc bánh bắp phô mai)",
+      "4 cái cốc giấy hoặc cốc nhựa",
+      "Giấy màu để cắt cánh hoa, bút để đánh số 1–4",
+      "Băng keo, kéo",
+      "Tăm bông (khô và hơi ẩm) hoặc ngón tay làm 'con ong'",
+      "Khăn giấy trắng, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Make 4 paper flowers, tape them around the top of the cups and number them 1 to 4.",
+        "vi": "Cắt 4 bông hoa giấy, dán quanh miệng cốc, đánh số 1–4."
+      },
+      {
+        "en": "Crush some cheese puffs. Put the orange 'pollen' into flower 1 only.",
+        "vi": "Bóp vụn snack, cho 'phấn hoa' màu cam vào bông số 1 thôi."
+      },
+      {
+        "en": "Be a bee! Touch flower 1 with a cotton bud. Look: orange pollen sticks to it.",
+        "vi": "Làm ong: chạm tăm bông vào bông 1 – phấn cam dính vào 'con ong'."
+      },
+      {
+        "en": "Fly to flowers 2, 3 and 4 and touch each one. Do they get orange pollen too?",
+        "vi": "Bay sang bông 2, 3, 4 và chạm vào – các bông có dính phấn cam không?"
+      },
+      {
+        "en": "Wipe each flower with a white tissue. Which flower got the most pollen?",
+        "vi": "Lau mỗi bông bằng khăn giấy trắng – bông nào nhận nhiều phấn nhất?"
+      }
+    ],
+    "andyExtra": "Andy: ghi bảng mức phấn ở mỗi bông, chấm điểm 0–3 (0 = không có, 3 = rất nhiều). Thử lại với tăm bông khô và tăm bông hơi ẩm (giống lông ong) – cái nào mang được nhiều phấn hơn? Đếm trong 1 phút 'con ong' ghé được bao nhiêu bông, rồi vẽ biểu đồ cột đơn giản.",
+    "amyExtra": "Amy: làm ong bay vo ve \"buzz, buzz\", chạm ngón tay vào hoa rồi giơ ngón tay màu cam lên cho cả nhà xem; đếm hoa \"one, two, three, four\" cùng anh.",
+    "phrases": [
+      "The bee carried pollen from flower 1 to flower ___ .",
+      "Flower ___ got the most pollen.",
+      "Bees are important because ___ ."
+    ],
+    "safety": "Kiểm tra trước: các con không dị ứng thành phần của bánh snack. Bánh đã dùng làm thí nghiệm thì không ăn; rửa tay bằng xà phòng sau khi làm. Gặp ong thật ngoài vườn: đứng yên, không đập, không chọc tổ ong; nếu bị ong đốt mà sưng mặt, khó thở phải đi cấp cứu ngay. Không cho trẻ dưới 1 tuổi ăn mật ong.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about bees and pollination.",
+      "A bee is an insect with six legs and four wings.",
+      "Bees fly to flowers because they need sweet nectar.",
+      "When a bee lands on a flower, yellow pollen sticks to its hairy body.",
+      "At the next flower, some pollen falls off, so the bee pollinates the flower.",
+      "Then the flower can make seeds and fruit.",
+      "In my experiment, I was a bee and I carried cheese-puff pollen from flower to flower.",
+      "Bees also make honey in the hive, so they are very important!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about bees.",
+      "Buzz, buzz! I am a bee.",
+      "This is a yellow flower.",
+      "Bees make honey. Yummy!",
+      "Thank you!"
+    ]
+  },
+  "next": "At the hospital (Little Doctor) — chơi đóng vai bệnh viện với bộ đồ chơi bác sĩ và thẻ bệnh nhân",
+  "plan": [],
+  "log": []
+}

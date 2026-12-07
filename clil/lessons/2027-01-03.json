@@ -1,0 +1,608 @@
+{
+  "date": "2027-01-03",
+  "dayLabel": "Chủ Nhật · 03/01/2027",
+  "strand": "Little Doctor",
+  "topic": "Fever and the thermometer",
+  "topicVi": "Sốt và nhiệt kế",
+  "session": "1 buổi",
+  "bigQuestion": "What is a fever and how do we measure it?",
+  "bigQuestionVi": "Sốt là gì và mình đo nhiệt độ cơ thể bằng cách nào?",
+  "clil": {
+    "content": "Nhiệt độ bình thường của cơ thể khoảng 36,5–37,5°C. Sốt là khi nhiệt độ từ khoảng 38°C trở lên – cơ thể tự làm nóng lên để giúp chống lại vi trùng. Nhiệt kế đo nhiệt độ bằng độ C (°C): số càng lớn là càng nóng. Khi sốt cần nghỉ ngơi, uống nhiều nước, mặc đồ thoáng, báo người lớn; thuốc hạ sốt chỉ do người lớn/bác sĩ cho uống. Khi nóng, cơ thể đổ mồ hôi để làm mát.",
+    "communication": "My temperature is 37 degrees. / The warm water is hotter than the cold water. / When you have a fever, you need to rest and drink water.",
+    "cognition": "Dự đoán nhiệt độ cốc nước ấm và cốc nước lạnh; đọc số trên nhiệt kế và ghi vào bảng; so sánh (hotter / colder, chênh nhau bao nhiêu độ); giải thích vì sao khi sốt cần uống nước (cơ thể mất nước qua mồ hôi); phân loại việc nên làm / không nên làm khi bị sốt.",
+    "culture": "Ở Việt Nam, khi con sốt, ba mẹ dùng nhiệt kế điện tử đo ở nách hoặc tai và lau người bằng khăn ấm (không dùng nước đá, không ủ chăn dày). Trạm y tế, trường học và sân bay đôi khi đo nhiệt độ ở trán. Bác sĩ, y tá luôn ghi nhiệt độ vào hồ sơ bệnh nhân."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What is normal body temperature?\" / \"Why does your body get hot when you have a fever?\" Với Amy: hát bài \"Sick song\" và làm động tác nghỉ ngơi, uống nước.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Fever",
+        "q": "Dr Binocs why do we get fever"
+      },
+      {
+        "label": "SciShow Kids: Thermometers",
+        "q": "SciShow Kids how does a thermometer work"
+      },
+      {
+        "label": "Peekaboo Kidz: Hot and cold",
+        "q": "Peekaboo Kidz temperature hot and cold for kids"
+      },
+      {
+        "label": "Bài hát bị ốm (cho Amy)",
+        "q": "The Sick Song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My temperature is 37 degrees, so I don't have a fever.",
+      "The warm water is hotter than the cold water.",
+      "When I had a fever, I rested and drank lots of water."
+    ],
+    "amy": [
+      "Hot! Hot!",
+      "Cold! Brrr!",
+      "Drink water."
+    ]
+  },
+  "words": [
+    {
+      "id": "fever",
+      "en": "fever",
+      "vi": "sốt",
+      "pic": "🤒",
+      "level": "andy",
+      "def": "When your body is hotter than normal because you are ill.",
+      "ex": "I had a fever, so I stayed in bed."
+    },
+    {
+      "id": "thermometer",
+      "en": "thermometer",
+      "vi": "nhiệt kế",
+      "pic": "🌡️",
+      "level": "both",
+      "def": "A tool that tells us how hot or cold something is.",
+      "ex": "Mum used a thermometer to check my temperature."
+    },
+    {
+      "id": "temperature",
+      "en": "temperature",
+      "vi": "nhiệt độ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"26\" y=\"6\" width=\"12\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2.5\"/><circle cx=\"32\" cy=\"50\" r=\"9\" fill=\"#ef4444\" stroke=\"#475569\" stroke-width=\"2.5\"/><rect x=\"29\" y=\"22\" width=\"6\" height=\"26\" fill=\"#ef4444\"/><path d=\"M40 14 h6 M40 22 h6 M40 30 h6 M40 38 h6\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"12\" cy=\"14\" r=\"6\" fill=\"#facc15\"/><path d=\"M8 44 l8 8 M16 44 l-8 8 M12 42 v12\" stroke=\"#38bdf8\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "How hot or cold something is.",
+      "ex": "My temperature was 37 degrees."
+    },
+    {
+      "id": "degree",
+      "en": "degree",
+      "vi": "độ (°C)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"20\" cy=\"20\" r=\"7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\"/><path d=\"M54 24 A14 14 0 1 0 54 44\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "The unit we use to measure temperature. We write °C.",
+      "ex": "Normal body temperature is about 37 degrees."
+    },
+    {
+      "id": "hot",
+      "en": "hot",
+      "vi": "nóng",
+      "pic": "🥵",
+      "level": "both",
+      "def": "Very warm. Hot things can burn you.",
+      "ex": "The soup is too hot!"
+    },
+    {
+      "id": "cold",
+      "en": "cold",
+      "vi": "lạnh",
+      "pic": "🥶",
+      "level": "both",
+      "def": "Not warm at all, like ice.",
+      "ex": "The ice water is very cold."
+    },
+    {
+      "id": "warm",
+      "en": "warm",
+      "vi": "ấm",
+      "pic": "🍵",
+      "level": "andy",
+      "def": "A little hot, in a nice way.",
+      "ex": "The warm water is 40 degrees."
+    },
+    {
+      "id": "measure",
+      "en": "measure",
+      "vi": "đo",
+      "pic": "📏",
+      "level": "andy",
+      "def": "Find out how big, long, hot or heavy something is.",
+      "ex": "I can measure the temperature of the water."
+    },
+    {
+      "id": "rest",
+      "en": "rest",
+      "vi": "nghỉ ngơi",
+      "pic": "🛌",
+      "level": "both",
+      "def": "Stop and relax so your body can get better.",
+      "ex": "When you have a fever, you need to rest."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "both",
+      "def": "A clear drink. Our body needs it every day.",
+      "ex": "Drink lots of water when you are ill."
+    },
+    {
+      "id": "medicine",
+      "en": "medicine",
+      "vi": "thuốc",
+      "pic": "💊",
+      "level": "andy",
+      "def": "Something a doctor gives you to help you get better.",
+      "ex": "Only take medicine from a grown-up."
+    },
+    {
+      "id": "sweat",
+      "en": "sweat",
+      "vi": "mồ hôi; đổ mồ hôi",
+      "pic": "💦",
+      "level": "andy",
+      "def": "Water that comes out of your skin when you are hot.",
+      "ex": "We sweat to cool our body down."
+    },
+    {
+      "id": "bed",
+      "en": "bed",
+      "vi": "cái giường",
+      "pic": "🛏️",
+      "level": "amy",
+      "def": "You sleep in it.",
+      "ex": "I rest in my bed."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Is it a fever?",
+      "paras": [
+        "Your body has a temperature. Most of the time, it is about 37 degrees.",
+        "When germs get in, your body can get hotter. At 38 degrees or more, you have a fever.",
+        "We measure temperature with a thermometer. A big number means hot. A small number means cold.",
+        "With a fever, rest in bed and drink lots of water. Only a grown-up gives you medicine."
+      ],
+      "fact": "Doctor fact: A fever is not the enemy! Your body turns up its temperature to make it harder for germs to grow, and it helps your white blood cells work."
+    },
+    "amy": {
+      "title": "Hot and cold",
+      "paras": [
+        "The water is cold. Brrr!",
+        "The tea is hot!",
+        "I am sick. I rest in bed.",
+        "I drink water."
+      ],
+      "fact": "Cho Amy chạm nhẹ vào cốc nước ấm và cốc nước lạnh, ba mẹ hỏi \"Hot or cold?\". Khi con bị ốm thật, nói \"Rest, rest\" và \"Drink water\" để con nhớ từ."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A body thermometer showing 37 degrees normal and 38 degrees fever, and a thermometer in cold and warm water\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fff1f2\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#881337\">A thermometer measures temperature</text><rect x=\"60\" y=\"40\" width=\"20\" height=\"140\" rx=\"10\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"65\" y=\"110\" width=\"10\" height=\"75\" fill=\"#ef4444\"/><circle cx=\"70\" cy=\"192\" r=\"16\" fill=\"#ef4444\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M80 50 h8 M80 136 h10 M80 119 h10 M80 170 h8\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"55\" y=\"54\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#475569\">42</text><text x=\"55\" y=\"174\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#475569\">35</text><text x=\"94\" y=\"140\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">37°C normal</text><text x=\"94\" y=\"123\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">38°C+ fever</text><text x=\"94\" y=\"200\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#881337\">my body</text><text x=\"260\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">Andy measures water</text><text x=\"260\" y=\"78\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">in degrees (°C)</text><path d=\"M200 120 L250 120 L245 190 L205 190 Z\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><path d=\"M202 136 L248 136 L245 190 L205 190 Z\" fill=\"#7dd3fc\"/><rect x=\"210\" y=\"142\" width=\"10\" height=\"10\" fill=\"#f0f9ff\" stroke=\"#0284c7\"/><rect x=\"230\" y=\"150\" width=\"9\" height=\"9\" fill=\"#f0f9ff\" stroke=\"#0284c7\"/><path d=\"M270 120 L320 120 L315 190 L275 190 Z\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"2\"/><path d=\"M272 136 L318 136 L315 190 L275 190 Z\" fill=\"#fdba74\"/><path d=\"M302 114 q-4 -5 0 -10 M312 114 q-4 -5 0 -10\" stroke=\"#f97316\" stroke-width=\"2\" fill=\"none\"/><rect x=\"223\" y=\"100\" width=\"5\" height=\"70\" rx=\"2\" fill=\"#ffffff\" stroke=\"#475569\"/><circle cx=\"225.5\" cy=\"173\" r=\"4\" fill=\"#ef4444\"/><rect x=\"285\" y=\"100\" width=\"5\" height=\"70\" rx=\"2\" fill=\"#ffffff\" stroke=\"#475569\"/><circle cx=\"287.5\" cy=\"173\" r=\"4\" fill=\"#ef4444\"/><text x=\"225\" y=\"208\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">cold water</text><text x=\"225\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0369a1\">about 10–15°C</text><text x=\"295\" y=\"208\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#c2410c\">warm water</text><text x=\"295\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#c2410c\">about 40°C</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what number will the thermometer show in the warm cup and in the cold cup? Guess first!",
+      "Compare: how many degrees hotter is the warm water than the cold water?",
+      "Explain: why should you drink lots of water when you have a fever? Because …"
+    ],
+    "amy": [
+      "Touch the cup. Hot or cold?",
+      "You are sick. Bed or playground?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "hot",
+          "cold",
+          "thermometer",
+          "water",
+          "rest",
+          "bed"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the thermometers!",
+        "vi": "Chạm vỡ bong bóng có nhiệt kế",
+        "target": "thermometer",
+        "others": [
+          "💧",
+          "🛏️",
+          "🧊",
+          "☀️",
+          "🍵"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "hot",
+          "cold",
+          "water",
+          "bed"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hot or cold?",
+        "vi": "Kéo hình vào giỏ NÓNG hoặc LẠNH",
+        "cats": [
+          {
+            "id": "hot",
+            "label": "hot",
+            "pic": "🔥"
+          },
+          {
+            "id": "cold",
+            "label": "cold",
+            "pic": "🧊"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☀️",
+            "label": "sun",
+            "cat": "hot"
+          },
+          {
+            "pic": "🍲",
+            "label": "soup",
+            "cat": "hot"
+          },
+          {
+            "pic": "☕",
+            "label": "tea",
+            "cat": "hot"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "cold"
+          },
+          {
+            "pic": "⛄",
+            "label": "snowman",
+            "cat": "cold"
+          },
+          {
+            "pic": "🧊",
+            "label": "ice",
+            "cat": "cold"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🥵",
+            "say": "You are hot! Fan your face!"
+          },
+          {
+            "pic": "🥶",
+            "say": "You are cold! Shiver, brrr!"
+          },
+          {
+            "pic": "🌡️",
+            "say": "Put the thermometer under your arm!"
+          },
+          {
+            "pic": "💧",
+            "say": "Drink some water. Gulp, gulp!"
+          },
+          {
+            "pic": "🛌",
+            "say": "Lie down and rest!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "fever",
+          "thermometer",
+          "temperature",
+          "degree",
+          "hot",
+          "cold",
+          "warm",
+          "measure",
+          "rest",
+          "water",
+          "medicine",
+          "sweat"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Read a thermometer",
+        "vi": "Chạm theo đúng thứ tự đo nhiệt độ nước",
+        "steps": [
+          {
+            "pic": "🥛",
+            "t": "A grown-up fills one cup with cold water and one cup with warm water."
+          },
+          {
+            "pic": "🤔",
+            "t": "Predict the temperature of each cup."
+          },
+          {
+            "pic": "🌡️",
+            "t": "Put the thermometer in the cold water."
+          },
+          {
+            "pic": "⏱️",
+            "t": "Wait one minute, then read the number."
+          },
+          {
+            "pic": "📝",
+            "t": "Write the number in your table."
+          },
+          {
+            "pic": "🍵",
+            "t": "Do it again with the warm water and compare."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ tells us how hot or cold something is.",
+            "a": "thermometer"
+          },
+          {
+            "s": "Normal body ___ is about 37 degrees.",
+            "a": "temperature"
+          },
+          {
+            "s": "At 38 degrees or more, you have a ___ .",
+            "a": "fever"
+          },
+          {
+            "s": "We write °C after the number of ___ .",
+            "a": "degree"
+          },
+          {
+            "s": "With a fever, you need to ___ in bed.",
+            "a": "rest"
+          },
+          {
+            "s": "Drink lots of ___ when you are ill.",
+            "a": "water"
+          },
+          {
+            "s": "Only take ___ from a grown-up.",
+            "a": "medicine"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Normal body temperature is about 37 degrees.",
+            "a": true,
+            "why": "Most people are between 36.5 and 37.5 °C."
+          },
+          {
+            "s": "A temperature of 39 degrees is a fever.",
+            "a": true,
+            "why": "A fever starts at about 38 degrees."
+          },
+          {
+            "s": "A fever helps your body fight germs.",
+            "a": true,
+            "why": "Germs don't like the heat, and your white blood cells work harder."
+          },
+          {
+            "s": "You can take medicine by yourself when you feel hot.",
+            "a": false,
+            "why": "Only a grown-up or a doctor should give you medicine."
+          },
+          {
+            "s": "The warm water shows a smaller number than the cold water.",
+            "a": false,
+            "why": "Hotter things show a bigger number on the thermometer."
+          },
+          {
+            "s": "We sweat to cool our body down.",
+            "a": true,
+            "why": "When sweat dries on our skin, it takes heat away."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Fever: good idea or not?",
+        "vi": "Khi bị sốt: việc nên làm hay không nên làm?",
+        "cats": [
+          {
+            "id": "good",
+            "label": "good idea",
+            "pic": "👍"
+          },
+          {
+            "id": "bad",
+            "label": "not a good idea",
+            "pic": "👎"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🛌",
+            "label": "rest in bed",
+            "cat": "good"
+          },
+          {
+            "pic": "💧",
+            "label": "drink lots of water",
+            "cat": "good"
+          },
+          {
+            "pic": "👕",
+            "label": "wear light clothes",
+            "cat": "good"
+          },
+          {
+            "pic": "🗣️",
+            "label": "tell a grown-up",
+            "cat": "good"
+          },
+          {
+            "pic": "🏃",
+            "label": "run and play hard",
+            "cat": "bad"
+          },
+          {
+            "pic": "🧥",
+            "label": "wear three thick jackets",
+            "cat": "bad"
+          },
+          {
+            "pic": "💊",
+            "label": "take medicine by yourself",
+            "cat": "bad"
+          },
+          {
+            "pic": "🍦",
+            "label": "eat lots of ice cream",
+            "cat": "bad"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "fever",
+          "thermometer",
+          "temperature",
+          "medicine",
+          "rest",
+          "sweat"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "fever",
+          "hot",
+          "cold",
+          "warm",
+          "rest",
+          "water",
+          "sweat",
+          "measure"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Read a thermometer: warm and cold cups",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 nhiệt kế nhúng nước hoặc nhiệt kế thời tiết (loại điện tử hoặc cồn màu – KHÔNG dùng nhiệt kế thủy ngân)",
+      "2 cốc giống nhau",
+      "Nước lạnh (thêm 2–3 viên đá) và nước ấm (ba mẹ pha nước nóng với nước nguội, khoảng 40°C, sờ thấy ấm)",
+      "Đồng hồ hoặc điện thoại để bấm giờ",
+      "Giấy, bút để kẻ bảng ghi kết quả",
+      "(Thêm) nhiệt kế điện tử đo cơ thể của gia đình"
+    ],
+    "steps": [
+      {
+        "en": "A grown-up makes one cup of cold water and one cup of warm water.",
+        "vi": "Ba mẹ chuẩn bị 1 cốc nước lạnh và 1 cốc nước ấm."
+      },
+      {
+        "en": "Touch each cup. Predict the temperature and write your guess.",
+        "vi": "Chạm vào từng cốc, đoán nhiệt độ và ghi lại số đoán."
+      },
+      {
+        "en": "Put the thermometer in the cold water. Wait 1 minute and read the number in degrees.",
+        "vi": "Nhúng nhiệt kế vào cốc lạnh, chờ 1 phút rồi đọc số độ."
+      },
+      {
+        "en": "Do the same with the warm water. Write both numbers in your table.",
+        "vi": "Làm tương tự với cốc ấm, ghi cả hai số vào bảng."
+      },
+      {
+        "en": "Wait 15 minutes and measure both cups again. What happened?",
+        "vi": "Chờ 15 phút rồi đo lại cả hai cốc – nhiệt độ thay đổi thế nào?"
+      },
+      {
+        "en": "Extension: a grown-up takes your body temperature with the family thermometer. Is it about 37 °C?",
+        "vi": "Mở rộng: ba mẹ đo nhiệt độ cơ thể con bằng nhiệt kế điện tử ở nách – có khoảng 37°C không?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 4 cột \"cốc – đoán – đo lần 1 – đo sau 15 phút\". Tính: cốc ấm nóng hơn cốc lạnh bao nhiêu độ (phép trừ)? Sau 15 phút, mỗi cốc tăng/giảm bao nhiêu độ? Con có thể vẽ cột nhiệt kế và tô màu đến đúng số.",
+    "amyExtra": "Amy: chạm vào 2 cốc và nói \"hot\" hoặc \"cold\"; thả đá vào cốc lạnh và đếm \"one, two, three\"; giả làm bác sĩ kẹp nhiệt kế đồ chơi cho gấu bông và nói \"Rest, teddy!\".",
+    "phrases": [
+      "The cold water is ___ degrees.",
+      "The warm water is ___ degrees hotter than the cold water.",
+      "After 15 minutes, the warm water was ___ ."
+    ],
+    "safety": "Ba mẹ tự pha nước ấm, thử bằng tay trước – chỉ ấm, không nóng; không cho con tự rót nước sôi. Không dùng nhiệt kế thủy tinh thủy ngân (vỡ rất nguy hiểm). Viên đá nhỏ: để xa tầm tay Amy để con không ngậm. Lau khô bàn nếu nước đổ để tránh trượt ngã.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about fever and the thermometer.",
+      "Normal body temperature is about 37 degrees.",
+      "When germs get into your body, you can get a fever of 38 degrees or more.",
+      "A fever helps your body fight the germs.",
+      "I used a thermometer to measure a cup of cold water and a cup of warm water.",
+      "The cold water was about 12 degrees and the warm water was about 40 degrees.",
+      "The warm water was hotter than the cold water, but after 15 minutes it got cooler.",
+      "When you have a fever, you should rest, drink water and tell a grown-up.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about hot and cold.",
+      "This water is cold. Brrr!",
+      "This water is hot!",
+      "When I am sick, I rest and drink water.",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Rocks and minerals (Earth Scientist) — Đá và khoáng vật: sưu tầm đá, thử độ cứng bằng cách cào và nuôi tinh thể muối",
+  "plan": [],
+  "log": []
+}

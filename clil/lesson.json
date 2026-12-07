@@ -1,0 +1,741 @@
+{
+  "date": "2026-11-25",
+  "dayLabel": "Thứ Tư · 25/11/2026",
+  "strand": "Little Doctor",
+  "topic": "Germs & hand-washing",
+  "topicVi": "Vi trùng & rửa tay đúng cách",
+  "session": "1 buổi",
+  "bigQuestion": "Why do doctors wash their hands so many times a day?",
+  "bigQuestionVi": "Vì sao bác sĩ rửa tay rất nhiều lần mỗi ngày?",
+  "clil": {
+    "content": "Vi trùng (vi khuẩn, virus) rất nhỏ, mắt không thấy được; chúng lây từ tay sang mắt, mũi, miệng và sang người khác khi ho, hắt hơi, dùng chung đồ. Xà phòng + nước + chà ít nhất 20 giây làm vi trùng bong ra và bị xả trôi. Rửa tay 5 bước: làm ướt – xà phòng – chà 20 giây – xả – lau khô. Che miệng bằng khuỷu tay/khăn giấy khi ho, hắt hơi.",
+    "communication": "I wash my hands because germs can make me sick. / Soap is better than water only. / When I put soap in the water, the pepper moved away.",
+    "cognition": "Dự đoán hạt tiêu sẽ làm gì khi chạm xà phòng; so sánh rửa bằng nước và nước + xà phòng (thí nghiệm kim tuyến/bột); giải thích vì sao phải chà 20 giây; sắp xếp 5 bước rửa tay; phân loại thói quen giúp ngăn / làm lây vi trùng.",
+    "culture": "Ở Việt Nam, Bộ Y tế khuyến khích rửa tay bằng xà phòng trước khi ăn, sau khi đi vệ sinh và khi đi học về; bác sĩ, y tá rửa tay trước và sau khi khám mỗi bệnh nhân, đeo găng tay khi mổ. Mùa tay chân miệng, cúm ở trường mầm non – rửa tay là cách bảo vệ cả lớp."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Can we see germs?\" / \"How do germs spread?\" / \"How long should we scrub our hands?\" Với Amy: hát và làm động tác rửa tay theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Germs",
+        "q": "Dr Binocs germs for kids"
+      },
+      {
+        "label": "SciShow Kids: Why wash your hands",
+        "q": "SciShow Kids why do we wash our hands germs"
+      },
+      {
+        "label": "Peekaboo Kidz: Bacteria & viruses",
+        "q": "Peekaboo Kidz bacteria virus for kids"
+      },
+      {
+        "label": "Bài hát rửa tay (cho Amy)",
+        "q": "wash your hands song for kids Super Simple"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "I wash my hands because germs can make me sick.",
+      "Soap and water are better than water only.",
+      "When I put soap in the water, the pepper moved away."
+    ],
+    "amy": [
+      "Wash, wash, wash!",
+      "Bubbles, bubbles!",
+      "Clean hands!"
+    ]
+  },
+  "words": [
+    {
+      "id": "germ",
+      "en": "germ",
+      "vi": "vi trùng / mầm bệnh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><g stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M32 6v10M32 48v10M6 32h10M48 32h10M13 13l7 7M44 44l7 7M51 13l-7 7M20 44l-7 7\"/></g><circle cx=\"32\" cy=\"32\" r=\"16\" fill=\"#4ade80\"/><circle cx=\"26\" cy=\"29\" r=\"3\" fill=\"#14532d\"/><circle cx=\"38\" cy=\"29\" r=\"3\" fill=\"#14532d\"/><path d=\"M25 39q7 -5 14 0\" stroke=\"#14532d\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "Germs are too small to see.",
+      "def": "A very tiny living thing. Some germs make us sick."
+    },
+    {
+      "id": "soap",
+      "en": "soap",
+      "vi": "xà phòng",
+      "pic": "🧼",
+      "level": "both",
+      "ex": "Wash your hands with soap.",
+      "def": "You use it with water to wash away dirt and germs."
+    },
+    {
+      "id": "scrub",
+      "en": "scrub",
+      "vi": "chà, kỳ cọ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><g fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"2\"><rect x=\"10\" y=\"22\" width=\"22\" height=\"30\" rx=\"10\"/><rect x=\"32\" y=\"16\" width=\"22\" height=\"30\" rx=\"10\"/></g><g fill=\"#e0f2fe\" stroke=\"#38bdf8\" stroke-width=\"2\"><circle cx=\"14\" cy=\"14\" r=\"5\"/><circle cx=\"26\" cy=\"9\" r=\"4\"/><circle cx=\"50\" cy=\"54\" r=\"5\"/></g><path d=\"M8 58q24 -8 48 0\" stroke=\"#7c3aed\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Scrub your hands for 20 seconds.",
+      "def": "Rub hard to make something clean."
+    },
+    {
+      "id": "rinse",
+      "en": "rinse",
+      "vi": "xả, rửa sạch",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"24\" y=\"4\" width=\"22\" height=\"8\" rx=\"3\" fill=\"#64748b\"/><rect x=\"38\" y=\"10\" width=\"8\" height=\"12\" fill=\"#64748b\"/><g fill=\"#38bdf8\"><path d=\"M40 26q3 5 0 8q-3 -3 0 -8z\"/><path d=\"M36 36q3 5 0 8q-3 -3 0 -8z\"/><path d=\"M44 36q3 5 0 8q-3 -3 0 -8z\"/></g><rect x=\"18\" y=\"46\" width=\"34\" height=\"12\" rx=\"6\" fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "ex": "Rinse the soap off with water.",
+      "def": "Wash with clean water to take soap away."
+    },
+    {
+      "id": "bacteria",
+      "en": "bacteria",
+      "vi": "vi khuẩn",
+      "pic": "🦠",
+      "level": "andy",
+      "ex": "Bacteria live on our hands and in our tummy.",
+      "def": "Tiny germs. Some are good, some are bad."
+    },
+    {
+      "id": "sneeze",
+      "en": "sneeze",
+      "vi": "hắt hơi",
+      "pic": "🤧",
+      "level": "andy",
+      "ex": "Achoo! I sneeze into my elbow.",
+      "def": "Air comes out of your nose very fast. Achoo!"
+    },
+    {
+      "id": "cough",
+      "en": "cough",
+      "vi": "ho",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"26\" cy=\"32\" r=\"18\" fill=\"#fde68a\"/><circle cx=\"20\" cy=\"27\" r=\"2.5\" fill=\"#78350f\"/><circle cx=\"31\" cy=\"27\" r=\"2.5\" fill=\"#78350f\"/><ellipse cx=\"30\" cy=\"39\" rx=\"4\" ry=\"3\" fill=\"#78350f\"/><g stroke=\"#94a3b8\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M46 32q5 -6 10 0\"/><path d=\"M46 40q5 4 10 0\"/><path d=\"M48 24q4 -4 8 -2\"/></g></svg>",
+      "level": "andy",
+      "ex": "Cover your mouth when you cough.",
+      "def": "Air comes out of your mouth with a loud noise."
+    },
+    {
+      "id": "tissue",
+      "en": "tissue",
+      "vi": "khăn giấy",
+      "pic": "🧻",
+      "level": "andy",
+      "ex": "Use a tissue, then throw it in the bin.",
+      "def": "Soft paper for your nose."
+    },
+    {
+      "id": "spread",
+      "en": "spread",
+      "vi": "lây lan",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"14\" cy=\"32\" r=\"9\" fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"2\"/><g fill=\"#4ade80\"><circle cx=\"32\" cy=\"20\" r=\"4\"/><circle cx=\"38\" cy=\"34\" r=\"4\"/><circle cx=\"30\" cy=\"46\" r=\"4\"/><circle cx=\"48\" cy=\"14\" r=\"4\"/><circle cx=\"54\" cy=\"32\" r=\"4\"/><circle cx=\"48\" cy=\"50\" r=\"4\"/></g></svg>",
+      "level": "andy",
+      "ex": "Germs spread from hand to hand.",
+      "def": "Move from one person or place to many."
+    },
+    {
+      "id": "sick",
+      "en": "sick",
+      "vi": "bị ốm",
+      "pic": "🤒",
+      "level": "andy",
+      "ex": "I was sick last week, so I stayed at home.",
+      "def": "Not well. You may have a fever or a cough."
+    },
+    {
+      "id": "healthy",
+      "en": "healthy",
+      "vi": "khỏe mạnh",
+      "pic": "💪",
+      "level": "andy",
+      "ex": "Clean hands keep us healthy.",
+      "def": "Well and strong, not sick."
+    },
+    {
+      "id": "pepper",
+      "en": "pepper",
+      "vi": "hạt tiêu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"40\" rx=\"26\" ry=\"14\" fill=\"#bfdbfe\"/><g fill=\"#1f2937\"><circle cx=\"20\" cy=\"38\" r=\"2.5\"/><circle cx=\"30\" cy=\"34\" r=\"2\"/><circle cx=\"40\" cy=\"40\" r=\"2.5\"/><circle cx=\"26\" cy=\"45\" r=\"2\"/><circle cx=\"44\" cy=\"35\" r=\"2\"/><circle cx=\"35\" cy=\"46\" r=\"2.5\"/></g><rect x=\"26\" y=\"6\" width=\"12\" height=\"18\" rx=\"3\" fill=\"#6b7280\"/><rect x=\"26\" y=\"4\" width=\"12\" height=\"5\" rx=\"2\" fill=\"#374151\"/></svg>",
+      "level": "andy",
+      "ex": "The pepper ran away from the soap!",
+      "def": "Small black bits we put on food. Today they are our pretend germs."
+    },
+    {
+      "id": "hand",
+      "en": "hand",
+      "vi": "bàn tay",
+      "pic": "🖐️",
+      "level": "amy",
+      "ex": "Wash your hands.",
+      "def": "The part at the end of your arm."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "amy",
+      "ex": "Water, splash, splash!",
+      "def": "We drink it and wash with it."
+    },
+    {
+      "id": "towel",
+      "en": "towel",
+      "vi": "khăn tắm / khăn lau",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"8\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#64748b\"/><rect x=\"14\" y=\"14\" width=\"36\" height=\"42\" rx=\"3\" fill=\"#f472b6\"/><rect x=\"14\" y=\"44\" width=\"36\" height=\"5\" fill=\"#fbcfe8\"/><rect x=\"14\" y=\"20\" width=\"36\" height=\"3\" fill=\"#fbcfe8\"/></svg>",
+      "level": "amy",
+      "ex": "Dry your hands with a towel.",
+      "def": "Soft cloth to make you dry."
+    },
+    {
+      "id": "bubble",
+      "en": "bubble",
+      "vi": "bong bóng",
+      "pic": "🫧",
+      "level": "amy",
+      "ex": "Look! Soap bubbles!",
+      "def": "A small round ball of soap and air."
+    },
+    {
+      "id": "tap",
+      "en": "tap",
+      "vi": "vòi nước",
+      "pic": "🚰",
+      "level": "amy",
+      "ex": "Turn on the tap.",
+      "def": "Water comes out of it."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Tiny germs, big trouble",
+      "paras": [
+        "Germs are everywhere: on toys, door handles, phones and on our hands. They are very, very small. We cannot see them without a microscope. Some germs are friendly, but some germs make us sick. They can give us a cough, a fever or a tummy ache.",
+        "How do germs spread? When a sick person sneezes or coughs, tiny drops fly into the air. Germs also move from hand to hand. Then, when we touch our eyes, nose or mouth, the germs get inside our body.",
+        "Water alone cannot clean germs well. Soap is better because it breaks the dirt and germs off our skin. We need to scrub between our fingers, under our nails and on the back of our hands for 20 seconds. Then we rinse and dry with a clean towel.",
+        "When should you wash your hands? Before you eat, after you go to the toilet, after you play outside and after you blow your nose. When you sneeze, use a tissue or your elbow, not your hand. Clean hands keep you and your friends healthy!"
+      ],
+      "fact": "Doctor fact: About 180 years ago, a doctor called Ignaz Semmelweis asked other doctors to wash their hands. Fewer mothers and babies got sick! Today doctors and nurses wash their hands before and after every patient."
+    },
+    "amy": {
+      "title": "Clean hands",
+      "paras": [
+        "Turn on the tap.",
+        "Soap and water. Bubbles!",
+        "Scrub, scrub, scrub!",
+        "Dry with a towel. Clean hands!"
+      ],
+      "fact": "Mỗi lần rửa tay hôm nay, cho Amy hát \"Happy Birthday\" 2 lần (khoảng 20 giây) – hát hết bài mới được xả nước."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Five steps of hand washing and how soap pushes germs away\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Wash germs away in 5 steps</text><circle cx=\"36\" cy=\"64\" r=\"24\" fill=\"#0ea5e9\"/><text x=\"36\" y=\"70\" text-anchor=\"middle\" font-size=\"18\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">1</text><text x=\"36\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0ea5e9\">Wet</text><circle cx=\"102\" cy=\"64\" r=\"24\" fill=\"#8b5cf6\"/><text x=\"102\" y=\"70\" text-anchor=\"middle\" font-size=\"18\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">2</text><text x=\"102\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#8b5cf6\">Soap</text><circle cx=\"170\" cy=\"64\" r=\"24\" fill=\"#f59e0b\"/><text x=\"170\" y=\"70\" text-anchor=\"middle\" font-size=\"18\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">3</text><text x=\"170\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#f59e0b\">Scrub 20s</text><circle cx=\"238\" cy=\"64\" r=\"24\" fill=\"#10b981\"/><text x=\"238\" y=\"70\" text-anchor=\"middle\" font-size=\"18\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">4</text><text x=\"238\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#10b981\">Rinse</text><circle cx=\"304\" cy=\"64\" r=\"24\" fill=\"#ec4899\"/><text x=\"304\" y=\"70\" text-anchor=\"middle\" font-size=\"18\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">5</text><text x=\"304\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ec4899\">Dry</text><path d=\"M62 64 L76 64 M71 59 L77 64 L71 69\" stroke=\"#64748b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M128 64 L142 64 M137 59 L143 64 L137 69\" stroke=\"#64748b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M196 64 L210 64 M205 59 L211 64 L205 69\" stroke=\"#64748b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M264 64 L278 64 M273 59 L279 64 L273 69\" stroke=\"#64748b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"124\" x2=\"320\" y2=\"124\" stroke=\"#bbf7d0\" stroke-width=\"2\"/><text x=\"170\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">Pepper test: soap pushes the germs away</text><ellipse cx=\"95\" cy=\"182\" rx=\"60\" ry=\"24\" fill=\"#bfdbfe\"/><circle cx=\"65\" cy=\"176\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"80\" cy=\"186\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"95\" cy=\"172\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"107\" cy=\"188\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"120\" cy=\"178\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"90\" cy=\"194\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"130\" cy=\"190\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"57\" cy=\"188\" r=\"2.5\" fill=\"#1f2937\"/><text x=\"95\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">before soap</text><ellipse cx=\"245\" cy=\"182\" rx=\"60\" ry=\"24\" fill=\"#bfdbfe\"/><circle cx=\"193\" cy=\"178\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"197\" cy=\"190\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"295\" cy=\"176\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"297\" cy=\"188\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"225\" cy=\"164\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"267\" cy=\"164\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"245\" cy=\"202\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"215\" cy=\"198\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"275\" cy=\"198\" r=\"2.5\" fill=\"#1f2937\"/><circle cx=\"245\" cy=\"182\" r=\"8\" fill=\"#c4b5fd\"/><text x=\"245\" y=\"186\" text-anchor=\"middle\" font-size=\"8\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#4c1d95\">soap</text><text x=\"245\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">after soap</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what will the pepper do when you touch the water with a soapy finger? Guess first, then test!",
+      "Compare: which is better for clean hands – water only, or soap and water? How do you know?",
+      "Explain: why should you sneeze into your elbow, not your hand? Because …"
+    ],
+    "amy": [
+      "Show me your clean hands!",
+      "Soap or no soap? Which one makes bubbles?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "hand",
+          "water",
+          "soap",
+          "towel",
+          "bubble",
+          "tap"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the soap!",
+        "vi": "Chạm vỡ bong bóng có xà phòng",
+        "target": "soap",
+        "others": [
+          "💧",
+          "🖐️",
+          "🚰",
+          "🫧",
+          "🦆"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "hand",
+          "soap",
+          "towel",
+          "tap"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Clean or dirty?",
+        "vi": "Kéo hình vào giỏ SẠCH hoặc BẨN",
+        "cats": [
+          {
+            "id": "clean",
+            "label": "clean",
+            "pic": "✨"
+          },
+          {
+            "id": "dirty",
+            "label": "dirty",
+            "pic": "🦠"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧼",
+            "label": "soap",
+            "cat": "clean"
+          },
+          {
+            "pic": "🫧",
+            "label": "bubbles",
+            "cat": "clean"
+          },
+          {
+            "pic": "🛁",
+            "label": "bath",
+            "cat": "clean"
+          },
+          {
+            "pic": "💩",
+            "label": "poo",
+            "cat": "dirty"
+          },
+          {
+            "pic": "🪱",
+            "label": "mud and worm",
+            "cat": "dirty"
+          },
+          {
+            "pic": "🗑️",
+            "label": "bin",
+            "cat": "dirty"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🚰",
+            "say": "Turn on the tap!"
+          },
+          {
+            "pic": "🧼",
+            "say": "Rub the soap! Rub, rub, rub!"
+          },
+          {
+            "pic": "🖐️",
+            "say": "Wiggle your fingers!"
+          },
+          {
+            "pic": "🤧",
+            "say": "Achoo! Sneeze into your elbow!"
+          },
+          {
+            "pic": "💧",
+            "say": "Shake, shake the water off!"
+          },
+          {
+            "pic": "👏",
+            "say": "Clean hands! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "germ",
+          "soap",
+          "scrub",
+          "rinse",
+          "bacteria",
+          "sneeze",
+          "cough",
+          "tissue",
+          "spread",
+          "sick",
+          "healthy",
+          "pepper"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Wash your hands like a doctor",
+        "vi": "Chạm theo đúng thứ tự rửa tay",
+        "steps": [
+          {
+            "pic": "💧",
+            "t": "Wet your hands with clean water."
+          },
+          {
+            "pic": "🧼",
+            "t": "Put soap on your hands."
+          },
+          {
+            "pic": "🫧",
+            "t": "Scrub your palms, fingers and nails for 20 seconds."
+          },
+          {
+            "pic": "🚰",
+            "t": "Rinse the soap off with water."
+          },
+          {
+            "pic": "🧺",
+            "t": "Dry your hands with a clean towel."
+          },
+          {
+            "pic": "✨",
+            "t": "Now your hands are clean. Time to eat!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is too small to see.",
+            "a": "germ"
+          },
+          {
+            "s": "Wash your hands with ___ and water.",
+            "a": "soap"
+          },
+          {
+            "s": "___ between your fingers for 20 seconds.",
+            "a": "scrub"
+          },
+          {
+            "s": "Then ___ the soap off with water.",
+            "a": "rinse"
+          },
+          {
+            "s": "When you ___ , use your elbow. Achoo!",
+            "a": "sneeze"
+          },
+          {
+            "s": "Germs ___ from hand to hand.",
+            "a": "spread"
+          },
+          {
+            "s": "Clean hands keep us ___ .",
+            "a": "healthy"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Germ detective",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "We can see germs with our eyes.",
+            "a": false,
+            "why": "They are too small. We need a microscope."
+          },
+          {
+            "s": "Soap and water clean better than water only.",
+            "a": true,
+            "why": "Soap breaks germs and dirt off the skin."
+          },
+          {
+            "s": "All germs are bad.",
+            "a": false,
+            "why": "Some bacteria are good, like the ones in our tummy and in yoghurt."
+          },
+          {
+            "s": "You should wash your hands before you eat.",
+            "a": true,
+            "why": "So germs do not go into your mouth."
+          },
+          {
+            "s": "It is best to sneeze into your hand.",
+            "a": false,
+            "why": "Then your hand spreads germs. Use a tissue or your elbow."
+          },
+          {
+            "s": "Doctors wash their hands before and after every patient.",
+            "a": true,
+            "why": "So germs do not spread from one patient to another."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Stop germs or spread germs?",
+        "vi": "Thói quen ngăn vi trùng hay làm lây vi trùng?",
+        "cats": [
+          {
+            "id": "stop",
+            "label": "stops germs",
+            "pic": "🛡️"
+          },
+          {
+            "id": "spread",
+            "label": "spreads germs",
+            "pic": "🦠"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧼",
+            "label": "wash with soap",
+            "cat": "stop"
+          },
+          {
+            "pic": "🧻",
+            "label": "use a tissue",
+            "cat": "stop"
+          },
+          {
+            "pic": "💪",
+            "label": "sneeze into your elbow",
+            "cat": "stop"
+          },
+          {
+            "pic": "😷",
+            "label": "wear a mask when sick",
+            "cat": "stop"
+          },
+          {
+            "pic": "👃",
+            "label": "pick your nose",
+            "cat": "spread"
+          },
+          {
+            "pic": "🤧",
+            "label": "sneeze on a friend",
+            "cat": "spread"
+          },
+          {
+            "pic": "🍪",
+            "label": "eat with dirty hands",
+            "cat": "spread"
+          },
+          {
+            "pic": "🥤",
+            "label": "share a cup",
+            "cat": "spread"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "germ",
+          "soap",
+          "sneeze",
+          "tissue",
+          "sick",
+          "pepper"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "germ",
+          "soap",
+          "scrub",
+          "rinse",
+          "sick",
+          "cough",
+          "tissue",
+          "pepper"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Pepper and soap experiment",
+    "kind": "Thí nghiệm khoa học",
+    "time": "20–25 phút",
+    "materials": [
+      "1 đĩa sâu lòng hoặc tô nhựa màu trắng",
+      "Nước sạch",
+      "Tiêu xay (hạt tiêu đen) – làm \"vi trùng\"",
+      "Nước rửa chén hoặc xà phòng nước",
+      "Tăm bông hoặc tăm",
+      "1 muỗng bột mì hoặc kim tuyến (thử rửa tay)",
+      "Khăn lau, đồng hồ bấm giờ (điện thoại)"
+    ],
+    "steps": [
+      {
+        "en": "Fill the plate with water. Shake pepper on top. The pepper is our pretend germs.",
+        "vi": "Đổ nước vào đĩa, rắc tiêu lên mặt nước – tiêu là \"vi trùng\"."
+      },
+      {
+        "en": "Touch the water with a clean, dry finger. What happens?",
+        "vi": "Chạm ngón tay khô sạch vào giữa đĩa: tiêu có chạy không?"
+      },
+      {
+        "en": "Predict: what will happen with soap? Say your guess.",
+        "vi": "Đoán: nếu ngón tay có xà phòng thì sao?"
+      },
+      {
+        "en": "Put a little soap on your finger or a cotton bud. Touch the middle of the water.",
+        "vi": "Chấm chút nước rửa chén lên ngón tay/tăm bông rồi chạm vào giữa đĩa."
+      },
+      {
+        "en": "Look! The pepper runs away to the edge. Soap pushes the germs away!",
+        "vi": "Tiêu chạy dạt ra mép đĩa – xà phòng đẩy \"vi trùng\" đi!"
+      },
+      {
+        "en": "Bonus: rub flour or glitter on your hands. Wash with water only, then with soap. Which is cleaner?",
+        "vi": "Thêm: xoa bột mì/kim tuyến lên tay, rửa chỉ bằng nước rồi rửa bằng xà phòng – so sánh."
+      }
+    ],
+    "andyExtra": "Andy: (1) Bấm giờ: đếm bao nhiêu giây thì tiêu dạt hết ra mép đĩa. (2) Rửa tay có bột mì: lần 1 chỉ nước 10 giây, lần 2 xà phòng 20 giây – chấm điểm tay sạch 1–5 mỗi lần, ghi bảng predict / result. (3) Đếm: hôm nay con rửa tay mấy lần? Vẽ biểu đồ cột đơn giản (sáng/trưa/chiều/tối).",
+    "amyExtra": "Amy: rắc tiêu cùng anh và hô \"Germs!\"; chạm ngón tay xà phòng rồi hô \"Go away, germs!\"; rửa tay vừa hát vừa đếm \"one, two, three…\".",
+    "phrases": [
+      "When I touched the water with soap, the pepper ___ .",
+      "Soap is better than water ___ .",
+      "I wash my hands ___ times a day."
+    ],
+    "safety": "Không để bé dụi mắt khi tay dính tiêu hoặc nước rửa chén; nếu bị dính vào mắt thì rửa ngay bằng nhiều nước sạch. Không cho Amy nếm nước thí nghiệm. Dùng lượng xà phòng nhỏ, lau khô sàn tránh trơn trượt. Kim tuyến dễ bay vào mắt – ba mẹ có thể thay bằng bột mì.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about germs and hand-washing.",
+      "Germs are very small, so we cannot see them.",
+      "Some germs make us sick, like a cough or a fever.",
+      "Germs spread when people sneeze, cough or touch things.",
+      "Soap and water are better than water only.",
+      "I scrub my hands for 20 seconds, then I rinse and dry them.",
+      "In my experiment, the pepper ran away when I touched the water with soap!",
+      "Doctors wash their hands before and after every patient, so I wash my hands like a doctor.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! These are my hands.",
+      "I wash with soap and water.",
+      "Bubbles! Scrub, scrub!",
+      "Go away, germs!",
+      "Thank you!"
+    ]
+  },
+  "next": "The Moon — các pha Mặt Trăng bằng bánh Oreo",
+  "plan": [
+    "The Moon — các pha Mặt Trăng bằng bánh Oreo",
+    "My teeth — trứng ngâm nước ngọt có ga",
+    "Water cycle — mưa trong lọ (kem cạo râu + màu)",
+    "My brain & senses — hộp bí ẩn đoán đồ vật",
+    "Plants drink water — cần tây ngâm nước màu",
+    "Digestion: Where does food go? — mô hình dạ dày bằng túi zip",
+    "Simple machines — đòn bẩy bằng thước và bút chì",
+    "Healthy food & the food plate — làm đĩa ăn cân bằng bằng giấy",
+    "Skin & keeping safe in the sun — giấy nhạy nắng / kem chống nắng",
+    "Rainforest animals — mặt nạ con vật",
+    "Earthquakes — tháp khối/bánh quy trên khay rung lắc",
+    "Recycling — làm đồ chơi từ chai nhựa cũ",
+    "Light & shadows — làm rối bóng bằng đèn pin",
+    "Sleep: Why do we need it? — nhật ký giấc ngủ và đồng hồ giấy"
+  ],
+  "log": [
+    {
+      "date": "2026-11-04",
+      "topic": "The Solar System"
+    },
+    {
+      "date": "2026-11-05",
+      "topic": "The Planets (1/2)"
+    },
+    {
+      "date": "2026-11-06",
+      "topic": "The Planets (2/2)"
+    },
+    {
+      "date": "2026-11-07",
+      "topic": "Space travel"
+    },
+    {
+      "date": "2026-11-08",
+      "topic": "Weather (1/2)"
+    },
+    {
+      "date": "2026-11-09",
+      "topic": "Weather (2/2)"
+    },
+    {
+      "date": "2026-11-10",
+      "topic": "Ocean animals (1/2)"
+    },
+    {
+      "date": "2026-11-11",
+      "topic": "Ocean animals (2/2)"
+    },
+    {
+      "date": "2026-11-12",
+      "topic": "Plants (1/2)"
+    },
+    {
+      "date": "2026-11-13",
+      "topic": "Plants (2/2)"
+    },
+    {
+      "date": "2026-11-14",
+      "topic": "My five senses"
+    },
+    {
+      "date": "2026-11-15",
+      "topic": "My body (1/2)"
+    },
+    {
+      "date": "2026-11-16",
+      "topic": "My body (2/2)"
+    },
+    {
+      "date": "2026-11-17",
+      "topic": "Dinosaurs (1/2)"
+    },
+    {
+      "date": "2026-11-20",
+      "topic": "Your amazing heart (CLIL, bản nâng cấp)"
+    },
+    {
+      "date": "2026-11-21",
+      "topic": "Lungs: Breathe in, breathe out"
+    },
+    {
+      "date": "2026-11-22",
+      "topic": "Volcanoes: Mountains of fire"
+    },
+    {
+      "date": "2026-11-23",
+      "topic": "Bones: My skeleton"
+    },
+    {
+      "date": "2026-11-24",
+      "topic": "Magnets: The invisible pull"
+    },
+    {
+      "date": "2026-11-25",
+      "topic": "Germs & hand-washing"
+    }
+  ]
+}

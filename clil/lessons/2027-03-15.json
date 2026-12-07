@@ -1,0 +1,587 @@
+{
+  "date": "2027-03-15",
+  "dayLabel": "Thứ Hai · 15/03/2027",
+  "strand": "Little Doctor",
+  "topic": "My body map: Organs",
+  "topicVi": "Bản đồ cơ thể",
+  "session": "1 buổi",
+  "bigQuestion": "Where are my organs and what do they do?",
+  "bigQuestionVi": "Các cơ quan trong cơ thể con nằm ở đâu và làm nhiệm vụ gì?",
+  "clil": {
+    "content": "Cơ quan (organ) là bộ phận có nhiệm vụ riêng. Não (trong hộp sọ) điều khiển suy nghĩ và cử động; tim (to cỡ nắm tay, hơi lệch trái trong lồng ngực) bơm máu đi khắp cơ thể; hai lá phổi giúp thở, lấy ô-xy; dạ dày nhào trộn thức ăn với dịch tiêu hóa; gan (to nhất trong bụng, phía bên phải) làm sạch máu và giúp tiêu hóa; hai quả thận hình hạt đậu (phía sau lưng) lọc máu, tạo nước tiểu; ruột dài cuộn lại (ruột non người lớn dài khoảng 6 m) hấp thu chất dinh dưỡng. Bộ xương (người lớn 206 xương) nâng đỡ và bảo vệ cơ quan; da là cơ quan lớn nhất, che chở cơ thể.",
+    "communication": "My heart pumps blood because my body needs it. / The small intestine is longer than my whole body. / When I breathe in, my lungs get bigger.",
+    "cognition": "Định vị cơ quan trên bản đồ cơ thể; so sánh tim với nắm tay, chiều dài ruột (6 m) với chiều cao bản thân; ghép cơ quan với nhiệm vụ; giải thích vì sao bộ xương sườn và hộp sọ quan trọng (bảo vệ).",
+    "culture": "Bác sĩ dùng ống nghe để nghe tim và phổi, chụp X-quang để xem xương, siêu âm để xem gan, thận. Khi đi khám sức khỏe ở trường, các bạn được đo chiều cao, cân nặng và nghe tim phổi. Uống đủ nước, ăn rau, vận động mỗi ngày giúp các cơ quan khỏe mạnh."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Where is your heart?\" / \"What does the stomach do?\" Với Amy: hát bài các bộ phận cơ thể và chỉ vào đúng chỗ.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz: Organs of the body",
+        "q": "Dr Binocs human body organs"
+      },
+      {
+        "label": "SciShow Kids: Your heart and lungs",
+        "q": "SciShow Kids heart lungs"
+      },
+      {
+        "label": "Crash Course Kids: Body systems",
+        "q": "Crash Course Kids human body systems"
+      },
+      {
+        "label": "Bài hát cơ thể cho Amy",
+        "q": "head shoulders knees and toes Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My heart beats faster when I run.",
+      "The liver is bigger than the heart.",
+      "My brain can control my body because it sends messages."
+    ],
+    "amy": [
+      "This is my heart.",
+      "Pat my tummy!",
+      "Boom-boom!"
+    ]
+  },
+  "words": [
+    {
+      "id": "organ",
+      "en": "organ",
+      "vi": "cơ quan (trong cơ thể)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"10\" r=\"7\" fill=\"#fcd9b6\"/><rect x=\"20\" y=\"18\" width=\"24\" height=\"32\" rx=\"8\" fill=\"#fcd9b6\"/><ellipse cx=\"27\" cy=\"27\" rx=\"4\" ry=\"6\" fill=\"#f9a8d4\"/><ellipse cx=\"37\" cy=\"27\" rx=\"4\" ry=\"6\" fill=\"#f9a8d4\"/><circle cx=\"34\" cy=\"30\" r=\"3\" fill=\"#dc2626\"/><ellipse cx=\"32\" cy=\"42\" rx=\"7\" ry=\"4\" fill=\"#fb923c\"/><rect x=\"22\" y=\"50\" width=\"7\" height=\"12\" rx=\"3\" fill=\"#fcd9b6\"/><rect x=\"35\" y=\"50\" width=\"7\" height=\"12\" rx=\"3\" fill=\"#fcd9b6\"/></svg>",
+      "level": "andy",
+      "def": "A part of your body that has a special job, like the heart or the brain.",
+      "ex": "The heart is an organ."
+    },
+    {
+      "id": "brain",
+      "en": "brain",
+      "vi": "não",
+      "pic": "🧠",
+      "level": "both",
+      "def": "The organ in your head. It helps you think and move.",
+      "ex": "My brain helps me think."
+    },
+    {
+      "id": "heart",
+      "en": "heart",
+      "vi": "tim",
+      "pic": "🫀",
+      "level": "both",
+      "def": "It pumps blood around your body. Boom-boom!",
+      "ex": "My heart beats faster when I run."
+    },
+    {
+      "id": "lungs",
+      "en": "lungs",
+      "vi": "phổi",
+      "pic": "🫁",
+      "level": "both",
+      "def": "Two organs in your chest. They help you breathe.",
+      "ex": "My lungs fill with air when I breathe in."
+    },
+    {
+      "id": "stomach",
+      "en": "stomach",
+      "vi": "dạ dày",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M26 6 C26 18 22 22 18 30 C12 44 22 58 38 56 C52 54 56 40 48 30 C42 24 34 28 34 20 L34 6 Z\" fill=\"#fb923c\" stroke=\"#9a3412\" stroke-width=\"2\"/><path d=\"M38 56 C42 58 46 60 50 58\" stroke=\"#9a3412\" stroke-width=\"3\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "The organ that mixes and breaks down your food.",
+      "ex": "Food goes down into my stomach."
+    },
+    {
+      "id": "liver",
+      "en": "liver",
+      "vi": "gan",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 26 C10 14 40 10 58 18 C62 22 56 30 46 36 C34 44 18 50 10 44 C4 40 2 32 4 26 Z\" fill=\"#9f1239\" stroke=\"#4c0519\" stroke-width=\"2\"/><path d=\"M40 16 L34 38\" stroke=\"#4c0519\" stroke-width=\"1.5\"/></svg>",
+      "level": "andy",
+      "def": "A big organ that cleans your blood and helps you digest food.",
+      "ex": "The liver is under the right side of the lungs."
+    },
+    {
+      "id": "kidneys",
+      "en": "kidneys",
+      "vi": "thận",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M20 8 C8 8 4 22 6 34 C8 48 18 56 26 50 C30 46 24 40 26 32 C28 24 32 22 30 14 C28 10 24 8 20 8 Z\" fill=\"#b91c1c\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><path d=\"M44 8 C56 8 60 22 58 34 C56 48 46 56 38 50 C34 46 40 40 38 32 C36 24 32 22 34 14 C36 10 40 8 44 8 Z\" fill=\"#b91c1c\" stroke=\"#7f1d1d\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "def": "Two bean-shaped organs that clean your blood and make wee.",
+      "ex": "Drink water to help your kidneys."
+    },
+    {
+      "id": "intestines",
+      "en": "intestines",
+      "vi": "ruột",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"8\" width=\"48\" height=\"48\" rx=\"14\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"7\"/><path d=\"M20 22 h24 M20 32 h24 M20 42 h24\" stroke=\"#fdba74\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M44 22 q6 5 0 10 M20 32 q-6 5 0 10\" stroke=\"#fdba74\" stroke-width=\"6\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "Long tubes under the stomach. They take good things from food.",
+      "ex": "My intestines are longer than my body!"
+    },
+    {
+      "id": "skeleton",
+      "en": "skeleton",
+      "vi": "bộ xương",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"9\" r=\"6\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M32 15 V40 M22 20 H42 M24 25 H40 M25 30 H39 M32 20 L18 34 M32 20 L46 34 M26 40 H38 M28 40 L22 60 M36 40 L42 60\" stroke=\"#64748b\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "All the bones in your body. It holds you up.",
+      "ex": "An adult skeleton has 206 bones."
+    },
+    {
+      "id": "skin",
+      "en": "skin",
+      "vi": "da",
+      "pic": "🖐️",
+      "level": "andy",
+      "def": "It covers your whole body. It is the biggest organ.",
+      "ex": "Skin keeps germs out of my body."
+    },
+    {
+      "id": "tummy",
+      "en": "tummy",
+      "vi": "bụng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"12\" r=\"9\" fill=\"#fcd9b6\"/><circle cx=\"29\" cy=\"11\" r=\"1.5\" fill=\"#1f2937\"/><circle cx=\"35\" cy=\"11\" r=\"1.5\" fill=\"#1f2937\"/><path d=\"M28 15 q4 3 8 0\" stroke=\"#1f2937\" stroke-width=\"1.5\" fill=\"none\"/><ellipse cx=\"32\" cy=\"40\" rx=\"16\" ry=\"18\" fill=\"#fde047\"/><circle cx=\"32\" cy=\"42\" r=\"2\" fill=\"#b45309\"/><path d=\"M14 34 L8 46 M50 34 L56 46\" stroke=\"#fcd9b6\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+      "level": "amy",
+      "def": "The soft middle part of your body.",
+      "ex": "Pat your tummy! Yum, yum!"
+    },
+    {
+      "id": "bones",
+      "en": "bones",
+      "vi": "xương",
+      "pic": "🦴",
+      "level": "amy",
+      "def": "Hard parts inside your body.",
+      "ex": "My bones are strong."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "A map inside me",
+      "paras": [
+        "Your body has many organs. Each organ has a special job.",
+        "Your brain is in your head. It helps you think. Your heart pumps blood, and your two lungs help you breathe.",
+        "Food goes to your stomach. Then it goes into your long intestines. Your liver and two kidneys clean your blood.",
+        "Your skeleton holds you up and protects your organs. Skin covers your whole body – it is your biggest organ!"
+      ],
+      "fact": "Doctor fact: Your heart is about the size of your fist, and it beats about 100,000 times every day!"
+    },
+    "amy": {
+      "title": "Inside me",
+      "paras": [
+        "This is my head. My brain is here.",
+        "This is my heart. Boom-boom!",
+        "This is my tummy.",
+        "I have bones!"
+      ],
+      "fact": "Cho Amy áp tai vào ngực ba/mẹ nghe tiếng tim \"boom-boom\"; sau đó cùng nhảy 10 cái rồi nghe lại – tim đập nhanh hơn!"
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Body map with brain, lungs, heart, liver, stomach, kidneys and intestines\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fff1f2\"/><text x=\"12\" y=\"20\" text-anchor=\"start\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#881337\">My body map</text><rect x=\"162\" y=\"62\" width=\"16\" height=\"10\" fill=\"#fcd9b6\"/><circle cx=\"170\" cy=\"40\" r=\"22\" fill=\"#fcd9b6\"/><path d=\"M154 36 C154 22 186 22 186 36 C186 44 154 44 154 36 Z\" fill=\"#f9a8d4\" stroke=\"#be185d\" stroke-width=\"1.5\"/><rect x=\"130\" y=\"70\" width=\"80\" height=\"136\" rx=\"22\" fill=\"#fcd9b6\"/><ellipse cx=\"152\" cy=\"100\" rx=\"13\" ry=\"20\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><ellipse cx=\"188\" cy=\"100\" rx=\"13\" ry=\"20\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><path d=\"M176 102 c-6 -8 -16 0 -6 10 l6 6 l6 -6 c10 -10 0 -18 -6 -10 Z\" fill=\"#dc2626\"/><path d=\"M136 134 C142 126 168 126 172 132 C170 142 150 150 138 146 Z\" fill=\"#9f1239\"/><ellipse cx=\"190\" cy=\"138\" rx=\"12\" ry=\"10\" fill=\"#fb923c\" stroke=\"#9a3412\" stroke-width=\"1.5\"/><ellipse cx=\"141\" cy=\"160\" rx=\"5\" ry=\"8\" fill=\"#b91c1c\"/><ellipse cx=\"199\" cy=\"160\" rx=\"5\" ry=\"8\" fill=\"#b91c1c\"/><rect x=\"148\" y=\"158\" width=\"44\" height=\"34\" rx=\"10\" fill=\"#fed7aa\" stroke=\"#c2410c\" stroke-width=\"2\"/><path d=\"M156 168 h28 M156 175 h28 M156 182 h28\" stroke=\"#c2410c\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"34\" x2=\"153\" y2=\"36\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"118\" y=\"38\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">brain</text><line x1=\"116\" y1=\"94\" x2=\"140\" y2=\"100\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"112\" y=\"98\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">lungs</text><line x1=\"116\" y1=\"136\" x2=\"138\" y2=\"138\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"112\" y=\"140\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">liver</text><line x1=\"116\" y1=\"162\" x2=\"137\" y2=\"162\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"112\" y=\"166\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">kidneys</text><line x1=\"228\" y1=\"104\" x2=\"182\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"232\" y=\"108\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">heart</text><line x1=\"228\" y1=\"136\" x2=\"202\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"232\" y=\"140\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">stomach</text><line x1=\"228\" y1=\"178\" x2=\"192\" y2=\"180\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"232\" y=\"182\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">intestines</text><text x=\"170\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9f1239\">Skin covers it all. Bones hold it up.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: will your heart beat faster or slower after 20 jumps? Count your pulse and see!",
+      "Compare: which is longer – your small intestine (about 6 m in adults) or your body? How many times longer?",
+      "Explain: why do we have a skull around the brain and ribs around the heart and lungs? Because …"
+    ],
+    "amy": [
+      "Where is your heart? Show me!",
+      "Pat your tummy! Is it full or empty?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "heart",
+          "brain",
+          "tummy",
+          "lungs",
+          "bones"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the hearts!",
+        "vi": "Chạm vỡ bong bóng có trái tim",
+        "target": "heart",
+        "others": [
+          "🧠",
+          "🦴",
+          "🫁",
+          "👀",
+          "🖐️"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "heart",
+          "brain",
+          "lungs",
+          "bones"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Head or tummy?",
+        "vi": "Kéo hình vào ĐẦU hoặc BỤNG",
+        "cats": [
+          {
+            "id": "head",
+            "label": "on my head",
+            "pic": "🙂"
+          },
+          {
+            "id": "food",
+            "label": "food for my tummy",
+            "pic": "🍽️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "👀",
+            "label": "eyes",
+            "cat": "head"
+          },
+          {
+            "pic": "👂",
+            "label": "ears",
+            "cat": "head"
+          },
+          {
+            "pic": "👃",
+            "label": "nose",
+            "cat": "head"
+          },
+          {
+            "pic": "🍌",
+            "label": "banana",
+            "cat": "food"
+          },
+          {
+            "pic": "🍚",
+            "label": "rice",
+            "cat": "food"
+          },
+          {
+            "pic": "🥛",
+            "label": "milk",
+            "cat": "food"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🫀",
+            "say": "Touch your heart. Boom-boom!"
+          },
+          {
+            "pic": "🧠",
+            "say": "Tap your head. Think, think!"
+          },
+          {
+            "pic": "🫁",
+            "say": "Breathe in… and breathe out!"
+          },
+          {
+            "pic": "😋",
+            "say": "Pat your tummy! Yum, yum!"
+          },
+          {
+            "pic": "🦴",
+            "say": "Shake your bones! Wiggle, wiggle!"
+          },
+          {
+            "pic": "🦘",
+            "say": "Jump five times! Is your heart fast?"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "organ",
+          "brain",
+          "heart",
+          "lungs",
+          "stomach",
+          "liver",
+          "kidneys",
+          "intestines",
+          "skeleton",
+          "skin"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "The journey of food",
+        "vi": "Chạm theo đúng thứ tự: thức ăn đi đâu?",
+        "steps": [
+          {
+            "pic": "👄",
+            "t": "You chew the food in your mouth."
+          },
+          {
+            "pic": "⬇️",
+            "t": "The food goes down a tube to your stomach."
+          },
+          {
+            "pic": "🌀",
+            "t": "The stomach mixes the food with special juices."
+          },
+          {
+            "pic": "➰",
+            "t": "The intestines take the good things into your blood."
+          },
+          {
+            "pic": "🩸",
+            "t": "Your blood carries the good things all around your body."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "My ___ helps me think.",
+            "a": "brain"
+          },
+          {
+            "s": "My ___ pumps blood around my body.",
+            "a": "heart"
+          },
+          {
+            "s": "I breathe with my two ___ .",
+            "a": "lungs"
+          },
+          {
+            "s": "The ___ mixes my food.",
+            "a": "stomach"
+          },
+          {
+            "s": "Two bean-shaped ___ clean my blood.",
+            "a": "kidneys"
+          },
+          {
+            "s": "An adult ___ has 206 bones.",
+            "a": "skeleton"
+          },
+          {
+            "s": "___ is the biggest organ of the body.",
+            "a": "skin"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "We have two lungs.",
+            "a": true,
+            "why": "One on the left and one on the right of the chest."
+          },
+          {
+            "s": "The heart is in your tummy.",
+            "a": false,
+            "why": "It is in your chest, between your lungs."
+          },
+          {
+            "s": "Your skin is an organ.",
+            "a": true,
+            "why": "It is the biggest organ and it protects your body."
+          },
+          {
+            "s": "The brain is protected by the skull.",
+            "a": true,
+            "why": "The skull is a hard bone around the brain."
+          },
+          {
+            "s": "Your intestines are shorter than your arm.",
+            "a": false,
+            "why": "The small intestine of an adult is about 6 metres long."
+          },
+          {
+            "s": "Drinking water helps your kidneys.",
+            "a": true,
+            "why": "Kidneys need water to clean the blood and make wee."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Chest or tummy?",
+        "vi": "Cơ quan này nằm trong NGỰC hay BỤNG?",
+        "cats": [
+          {
+            "id": "chest",
+            "label": "in the chest",
+            "pic": "🫁"
+          },
+          {
+            "id": "belly",
+            "label": "in the tummy",
+            "pic": "🟠"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🫀",
+            "label": "heart",
+            "cat": "chest"
+          },
+          {
+            "pic": "🫁",
+            "label": "left lung",
+            "cat": "chest"
+          },
+          {
+            "pic": "🎈",
+            "label": "right lung",
+            "cat": "chest"
+          },
+          {
+            "pic": "🦴",
+            "label": "ribs",
+            "cat": "chest"
+          },
+          {
+            "pic": "🍲",
+            "label": "stomach",
+            "cat": "belly"
+          },
+          {
+            "pic": "🟤",
+            "label": "liver",
+            "cat": "belly"
+          },
+          {
+            "pic": "🫘",
+            "label": "kidneys",
+            "cat": "belly"
+          },
+          {
+            "pic": "➰",
+            "label": "intestines",
+            "cat": "belly"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "brain",
+          "heart",
+          "lungs",
+          "stomach",
+          "kidneys",
+          "skeleton"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "organ",
+          "brain",
+          "heart",
+          "lungs",
+          "liver",
+          "skin",
+          "stomach",
+          "kidneys"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Life-size body map",
+    "kind": "Làm thủ công",
+    "time": "40–50 phút",
+    "materials": [
+      "Giấy khổ lớn (giấy A0, giấy gói quà mặt trắng) hoặc thùng carton mở phẳng, dán nối",
+      "Bút lông, bút màu",
+      "Giấy màu (hồng, đỏ, cam, nâu, vàng)",
+      "Kéo trẻ em, keo dán hoặc băng dính",
+      "Thước dây, cuộn len hoặc sợi dây dài khoảng 6 m"
+    ],
+    "steps": [
+      {
+        "en": "Lie down on the big paper. An adult draws around your body.",
+        "vi": "Nằm lên tờ giấy lớn, ba mẹ vẽ viền quanh người con."
+      },
+      {
+        "en": "Cut out paper organs: brain, heart, two lungs, stomach, liver, two kidneys and intestines.",
+        "vi": "Cắt các cơ quan bằng giấy màu: não, tim, 2 lá phổi, dạ dày, gan, 2 quả thận, ruột."
+      },
+      {
+        "en": "Stick each organ in the right place. Lungs first, then the heart between them.",
+        "vi": "Dán từng cơ quan vào đúng chỗ: phổi trước, rồi tim ở giữa hai lá phổi."
+      },
+      {
+        "en": "Draw the skeleton: skull, ribs and leg bones. Write the labels.",
+        "vi": "Vẽ bộ xương: hộp sọ, xương sườn, xương chân và viết tên các bộ phận."
+      },
+      {
+        "en": "Measure 6 metres of string – that is how long an adult's small intestine is! Compare it with your body.",
+        "vi": "Đo 6 mét dây len – bằng chiều dài ruột non của người lớn! So sánh với chiều cao của con."
+      }
+    ],
+    "andyExtra": "Andy: đo chiều cao của mình trên bản đồ (cm) và tính 600 cm gấp mấy lần chiều cao (làm tròn). Nắm tay lại, vẽ quanh nắm tay để làm tim đúng kích thước. Đếm nhịp tim (bắt mạch cổ tay) trong 15 giây khi ngồi yên và sau 20 lần nhảy, ghi bảng và so sánh.",
+    "amyExtra": "Amy: dán trái tim và \"cái bụng\" lên bản đồ của mình (ba mẹ vẽ viền quanh Amy); chỉ và nói \"heart, brain, tummy\"; nghe tim ba mẹ \"boom-boom\".",
+    "phrases": [
+      "My body map is ___ cm tall.",
+      "The heart is between the two ___ .",
+      "After 20 jumps, my heart beat ___ times in 15 seconds."
+    ],
+    "safety": "Ba mẹ dùng kéo cắt carton; con dùng kéo đầu tròn. Trải giấy ở sàn rộng, sạch, không trơn. Khi nhảy để đo nhịp tim, dọn đồ vật xung quanh; dây len dài cất gọn sau khi đo, không quấn quanh cổ.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about my organs.",
+      "An organ is a part of the body with a special job.",
+      "My brain helps me think, and my heart pumps blood around my body.",
+      "I have two lungs, and they help me breathe.",
+      "Food goes to my stomach and then into my long intestines.",
+      "My liver and kidneys clean my blood, and my skeleton protects my organs.",
+      "I made a life-size body map and stuck paper organs in the right places.",
+      "I measured 6 metres of string, and an adult small intestine is much longer than me!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about my body.",
+      "This is my heart. Boom-boom!",
+      "This is my brain.",
+      "Pat my tummy!",
+      "Thank you!"
+    ]
+  },
+  "next": "Maps and compasses (Earth Scientist) — vẽ bản đồ truy tìm kho báu trong nhà + làm la bàn bằng kim nhiễm từ",
+  "plan": [],
+  "log": []
+}

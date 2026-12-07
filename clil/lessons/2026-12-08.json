@@ -1,0 +1,635 @@
+{
+  "date": "2026-12-08",
+  "dayLabel": "Thứ Ba · 08/12/2026",
+  "strand": "Little Doctor",
+  "topic": "Healthy food & the food plate",
+  "topicVi": "Đĩa ăn cân bằng",
+  "session": "1 buổi",
+  "bigQuestion": "What does a healthy plate look like?",
+  "bigQuestionVi": "Một đĩa ăn lành mạnh trông như thế nào?",
+  "clil": {
+    "content": "Thức ăn chia thành 5 nhóm: rau củ, trái cây, tinh bột (cơm, bún, phở, bánh mì – nên có ngũ cốc nguyên hạt như gạo lứt), chất đạm (cá, thịt, trứng, tôm, đậu phụ) và sữa (sữa, sữa chua, phô mai). Đĩa ăn cân bằng: một nửa là rau củ và trái cây (rau nhiều hơn quả), 1/4 là tinh bột, 1/4 là chất đạm, kèm 1 ly sữa và uống nước lọc. Mỗi nhóm có việc riêng: tinh bột cho năng lượng, đạm giúp cơ bắp lớn lên, rau quả cho vitamin và chất xơ, sữa giúp xương và răng chắc khỏe. Khẩu phần ước lượng bằng bàn tay (miếng thịt/cá cỡ lòng bàn tay của con). Đồ ngọt, nước có ga chỉ thỉnh thoảng.",
+    "communication": "Half of my plate is vegetables and fruit. / I eat rice because it gives me energy. / Fish has more protein than an apple. / A banana is a healthy snack.",
+    "cognition": "Phân loại thức ăn vào đúng nhóm; so sánh đĩa ăn của mình với đĩa cân bằng (thiếu nhóm nào, thừa nhóm nào); đếm và ghi số phần rau, quả, tinh bột, đạm, sữa trong 1 ngày; giải thích vì sao bác sĩ khuyên ăn nhiều rau quả; chọn bữa ăn nhẹ lành mạnh.",
+    "culture": "Bữa cơm gia đình Việt rất gần với đĩa ăn cân bằng: cơm (tinh bột), cá kho hoặc thịt, trứng, đậu phụ (đạm), rau luộc, canh rau (rau củ) và trái cây tráng miệng như chuối, đu đủ, xoài. Bác sĩ dinh dưỡng ở trường và bệnh viện dùng hình đĩa ăn để hướng dẫn trẻ em ăn uống khỏe mạnh. Nhiều nước dùng hình đĩa ăn (như MyPlate ở Mỹ) để dạy trẻ."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What are the five food groups?\" / \"Why do we need vegetables?\" Với Amy: hát bài về rau củ, chỉ vào hình cà rốt, bông cải khi nghe tên.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Balanced diet",
+        "q": "Dr Binocs balanced diet for kids"
+      },
+      {
+        "label": "SciShow Kids: Healthy eating",
+        "q": "SciShow Kids healthy food plate"
+      },
+      {
+        "label": "Peekaboo Kidz: Food groups",
+        "q": "Peekaboo Kidz food groups healthy eating"
+      },
+      {
+        "label": "Bài hát rau củ (cho Amy)",
+        "q": "Do you like broccoli ice cream Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "I eat rice because it gives me energy.",
+      "Fish has more protein than an apple.",
+      "When I play football, my body needs more energy and more water."
+    ],
+    "amy": [
+      "I like rice.",
+      "Yummy fish!",
+      "Milk, please!"
+    ]
+  },
+  "words": [
+    {
+      "id": "foodgroup",
+      "en": "food group",
+      "vi": "nhóm thực phẩm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"26\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M32 32 L8 32 A24 24 0 0 1 32 8 Z\" fill=\"#f87171\"/><path d=\"M32 32 L32 8 A24 24 0 0 1 56 32 Z\" fill=\"#fbbf24\"/><path d=\"M32 32 L56 32 A24 24 0 0 1 32 56 Z\" fill=\"#a78bfa\"/><path d=\"M32 32 L32 56 A24 24 0 0 1 8 32 Z\" fill=\"#4ade80\"/></svg>",
+      "level": "andy",
+      "ex": "There are five food groups.",
+      "def": "A set of foods that are alike and help our body in the same way."
+    },
+    {
+      "id": "vegetables",
+      "en": "vegetables",
+      "vi": "rau củ",
+      "pic": "🥦",
+      "level": "andy",
+      "ex": "Half of my plate is vegetables and fruit.",
+      "def": "Plants we eat, like broccoli, carrots and cabbage."
+    },
+    {
+      "id": "fruit",
+      "en": "fruit",
+      "vi": "trái cây",
+      "pic": "🍎",
+      "level": "andy",
+      "ex": "A mango is my favourite fruit.",
+      "def": "The sweet part of a plant with seeds, like apples and mangoes."
+    },
+    {
+      "id": "grains",
+      "en": "grains",
+      "vi": "tinh bột, ngũ cốc",
+      "pic": "🌾",
+      "level": "andy",
+      "ex": "Rice, bread and noodles are grains.",
+      "def": "Foods from seeds like rice and wheat. They give us energy."
+    },
+    {
+      "id": "protein",
+      "en": "protein",
+      "vi": "chất đạm",
+      "pic": "🍗",
+      "level": "andy",
+      "ex": "Fish has more protein than an apple.",
+      "def": "Foods like fish, meat, eggs and tofu. They help our muscles grow."
+    },
+    {
+      "id": "dairy",
+      "en": "dairy",
+      "vi": "sữa và chế phẩm từ sữa",
+      "pic": "🧀",
+      "level": "andy",
+      "ex": "Dairy helps make our bones strong.",
+      "def": "Milk and foods made from milk, like cheese and yoghurt."
+    },
+    {
+      "id": "balanced",
+      "en": "balanced",
+      "vi": "cân bằng",
+      "pic": "⚖️",
+      "level": "andy",
+      "ex": "A balanced plate has all the food groups.",
+      "def": "Having the right amount of each thing."
+    },
+    {
+      "id": "energy",
+      "en": "energy",
+      "vi": "năng lượng",
+      "pic": "⚡",
+      "level": "andy",
+      "ex": "Rice gives me energy to play football.",
+      "def": "The power our body needs to move, play and think."
+    },
+    {
+      "id": "portion",
+      "en": "portion",
+      "vi": "khẩu phần, phần ăn",
+      "pic": "🤚",
+      "level": "andy",
+      "ex": "A portion of meat is about the size of my palm.",
+      "def": "How much food you eat at one time."
+    },
+    {
+      "id": "snack",
+      "en": "snack",
+      "vi": "bữa ăn nhẹ, đồ ăn vặt",
+      "pic": "🍌",
+      "level": "andy",
+      "ex": "A banana is a healthy snack.",
+      "def": "A small food you eat between meals."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "both",
+      "ex": "I drink water when I am thirsty.",
+      "def": "A clear drink. Our body needs it every day."
+    },
+    {
+      "id": "rice",
+      "en": "rice",
+      "vi": "cơm, gạo",
+      "pic": "🍚",
+      "level": "amy",
+      "ex": "I eat rice.",
+      "def": "Small white grains. We eat it every day."
+    },
+    {
+      "id": "fish",
+      "en": "fish",
+      "vi": "cá",
+      "pic": "🐟",
+      "level": "amy",
+      "ex": "Yummy fish!",
+      "def": "It swims in the water. We can eat it."
+    },
+    {
+      "id": "egg",
+      "en": "egg",
+      "vi": "quả trứng",
+      "pic": "🥚",
+      "level": "amy",
+      "ex": "One egg, please.",
+      "def": "It comes from a hen. It is white or brown."
+    },
+    {
+      "id": "milk",
+      "en": "milk",
+      "vi": "sữa",
+      "pic": "🥛",
+      "level": "amy",
+      "ex": "Milk, please!",
+      "def": "A white drink. It makes your bones strong."
+    },
+    {
+      "id": "carrot",
+      "en": "carrot",
+      "vi": "cà rốt",
+      "pic": "🥕",
+      "level": "amy",
+      "ex": "Crunch, crunch! A carrot!",
+      "def": "A long orange vegetable."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "My balanced plate",
+      "paras": [
+        "Food gives us energy to run, play and learn. There are five food groups: vegetables, fruit, grains, protein and dairy.",
+        "A balanced plate has all the groups. Half of the plate is vegetables and fruit. They have lots of vitamins.",
+        "Grains, like rice and bread, give us energy. Protein, like fish, eggs and tofu, helps our muscles grow.",
+        "Dairy, like milk and yoghurt, makes our bones strong. A good snack is fruit, not sweets!"
+      ],
+      "fact": "Doctor fact: More than half of your body is water, so drink water every day!"
+    },
+    "amy": {
+      "title": "Yummy food",
+      "paras": [
+        "This is rice.",
+        "This is fish.",
+        "An egg and a carrot. Yummy!",
+        "Milk, please!"
+      ],
+      "fact": "Trong bữa ăn, ba mẹ chỉ vào từng món và hỏi \"What's this?\" – Amy trả lời \"Rice!\", \"Fish!\", \"Egg!\". Cho con tự gắp 1 miếng cà rốt và nói \"Carrot, please!\""
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A balanced plate with vegetables, fruit, grains and protein, and a glass of milk\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">A balanced plate</text><circle cx=\"150\" cy=\"130\" r=\"82\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><path d=\"M150 130 L75 130 A75 75 0 0 1 150 55 Z\" fill=\"#f87171\"/><path d=\"M150 130 L150 55 A75 75 0 0 1 225 130 Z\" fill=\"#fbbf24\"/><path d=\"M150 130 L225 130 A75 75 0 0 1 150 205 Z\" fill=\"#a78bfa\"/><path d=\"M150 130 L150 205 A75 75 0 0 1 75 130 Z\" fill=\"#4ade80\"/><rect x=\"278\" y=\"98\" width=\"30\" height=\"52\" rx=\"4\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"281\" y=\"110\" width=\"24\" height=\"37\" rx=\"2\" fill=\"#ffffff\"/><text x=\"62\" y=\"85\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">fruit</text><text x=\"62\" y=\"99\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#b91c1c\">vitamins</text><text x=\"62\" y=\"185\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">vegetables</text><text x=\"62\" y=\"199\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#15803d\">vitamins</text><text x=\"240\" y=\"72\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">grains</text><text x=\"240\" y=\"86\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#b45309\">energy</text><text x=\"240\" y=\"185\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6d28d9\">protein</text><text x=\"240\" y=\"199\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#6d28d9\">grow</text><text x=\"293\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">dairy</text><text x=\"170\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Half the plate = vegetables + fruit</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you eat only sweets for breakfast, will you have energy all morning? Guess first!",
+      "Compare: which is a healthier snack – a banana or a bag of crisps? Why?",
+      "Explain: why do doctors say half of our plate should be vegetables and fruit? Because …"
+    ],
+    "amy": [
+      "Where is the carrot? Show me!",
+      "Fish or egg? Which do you like?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "rice",
+          "fish",
+          "egg",
+          "milk",
+          "carrot",
+          "water"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the carrots!",
+        "vi": "Chạm vỡ bong bóng có cà rốt",
+        "target": "carrot",
+        "others": [
+          "🍚",
+          "🐟",
+          "🥚",
+          "🥛",
+          "💧"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "rice",
+          "fish",
+          "egg",
+          "milk"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Every day or sometimes?",
+        "vi": "Kéo hình vào giỏ ĂN MỖI NGÀY hoặc THỈNH THOẢNG",
+        "cats": [
+          {
+            "id": "daily",
+            "label": "every day",
+            "pic": "🥦"
+          },
+          {
+            "id": "sometimes",
+            "label": "sometimes",
+            "pic": "🍭"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "daily"
+          },
+          {
+            "pic": "🥕",
+            "label": "carrot",
+            "cat": "daily"
+          },
+          {
+            "pic": "🐟",
+            "label": "fish",
+            "cat": "daily"
+          },
+          {
+            "pic": "🍭",
+            "label": "lollipop",
+            "cat": "sometimes"
+          },
+          {
+            "pic": "🍩",
+            "label": "doughnut",
+            "cat": "sometimes"
+          },
+          {
+            "pic": "🍟",
+            "label": "chips",
+            "cat": "sometimes"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🧼",
+            "say": "Wash your hands!"
+          },
+          {
+            "pic": "🍚",
+            "say": "Eat your rice! Yum, yum!"
+          },
+          {
+            "pic": "🥛",
+            "say": "Drink your milk!"
+          },
+          {
+            "pic": "😋",
+            "say": "Rub your tummy!"
+          },
+          {
+            "pic": "💪",
+            "say": "Show me strong arms!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "foodgroup",
+          "vegetables",
+          "fruit",
+          "grains",
+          "protein",
+          "dairy",
+          "balanced",
+          "energy",
+          "portion",
+          "snack",
+          "water"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a paper food plate",
+        "vi": "Chạm theo đúng thứ tự làm đĩa ăn bằng giấy",
+        "steps": [
+          {
+            "pic": "🍽️",
+            "t": "Draw a cross on the paper plate to make 4 parts."
+          },
+          {
+            "pic": "✏️",
+            "t": "Write vegetables, fruit, grains and protein in the parts."
+          },
+          {
+            "pic": "✂️",
+            "t": "Draw and cut out foods from coloured paper."
+          },
+          {
+            "pic": "🧴",
+            "t": "Glue each food in the right part."
+          },
+          {
+            "pic": "🥛",
+            "t": "Draw a glass of milk next to the plate."
+          },
+          {
+            "pic": "🗣️",
+            "t": "Show your plate and say the food groups."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Rice and bread are ___ .",
+            "a": "grains"
+          },
+          {
+            "s": "Fish, eggs and tofu are ___ .",
+            "a": "protein"
+          },
+          {
+            "s": "Milk and yoghurt are ___ .",
+            "a": "dairy"
+          },
+          {
+            "s": "Broccoli and carrots are ___ .",
+            "a": "vegetables"
+          },
+          {
+            "s": "A ___ plate has all the food groups.",
+            "a": "balanced"
+          },
+          {
+            "s": "Grains give us ___ to run and play.",
+            "a": "energy"
+          },
+          {
+            "s": "A banana is a healthy ___ .",
+            "a": "snack"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Half of a healthy plate is vegetables and fruit.",
+            "a": true,
+            "why": "Vegetables and fruit give us vitamins and fibre."
+          },
+          {
+            "s": "Grains like rice give us energy.",
+            "a": true,
+            "why": "Our body uses grains like fuel to move and think."
+          },
+          {
+            "s": "It is good to eat sweets and drink fizzy drinks every day.",
+            "a": false,
+            "why": "Too much sugar is bad for our teeth and body. Have them only sometimes."
+          },
+          {
+            "s": "Milk and cheese help make our bones strong.",
+            "a": true,
+            "why": "Dairy has calcium for strong bones and teeth."
+          },
+          {
+            "s": "Tofu is a kind of protein.",
+            "a": true,
+            "why": "Tofu is made from soya beans, and beans have lots of protein."
+          },
+          {
+            "s": "You don't need water if you eat fruit.",
+            "a": false,
+            "why": "Our body needs water every day, more when we run and play."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Grains or protein?",
+        "vi": "Món này thuộc nhóm tinh bột hay chất đạm?",
+        "cats": [
+          {
+            "id": "grains",
+            "label": "grains",
+            "pic": "🌾"
+          },
+          {
+            "id": "protein",
+            "label": "protein",
+            "pic": "🍗"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍚",
+            "label": "rice",
+            "cat": "grains"
+          },
+          {
+            "pic": "🍞",
+            "label": "bread",
+            "cat": "grains"
+          },
+          {
+            "pic": "🍜",
+            "label": "noodles",
+            "cat": "grains"
+          },
+          {
+            "pic": "🥣",
+            "label": "cereal",
+            "cat": "grains"
+          },
+          {
+            "pic": "🐟",
+            "label": "fish",
+            "cat": "protein"
+          },
+          {
+            "pic": "🥚",
+            "label": "egg",
+            "cat": "protein"
+          },
+          {
+            "pic": "🍖",
+            "label": "meat",
+            "cat": "protein"
+          },
+          {
+            "pic": "🦐",
+            "label": "prawn",
+            "cat": "protein"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "vegetables",
+          "fruit",
+          "grains",
+          "protein",
+          "dairy",
+          "snack"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "fruit",
+          "grains",
+          "dairy",
+          "energy",
+          "snack",
+          "water",
+          "protein",
+          "balanced"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Paper food plate",
+    "kind": "Làm thủ công",
+    "time": "30–35 phút",
+    "materials": [
+      "1–2 đĩa giấy (hoặc tờ bìa cắt hình tròn)",
+      "Giấy màu các loại",
+      "Kéo (kéo đầu tròn cho Amy)",
+      "Bút màu, bút chì",
+      "Hồ dán",
+      "Thước kẻ",
+      "1 tờ giấy làm bảng \"Nhật ký ăn uống\""
+    ],
+    "steps": [
+      {
+        "en": "Use a ruler to draw a cross on the plate. Now it has 4 parts.",
+        "vi": "Dùng thước vẽ dấu cộng lên đĩa để chia thành 4 phần."
+      },
+      {
+        "en": "Write vegetables, fruit, grains and protein in the 4 parts.",
+        "vi": "Viết tên 4 nhóm: vegetables, fruit, grains, protein vào 4 phần."
+      },
+      {
+        "en": "Draw foods on coloured paper and cut them out: carrot, mango, rice, fish …",
+        "vi": "Vẽ thức ăn lên giấy màu rồi cắt ra: cà rốt, xoài, cơm, cá…"
+      },
+      {
+        "en": "Glue each food in the right part of the plate.",
+        "vi": "Dán từng món vào đúng phần của đĩa."
+      },
+      {
+        "en": "Draw a glass of milk next to the plate for dairy.",
+        "vi": "Vẽ 1 ly sữa bên cạnh đĩa cho nhóm sữa."
+      },
+      {
+        "en": "Compare your plate with today's dinner. What is missing?",
+        "vi": "So sánh đĩa giấy với bữa tối hôm nay: còn thiếu nhóm nào?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"Nhật ký ăn uống 1 ngày\" gồm 5 cột (vegetables, fruit, grains, protein, dairy) và 3 dòng (sáng, trưa, tối). Mỗi phần ăn đánh 1 gạch. Cuối ngày cộng tổng mỗi cột: nhóm nào nhiều nhất, nhóm nào ít nhất? Đo đường kính đĩa giấy bằng thước (cm) và ghi lại.",
+    "amyExtra": "Amy: tô màu và dán hình cà rốt, cá, trứng, cơm lên đĩa của mình (ba mẹ cắt sẵn); mỗi lần dán nói tên món: \"Carrot!\", \"Fish!\"; đếm số món cùng anh \"one, two, three…\".",
+    "phrases": [
+      "Half of my plate is ___ and ___.",
+      "I put rice in the ___ part because it gives me energy.",
+      "Today I ate ___ portions of vegetables."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Amy dùng kéo đầu tròn, ba mẹ cắt giúp các hình khó; Andy cầm kéo đúng cách, không vừa cắt vừa đi lại. Không để Amy cho hồ dán hoặc mẩu giấy vào miệng; rửa tay sau khi làm.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about healthy food and the food plate.",
+      "There are five food groups: vegetables, fruit, grains, protein and dairy.",
+      "A balanced plate has all the food groups.",
+      "Half of the plate is vegetables and fruit, because they have lots of vitamins.",
+      "I eat rice because it gives me energy.",
+      "Fish has more protein than an apple, and protein helps my muscles grow.",
+      "I made a paper food plate and glued the foods in the right parts.",
+      "My favourite healthy snack is a banana, and I drink water every day.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about food.",
+      "This is rice.",
+      "I like fish and eggs.",
+      "Milk, please! Yummy!",
+      "Thank you!"
+    ]
+  },
+  "next": "Earthquakes (Earth Scientist) — Động đất: làm khay thạch động đất và xây tháp bằng tăm",
+  "plan": [],
+  "log": []
+}

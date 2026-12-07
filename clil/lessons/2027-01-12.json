@@ -1,0 +1,623 @@
+{
+  "date": "2027-01-12",
+  "dayLabel": "Thứ Ba · 12/01/2027",
+  "strand": "Little Doctor",
+  "topic": "Why I look like my family",
+  "topicVi": "Vì sao con giống ba mẹ",
+  "session": "1 buổi",
+  "bigQuestion": "Why do children look like their parents?",
+  "bigQuestionVi": "Vì sao con cái lại giống ba mẹ?",
+  "clil": {
+    "content": "Trong mỗi tế bào của cơ thể có gen – giống như 'công thức' hướng dẫn cơ thể lớn lên ra sao: màu mắt, màu tóc, tóc xoăn hay thẳng, hình dáng mũi, khuôn mặt… Con nhận một nửa gen từ mẹ và một nửa từ ba, nên con giống cả hai nhưng không giống hệt ai. Anh chị em ruột mỗi người nhận một 'tổ hợp' gen khác nhau nên vừa giống vừa khác. Sinh đôi cùng trứng có gen gần như giống hệt nhau nên rất giống nhau (nhưng vân tay vẫn khác). Có những thứ không do gen mà do học: nói tiếng Anh, bơi, đi xe đạp.",
+    "communication": "My eyes are similar to my dad's eyes. / Mum has straight hair, but my cousin has curly hair. / I look like my mum because I got half of my genes from her.",
+    "cognition": "Quan sát và so sánh đặc điểm (mắt, tóc, mũi, má lúm) giữa các thành viên; đếm số đặc điểm giống nhau và vẽ biểu đồ cột; giải thích vì sao anh em ruột không giống hệt nhau; phân loại điều do gen quyết định / điều phải học mới biết.",
+    "culture": "Người Việt hay nói \"con nhà tông không giống lông cũng giống cánh\" – nghĩa là con cái thường giống ba mẹ. Khi gặp em bé, ông bà, họ hàng hay bàn \"mắt giống mẹ, mũi giống ba\". Mỗi gia đình đều khác nhau, và ai cũng là một tổ hợp đặc biệt, có một không hai."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What do you get from your mum and your dad?\" / \"Why do identical twins look so similar?\" Với Amy: hát bài về gia đình và chỉ vào từng người trong nhà theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Genes and DNA",
+        "q": "Dr Binocs DNA genes for kids"
+      },
+      {
+        "label": "SciShow Kids: Why do I look like my parents?",
+        "q": "SciShow Kids why do you look like your parents genes"
+      },
+      {
+        "label": "Peekaboo Kidz: Twins",
+        "q": "Peekaboo Kidz twins identical genes for kids"
+      },
+      {
+        "label": "Bài hát gia đình (cho Amy)",
+        "q": "Finger Family song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My eyes are similar to my dad's eyes.",
+      "I look like my mum because I got half of my genes from her.",
+      "My hair is straighter than my cousin's hair."
+    ],
+    "amy": [
+      "This is my mum.",
+      "This is my dad.",
+      "I have black hair."
+    ]
+  },
+  "words": [
+    {
+      "id": "family",
+      "en": "family",
+      "vi": "gia đình",
+      "pic": "👨‍👩‍👧‍👦",
+      "level": "both",
+      "ex": "There are four people in my family.",
+      "def": "A group of people like mum, dad, brothers and sisters."
+    },
+    {
+      "id": "parents",
+      "en": "parents",
+      "vi": "ba mẹ",
+      "pic": "👫",
+      "level": "andy",
+      "ex": "My parents both have black hair.",
+      "def": "Your mum and your dad."
+    },
+    {
+      "id": "grandparents",
+      "en": "grandparents",
+      "vi": "ông bà",
+      "pic": "👵",
+      "level": "andy",
+      "ex": "My grandparents live in the countryside.",
+      "def": "The mum and dad of your mum or your dad."
+    },
+    {
+      "id": "eyecolour",
+      "en": "eye colour",
+      "vi": "màu mắt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 32 Q32 6 60 32 Q32 58 4 32 Z\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.5\"/><circle cx=\"32\" cy=\"32\" r=\"12\" fill=\"#92400e\"/><circle cx=\"32\" cy=\"32\" r=\"5\" fill=\"#111827\"/><circle cx=\"36\" cy=\"28\" r=\"2\" fill=\"#ffffff\"/></svg>",
+      "level": "andy",
+      "ex": "My eye colour is dark brown, like my dad's.",
+      "def": "The colour of the round part of your eye."
+    },
+    {
+      "id": "hair",
+      "en": "hair",
+      "vi": "tóc",
+      "pic": "💇",
+      "level": "both",
+      "ex": "My hair is black and straight.",
+      "def": "It grows on your head."
+    },
+    {
+      "id": "curly",
+      "en": "curly",
+      "vi": "xoăn",
+      "pic": "👩‍🦱",
+      "level": "andy",
+      "ex": "My cousin has curly hair.",
+      "def": "Hair that goes round and round, not straight."
+    },
+    {
+      "id": "straight",
+      "en": "straight",
+      "vi": "thẳng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 30 Q14 8 32 8 Q50 8 50 30 L50 58 L14 58 Z\" fill=\"#1f2937\"/><circle cx=\"32\" cy=\"32\" r=\"14\" fill=\"#fcd9b6\"/><path d=\"M18 26 Q22 14 32 14 Q42 14 46 26 L18 26 Z\" fill=\"#1f2937\"/><circle cx=\"27\" cy=\"33\" r=\"2\" fill=\"#1f2937\"/><circle cx=\"37\" cy=\"33\" r=\"2\" fill=\"#1f2937\"/><path d=\"M28 40 Q32 43 36 40\" stroke=\"#be123c\" stroke-width=\"1.8\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "Mum's hair is long and straight.",
+      "def": "Not curly. It goes in a line."
+    },
+    {
+      "id": "similar",
+      "en": "similar",
+      "vi": "giống nhau",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"17\" cy=\"32\" r=\"12\" fill=\"#f472b6\"/><circle cx=\"47\" cy=\"32\" r=\"12\" fill=\"#f472b6\"/><path d=\"M28 28 h8 M28 36 h8\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "My nose is similar to my mum's nose.",
+      "def": "Nearly the same."
+    },
+    {
+      "id": "different",
+      "en": "different",
+      "vi": "khác nhau",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"15\" cy=\"32\" r=\"11\" fill=\"#f472b6\"/><path d=\"M48 20 L60 44 L36 44 Z\" fill=\"#60a5fa\"/><path d=\"M27 28 h8 M27 36 h8 M34 24 L28 40\" stroke=\"#334155\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "My sister and I have different faces.",
+      "def": "Not the same."
+    },
+    {
+      "id": "genes",
+      "en": "genes",
+      "vi": "gen di truyền",
+      "pic": "🧬",
+      "level": "andy",
+      "ex": "I got my genes from my mum and my dad.",
+      "def": "Tiny instructions in your body that you get from your parents."
+    },
+    {
+      "id": "twins",
+      "en": "twins",
+      "vi": "anh chị em sinh đôi",
+      "pic": "👯",
+      "level": "andy",
+      "ex": "Identical twins look very similar.",
+      "def": "Two children born to the same mum on the same day."
+    },
+    {
+      "id": "mum",
+      "en": "mum",
+      "vi": "mẹ",
+      "pic": "👩",
+      "level": "amy",
+      "ex": "I love my mum.",
+      "def": "Your mother."
+    },
+    {
+      "id": "dad",
+      "en": "dad",
+      "vi": "ba, bố",
+      "pic": "👨",
+      "level": "amy",
+      "ex": "My dad is tall.",
+      "def": "Your father."
+    },
+    {
+      "id": "eyes",
+      "en": "eyes",
+      "vi": "đôi mắt",
+      "pic": "👀",
+      "level": "amy",
+      "ex": "Look at my eyes!",
+      "def": "We see with our eyes."
+    },
+    {
+      "id": "face",
+      "en": "face",
+      "vi": "khuôn mặt",
+      "pic": "🙂",
+      "level": "amy",
+      "ex": "This is my face.",
+      "def": "The front of your head. It has eyes, a nose and a mouth."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "A recipe from Mum and Dad",
+      "paras": [
+        "Look at your family. Your eyes, hair and nose can be similar to your parents'.",
+        "Inside your body there are genes. Genes are like a recipe for your body.",
+        "You get half of your genes from your mum and half from your dad. So you are a new mix!",
+        "Brothers and sisters get different mixes, so they look a bit different. Identical twins have the same genes, so they look very similar."
+      ],
+      "fact": "Doctor fact: Identical twins have almost the same genes, but they still have different fingerprints!"
+    },
+    "amy": {
+      "title": "My family",
+      "paras": [
+        "This is my mum.",
+        "This is my dad.",
+        "I have eyes like Mum.",
+        "I love my family!"
+      ],
+      "fact": "Cho Amy đứng trước gương cùng ba hoặc mẹ, chỉ vào \"eyes\", \"hair\", \"nose\" của từng người rồi hỏi \"Same or different?\" – con chỉ cần gật/lắc đầu hoặc nói \"same!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A child gets half of the genes from Mum and half from Dad\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fdf4ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#701a75\">Half from Mum + half from Dad = me</text><path d=\"M58 72 Q60 38 90 38 Q120 38 122 72 L122 100 L58 100 Z\" fill=\"#1f2937\"/><circle cx=\"90\" cy=\"72\" r=\"24\" fill=\"#fcd9b6\"/><path d=\"M66 64 Q70 44 90 44 Q110 44 114 64 Q100 54 90 54 Q80 54 66 64 Z\" fill=\"#1f2937\"/><circle cx=\"81\" cy=\"72\" r=\"3\" fill=\"#78350f\"/><circle cx=\"99\" cy=\"72\" r=\"3\" fill=\"#78350f\"/><path d=\"M83 84 Q90 89 97 84\" stroke=\"#be123c\" stroke-width=\"2\" fill=\"none\"/><text x=\"90\" y=\"118\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9d174d\">Mum</text><circle cx=\"250\" cy=\"72\" r=\"24\" fill=\"#f5c9a0\"/><path d=\"M226 66 Q226 44 250 44 Q274 44 274 66 Q264 54 250 56 Q236 54 226 66 Z\" fill=\"#111827\"/><circle cx=\"241\" cy=\"72\" r=\"3\" fill=\"#78350f\"/><circle cx=\"259\" cy=\"72\" r=\"3\" fill=\"#78350f\"/><path d=\"M243 84 Q250 89 257 84\" stroke=\"#be123c\" stroke-width=\"2\" fill=\"none\"/><text x=\"250\" y=\"118\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e40af\">Dad</text><path d=\"M112 108 L148 146\" stroke=\"#db2777\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M148 146 l-10 -2 M148 146 l-2 -10\" stroke=\"#db2777\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M228 108 L192 146\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M192 146 l10 -2 M192 146 l2 -10\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"22\" y=\"150\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be185d\">half the genes</text><text x=\"22\" y=\"164\" font-size=\"11\" font-family=\"sans-serif\" fill=\"#be185d\">from Mum</text><text x=\"318\" y=\"150\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">half the genes</text><text x=\"318\" y=\"164\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" fill=\"#1d4ed8\">from Dad</text><circle cx=\"170\" cy=\"176\" r=\"22\" fill=\"#fcd9b6\"/><path d=\"M148 172 Q148 150 170 150 Q192 150 192 172 Q182 160 170 162 Q158 160 148 172 Z\" fill=\"#1f2937\"/><circle cx=\"162\" cy=\"177\" r=\"2.6\" fill=\"#78350f\"/><circle cx=\"178\" cy=\"177\" r=\"2.6\" fill=\"#78350f\"/><path d=\"M163 187 Q170 192 177 187\" stroke=\"#be123c\" stroke-width=\"2\" fill=\"none\"/><text x=\"170\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#581c87\">Me</text><text x=\"170\" y=\"227\" text-anchor=\"middle\" font-size=\"9.5\" font-family=\"sans-serif\" fill=\"#6b21a8\">a new mix: similar, but not the same</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: look at Mum and Dad. Which features do you think you got from Mum? Which from Dad? Guess first, then check in the mirror!",
+      "Compare: how are you and Amy similar? How are you different?",
+      "Explain: brothers and sisters have the same parents, so why don't they look exactly the same? Because …"
+    ],
+    "amy": [
+      "Where are Mum's eyes? Where are your eyes?",
+      "Who has long hair – Mum or Dad?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "mum",
+          "dad",
+          "family",
+          "hair",
+          "eyes",
+          "face"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the eyes!",
+        "vi": "Chạm vỡ bong bóng có đôi mắt",
+        "target": "eyes",
+        "others": [
+          "👩",
+          "👨",
+          "💇",
+          "🙂",
+          "👶"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "mum",
+          "dad",
+          "eyes",
+          "face"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hair or eyes?",
+        "vi": "Kéo đồ vật vào giỏ DÙNG CHO TÓC hoặc DÙNG CHO MẮT",
+        "cats": [
+          {
+            "id": "hair",
+            "label": "hair",
+            "pic": "💇"
+          },
+          {
+            "id": "eyes",
+            "label": "eyes",
+            "pic": "👀"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🎀",
+            "label": "hair bow",
+            "cat": "hair"
+          },
+          {
+            "pic": "✂️",
+            "label": "scissors for a haircut",
+            "cat": "hair"
+          },
+          {
+            "pic": "👒",
+            "label": "hat",
+            "cat": "hair"
+          },
+          {
+            "pic": "👓",
+            "label": "glasses",
+            "cat": "eyes"
+          },
+          {
+            "pic": "🕶️",
+            "label": "sunglasses",
+            "cat": "eyes"
+          },
+          {
+            "pic": "🥽",
+            "label": "goggles",
+            "cat": "eyes"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👀",
+            "say": "Touch your eyes!"
+          },
+          {
+            "pic": "💇",
+            "say": "Touch your hair!"
+          },
+          {
+            "pic": "🙂",
+            "say": "Show me a happy face!"
+          },
+          {
+            "pic": "👩",
+            "say": "Give Mum a hug!"
+          },
+          {
+            "pic": "👨",
+            "say": "Give Dad a high five!"
+          },
+          {
+            "pic": "👨‍👩‍👧‍👦",
+            "say": "Family hug! Everybody together!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "family",
+          "parents",
+          "grandparents",
+          "eyecolour",
+          "hair",
+          "curly",
+          "straight",
+          "similar",
+          "different",
+          "genes",
+          "twins"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a family face chart",
+        "vi": "Chạm theo đúng thứ tự làm bảng so sánh khuôn mặt",
+        "steps": [
+          {
+            "pic": "🪞",
+            "t": "Look in the mirror at your eyes, hair and nose."
+          },
+          {
+            "pic": "🖼️",
+            "t": "Look at Mum and Dad, or at family photos."
+          },
+          {
+            "pic": "✅",
+            "t": "Tick the same features in the chart."
+          },
+          {
+            "pic": "🔢",
+            "t": "Count: how many features are the same as Mum's? As Dad's?"
+          },
+          {
+            "pic": "📊",
+            "t": "Colour a bar graph with your numbers."
+          },
+          {
+            "pic": "🗣️",
+            "t": "Tell your family: I look like … because …"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "My mum and dad are my ___ .",
+            "a": "parents"
+          },
+          {
+            "s": "I got half of my ___ from my mum.",
+            "a": "genes"
+          },
+          {
+            "s": "My cousin's hair goes round and round. It is ___ .",
+            "a": "curly"
+          },
+          {
+            "s": "Mum's hair is not curly. It is ___ .",
+            "a": "straight"
+          },
+          {
+            "s": "My nose is ___ to my dad's nose. They are nearly the same.",
+            "a": "similar"
+          },
+          {
+            "s": "Identical ___ look very similar.",
+            "a": "twins"
+          },
+          {
+            "s": "My ___ is dark brown, like my mum's.",
+            "a": "eyecolour"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Little doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Children get all of their genes from their mum.",
+            "a": false,
+            "why": "They get half from their mum and half from their dad."
+          },
+          {
+            "s": "Identical twins look very similar because they have the same genes.",
+            "a": true,
+            "why": "They both come from one egg, so their genes are the same."
+          },
+          {
+            "s": "Brothers and sisters can look different.",
+            "a": true,
+            "why": "Each child gets a different mix of genes from the same parents."
+          },
+          {
+            "s": "You can change your eye colour by eating carrots.",
+            "a": false,
+            "why": "Eye colour comes from your genes. Food cannot change it."
+          },
+          {
+            "s": "Genes are like a recipe for your body.",
+            "a": true,
+            "why": "They are instructions that tell your body how to grow."
+          },
+          {
+            "s": "You get the skill of riding a bike from your genes.",
+            "a": false,
+            "why": "Riding a bike is a skill. You learn it by practising."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Genes or learning?",
+        "vi": "Điều này do gen hay do con học mới biết?",
+        "cats": [
+          {
+            "id": "genes",
+            "label": "from genes",
+            "pic": "🧬"
+          },
+          {
+            "id": "learn",
+            "label": "you learn it",
+            "pic": "📚"
+          }
+        ],
+        "items": [
+          {
+            "pic": "👁️",
+            "label": "eye colour",
+            "cat": "genes"
+          },
+          {
+            "pic": "👩‍🦱",
+            "label": "curly hair",
+            "cat": "genes"
+          },
+          {
+            "pic": "💇",
+            "label": "hair colour",
+            "cat": "genes"
+          },
+          {
+            "pic": "👃",
+            "label": "nose shape",
+            "cat": "genes"
+          },
+          {
+            "pic": "🗣️",
+            "label": "speaking English",
+            "cat": "learn"
+          },
+          {
+            "pic": "🚲",
+            "label": "riding a bike",
+            "cat": "learn"
+          },
+          {
+            "pic": "🏊",
+            "label": "swimming",
+            "cat": "learn"
+          },
+          {
+            "pic": "📖",
+            "label": "reading",
+            "cat": "learn"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "genes",
+          "twins",
+          "curly",
+          "straight",
+          "parents",
+          "eyecolour"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "family",
+          "parents",
+          "hair",
+          "curly",
+          "straight",
+          "genes",
+          "twins",
+          "different"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Family face chart",
+    "kind": "Làm thủ công",
+    "time": "25–30 phút",
+    "materials": [
+      "1 tờ giấy A4 hoặc A3 để kẻ bảng",
+      "Bút chì, thước kẻ, bút màu",
+      "1 cái gương",
+      "Ảnh gia đình (ba, mẹ, ông bà, các con lúc nhỏ) – ảnh in hoặc trên điện thoại"
+    ],
+    "steps": [
+      {
+        "en": "Draw a chart. Write the features: eye colour, hair colour, curly or straight hair, nose, face shape.",
+        "vi": "Kẻ bảng, ghi các đặc điểm: màu mắt, màu tóc, tóc xoăn/thẳng, mũi, dáng mặt."
+      },
+      {
+        "en": "Write the names at the top: Me, Mum, Dad, Amy.",
+        "vi": "Ghi tên ở hàng trên cùng: Con, Mẹ, Ba, Amy."
+      },
+      {
+        "en": "Look in the mirror and at Mum and Dad. Fill in the chart.",
+        "vi": "Soi gương và nhìn ba mẹ, điền vào bảng."
+      },
+      {
+        "en": "Tick the features that are similar to yours. Count the ticks.",
+        "vi": "Đánh dấu ✓ đặc điểm giống con, rồi đếm số dấu ✓."
+      },
+      {
+        "en": "Colour a bar graph: How many features are the same as Mum's? As Dad's?",
+        "vi": "Tô biểu đồ cột: con giống mẹ mấy điểm? Giống ba mấy điểm?"
+      },
+      {
+        "en": "Draw your face and label it: \"Mum's eyes\", \"Dad's hair\" …",
+        "vi": "Vẽ khuôn mặt con và ghi chú: \"mắt của mẹ\", \"tóc của ba\"…"
+      }
+    ],
+    "andyExtra": "Andy: dùng thước kẻ bảng cột đều nhau (mỗi ô 2 cm). Vẽ biểu đồ cột có trục số 0–5, mỗi ô vuông = 1 đặc điểm giống. Trả lời: con giống ai nhiều hơn và nhiều hơn mấy điểm? Mở rộng: đo chiều dài bàn tay mỗi người (cm) và xếp từ ngắn đến dài.",
+    "amyExtra": "Amy: soi gương cùng anh, chỉ và nói \"eyes\", \"hair\", \"face\"; tô màu tóc trong bức vẽ khuôn mặt của mình; dán ảnh mẹ, ba vào bảng và nói \"This is my mum / my dad\".",
+    "phrases": [
+      "I have ___ features the same as Mum.",
+      "My eyes are similar to ___'s eyes.",
+      "I look like ___ because ___ ."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Dùng gương nhựa hoặc gương có khung chắc, không để gương rơi vỡ. Nếu cần cắt ảnh, ba mẹ dùng kéo giúp Amy hoặc cho Amy dùng kéo trẻ em đầu tròn. Nhắc các con: mỗi người một vẻ – không chê ngoại hình của ai.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about why I look like my family.",
+      "Inside my body there are genes, and they are like a recipe for my body.",
+      "I got half of my genes from my mum and half from my dad.",
+      "That is why my eyes are similar to my parents' eyes.",
+      "Brothers and sisters get different mixes, so Amy and I look a bit different.",
+      "Identical twins have the same genes, so they look very similar.",
+      "I made a family face chart and coloured a bar graph.",
+      "My graph shows which features are the same as Mum's and which are the same as Dad's.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about my family.",
+      "This is my mum.",
+      "This is my dad.",
+      "I have eyes like Mum.",
+      "Thank you!"
+    ]
+  },
+  "next": "Clouds (Earth Scientist) — Mây: làm bảng các loại mây bằng bông gòn và nhật ký ngắm mây",
+  "plan": [],
+  "log": []
+}

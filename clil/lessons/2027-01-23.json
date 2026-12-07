@@ -1,0 +1,594 @@
+{
+  "date": "2027-01-23",
+  "dayLabel": "Thứ Bảy · 23/01/2027",
+  "strand": "Little Doctor",
+  "topic": "Feelings: Happy, sad, angry",
+  "topicVi": "Cảm xúc: vui, buồn, giận",
+  "session": "1 buổi",
+  "bigQuestion": "How do feelings show on our faces and bodies?",
+  "bigQuestionVi": "Cảm xúc hiện ra trên khuôn mặt và cơ thể chúng ta như thế nào?",
+  "clil": {
+    "content": "Cảm xúc (feelings) do bộ não tạo ra và hiện ra trên mặt và cơ thể. Vui: miệng cười, mắt híp. Buồn: khóe miệng trễ xuống, có thể khóc. Giận: lông mày nhíu, mặt nóng, tim đập nhanh, nắm chặt tay. Sợ/lo lắng: tim đập nhanh, bụng 'nôn nao', muốn trốn – vì cơ thể tiết adrenaline. Mọi cảm xúc đều bình thường; điều quan trọng là gọi tên được cảm xúc và chọn cách xử lý tốt (hít thở chậm, nói ra, nhờ người lớn giúp). 'Nhiệt kế cảm xúc' giúp đo cảm xúc to hay nhỏ: xanh = bình tĩnh, vàng = lo/buồn, đỏ = rất giận.",
+    "communication": "I feel happy because … / When I am angry, my face gets hot. / I was worried, but now I feel calm. / I am proud of you!",
+    "cognition": "Quan sát khuôn mặt và đoán cảm xúc; so sánh cơ thể khi giận và khi bình tĩnh; xếp cảm xúc lên nhiệt kế (nhỏ → to); giải thích vì sao nói ra cảm xúc giúp ta dễ chịu hơn; phân loại tình huống: vui hay buồn.",
+    "culture": "Ở nhà và ở trường, ai cũng có lúc vui, buồn, giận. Bác sĩ nhi và cô giáo luôn hỏi 'Hôm nay con thấy thế nào?'. Người Việt hay nói 'giận quá mất khôn' – nên dừng lại, hít thở trước khi nói. Chia sẻ đồ chơi, nói 'cảm ơn', 'xin lỗi', khen 'I am proud of you!' giúp cả nhà vui hơn."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"How does he feel? Look at his face!\" / \"What can you do when you feel angry?\" Với Amy: hát bài cảm xúc, làm mặt vui – buồn – giận theo bài hát.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz: Emotions",
+        "q": "Peekaboo Kidz Dr Binocs emotions feelings for kids"
+      },
+      {
+        "label": "SciShow Kids: Feelings",
+        "q": "SciShow Kids feelings emotions brain"
+      },
+      {
+        "label": "Sesame Street: Belly breathing & feelings",
+        "q": "Sesame Street belly breathing feelings song"
+      },
+      {
+        "label": "Bài hát cảm xúc (cho Amy)",
+        "q": "If you're happy and you know it Super Simple Songs feelings"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "I feel happy because my friend shared his toys with me.",
+      "When I am angry, my face gets hot and my heart beats faster.",
+      "I was worried before the test, but now I feel calm and proud."
+    ],
+    "amy": [
+      "I am happy!",
+      "I am sad.",
+      "Smile!"
+    ]
+  },
+  "words": [
+    {
+      "id": "feelings",
+      "en": "feelings",
+      "vi": "cảm xúc",
+      "pic": "🎭",
+      "level": "andy",
+      "def": "What you feel inside, like happy or sad.",
+      "ex": "It is OK to talk about your feelings."
+    },
+    {
+      "id": "happy",
+      "en": "happy",
+      "vi": "vui",
+      "pic": "😊",
+      "level": "both",
+      "def": "Feeling good. You smile.",
+      "ex": "I am happy when I play with my sister."
+    },
+    {
+      "id": "sad",
+      "en": "sad",
+      "vi": "buồn",
+      "pic": "😢",
+      "level": "both",
+      "def": "Feeling bad. You may cry.",
+      "ex": "He was sad because his balloon flew away."
+    },
+    {
+      "id": "angry",
+      "en": "angry",
+      "vi": "giận, tức",
+      "pic": "😠",
+      "level": "both",
+      "def": "Feeling very cross. Your face gets hot.",
+      "ex": "When I am angry, I take a deep breath."
+    },
+    {
+      "id": "scared",
+      "en": "scared",
+      "vi": "sợ",
+      "pic": "😨",
+      "level": "both",
+      "def": "Feeling afraid. You want to hide.",
+      "ex": "She was scared of the big dog."
+    },
+    {
+      "id": "worried",
+      "en": "worried",
+      "vi": "lo lắng",
+      "pic": "😟",
+      "level": "andy",
+      "def": "Thinking something bad may happen.",
+      "ex": "I was worried before my swimming lesson."
+    },
+    {
+      "id": "excited",
+      "en": "excited",
+      "vi": "háo hức, phấn khích",
+      "pic": "🤩",
+      "level": "andy",
+      "def": "Very happy about something that will happen.",
+      "ex": "I am excited about Tết!"
+    },
+    {
+      "id": "calm",
+      "en": "calm",
+      "vi": "bình tĩnh",
+      "pic": "😌",
+      "level": "andy",
+      "def": "Quiet and relaxed. Not angry or worried.",
+      "ex": "Slow breathing helps me feel calm."
+    },
+    {
+      "id": "proud",
+      "en": "proud",
+      "vi": "tự hào",
+      "pic": "🏅",
+      "level": "andy",
+      "def": "Happy because you did something well.",
+      "ex": "I am proud because I finished my experiment."
+    },
+    {
+      "id": "share",
+      "en": "share",
+      "vi": "chia sẻ",
+      "pic": "🤝",
+      "level": "andy",
+      "def": "Give some to others, or tell others what you feel.",
+      "ex": "We share our feelings with Mum."
+    },
+    {
+      "id": "frown",
+      "en": "frown",
+      "vi": "cau mày",
+      "pic": "☹️",
+      "level": "andy",
+      "def": "Your eyebrows go down when you are sad or angry.",
+      "ex": "He has a frown on his face."
+    },
+    {
+      "id": "smile",
+      "en": "smile",
+      "vi": "nụ cười, cười",
+      "pic": "😁",
+      "level": "amy",
+      "def": "Your mouth goes up when you are happy.",
+      "ex": "Big smile!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Faces and feelings",
+      "paras": [
+        "Feelings are what we feel inside. We can feel happy, sad, angry, scared, worried or excited.",
+        "Our faces show our feelings. When we are happy, we smile. When we are sad, we frown or cry.",
+        "Our bodies show feelings too. When I am angry, my face gets hot and my heart beats faster. When I am scared, I want to hide.",
+        "All feelings are OK. We can breathe slowly to feel calm. When we share our feelings, we feel better."
+      ],
+      "fact": "Doctor fact: Your brain makes your feelings. When you are scared or angry, your body makes adrenaline, so your heart beats faster and you breathe faster."
+    },
+    "amy": {
+      "title": "Happy, sad, angry",
+      "paras": [
+        "This is happy. Smile!",
+        "This is sad. Boo hoo.",
+        "This is angry. Grrr!",
+        "This is scared. Oh no!"
+      ],
+      "fact": "Ba mẹ làm mặt vui – buồn – giận – sợ trước gương cùng Amy, mỗi lần nói to tên cảm xúc. Khi Amy khóc hay giận thật, ba mẹ gọi tên giúp con: \"You are angry. Let's breathe.\""
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A feelings thermometer: green calm, yellow worried, red angry, with body clues\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">My feelings thermometer</text><rect x=\"40\" y=\"36\" width=\"30\" height=\"156\" rx=\"15\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"45\" y=\"42\" width=\"20\" height=\"48\" rx=\"6\" fill=\"#ef4444\"/><rect x=\"45\" y=\"92\" width=\"20\" height=\"48\" fill=\"#facc15\"/><rect x=\"45\" y=\"142\" width=\"20\" height=\"52\" fill=\"#22c55e\"/><circle cx=\"55\" cy=\"200\" r=\"18\" fill=\"#22c55e\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M76 66 H90 M76 116 H90 M76 166 H90\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"96\" y=\"62\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">Red: angry, very upset</text><text x=\"96\" y=\"77\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">hot face, fast heartbeat, tight fists</text><text x=\"96\" y=\"112\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">Yellow: worried, sad, scared</text><text x=\"96\" y=\"127\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#713f12\">tummy feels funny, shaky hands, tears</text><text x=\"96\" y=\"162\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">Green: calm, happy</text><text x=\"96\" y=\"177\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">slow breathing, soft body, big smile</text><path d=\"M324 150 V100 M317 108 L324 98 L331 108\" stroke=\"#64748b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"205\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Breathe slowly to go back to green</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if your friend takes your toy without asking, how will you feel? Where will you be on the feelings thermometer?",
+      "Compare: how is your body different when you are excited and when you are calm? Think about your heart and your breathing.",
+      "Explain: why do we feel better when we share our feelings with someone? Because …"
+    ],
+    "amy": [
+      "Show me a happy face! Now a sad face!",
+      "Teddy is sad. What can we do? A hug?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng khuôn mặt",
+        "words": [
+          "happy",
+          "sad",
+          "angry",
+          "scared",
+          "smile"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the happy faces!",
+        "vi": "Chạm vỡ bong bóng có mặt vui",
+        "target": "happy",
+        "others": [
+          "😢",
+          "😠",
+          "😨",
+          "😴",
+          "😮"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Face pairs",
+        "vi": "Lật thẻ tìm 2 khuôn mặt giống nhau",
+        "mode": "picpic",
+        "words": [
+          "happy",
+          "sad",
+          "angry",
+          "scared"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Happy or sad?",
+        "vi": "Kéo hình vào giỏ VUI hoặc BUỒN",
+        "cats": [
+          {
+            "id": "happy",
+            "label": "happy",
+            "pic": "😊"
+          },
+          {
+            "id": "sad",
+            "label": "sad",
+            "pic": "😢"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🎁",
+            "label": "a present",
+            "cat": "happy"
+          },
+          {
+            "pic": "🎂",
+            "label": "birthday cake",
+            "cat": "happy"
+          },
+          {
+            "pic": "🤗",
+            "label": "a hug",
+            "cat": "happy"
+          },
+          {
+            "pic": "🎈",
+            "label": "balloon flies away",
+            "cat": "sad"
+          },
+          {
+            "pic": "🩹",
+            "label": "a cut knee",
+            "cat": "sad"
+          },
+          {
+            "pic": "🧸",
+            "label": "broken teddy",
+            "cat": "sad"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "😊",
+            "say": "Show me a happy face! Smile!"
+          },
+          {
+            "pic": "😢",
+            "say": "Show me a sad face. Boo hoo."
+          },
+          {
+            "pic": "😠",
+            "say": "Show me an angry face. Grrr! Stamp your feet!"
+          },
+          {
+            "pic": "😨",
+            "say": "You are scared! Hide your eyes!"
+          },
+          {
+            "pic": "🤗",
+            "say": "Give Mummy a big hug!"
+          },
+          {
+            "pic": "👏",
+            "say": "Clap, clap! I am happy!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "feelings",
+          "happy",
+          "sad",
+          "angry",
+          "scared",
+          "worried",
+          "excited",
+          "calm",
+          "proud",
+          "share",
+          "frown"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "When I feel angry",
+        "vi": "Chạm theo đúng thứ tự các bước khi con thấy giận",
+        "steps": [
+          {
+            "pic": "✋",
+            "t": "Stop! Do not hit or shout."
+          },
+          {
+            "pic": "🌬️",
+            "t": "Breathe in slowly and breathe out slowly, five times."
+          },
+          {
+            "pic": "🌡️",
+            "t": "Name your feeling: I feel angry. Find it on the thermometer."
+          },
+          {
+            "pic": "🗣️",
+            "t": "Tell someone: I feel angry because …"
+          },
+          {
+            "pic": "🤝",
+            "t": "Find a way to fix it together."
+          },
+          {
+            "pic": "😌",
+            "t": "Now you feel calm again."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "When I get a present, I feel ___ .",
+            "a": "happy"
+          },
+          {
+            "s": "He was ___ because his balloon flew away.",
+            "a": "sad"
+          },
+          {
+            "s": "When I am ___ , my face gets hot.",
+            "a": "angry"
+          },
+          {
+            "s": "She was ___ of the big dog.",
+            "a": "scared"
+          },
+          {
+            "s": "Slow breathing helps me feel ___ .",
+            "a": "calm"
+          },
+          {
+            "s": "I am ___ because I finished my experiment.",
+            "a": "proud"
+          },
+          {
+            "s": "I am ___ about Tết! I can't wait!",
+            "a": "excited"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Feelings check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Your brain makes your feelings.",
+            "a": true,
+            "why": "Feelings start in the brain, then the body shows them."
+          },
+          {
+            "s": "When you are scared, your heart beats more slowly.",
+            "a": false,
+            "why": "It beats faster, because your body makes adrenaline."
+          },
+          {
+            "s": "Some feelings are bad, so we must hide them.",
+            "a": false,
+            "why": "All feelings are OK. We can share them and choose what to do."
+          },
+          {
+            "s": "Slow breathing can help you feel calm.",
+            "a": true,
+            "why": "Slow breaths help your heart slow down."
+          },
+          {
+            "s": "When we are sad, we usually smile.",
+            "a": false,
+            "why": "When we are sad, we frown or cry."
+          },
+          {
+            "s": "Telling a grown-up about a worry can help.",
+            "a": true,
+            "why": "Sharing a worry makes it smaller, and they can help you."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Green or red feeling?",
+        "vi": "Cảm xúc này ở vùng XANH (dễ chịu) hay ĐỎ (khó chịu)?",
+        "cats": [
+          {
+            "id": "green",
+            "label": "comfortable",
+            "pic": "🟢"
+          },
+          {
+            "id": "red",
+            "label": "uncomfortable",
+            "pic": "🔴"
+          }
+        ],
+        "items": [
+          {
+            "pic": "😊",
+            "label": "happy",
+            "cat": "green"
+          },
+          {
+            "pic": "😌",
+            "label": "calm",
+            "cat": "green"
+          },
+          {
+            "pic": "🏅",
+            "label": "proud",
+            "cat": "green"
+          },
+          {
+            "pic": "🤩",
+            "label": "excited",
+            "cat": "green"
+          },
+          {
+            "pic": "😠",
+            "label": "angry",
+            "cat": "red"
+          },
+          {
+            "pic": "😨",
+            "label": "scared",
+            "cat": "red"
+          },
+          {
+            "pic": "😟",
+            "label": "worried",
+            "cat": "red"
+          },
+          {
+            "pic": "😢",
+            "label": "sad",
+            "cat": "red"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "happy",
+          "sad",
+          "angry",
+          "worried",
+          "excited",
+          "proud"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "happy",
+          "sad",
+          "angry",
+          "scared",
+          "calm",
+          "proud",
+          "share",
+          "frown"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Feelings face plates and a feelings thermometer",
+    "kind": "Làm thủ công",
+    "time": "30 phút",
+    "materials": [
+      "4 đĩa giấy",
+      "4 que kem (que đá)",
+      "Bút màu, bút sáp",
+      "Băng keo hoặc keo dán",
+      "Kéo (Andy dùng, Amy dùng kéo trẻ em có người lớn bên cạnh)",
+      "1 tờ giấy dài + 1 cái kẹp giấy (làm nhiệt kế cảm xúc)",
+      "Giấy và bút ghi chép"
+    ],
+    "steps": [
+      {
+        "en": "Draw four faces on four plates: happy, sad, angry and scared.",
+        "vi": "Vẽ 4 khuôn mặt lên 4 đĩa giấy: vui, buồn, giận, sợ."
+      },
+      {
+        "en": "Look in a mirror. Copy each face. Look at your eyebrows and mouth.",
+        "vi": "Soi gương làm từng mặt, nhìn lông mày và miệng để vẽ cho giống."
+      },
+      {
+        "en": "Tape a stick to each plate. Now you have feelings masks!",
+        "vi": "Dán que kem vào mỗi đĩa – thành mặt nạ cảm xúc!"
+      },
+      {
+        "en": "Make a feelings thermometer: colour a long paper green, yellow and red. Write calm, worried, angry.",
+        "vi": "Làm nhiệt kế cảm xúc: tô tờ giấy dài 3 màu xanh – vàng – đỏ, viết calm, worried, angry."
+      },
+      {
+        "en": "Play the game: Mum says a situation, you hold up a face and move the clip on the thermometer.",
+        "vi": "Chơi: mẹ nói tình huống, con giơ mặt nạ đúng và kẹp ghim lên nhiệt kế."
+      }
+    ],
+    "andyExtra": "Andy: chia nhiệt kế thành 10 nấc (đo bằng thước, mỗi nấc 2 cm). Ghi bảng 3 cột: \"tình huống\" – \"cảm xúc\" – \"số nấc (1–10)\" cho 5 tình huống (mất đồ chơi, được quà, sắp thi bơi, em làm đổ màu, được khen). Sau đó thở chậm 5 lần và ghi lại số nấc: giảm bao nhiêu nấc?",
+    "amyExtra": "Amy: tô màu mặt vui và mặt buồn, dán que; khi ba mẹ nói \"Show me happy!\" con giơ đúng đĩa và làm mặt theo.",
+    "phrases": [
+      "When I lost my toy, I felt ___ .",
+      "My feelings thermometer was on number ___ .",
+      "After five slow breaths, I felt ___ ."
+    ],
+    "safety": "Người lớn ngồi cùng khi dùng kéo; Amy chỉ dùng kéo nhựa trẻ em hoặc để ba mẹ cắt. Không để que kem chọc vào mắt. Chơi trò cảm xúc nhẹ nhàng – không trêu khi con chọn mặt buồn hay sợ.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about feelings.",
+      "We can feel happy, sad, angry, scared, worried or excited.",
+      "Our faces show our feelings: we smile when we are happy and we frown when we are sad.",
+      "When I am angry, my face gets hot and my heart beats faster.",
+      "I made four feelings face plates and a feelings thermometer.",
+      "Green means calm, yellow means worried and red means very angry.",
+      "When I breathe slowly, I can move from red back to green.",
+      "All feelings are OK, and it helps to share them with someone.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about feelings.",
+      "This is happy. Smile!",
+      "This is sad. Boo hoo.",
+      "This is angry. Grrr!",
+      "Thank you!"
+    ]
+  },
+  "next": "Butterfly life cycle (Nature Lab) — vòng đời con bướm: làm đĩa vòng đời bằng nui",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,616 @@
+{
+  "date": "2027-01-13",
+  "dayLabel": "Thứ Tư · 13/01/2027",
+  "strand": "Earth Scientist",
+  "topic": "Clouds",
+  "topicVi": "Mây",
+  "session": "1 buổi",
+  "bigQuestion": "Why are there different kinds of clouds?",
+  "bigQuestionVi": "Vì sao lại có nhiều loại mây khác nhau?",
+  "clil": {
+    "content": "Mây được tạo từ hàng triệu giọt nước rất nhỏ (hoặc tinh thể băng) lơ lửng trong không khí. Mặt trời làm nước bốc hơi, hơi nước bay lên cao, gặp lạnh thì ngưng tụ thành giọt nước nhỏ → thành mây. Mây có hình dạng khác nhau tùy độ cao và cách không khí chuyển động: mây ti (cirrus) mỏng như sợi, rất cao, làm bằng băng; mây tích (cumulus) trắng, bông xốp, thường khi trời đẹp; mây tầng (stratus) thấp, phẳng, màu xám, có thể mưa phùn. Mây dày chặn ánh sáng nên trông xám. Khi các giọt nước gộp lại to và nặng thì rơi xuống thành mưa.",
+    "communication": "The cumulus cloud is fluffier than the stratus cloud. / When the droplets get heavy, it rains. / Yesterday I saw grey clouds, so I took my umbrella.",
+    "cognition": "Quan sát và gọi tên 3 loại mây; so sánh độ cao, màu, hình dạng; dự đoán thời tiết từ mây; ghi nhật ký ngắm mây 3 ngày (giờ, loại mây, thời tiết) và đếm ngày nào có mưa; giải thích vì sao mây xám thường mang mưa.",
+    "culture": "Ông bà ta có câu \"Chuồn chuồn bay thấp thì mưa, bay cao thì nắng, bay vừa thì râm\" – người xưa quan sát bầu trời để đoán thời tiết. Ngày nay các nhà khí tượng dùng vệ tinh chụp mây để làm bản tin dự báo thời tiết trên TV. Ở Việt Nam mùa mưa thường có những đám mây đen to buổi chiều."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What is a cloud made of?\" / \"Which cloud brings rain?\" Với Amy: hát bài về mưa, làm ngón tay rơi như mưa theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Clouds",
+        "q": "Dr Binocs types of clouds for kids"
+      },
+      {
+        "label": "SciShow Kids: How clouds form",
+        "q": "SciShow Kids how do clouds form"
+      },
+      {
+        "label": "Crash Course Kids: Water cycle",
+        "q": "Crash Course Kids water cycle clouds"
+      },
+      {
+        "label": "Bài hát mưa (cho Amy)",
+        "q": "Rain Rain Go Away Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "The cumulus cloud is fluffier than the stratus cloud.",
+      "When the water droplets get big and heavy, rain falls.",
+      "Yesterday I saw grey clouds, and then it rained."
+    ],
+    "amy": [
+      "Look! A cloud!",
+      "The cloud is white.",
+      "Rain, rain, rain!"
+    ]
+  },
+  "words": [
+    {
+      "id": "cloud",
+      "en": "cloud",
+      "vi": "đám mây",
+      "pic": "☁️",
+      "level": "both",
+      "ex": "Look at that big cloud!",
+      "def": "Lots of tiny water drops floating in the sky."
+    },
+    {
+      "id": "cumulus",
+      "en": "cumulus",
+      "vi": "mây tích (mây bông)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#7dd3fc\"/><circle cx=\"20\" cy=\"38\" r=\"10\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"28\" r=\"13\" fill=\"#ffffff\"/><circle cx=\"45\" cy=\"37\" r=\"10\" fill=\"#ffffff\"/><rect x=\"16\" y=\"36\" width=\"34\" height=\"12\" rx=\"6\" fill=\"#ffffff\"/></svg>",
+      "level": "andy",
+      "ex": "Cumulus clouds mean nice weather.",
+      "def": "A white, fluffy cloud, like cotton wool."
+    },
+    {
+      "id": "stratus",
+      "en": "stratus",
+      "vi": "mây tầng (mây phẳng thấp)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#cbd5e1\"/><rect x=\"4\" y=\"18\" width=\"56\" height=\"16\" rx=\"8\" fill=\"#64748b\"/><path d=\"M14 40 l-3 8 M26 40 l-3 8 M38 40 l-3 8 M50 40 l-3 8\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"0\" y=\"54\" width=\"64\" height=\"10\" fill=\"#4ade80\"/></svg>",
+      "level": "andy",
+      "ex": "Stratus clouds can bring drizzle.",
+      "def": "A low, flat, grey cloud that covers the sky."
+    },
+    {
+      "id": "cirrus",
+      "en": "cirrus",
+      "vi": "mây ti (mây sợi cao)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#38bdf8\"/><path d=\"M8 24 Q24 12 40 20 Q48 24 56 16 M10 36 Q28 26 48 32 M18 48 Q34 40 58 44\" stroke=\"#ffffff\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Cirrus clouds are made of ice.",
+      "def": "A thin, wispy cloud very high in the sky."
+    },
+    {
+      "id": "fluffy",
+      "en": "fluffy",
+      "vi": "bông xốp",
+      "pic": "🐑",
+      "level": "andy",
+      "ex": "The cumulus cloud looks fluffy.",
+      "def": "Soft and light, like a sheep's wool."
+    },
+    {
+      "id": "grey",
+      "en": "grey",
+      "vi": "màu xám",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"20\" cy=\"36\" r=\"11\" fill=\"#6b7280\"/><circle cx=\"34\" cy=\"26\" r=\"14\" fill=\"#6b7280\"/><circle cx=\"47\" cy=\"36\" r=\"11\" fill=\"#6b7280\"/><rect x=\"14\" y=\"34\" width=\"38\" height=\"14\" rx=\"7\" fill=\"#6b7280\"/></svg>",
+      "level": "both",
+      "ex": "Grey clouds can bring rain.",
+      "def": "The colour between black and white."
+    },
+    {
+      "id": "droplet",
+      "en": "water droplet",
+      "vi": "giọt nước nhỏ",
+      "pic": "💧",
+      "level": "andy",
+      "ex": "A cloud is made of millions of water droplets.",
+      "def": "A very, very small drop of water."
+    },
+    {
+      "id": "sky",
+      "en": "sky",
+      "vi": "bầu trời",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#60a5fa\"/><circle cx=\"48\" cy=\"16\" r=\"8\" fill=\"#fde047\"/><circle cx=\"16\" cy=\"40\" r=\"7\" fill=\"#ffffff\"/><circle cx=\"26\" cy=\"35\" r=\"9\" fill=\"#ffffff\"/><rect x=\"12\" y=\"38\" width=\"24\" height=\"9\" rx=\"4\" fill=\"#ffffff\"/></svg>",
+      "level": "both",
+      "ex": "The sky is blue today.",
+      "def": "The space above us where we see clouds and the sun."
+    },
+    {
+      "id": "shape",
+      "en": "shape",
+      "vi": "hình dạng",
+      "pic": "🔷",
+      "level": "andy",
+      "ex": "That cloud has the shape of a rabbit!",
+      "def": "What something looks like on the outside: round, long, flat…"
+    },
+    {
+      "id": "rain",
+      "en": "rain",
+      "vi": "mưa",
+      "pic": "🌧️",
+      "level": "both",
+      "ex": "When the droplets get heavy, rain falls.",
+      "def": "Water that falls from clouds."
+    },
+    {
+      "id": "weather",
+      "en": "weather",
+      "vi": "thời tiết",
+      "pic": "🌦️",
+      "level": "andy",
+      "ex": "Clouds help us guess the weather.",
+      "def": "What the sky and air are like today: sunny, rainy, windy…"
+    },
+    {
+      "id": "float",
+      "en": "float",
+      "vi": "trôi lơ lửng",
+      "pic": "🎈",
+      "level": "andy",
+      "ex": "Tiny droplets float in the air.",
+      "def": "To stay up in the air or on water."
+    },
+    {
+      "id": "white",
+      "en": "white",
+      "vi": "màu trắng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#93c5fd\"/><circle cx=\"20\" cy=\"36\" r=\"11\" fill=\"#ffffff\"/><circle cx=\"34\" cy=\"26\" r=\"14\" fill=\"#ffffff\"/><circle cx=\"47\" cy=\"36\" r=\"11\" fill=\"#ffffff\"/><rect x=\"14\" y=\"34\" width=\"38\" height=\"14\" rx=\"7\" fill=\"#ffffff\"/></svg>",
+      "level": "amy",
+      "ex": "The cloud is white.",
+      "def": "The colour of milk and snow."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "amy",
+      "ex": "Hello, sun!",
+      "def": "It is big, hot and bright in the sky."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Pictures in the sky",
+      "paras": [
+        "A cloud is made of millions of tiny water droplets. They are so small that they float in the air.",
+        "Cumulus clouds are white and fluffy, like cotton wool. They often mean nice weather.",
+        "Cirrus clouds are thin and very high in the sky. Stratus clouds are low, flat and grey.",
+        "When the droplets join and get big and heavy, they fall as rain. Grey clouds often bring rain!"
+      ],
+      "fact": "Science fact: A big fluffy cumulus cloud can weigh about 500 tonnes – as heavy as about 100 elephants! It floats because its droplets are tiny and spread out."
+    },
+    "amy": {
+      "title": "Clouds",
+      "paras": [
+        "Look at the sky.",
+        "The cloud is white.",
+        "Now the cloud is grey.",
+        "Rain, rain! Splash!"
+      ],
+      "fact": "Dẫn Amy ra ban công/sân, nằm ngắm mây 5 phút. Ba mẹ hỏi \"White or grey?\" và \"What shape? A dog? A fish?\" – con chỉ và nói từ đơn là đủ."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Three kinds of clouds: cirrus high, cumulus in the middle, stratus low with rain\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#e0f2fe\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Clouds are made of tiny water droplets</text><path d=\"M24 52 Q50 36 84 44 Q100 48 118 38 M34 62 Q62 48 96 56 M60 70 Q86 60 128 62\" stroke=\"#ffffff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"150\" y=\"48\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">Cirrus: high, thin, wispy</text><text x=\"150\" y=\"62\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#075985\">made of ice crystals</text><circle cx=\"56\" cy=\"112\" r=\"16\" fill=\"#ffffff\"/><circle cx=\"80\" cy=\"100\" r=\"22\" fill=\"#ffffff\"/><circle cx=\"106\" cy=\"112\" r=\"16\" fill=\"#ffffff\"/><rect x=\"50\" y=\"110\" width=\"62\" height=\"18\" rx=\"9\" fill=\"#ffffff\"/><text x=\"150\" y=\"106\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">Cumulus: white, fluffy</text><text x=\"150\" y=\"120\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#075985\">sunny, nice weather</text><rect x=\"16\" y=\"146\" width=\"122\" height=\"20\" rx=\"10\" fill=\"#94a3b8\"/><path d=\"M34 174 l-4 10 M58 174 l-4 10 M82 174 l-4 10 M106 174 l-4 10 M126 174 l-4 10\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"150\" y=\"156\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">Stratus: low, flat, grey</text><text x=\"150\" y=\"170\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">drizzle or light rain</text><rect x=\"0\" y=\"196\" width=\"340\" height=\"34\" fill=\"#86efac\"/><path d=\"M0 220 L0 230 L340 230 L340 220 Z\" fill=\"#4ade80\"/></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: look at the sky now. Will it rain today? What clouds can you see? Guess, then check this evening!",
+      "Compare: how are cumulus clouds and stratus clouds different? Think about colour, shape and how high they are.",
+      "Explain: why do grey clouds often bring rain? Because …"
+    ],
+    "amy": [
+      "What colour is the cloud?",
+      "Is it sunny or rainy today?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "cloud",
+          "rain",
+          "sky",
+          "sun",
+          "white",
+          "grey"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the clouds!",
+        "vi": "Chạm vỡ bong bóng có đám mây",
+        "target": "cloud",
+        "others": [
+          "☀️",
+          "🌧️",
+          "🌈",
+          "⭐",
+          "🌙"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "cloud",
+          "rain",
+          "sun",
+          "sky"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sunny or rainy?",
+        "vi": "Kéo đồ vật vào giỏ TRỜI NẮNG hoặc TRỜI MƯA",
+        "cats": [
+          {
+            "id": "sunny",
+            "label": "sunny",
+            "pic": "☀️"
+          },
+          {
+            "id": "rainy",
+            "label": "rainy",
+            "pic": "🌧️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🕶️",
+            "label": "sunglasses",
+            "cat": "sunny"
+          },
+          {
+            "pic": "🧢",
+            "label": "cap",
+            "cat": "sunny"
+          },
+          {
+            "pic": "🏖️",
+            "label": "beach",
+            "cat": "sunny"
+          },
+          {
+            "pic": "☂️",
+            "label": "umbrella",
+            "cat": "rainy"
+          },
+          {
+            "pic": "👢",
+            "label": "boots",
+            "cat": "rainy"
+          },
+          {
+            "pic": "🧥",
+            "label": "raincoat",
+            "cat": "rainy"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "☁️",
+            "say": "Float like a cloud! Slowly, slowly."
+          },
+          {
+            "pic": "🌧️",
+            "say": "Make rain with your fingers! Pitter-patter!"
+          },
+          {
+            "pic": "☀️",
+            "say": "Be the sun! Arms up, big and round!"
+          },
+          {
+            "pic": "💨",
+            "say": "Blow the clouds away! Whoosh!"
+          },
+          {
+            "pic": "☂️",
+            "say": "Open your umbrella!"
+          },
+          {
+            "pic": "💦",
+            "say": "Jump in the puddle! Splash!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "cloud",
+          "cumulus",
+          "stratus",
+          "cirrus",
+          "fluffy",
+          "grey",
+          "droplet",
+          "sky",
+          "shape",
+          "rain",
+          "weather",
+          "float"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How a cloud makes rain",
+        "vi": "Chạm theo đúng thứ tự: mây tạo ra mưa như thế nào",
+        "steps": [
+          {
+            "pic": "☀️",
+            "t": "The sun warms the water in seas, rivers and lakes."
+          },
+          {
+            "pic": "♨️",
+            "t": "The water turns into water vapour and goes up into the air."
+          },
+          {
+            "pic": "🥶",
+            "t": "High in the sky the air is cold, so the vapour turns into tiny water droplets."
+          },
+          {
+            "pic": "☁️",
+            "t": "Millions of droplets float together and make a cloud."
+          },
+          {
+            "pic": "💧",
+            "t": "The droplets join and get bigger and heavier."
+          },
+          {
+            "pic": "🌧️",
+            "t": "The heavy drops fall down as rain."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A cloud is made of tiny water ___ .",
+            "a": "droplet"
+          },
+          {
+            "s": "White, fluffy clouds are called ___ clouds.",
+            "a": "cumulus"
+          },
+          {
+            "s": "Thin, wispy clouds high in the sky are ___ clouds.",
+            "a": "cirrus"
+          },
+          {
+            "s": "Low, flat, grey clouds are ___ clouds.",
+            "a": "stratus"
+          },
+          {
+            "s": "When the droplets get heavy, ___ falls.",
+            "a": "rain"
+          },
+          {
+            "s": "That cloud has the ___ of a rabbit!",
+            "a": "shape"
+          },
+          {
+            "s": "Tiny droplets are so light that they ___ in the air.",
+            "a": "float"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Weather scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Clouds are made of cotton.",
+            "a": false,
+            "why": "Clouds are made of tiny water droplets or ice. They only look like cotton."
+          },
+          {
+            "s": "Cirrus clouds are very high and made of ice crystals.",
+            "a": true,
+            "why": "It is very cold high in the sky, so the water freezes."
+          },
+          {
+            "s": "Cumulus clouds are white and fluffy.",
+            "a": true,
+            "why": "They look like cotton wool and often mean nice weather."
+          },
+          {
+            "s": "Clouds look grey when they are thick.",
+            "a": true,
+            "why": "Thick clouds stop the sunlight, so the bottom looks dark grey."
+          },
+          {
+            "s": "Rain falls when the droplets are very, very small.",
+            "a": false,
+            "why": "Tiny droplets float. Rain falls when they join and get big and heavy."
+          },
+          {
+            "s": "Clouds have no weight.",
+            "a": false,
+            "why": "A big cloud is very heavy, but the tiny droplets are spread out, so it floats."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Nice weather or rain?",
+        "vi": "Mây này báo trời đẹp hay báo mưa?",
+        "cats": [
+          {
+            "id": "nice",
+            "label": "nice weather",
+            "pic": "🌤️"
+          },
+          {
+            "id": "rain",
+            "label": "rain coming",
+            "pic": "🌧️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☁️",
+            "label": "small white fluffy clouds",
+            "cat": "nice"
+          },
+          {
+            "pic": "🌤️",
+            "label": "blue sky with a few clouds",
+            "cat": "nice"
+          },
+          {
+            "pic": "🪶",
+            "label": "thin wispy cirrus",
+            "cat": "nice"
+          },
+          {
+            "pic": "☀️",
+            "label": "no clouds at all",
+            "cat": "nice"
+          },
+          {
+            "pic": "🌫️",
+            "label": "low grey stratus",
+            "cat": "rain"
+          },
+          {
+            "pic": "⛈️",
+            "label": "tall dark storm cloud",
+            "cat": "rain"
+          },
+          {
+            "pic": "🌧️",
+            "label": "dark grey clouds",
+            "cat": "rain"
+          },
+          {
+            "pic": "🌩️",
+            "label": "black clouds and lightning",
+            "cat": "rain"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "cumulus",
+          "stratus",
+          "cirrus",
+          "droplet",
+          "rain",
+          "fluffy"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "cloud",
+          "rain",
+          "sky",
+          "grey",
+          "fluffy",
+          "shape",
+          "float",
+          "weather"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Cotton-wool cloud chart and cloud diary",
+    "kind": "Làm thủ công",
+    "time": "25–30 phút (+ 3 phút ngắm mây mỗi ngày)",
+    "materials": [
+      "Bông gòn (bông y tế hoặc bông tẩy trang)",
+      "1 tờ giấy bìa màu xanh dương (A4 hoặc A3)",
+      "Keo dán giấy hoặc hồ dán",
+      "Bút màu đen/xám, bút chì xám hoặc phấn màu xám",
+      "Thước kẻ, bút, 1 tờ giấy làm nhật ký ngắm mây"
+    ],
+    "steps": [
+      {
+        "en": "Draw three lines on the blue paper: high, middle and low.",
+        "vi": "Kẻ 3 đường trên giấy xanh: cao, giữa, thấp."
+      },
+      {
+        "en": "High: pull the cotton wool thin and glue it like wispy cirrus clouds.",
+        "vi": "Tầng cao: kéo bông thật mỏng, dán thành sợi như mây ti."
+      },
+      {
+        "en": "Middle: make round, fluffy balls and glue them as cumulus clouds.",
+        "vi": "Tầng giữa: vo bông thành cục tròn bông xốp, dán thành mây tích."
+      },
+      {
+        "en": "Low: flatten the cotton wool, colour it grey and glue it as stratus clouds. Draw rain.",
+        "vi": "Tầng thấp: dàn bông phẳng, tô xám, dán thành mây tầng; vẽ mưa phía dưới."
+      },
+      {
+        "en": "Label each cloud: cirrus, cumulus, stratus.",
+        "vi": "Ghi tên từng loại mây."
+      },
+      {
+        "en": "Look at the sky for 3 days and write in your cloud diary.",
+        "vi": "Ngắm trời 3 ngày liền và ghi vào nhật ký ngắm mây."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng nhật ký 4 cột \"ngày – giờ – loại mây – thời tiết sau đó (nắng/mưa)\" và ngắm mây cùng một giờ mỗi ngày trong 3 ngày. Cuối cùng đếm: bao nhiêu lần thấy mây xám thì sau đó có mưa? Mở rộng: dùng thước đo, xếp 3 hàng mây cách nhau đều 6 cm trên tranh.",
+    "amyExtra": "Amy: vo bông thành \"cloud\" tròn, dán lên giấy và nói \"white cloud\"; dùng ngón tay chấm màu xanh làm mưa \"rain, rain\"; vẽ thêm ông mặt trời \"sun\".",
+    "phrases": [
+      "Today I saw ___ clouds.",
+      "The cumulus cloud looks like a ___ .",
+      "I saw grey clouds ___ times, and it rained ___ times."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Không bao giờ nhìn thẳng vào mặt trời khi ngắm mây – chỉ nhìn phần trời có mây, quay lưng về phía mặt trời. Ngắm mây ở sân hoặc ban công có lan can chắc, không trèo cao. Không để Amy cho bông gòn vào miệng/mũi. Rửa tay sau khi dùng keo.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about clouds.",
+      "A cloud is made of millions of tiny water droplets, so it can float in the sky.",
+      "Cumulus clouds are white and fluffy, like cotton wool.",
+      "Cirrus clouds are thin and very high, and they are made of ice.",
+      "Stratus clouds are low, flat and grey.",
+      "When the droplets get big and heavy, rain falls.",
+      "I made a cloud chart with cotton wool and I started a cloud diary.",
+      "In my diary, grey clouds often came before the rain.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about clouds.",
+      "Look at the sky!",
+      "The cloud is white.",
+      "Grey cloud, rain, rain!",
+      "Thank you!"
+    ]
+  },
+  "next": "Cells: Tiny building blocks (Little Doctor) — Tế bào: làm mô hình tế bào bằng túi zip, thạch, nho và đậu",
+  "plan": [],
+  "log": []
+}

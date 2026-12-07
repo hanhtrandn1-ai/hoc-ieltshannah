@@ -1,0 +1,643 @@
+{
+  "date": "2027-03-07",
+  "dayLabel": "Chủ Nhật · 07/03/2027",
+  "strand": "Review & Science Show",
+  "topic": "Review day 9: Science show",
+  "topicVi": "Ngày ôn tập 9: Trình diễn khoa học",
+  "session": "1 buổi",
+  "bigQuestion": "What was your favourite discovery this time?",
+  "bigQuestionVi": "Phát hiện nào con thích nhất trong đợt học vừa rồi?",
+  "clil": {
+    "content": "Ôn lại 9 chủ đề (26/02–06/03): tóc và móng làm từ keratin và luôn mọc dài; máy tính làm theo code – các lệnh theo đúng thứ tự (sequence), vòng lặp (loop); tai trong giúp giữ thăng bằng (balance); cầu có hình tam giác và vòm cung thì chắc khỏe; mồ hôi bay hơi (evaporate) làm mát cơ thể; chất rắn – lỏng – khí và oobleck; an toàn trong bếp: bỏng thì xả nước mát 20 phút; đá tan nhanh hơn khi có muối và nắng; dị ứng: cơ thể phản ứng với phấn hoa, bụi, đậu phộng.",
+    "communication": "My favourite experiment was … because … / I predicted that …, but I found that … / A triangle is stronger than a square. / Ice melts faster with salt than without salt.",
+    "cognition": "Chọn và giải thích thí nghiệm yêu thích; nhắc lại dự đoán – kết quả – giải thích; phân loại chủ đề Little Doctor / Young Engineer; trả lời câu hỏi đúng/sai trộn nhiều chủ đề; tự đặt 1 câu hỏi đố cả nhà.",
+    "culture": "\"Science show\" giống ngày hội khoa học ở trường: mỗi bạn đứng trước mọi người, giới thiệu thí nghiệm, mời khán giả đoán, rồi cúi chào. Ông bà, ba mẹ là khán giả – vỗ tay và đặt câu hỏi. Con tập nói to, rõ, nhìn khán giả."
+  },
+  "video": {
+    "note": "Ngày ôn tập: ba mẹ cho con chọn 1 trong 3 ô tìm kiếm về chủ đề con thích nhất, xem 1 video 3–6 phút. Dừng 2 lần hỏi: \"What do you remember about this?\" / \"Can you show us with your experiment?\" Amy: hát bài vận động và làm theo.",
+    "searches": [
+      {
+        "label": "Bridges & shapes (SciShow Kids)",
+        "q": "SciShow Kids bridges strong shapes"
+      },
+      {
+        "label": "States of matter & melting (Dr. Binocs)",
+        "q": "Dr Binocs states of matter melting freezing"
+      },
+      {
+        "label": "Coding for kids (Crash Course Kids)",
+        "q": "coding for kids algorithm sequence explained"
+      },
+      {
+        "label": "Bài hát vận động (cho Amy)",
+        "q": "Walking Walking song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My favourite experiment was the ice race because the salt made the ice melt so fast.",
+      "A bridge with triangles is stronger than a flat paper bridge.",
+      "When we sweat, the water evaporates and we cool down."
+    ],
+    "amy": [
+      "I can spin!",
+      "Ice is cold.",
+      "Achoo! Tissue, please!"
+    ]
+  },
+  "words": [
+    {
+      "id": "keratin",
+      "en": "keratin",
+      "vi": "chất sừng keratin",
+      "pic": "💅",
+      "level": "andy",
+      "ex": "My nails are made of keratin.",
+      "def": "The strong stuff that hair and nails are made of."
+    },
+    {
+      "id": "code",
+      "en": "code",
+      "vi": "mã lệnh, lập trình",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"18\" width=\"16\" height=\"28\" rx=\"3\" fill=\"#2563eb\"/><rect x=\"24\" y=\"18\" width=\"16\" height=\"28\" rx=\"3\" fill=\"#16a34a\"/><rect x=\"44\" y=\"18\" width=\"16\" height=\"28\" rx=\"3\" fill=\"#f59e0b\"/><path d=\"M12 38 V26 M8 30 l4 -4 l4 4\" stroke=\"#ffffff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M27 32 H37 M33 28 l4 4 l-4 4\" stroke=\"#ffffff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M52 26 V38 M48 34 l4 4 l4 -4\" stroke=\"#ffffff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "I wrote code with arrow cards.",
+      "def": "Instructions that tell a computer what to do."
+    },
+    {
+      "id": "balance",
+      "en": "balance",
+      "vi": "thăng bằng",
+      "pic": "🤸",
+      "level": "andy",
+      "ex": "My inner ear helps me keep my balance.",
+      "def": "Staying steady without falling."
+    },
+    {
+      "id": "bridge",
+      "en": "bridge",
+      "vi": "cây cầu",
+      "pic": "🌉",
+      "level": "both",
+      "ex": "The paper bridge held ten coins.",
+      "def": "It goes over a river or a road, so we can cross."
+    },
+    {
+      "id": "triangle",
+      "en": "triangle",
+      "vi": "hình tam giác",
+      "pic": "🔺",
+      "level": "andy",
+      "ex": "Engineers use triangles in bridges.",
+      "def": "A shape with three sides. It makes bridges strong."
+    },
+    {
+      "id": "sweat",
+      "en": "sweat",
+      "vi": "mồ hôi",
+      "pic": "💦",
+      "level": "andy",
+      "ex": "I sweat when I play football.",
+      "def": "Salty water that comes out of your skin when you are hot."
+    },
+    {
+      "id": "evaporate",
+      "en": "evaporate",
+      "vi": "bay hơi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"54\" rx=\"22\" ry=\"5\" fill=\"#38bdf8\"/><path d=\"M20 44 q-4 -6 0 -12 q4 -6 0 -12 M32 44 q-4 -6 0 -12 q4 -6 0 -12 M44 44 q-4 -6 0 -12 q4 -6 0 -12\" stroke=\"#94a3b8\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M32 4 v8 M28 8 l4 -4 l4 4\" stroke=\"#0ea5e9\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The sweat evaporates and I cool down.",
+      "def": "When water turns into a gas and goes into the air."
+    },
+    {
+      "id": "solid",
+      "en": "solid",
+      "vi": "chất rắn",
+      "pic": "🧱",
+      "level": "andy",
+      "ex": "Ice is a solid.",
+      "def": "Something hard that keeps its own shape."
+    },
+    {
+      "id": "liquid",
+      "en": "liquid",
+      "vi": "chất lỏng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M16 10 L48 10 L44 58 L20 58 Z\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><path d=\"M18 28 L46 28 L44 58 L20 58 Z\" fill=\"#38bdf8\"/><path d=\"M24 36 q4 -3 8 0 t8 0\" stroke=\"#e0f2fe\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "Juice is a liquid.",
+      "def": "Something that can flow and be poured."
+    },
+    {
+      "id": "burn",
+      "en": "burn",
+      "vi": "vết bỏng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M18 58 L18 26 Q18 20 23 20 Q28 20 28 26 L28 14 Q28 8 33 8 Q38 8 38 14 L38 22 Q38 17 43 17 Q48 17 48 23 L48 40 Q48 58 34 58 Z\" fill=\"#fcd9b6\" stroke=\"#b45309\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"40\" r=\"7\" fill=\"#ef4444\" opacity=\"0.85\"/><circle cx=\"34\" cy=\"40\" r=\"3\" fill=\"#fca5a5\"/></svg>",
+      "level": "andy",
+      "ex": "Put a burn under cool water for 20 minutes.",
+      "def": "An injury to your skin from something very hot."
+    },
+    {
+      "id": "melt",
+      "en": "melt",
+      "vi": "tan chảy",
+      "pic": "🫠",
+      "level": "andy",
+      "ex": "Salt makes ice melt faster.",
+      "def": "To change from a solid to a liquid when it gets warm."
+    },
+    {
+      "id": "allergy",
+      "en": "allergy",
+      "vi": "dị ứng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"22\" rx=\"10\" ry=\"12\" fill=\"#d6a46b\" stroke=\"#92400e\" stroke-width=\"2\"/><ellipse cx=\"32\" cy=\"42\" rx=\"10\" ry=\"12\" fill=\"#d6a46b\" stroke=\"#92400e\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"27\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"5\"/><line x1=\"13\" y1=\"13\" x2=\"51\" y2=\"51\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Pollen gives her an allergy.",
+      "def": "When your body reacts badly to something that is safe for most people."
+    },
+    {
+      "id": "comb",
+      "en": "comb",
+      "vi": "cái lược",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"18\" width=\"52\" height=\"12\" rx=\"3\" fill=\"#ec4899\"/><g fill=\"#ec4899\"><rect x=\"9\" y=\"30\" width=\"3\" height=\"18\" rx=\"1.5\"/><rect x=\"15\" y=\"30\" width=\"3\" height=\"18\" rx=\"1.5\"/><rect x=\"21\" y=\"30\" width=\"3\" height=\"18\" rx=\"1.5\"/><rect x=\"27\" y=\"30\" width=\"3\" height=\"18\" rx=\"1.5\"/><rect x=\"33\" y=\"30\" width=\"3\" height=\"18\" rx=\"1.5\"/><rect x=\"39\" y=\"30\" width=\"3\" height=\"18\" rx=\"1.5\"/><rect x=\"45\" y=\"30\" width=\"3\" height=\"18\" rx=\"1.5\"/><rect x=\"51\" y=\"30\" width=\"3\" height=\"18\" rx=\"1.5\"/></g></svg>",
+      "level": "amy",
+      "ex": "I comb my hair.",
+      "def": "We use it to make our hair tidy."
+    },
+    {
+      "id": "computer",
+      "en": "computer",
+      "vi": "máy tính",
+      "pic": "💻",
+      "level": "amy",
+      "ex": "Daddy works on the computer.",
+      "def": "A machine with a screen. It follows instructions."
+    },
+    {
+      "id": "fan",
+      "en": "fan",
+      "vi": "cái quạt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"26\" r=\"20\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><ellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"9\" fill=\"#38bdf8\"/><ellipse cx=\"42\" cy=\"31\" rx=\"5\" ry=\"9\" fill=\"#38bdf8\" transform=\"rotate(120 42 31)\"/><ellipse cx=\"22\" cy=\"31\" rx=\"5\" ry=\"9\" fill=\"#38bdf8\" transform=\"rotate(240 22 31)\"/><circle cx=\"32\" cy=\"26\" r=\"4\" fill=\"#0369a1\"/><rect x=\"30\" y=\"46\" width=\"4\" height=\"10\" fill=\"#475569\"/><rect x=\"20\" y=\"56\" width=\"24\" height=\"5\" rx=\"2\" fill=\"#475569\"/></svg>",
+      "level": "amy",
+      "ex": "The fan is cool. Ahh!",
+      "def": "It turns and blows air to make us cool."
+    },
+    {
+      "id": "ice",
+      "en": "ice",
+      "vi": "đá lạnh",
+      "pic": "🧊",
+      "level": "amy",
+      "ex": "Ice is cold!",
+      "def": "Very cold, hard water."
+    },
+    {
+      "id": "sneeze",
+      "en": "sneeze",
+      "vi": "hắt hơi",
+      "pic": "🤧",
+      "level": "amy",
+      "ex": "Achoo! I sneeze into my elbow.",
+      "def": "Air shooting out of your nose: Achoo!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "What we learnt this time",
+      "paras": [
+        "Hair and nails are made of keratin, and they grow all the time. A computer follows code, step by step.",
+        "Our inner ear helps us keep our balance. Bridges with triangles and arches are strong.",
+        "When we are hot, we sweat and the sweat evaporates to cool us. Ice is a solid and water is a liquid.",
+        "Cool water is first aid for a burn. Salt makes ice melt faster. Pollen and peanuts can cause an allergy."
+      ],
+      "fact": "Science fact: Scientists repeat experiments again and again. If they get the same result every time, they know their discovery is true!"
+    },
+    "amy": {
+      "title": "I can do it!",
+      "paras": [
+        "I comb my hair.",
+        "I spin and stand.",
+        "Ice is cold.",
+        "Achoo! Tissue!"
+      ],
+      "fact": "Hôm nay cho Amy chọn 1 trò con thích (đứng một chân, thả đá xuống đĩa xem tan, quạt tay ướt) và \"trình diễn\" cho ông bà, ba mẹ – chỉ cần nói 1–2 từ tiếng Anh và cúi chào."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Nine topics we learnt: Little Doctor topics in pink and Young Engineer topics in blue\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fffbeb\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">What we learnt this time</text><rect x=\"15\" y=\"34\" width=\"100\" height=\"52\" rx=\"8\" fill=\"#fce7f3\"/><text x=\"65\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9d174d\">Hair &amp; nails</text><text x=\"65\" y=\"73\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#9d174d\">keratin, grow</text><rect x=\"120\" y=\"34\" width=\"100\" height=\"52\" rx=\"8\" fill=\"#dbeafe\"/><text x=\"170\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">Coding</text><text x=\"170\" y=\"73\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">code, loop</text><rect x=\"225\" y=\"34\" width=\"100\" height=\"52\" rx=\"8\" fill=\"#fce7f3\"/><text x=\"275\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9d174d\">Balance</text><text x=\"275\" y=\"73\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#9d174d\">inner ear</text><rect x=\"15\" y=\"94\" width=\"100\" height=\"52\" rx=\"8\" fill=\"#dbeafe\"/><text x=\"65\" y=\"116\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">Bridges</text><text x=\"65\" y=\"133\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">triangle, arch</text><rect x=\"120\" y=\"94\" width=\"100\" height=\"52\" rx=\"8\" fill=\"#fce7f3\"/><text x=\"170\" y=\"116\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9d174d\">Sweat</text><text x=\"170\" y=\"133\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#9d174d\">cool down</text><rect x=\"225\" y=\"94\" width=\"100\" height=\"52\" rx=\"8\" fill=\"#dbeafe\"/><text x=\"275\" y=\"116\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">Solids &amp; liquids</text><text x=\"275\" y=\"133\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">oobleck</text><rect x=\"15\" y=\"154\" width=\"100\" height=\"52\" rx=\"8\" fill=\"#fce7f3\"/><text x=\"65\" y=\"176\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9d174d\">Kitchen safety</text><text x=\"65\" y=\"193\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#9d174d\">cool water</text><rect x=\"120\" y=\"154\" width=\"100\" height=\"52\" rx=\"8\" fill=\"#dbeafe\"/><text x=\"170\" y=\"176\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">Melting</text><text x=\"170\" y=\"193\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">salt, sun</text><rect x=\"225\" y=\"154\" width=\"100\" height=\"52\" rx=\"8\" fill=\"#fce7f3\"/><text x=\"275\" y=\"176\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9d174d\">Allergies</text><text x=\"275\" y=\"193\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#9d174d\">pollen, label</text><rect x=\"58\" y=\"213\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#fce7f3\" stroke=\"#9d174d\"/><text x=\"74\" y=\"222\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#9d174d\">Little Doctor</text><rect x=\"178\" y=\"213\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"194\" y=\"222\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">Young Engineer</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you do your favourite experiment again, will you get the same result? Why?",
+      "Compare: which topic was more surprising – melting ice with salt or a strong paper bridge? Why?",
+      "Explain: choose one discovery and explain it to the family. It happens because …"
+    ],
+    "amy": [
+      "Show me: what can you do? Spin? Stand on one leg?",
+      "Ice or fan: which one is cold?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "bridge",
+          "comb",
+          "computer",
+          "fan",
+          "ice",
+          "sneeze"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the ice!",
+        "vi": "Chạm vỡ bong bóng có cục đá",
+        "target": "ice",
+        "others": [
+          "💻",
+          "🌉",
+          "🤧",
+          "☀️",
+          "🐱"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "comb",
+          "computer",
+          "fan",
+          "sneeze"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hot or cold?",
+        "vi": "Kéo hình vào giỏ NÓNG hoặc LẠNH",
+        "cats": [
+          {
+            "id": "hot",
+            "label": "hot",
+            "pic": "🔥"
+          },
+          {
+            "id": "cold",
+            "label": "cold",
+            "pic": "🧊"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☀️",
+            "label": "sun",
+            "cat": "hot"
+          },
+          {
+            "pic": "🍲",
+            "label": "hot soup",
+            "cat": "hot"
+          },
+          {
+            "pic": "☕",
+            "label": "hot tea",
+            "cat": "hot"
+          },
+          {
+            "pic": "🧊",
+            "label": "ice",
+            "cat": "cold"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "cold"
+          },
+          {
+            "pic": "⛄",
+            "label": "snowman",
+            "cat": "cold"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🌀",
+            "say": "Spin around! Now stop!"
+          },
+          {
+            "pic": "🦩",
+            "say": "Stand on one leg! One, two, three!"
+          },
+          {
+            "pic": "💇",
+            "say": "Comb your hair. Brush, brush!"
+          },
+          {
+            "pic": "🌉",
+            "say": "Be a bridge! Hands and feet on the floor."
+          },
+          {
+            "pic": "🤧",
+            "say": "Achoo! Sneeze into your elbow!"
+          },
+          {
+            "pic": "🙇",
+            "say": "Take a bow! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "keratin",
+          "code",
+          "balance",
+          "bridge",
+          "triangle",
+          "sweat",
+          "evaporate",
+          "solid",
+          "liquid",
+          "burn",
+          "melt",
+          "allergy"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How to do a science show",
+        "vi": "Chạm theo đúng thứ tự làm một buổi trình diễn khoa học",
+        "steps": [
+          {
+            "pic": "🤔",
+            "t": "Choose your favourite experiment."
+          },
+          {
+            "pic": "🧺",
+            "t": "Get the materials ready."
+          },
+          {
+            "pic": "📝",
+            "t": "Write your prediction."
+          },
+          {
+            "pic": "🔬",
+            "t": "Do the experiment and watch carefully."
+          },
+          {
+            "pic": "📊",
+            "t": "Record the result in a table."
+          },
+          {
+            "pic": "🎤",
+            "t": "Explain to the family what you found and why."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Hair and nails are made of ___ .",
+            "a": "keratin"
+          },
+          {
+            "s": "A computer follows ___ step by step.",
+            "a": "code"
+          },
+          {
+            "s": "My inner ear helps me keep my ___ .",
+            "a": "balance"
+          },
+          {
+            "s": "A ___ makes a bridge strong.",
+            "a": "triangle"
+          },
+          {
+            "s": "Sweat ___ and cools us down.",
+            "a": "evaporate"
+          },
+          {
+            "s": "Salt makes ice ___ faster.",
+            "a": "melt"
+          },
+          {
+            "s": "Put a ___ under cool water for 20 minutes.",
+            "a": "burn"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Quiz show",
+        "vi": "Đúng hay sai? (câu hỏi trộn nhiều chủ đề)",
+        "items": [
+          {
+            "s": "It hurts when we cut our hair and nails.",
+            "a": false,
+            "why": "The hair and nail we cut are not living, so it doesn't hurt."
+          },
+          {
+            "s": "A bug in a program is a mistake in the code.",
+            "a": true,
+            "why": "Programmers find and fix bugs so the program works."
+          },
+          {
+            "s": "Triangles help make bridges strong.",
+            "a": true,
+            "why": "A triangle keeps its shape when you push on it."
+          },
+          {
+            "s": "Sweat makes us hotter.",
+            "a": false,
+            "why": "When sweat evaporates, it takes heat away and cools us."
+          },
+          {
+            "s": "Put ice or toothpaste on a burn.",
+            "a": false,
+            "why": "Use cool running water for 20 minutes."
+          },
+          {
+            "s": "You can catch an allergy from a friend.",
+            "a": false,
+            "why": "Allergies are not catching."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Little Doctor or Young Engineer?",
+        "vi": "Chủ đề này thuộc Bác sĩ nhí hay Kỹ sư nhí?",
+        "cats": [
+          {
+            "id": "doctor",
+            "label": "Little Doctor",
+            "pic": "🩺"
+          },
+          {
+            "id": "engineer",
+            "label": "Young Engineer",
+            "pic": "🛠️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "💅",
+            "label": "hair and nails",
+            "cat": "doctor"
+          },
+          {
+            "pic": "🤸",
+            "label": "balance",
+            "cat": "doctor"
+          },
+          {
+            "pic": "💦",
+            "label": "sweat",
+            "cat": "doctor"
+          },
+          {
+            "pic": "🤧",
+            "label": "allergies",
+            "cat": "doctor"
+          },
+          {
+            "pic": "🌉",
+            "label": "bridges",
+            "cat": "engineer"
+          },
+          {
+            "pic": "💻",
+            "label": "coding",
+            "cat": "engineer"
+          },
+          {
+            "pic": "🧊",
+            "label": "melting ice",
+            "cat": "engineer"
+          },
+          {
+            "pic": "🥣",
+            "label": "oobleck",
+            "cat": "engineer"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "keratin",
+          "bridge",
+          "triangle",
+          "sweat",
+          "melt",
+          "allergy"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "code",
+          "balance",
+          "bridge",
+          "sweat",
+          "solid",
+          "liquid",
+          "burn",
+          "melt"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Science show: my favourite experiment",
+    "kind": "Thí nghiệm khoa học",
+    "time": "40–50 phút (cả chuẩn bị và trình diễn)",
+    "materials": [
+      "Đồ dùng của thí nghiệm bé chọn (xem danh sách trong các bước)",
+      "Giấy, bút để viết dự đoán và bảng kết quả",
+      "1 \"sân khấu\": bàn hoặc góc phòng, ghế cho khán giả",
+      "Đồng hồ bấm giờ (nếu cần)",
+      "Thẻ câu hỏi đố vui (ba mẹ hoặc Andy tự viết)"
+    ],
+    "steps": [
+      {
+        "en": "Choose ONE experiment: A) paper bridge + coins, B) ice-melt race with salt, C) oobleck – solid or liquid?",
+        "vi": "Chọn MỘT thí nghiệm: A) cầu giấy chở đồng xu, B) đua đá tan với muối, C) oobleck – rắn hay lỏng?"
+      },
+      {
+        "en": "More choices: D) wet hand and dry hand in front of a fan, E) arrow-card coding, F) balance challenge, G) hair under a magnifier, H) label detectives.",
+        "vi": "Lựa chọn khác: D) tay ướt – tay khô trước quạt, E) lập trình bằng thẻ mũi tên, F) thử thách thăng bằng, G) soi tóc bằng kính lúp, H) thám tử đọc nhãn dị ứng."
+      },
+      {
+        "en": "Get the materials ready and write your prediction.",
+        "vi": "Chuẩn bị đồ dùng, viết dự đoán ra giấy."
+      },
+      {
+        "en": "Do the experiment again for the family. Record the result.",
+        "vi": "Làm lại thí nghiệm trước cả nhà, ghi kết quả."
+      },
+      {
+        "en": "Present it: \"My experiment is… I predicted… I found… because…\"",
+        "vi": "Trình bày: \"Thí nghiệm của con là… Con đoán… Con thấy… vì…\""
+      },
+      {
+        "en": "Finish with a family quiz: one question about each topic. Take a bow!",
+        "vi": "Kết thúc bằng đố vui cả nhà: mỗi chủ đề một câu hỏi. Cúi chào khán giả!"
+      }
+    ],
+    "andyExtra": "Andy: so sánh kết quả hôm nay với lần trước (ví dụ: lần trước cầu giấy chở 12 xu, hôm nay chở bao nhiêu? Đá có muối tan trong bao nhiêu phút?). Tính chênh lệch và nói: \"Today it was ___ more/less than last time.\" Tự viết 5 câu đố cho cả nhà và chấm điểm.",
+    "amyExtra": "Amy: chọn trò dễ – đứng một chân đếm \"one, two, three\", thả đá vào đĩa ngoài nắng, hoặc quạt tay ướt và nói \"Cool!\"; con trình diễn, nói 1–2 từ (ice, cold, fan) và cúi chào.",
+    "phrases": [
+      "My favourite experiment was ___ because ___ .",
+      "I predicted ___, and I found ___ .",
+      "Today the result was ___ than last time."
+    ],
+    "safety": "Ba mẹ giám sát cả buổi. Không dùng bếp, nước nóng hay lửa (chủ đề an toàn bếp chỉ trình bày bằng poster). Đồng xu, đá viên, bột oobleck không để Amy cho vào miệng. Thử thách thăng bằng làm trên sàn trống, xa góc bàn cạnh tủ. Lau sàn ướt ngay.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about my favourite discovery from our science topics.",
+      "We learnt about hair and nails, coding, balance, bridges, sweat, solids and liquids, kitchen safety, melting and allergies.",
+      "My favourite experiment was the ice-melt race.",
+      "First I predicted which ice cube would melt first.",
+      "Then I put salt on one ice cube and I timed the race.",
+      "The ice with salt melted faster because salt water must be colder than zero degrees to freeze.",
+      "I also remember that triangles make a bridge strong and sweat evaporates to cool us down.",
+      "Science is fun because you can test your ideas!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about my favourite things.",
+      "I can stand on one leg.",
+      "Ice is cold.",
+      "Achoo! Tissue, please!",
+      "Thank you!"
+    ]
+  },
+  "next": "Mixing colours (Young Engineer) — Pha màu: cầu vồng nước \"biết đi\" bằng khăn giấy",
+  "plan": [],
+  "log": []
+}

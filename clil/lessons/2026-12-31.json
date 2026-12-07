@@ -1,0 +1,615 @@
+{
+  "date": "2026-12-31",
+  "dayLabel": "Thứ Năm · 31/12/2026",
+  "strand": "Young Engineer",
+  "topic": "Gravity: Why things fall",
+  "topicVi": "Trọng lực",
+  "session": "1 buổi",
+  "bigQuestion": "Why do things fall down?",
+  "bigQuestionVi": "Vì sao mọi vật lại rơi xuống đất?",
+  "clil": {
+    "content": "Trọng lực (gravity) là lực Trái Đất kéo mọi vật về phía tâm của nó – vì vậy quả bóng tung lên rồi rơi xuống, lá rơi, nước chảy xuống dốc. Không khí (air) cản lại vật đang rơi: vật có mặt rộng như tờ giấy phẳng hay cái dù (parachute) hứng nhiều không khí nên rơi chậm; tờ giấy vo tròn rơi nhanh hơn. Nếu không có không khí (như trên Mặt Trăng), vật nặng và vật nhẹ rơi nhanh như nhau. Trên Mặt Trăng trọng lực yếu hơn nên phi hành gia nhảy được cao hơn.",
+    "communication": "When I dropped the toy with a parachute, it fell slowly because the air pushed up. / The toy without a parachute fell faster than the toy with a parachute. / Gravity pulls things down.",
+    "cognition": "Dự đoán vật nào chạm đất trước (bóng nặng – bóng nhẹ, giấy phẳng – giấy vo tròn); đếm giây và ghi kết quả; so sánh có dù – không dù; giải thích vì sao dù giúp rơi chậm; thử thay đổi kích thước dù.",
+    "culture": "Bộ đội nhảy dù, nhân viên cứu hộ và tàu vũ trụ khi trở về Trái Đất đều dùng dù để hạ cánh an toàn. Nhà khoa học Isaac Newton (Anh) nghĩ về trọng lực khi thấy quả táo rơi. Kỹ sư phải tính trọng lực khi xây cầu và nhà cao tầng."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What pulls things down?\" / \"Why does a parachute fall slowly?\" Video búa và lông chim trên Mặt Trăng rất ngắn – xem cùng Andy và hỏi \"Which one will land first?\" Với Amy: hát bài up and down và làm động tác theo.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Gravity",
+        "q": "Dr Binocs gravity for kids"
+      },
+      {
+        "label": "SciShow Kids: Why do things fall?",
+        "q": "SciShow Kids gravity why things fall"
+      },
+      {
+        "label": "Hammer and feather on the Moon (Apollo 15)",
+        "q": "Apollo 15 hammer feather drop moon"
+      },
+      {
+        "label": "Bài hát Up and Down (cho Amy)",
+        "q": "up and down song for kids Super Simple"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I dropped the toy with a parachute, it fell slowly.",
+      "The ball fell faster than the paper because the air pushed on the paper.",
+      "Gravity can pull everything down to the Earth."
+    ],
+    "amy": [
+      "Up, up, up!",
+      "Down, down, down!",
+      "Drop the ball!"
+    ]
+  },
+  "words": [
+    {
+      "id": "gravity",
+      "en": "gravity",
+      "vi": "trọng lực",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"34\" r=\"16\" fill=\"#3b82f6\"/><path d=\"M24 28 q6 -6 10 0 q4 4 8 2\" stroke=\"#22c55e\" stroke-width=\"4\" fill=\"none\"/><g stroke=\"#ef4444\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M32 2 v10 M28 8 l4 4 l4 -4\"/><path d=\"M2 34 h10 M8 30 l4 4 l-4 4\"/><path d=\"M62 34 h-10 M56 30 l-4 4 l4 4\"/></g></svg>",
+      "level": "andy",
+      "def": "A force that pulls things towards the Earth.",
+      "ex": "Gravity pulls the ball down."
+    },
+    {
+      "id": "fall",
+      "en": "fall",
+      "vi": "rơi, ngã",
+      "pic": "🍂",
+      "level": "both",
+      "def": "Go down to the ground.",
+      "ex": "The leaves fall from the tree."
+    },
+    {
+      "id": "drop",
+      "en": "drop",
+      "vi": "thả rơi, làm rơi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 10 h22 a6 6 0 0 1 0 12 h-22 z\" fill=\"#fcd9b6\"/><path d=\"M18 22 v6 M24 22 v6 M30 22 v6\" stroke=\"#fcd9b6\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"26\" cy=\"50\" r=\"9\" fill=\"#ef4444\"/><path d=\"M14 34 v6 M38 34 v6\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M50 22 v24 M45 40 l5 6 l5 -6\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "both",
+      "def": "Let something go so it falls.",
+      "ex": "Drop the ball! Down it goes!"
+    },
+    {
+      "id": "pull",
+      "en": "pull",
+      "vi": "kéo",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"16\" r=\"9\" fill=\"#f59e0b\"/><rect x=\"4\" y=\"50\" width=\"56\" height=\"10\" fill=\"#16a34a\"/><path d=\"M32 28 v18 M26 40 l6 6 l6 -6\" stroke=\"#ef4444\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Move something towards you. Gravity pulls things down.",
+      "ex": "Gravity pulls everything towards the Earth."
+    },
+    {
+      "id": "heavy",
+      "en": "heavy",
+      "vi": "nặng",
+      "pic": "🐘",
+      "level": "andy",
+      "def": "Hard to lift. It weighs a lot.",
+      "ex": "The stone is heavier than the feather."
+    },
+    {
+      "id": "light",
+      "en": "light",
+      "vi": "nhẹ",
+      "pic": "🪶",
+      "level": "andy",
+      "def": "Easy to lift. It does not weigh much.",
+      "ex": "A feather is very light."
+    },
+    {
+      "id": "air",
+      "en": "air",
+      "vi": "không khí",
+      "pic": "💨",
+      "level": "andy",
+      "def": "What we breathe. It is all around us, and it pushes on falling things.",
+      "ex": "Air pushes up on the parachute."
+    },
+    {
+      "id": "parachute",
+      "en": "parachute",
+      "vi": "cái dù (nhảy dù)",
+      "pic": "🪂",
+      "level": "andy",
+      "def": "A big piece of cloth that catches air so you fall slowly.",
+      "ex": "The parachute helped my toy land slowly."
+    },
+    {
+      "id": "slow",
+      "en": "slow",
+      "vi": "chậm",
+      "pic": "🐢",
+      "level": "andy",
+      "def": "Not fast. It takes a long time.",
+      "ex": "The parachute fell slowly."
+    },
+    {
+      "id": "fast",
+      "en": "fast",
+      "vi": "nhanh",
+      "pic": "🐆",
+      "level": "andy",
+      "def": "Moving very quickly.",
+      "ex": "The ball fell fast."
+    },
+    {
+      "id": "land",
+      "en": "land",
+      "vi": "hạ cánh, chạm đất",
+      "pic": "🛬",
+      "level": "andy",
+      "def": "Come down and touch the ground.",
+      "ex": "My toy landed softly on the floor."
+    },
+    {
+      "id": "up",
+      "en": "up",
+      "vi": "lên trên",
+      "pic": "⬆️",
+      "level": "amy",
+      "def": "To a higher place.",
+      "ex": "Throw the ball up!"
+    },
+    {
+      "id": "down",
+      "en": "down",
+      "vi": "xuống dưới",
+      "pic": "⬇️",
+      "level": "amy",
+      "def": "To a lower place.",
+      "ex": "The ball comes down."
+    },
+    {
+      "id": "ball",
+      "en": "ball",
+      "vi": "quả bóng",
+      "pic": "⚽",
+      "level": "amy",
+      "def": "A round toy. It can roll and bounce.",
+      "ex": "Up goes the ball, down comes the ball!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "What goes up must come down",
+      "paras": [
+        "Throw a ball up. It comes down! Gravity is a pull. It pulls everything towards the Earth.",
+        "Drop a heavy ball and a light ball at the same time. They land at almost the same time!",
+        "Now drop a flat paper. It falls slowly because the air pushes on it.",
+        "A parachute catches lots of air, so it is slow. Without it, the toy falls fast."
+      ],
+      "fact": "Science fact: In 1971, astronaut David Scott dropped a hammer and a feather on the Moon. There is no air there, so they landed at the same time!"
+    },
+    "amy": {
+      "title": "Up and down",
+      "paras": [
+        "This is a ball.",
+        "Up goes the ball!",
+        "Down comes the ball.",
+        "Drop! It falls."
+      ],
+      "fact": "Ba mẹ tung bóng và thả đồ chơi mềm cho Amy xem, mỗi lần hô \"Up!\" khi đưa lên và \"Down!\" khi rơi xuống; để Amy tự thả và nói \"Drop!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Gravity pulls things towards Earth; a parachute falls slowly and a toy without one falls fast\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Gravity pulls things down</text><circle cx=\"85\" cy=\"122\" r=\"50\" fill=\"#3b82f6\"/><path d=\"M55 100 q15 -14 30 -4 q12 8 24 0 M60 140 q14 10 30 2\" stroke=\"#22c55e\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><g stroke=\"#ef4444\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M85 38 v26 M79 57 l6 7 l6 -7\"/><path d=\"M8 122 h22 M23 116 l7 6 l-7 6\"/><path d=\"M162 122 h-22 M147 116 l-7 6 l7 6\"/></g><text x=\"85\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Earth</text><text x=\"85\" y=\"208\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">Gravity pulls everything</text><text x=\"85\" y=\"221\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">towards the centre</text><line x1=\"182\" y1=\"190\" x2=\"332\" y2=\"190\" stroke=\"#16a34a\" stroke-width=\"4\"/><path d=\"M188 78 Q215 42 242 78 Z\" fill=\"#f97316\"/><path d=\"M188 78 L208 108 M242 78 L222 108\" stroke=\"#475569\" stroke-width=\"1.5\"/><rect x=\"206\" y=\"108\" width=\"18\" height=\"14\" rx=\"2\" fill=\"#a855f7\"/><path d=\"M215 130 v40 M209 163 l6 7 l6 -7\" stroke=\"#64748b\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"4 4\"/><circle cx=\"292\" cy=\"172\" r=\"12\" fill=\"#ef4444\"/><path d=\"M286 70 v80 M298 70 v80\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6 3\"/><text x=\"215\" y=\"34\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#c2410c\">air pushes up: slow</text><text x=\"212\" y=\"207\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">parachute</text><text x=\"212\" y=\"221\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">slow</text><text x=\"296\" y=\"207\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">no parachute</text><text x=\"296\" y=\"221\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">fast</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: drop a flat paper and a crumpled paper at the same time. Which one lands first? Guess first!",
+      "Compare: which parachute falls more slowly – a big one or a small one?",
+      "Explain: why do astronauts use a parachute when they come back to Earth? Because …"
+    ],
+    "amy": [
+      "Drop the ball! Where did it go – up or down?",
+      "Feather or ball? Which one is slow?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "ball",
+          "up",
+          "down",
+          "fall",
+          "drop"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the balls!",
+        "vi": "Chạm vỡ bong bóng có quả bóng",
+        "target": "ball",
+        "others": [
+          "⬆️",
+          "⬇️",
+          "🪶",
+          "🍂",
+          "🪂"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "ball",
+          "up",
+          "down",
+          "fall"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Up in the sky or down on the ground?",
+        "vi": "Kéo hình vào giỏ TRÊN TRỜI hoặc DƯỚI ĐẤT",
+        "cats": [
+          {
+            "id": "up",
+            "label": "up",
+            "pic": "⬆️"
+          },
+          {
+            "id": "down",
+            "label": "down",
+            "pic": "⬇️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐦",
+            "label": "bird",
+            "cat": "up"
+          },
+          {
+            "pic": "✈️",
+            "label": "plane",
+            "cat": "up"
+          },
+          {
+            "pic": "🎈",
+            "label": "balloon",
+            "cat": "up"
+          },
+          {
+            "pic": "🐶",
+            "label": "dog",
+            "cat": "down"
+          },
+          {
+            "pic": "🌷",
+            "label": "flower",
+            "cat": "down"
+          },
+          {
+            "pic": "🚗",
+            "label": "car",
+            "cat": "down"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "⬆️",
+            "say": "Hands up! Stretch up high!"
+          },
+          {
+            "pic": "⬇️",
+            "say": "Hands down! Touch the floor!"
+          },
+          {
+            "pic": "🍂",
+            "say": "Fall down slowly like a leaf!"
+          },
+          {
+            "pic": "⚽",
+            "say": "Drop the ball! Pick it up!"
+          },
+          {
+            "pic": "🪂",
+            "say": "Float down like a parachute!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "gravity",
+          "fall",
+          "drop",
+          "pull",
+          "heavy",
+          "light",
+          "air",
+          "parachute",
+          "slow",
+          "fast",
+          "land"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a parachute",
+        "vi": "Chạm theo đúng thứ tự làm dù",
+        "steps": [
+          {
+            "pic": "✂️",
+            "t": "A grown-up cuts a square from a plastic bag."
+          },
+          {
+            "pic": "🧵",
+            "t": "Tie a piece of string to each corner."
+          },
+          {
+            "pic": "🥤",
+            "t": "Tape the strings to a paper cup."
+          },
+          {
+            "pic": "🧸",
+            "t": "Put a small toy in the cup."
+          },
+          {
+            "pic": "🙌",
+            "t": "Hold it up high and drop it."
+          },
+          {
+            "pic": "⏱️",
+            "t": "Count the seconds until it lands."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "___ pulls everything towards the Earth.",
+            "a": "gravity"
+          },
+          {
+            "s": "A ___ catches air, so the toy falls slowly.",
+            "a": "parachute"
+          },
+          {
+            "s": "The ___ pushes up on the flat paper.",
+            "a": "air"
+          },
+          {
+            "s": "A feather is very ___ .",
+            "a": "light"
+          },
+          {
+            "s": "The toy without a parachute fell very ___ .",
+            "a": "fast"
+          },
+          {
+            "s": "___ the ball and watch it fall.",
+            "a": "drop"
+          },
+          {
+            "s": "The elephant is ___ .",
+            "a": "heavy"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Engineer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Gravity pulls things towards the Earth.",
+            "a": true,
+            "why": "That is why things fall down, not up."
+          },
+          {
+            "s": "A flat paper falls faster than a crumpled paper.",
+            "a": false,
+            "why": "The flat paper catches more air, so it falls slowly."
+          },
+          {
+            "s": "A parachute falls slowly because it catches lots of air.",
+            "a": true,
+            "why": "The air pushes up on the big parachute."
+          },
+          {
+            "s": "On the Moon, a hammer and a feather land at the same time.",
+            "a": true,
+            "why": "There is no air on the Moon to slow the feather."
+          },
+          {
+            "s": "There is no gravity on Earth.",
+            "a": false,
+            "why": "Gravity is everywhere on Earth. It keeps us on the ground."
+          },
+          {
+            "s": "A heavy ball and a light ball dropped together land at almost the same time.",
+            "a": true,
+            "why": "Gravity makes them fall at the same speed. Air slows them only a little."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Fast or slow fall?",
+        "vi": "Vật này rơi nhanh hay rơi chậm?",
+        "cats": [
+          {
+            "id": "fast",
+            "label": "falls fast",
+            "pic": "🐆"
+          },
+          {
+            "id": "slow",
+            "label": "falls slowly",
+            "pic": "🐢"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🪨",
+            "label": "stone",
+            "cat": "fast"
+          },
+          {
+            "pic": "⚽",
+            "label": "ball",
+            "cat": "fast"
+          },
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "fast"
+          },
+          {
+            "pic": "🔑",
+            "label": "key",
+            "cat": "fast"
+          },
+          {
+            "pic": "🪶",
+            "label": "feather",
+            "cat": "slow"
+          },
+          {
+            "pic": "🪂",
+            "label": "parachute",
+            "cat": "slow"
+          },
+          {
+            "pic": "🍃",
+            "label": "leaf",
+            "cat": "slow"
+          },
+          {
+            "pic": "🫧",
+            "label": "bubble",
+            "cat": "slow"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "gravity",
+          "parachute",
+          "heavy",
+          "light",
+          "slow",
+          "fast"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "fall",
+          "drop",
+          "pull",
+          "heavy",
+          "light",
+          "air",
+          "slow",
+          "fast"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Paper-cup parachute challenge",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30 phút",
+    "materials": [
+      "1 túi nilon mỏng (túi đựng đồ) – ba mẹ cắt sẵn 1 hình vuông 30 × 30 cm và 1 hình vuông 15 × 15 cm",
+      "4–8 đoạn dây/chỉ len dài khoảng 30 cm",
+      "2 ly giấy nhỏ, băng keo, kéo (ba mẹ dùng)",
+      "2 đồ chơi nhỏ giống nhau (hoặc 2 cục tẩy)",
+      "Đồng hồ bấm giờ trên điện thoại, giấy và bút ghi kết quả",
+      "(Mở rộng) 1 quả trứng luộc chín và vài miếng bìa, giấy vụn để làm hộp bảo vệ"
+    ],
+    "steps": [
+      {
+        "en": "Tie a string to each corner of the big plastic square.",
+        "vi": "Buộc 4 sợi dây vào 4 góc tấm nilon lớn."
+      },
+      {
+        "en": "Tape the 4 strings to a paper cup and put a toy inside.",
+        "vi": "Dán 4 đầu dây vào ly giấy, bỏ đồ chơi vào ly."
+      },
+      {
+        "en": "Make a second parachute with the small square.",
+        "vi": "Làm cái dù thứ hai bằng tấm nilon nhỏ."
+      },
+      {
+        "en": "Predict: which one will fall more slowly? Then a grown-up drops each one from the same height.",
+        "vi": "Đoán xem dù nào rơi chậm hơn, rồi ba mẹ đứng thả từng dù ở cùng một độ cao."
+      },
+      {
+        "en": "Time each drop 3 times. Then drop a cup with no parachute and compare.",
+        "vi": "Bấm giờ mỗi dù 3 lần; sau đó thả ly không có dù để so sánh."
+      },
+      {
+        "en": "Extension: wrap a boiled egg in card and paper, and drop it. Is it safe?",
+        "vi": "Mở rộng: bọc trứng luộc bằng bìa và giấy vụn rồi thả – trứng có nứt không?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 3 dòng (dù lớn / dù nhỏ / không dù) × 3 lần thả, ghi số giây (ví dụ 2,5 giây). Tìm lần chậm nhất của mỗi loại và so sánh: dù lớn chậm hơn không dù bao nhiêu giây? Đo độ cao nơi thả bằng thước dây và ghi lại (cm).",
+    "amyExtra": "Amy: bỏ đồ chơi vào ly, đếm ngược \"three, two, one… drop!\" cùng anh, nhìn dù rơi và nói \"Down, down, down!\"; nhặt dù lên và nói \"Up!\".",
+    "phrases": [
+      "The big parachute fell in ___ seconds.",
+      "The cup with no parachute fell ___ than the cup with a parachute.",
+      "The parachute was slow because ___ ."
+    ],
+    "safety": "Ba mẹ cắt túi nilon và dây; cất túi nilon ngay sau khi chơi – không để Amy trùm túi lên đầu hoặc quấn dây quanh cổ. Ba mẹ là người thả dù: đứng trên sàn và giơ tay cao, hoặc đứng ở cầu thang có lan can chắc chắn; trẻ không trèo lên ghế, bàn hay ban công. Trứng phải luộc chín.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about gravity.",
+      "Gravity is a pull, and it pulls everything towards the Earth.",
+      "When I throw a ball up, gravity pulls it down.",
+      "A heavy ball and a light ball land at almost the same time.",
+      "A flat paper falls slowly because the air pushes on it.",
+      "I made two parachutes from a plastic bag, strings and paper cups.",
+      "The big parachute was slower than the small parachute, and the cup with no parachute fell fast.",
+      "Astronauts use parachutes to land safely on Earth.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about up and down.",
+      "I throw my ball up.",
+      "The ball falls down.",
+      "Drop! Down, down, down!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai / Next: Vaccines: Training the body (Little Doctor) — phòng khám giả vờ, sổ tiêm chủng và huy hiệu dũng cảm",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,651 @@
+{
+  "date": "2027-01-06",
+  "dayLabel": "Thứ Tư · 06/01/2027",
+  "strand": "Review & Science Show",
+  "topic": "Review day 3: Science show",
+  "topicVi": "Ngày ôn tập 3: Trình diễn khoa học",
+  "session": "1 buổi",
+  "bigQuestion": "What was your favourite discovery this time?",
+  "bigQuestionVi": "Phát hiện nào con thích nhất trong đợt học vừa rồi?",
+  "clil": {
+    "content": "Ôn lại 9 chủ đề (28/12–05/01): tế bào máu (hồng cầu mang oxy, bạch cầu chống vi trùng, tiểu cầu làm đông máu); cuộc sống trên trạm vũ trụ (phi hành gia lơ lửng, ăn bằng túi, ngủ trong túi ngủ); hệ miễn dịch (sốt, chất nhầy, bạch cầu bảo vệ cơ thể); trọng lực (kéo mọi vật xuống, dù làm rơi chậm); vắc-xin (\"tập luyện\" cho cơ thể nhận ra mầm bệnh); sao chổi, tiểu hành tinh, sao băng (đá và băng, miệng hố); sốt và nhiệt kế (37°C bình thường, từ 38°C là sốt); đá và khoáng vật (cứng/mềm, tinh thể muối); sơ cứu vết đứt (báo người lớn, rửa nước sạch, dán băng).",
+    "communication": "My favourite experiment was … because … / First, I … Then, I … Finally, I … / I predicted … and I found that … / The … was faster/slower/harder/hotter than the …",
+    "cognition": "Nhớ lại và chọn thí nghiệm yêu thích; dự đoán – làm lại – so sánh với lần trước; trình bày theo thứ tự First / Then / Finally; giải thích bằng because; phân loại từ vựng theo chủ đề (cơ thể / không gian – Trái Đất); trả lời đố vui đúng/sai trộn tất cả chủ đề.",
+    "culture": "Nhà khoa học thật luôn làm lại thí nghiệm để kiểm tra kết quả và chia sẻ cho mọi người – giống hội chợ khoa học ở trường. Hôm nay cả nhà là khán giả: ông bà, ba mẹ vỗ tay và đặt 1 câu hỏi cho \"nhà khoa học nhí\"; con cúi chào như một nhà khoa học thật."
+  },
+  "video": {
+    "note": "Ba mẹ cho các con chọn 1 chủ đề yêu thích, bấm ô tìm kiếm và chọn 1 video 3–6 phút (có thể xem lại video cũ). Lần 2 dừng lại hỏi: \"What do you remember about this?\" / \"Which experiment did we do for this topic?\" Với Amy: hát và nhảy theo bài hát tên lửa.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Blood cells",
+        "q": "Dr Binocs blood cells for kids"
+      },
+      {
+        "label": "SciShow Kids: Life in space",
+        "q": "SciShow Kids how astronauts live in space"
+      },
+      {
+        "label": "Nat Geo Kids: Comets and asteroids",
+        "q": "National Geographic Kids comets asteroids meteors"
+      },
+      {
+        "label": "Bài hát tên lửa (cho Amy)",
+        "q": "Zoom Zoom Zoom we're going to the moon song kids"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My favourite experiment was the crater test because the big ball made the biggest crater.",
+      "When we dropped the parachute, it fell more slowly than the toy.",
+      "First, I put a plaster in my kit. Then, I cleaned the banana cut. Finally, I covered it."
+    ],
+    "amy": [
+      "Whoosh! A rocket!",
+      "Drop the ball!",
+      "Look at my show!"
+    ]
+  },
+  "words": [
+    {
+      "id": "platelet",
+      "en": "platelet",
+      "vi": "tiểu cầu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"18\" cy=\"22\" r=\"10\" fill=\"#dc2626\"/><circle cx=\"18\" cy=\"22\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"44\" cy=\"42\" r=\"10\" fill=\"#dc2626\"/><circle cx=\"44\" cy=\"42\" r=\"4\" fill=\"#b91c1c\"/><path d=\"M34 14 l6 -2 l3 5 l-5 4 l-5 -2 Z\" fill=\"#c084fc\"/><path d=\"M12 44 l5 -3 l4 4 l-4 4 l-5 -1 Z\" fill=\"#c084fc\"/><path d=\"M44 24 l4 -1 l2 4 l-4 2 Z\" fill=\"#c084fc\"/></svg>",
+      "level": "andy",
+      "def": "A tiny piece in your blood that stops bleeding and helps make a scab.",
+      "ex": "Platelets make a scab on my cut."
+    },
+    {
+      "id": "whitebloodcell",
+      "en": "white blood cell",
+      "vi": "bạch cầu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"22\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"2.5\"/><path d=\"M22 30 q4 -10 10 -4 q6 -8 10 2 q2 8 -6 8 q-6 6 -10 0 q-6 0 -4 -6 Z\" fill=\"#a78bfa\"/><circle cx=\"54\" cy=\"12\" r=\"5\" fill=\"#22c55e\"/><path d=\"M50 8 l-3 -3 M58 8 l3 -3 M54 18 v3\" stroke=\"#15803d\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "def": "A blood cell that finds and fights germs.",
+      "ex": "White blood cells are my body's soldiers."
+    },
+    {
+      "id": "astronaut",
+      "en": "astronaut",
+      "vi": "phi hành gia",
+      "pic": "🧑‍🚀",
+      "level": "andy",
+      "def": "A person who travels into space.",
+      "ex": "The astronaut sleeps in a sleeping bag on the wall."
+    },
+    {
+      "id": "gravity",
+      "en": "gravity",
+      "vi": "trọng lực",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"50\" r=\"12\" fill=\"#3b82f6\"/><path d=\"M28 44 q4 -4 8 0 q-2 4 -6 4 Z\" fill=\"#22c55e\"/><circle cx=\"32\" cy=\"10\" r=\"6\" fill=\"#f97316\"/><path d=\"M32 18 v14 M27 27 l5 5 l5 -5\" stroke=\"#dc2626\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "The pull that makes things fall down to Earth.",
+      "ex": "Gravity pulls the ball down."
+    },
+    {
+      "id": "parachute",
+      "en": "parachute",
+      "vi": "cái dù",
+      "pic": "🪂",
+      "level": "andy",
+      "def": "A big cloth that catches air and makes things fall slowly.",
+      "ex": "My paper parachute fell slowly."
+    },
+    {
+      "id": "vaccine",
+      "en": "vaccine",
+      "vi": "vắc-xin",
+      "pic": "💉",
+      "level": "andy",
+      "def": "Medicine that trains your body to fight a disease before you get it.",
+      "ex": "The vaccine helps protect me from measles."
+    },
+    {
+      "id": "comet",
+      "en": "comet",
+      "vi": "sao chổi",
+      "pic": "☄️",
+      "level": "andy",
+      "def": "A big ball of ice and dust in space. It gets a tail near the Sun.",
+      "ex": "A comet has a long, bright tail."
+    },
+    {
+      "id": "crater",
+      "en": "crater",
+      "vi": "miệng hố (thiên thạch)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"26\" fill=\"#cbd5e1\"/><ellipse cx=\"24\" cy=\"24\" rx=\"8\" ry=\"6\" fill=\"#94a3b8\" stroke=\"#64748b\" stroke-width=\"1.5\"/><ellipse cx=\"40\" cy=\"40\" rx=\"10\" ry=\"7\" fill=\"#94a3b8\" stroke=\"#64748b\" stroke-width=\"1.5\"/><ellipse cx=\"42\" cy=\"20\" rx=\"4\" ry=\"3\" fill=\"#94a3b8\"/></svg>",
+      "level": "andy",
+      "def": "A round hole made when a space rock hits the ground.",
+      "ex": "The Moon has lots of craters."
+    },
+    {
+      "id": "fever",
+      "en": "fever",
+      "vi": "sốt",
+      "pic": "🤒",
+      "level": "andy",
+      "def": "When your body is hotter than normal, about 38 °C or more.",
+      "ex": "I had a fever, so I rested in bed."
+    },
+    {
+      "id": "thermometer",
+      "en": "thermometer",
+      "vi": "nhiệt kế",
+      "pic": "🌡️",
+      "level": "andy",
+      "def": "A tool that measures how hot or cold something is.",
+      "ex": "The thermometer says 37 degrees."
+    },
+    {
+      "id": "crystal",
+      "en": "crystal",
+      "vi": "tinh thể",
+      "pic": "💎",
+      "level": "andy",
+      "def": "A mineral with flat, shiny sides.",
+      "ex": "My salt crystals look like cubes."
+    },
+    {
+      "id": "scab",
+      "en": "scab",
+      "vi": "vảy (vết thương)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"18\" width=\"52\" height=\"28\" rx=\"14\" fill=\"#fcd9b6\" stroke=\"#d6a77a\" stroke-width=\"2\"/><path d=\"M20 30 Q26 26 34 29 Q42 31 44 34 Q36 37 28 35 Q20 34 20 30 Z\" fill=\"#7f1d1d\"/></svg>",
+      "level": "andy",
+      "def": "A hard, dark cover that grows on a cut while it heals.",
+      "ex": "Don't pick your scab!"
+    },
+    {
+      "id": "rocket",
+      "en": "rocket",
+      "vi": "tên lửa",
+      "pic": "🚀",
+      "level": "amy",
+      "def": "It flies up into space.",
+      "ex": "Whoosh! The rocket goes up!"
+    },
+    {
+      "id": "soap",
+      "en": "soap",
+      "vi": "xà phòng",
+      "pic": "🧼",
+      "level": "amy",
+      "def": "We wash our hands with it.",
+      "ex": "Wash your hands with soap."
+    },
+    {
+      "id": "ball",
+      "en": "ball",
+      "vi": "quả bóng",
+      "pic": "⚽",
+      "level": "amy",
+      "def": "A round toy. It falls down when you drop it.",
+      "ex": "Drop the ball! It falls down."
+    },
+    {
+      "id": "nurse",
+      "en": "nurse",
+      "vi": "y tá",
+      "pic": "🧑‍⚕️",
+      "level": "amy",
+      "def": "She or he helps the doctor and looks after sick people.",
+      "ex": "The nurse is kind."
+    },
+    {
+      "id": "star",
+      "en": "star",
+      "vi": "ngôi sao",
+      "pic": "⭐",
+      "level": "amy",
+      "def": "A tiny bright light in the night sky.",
+      "ex": "I see a star in the sky."
+    },
+    {
+      "id": "plaster",
+      "en": "plaster",
+      "vi": "băng cá nhân",
+      "pic": "🩹",
+      "level": "amy",
+      "def": "A small sticky strip for a little cut.",
+      "ex": "A plaster on my knee!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "What we learnt this time",
+      "paras": [
+        "White blood cells fight germs, and platelets make a scab. In the space station, astronauts float.",
+        "Our immune system defends our body. Gravity pulls things down, but a parachute falls slowly.",
+        "A vaccine trains the body. A comet is made of ice and dust, and space rocks make craters.",
+        "A thermometer shows a fever at 38 degrees. Salt makes crystals. A plaster covers a clean cut."
+      ],
+      "fact": "Science fact: Real scientists repeat their experiments many times to check that the results are right – just like you today!"
+    },
+    "amy": {
+      "title": "My science show",
+      "paras": [
+        "Whoosh! A rocket!",
+        "The ball falls down.",
+        "I wash my hands with soap.",
+        "Look at my show!"
+      ],
+      "fact": "Ba mẹ đưa các đồ vật quen (tên lửa đồ chơi, quả bóng, xà phòng, băng cá nhân…) và hỏi \"What's this?\" – Amy gọi tên và làm động tác. Khen con bằng tiếng Anh: \"Well done, scientist!\""
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Nine topics we learnt: blood cells, life in space, immune system, gravity, vaccines, comets, fever, rocks, first aid\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eef2ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#312e81\">What we learnt this time: 9 topics</text><path d=\"M120 34 V222 M220 34 V222 M14 97 H326 M14 160 H326\" stroke=\"#c7d2fe\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"67\" cy=\"50\" r=\"11\" fill=\"#dc2626\"/><text x=\"67\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">1</text><text x=\"67\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#dc2626\">Blood cells</text><text x=\"67\" y=\"89\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">red & white cells</text><circle cx=\"170\" cy=\"50\" r=\"11\" fill=\"#4f46e5\"/><text x=\"170\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">2</text><text x=\"170\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#4f46e5\">Life in space</text><text x=\"170\" y=\"89\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">astronauts float</text><circle cx=\"273\" cy=\"50\" r=\"11\" fill=\"#16a34a\"/><text x=\"273\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">3</text><text x=\"273\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#16a34a\">Immune system</text><text x=\"273\" y=\"89\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">fights germs</text><circle cx=\"67\" cy=\"113\" r=\"11\" fill=\"#ea580c\"/><text x=\"67\" y=\"117\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">4</text><text x=\"67\" y=\"139\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ea580c\">Gravity</text><text x=\"67\" y=\"152\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">pulls things down</text><circle cx=\"170\" cy=\"113\" r=\"11\" fill=\"#0891b2\"/><text x=\"170\" y=\"117\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">5</text><text x=\"170\" y=\"139\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0891b2\">Vaccines</text><text x=\"170\" y=\"152\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">train the body</text><circle cx=\"273\" cy=\"113\" r=\"11\" fill=\"#7c3aed\"/><text x=\"273\" y=\"117\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">6</text><text x=\"273\" y=\"139\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c3aed\">Comets</text><text x=\"273\" y=\"152\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">icy, with a tail</text><circle cx=\"67\" cy=\"176\" r=\"11\" fill=\"#e11d48\"/><text x=\"67\" y=\"180\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">7</text><text x=\"67\" y=\"202\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#e11d48\">Fever</text><text x=\"67\" y=\"215\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">38°C or more</text><circle cx=\"170\" cy=\"176\" r=\"11\" fill=\"#78716c\"/><text x=\"170\" y=\"180\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">8</text><text x=\"170\" y=\"202\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78716c\">Rocks</text><text x=\"170\" y=\"215\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">made of minerals</text><circle cx=\"273\" cy=\"176\" r=\"11\" fill=\"#15803d\"/><text x=\"273\" y=\"180\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">9</text><text x=\"273\" y=\"202\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">First aid</text><text x=\"273\" y=\"215\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">clean and cover</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you do your favourite experiment again, will you get the same result? Guess first, then test!",
+      "Compare: which topic was the most surprising – blood cells, comets or salt crystals? Why?",
+      "Explain: how do white blood cells, vaccines and a clean plaster all help us fight germs? Because …"
+    ],
+    "amy": [
+      "Rocket or ball? Which one goes to space?",
+      "Show me your favourite! What is it?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "rocket",
+          "soap",
+          "ball",
+          "nurse",
+          "star",
+          "plaster"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the rockets!",
+        "vi": "Chạm vỡ bong bóng có tên lửa",
+        "target": "rocket",
+        "others": [
+          "⭐",
+          "⚽",
+          "🧼",
+          "🩹",
+          "🌙"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "rocket",
+          "star",
+          "ball",
+          "plaster"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sky or doctor?",
+        "vi": "Kéo hình vào giỏ BẦU TRỜI – VŨ TRỤ hoặc BÁC SĨ",
+        "cats": [
+          {
+            "id": "sky",
+            "label": "sky and space",
+            "pic": "🌌"
+          },
+          {
+            "id": "doctor",
+            "label": "doctor",
+            "pic": "🩺"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🚀",
+            "label": "rocket",
+            "cat": "sky"
+          },
+          {
+            "pic": "⭐",
+            "label": "star",
+            "cat": "sky"
+          },
+          {
+            "pic": "☄️",
+            "label": "comet",
+            "cat": "sky"
+          },
+          {
+            "pic": "🩹",
+            "label": "plaster",
+            "cat": "doctor"
+          },
+          {
+            "pic": "🌡️",
+            "label": "thermometer",
+            "cat": "doctor"
+          },
+          {
+            "pic": "💉",
+            "label": "injection",
+            "cat": "doctor"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🚀",
+            "say": "3, 2, 1… Blast off! Jump up!"
+          },
+          {
+            "pic": "🧑‍🚀",
+            "say": "Float like an astronaut!"
+          },
+          {
+            "pic": "⚽",
+            "say": "Drop the ball! It falls down!"
+          },
+          {
+            "pic": "🧼",
+            "say": "Wash your hands with soap!"
+          },
+          {
+            "pic": "💪",
+            "say": "Be brave! Show your arm!"
+          },
+          {
+            "pic": "🙇",
+            "say": "Take a bow! Well done!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "platelet",
+          "whitebloodcell",
+          "astronaut",
+          "gravity",
+          "parachute",
+          "vaccine",
+          "comet",
+          "crater",
+          "fever",
+          "thermometer",
+          "crystal",
+          "scab"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Be a scientist",
+        "vi": "Chạm theo đúng thứ tự của một nhà khoa học",
+        "steps": [
+          {
+            "pic": "❓",
+            "t": "Ask a question."
+          },
+          {
+            "pic": "🤔",
+            "t": "Make a prediction."
+          },
+          {
+            "pic": "🧪",
+            "t": "Do the experiment."
+          },
+          {
+            "pic": "📏",
+            "t": "Measure and write the results."
+          },
+          {
+            "pic": "💡",
+            "t": "Explain what happened with because."
+          },
+          {
+            "pic": "🎤",
+            "t": "Share it with your audience."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ helps make a scab.",
+            "a": "platelet"
+          },
+          {
+            "s": "___ pulls things down to Earth.",
+            "a": "gravity"
+          },
+          {
+            "s": "A ___ makes the toy fall slowly.",
+            "a": "parachute"
+          },
+          {
+            "s": "A ___ has a long tail near the Sun.",
+            "a": "comet"
+          },
+          {
+            "s": "Space rocks make a ___ on the Moon.",
+            "a": "crater"
+          },
+          {
+            "s": "A ___ tells us our temperature.",
+            "a": "thermometer"
+          },
+          {
+            "s": "Don't pick your ___ !",
+            "a": "scab"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Science quiz",
+        "vi": "Đúng hay sai? (trộn tất cả chủ đề)",
+        "items": [
+          {
+            "s": "Platelets help make a scab.",
+            "a": true,
+            "why": "They stick together to stop bleeding."
+          },
+          {
+            "s": "Astronauts float in the space station.",
+            "a": true,
+            "why": "The station is falling around Earth all the time, so they feel weightless."
+          },
+          {
+            "s": "A vaccine gives you the disease to make you very ill.",
+            "a": false,
+            "why": "It trains your body to know the germ, so you don't get very ill."
+          },
+          {
+            "s": "A comet gets a tail when it comes near the Sun.",
+            "a": true,
+            "why": "The Sun heats the ice, and gas and dust stream away."
+          },
+          {
+            "s": "Normal body temperature is about 40 degrees.",
+            "a": false,
+            "why": "It is about 37 degrees. 38 or more is a fever."
+          },
+          {
+            "s": "Salt is a mineral that can make crystals.",
+            "a": true,
+            "why": "When salt water dries, cube-shaped crystals grow."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Body or space?",
+        "vi": "Từ này thuộc chủ đề cơ thể (Little Doctor) hay không gian (Space Explorer)?",
+        "cats": [
+          {
+            "id": "body",
+            "label": "my body",
+            "pic": "🩺"
+          },
+          {
+            "id": "space",
+            "label": "space",
+            "pic": "🚀"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🩸",
+            "label": "platelet",
+            "cat": "body"
+          },
+          {
+            "pic": "🦠",
+            "label": "white blood cell fights germs",
+            "cat": "body"
+          },
+          {
+            "pic": "💉",
+            "label": "vaccine",
+            "cat": "body"
+          },
+          {
+            "pic": "🤒",
+            "label": "fever",
+            "cat": "body"
+          },
+          {
+            "pic": "🧑‍🚀",
+            "label": "astronaut",
+            "cat": "space"
+          },
+          {
+            "pic": "☄️",
+            "label": "comet",
+            "cat": "space"
+          },
+          {
+            "pic": "🛰️",
+            "label": "space station",
+            "cat": "space"
+          },
+          {
+            "pic": "🌠",
+            "label": "meteor",
+            "cat": "space"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "platelet",
+          "astronaut",
+          "parachute",
+          "comet",
+          "crater",
+          "crystal"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "comet",
+          "fever",
+          "scab",
+          "crater",
+          "gravity",
+          "vaccine",
+          "crystal",
+          "astronaut"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Science show",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–40 phút",
+    "materials": [
+      "Đồ dùng của thí nghiệm mà con chọn (xem các bài 28/12–05/01)",
+      "Ví dụ: lọ nước + hạt đỏ + kẹo dẻo trắng (máu trong lọ), túi zip + sữa chua + ống hút (đồ ăn phi hành gia), túi nilon + dây + ly giấy (dù), khay bột mì + bi (miệng hố), nhiệt kế + 2 cốc nước (sốt), nước muối + đĩa (tinh thể), hộp sơ cứu + chuối",
+      "1 tờ giấy to làm bảng \"Science show\" và bút màu",
+      "Thước dây hoặc thước kẻ, giấy ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Choose one favourite experiment: blood in a jar, astronaut food pouch, germ-attack game, paper parachute, brave badge clinic, crater test, thermometer cups, salt crystals or banana first aid.",
+        "vi": "Chọn 1 thí nghiệm yêu thích: máu trong lọ, túi đồ ăn phi hành gia, trò chơi tấn công vi trùng, dù giấy, phòng khám và huy hiệu dũng cảm, thử miệng hố, đo nước bằng nhiệt kế, tinh thể muối hoặc sơ cứu quả chuối."
+      },
+      {
+        "en": "Get your materials ready and make a poster with the name of your experiment.",
+        "vi": "Chuẩn bị đồ dùng và làm 1 tấm bảng ghi tên thí nghiệm."
+      },
+      {
+        "en": "Tell the family your question and your prediction.",
+        "vi": "Nói cho cả nhà câu hỏi và dự đoán của con."
+      },
+      {
+        "en": "Do the experiment again. Use First, Then, Finally.",
+        "vi": "Làm lại thí nghiệm, vừa làm vừa nói First, Then, Finally."
+      },
+      {
+        "en": "Show your results and explain why with because.",
+        "vi": "Trình bày kết quả và giải thích bằng because."
+      },
+      {
+        "en": "Ask the audience one quiz question. Take a bow!",
+        "vi": "Đố khán giả 1 câu hỏi. Cúi chào!"
+      }
+    ],
+    "andyExtra": "Andy: làm lại thí nghiệm và đo lại 1 con số (ví dụ: đường kính miệng hố bằng cm, thời gian dù rơi bằng giây, nhiệt độ cốc nước bằng °C, kích thước tinh thể bằng mm). So sánh với lần trước: lớn hơn hay nhỏ hơn bao nhiêu? Ghi vào bảng và vẽ biểu đồ cột đơn giản. Sau đó làm \"quiz master\" đố cả nhà 3 câu đúng/sai.",
+    "amyExtra": "Amy: chọn 1 trò em thích (thả bóng xem rơi, thả dù, dán băng cho gấu bông, bay tên lửa đồ chơi), cầm đồ vật và nói 1–2 từ: \"Rocket! Whoosh!\", \"Drop the ball!\", \"Plaster. Better!\". Cả nhà vỗ tay.",
+    "phrases": [
+      "My favourite experiment is ___ because ___ .",
+      "I predicted ___ , and I found that ___ .",
+      "This time the result was ___ than last time."
+    ],
+    "safety": "Ba mẹ giúp chuẩn bị và trông các con suốt buổi. Nước ấm do ba mẹ pha; dao (rạch chuối) chỉ người lớn dùng. Bi, hạt nhựa, đá nhỏ, kẹo: để xa tầm tay Amy để con không ngậm. Thả dù ở chỗ thấp an toàn, không trèo lên ghế cao hay ban công. Bột mì: làm trên khay, lau sạch sàn tránh trượt.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about all my science topics again, and this is my science show.",
+      "My favourite discovery was craters in space.",
+      "Asteroids and meteorites are space rocks, and when they hit the Moon, they make craters.",
+      "First, I put flour and cocoa in a tray.",
+      "Then, I dropped a small ball and a big ball from the same height.",
+      "Finally, I measured the craters with a ruler.",
+      "The big ball made a bigger crater because it was heavier, and gravity pulled it down.",
+      "I also remember that white blood cells fight germs and platelets make a scab.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about rockets and plasters.",
+      "This is my rocket. Whoosh!",
+      "The ball falls down!",
+      "A plaster for teddy. Better!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Fossils (Earth Scientist) — Hóa thạch: làm hóa thạch bằng bột muối với vỏ ốc và khủng long đồ chơi",
+  "plan": [],
+  "log": []
+}

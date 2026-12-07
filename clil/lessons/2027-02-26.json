@@ -1,0 +1,585 @@
+{
+  "date": "2027-02-26",
+  "dayLabel": "Thứ Sáu · 26/02/2027",
+  "strand": "Little Doctor",
+  "topic": "Hair and nails",
+  "topicVi": "Tóc và móng",
+  "session": "1 buổi",
+  "bigQuestion": "Why do hair and nails keep growing?",
+  "bigQuestionVi": "Vì sao tóc và móng cứ dài ra mãi?",
+  "clil": {
+    "content": "Tóc và móng được làm từ keratin – một chất đạm cứng (giống chất làm nên sừng và lông vũ của động vật). Tóc mọc từ chân tóc (root) nằm trong nang tóc dưới da; móng mọc từ gốc móng (nail root) dưới lớp da ở chân móng. Tế bào mới ở gốc liên tục đẩy phần cũ ra ngoài nên tóc, móng cứ dài ra. Phần tóc và móng ta nhìn thấy là tế bào đã chết, nên cắt không đau. Tóc mọc khoảng 1 cm mỗi tháng; móng tay mọc khoảng 3 mm mỗi tháng, nhanh hơn móng chân. Tóc che nắng cho da đầu, móng bảo vệ đầu ngón tay. Cần chải tóc, gội đầu, cắt móng gọn và rửa sạch dưới móng để không có vi trùng.",
+    "communication": "Hair and nails are made of keratin. / It doesn't hurt when we cut our hair because it is dead. / My hair is curlier than my sister's hair.",
+    "cognition": "Quan sát sợi tóc qua kính lúp và mô tả (dày/mỏng, thẳng/xoăn, màu); so sánh tóc của các thành viên trong nhà; dự đoán móng tay mọc được bao nhiêu mm sau 1 tuần; đo, ghi số liệu và tính chênh lệch; giải thích vì sao cắt tóc không đau.",
+    "culture": "Mỗi người có tóc khác nhau: thẳng, gợn sóng, xoăn; đen, nâu, vàng… và tóc nào cũng đẹp. Ở Việt Nam nhiều người có tóc đen thẳng. Bác sĩ có thể nhìn móng để đoán sức khỏe; nhân viên y tế luôn cắt móng ngắn và rửa tay kỹ để giữ vệ sinh khi chăm sóc bệnh nhân."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What are hair and nails made of?\" / \"Why doesn't it hurt to cut your hair?\" Với Amy: hát bài chải tóc / rửa tay và làm động tác theo.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Why do nails grow?",
+        "q": "Dr Binocs why do nails grow"
+      },
+      {
+        "label": "Peekaboo Kidz: Why does hair grow?",
+        "q": "Peekaboo Kidz why does hair grow"
+      },
+      {
+        "label": "SciShow Kids: Hair and nails",
+        "q": "SciShow Kids hair nails keratin"
+      },
+      {
+        "label": "Bài hát chải tóc (cho Amy)",
+        "q": "This is the way we brush our hair song for kids"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "It doesn't hurt when we cut our hair because the hair is dead.",
+      "My hair is curlier than my sister's hair.",
+      "Last week my nail was 2 mm long, and now it is 3 mm long."
+    ],
+    "amy": [
+      "Comb your hair.",
+      "Clean nails!",
+      "My hair is long."
+    ]
+  },
+  "words": [
+    {
+      "id": "hair",
+      "en": "hair",
+      "vi": "tóc",
+      "pic": "💇",
+      "level": "both",
+      "def": "Thin threads that grow on your head and body.",
+      "ex": "My hair grows about one centimetre every month."
+    },
+    {
+      "id": "nail",
+      "en": "nail",
+      "vi": "móng (tay, chân)",
+      "pic": "💅",
+      "level": "both",
+      "def": "The hard part on the end of your fingers and toes.",
+      "ex": "My nail protects the end of my finger."
+    },
+    {
+      "id": "grow",
+      "en": "grow",
+      "vi": "mọc, lớn lên, dài ra",
+      "pic": "🌱",
+      "level": "andy",
+      "def": "Get bigger or longer.",
+      "ex": "Fingernails grow faster than toenails."
+    },
+    {
+      "id": "cut",
+      "en": "cut",
+      "vi": "cắt",
+      "pic": "✂️",
+      "level": "andy",
+      "def": "Make something shorter with scissors or clippers.",
+      "ex": "Mum cuts my nails every week."
+    },
+    {
+      "id": "keratin",
+      "en": "keratin",
+      "vi": "keratin (chất sừng)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 8 C26 20 2 32 14 44 C22 52 18 56 16 60\" stroke=\"#92400e\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"34\" y=\"14\" width=\"22\" height=\"30\" rx=\"9\" fill=\"#fecdd3\" stroke=\"#e11d48\" stroke-width=\"2\"/><rect x=\"36\" y=\"8\" width=\"18\" height=\"8\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><path d=\"M28 50 h20\" stroke=\"#0ea5e9\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"56\" r=\"3\" fill=\"#0ea5e9\"/><circle cx=\"38\" cy=\"56\" r=\"3\" fill=\"#0ea5e9\"/><circle cx=\"46\" cy=\"56\" r=\"3\" fill=\"#0ea5e9\"/></svg>",
+      "level": "andy",
+      "def": "A strong material that hair and nails are made of.",
+      "ex": "Hair, nails and bird feathers are made of keratin."
+    },
+    {
+      "id": "comb",
+      "en": "comb",
+      "vi": "cái lược (răng thưa) / chải bằng lược",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"18\" width=\"52\" height=\"12\" rx=\"3\" fill=\"#ec4899\"/><path d=\"M10 30 v20 M16 30 v20 M22 30 v20 M28 30 v20 M34 30 v20 M40 30 v20 M46 30 v20 M52 30 v20\" stroke=\"#ec4899\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
+      "level": "both",
+      "def": "A flat tool with thin teeth. You use it to make your hair tidy.",
+      "ex": "I comb my hair after I wash it."
+    },
+    {
+      "id": "brush",
+      "en": "brush",
+      "vi": "bàn chải, lược chải / chải",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"30\" y=\"34\" width=\"10\" height=\"26\" rx=\"4\" fill=\"#7c3aed\" transform=\"rotate(30 35 47)\"/><ellipse cx=\"26\" cy=\"22\" rx=\"18\" ry=\"14\" fill=\"#a78bfa\"/><g fill=\"#1f2937\"><circle cx=\"18\" cy=\"18\" r=\"2\"/><circle cx=\"26\" cy=\"16\" r=\"2\"/><circle cx=\"34\" cy=\"18\" r=\"2\"/><circle cx=\"18\" cy=\"26\" r=\"2\"/><circle cx=\"26\" cy=\"24\" r=\"2\"/><circle cx=\"34\" cy=\"26\" r=\"2\"/></g></svg>",
+      "level": "both",
+      "def": "A tool with lots of bristles. You use it on your hair or nails.",
+      "ex": "I brush my hair in the morning."
+    },
+    {
+      "id": "clean",
+      "en": "clean",
+      "vi": "sạch / làm sạch",
+      "pic": "🧼",
+      "level": "both",
+      "def": "Not dirty. Wash with soap and water to make things clean.",
+      "ex": "Keep your nails short and clean."
+    },
+    {
+      "id": "curly",
+      "en": "curly",
+      "vi": "xoăn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M16 6 c10 5 -10 10 0 15 s-10 10 0 15 s-10 10 0 15 s-10 5 0 8 M36 6 c10 5 -10 10 0 15 s-10 10 0 15 s-10 10 0 15 s-10 5 0 8\" stroke=\"#78350f\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M50 10 c8 4 -8 8 0 12 s-8 8 0 12 s-8 8 0 12\" stroke=\"#a16207\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Hair that goes round and round, like a spring.",
+      "ex": "My friend has curly hair."
+    },
+    {
+      "id": "straight",
+      "en": "straight",
+      "vi": "thẳng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 8 V56 M24 8 V56 M34 8 V56 M44 8 V56 M54 8 V56\" stroke=\"#78350f\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Not curly. It goes in one line.",
+      "ex": "My hair is black and straight."
+    },
+    {
+      "id": "root",
+      "en": "root",
+      "vi": "chân tóc, gốc móng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fcd9b6\"/><rect x=\"4\" y=\"30\" width=\"56\" height=\"5\" fill=\"#f4b183\"/><path d=\"M32 48 C32 30 28 18 34 4\" stroke=\"#451a03\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"32\" cy=\"50\" rx=\"6\" ry=\"7\" fill=\"#92400e\"/></svg>",
+      "level": "andy",
+      "def": "The living part under the skin where hair or a nail grows from.",
+      "ex": "New hair cells grow at the root."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Why don't haircuts hurt?",
+      "paras": [
+        "Hair and nails are made of keratin. It is strong, like the horns of a cow.",
+        "Every hair grows from a root under your skin. New cells grow at the root and push the hair up.",
+        "The hair and nails we can see are dead, so it doesn't hurt when we cut them. Hair grows about one centimetre a month.",
+        "Some hair is straight and some is curly. Brush your hair and keep your nails short and clean!"
+      ],
+      "fact": "Doctor fact: Fingernails grow about 3 millimetres a month, and they grow faster than toenails. A whole fingernail takes about 6 months to grow out!"
+    },
+    "amy": {
+      "title": "Clean and tidy",
+      "paras": [
+        "This is my hair.",
+        "Comb, comb, comb!",
+        "These are my nails.",
+        "Wash, wash. Clean!"
+      ],
+      "fact": "Ba mẹ cho Amy cầm lược chải tóc cho búp bê và cho ba mẹ, vừa chải vừa nói \"Comb, comb!\"; sau đó cùng rửa tay, chà kỹ dưới móng và khen \"Clean nails!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A hair growing from its root under the skin, and a fingernail with free edge, nail plate, cuticle and nail root\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fdf2f8\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#831843\">Hair and nails are made of keratin</text><rect x=\"20\" y=\"120\" width=\"140\" height=\"70\" fill=\"#fcd9b6\"/><rect x=\"20\" y=\"120\" width=\"140\" height=\"8\" fill=\"#f4b183\"/><path d=\"M90 170 C90 140 86 110 92 85 C96 68 90 55 96 42\" stroke=\"#451a03\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"90\" cy=\"174\" rx=\"9\" ry=\"11\" fill=\"#92400e\"/><path d=\"M80 150 L80 180 M100 150 L100 180\" stroke=\"#c2410c\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"104\" y=\"58\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#451a03\">hair</text><text x=\"104\" y=\"71\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#451a03\">(dead cells)</text><text x=\"20\" y=\"207\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9a3412\">skin</text><path d=\"M96 184 L104 196\" stroke=\"#92400e\" stroke-width=\"1.5\"/><text x=\"94\" y=\"207\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">root (alive)</text><line x1=\"175\" y1=\"40\" x2=\"175\" y2=\"200\" stroke=\"#fbcfe8\" stroke-width=\"2\"/><rect x=\"190\" y=\"56\" width=\"70\" height=\"154\" rx=\"35\" fill=\"#fcd9b6\"/><rect x=\"203\" y=\"74\" width=\"44\" height=\"58\" rx=\"16\" fill=\"#fecdd3\" stroke=\"#e11d48\" stroke-width=\"2\"/><rect x=\"205\" y=\"64\" width=\"40\" height=\"12\" rx=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><path d=\"M205 132 Q225 140 245 132\" stroke=\"#b45309\" stroke-width=\"3\" fill=\"none\"/><rect x=\"210\" y=\"140\" width=\"30\" height=\"14\" rx=\"4\" fill=\"none\" stroke=\"#be123c\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"/><path d=\"M246 70 L266 70 M248 100 L266 100 M246 134 L266 134 M241 148 L266 160\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"269\" y=\"74\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#475569\">free edge</text><text x=\"269\" y=\"104\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be123c\">nail plate</text><text x=\"269\" y=\"138\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">cuticle</text><text x=\"269\" y=\"164\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be123c\">nail root</text><text x=\"269\" y=\"176\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#be123c\">(grows here)</text><text x=\"170\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#831843\">New cells grow at the root. Cutting the ends does not hurt!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: how many millimetres will your fingernail grow in one week? More or less than 1 mm? Guess first!",
+      "Compare: look at your hair and Mum's hair under the magnifier. Which is thicker? Which is curlier?",
+      "Explain: why doesn't it hurt when the hairdresser cuts your hair, but it hurts when someone pulls it? Because …"
+    ],
+    "amy": [
+      "Show me your nails! Are they clean?",
+      "Long hair or short hair? Whose hair is long?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "hair",
+          "nail",
+          "comb",
+          "brush",
+          "clean"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the soap!",
+        "vi": "Chạm vỡ bong bóng có xà phòng (clean)",
+        "target": "clean",
+        "others": [
+          "💅",
+          "💇",
+          "✂️",
+          "🧸",
+          "🍎"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "hair",
+          "nail",
+          "comb",
+          "brush"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Clean or dirty?",
+        "vi": "Kéo hình vào giỏ SẠCH hoặc BẨN",
+        "cats": [
+          {
+            "id": "clean",
+            "label": "clean",
+            "pic": "🧼"
+          },
+          {
+            "id": "dirty",
+            "label": "dirty",
+            "pic": "🟫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🛁",
+            "label": "bath",
+            "cat": "clean"
+          },
+          {
+            "pic": "🧴",
+            "label": "shampoo",
+            "cat": "clean"
+          },
+          {
+            "pic": "🫧",
+            "label": "bubbles",
+            "cat": "clean"
+          },
+          {
+            "pic": "🐷",
+            "label": "muddy pig",
+            "cat": "dirty"
+          },
+          {
+            "pic": "🗑️",
+            "label": "rubbish",
+            "cat": "dirty"
+          },
+          {
+            "pic": "💩",
+            "label": "poo",
+            "cat": "dirty"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "💇",
+            "say": "Touch your hair!"
+          },
+          {
+            "pic": "💇",
+            "say": "Comb your hair! Comb, comb!"
+          },
+          {
+            "pic": "🖐️",
+            "say": "Show me your nails!"
+          },
+          {
+            "pic": "🧼",
+            "say": "Wash your hands! Scrub, scrub!"
+          },
+          {
+            "pic": "✂️",
+            "say": "Snip, snip! Make scissors with your fingers!"
+          },
+          {
+            "pic": "👏",
+            "say": "Clean and tidy! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "hair",
+          "nail",
+          "grow",
+          "cut",
+          "keratin",
+          "comb",
+          "brush",
+          "clean",
+          "curly",
+          "straight",
+          "root"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How a hair grows",
+        "vi": "Chạm theo đúng thứ tự sợi tóc mọc dài ra",
+        "steps": [
+          {
+            "pic": "🫧",
+            "t": "New cells grow at the root under the skin."
+          },
+          {
+            "pic": "⬆️",
+            "t": "The new cells push the older cells up."
+          },
+          {
+            "pic": "💇",
+            "t": "The hair comes out of the skin. These cells are dead and hard (keratin)."
+          },
+          {
+            "pic": "📏",
+            "t": "The hair gets about one centimetre longer every month."
+          },
+          {
+            "pic": "✂️",
+            "t": "We cut the ends. It doesn't hurt!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Hair and nails are made of ___ .",
+            "a": "keratin"
+          },
+          {
+            "s": "Every hair grows from a ___ under the skin.",
+            "a": "root"
+          },
+          {
+            "s": "Fingernails ___ faster than toenails.",
+            "a": "grow"
+          },
+          {
+            "s": "It doesn't hurt when we ___ our hair.",
+            "a": "cut"
+          },
+          {
+            "s": "My friend's hair goes round and round. It is ___ .",
+            "a": "curly"
+          },
+          {
+            "s": "Keep your nails short and ___ .",
+            "a": "clean"
+          },
+          {
+            "s": "I ___ my hair with a comb after my bath.",
+            "a": "comb"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Hair and nails are made of keratin.",
+            "a": true,
+            "why": "Keratin is a strong material. Feathers and horns are made of it too."
+          },
+          {
+            "s": "Cutting your hair hurts.",
+            "a": false,
+            "why": "The hair we can see is dead, so it has no feeling."
+          },
+          {
+            "s": "Fingernails grow faster than toenails.",
+            "a": true,
+            "why": "Fingernails grow about 3 mm a month; toenails grow more slowly."
+          },
+          {
+            "s": "Hair grows from the end, not from the root.",
+            "a": false,
+            "why": "New cells grow at the root and push the hair out."
+          },
+          {
+            "s": "Germs can hide under long, dirty nails.",
+            "a": true,
+            "why": "That is why we keep nails short and wash under them with soap."
+          },
+          {
+            "s": "Your hair grows about one metre every month.",
+            "a": false,
+            "why": "It grows about one centimetre a month."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hair or nails?",
+        "vi": "Đồ dùng này dùng cho TÓC hay MÓNG?",
+        "cats": [
+          {
+            "id": "hair",
+            "label": "hair",
+            "pic": "💇"
+          },
+          {
+            "id": "nail",
+            "label": "nails",
+            "pic": "💅"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧴",
+            "label": "shampoo",
+            "cat": "hair"
+          },
+          {
+            "pic": "💈",
+            "label": "barber's shop",
+            "cat": "hair"
+          },
+          {
+            "pic": "🎀",
+            "label": "hair bow",
+            "cat": "hair"
+          },
+          {
+            "pic": "🌬️",
+            "label": "hair dryer",
+            "cat": "hair"
+          },
+          {
+            "pic": "✂️",
+            "label": "nail clippers",
+            "cat": "nail"
+          },
+          {
+            "pic": "🪥",
+            "label": "nail brush",
+            "cat": "nail"
+          },
+          {
+            "pic": "💅",
+            "label": "nail polish",
+            "cat": "nail"
+          },
+          {
+            "pic": "🖐️",
+            "label": "fingertips",
+            "cat": "nail"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "hair",
+          "nail",
+          "comb",
+          "curly",
+          "straight",
+          "keratin"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "hair",
+          "nail",
+          "grow",
+          "cut",
+          "comb",
+          "brush",
+          "clean",
+          "curly"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Hair detective + nail growth diary",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút (+ 1 phút mỗi ngày trong 1 tuần)",
+    "materials": [
+      "Kính lúp",
+      "Vài sợi tóc rụng của các thành viên trong nhà (nhặt trên lược)",
+      "Giấy trắng và giấy đen (để soi tóc sáng màu / tối màu)",
+      "Băng dính trong",
+      "Thước kẻ có vạch mm",
+      "Bút lông dầu (bút dạ) loại an toàn",
+      "Giấy, bút để ghi nhật ký"
+    ],
+    "steps": [
+      {
+        "en": "Collect one hair from each person in the family. Tape each hair on paper and write the name.",
+        "vi": "Lấy mỗi người 1 sợi tóc rụng, dán lên giấy bằng băng dính và ghi tên."
+      },
+      {
+        "en": "Look at the hairs with a magnifier. Is each hair thick or thin? Straight or curly? What colour?",
+        "vi": "Soi từng sợi bằng kính lúp: dày hay mỏng? thẳng hay xoăn? màu gì?"
+      },
+      {
+        "en": "Compare: whose hair is the thickest? Whose hair is the curliest?",
+        "vi": "So sánh: tóc ai dày nhất? tóc ai xoăn nhất?"
+      },
+      {
+        "en": "Nail diary: an adult draws a tiny line on your thumbnail, near the cuticle.",
+        "vi": "Nhật ký móng: người lớn vẽ một vạch nhỏ trên móng tay cái, sát chân móng."
+      },
+      {
+        "en": "Measure from the cuticle to the line in mm. Measure again every day for a week (draw the line again if it fades).",
+        "vi": "Đo từ chân móng tới vạch (mm). Đo lại mỗi ngày trong 1 tuần (tô lại vạch nếu mờ)."
+      },
+      {
+        "en": "After one week, how many millimetres did your nail grow?",
+        "vi": "Sau 1 tuần, móng con mọc thêm bao nhiêu mm?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 7 ngày (ngày – khoảng cách từ chân móng tới vạch, mm). Ngày 1 đoán trước sau 1 tuần móng mọc bao nhiêu. Cuối tuần lấy số ngày 8 trừ số ngày 1 (móng tay thường mọc khoảng 0,5–1 mm mỗi tuần – rất chậm, nên đo thật cẩn thận). Bảng tóc: ghi tên – dày/mỏng – thẳng/xoăn – màu.",
+    "amyExtra": "Amy: soi tóc của mình bằng kính lúp và nói \"My hair!\"; chải tóc cho búp bê \"Comb, comb!\"; rửa tay và chà dưới móng cùng ba mẹ – \"Clean nails!\".",
+    "phrases": [
+      "___'s hair is thicker than my hair.",
+      "My hair is ___ and ___.",
+      "In one week, my nail grew ___ mm."
+    ],
+    "safety": "Chỉ dùng tóc rụng sẵn trên lược – không nhổ tóc. Người lớn vẽ vạch lên móng bằng bút an toàn, không vẽ lên da. Không dùng kính lúp soi mặt trời (có thể gây bỏng, hại mắt). Chỉ người lớn được dùng bấm móng và kéo.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about hair and nails.",
+      "Hair and nails are made of keratin.",
+      "Every hair grows from a root under the skin.",
+      "The hair and nails we can see are dead, so it doesn't hurt when we cut them.",
+      "I looked at our hair with a magnifier.",
+      "Dad's hair was thicker than my hair, and Mum's hair was curly.",
+      "I am measuring my nail every day for a week to see how much it grows.",
+      "We must keep our nails short and clean because germs can hide under them.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about hair.",
+      "This is my hair.",
+      "Comb, comb, comb!",
+      "My nails are clean.",
+      "Thank you!"
+    ]
+  },
+  "next": "Computers and coding (Young Engineer) — Máy tính và lập trình: dùng thẻ mũi tên dẫn đồ chơi đi trên bảng ô",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,615 @@
+{
+  "date": "2027-02-02",
+  "dayLabel": "Thứ Ba · 02/02/2027",
+  "strand": "Nature Lab",
+  "topic": "Food chains",
+  "topicVi": "Chuỗi thức ăn",
+  "session": "1 buổi",
+  "bigQuestion": "Who eats whom in nature?",
+  "bigQuestionVi": "Trong tự nhiên, con gì ăn con gì?",
+  "clil": {
+    "content": "Chuỗi thức ăn cho biết năng lượng đi từ sinh vật này sang sinh vật khác. Hầu hết chuỗi thức ăn bắt đầu từ Mặt Trời: cây xanh (sinh vật sản xuất – producer) dùng ánh sáng, không khí và nước để tự làm thức ăn. Động vật ăn cỏ (herbivore) ăn cây; động vật ăn thịt (carnivore) ăn động vật khác. Động vật săn mồi là predator, con bị ăn là prey. Mũi tên trong chuỗi thức ăn nghĩa là \"bị ăn bởi\" – chỉ hướng năng lượng đi. Ví dụ: Mặt Trời → cỏ → thỏ → cáo; lúa → chuột → rắn → đại bàng.",
+    "communication": "The rabbit eats the grass because it is a herbivore. / The fox is a predator and the rabbit is its prey. / A food chain starts with the Sun.",
+    "cognition": "Sắp xếp các sinh vật theo đúng thứ tự trong chuỗi; phân loại động vật ăn cỏ / ăn thịt; dự đoán điều gì xảy ra nếu một mắt xích biến mất (không còn cỏ thì thỏ và cáo ra sao?); giải thích vì sao mọi chuỗi thức ăn đều cần cây xanh.",
+    "culture": "Ở đồng ruộng Việt Nam có chuỗi thức ăn quen thuộc: lúa → chuột → rắn → diều hâu, hay lúa → sâu → ếch → rắn. Nông dân nuôi mèo bắt chuột, thả vịt ăn sâu và ốc trong ruộng lúa – đó là dùng chuỗi thức ăn để bảo vệ mùa màng mà không cần nhiều thuốc trừ sâu."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ (tránh cảnh săn mồi quá mạnh nếu Amy cùng xem). Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Which one is the producer?\" / \"Who is the predator and who is the prey?\" Với Amy: hát bài con vật và giả làm thỏ nhảy, cáo rình.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Food chain",
+        "q": "Dr Binocs food chain"
+      },
+      {
+        "label": "Crash Course Kids: Food chains",
+        "q": "Crash Course Kids food chains"
+      },
+      {
+        "label": "SciShow Kids: Who eats what?",
+        "q": "SciShow Kids food chain predators prey"
+      },
+      {
+        "label": "Bài hát chú thỏ (cho Amy)",
+        "q": "Sleeping bunnies song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "The rabbit eats the grass because it is a herbivore.",
+      "A fox is bigger and faster than a rabbit.",
+      "When the grass grows, the rabbits can find more food."
+    ],
+    "amy": [
+      "The rabbit eats grass.",
+      "The fox is hungry!",
+      "Hop, hop, hop!"
+    ]
+  },
+  "words": [
+    {
+      "id": "foodchain",
+      "en": "food chain",
+      "vi": "chuỗi thức ăn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"10\" cy=\"32\" r=\"7\" fill=\"#facc15\"/><path d=\"M20 32 H24\" stroke=\"#64748b\" stroke-width=\"2.5\"/><path d=\"M28 40 Q28 28 30 22 M32 40 Q33 30 36 24\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M38 32 H42\" stroke=\"#64748b\" stroke-width=\"2.5\"/><ellipse cx=\"52\" cy=\"35\" rx=\"8\" ry=\"6\" fill=\"#d6d3d1\"/><ellipse cx=\"55\" cy=\"25\" rx=\"2\" ry=\"6\" fill=\"#d6d3d1\"/></svg>",
+      "level": "andy",
+      "ex": "Sun, grass, rabbit, fox – that is a food chain.",
+      "def": "A line that shows which living thing eats which."
+    },
+    {
+      "id": "producer",
+      "en": "producer",
+      "vi": "sinh vật sản xuất",
+      "pic": "🌱",
+      "level": "andy",
+      "ex": "Grass is a producer. It makes food from sunlight.",
+      "def": "A living thing that makes its own food, like a plant."
+    },
+    {
+      "id": "consumer",
+      "en": "consumer",
+      "vi": "sinh vật tiêu thụ",
+      "pic": "🐛",
+      "level": "andy",
+      "ex": "A rabbit is a consumer because it eats grass.",
+      "def": "An animal that gets energy by eating other living things."
+    },
+    {
+      "id": "predator",
+      "en": "predator",
+      "vi": "động vật săn mồi",
+      "pic": "🦅",
+      "level": "andy",
+      "ex": "The eagle is a predator. It hunts snakes and mice.",
+      "def": "An animal that hunts and eats other animals."
+    },
+    {
+      "id": "prey",
+      "en": "prey",
+      "vi": "con mồi",
+      "pic": "🐭",
+      "level": "andy",
+      "ex": "The mouse is prey for the owl.",
+      "def": "An animal that is hunted and eaten by another animal."
+    },
+    {
+      "id": "plant",
+      "en": "plant",
+      "vi": "thực vật, cây",
+      "pic": "🪴",
+      "level": "andy",
+      "ex": "Every food chain starts with a plant.",
+      "def": "A living thing that grows in soil and makes food from sunlight."
+    },
+    {
+      "id": "herbivore",
+      "en": "herbivore",
+      "vi": "động vật ăn cỏ (ăn thực vật)",
+      "pic": "🐄",
+      "level": "andy",
+      "ex": "A cow is a herbivore. It eats grass.",
+      "def": "An animal that eats only plants."
+    },
+    {
+      "id": "carnivore",
+      "en": "carnivore",
+      "vi": "động vật ăn thịt",
+      "pic": "🦁",
+      "level": "andy",
+      "ex": "A lion is a carnivore.",
+      "def": "An animal that eats only or mostly meat."
+    },
+    {
+      "id": "energy",
+      "en": "energy",
+      "vi": "năng lượng",
+      "pic": "⚡",
+      "level": "andy",
+      "ex": "Food gives us energy to run and play.",
+      "def": "What living things need to move, grow and live."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "both",
+      "ex": "Plants need the sun to make food.",
+      "def": "The big star that gives us light and heat."
+    },
+    {
+      "id": "grass",
+      "en": "grass",
+      "vi": "cỏ",
+      "pic": "🌿",
+      "level": "amy",
+      "ex": "The rabbit eats the grass.",
+      "def": "Thin green plants that grow on the ground."
+    },
+    {
+      "id": "rabbit",
+      "en": "rabbit",
+      "vi": "con thỏ",
+      "pic": "🐇",
+      "level": "both",
+      "ex": "A fox chases the rabbit.",
+      "def": "A small animal with long ears. It eats plants."
+    },
+    {
+      "id": "fox",
+      "en": "fox",
+      "vi": "con cáo",
+      "pic": "🦊",
+      "level": "amy",
+      "ex": "The fox is hungry!",
+      "def": "A wild animal like a dog, with orange fur and a big tail."
+    },
+    {
+      "id": "eat",
+      "en": "eat",
+      "vi": "ăn",
+      "pic": "😋",
+      "level": "amy",
+      "ex": "Yum! I eat my rice.",
+      "def": "Put food in your mouth."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Sun, grass, rabbit, fox",
+      "paras": [
+        "Every living thing needs energy. A food chain shows how energy moves from one living thing to another.",
+        "Most food chains start with the sun. A plant is a producer. It makes food from sunlight, air and water.",
+        "A rabbit eats grass. It is a herbivore and a consumer.",
+        "A fox is a carnivore. It is a predator, and the rabbit is its prey."
+      ],
+      "fact": "Science fact: Plants make their own food from sunlight, air and water. Without plants, herbivores would have no food – and then carnivores would have no food too!"
+    },
+    "amy": {
+      "title": "Hop, hop, rabbit!",
+      "paras": [
+        "The sun is hot.",
+        "The grass grows.",
+        "The rabbit eats grass.",
+        "The fox is hungry!"
+      ],
+      "fact": "Chơi với Amy: ba mẹ giơ hình mặt trời, cỏ, thỏ, cáo và hỏi \"Who eats the grass?\" – con chỉ vào thỏ. Không cần giải thích từ khó, chỉ cần con nói được \"The rabbit eats grass\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Food chain: Sun, grass, rabbit, fox, with arrows showing energy\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">A food chain: who eats whom?</text><circle cx=\"40\" cy=\"100\" r=\"18\" fill=\"#facc15\"/><path d=\"M40 72 V78 M40 122 V128 M12 100 H18 M62 100 H68 M20 80 L24 84 M56 116 L60 120 M20 120 L24 116 M56 84 L60 80\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M72 100 H94\" stroke=\"#64748b\" stroke-width=\"3\" fill=\"none\"/><path d=\"M92 94 L100 100 L92 106 Z\" fill=\"#64748b\"/><path d=\"M106 124 Q108 100 104 80 M114 124 Q114 96 118 74 M122 124 Q124 104 130 84 M130 124 Q132 108 138 94\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"100\" y=\"122\" width=\"42\" height=\"5\" rx=\"2\" fill=\"#a16207\"/><path d=\"M146 100 H174\" stroke=\"#64748b\" stroke-width=\"3\" fill=\"none\"/><path d=\"M172 94 L180 100 L172 106 Z\" fill=\"#64748b\"/><ellipse cx=\"205\" cy=\"110\" rx=\"20\" ry=\"13\" fill=\"#d6d3d1\"/><circle cx=\"224\" cy=\"98\" r=\"9\" fill=\"#d6d3d1\"/><ellipse cx=\"221\" cy=\"80\" rx=\"3\" ry=\"10\" fill=\"#d6d3d1\"/><ellipse cx=\"228\" cy=\"81\" rx=\"3\" ry=\"10\" fill=\"#d6d3d1\"/><circle cx=\"227\" cy=\"96\" r=\"1.8\" fill=\"#111827\"/><circle cx=\"186\" cy=\"106\" r=\"5\" fill=\"#ffffff\"/><path d=\"M238 100 H252\" stroke=\"#64748b\" stroke-width=\"3\" fill=\"none\"/><path d=\"M250 94 L258 100 L250 106 Z\" fill=\"#64748b\"/><ellipse cx=\"270\" cy=\"104\" rx=\"9\" ry=\"5\" fill=\"#ea580c\" transform=\"rotate(-25 270 104)\"/><ellipse cx=\"296\" cy=\"110\" rx=\"20\" ry=\"11\" fill=\"#f97316\"/><circle cx=\"318\" cy=\"98\" r=\"9\" fill=\"#f97316\"/><path d=\"M312 92 L314 82 L319 90 Z M320 90 L324 81 L326 92 Z\" fill=\"#c2410c\"/><circle cx=\"321\" cy=\"97\" r=\"1.8\" fill=\"#111827\"/><path d=\"M327 100 L332 101\" stroke=\"#111827\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"40\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Sun</text><text x=\"40\" y=\"165\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">gives energy</text><text x=\"120\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">grass</text><text x=\"120\" y=\"165\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">producer</text><text x=\"120\" y=\"179\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">makes its food</text><text x=\"205\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">rabbit</text><text x=\"205\" y=\"165\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">herbivore</text><text x=\"205\" y=\"179\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">prey</text><text x=\"298\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">fox</text><text x=\"298\" y=\"165\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">carnivore</text><text x=\"298\" y=\"179\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">predator</text><text x=\"170\" y=\"206\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">Arrows show where the energy goes.</text><text x=\"170\" y=\"221\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">grass → is eaten by → rabbit → is eaten by → fox</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what will happen to the rabbits and the foxes if all the grass dies? Guess first!",
+      "Compare: how is a herbivore different from a carnivore? Give an example of each.",
+      "Explain: why does almost every food chain start with a plant? Because …"
+    ],
+    "amy": [
+      "Who eats the grass? Point!",
+      "Big fox or small rabbit? Which is bigger?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "grass",
+          "rabbit",
+          "fox",
+          "sun",
+          "eat"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the rabbits!",
+        "vi": "Chạm vỡ bong bóng có chú thỏ",
+        "target": "rabbit",
+        "others": [
+          "🦊",
+          "🌿",
+          "☀️",
+          "🐄",
+          "🐟"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "grass",
+          "rabbit",
+          "fox",
+          "sun"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Plants or meat?",
+        "vi": "Con này ăn CỎ CÂY hay ăn THỊT? Kéo vào đúng giỏ",
+        "cats": [
+          {
+            "id": "plants",
+            "label": "eats plants",
+            "pic": "🌿"
+          },
+          {
+            "id": "meat",
+            "label": "eats meat",
+            "pic": "🍖"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐇",
+            "label": "rabbit",
+            "cat": "plants"
+          },
+          {
+            "pic": "🐄",
+            "label": "cow",
+            "cat": "plants"
+          },
+          {
+            "pic": "🐘",
+            "label": "elephant",
+            "cat": "plants"
+          },
+          {
+            "pic": "🦁",
+            "label": "lion",
+            "cat": "meat"
+          },
+          {
+            "pic": "🐯",
+            "label": "tiger",
+            "cat": "meat"
+          },
+          {
+            "pic": "🐊",
+            "label": "crocodile",
+            "cat": "meat"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "☀️",
+            "say": "You are the sun! Stretch your arms up high!"
+          },
+          {
+            "pic": "🌿",
+            "say": "You are the grass. Grow, grow, grow!"
+          },
+          {
+            "pic": "🐇",
+            "say": "Hop like a rabbit! Hop, hop, hop!"
+          },
+          {
+            "pic": "😋",
+            "say": "Eat the grass! Munch, munch!"
+          },
+          {
+            "pic": "🦊",
+            "say": "Tiptoe like a fox. Shhh!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "foodchain",
+          "producer",
+          "consumer",
+          "predator",
+          "prey",
+          "plant",
+          "herbivore",
+          "carnivore",
+          "energy",
+          "sun",
+          "rabbit"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Build a food chain",
+        "vi": "Chạm theo đúng thứ tự chuỗi thức ăn (năng lượng đi từ đâu đến đâu)",
+        "steps": [
+          {
+            "pic": "☀️",
+            "t": "The sun gives light energy."
+          },
+          {
+            "pic": "🌾",
+            "t": "The rice plant uses sunlight to make food."
+          },
+          {
+            "pic": "🐛",
+            "t": "A caterpillar eats the rice leaves."
+          },
+          {
+            "pic": "🐸",
+            "t": "A frog eats the caterpillar."
+          },
+          {
+            "pic": "🐍",
+            "t": "A snake eats the frog."
+          },
+          {
+            "pic": "🦅",
+            "t": "An eagle eats the snake."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ shows who eats whom.",
+            "a": "food chain"
+          },
+          {
+            "s": "Most food chains start with the ___ .",
+            "a": "sun"
+          },
+          {
+            "s": "A plant is a ___ because it makes its own food.",
+            "a": "producer"
+          },
+          {
+            "s": "A cow eats only plants. It is a ___ .",
+            "a": "herbivore"
+          },
+          {
+            "s": "A lion eats meat. It is a ___ .",
+            "a": "carnivore"
+          },
+          {
+            "s": "The owl is a ___ . It hunts mice.",
+            "a": "predator"
+          },
+          {
+            "s": "The mouse is the owl's ___ .",
+            "a": "prey"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Nature scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Plants make their own food from sunlight.",
+            "a": true,
+            "why": "They use sunlight, air and water. That is why they are producers."
+          },
+          {
+            "s": "A rabbit is a carnivore.",
+            "a": false,
+            "why": "A rabbit eats plants, so it is a herbivore."
+          },
+          {
+            "s": "In a food chain, the arrow means \"is eaten by\".",
+            "a": true,
+            "why": "It shows where the energy goes."
+          },
+          {
+            "s": "A predator is the animal that gets eaten.",
+            "a": false,
+            "why": "The predator hunts. The animal that gets eaten is the prey."
+          },
+          {
+            "s": "If all the grass dies, the foxes will have problems too.",
+            "a": true,
+            "why": "No grass means fewer rabbits, so the foxes have less food."
+          },
+          {
+            "s": "Animals can make food from sunlight like plants.",
+            "a": false,
+            "why": "Animals are consumers. They must eat plants or other animals."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Herbivore or carnivore?",
+        "vi": "Con này ăn thực vật hay ăn thịt?",
+        "cats": [
+          {
+            "id": "herb",
+            "label": "herbivore",
+            "pic": "🌿"
+          },
+          {
+            "id": "carn",
+            "label": "carnivore",
+            "pic": "🍖"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐄",
+            "label": "cow",
+            "cat": "herb"
+          },
+          {
+            "pic": "🐇",
+            "label": "rabbit",
+            "cat": "herb"
+          },
+          {
+            "pic": "🦒",
+            "label": "giraffe",
+            "cat": "herb"
+          },
+          {
+            "pic": "🐘",
+            "label": "elephant",
+            "cat": "herb"
+          },
+          {
+            "pic": "🦁",
+            "label": "lion",
+            "cat": "carn"
+          },
+          {
+            "pic": "🐯",
+            "label": "tiger",
+            "cat": "carn"
+          },
+          {
+            "pic": "🦈",
+            "label": "shark",
+            "cat": "carn"
+          },
+          {
+            "pic": "🦅",
+            "label": "eagle",
+            "cat": "carn"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "producer",
+          "predator",
+          "prey",
+          "herbivore",
+          "carnivore",
+          "energy"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "sun",
+          "plant",
+          "prey",
+          "energy",
+          "rabbit",
+          "producer",
+          "predator",
+          "consumer"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Paper-chain food chain",
+    "kind": "Làm thủ công",
+    "time": "25–30 phút",
+    "materials": [
+      "Giấy màu (vàng, xanh lá, xám/nâu, cam)",
+      "Kéo trẻ em",
+      "Keo dán hoặc băng dính",
+      "Bút chì, bút màu",
+      "Thước kẻ",
+      "Giấy trắng để ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Cut 4 paper strips, about 20 cm long and 3 cm wide.",
+        "vi": "Cắt 4 dải giấy, dài khoảng 20 cm, rộng 3 cm."
+      },
+      {
+        "en": "Draw the sun on the yellow strip, grass on the green, a rabbit on the grey and a fox on the orange.",
+        "vi": "Vẽ mặt trời lên dải vàng, cỏ lên dải xanh, thỏ lên dải xám, cáo lên dải cam."
+      },
+      {
+        "en": "Make the sun into a ring and glue it.",
+        "vi": "Cuộn dải mặt trời thành vòng tròn và dán lại."
+      },
+      {
+        "en": "Put the grass strip through the sun ring and glue it. Then add the rabbit and the fox in the right order.",
+        "vi": "Luồn dải cỏ qua vòng mặt trời rồi dán; tiếp tục nối thỏ, rồi cáo theo đúng thứ tự."
+      },
+      {
+        "en": "Play \"Who eats who?\": Mum says an animal, you say what it eats and what eats it.",
+        "vi": "Chơi \"Ai ăn ai?\": ba mẹ nói tên một con vật, con nói nó ăn gì và con gì ăn nó."
+      },
+      {
+        "en": "Extension: make a rice-field chain: sun, rice, mouse, snake, eagle.",
+        "vi": "Mở rộng: làm chuỗi đồng lúa: mặt trời, lúa, chuột, rắn, đại bàng."
+      }
+    ],
+    "andyExtra": "Andy: đo và cắt dải giấy đúng 20 cm × 3 cm bằng thước. Đếm số mắt xích của chuỗi 1 (4) và chuỗi đồng lúa (5); đo chiều dài mỗi chuỗi khi treo lên – chuỗi nào dài hơn và dài hơn bao nhiêu cm? Viết dưới mỗi mắt xích: producer / herbivore / carnivore.",
+    "amyExtra": "Amy: tô màu mặt trời và cỏ, dán vòng cùng anh; cầm thỏ đồ chơi nhảy tới \"ăn cỏ\" và nói \"The rabbit eats grass. Munch, munch!\".",
+    "phrases": [
+      "The ___ eats the grass.",
+      "A fox is a ___ and the rabbit is its prey.",
+      "My rice-field chain is ___ cm long."
+    ],
+    "safety": "Dùng kéo trẻ em đầu tròn, ba mẹ ngồi cạnh; Amy chỉ tô màu và dán, ba mẹ cắt giúp. Cất keo sau khi dùng, không để Amy cho vào miệng.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about food chains.",
+      "A food chain shows who eats whom and how energy moves.",
+      "Most food chains start with the sun.",
+      "Grass is a producer because it makes its own food from sunlight.",
+      "A rabbit is a herbivore, so it eats the grass.",
+      "A fox is a carnivore and a predator, and the rabbit is its prey.",
+      "I made a paper-chain food chain with the sun, grass, a rabbit and a fox.",
+      "I also made a rice-field chain, and it was longer than my first chain.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about the rabbit and the fox.",
+      "The sun is hot.",
+      "The rabbit eats grass. Munch, munch!",
+      "The fox is hungry!",
+      "Thank you!"
+    ]
+  },
+  "next": "Medicines: Safe or not safe? (Little Doctor) — Thuốc: an toàn hay không? Chơi phân loại an toàn/không an toàn và vẽ poster \"Ask an adult\"",
+  "plan": [],
+  "log": []
+}

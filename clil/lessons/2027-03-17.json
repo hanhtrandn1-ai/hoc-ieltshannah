@@ -1,0 +1,624 @@
+{
+  "date": "2027-03-17",
+  "dayLabel": "Thứ Tư · 17/03/2027",
+  "strand": "Review & Science Show",
+  "topic": "Review day 10: Science show",
+  "topicVi": "Ngày ôn tập 10: Trình diễn khoa học",
+  "session": "1 buổi",
+  "bigQuestion": "What was your favourite discovery this time?",
+  "bigQuestionVi": "Khám phá nào con thích nhất trong đợt này?",
+  "clil": {
+    "content": "Ôn lại 9 chủ đề (08/03 – 16/03): pha màu (đỏ + xanh dương = tím, vàng + xanh dương = xanh lá, đỏ + vàng = cam); gan và thận lọc sạch máu, thận tạo nước tiểu; hòa tan (đường, muối tan trong nước, tan nhanh hơn trong nước ấm; cát và dầu không tan); phản xạ và dây thần kinh (gõ đầu gối, chớp mắt – rất nhanh, không cần suy nghĩ); các phát minh thay đổi thế giới (bánh xe, bóng đèn, điện thoại, máy bay); màn hình và đôi mắt khỏe (quy tắc 20-20-20); năng lượng sạch (mặt trời, gió, nước); bản đồ cơ thể (tim, não, phổi, dạ dày…); bản đồ và la bàn. Hôm nay là NGÀY THỨ 100 – lễ \"tốt nghiệp\" nhà khoa học nhí!",
+    "communication": "My favourite discovery was … because … / When I mixed red and blue, I got purple. / First I …, then I …, and finally I … .",
+    "cognition": "Nhớ lại và chọn thí nghiệm yêu thích, giải thích lý do; tự lên kế hoạch và chuẩn bị đồ dùng; trình bày theo thứ tự (first, then, finally); giải thích vì sao có kết quả đó; phân loại kiến thức theo chủ đề (cơ thể / khoa học – kỹ thuật); trả lời câu đố tổng hợp.",
+    "culture": "Giống lễ tốt nghiệp: các con đội mũ tốt nghiệp tự làm, nhận giấy khen của ba mẹ và trình diễn trước \"khán giả\" là cả nhà (có thể gọi video cho ông bà). Các nhà khoa học thật cũng trình bày phát hiện của mình trước mọi người ở hội nghị khoa học – và luôn vỗ tay cho nhau."
+  },
+  "video": {
+    "note": "Ba mẹ cho con chọn chủ đề yêu thích, bấm một ô tìm kiếm và chọn 1 video 3–6 phút. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What did we do in our experiment?\" / \"Why did it happen?\" Với Amy: mở bài hát tốt nghiệp, đội mũ và vỗ tay theo nhạc.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Mixing colours",
+        "q": "Dr Binocs primary and secondary colours"
+      },
+      {
+        "label": "SciShow Kids: Your kidneys",
+        "q": "SciShow Kids kidneys how they work"
+      },
+      {
+        "label": "Peekaboo Kidz: Reflexes and nerves",
+        "q": "Peekaboo Kidz nervous system reflex"
+      },
+      {
+        "label": "Bài hát tốt nghiệp (cho Amy)",
+        "q": "graduation song for kids"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My favourite discovery was the water compass because the needle turned to the north.",
+      "Warm water dissolves sugar faster than cold water.",
+      "When the doctor taps my knee, my leg kicks because it is a reflex."
+    ],
+    "amy": [
+      "Look at me!",
+      "I can mix colours!",
+      "Hooray, one hundred!"
+    ]
+  },
+  "words": [
+    {
+      "id": "mix",
+      "en": "mix",
+      "vi": "pha trộn",
+      "pic": "🎨",
+      "level": "both",
+      "def": "To put two or more things together.",
+      "ex": "Mix red and blue to make purple."
+    },
+    {
+      "id": "kidney",
+      "en": "kidney",
+      "vi": "quả thận",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M20 8 C6 8 4 28 8 40 C12 54 26 58 28 46 C29 40 22 36 24 30 C26 24 32 22 30 14 C29 10 25 8 20 8 Z\" fill=\"#b91c1c\"/><path d=\"M44 8 C58 8 60 28 56 40 C52 54 38 58 36 46 C35 40 42 36 40 30 C38 24 32 22 34 14 C35 10 39 8 44 8 Z\" fill=\"#b91c1c\"/><path d=\"M26 32 L32 60 M38 32 L32 60\" stroke=\"#f59e0b\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "An organ that cleans your blood and makes urine.",
+      "ex": "My kidneys clean my blood."
+    },
+    {
+      "id": "dissolve",
+      "en": "dissolve",
+      "vi": "hòa tan",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 10 L18 58 L46 58 L50 10 Z\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"2\"/><rect x=\"22\" y=\"44\" width=\"8\" height=\"8\" fill=\"#ffffff\" stroke=\"#94a3b8\"/><rect x=\"34\" y=\"46\" width=\"6\" height=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\" opacity=\"0.6\"/><circle cx=\"28\" cy=\"32\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"26\" r=\"1.5\" fill=\"#ffffff\"/><circle cx=\"33\" cy=\"38\" r=\"1.5\" fill=\"#ffffff\"/><path d=\"M40 4 L32 40\" stroke=\"#a16207\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "When something mixes into water and you cannot see it any more.",
+      "ex": "Sugar dissolves in warm water."
+    },
+    {
+      "id": "reflex",
+      "en": "reflex",
+      "vi": "phản xạ",
+      "pic": "🦵",
+      "level": "andy",
+      "def": "A very fast move your body makes without thinking.",
+      "ex": "When the doctor taps my knee, my leg kicks. It is a reflex."
+    },
+    {
+      "id": "brain",
+      "en": "brain",
+      "vi": "bộ não",
+      "pic": "🧠",
+      "level": "andy",
+      "def": "The organ in your head that thinks and controls your body.",
+      "ex": "My brain sends messages along my nerves."
+    },
+    {
+      "id": "invention",
+      "en": "invention",
+      "vi": "phát minh",
+      "pic": "💡",
+      "level": "andy",
+      "def": "A new thing that someone makes for the first time.",
+      "ex": "The light bulb was a great invention."
+    },
+    {
+      "id": "screen",
+      "en": "screen",
+      "vi": "màn hình",
+      "pic": "📺",
+      "level": "andy",
+      "def": "The flat glass part of a TV, tablet or phone.",
+      "ex": "After 20 minutes at a screen, look far away for 20 seconds."
+    },
+    {
+      "id": "energy",
+      "en": "energy",
+      "vi": "năng lượng",
+      "pic": "⚡",
+      "level": "andy",
+      "def": "The power that makes things move, light up or get warm.",
+      "ex": "Wind and sunlight give us clean energy."
+    },
+    {
+      "id": "solarpanel",
+      "en": "solar panel",
+      "vi": "tấm pin mặt trời",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"50\" cy=\"12\" r=\"8\" fill=\"#facc15\"/><polygon points=\"8,30 46,30 56,52 18,52\" fill=\"#1d4ed8\" stroke=\"#93c5fd\" stroke-width=\"1.5\"/><path d=\"M20.7 30 L30.7 52 M33.3 30 L43.3 52 M13 41 L51 41\" stroke=\"#93c5fd\" stroke-width=\"1.5\"/><rect x=\"34\" y=\"52\" width=\"4\" height=\"8\" fill=\"#64748b\"/></svg>",
+      "level": "andy",
+      "def": "A flat panel that changes sunlight into electricity.",
+      "ex": "The solar panel on the roof makes electricity."
+    },
+    {
+      "id": "heart",
+      "en": "heart",
+      "vi": "trái tim",
+      "pic": "🫀",
+      "level": "both",
+      "def": "The organ that pumps blood around your body.",
+      "ex": "My heart beats fast when I run."
+    },
+    {
+      "id": "compass",
+      "en": "compass",
+      "vi": "la bàn",
+      "pic": "🧭",
+      "level": "andy",
+      "def": "A tool with a needle that always points north.",
+      "ex": "My water compass pointed north."
+    },
+    {
+      "id": "map",
+      "en": "map",
+      "vi": "bản đồ",
+      "pic": "🗺️",
+      "level": "both",
+      "def": "A picture of a place, seen from above.",
+      "ex": "I drew a map to find the treasure."
+    },
+    {
+      "id": "sugar",
+      "en": "sugar",
+      "vi": "đường",
+      "pic": "🍬",
+      "level": "amy",
+      "def": "A sweet food. It can dissolve in water.",
+      "ex": "Stir, stir! The sugar is gone!"
+    },
+    {
+      "id": "eyes",
+      "en": "eyes",
+      "vi": "đôi mắt",
+      "pic": "👀",
+      "level": "amy",
+      "def": "We see with our eyes.",
+      "ex": "Blink, blink! Rest your eyes."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "amy",
+      "def": "The big hot star in the sky. It gives us light.",
+      "ex": "The sun gives us light."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "What we learnt this time",
+      "paras": [
+        "When we mix red and blue paint, we get purple. Our kidneys and liver clean our blood.",
+        "Sugar and salt dissolve in water, but sand does not. A reflex is very fast, and our nerves carry the messages.",
+        "Inventions like the light bulb changed the world. After 20 minutes at a screen, we rest our eyes.",
+        "Solar panels and wind give us clean energy. The heart, brain and lungs are organs. A compass helps us read a map!"
+      ],
+      "fact": "Science fact: Your kidneys clean all the blood in your body many times every day."
+    },
+    "amy": {
+      "title": "I am a scientist!",
+      "paras": [
+        "I mix colours.",
+        "I stir the sugar.",
+        "I see the sun.",
+        "One hundred days! Hooray!"
+      ],
+      "fact": "Hôm nay Amy chọn 1 trò yêu thích (pha màu, khuấy đường, bắt giấy rơi…) để \"diễn\" cho cả nhà. Ba mẹ nhắc từng câu ngắn, cả nhà vỗ tay thật to và trao giấy khen cho con."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Nine topics we learnt, and a graduation cap for 100 days of science\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fefce8\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">What we learnt: days 91–99</text><rect x=\"10\" y=\"30\" width=\"100\" height=\"50\" rx=\"8\" fill=\"#ffffff\" stroke=\"#f472b6\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"55\" r=\"9\" fill=\"#f472b6\"/><text x=\"40\" y=\"52\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">Mixing</text><text x=\"40\" y=\"67\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">colours</text><rect x=\"120\" y=\"30\" width=\"100\" height=\"50\" rx=\"8\" fill=\"#ffffff\" stroke=\"#b91c1c\" stroke-width=\"2\"/><circle cx=\"135\" cy=\"55\" r=\"9\" fill=\"#b91c1c\"/><text x=\"150\" y=\"52\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">Liver &</text><text x=\"150\" y=\"67\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">kidneys</text><rect x=\"230\" y=\"30\" width=\"100\" height=\"50\" rx=\"8\" fill=\"#ffffff\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"245\" cy=\"55\" r=\"9\" fill=\"#38bdf8\"/><text x=\"260\" y=\"52\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">Dissolving</text><text x=\"260\" y=\"67\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">sugar, salt</text><rect x=\"10\" y=\"88\" width=\"100\" height=\"50\" rx=\"8\" fill=\"#ffffff\" stroke=\"#a855f7\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"113\" r=\"9\" fill=\"#a855f7\"/><text x=\"40\" y=\"110\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">Reflexes</text><text x=\"40\" y=\"125\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">& nerves</text><rect x=\"120\" y=\"88\" width=\"100\" height=\"50\" rx=\"8\" fill=\"#ffffff\" stroke=\"#facc15\" stroke-width=\"2\"/><circle cx=\"135\" cy=\"113\" r=\"9\" fill=\"#facc15\"/><text x=\"150\" y=\"110\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">Inventions</text><text x=\"150\" y=\"125\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">light bulb</text><rect x=\"230\" y=\"88\" width=\"100\" height=\"50\" rx=\"8\" fill=\"#ffffff\" stroke=\"#22c55e\" stroke-width=\"2\"/><circle cx=\"245\" cy=\"113\" r=\"9\" fill=\"#22c55e\"/><text x=\"260\" y=\"110\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">Screens &</text><text x=\"260\" y=\"125\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">healthy eyes</text><rect x=\"10\" y=\"146\" width=\"100\" height=\"50\" rx=\"8\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"171\" r=\"9\" fill=\"#f59e0b\"/><text x=\"40\" y=\"168\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">Clean</text><text x=\"40\" y=\"183\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">energy</text><rect x=\"120\" y=\"146\" width=\"100\" height=\"50\" rx=\"8\" fill=\"#ffffff\" stroke=\"#ef4444\" stroke-width=\"2\"/><circle cx=\"135\" cy=\"171\" r=\"9\" fill=\"#ef4444\"/><text x=\"150\" y=\"168\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">Body map:</text><text x=\"150\" y=\"183\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">organs</text><rect x=\"230\" y=\"146\" width=\"100\" height=\"50\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><circle cx=\"245\" cy=\"171\" r=\"9\" fill=\"#0ea5e9\"/><text x=\"260\" y=\"168\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e293b\">Maps &</text><text x=\"260\" y=\"183\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">compasses</text><polygon points=\"20,208 42,199 64,208 42,217\" fill=\"#1e293b\"/><rect x=\"32\" y=\"211\" width=\"20\" height=\"10\" rx=\"2\" fill=\"#1e293b\"/><path d=\"M62 208 L62 220\" stroke=\"#facc15\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"221\" r=\"2.5\" fill=\"#facc15\"/><text x=\"196\" y=\"218\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">100 days: You are a young scientist!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you mix yellow and blue paint, what colour will you get? Guess first!",
+      "Compare: which topic was easier for you – the body topics or the engineering topics? Why?",
+      "Explain: which invention from this time do you use every day, and why is it useful? Because …"
+    ],
+    "amy": [
+      "Red and blue – what colour now?",
+      "Point to your eyes! Point to your heart!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "mix",
+          "heart",
+          "map",
+          "sugar",
+          "eyes",
+          "sun"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the suns!",
+        "vi": "Chạm vỡ bong bóng có mặt trời",
+        "target": "sun",
+        "others": [
+          "🎨",
+          "👀",
+          "🗺️",
+          "🍬",
+          "🫀"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "mix",
+          "sun",
+          "eyes",
+          "map"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "In my body or not?",
+        "vi": "Kéo hình vào TRONG CƠ THỂ hoặc KHÔNG PHẢI",
+        "cats": [
+          {
+            "id": "body",
+            "label": "in my body",
+            "pic": "🧒"
+          },
+          {
+            "id": "not",
+            "label": "not in my body",
+            "pic": "🌍"
+          }
+        ],
+        "items": [
+          {
+            "pic": "👀",
+            "label": "eyes",
+            "cat": "body"
+          },
+          {
+            "pic": "🫀",
+            "label": "heart",
+            "cat": "body"
+          },
+          {
+            "pic": "🦵",
+            "label": "knee",
+            "cat": "body"
+          },
+          {
+            "pic": "☀️",
+            "label": "sun",
+            "cat": "not"
+          },
+          {
+            "pic": "🗺️",
+            "label": "map",
+            "cat": "not"
+          },
+          {
+            "pic": "🎨",
+            "label": "paint",
+            "cat": "not"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🎓",
+            "say": "Put on your hat!"
+          },
+          {
+            "pic": "👀",
+            "say": "Blink, blink, blink!"
+          },
+          {
+            "pic": "🥄",
+            "say": "Stir, stir, stir!"
+          },
+          {
+            "pic": "🦵",
+            "say": "Kick your leg!"
+          },
+          {
+            "pic": "🙇",
+            "say": "Take a bow!"
+          },
+          {
+            "pic": "👏",
+            "say": "One hundred days! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "mix",
+          "kidney",
+          "dissolve",
+          "reflex",
+          "brain",
+          "invention",
+          "screen",
+          "energy",
+          "solarpanel",
+          "heart",
+          "compass",
+          "map"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Our science show",
+        "vi": "Chạm theo đúng thứ tự chuẩn bị buổi trình diễn",
+        "steps": [
+          {
+            "pic": "🤔",
+            "t": "Choose your favourite experiment."
+          },
+          {
+            "pic": "🧺",
+            "t": "Collect the materials you need."
+          },
+          {
+            "pic": "🔁",
+            "t": "Practise the experiment once."
+          },
+          {
+            "pic": "🎤",
+            "t": "Show the experiment to your family."
+          },
+          {
+            "pic": "💬",
+            "t": "Explain what happened and why."
+          },
+          {
+            "pic": "🙋",
+            "t": "Answer questions from the audience."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "___ red and blue paint to make purple.",
+            "a": "mix"
+          },
+          {
+            "s": "Your ___ cleans your blood and makes urine.",
+            "a": "kidney"
+          },
+          {
+            "s": "Sugar can ___ in warm water.",
+            "a": "dissolve"
+          },
+          {
+            "s": "A ___ is a very fast move without thinking.",
+            "a": "reflex"
+          },
+          {
+            "s": "The light bulb was a great ___ .",
+            "a": "invention"
+          },
+          {
+            "s": "A ___ changes sunlight into electricity.",
+            "a": "solar panel"
+          },
+          {
+            "s": "The needle of a ___ points north.",
+            "a": "compass"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Science quiz: all topics",
+        "vi": "Đúng hay sai? (câu đố tổng hợp)",
+        "items": [
+          {
+            "s": "Red and yellow make orange.",
+            "a": true,
+            "why": "Red and yellow are primary colours. Mixed together, they make orange."
+          },
+          {
+            "s": "Sand dissolves in water like sugar.",
+            "a": false,
+            "why": "Sand does not dissolve. It sinks to the bottom."
+          },
+          {
+            "s": "Your kidneys clean your blood.",
+            "a": true,
+            "why": "They filter waste out of the blood and make urine."
+          },
+          {
+            "s": "You have to think hard before a reflex.",
+            "a": false,
+            "why": "A reflex is very fast and happens without thinking."
+          },
+          {
+            "s": "Solar panels make electricity from sunlight.",
+            "a": true,
+            "why": "Sunlight is clean energy."
+          },
+          {
+            "s": "After 20 minutes at a screen, look at something far away for 20 seconds.",
+            "a": true,
+            "why": "This is the 20-20-20 rule. It helps your eyes rest."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Body or science lab?",
+        "vi": "Chủ đề về CƠ THỂ hay KHOA HỌC – KỸ THUẬT?",
+        "cats": [
+          {
+            "id": "body",
+            "label": "Little Doctor (body)",
+            "pic": "🩺"
+          },
+          {
+            "id": "lab",
+            "label": "Science & engineering",
+            "pic": "🔬"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🫀",
+            "label": "heart",
+            "cat": "body"
+          },
+          {
+            "pic": "🦵",
+            "label": "knee reflex",
+            "cat": "body"
+          },
+          {
+            "pic": "👀",
+            "label": "healthy eyes",
+            "cat": "body"
+          },
+          {
+            "pic": "🧠",
+            "label": "brain and nerves",
+            "cat": "body"
+          },
+          {
+            "pic": "🎨",
+            "label": "mixing colours",
+            "cat": "lab"
+          },
+          {
+            "pic": "🧂",
+            "label": "dissolving salt",
+            "cat": "lab"
+          },
+          {
+            "pic": "💡",
+            "label": "light bulb",
+            "cat": "lab"
+          },
+          {
+            "pic": "🧭",
+            "label": "compass",
+            "cat": "lab"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "kidney",
+          "dissolve",
+          "reflex",
+          "solarpanel",
+          "compass",
+          "invention"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "mix",
+          "kidney",
+          "reflex",
+          "brain",
+          "screen",
+          "energy",
+          "heart",
+          "compass"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Day 100 Science Show & graduation",
+    "kind": "Thí nghiệm khoa học",
+    "time": "40–45 phút",
+    "materials": [
+      "Đồ dùng của thí nghiệm bé chọn (xem các lựa chọn ở bước 1–2)",
+      "Giấy bìa đen hoặc giấy màu, băng keo, len (làm mũ tốt nghiệp)",
+      "Giấy A4 và bút màu (làm giấy khen \"Young Scientist – 100 days\")",
+      "Giấy và bút để ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Choose one: walking water rainbow, coffee-filter kidney, or dissolving test with sugar, salt and sand.",
+        "vi": "Chọn 1: cầu vồng nước \"đi bộ\", quả thận bằng giấy lọc cà phê, hoặc thử hòa tan đường – muối – cát."
+      },
+      {
+        "en": "Or choose: reflex games, your recycled invention, a 20-20-20 timer, a water wheel, a body map or a water compass.",
+        "vi": "Hoặc chọn: trò chơi phản xạ, phát minh từ đồ tái chế, đồng hồ 20-20-20, bánh xe nước, bản đồ cơ thể hay la bàn nước."
+      },
+      {
+        "en": "Collect the materials and practise once. Make a paper graduation hat.",
+        "vi": "Chuẩn bị đồ dùng, tập thử 1 lần. Làm mũ tốt nghiệp bằng giấy."
+      },
+      {
+        "en": "Show time! Do the experiment for your family and say what you are doing.",
+        "vi": "Giờ trình diễn! Làm thí nghiệm trước cả nhà và nói con đang làm gì."
+      },
+      {
+        "en": "Explain what happened and why. Then ask your family 3 quiz questions.",
+        "vi": "Giải thích kết quả và vì sao. Sau đó đố cả nhà 3 câu hỏi."
+      },
+      {
+        "en": "Graduation! Wear your hat, get your certificate and take a family photo.",
+        "vi": "Lễ tốt nghiệp! Đội mũ, nhận giấy khen và chụp ảnh cả nhà."
+      }
+    ],
+    "andyExtra": "Andy: trước buổi diễn, viết thẻ nhắc 3 bước (First – Then – Finally). Trong khi diễn, đo và ghi 1 con số (ví dụ: số phút nước \"đi\" sang cốc bên kia, số giây đường tan trong nước ấm và nước lạnh, số cm thước rơi khi chơi bắt thước). Cuối buổi đếm: 100 ngày = bao nhiêu tuần và mấy ngày? (14 tuần 2 ngày)",
+    "amyExtra": "Amy: chọn trò dễ – pha màu bằng màu nước, khuấy đường, hoặc bắt tờ giấy rơi. Đội mũ tốt nghiệp, nói \"Look at me!\" rồi cúi chào; cả nhà vỗ tay.",
+    "phrases": [
+      "My favourite experiment was ___ because ___.",
+      "First I ___, then I ___, and finally I ___.",
+      "It happened because ___."
+    ],
+    "safety": "Ba mẹ ngồi cùng và giúp chuẩn bị. Không dùng lửa, không dùng nước nóng – nước ấm do ba mẹ pha. Nếu chọn la bàn nước: ba mẹ giữ kim, nam châm nhỏ để xa tầm tay Amy. Lau ngay nước đổ để không trơn ngã; đồ nhỏ (đồng xu, nắp chai) cất ngay sau khi diễn.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about all my favourite science topics, and it is day 100!",
+      "In the last nine days, I learnt about colours, kidneys, dissolving, reflexes, inventions, screens, clean energy, organs and maps.",
+      "My favourite discovery was the dissolving test.",
+      "Sugar and salt dissolve in water, but sand does not.",
+      "Warm water dissolves sugar faster than cold water.",
+      "Today I did the experiment again in my science show for my family.",
+      "I also know that my kidneys clean my blood and my heart pumps it around my body.",
+      "When I grow up, I want to be a doctor and a scientist!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about colours.",
+      "I mix red and blue.",
+      "Look! Purple!",
+      "One hundred days! Hooray!",
+      "Thank you!"
+    ]
+  },
+  "next": "Hoàn thành 100 ngày! 🎓",
+  "plan": [],
+  "log": []
+}

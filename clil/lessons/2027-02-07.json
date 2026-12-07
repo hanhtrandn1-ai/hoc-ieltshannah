@@ -1,0 +1,598 @@
+{
+  "date": "2027-02-07",
+  "dayLabel": "Chủ Nhật · 07/02/2027",
+  "strand": "Nature Lab",
+  "topic": "Seeds: How plants grow",
+  "topicVi": "Hạt nảy mầm",
+  "session": "1 buổi",
+  "bigQuestion": "What does a seed need to grow?",
+  "bigQuestionVi": "Một hạt giống cần những gì để nảy mầm và lớn lên?",
+  "clil": {
+    "content": "Hạt giống chứa một cây con rất nhỏ và thức ăn dự trữ bên trong. Để nảy mầm (germinate) hạt cần nước, không khí và độ ấm – chưa cần đất hay ánh sáng vì đã có sẵn thức ăn. Rễ (root) mọc ra trước và luôn đâm xuống dưới để hút nước; sau đó chồi (shoot) mọc lên hướng về ánh sáng. Khi lá xanh mở ra, cây cần ánh nắng (sunlight) để tự làm thức ăn, và cần đất để lấy nước, chất dinh dưỡng. Đậu xanh nảy mầm chỉ sau 1–2 ngày.",
+    "communication": "When I gave the bean water, it started to grow. / The root grows down, but the shoot grows up. / My bean is taller today than yesterday.",
+    "cognition": "Dự đoán hạt nào nảy mầm nhanh hơn (có nước / không nước); quan sát và vẽ nhật ký mỗi ngày; đo chiều dài rễ và chồi bằng thước (mm, cm) và so sánh qua các ngày; sắp xếp các giai đoạn nảy mầm theo thứ tự; giải thích vì sao hạt khô trong túi không mọc.",
+    "culture": "Ở Việt Nam, giá đỗ chính là hạt đậu xanh nảy mầm – món ăn quen thuộc trong phở, bánh xèo. Nông dân ngâm ủ thóc cho nảy mầm trước khi gieo mạ. Ngày Tết, nhiều nhà trồng cây và hoa; đầu xuân là mùa gieo hạt."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ (video tua nhanh time-lapse hạt nảy mầm rất hấp dẫn). Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What comes out first – the root or the shoot?\" / \"What does the seed need?\" Với Amy: hát bài gieo hạt và làm động tác hạt nhỏ lớn lên thành cây.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Seed germination",
+        "q": "Dr Binocs seed germination for kids"
+      },
+      {
+        "label": "SciShow Kids: How seeds grow",
+        "q": "SciShow Kids how do seeds grow"
+      },
+      {
+        "label": "Time-lapse: Bean growing",
+        "q": "bean seed growing time lapse root shoot"
+      },
+      {
+        "label": "Bài hát gieo hạt (cho Amy)",
+        "q": "I'm a little seed song for kids"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I gave the bean water, it started to grow.",
+      "The root grows down, but the shoot grows up.",
+      "My bean is taller today than yesterday."
+    ],
+    "amy": [
+      "Water, please!",
+      "Hello, sun!",
+      "Grow, grow, grow!"
+    ]
+  },
+  "words": [
+    {
+      "id": "seed",
+      "en": "seed",
+      "vi": "hạt giống",
+      "pic": "🫘",
+      "level": "both",
+      "def": "A small thing that a new plant grows from.",
+      "ex": "I put a seed in the jar."
+    },
+    {
+      "id": "sprout",
+      "en": "sprout",
+      "vi": "mầm (nảy mầm)",
+      "pic": "🌱",
+      "level": "andy",
+      "def": "A very young plant that has just come out of a seed.",
+      "ex": "After two days, my bean had a little sprout."
+    },
+    {
+      "id": "germinate",
+      "en": "germinate",
+      "vi": "nảy mầm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"30\" cy=\"34\" rx=\"14\" ry=\"10\" fill=\"#a16207\"/><path d=\"M30 44 Q28 54 22 60\" stroke=\"#f5f5f4\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M34 26 Q38 14 46 8\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"48\" cy=\"8\" rx=\"5\" ry=\"3\" fill=\"#22c55e\"/></svg>",
+      "level": "andy",
+      "def": "When a seed starts to grow and opens.",
+      "ex": "Seeds germinate when they get water and warmth."
+    },
+    {
+      "id": "root",
+      "en": "root",
+      "vi": "rễ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"0\" y=\"0\" width=\"64\" height=\"20\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"20\" width=\"64\" height=\"44\" fill=\"#92400e\"/><path d=\"M32 4 V20\" stroke=\"#16a34a\" stroke-width=\"3\"/><path d=\"M32 20 V56 M32 30 L20 42 M32 34 L46 46 M32 44 L24 54 M32 46 L40 58\" stroke=\"#fef3c7\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "The part of a plant under the ground. It drinks water.",
+      "ex": "The root grows down first."
+    },
+    {
+      "id": "shoot",
+      "en": "shoot",
+      "vi": "chồi, thân non",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"0\" y=\"44\" width=\"64\" height=\"20\" fill=\"#92400e\"/><path d=\"M32 44 Q30 30 32 16\" stroke=\"#16a34a\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"24\" cy=\"16\" rx=\"8\" ry=\"4\" fill=\"#22c55e\" transform=\"rotate(-20 24 16)\"/><ellipse cx=\"40\" cy=\"16\" rx=\"8\" ry=\"4\" fill=\"#22c55e\" transform=\"rotate(20 40 16)\"/><path d=\"M50 30 v-12 M46 22 l4 -4 l4 4\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "The part of a new plant that grows up towards the light.",
+      "ex": "The green shoot grew up out of the jar."
+    },
+    {
+      "id": "soil",
+      "en": "soil",
+      "vi": "đất",
+      "pic": "🟫",
+      "level": "both",
+      "def": "The brown ground where plants grow.",
+      "ex": "Plants grow in soil."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "both",
+      "def": "Seeds and plants need it to grow. We drink it too.",
+      "ex": "I give my bean a little water every day."
+    },
+    {
+      "id": "sunlight",
+      "en": "sunlight",
+      "vi": "ánh nắng mặt trời",
+      "pic": "🌤️",
+      "level": "andy",
+      "def": "Light from the sun. Green leaves use it to make food.",
+      "ex": "The young plant needs sunlight to grow leaves."
+    },
+    {
+      "id": "grow",
+      "en": "grow",
+      "vi": "lớn lên, mọc",
+      "pic": "📈",
+      "level": "both",
+      "def": "Get bigger.",
+      "ex": "My bean will grow every day."
+    },
+    {
+      "id": "observe",
+      "en": "observe",
+      "vi": "quan sát",
+      "pic": "👀",
+      "level": "andy",
+      "def": "Look at something carefully, like a scientist.",
+      "ex": "I observe my bean and draw it every day."
+    },
+    {
+      "id": "bean",
+      "en": "bean",
+      "vi": "hạt đậu",
+      "pic": "🫛",
+      "level": "both",
+      "def": "A seed from a bean plant. We can eat it or grow it.",
+      "ex": "A mung bean grows very fast."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "amy",
+      "def": "It is big and hot. It gives us light.",
+      "ex": "Hello, sun!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "A bean wakes up",
+      "paras": [
+        "A seed is like a tiny sleeping plant. It has food inside it.",
+        "Put a bean in a jar with wet cotton. Water and warmth help it germinate.",
+        "First, a white root grows down. Then a green shoot grows up and the leaves open.",
+        "Now the young plant needs sunlight and soil to grow big. Observe it every day!"
+      ],
+      "fact": "Science fact: The bean sprouts we eat in phở are mung bean seeds that have just started to grow!"
+    },
+    "amy": {
+      "title": "My little seed",
+      "paras": [
+        "This is a seed.",
+        "Water, water.",
+        "Hello, sun!",
+        "Look! It grows!"
+      ],
+      "fact": "Cho Amy tự tưới vài giọt nước vào lọ đậu mỗi sáng và nói \"Water, please!\", rồi giơ tay từ ngồi xổm đến đứng thẳng: \"Grow, grow, grow!\""
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"How a bean seed germinates in four stages: seed, root, shoot, young plant\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">How a seed grows</text><circle cx=\"306\" cy=\"48\" r=\"14\" fill=\"#facc15\"/><text x=\"270\" y=\"44\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#854d0e\">sunlight</text><rect x=\"10\" y=\"140\" width=\"320\" height=\"56\" fill=\"#a16207\"/><text x=\"20\" y=\"190\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#fef3c7\">soil</text><ellipse cx=\"50\" cy=\"140\" rx=\"14\" ry=\"9\" fill=\"#365314\"/><path d=\"M110 138 Q108 158 102 176\" stroke=\"#fef3c7\" stroke-width=\"3\" fill=\"none\"/><ellipse cx=\"114\" cy=\"132\" rx=\"14\" ry=\"9\" fill=\"#365314\"/><path d=\"M186 140 Q184 162 178 182 M184 156 L172 166\" stroke=\"#fef3c7\" stroke-width=\"3\" fill=\"none\"/><ellipse cx=\"190\" cy=\"132\" rx=\"13\" ry=\"8\" fill=\"#365314\"/><path d=\"M192 126 Q196 110 194 98\" stroke=\"#16a34a\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M262 140 Q260 166 254 188 M260 156 L246 168 M260 162 L272 176\" stroke=\"#fef3c7\" stroke-width=\"3\" fill=\"none\"/><path d=\"M262 140 Q264 110 262 78\" stroke=\"#16a34a\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"250\" cy=\"80\" rx=\"12\" ry=\"6\" fill=\"#22c55e\" transform=\"rotate(-25 250 80)\"/><ellipse cx=\"274\" cy=\"80\" rx=\"12\" ry=\"6\" fill=\"#22c55e\" transform=\"rotate(25 274 80)\"/><text x=\"50\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">1 seed</text><text x=\"114\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">2 root</text><text x=\"190\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">3 shoot</text><text x=\"262\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">4 leaves</text><text x=\"170\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">Needs water, air and warmth. Leaves need sunlight.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: one bean has water and one bean is dry. Which bean will sprout first? Guess, then check tomorrow!",
+      "Compare: how is the root different from the shoot? Think about colour and where it grows.",
+      "Explain: why does a dry seed in a packet not grow? Because …"
+    ],
+    "amy": [
+      "Show me how a seed grows! Small … big!",
+      "What does the seed drink?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "seed",
+          "water",
+          "sun",
+          "soil",
+          "grow",
+          "bean"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the water drops!",
+        "vi": "Chạm vỡ bong bóng có giọt nước",
+        "target": "water",
+        "others": [
+          "☀️",
+          "🌱",
+          "🫘",
+          "🌸",
+          "🍃"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "seed",
+          "water",
+          "sun",
+          "bean"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Plant or not a plant?",
+        "vi": "Kéo hình vào giỏ CÂY hoặc KHÔNG PHẢI CÂY",
+        "cats": [
+          {
+            "id": "plant",
+            "label": "plant",
+            "pic": "🌱"
+          },
+          {
+            "id": "not",
+            "label": "not a plant",
+            "pic": "🧸"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🌻",
+            "label": "sunflower",
+            "cat": "plant"
+          },
+          {
+            "pic": "🌳",
+            "label": "tree",
+            "cat": "plant"
+          },
+          {
+            "pic": "🌵",
+            "label": "cactus",
+            "cat": "plant"
+          },
+          {
+            "pic": "🐶",
+            "label": "dog",
+            "cat": "not"
+          },
+          {
+            "pic": "🚗",
+            "label": "car",
+            "cat": "not"
+          },
+          {
+            "pic": "⚽",
+            "label": "ball",
+            "cat": "not"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🫘",
+            "say": "Curl up small like a seed!"
+          },
+          {
+            "pic": "💧",
+            "say": "Rain is falling! Wiggle your fingers!"
+          },
+          {
+            "pic": "☀️",
+            "say": "Make a big sun with your arms!"
+          },
+          {
+            "pic": "🌱",
+            "say": "Grow, grow, stand up slowly!"
+          },
+          {
+            "pic": "🌻",
+            "say": "Open your arms like leaves!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "seed",
+          "sprout",
+          "germinate",
+          "root",
+          "shoot",
+          "soil",
+          "water",
+          "sunlight",
+          "grow",
+          "observe",
+          "bean"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "From seed to plant",
+        "vi": "Chạm theo đúng thứ tự hạt nảy mầm",
+        "steps": [
+          {
+            "pic": "🫘",
+            "t": "A dry seed sleeps. It has food inside."
+          },
+          {
+            "pic": "💧",
+            "t": "The seed gets water and swells up."
+          },
+          {
+            "pic": "⬇️",
+            "t": "A small white root grows down."
+          },
+          {
+            "pic": "⬆️",
+            "t": "A green shoot grows up towards the light."
+          },
+          {
+            "pic": "🌱",
+            "t": "The first leaves open."
+          },
+          {
+            "pic": "🌿",
+            "t": "The plant uses sunlight and grows bigger."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A new plant grows from a ___ .",
+            "a": "seed"
+          },
+          {
+            "s": "Seeds ___ when they get water and warmth.",
+            "a": "germinate"
+          },
+          {
+            "s": "The ___ grows down and drinks water.",
+            "a": "root"
+          },
+          {
+            "s": "The green ___ grows up towards the light.",
+            "a": "shoot"
+          },
+          {
+            "s": "Leaves need ___ to make food.",
+            "a": "sunlight"
+          },
+          {
+            "s": "I ___ my bean and draw it every day.",
+            "a": "observe"
+          },
+          {
+            "s": "Plants grow in ___ in the garden.",
+            "a": "soil"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Plant scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A seed needs water to germinate.",
+            "a": true,
+            "why": "Water wakes the seed up and makes it swell."
+          },
+          {
+            "s": "The shoot comes out of the seed before the root.",
+            "a": false,
+            "why": "The root comes out first and grows down."
+          },
+          {
+            "s": "A bean can start to grow on wet cotton without soil.",
+            "a": true,
+            "why": "The seed has its own food inside at first."
+          },
+          {
+            "s": "Roots always grow up towards the sun.",
+            "a": false,
+            "why": "Roots grow down. Shoots grow up towards the light."
+          },
+          {
+            "s": "Bean sprouts in phở are young bean plants.",
+            "a": true,
+            "why": "They are mung beans that have just germinated."
+          },
+          {
+            "s": "A dry seed in a packet grows very fast.",
+            "a": false,
+            "why": "Without water, a seed stays asleep."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Root or shoot?",
+        "vi": "Đặc điểm này của RỄ hay CHỒI?",
+        "cats": [
+          {
+            "id": "root",
+            "label": "root",
+            "pic": "⬇️"
+          },
+          {
+            "id": "shoot",
+            "label": "shoot",
+            "pic": "⬆️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "⬇️",
+            "label": "grows down",
+            "cat": "root"
+          },
+          {
+            "pic": "🤍",
+            "label": "white",
+            "cat": "root"
+          },
+          {
+            "pic": "💧",
+            "label": "drinks water from the soil",
+            "cat": "root"
+          },
+          {
+            "pic": "🟫",
+            "label": "stays under the ground",
+            "cat": "root"
+          },
+          {
+            "pic": "⬆️",
+            "label": "grows up",
+            "cat": "shoot"
+          },
+          {
+            "pic": "💚",
+            "label": "green",
+            "cat": "shoot"
+          },
+          {
+            "pic": "🍃",
+            "label": "has leaves",
+            "cat": "shoot"
+          },
+          {
+            "pic": "☀️",
+            "label": "grows towards the light",
+            "cat": "shoot"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "seed",
+          "sprout",
+          "root",
+          "shoot",
+          "sunlight",
+          "observe"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "seed",
+          "root",
+          "shoot",
+          "soil",
+          "water",
+          "grow",
+          "bean",
+          "sprout"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Bean-in-a-jar sprouting diary",
+    "kind": "Thí nghiệm khoa học",
+    "time": "20 phút hôm nay + 5 phút mỗi ngày trong 7 ngày",
+    "materials": [
+      "6–8 hạt đậu xanh hoặc đậu đen",
+      "2 lọ thủy tinh/nhựa trong (hoặc cốc nhựa trong)",
+      "Bông gòn hoặc khăn giấy",
+      "Nước sạch",
+      "Thước kẻ có vạch mm",
+      "Sổ nhỏ làm nhật ký, bút chì màu"
+    ],
+    "steps": [
+      {
+        "en": "Soak the beans in water for a few hours.",
+        "vi": "Ngâm hạt đậu trong nước vài tiếng."
+      },
+      {
+        "en": "Put wet cotton in a jar. Put the beans between the cotton and the side of the jar, so you can see them.",
+        "vi": "Lót bông ướt vào lọ, kẹp hạt đậu giữa bông và thành lọ để nhìn thấy được."
+      },
+      {
+        "en": "Make a test: jar A gets water, jar B stays dry. Predict which beans will grow.",
+        "vi": "Làm thí nghiệm so sánh: lọ A có nước, lọ B để khô. Đoán lọ nào nảy mầm."
+      },
+      {
+        "en": "Put the jars in a warm place. Keep the cotton in jar A wet, not too wet.",
+        "vi": "Đặt lọ ở chỗ ấm, giữ bông lọ A ẩm (không ngập nước)."
+      },
+      {
+        "en": "Observe every day. Measure the root and the shoot, then draw them in your diary.",
+        "vi": "Quan sát mỗi ngày, đo rễ và chồi, vẽ vào nhật ký."
+      },
+      {
+        "en": "When the leaves open, move the jar near a sunny window.",
+        "vi": "Khi lá mở, đưa lọ ra gần cửa sổ có nắng."
+      }
+    ],
+    "andyExtra": "Andy: nhật ký 7 ngày – mỗi ngày ghi: ngày | lọ A: rễ dài ___ mm, chồi dài ___ mm | lọ B: có gì thay đổi? Cuối tuần vẽ biểu đồ cột chiều dài chồi theo ngày và tính: chồi dài thêm bao nhiêu mm từ ngày 2 đến ngày 7? Ngày nào mọc nhanh nhất?",
+    "amyExtra": "Amy: tự bỏ hạt đậu vào lọ, nhỏ nước mỗi sáng bằng thìa và nói \"Water, please!\"; mỗi ngày dán 1 sticker vào nhật ký của anh khi thấy mầm lớn hơn; diễn \"hạt nhỏ lớn thành cây\".",
+    "phrases": [
+      "On day ___ , the root was ___ mm long.",
+      "The beans in jar ___ grew, because ___ .",
+      "My shoot is longer today than ___ ."
+    ],
+    "safety": "Ba mẹ giám sát. Hạt đậu nhỏ – không để Amy cho vào miệng, mũi; cất hạt thừa ngay. Dùng lọ nhựa hoặc để ba mẹ cầm lọ thủy tinh. Không ăn hạt mầm trong thí nghiệm (có thể bị mốc). Thay bông nếu có mùi hôi hoặc mốc, rửa tay sau khi chạm.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about seeds and how plants grow.",
+      "A seed is like a tiny sleeping plant with food inside.",
+      "Seeds need water, air and warmth to germinate.",
+      "I put some beans in a jar with wet cotton.",
+      "Jar A had water, but jar B was dry, and only the beans in jar A started to grow.",
+      "First a white root grew down, then a green shoot grew up.",
+      "I observe my beans every day and measure the root and the shoot with a ruler.",
+      "When the leaves open, the young plant needs sunlight and soil to grow big.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about seeds.",
+      "This is my seed.",
+      "I give it water.",
+      "Hello, sun! It grows!",
+      "Thank you!"
+    ]
+  },
+  "next": "Vets: Animal doctors (Little Doctor) — Bác sĩ thú y: đóng vai phòng khám thú cưng, băng bó thú bông",
+  "plan": [],
+  "log": []
+}

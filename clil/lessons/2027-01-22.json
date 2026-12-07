@@ -1,0 +1,616 @@
+{
+  "date": "2027-01-22",
+  "dayLabel": "Thứ Sáu · 22/01/2027",
+  "strand": "Nature Lab",
+  "topic": "Polar animals",
+  "topicVi": "Động vật vùng cực",
+  "session": "1 buổi",
+  "bigQuestion": "How do animals stay warm in the ice?",
+  "bigQuestionVi": "Động vật giữ ấm thế nào giữa băng giá?",
+  "clil": {
+    "content": "Hai vùng cực rất lạnh của Trái Đất: Bắc Cực (Arctic) ở phía bắc – có gấu Bắc Cực, hải cẩu, cá voi; Nam Cực (Antarctic) ở phía nam – có chim cánh cụt, hải cẩu. Gấu Bắc Cực và chim cánh cụt không bao giờ gặp nhau ngoài tự nhiên! Động vật giữ ấm nhờ: lớp mỡ dày dưới da (blubber) cách nhiệt, lông dày (fur) hoặc lông vũ xếp sát nhau, da gấu Bắc Cực màu đen để hấp thụ nắng; chim cánh cụt đứng sát nhau thành đàn (huddle) để giữ ấm. Mỡ và lông ngăn hơi ấm cơ thể thoát ra ngoài nước lạnh.",
+    "communication": "Penguins live in the Antarctic, but polar bears live in the Arctic. / My hand in the blubber glove stayed warm for longer than my bare hand. / Seals don't feel cold because they have thick blubber.",
+    "cognition": "Dự đoán tay có \"găng mỡ\" chịu lạnh được bao lâu so với tay không; bấm giờ và ghi lại số giây; so sánh hai kết quả; giải thích vì sao lớp mỡ giúp giữ ấm; phân loại con vật sống ở Bắc Cực / Nam Cực.",
+    "culture": "Việt Nam ở gần xích đạo nên không có băng tuyết, nhưng các con có thể thấy chim cánh cụt, hải cẩu ở thủy cung (Vinpearl, Sea Life…). Người Inuit ở Bắc Cực mặc áo lông dày và từng xây nhà tuyết (igloo). Các nhà khoa học từ nhiều nước sống ở các trạm nghiên cứu tại Nam Cực để tìm hiểu băng và khí hậu."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Where do penguins live – Arctic or Antarctic?\" / \"How does blubber help a seal?\" Với Amy: hát bài chim cánh cụt và đi lạch bạch theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Polar animals",
+        "q": "Dr Binocs polar animals Arctic Antarctic"
+      },
+      {
+        "label": "National Geographic Kids: Polar bears",
+        "q": "National Geographic Kids polar bear facts"
+      },
+      {
+        "label": "SciShow Kids: Blubber",
+        "q": "SciShow Kids how animals stay warm blubber"
+      },
+      {
+        "label": "Bài hát chim cánh cụt (cho Amy)",
+        "q": "penguin dance song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Penguins live in the Antarctic, but polar bears live in the Arctic.",
+      "Seals can swim in icy water because they have thick blubber.",
+      "My hand in the blubber glove stayed warm for longer than my bare hand."
+    ],
+    "amy": [
+      "Brr! It's cold!",
+      "Waddle like a penguin!",
+      "The bear eats fish."
+    ]
+  },
+  "words": [
+    {
+      "id": "polar",
+      "en": "polar",
+      "vi": "(thuộc) vùng cực",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"26\" fill=\"#3b82f6\"/><path d=\"M14 30 q8 -6 14 2 q4 8 -4 10 q-8 0 -10 -12 Z M38 30 q8 -4 12 4 q-2 8 -10 6 Z\" fill=\"#22c55e\"/><ellipse cx=\"32\" cy=\"10\" rx=\"14\" ry=\"6\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><ellipse cx=\"32\" cy=\"54\" rx=\"14\" ry=\"6\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "ex": "Polar animals live in very cold places.",
+      "def": "Near the very top or the very bottom of the Earth."
+    },
+    {
+      "id": "arctic",
+      "en": "Arctic",
+      "vi": "Bắc Cực",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"26\" fill=\"#3b82f6\"/><path d=\"M14 26 q8 -6 14 2 q4 8 -4 12 q-8 0 -10 -14 Z M38 30 q8 -4 12 4 q-2 8 -10 6 Z\" fill=\"#22c55e\"/><ellipse cx=\"32\" cy=\"12\" rx=\"14\" ry=\"6\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "ex": "Polar bears live in the Arctic.",
+      "def": "The cold, icy place at the top of the Earth."
+    },
+    {
+      "id": "antarctic",
+      "en": "Antarctic",
+      "vi": "Nam Cực",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"26\" fill=\"#3b82f6\"/><path d=\"M14 26 q8 -6 14 2 q4 8 -4 12 q-8 0 -10 -14 Z M38 30 q8 -4 12 4 q-2 8 -10 6 Z\" fill=\"#22c55e\"/><ellipse cx=\"32\" cy=\"52\" rx=\"14\" ry=\"6\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "ex": "Penguins live in the Antarctic.",
+      "def": "The cold, icy land at the bottom of the Earth."
+    },
+    {
+      "id": "penguin",
+      "en": "penguin",
+      "vi": "chim cánh cụt",
+      "pic": "🐧",
+      "level": "both",
+      "ex": "Penguins stand close together to keep warm.",
+      "def": "A black and white bird. It can swim but it can't fly."
+    },
+    {
+      "id": "polarbear",
+      "en": "polar bear",
+      "vi": "gấu Bắc Cực",
+      "pic": "🐻‍❄️",
+      "level": "andy",
+      "ex": "A polar bear has black skin under its white fur.",
+      "def": "A big white bear that lives in the Arctic."
+    },
+    {
+      "id": "seal",
+      "en": "seal",
+      "vi": "hải cẩu",
+      "pic": "🦭",
+      "level": "andy",
+      "ex": "The seal swims in the icy sea.",
+      "def": "A sea animal with flippers. It swims and eats fish."
+    },
+    {
+      "id": "blubber",
+      "en": "blubber",
+      "vi": "lớp mỡ dày dưới da",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"6\" width=\"52\" height=\"10\" fill=\"#e2e8f0\"/><rect x=\"6\" y=\"16\" width=\"52\" height=\"4\" fill=\"#1f2937\"/><rect x=\"6\" y=\"20\" width=\"52\" height=\"24\" fill=\"#fde68a\"/><rect x=\"6\" y=\"44\" width=\"52\" height=\"14\" fill=\"#fca5a5\"/><circle cx=\"20\" cy=\"30\" r=\"3\" fill=\"#fbbf24\"/><circle cx=\"40\" cy=\"34\" r=\"3\" fill=\"#fbbf24\"/></svg>",
+      "level": "andy",
+      "ex": "Seals have thick blubber.",
+      "def": "A thick layer of fat under the skin. It keeps animals warm."
+    },
+    {
+      "id": "ice",
+      "en": "ice",
+      "vi": "băng, nước đá",
+      "pic": "🧊",
+      "level": "both",
+      "ex": "Polar bears walk on the ice.",
+      "def": "Very cold water that is hard."
+    },
+    {
+      "id": "cold",
+      "en": "cold",
+      "vi": "lạnh",
+      "pic": "🥶",
+      "level": "both",
+      "ex": "The Antarctic is the coldest place on Earth.",
+      "def": "Not warm at all. Brr!"
+    },
+    {
+      "id": "fur",
+      "en": "fur",
+      "vi": "bộ lông thú",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"36\" rx=\"24\" ry=\"20\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><path d=\"M14 30 q4 -6 8 0 M24 24 q4 -6 8 0 M34 24 q4 -6 8 0 M44 30 q4 -6 8 0 M18 42 q4 -6 8 0 M30 40 q4 -6 8 0 M40 44 q4 -6 8 0\" stroke=\"#94a3b8\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Thick fur keeps the polar bear warm.",
+      "def": "The thick, soft hair on an animal."
+    },
+    {
+      "id": "warm",
+      "en": "warm",
+      "vi": "ấm",
+      "pic": "🧣",
+      "level": "andy",
+      "ex": "Blubber keeps animals warm in icy water.",
+      "def": "Not cold. Nice and a little hot."
+    },
+    {
+      "id": "bear",
+      "en": "bear",
+      "vi": "con gấu",
+      "pic": "🐻",
+      "level": "amy",
+      "ex": "Look! A big bear!",
+      "def": "A big animal with fur. A polar bear is white."
+    },
+    {
+      "id": "fish",
+      "en": "fish",
+      "vi": "con cá",
+      "pic": "🐟",
+      "level": "amy",
+      "ex": "The penguin eats a fish.",
+      "def": "It lives and swims in water."
+    },
+    {
+      "id": "snow",
+      "en": "snow",
+      "vi": "tuyết",
+      "pic": "❄️",
+      "level": "amy",
+      "ex": "Brr! Cold snow!",
+      "def": "Soft, white, cold. It falls from the sky."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Warm in the ice",
+      "paras": [
+        "The Arctic and the Antarctic are polar places. They are very cold, with lots of ice and snow.",
+        "Polar bears live in the Arctic. Their thick fur and black skin keep them warm.",
+        "Penguins live in the Antarctic. They stand close together when it is very cold.",
+        "Seals have thick blubber under their skin. This fat keeps them warm in icy water."
+      ],
+      "fact": "Science fact: A polar bear's fur is not really white – each hair is clear and hollow, and its skin is black!"
+    },
+    "amy": {
+      "title": "Brr! Cold!",
+      "paras": [
+        "This is ice.",
+        "Brr! It's cold!",
+        "Look! A penguin!",
+        "The bear eats fish."
+      ],
+      "fact": "Cho Amy cầm thử một viên đá lạnh (vài giây, có khăn) và nói \"Brr! Cold!\"; sau đó cùng ba mẹ đi lạch bạch như chim cánh cụt và ôm nhau thật sát để \"giữ ấm như đàn chim cánh cụt\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Globe showing the Arctic in the north and the Antarctic in the south, and layers of fur, skin and blubber\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">How do polar animals stay warm?</text><text x=\"85\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">ARCTIC (north)</text><text x=\"85\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">polar bears, seals</text><circle cx=\"85\" cy=\"128\" r=\"62\" fill=\"#3b82f6\"/><path d=\"M40 112 q18 -14 32 2 q8 16 -8 24 q-18 2 -24 -26 Z M95 118 q20 -10 30 8 q-4 18 -24 14 Z\" fill=\"#22c55e\"/><ellipse cx=\"85\" cy=\"74\" rx=\"32\" ry=\"10\" fill=\"#ffffff\" stroke=\"#7dd3fc\" stroke-width=\"2\"/><ellipse cx=\"85\" cy=\"182\" rx=\"32\" ry=\"10\" fill=\"#ffffff\" stroke=\"#7dd3fc\" stroke-width=\"2\"/><text x=\"85\" y=\"208\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">ANTARCTIC (south)</text><text x=\"85\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">penguins, seals</text><text x=\"252\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">How blubber works</text><rect x=\"185\" y=\"52\" width=\"135\" height=\"14\" fill=\"#bae6fd\"/><text x=\"252\" y=\"63\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">icy water</text><rect x=\"185\" y=\"66\" width=\"135\" height=\"18\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"252\" y=\"79\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">fur</text><rect x=\"185\" y=\"84\" width=\"135\" height=\"6\" fill=\"#1f2937\"/><rect x=\"185\" y=\"90\" width=\"135\" height=\"44\" fill=\"#fde68a\"/><text x=\"252\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">blubber (fat)</text><rect x=\"185\" y=\"134\" width=\"135\" height=\"26\" fill=\"#fca5a5\"/><text x=\"252\" y=\"151\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7f1d1d\">warm body</text><text x=\"252\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0c4a6e\">Fur and blubber stop</text><text x=\"252\" y=\"194\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0c4a6e\">heat leaving the body.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: how many seconds can you keep your hand in ice water with the blubber glove? And without it? Guess first!",
+      "Compare: how is a penguin different from a polar bear? Think about where they live and how they keep warm.",
+      "Explain: why don't seals get cold in icy water? Because …"
+    ],
+    "amy": [
+      "Where is the penguin? Point!",
+      "Is ice hot or cold?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "penguin",
+          "ice",
+          "cold",
+          "bear",
+          "fish",
+          "snow"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the penguins!",
+        "vi": "Chạm vỡ bong bóng có chim cánh cụt",
+        "target": "penguin",
+        "others": [
+          "🐻",
+          "🐟",
+          "🧊",
+          "🐫",
+          "🐶"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "penguin",
+          "bear",
+          "fish",
+          "ice"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hot or cold?",
+        "vi": "Kéo hình vào giỏ NÓNG hoặc LẠNH",
+        "cats": [
+          {
+            "id": "hot",
+            "label": "hot",
+            "pic": "☀️"
+          },
+          {
+            "id": "cold",
+            "label": "cold",
+            "pic": "❄️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧊",
+            "label": "ice",
+            "cat": "cold"
+          },
+          {
+            "pic": "⛄",
+            "label": "snowman",
+            "cat": "cold"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "cold"
+          },
+          {
+            "pic": "🔥",
+            "label": "fire",
+            "cat": "hot"
+          },
+          {
+            "pic": "🌵",
+            "label": "desert",
+            "cat": "hot"
+          },
+          {
+            "pic": "☕",
+            "label": "hot tea",
+            "cat": "hot"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🐧",
+            "say": "Waddle like a penguin!"
+          },
+          {
+            "pic": "🥶",
+            "say": "Brr! It's cold! Shiver!"
+          },
+          {
+            "pic": "🐻‍❄️",
+            "say": "Walk like a big bear! Stomp, stomp!"
+          },
+          {
+            "pic": "🐟",
+            "say": "Swim like a fish!"
+          },
+          {
+            "pic": "🤗",
+            "say": "Huddle together! Hug!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "polar",
+          "arctic",
+          "antarctic",
+          "penguin",
+          "polarbear",
+          "seal",
+          "blubber",
+          "ice",
+          "cold",
+          "fur",
+          "warm"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Blubber glove test",
+        "vi": "Chạm theo đúng thứ tự làm thí nghiệm",
+        "steps": [
+          {
+            "pic": "🧊",
+            "t": "Fill a bowl with water and lots of ice."
+          },
+          {
+            "pic": "🛍️",
+            "t": "An adult fills a zip bag with vegetable fat."
+          },
+          {
+            "pic": "✋",
+            "t": "Put your hand in another bag and push it into the fat bag."
+          },
+          {
+            "pic": "⏱️",
+            "t": "Put your bare hand in the ice water. Time it and take it out when it feels cold."
+          },
+          {
+            "pic": "🧤",
+            "t": "Now put the blubber glove in the ice water. Time it again."
+          },
+          {
+            "pic": "📝",
+            "t": "Compare the times. Which hand stayed warm longer?"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Polar bears live in the ___ .",
+            "a": "Arctic"
+          },
+          {
+            "s": "Penguins live in the ___ .",
+            "a": "Antarctic"
+          },
+          {
+            "s": "___ is a thick layer of fat under the skin.",
+            "a": "blubber"
+          },
+          {
+            "s": "Thick ___ keeps the polar bear warm.",
+            "a": "fur"
+          },
+          {
+            "s": "The ___ swims in icy water and eats fish.",
+            "a": "seal"
+          },
+          {
+            "s": "Polar bears walk on the ___ .",
+            "a": "ice"
+          },
+          {
+            "s": "Blubber keeps animals ___ .",
+            "a": "warm"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Polar explorer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Polar bears and penguins live together.",
+            "a": false,
+            "why": "Polar bears live in the Arctic (north). Penguins live in the Antarctic (south)."
+          },
+          {
+            "s": "Blubber is a layer of fat that keeps animals warm.",
+            "a": true,
+            "why": "Fat stops heat leaving the body."
+          },
+          {
+            "s": "A polar bear has black skin.",
+            "a": true,
+            "why": "Black skin takes in heat from the sun."
+          },
+          {
+            "s": "Penguins can fly.",
+            "a": false,
+            "why": "Penguins are birds, but they can't fly. They are great swimmers."
+          },
+          {
+            "s": "Penguins stand close together to keep warm.",
+            "a": true,
+            "why": "In a huddle, they share their warmth."
+          },
+          {
+            "s": "The Arctic is at the bottom of the Earth.",
+            "a": false,
+            "why": "The Arctic is at the top. The Antarctic is at the bottom."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Arctic or Antarctic?",
+        "vi": "Con vật này sống ở Bắc Cực hay Nam Cực?",
+        "cats": [
+          {
+            "id": "arctic",
+            "label": "Arctic (north)",
+            "pic": "⬆️"
+          },
+          {
+            "id": "antarctic",
+            "label": "Antarctic (south)",
+            "pic": "⬇️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐻‍❄️",
+            "label": "polar bear",
+            "cat": "arctic"
+          },
+          {
+            "pic": "🦊",
+            "label": "Arctic fox",
+            "cat": "arctic"
+          },
+          {
+            "pic": "🦌",
+            "label": "reindeer",
+            "cat": "arctic"
+          },
+          {
+            "pic": "🐋",
+            "label": "narwhal",
+            "cat": "arctic"
+          },
+          {
+            "pic": "🐧",
+            "label": "emperor penguin",
+            "cat": "antarctic"
+          },
+          {
+            "pic": "🐧",
+            "label": "Adelie penguin",
+            "cat": "antarctic"
+          },
+          {
+            "pic": "🦐",
+            "label": "krill",
+            "cat": "antarctic"
+          },
+          {
+            "pic": "🦭",
+            "label": "leopard seal",
+            "cat": "antarctic"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "penguin",
+          "polarbear",
+          "seal",
+          "blubber",
+          "fur",
+          "ice"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "ice",
+          "cold",
+          "fur",
+          "seal",
+          "warm",
+          "polar",
+          "penguin",
+          "blubber"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Blubber glove",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "4 túi zip cỡ lớn",
+      "1 hộp mỡ thực vật / shortening hoặc bơ thực vật (khoảng 200–300 g)",
+      "Băng keo",
+      "1 chậu nước + nhiều đá viên",
+      "Đồng hồ bấm giờ (điện thoại)",
+      "Khăn lau tay, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Fill a bowl with cold water and lots of ice.",
+        "vi": "Đổ nước và thật nhiều đá vào chậu."
+      },
+      {
+        "en": "An adult puts the fat into a zip bag. Turn another bag inside out and put it inside, then tape the tops together.",
+        "vi": "Người lớn cho mỡ vào 1 túi zip, lồng túi thứ hai vào trong rồi dán kín miệng hai túi – mỡ nằm giữa, tạo thành \"găng tay mỡ\"."
+      },
+      {
+        "en": "Put your bare hand in the ice water. Time it. Take it out when it feels too cold.",
+        "vi": "Nhúng tay trần vào nước đá, bấm giờ, rút ra ngay khi thấy lạnh buốt."
+      },
+      {
+        "en": "Warm your hand. Put it in the blubber glove and dip it in the ice water. Time it again.",
+        "vi": "Làm ấm tay lại, xỏ tay vào găng mỡ rồi nhúng vào nước đá, bấm giờ lần nữa."
+      },
+      {
+        "en": "Compare the two times. Which hand stayed warm longer?",
+        "vi": "So sánh hai thời gian: tay nào giữ ấm lâu hơn?"
+      },
+      {
+        "en": "Extra: try a glove with an empty bag (no fat). Is it as warm?",
+        "vi": "Mở rộng: thử găng chỉ có túi rỗng (không mỡ) – có ấm bằng không?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"hand\" – \"guess (seconds)\" – \"time (seconds)\" cho 3 lần thử: tay trần / găng túi rỗng / găng mỡ. Con tính găng mỡ giữ ấm lâu hơn tay trần bao nhiêu giây và vẽ biểu đồ cột. Con trả lời: lớp mỡ của hải cẩu giống phần nào trong găng?",
+    "amyExtra": "Amy: chạm nhanh tay vào nước đá và nói \"Brr! Cold!\", rồi xỏ tay vào găng mỡ có ba mẹ giữ và nói \"Warm!\"; đếm đá viên \"one, two, three…\" và đi lạch bạch như chim cánh cụt.",
+    "phrases": [
+      "My bare hand stayed in the ice water for ___ seconds.",
+      "With the blubber glove, it stayed in for ___ seconds.",
+      "Blubber keeps seals warm because ___ ."
+    ],
+    "safety": "Ba mẹ ngồi cùng và bấm giờ. Mỗi lần nhúng tay tối đa 1 phút; rút tay ra ngay nếu thấy buốt, đau hoặc tê, lau khô và làm ấm tay. Amy chỉ chạm nước đá vài giây. Không để Amy ngậm đá viên hoặc túi nilon. Lau sạch nước đổ để không trơn ngã.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about polar animals.",
+      "The Arctic and the Antarctic are very cold polar places with lots of ice.",
+      "Polar bears live in the Arctic, but penguins live in the Antarctic.",
+      "A polar bear has thick fur and black skin to keep it warm.",
+      "Seals have thick blubber, and this fat keeps them warm in icy water.",
+      "I made a blubber glove with a zip bag and vegetable fat.",
+      "My hand in the blubber glove stayed warm for longer than my bare hand.",
+      "Penguins stand close together because it helps them keep warm.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about penguins.",
+      "This is ice. Brr! It's cold!",
+      "The penguin waddles.",
+      "The bear eats fish.",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Cảm xúc (Little Doctor) — Feelings: Happy, sad, angry: làm mặt cảm xúc bằng đĩa giấy và \"nhiệt kế cảm xúc\"",
+  "plan": [],
+  "log": []
+}

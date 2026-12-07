@@ -1,0 +1,635 @@
+{
+  "date": "2026-12-01",
+  "dayLabel": "Thứ Ba · 01/12/2026",
+  "strand": "Space Explorer",
+  "topic": "The Moon: Phases and craters",
+  "topicVi": "Mặt Trăng: các pha trăng và miệng hố",
+  "session": "1 buổi",
+  "bigQuestion": "Why does the Moon change its shape every night?",
+  "bigQuestionVi": "Vì sao mỗi đêm Mặt Trăng lại có hình dạng khác nhau?",
+  "clil": {
+    "content": "Mặt Trăng không tự phát sáng – nó phản chiếu ánh sáng Mặt Trời. Mặt Trăng quay quanh Trái Đất khoảng 29,5 ngày (khoảng 1 tháng); một nửa Mặt Trăng luôn được Mặt Trời chiếu sáng, nhưng từ Trái Đất ta thấy phần sáng đó nhiều hay ít tùy vị trí → các pha: trăng non – lưỡi liềm – bán nguyệt – trăng khuyết lồi – trăng tròn, rồi nhỏ dần lại. Miệng hố (crater) do thiên thạch, đá vũ trụ va vào; Mặt Trăng không có không khí, gió, mưa nên miệng hố và dấu chân phi hành gia còn nguyên rất lâu.",
+    "communication": "The Moon shines because it reflects light from the sun. / The Earth is bigger than the Moon. / When I scraped off more cream, my cookie became a full moon.",
+    "cognition": "Dự đoán hình dạng trăng tối nay; sắp xếp các pha trăng theo đúng thứ tự; so sánh Mặt Trời (tự phát sáng) với Mặt Trăng (phản chiếu); giải thích vì sao trăng 'đổi hình' dù Mặt Trăng không thay đổi; phân loại vật tự phát sáng / không tự phát sáng.",
+    "culture": "Lịch âm của người Việt dựa theo Mặt Trăng: mùng 1 là trăng non, ngày rằm (15 âm lịch) là trăng tròn. Tết Trung Thu (rằm tháng Tám) rước đèn ngắm trăng tròn, kể chuyện chú Cuội – chị Hằng. Năm 1969, phi hành gia Neil Armstrong (Mỹ) là người đầu tiên đặt chân lên Mặt Trăng; ngày nay nhiều nước đang lên kế hoạch đưa người trở lại."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Does the Moon make its own light?\" / \"What makes the craters?\" Với Amy: hát bài về Mặt Trăng, chỉ tay lên trời và làm động tác theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Phases of the Moon",
+        "q": "Dr Binocs phases of the moon"
+      },
+      {
+        "label": "SciShow Kids: Why does the Moon change shape",
+        "q": "SciShow Kids why does the moon change shape"
+      },
+      {
+        "label": "National Geographic Kids: Moon facts & craters",
+        "q": "National Geographic Kids moon facts craters for kids"
+      },
+      {
+        "label": "Bài hát Mặt Trăng (cho Amy)",
+        "q": "I see the moon song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "The Moon shines because it reflects light from the sun.",
+      "The Earth is bigger than the Moon.",
+      "When I scraped off more cream, my cookie became a full moon."
+    ],
+    "amy": [
+      "I see the moon!",
+      "Hello, moon!",
+      "Big moon, little star."
+    ]
+  },
+  "words": [
+    {
+      "id": "moon",
+      "en": "moon",
+      "vi": "Mặt Trăng",
+      "pic": "🌝",
+      "level": "both",
+      "ex": "Look at the moon tonight!",
+      "def": "The big round thing we see in the sky at night. It goes around the Earth."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "Mặt Trời",
+      "pic": "☀️",
+      "level": "both",
+      "ex": "The sun is very hot and bright.",
+      "def": "A star very near to us. It gives us light and heat."
+    },
+    {
+      "id": "crater",
+      "en": "crater",
+      "vi": "miệng hố (thiên thạch)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"26\" fill=\"#cbd5e1\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"24\" r=\"7\" fill=\"#94a3b8\" stroke=\"#475569\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"38\" r=\"9\" fill=\"#94a3b8\" stroke=\"#475569\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"44\" r=\"4\" fill=\"#94a3b8\" stroke=\"#475569\" stroke-width=\"1.5\"/><circle cx=\"42\" cy=\"18\" r=\"3\" fill=\"#94a3b8\" stroke=\"#475569\" stroke-width=\"1.5\"/></svg>",
+      "level": "andy",
+      "ex": "There are thousands of craters on the Moon.",
+      "def": "A big round hole. Space rocks make craters when they hit the Moon."
+    },
+    {
+      "id": "phase",
+      "en": "phase",
+      "vi": "pha (hình dạng) Mặt Trăng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><g stroke=\"#64748b\" stroke-width=\"1.5\"><circle cx=\"12\" cy=\"32\" r=\"9\" fill=\"#334155\"/><circle cx=\"32\" cy=\"32\" r=\"9\" fill=\"#334155\"/><circle cx=\"52\" cy=\"32\" r=\"9\" fill=\"#fde68a\"/></g><path d=\"M32 23 A9 9 0 0 1 32 41 Z\" fill=\"#fde68a\"/><path d=\"M12 23 A9 9 0 0 1 12 41 A5 9 0 0 0 12 23 Z\" fill=\"#fde68a\"/></svg>",
+      "level": "andy",
+      "ex": "The Moon has a new phase every few days.",
+      "def": "The shape of the bright part of the Moon that we see from Earth."
+    },
+    {
+      "id": "crescent",
+      "en": "crescent",
+      "vi": "trăng lưỡi liềm",
+      "pic": "🌙",
+      "level": "andy",
+      "ex": "Tonight the Moon is a thin crescent.",
+      "def": "A thin, curved shape, like a banana. A small part of the Moon is bright."
+    },
+    {
+      "id": "fullmoon",
+      "en": "full moon",
+      "vi": "trăng tròn",
+      "pic": "🌕",
+      "level": "andy",
+      "ex": "There is a full moon at the Mid-Autumn Festival.",
+      "def": "When we can see all of the bright, round side of the Moon."
+    },
+    {
+      "id": "newmoon",
+      "en": "new moon",
+      "vi": "trăng non (không thấy trăng)",
+      "pic": "🌑",
+      "level": "andy",
+      "ex": "We cannot see the Moon at new moon.",
+      "def": "When the bright side of the Moon is away from us, so we cannot see it."
+    },
+    {
+      "id": "reflect",
+      "en": "reflect",
+      "vi": "phản chiếu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"12\" cy=\"14\" r=\"9\" fill=\"#facc15\"/><path d=\"M20 20 L38 34\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"40\" r=\"11\" fill=\"#e2e8f0\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M38 48 L20 58 M20 58 L27 58 M20 58 L23 52\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The Moon reflects light from the sun.",
+      "def": "When light hits something and bounces back, like in a mirror."
+    },
+    {
+      "id": "orbit",
+      "en": "orbit",
+      "vi": "quỹ đạo / quay quanh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"22\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"32\" cy=\"32\" r=\"10\" fill=\"#3b82f6\"/><path d=\"M27 28q4 -3 7 1q3 4 -2 6z\" fill=\"#22c55e\"/><circle cx=\"54\" cy=\"32\" r=\"5\" fill=\"#e2e8f0\" stroke=\"#64748b\" stroke-width=\"1.5\"/><path d=\"M50 14 l4 4 l-6 1\" stroke=\"#64748b\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The Moon orbits the Earth in about a month.",
+      "def": "To go round and round something in space."
+    },
+    {
+      "id": "astronaut",
+      "en": "astronaut",
+      "vi": "nhà du hành vũ trụ",
+      "pic": "🧑‍🚀",
+      "level": "andy",
+      "ex": "Astronauts walked on the Moon in 1969.",
+      "def": "A person who travels into space."
+    },
+    {
+      "id": "telescope",
+      "en": "telescope",
+      "vi": "kính thiên văn",
+      "pic": "🔭",
+      "level": "andy",
+      "ex": "I can see craters with a telescope.",
+      "def": "A long tube that makes things far away look big and near."
+    },
+    {
+      "id": "rock",
+      "en": "rock",
+      "vi": "đá",
+      "pic": "🪨",
+      "level": "andy",
+      "ex": "Astronauts brought Moon rocks back to Earth.",
+      "def": "A hard piece of stone. The Moon is made of rock and dust."
+    },
+    {
+      "id": "star",
+      "en": "star",
+      "vi": "ngôi sao",
+      "pic": "⭐",
+      "level": "amy",
+      "ex": "Twinkle, twinkle, little star.",
+      "def": "A tiny bright light in the night sky."
+    },
+    {
+      "id": "night",
+      "en": "night",
+      "vi": "ban đêm",
+      "pic": "🌃",
+      "level": "amy",
+      "ex": "I see the moon at night.",
+      "def": "The dark time when we sleep."
+    },
+    {
+      "id": "cookie",
+      "en": "cookie",
+      "vi": "bánh quy",
+      "pic": "🍪",
+      "level": "amy",
+      "ex": "My cookie is a full moon!",
+      "def": "A small sweet biscuit. Today it is our moon!"
+    },
+    {
+      "id": "rocket",
+      "en": "rocket",
+      "vi": "tên lửa",
+      "pic": "🚀",
+      "level": "amy",
+      "ex": "The rocket goes up, up, up!",
+      "def": "It flies people into space. Whoosh!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Our changing Moon",
+      "paras": [
+        "The Moon is our nearest neighbour in space. It is made of rock and dust. The Moon cannot make its own light. It shines because it reflects light from the sun.",
+        "The Moon orbits the Earth. One trip takes about a month. Half of the Moon is always bright, but we see different parts of it.",
+        "So the phase changes: new moon, crescent, half moon, then full moon. Then it gets smaller again.",
+        "Look through a telescope! You can see big craters. Space rocks made them a long time ago."
+      ],
+      "fact": "Science fact: The Moon has no air and no wind, so the footprints of the astronauts from 1969 are still there today!"
+    },
+    "amy": {
+      "title": "Hello, Moon!",
+      "paras": [
+        "It is night.",
+        "I see the moon.",
+        "The moon is big and round.",
+        "Good night, moon!"
+      ],
+      "fact": "Tối nay ba mẹ bế Amy ra ban công/sân nhìn trăng, chỉ tay nói \"Moon!\" – trăng tròn hay lưỡi liềm? Cho Amy vẽ lại hình trăng con nhìn thấy (đầu tháng 12/2026 trăng mọc khuya, có thể ngắm sáng sớm)."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"The Moon reflects sunlight; the five phases we see from Earth\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#0f172a\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#fde68a\">Why does the Moon shine?</text><circle cx=\"40\" cy=\"80\" r=\"24\" fill=\"#facc15\"/><text x=\"40\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#facc15\">Sun</text><path d=\"M70 56 L262 56 M255 51 L263 56 L255 61\" stroke=\"#facc15\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"120\" y=\"48\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#fef08a\">sunlight</text><circle cx=\"170\" cy=\"80\" r=\"16\" fill=\"#3b82f6\"/><path d=\"M162 74q6 -5 11 1q4 6 -3 9z\" fill=\"#22c55e\"/><text x=\"170\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#93c5fd\">Earth</text><circle cx=\"290\" cy=\"80\" r=\"18\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><path d=\"M290 62 A18 18 0 0 0 290 98 Z\" fill=\"#f1f5f9\"/><text x=\"290\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#e2e8f0\">Moon</text><path d=\"M268 94 L192 94 M199 89 L191 94 L199 99\" stroke=\"#e2e8f0\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><text x=\"230\" y=\"110\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#e2e8f0\">reflected light</text><line x1=\"20\" y1=\"132\" x2=\"320\" y2=\"132\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#fde68a\">Phases we see from Earth (Oreo moons)</text><circle cx=\"42\" cy=\"180\" r=\"17\" fill=\"#334155\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><circle cx=\"106\" cy=\"180\" r=\"17\" fill=\"#334155\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><path d=\"M106 163 A17 17 0 0 1 106 197 A8 17 0 0 0 106 163 Z\" fill=\"#fde68a\"/><circle cx=\"170\" cy=\"180\" r=\"17\" fill=\"#334155\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><path d=\"M170 163 A17 17 0 0 1 170 197 Z\" fill=\"#fde68a\"/><circle cx=\"234\" cy=\"180\" r=\"17\" fill=\"#334155\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><path d=\"M234 163 A17 17 0 0 1 234 197 A8 17 0 0 1 234 163 Z\" fill=\"#fde68a\"/><circle cx=\"298\" cy=\"180\" r=\"17\" fill=\"#fde68a\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><text x=\"42\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#cbd5e1\">new</text><text x=\"106\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#cbd5e1\">crescent</text><text x=\"170\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#cbd5e1\">half</text><text x=\"234\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#cbd5e1\">gibbous</text><text x=\"298\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#cbd5e1\">full</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what shape will the Moon be in one week? Draw your guess, then check the sky (or a moon app)!",
+      "Compare: how are the Sun and the Moon different? Which one makes its own light?",
+      "Explain: why do the craters on the Moon stay for millions of years, but holes on Earth do not? Because …"
+    ],
+    "amy": [
+      "Show me a big round moon with your hands!",
+      "Moon or sun? Which one do we see at night?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "moon",
+          "sun",
+          "star",
+          "night",
+          "cookie",
+          "rocket"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the moon!",
+        "vi": "Chạm vỡ bong bóng có Mặt Trăng",
+        "target": "moon",
+        "others": [
+          "☀️",
+          "⭐",
+          "🚀",
+          "🍪",
+          "☁️"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "moon",
+          "star",
+          "rocket",
+          "cookie"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Day or night?",
+        "vi": "Kéo hình vào giỏ BAN NGÀY hoặc BAN ĐÊM",
+        "cats": [
+          {
+            "id": "day",
+            "label": "day",
+            "pic": "☀️"
+          },
+          {
+            "id": "night",
+            "label": "night",
+            "pic": "🌙"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🌞",
+            "label": "sun",
+            "cat": "day"
+          },
+          {
+            "pic": "🌈",
+            "label": "rainbow",
+            "cat": "day"
+          },
+          {
+            "pic": "🌻",
+            "label": "sunflower",
+            "cat": "day"
+          },
+          {
+            "pic": "🌝",
+            "label": "moon",
+            "cat": "night"
+          },
+          {
+            "pic": "⭐",
+            "label": "star",
+            "cat": "night"
+          },
+          {
+            "pic": "🦉",
+            "label": "owl",
+            "cat": "night"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🌕",
+            "say": "Make a big round moon with your arms!"
+          },
+          {
+            "pic": "🌙",
+            "say": "Make a thin moon! Bend like a banana!"
+          },
+          {
+            "pic": "⭐",
+            "say": "Twinkle, twinkle! Open and close your hands!"
+          },
+          {
+            "pic": "🚀",
+            "say": "Jump like a rocket! Whoosh!"
+          },
+          {
+            "pic": "🧑‍🚀",
+            "say": "Walk slowly like an astronaut on the moon!"
+          },
+          {
+            "pic": "😴",
+            "say": "Good night, moon! Close your eyes!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "moon",
+          "sun",
+          "crater",
+          "phase",
+          "crescent",
+          "fullmoon",
+          "newmoon",
+          "reflect",
+          "orbit",
+          "astronaut",
+          "telescope",
+          "rock"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Moon phases in order",
+        "vi": "Chạm theo đúng thứ tự các pha trăng",
+        "steps": [
+          {
+            "pic": "🌑",
+            "t": "New moon: we cannot see the bright side."
+          },
+          {
+            "pic": "🌒",
+            "t": "A thin crescent appears."
+          },
+          {
+            "pic": "🌓",
+            "t": "Half of the Moon looks bright."
+          },
+          {
+            "pic": "🌔",
+            "t": "Gibbous: more than half is bright."
+          },
+          {
+            "pic": "🌕",
+            "t": "Full moon: we see the whole bright side."
+          },
+          {
+            "pic": "🌖",
+            "t": "Then the bright part gets smaller again."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The Moon does not make light. It ___ light from the sun.",
+            "a": "reflect"
+          },
+          {
+            "s": "The Moon ___ the Earth in about a month.",
+            "a": "orbit"
+          },
+          {
+            "s": "Space rocks hit the Moon and made big ___ .",
+            "a": "crater"
+          },
+          {
+            "s": "A thin, curved moon is called a ___ .",
+            "a": "crescent"
+          },
+          {
+            "s": "The ___ makes its own light and heat.",
+            "a": "sun"
+          },
+          {
+            "s": "An ___ is a person who travels into space.",
+            "a": "astronaut"
+          },
+          {
+            "s": "I can see the Moon's craters with a ___ .",
+            "a": "telescope"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Moon detective",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "The Moon makes its own light.",
+            "a": false,
+            "why": "It reflects light from the sun, like a mirror."
+          },
+          {
+            "s": "Space rocks made the craters on the Moon.",
+            "a": true,
+            "why": "Rocks from space hit the Moon and made round holes."
+          },
+          {
+            "s": "The Moon is bigger than the Earth.",
+            "a": false,
+            "why": "The Earth is about four times wider than the Moon."
+          },
+          {
+            "s": "The Moon orbits the Earth in about a month.",
+            "a": true,
+            "why": "One trip takes about 29 and a half days."
+          },
+          {
+            "s": "The Moon really changes its shape every night.",
+            "a": false,
+            "why": "The Moon is always round. We just see a different part of the bright side."
+          },
+          {
+            "s": "Footprints on the Moon can stay for a very long time.",
+            "a": true,
+            "why": "There is no wind or rain on the Moon to blow them away."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Makes light or reflects light?",
+        "vi": "Vật tự phát sáng hay chỉ phản chiếu ánh sáng?",
+        "cats": [
+          {
+            "id": "makes",
+            "label": "makes its own light",
+            "pic": "💡"
+          },
+          {
+            "id": "reflects",
+            "label": "reflects light",
+            "pic": "🪞"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☀️",
+            "label": "the sun",
+            "cat": "makes"
+          },
+          {
+            "pic": "⭐",
+            "label": "a star",
+            "cat": "makes"
+          },
+          {
+            "pic": "💡",
+            "label": "a light bulb",
+            "cat": "makes"
+          },
+          {
+            "pic": "🔦",
+            "label": "a torch",
+            "cat": "makes"
+          },
+          {
+            "pic": "🌕",
+            "label": "the Moon",
+            "cat": "reflects"
+          },
+          {
+            "pic": "🌍",
+            "label": "the Earth",
+            "cat": "reflects"
+          },
+          {
+            "pic": "🪞",
+            "label": "a mirror",
+            "cat": "reflects"
+          },
+          {
+            "pic": "🪐",
+            "label": "a planet",
+            "cat": "reflects"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "crater",
+          "crescent",
+          "fullmoon",
+          "astronaut",
+          "telescope",
+          "orbit"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "moon",
+          "sun",
+          "crater",
+          "phase",
+          "orbit",
+          "rock",
+          "reflect",
+          "crescent"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Oreo moon phases",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "5–8 bánh Oreo (hoặc bánh quy kẹp kem trắng loại khác)",
+      "1 muỗng nhựa nhỏ hoặc que kem gỗ để cạo kem",
+      "1 tờ giấy đen hoặc giấy A4 + bút lông",
+      "Thước kẻ, bút chì",
+      "Đèn pin + 1 quả cam/quả bóng (thêm: mô hình Mặt Trời – Mặt Trăng)",
+      "Khăn ướt lau tay"
+    ],
+    "steps": [
+      {
+        "en": "Twist each cookie open. Keep the half with the white cream. The cream is the bright part of the Moon.",
+        "vi": "Vặn mở từng bánh, giữ nửa có kem trắng – kem là phần Mặt Trăng được chiếu sáng."
+      },
+      {
+        "en": "New moon: scrape off all the cream. No bright part!",
+        "vi": "Trăng non: cạo sạch hết kem – không thấy phần sáng."
+      },
+      {
+        "en": "Crescent: scrape off most of the cream. Leave a thin, curved shape on the right.",
+        "vi": "Lưỡi liềm: cạo gần hết, chừa một vệt cong mỏng bên phải."
+      },
+      {
+        "en": "Half moon: scrape off the left half. Gibbous: leave a bit more than half.",
+        "vi": "Bán nguyệt: cạo nửa bên trái. Trăng khuyết lồi: chừa hơn một nửa."
+      },
+      {
+        "en": "Full moon: keep all the cream. Put the cookies in order on the paper and write the names.",
+        "vi": "Trăng tròn: giữ nguyên kem. Xếp bánh theo thứ tự lên giấy và ghi tên từng pha."
+      },
+      {
+        "en": "Bonus: in a dark room, shine a torch (the sun) on an orange (the Moon). Walk it around your head. Watch the bright part change!",
+        "vi": "Thêm: trong phòng tối, rọi đèn pin (Mặt Trời) vào quả cam (Mặt Trăng), cầm cam đi một vòng quanh đầu con – xem phần sáng thay đổi."
+      }
+    ],
+    "andyExtra": "Andy: (1) Đo đường kính bánh bằng thước (khoảng 4–5 cm) và ước lượng mỗi pha còn bao nhiêu phần kem: 0, 1/4, 1/2, 3/4, đầy đủ – ghi dưới mỗi bánh. (2) Bảng predict / result: đoán tối nay (hoặc sáng sớm mai) trăng hình gì, rồi cùng ba mẹ xem trời hoặc app lịch trăng để kiểm tra. (3) Tính: trăng tròn đến trăng tròn khoảng 29–30 ngày – trăng tròn gần nhất là 24/11/2026, vậy trăng tròn tiếp theo khoảng ngày nào? (đáp án: khoảng 24/12/2026).",
+    "amyExtra": "Amy: chọn bánh \"full moon\" và \"no moon\", hô \"Big moon!\" / \"No moon!\"; dùng ngón tay vẽ vòng tròn quanh bánh; được ăn phần kem cạo ra (sau khi rửa tay) và nói \"Yummy moon!\".",
+    "phrases": [
+      "When I scraped off all the cream, I made a ___ moon.",
+      "The Moon shines because it ___ light from the sun.",
+      "A full moon is bigger and brighter than a ___ ."
+    ],
+    "safety": "Rửa tay sạch trước khi làm vì có thể ăn bánh sau thí nghiệm. Dùng muỗng nhựa/que kem, không dùng dao. Bánh ngọt nhiều đường – mỗi bé chỉ ăn 1–2 bánh và đánh răng sau đó (liên hệ bài học Răng ngày mai). Khi làm mô hình đèn pin không chiếu thẳng vào mắt; tắt đèn phòng có ba mẹ bên cạnh để bé không vấp ngã.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about the Moon, its phases and its craters.",
+      "The Moon is made of rock and dust, and it orbits the Earth in about a month.",
+      "The Moon cannot make its own light, because it only reflects light from the sun.",
+      "Half of the Moon is always bright, but we see different parts, so the phase changes.",
+      "First there is a new moon, then a crescent, a half moon and a full moon.",
+      "The craters are big holes. Space rocks made them a long time ago.",
+      "In my experiment, I scraped the cream off Oreo cookies to make the moon phases!",
+      "One day I want to look at the craters with a big telescope, like an astronaut.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about the moon.",
+      "I see the moon at night.",
+      "Big round moon! Thin moon!",
+      "My cookie is a moon. Yummy!",
+      "Thank you!"
+    ]
+  },
+  "next": "My teeth (Little Doctor) — thí nghiệm trứng ngâm nước ngọt có ga",
+  "plan": [],
+  "log": []
+}

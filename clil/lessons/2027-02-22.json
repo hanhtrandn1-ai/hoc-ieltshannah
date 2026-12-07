@@ -1,0 +1,609 @@
+{
+  "date": "2027-02-22",
+  "dayLabel": "Thứ Hai · 22/02/2027",
+  "strand": "Young Engineer",
+  "topic": "Air pressure",
+  "topicVi": "Áp suất không khí",
+  "session": "1 buổi",
+  "bigQuestion": "Can air push things?",
+  "bigQuestionVi": "Không khí có đẩy được đồ vật không?",
+  "clil": {
+    "content": "Không khí ở khắp xung quanh ta; ta không nhìn thấy (invisible) nhưng không khí có thật, chiếm chỗ và đẩy lên mọi vật từ mọi phía – đó là áp suất không khí (air pressure). Thổi bóng bay: không khí bị nén trong bóng đẩy căng thành bóng; thả miệng bóng, không khí phụt ra phía sau và bóng lao về phía trước (như tên lửa). Úp ngược cốc nước có tấm bìa: không khí bên ngoài đẩy tấm bìa lên mạnh hơn sức nặng của nước nên nước không đổ. Giác hút (suction cup) dính tường vì không khí bên ngoài ép nó vào. Ngoài vũ trụ (space) không có không khí.",
+    "communication": "When I let go of the balloon, the air rushed out and the balloon moved forward. / The big balloon went farther than the small balloon. / Air can push because it has pressure.",
+    "cognition": "Dự đoán bóng to hay bóng nhỏ bay xa hơn trên dây; đo quãng đường bằng thước dây, ghi bảng và so sánh; giải thích vì sao nước trong cốc úp ngược không đổ; phân loại vật dùng không khí để hoạt động (bơm xe, quạt, giác hút…).",
+    "culture": "Quanh ta có nhiều thứ dùng không khí: bơm xe đạp ở tiệm sửa xe, lốp xe máy, quạt, máy hút bụi, giác hút treo khăn trong nhà tắm, diều bay ngày hè. Phi hành gia mặc đồ du hành vũ trụ vì ngoài không gian không có không khí để thở."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Can you see air? How do you know it is there?\" / \"Why does the balloon fly forward?\" Với Amy: hát bài bong bóng và thổi phù phù.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Air pressure",
+        "q": "Dr Binocs air pressure for kids"
+      },
+      {
+        "label": "SciShow Kids: Air is all around",
+        "q": "SciShow Kids air experiment"
+      },
+      {
+        "label": "Crash Course Kids: Balloon rocket",
+        "q": "balloon rocket experiment for kids air pressure"
+      },
+      {
+        "label": "Bài hát bong bóng (cho Amy)",
+        "q": "bubbles song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I let go of the balloon, the air rushed out and it moved forward.",
+      "The big balloon went farther than the small balloon.",
+      "We can't see air, but it can push things."
+    ],
+    "amy": [
+      "Blow, blow, blow!",
+      "A big balloon!",
+      "Pop!"
+    ]
+  },
+  "words": [
+    {
+      "id": "air",
+      "en": "air",
+      "vi": "không khí",
+      "pic": "💨",
+      "level": "both",
+      "ex": "Air is all around us.",
+      "def": "The invisible gas all around us. We breathe it."
+    },
+    {
+      "id": "pressure",
+      "en": "pressure",
+      "vi": "áp suất, sức ép",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"22\" y=\"22\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#fbbf24\"/><g stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M32 4 v12 M28 12 l4 4 l4 -4\"/><path d=\"M32 60 v-12 M28 52 l4 -4 l4 4\"/><path d=\"M4 32 h12 M12 28 l4 4 l-4 4\"/><path d=\"M60 32 h-12 M52 28 l-4 4 l4 4\"/></g></svg>",
+      "level": "andy",
+      "ex": "Air pressure holds the card on the cup.",
+      "def": "The push of air or water on things."
+    },
+    {
+      "id": "push",
+      "en": "push",
+      "vi": "đẩy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"34\" y=\"20\" width=\"24\" height=\"30\" rx=\"3\" fill=\"#a16207\"/><circle cx=\"14\" cy=\"18\" r=\"7\" fill=\"#fcd9b6\"/><path d=\"M14 25 L14 42 M14 42 L8 56 M14 42 L20 56 M14 30 L32 32\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M22 10 h10 M28 6 l4 4 l-4 4\" stroke=\"#ef4444\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The air pushes the balloon forward.",
+      "def": "Move something away from you."
+    },
+    {
+      "id": "balloon",
+      "en": "balloon",
+      "vi": "bóng bay",
+      "pic": "🎈",
+      "level": "both",
+      "ex": "Blow up the balloon!",
+      "def": "A rubber bag you fill with air."
+    },
+    {
+      "id": "straw",
+      "en": "straw",
+      "vi": "ống hút",
+      "pic": "🥤",
+      "level": "both",
+      "ex": "Tape the straw to the balloon.",
+      "def": "A thin tube for drinking."
+    },
+    {
+      "id": "invisible",
+      "en": "invisible",
+      "vi": "vô hình, không nhìn thấy",
+      "pic": "🫥",
+      "level": "andy",
+      "ex": "Air is invisible, but it is real.",
+      "def": "You can't see it."
+    },
+    {
+      "id": "suction",
+      "en": "suction",
+      "vi": "lực hút, giác hút",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"4\" width=\"10\" height=\"56\" fill=\"#94a3b8\"/><path d=\"M14 18 Q30 32 14 46 Z\" fill=\"#f97316\"/><rect x=\"24\" y=\"29\" width=\"22\" height=\"6\" rx=\"3\" fill=\"#ea580c\"/><circle cx=\"50\" cy=\"32\" r=\"6\" fill=\"#ea580c\"/></svg>",
+      "level": "andy",
+      "ex": "A suction cup sticks to the window.",
+      "def": "When something sticks because air outside pushes it."
+    },
+    {
+      "id": "wind",
+      "en": "wind",
+      "vi": "gió",
+      "pic": "🌬️",
+      "level": "andy",
+      "ex": "The wind pushes my kite up.",
+      "def": "Air that is moving."
+    },
+    {
+      "id": "pump",
+      "en": "pump",
+      "vi": "cái bơm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"20\" y=\"6\" width=\"24\" height=\"5\" rx=\"2\" fill=\"#1f2937\"/><rect x=\"30\" y=\"11\" width=\"4\" height=\"12\" fill=\"#6b7280\"/><rect x=\"24\" y=\"23\" width=\"16\" height=\"32\" rx=\"3\" fill=\"#ef4444\"/><rect x=\"18\" y=\"55\" width=\"28\" height=\"5\" rx=\"2\" fill=\"#1f2937\"/><path d=\"M40 46 Q56 46 56 30\" stroke=\"#1f2937\" stroke-width=\"3\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "Dad uses a pump for my bike tyres.",
+      "def": "A machine that pushes air into things."
+    },
+    {
+      "id": "space",
+      "en": "space",
+      "vi": "vũ trụ, không gian",
+      "pic": "🌌",
+      "level": "andy",
+      "ex": "There is no air in space.",
+      "def": "Far above the sky, where there is no air."
+    },
+    {
+      "id": "rocket",
+      "en": "rocket",
+      "vi": "tên lửa",
+      "pic": "🚀",
+      "level": "andy",
+      "ex": "My balloon flies like a rocket!",
+      "def": "A machine that flies very fast into space."
+    },
+    {
+      "id": "blow",
+      "en": "blow",
+      "vi": "thổi",
+      "pic": "😮‍💨",
+      "level": "amy",
+      "ex": "Blow the bubbles!",
+      "def": "Push air out of your mouth."
+    },
+    {
+      "id": "bubble",
+      "en": "bubble",
+      "vi": "bong bóng xà phòng",
+      "pic": "🫧",
+      "level": "amy",
+      "ex": "Pop the bubble!",
+      "def": "A ball of soapy water with air inside."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "The invisible push",
+      "paras": [
+        "Air is all around us. It is invisible, but it is real and it can push things.",
+        "The push of air is called air pressure. Wind is air that moves.",
+        "When you let go of a balloon, the air rushes out of the back. The balloon flies forward like a rocket!",
+        "A pump pushes air into tyres. A suction cup sticks because air outside pushes it. In space there is no air."
+      ],
+      "fact": "Science fact: The air above you presses on your body all the time – about 10 tonnes on every square metre, as heavy as two elephants! You don't feel it because the air and water inside your body push back."
+    },
+    "amy": {
+      "title": "Blow, blow!",
+      "paras": [
+        "This is a balloon.",
+        "Blow, blow, blow!",
+        "Big balloon!",
+        "Let go… whoosh!"
+      ],
+      "fact": "Cho Amy thổi bong bóng xà phòng và thổi ống hút vào cốc nước (chỉ thổi, không hút) để thấy bong bóng – con sẽ \"nhìn thấy\" không khí. Ba mẹ thổi bóng bay, Amy không tự thổi."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A balloon rocket moving along a string, and an upside-down cup of water held by a card\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eff6ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">Air can push!</text><line x1=\"20\" y1=\"59\" x2=\"320\" y2=\"59\" stroke=\"#78350f\" stroke-width=\"2\"/><rect x=\"130\" y=\"56\" width=\"40\" height=\"6\" rx=\"2\" fill=\"#facc15\"/><ellipse cx=\"150\" cy=\"78\" rx=\"40\" ry=\"16\" fill=\"#ef4444\"/><path d=\"M110 78 L102 72 L102 84 Z\" fill=\"#b91c1c\"/><path d=\"M96 72 H72 M96 78 H66 M96 84 H72\" stroke=\"#94a3b8\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M200 78 H240 M232 72 l8 6 l-8 6\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"150\" y=\"48\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">straw</text><text x=\"318\" y=\"50\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#78350f\">string</text><text x=\"20\" y=\"104\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#475569\">air rushes out</text><text x=\"248\" y=\"82\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">balloon goes</text><text x=\"248\" y=\"95\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">this way</text><line x1=\"20\" y1=\"118\" x2=\"320\" y2=\"118\" stroke=\"#bfdbfe\" stroke-width=\"2\"/><path d=\"M140 132 L200 132 L210 195 L130 195 Z\" fill=\"#7dd3fc\" stroke=\"#0369a1\" stroke-width=\"2\"/><rect x=\"122\" y=\"195\" width=\"96\" height=\"5\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1\"/><path d=\"M145 226 V206 M140 211 l5 -5 l5 5 M170 226 V206 M165 211 l5 -5 l5 5 M195 226 V206 M190 211 l5 -5 l5 5\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"120\" y=\"165\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">water in an</text><text x=\"120\" y=\"178\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">upside-down cup</text><text x=\"226\" y=\"201\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">card</text><text x=\"226\" y=\"222\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">air pushes up</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: will a big balloon or a small balloon go farther on the string? Guess first, then test!",
+      "Compare: how is a balloon rocket like a real rocket? How is it different?",
+      "Explain: why doesn't the water fall out of the upside-down cup? Because …"
+    ],
+    "amy": [
+      "Can you see air? Blow on your hand. Can you feel it?",
+      "Big balloon or small balloon?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "balloon",
+          "air",
+          "blow",
+          "straw",
+          "bubble"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the balloons!",
+        "vi": "Chạm vỡ bong bóng có quả bóng bay",
+        "target": "balloon",
+        "others": [
+          "🥤",
+          "🫧",
+          "🪁",
+          "⚽",
+          "🚀"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "balloon",
+          "bubble",
+          "straw",
+          "blow"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Flies in the air or not?",
+        "vi": "Kéo hình vào giỏ BAY ĐƯỢC hoặc KHÔNG BAY",
+        "cats": [
+          {
+            "id": "fly",
+            "label": "flies",
+            "pic": "🎈"
+          },
+          {
+            "id": "no",
+            "label": "does not fly",
+            "pic": "🪨"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🎈",
+            "label": "balloon",
+            "cat": "fly"
+          },
+          {
+            "pic": "🪁",
+            "label": "kite",
+            "cat": "fly"
+          },
+          {
+            "pic": "🫧",
+            "label": "bubble",
+            "cat": "fly"
+          },
+          {
+            "pic": "🪨",
+            "label": "stone",
+            "cat": "no"
+          },
+          {
+            "pic": "🪑",
+            "label": "chair",
+            "cat": "no"
+          },
+          {
+            "pic": "🥤",
+            "label": "cup",
+            "cat": "no"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "😮‍💨",
+            "say": "Blow, blow, blow!"
+          },
+          {
+            "pic": "🎈",
+            "say": "Be a big balloon! Arms out wide!"
+          },
+          {
+            "pic": "💥",
+            "say": "Pop! Fall down!"
+          },
+          {
+            "pic": "🫧",
+            "say": "Catch the bubbles!"
+          },
+          {
+            "pic": "🚀",
+            "say": "Be a rocket! 3, 2, 1… jump!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "air",
+          "pressure",
+          "push",
+          "balloon",
+          "straw",
+          "invisible",
+          "suction",
+          "wind",
+          "pump",
+          "space",
+          "rocket"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Build a balloon rocket",
+        "vi": "Chạm theo đúng thứ tự làm tên lửa bóng bay",
+        "steps": [
+          {
+            "pic": "🧵",
+            "t": "Put the string through the straw."
+          },
+          {
+            "pic": "🪑",
+            "t": "Tie the string between two chairs."
+          },
+          {
+            "pic": "🎈",
+            "t": "Blow up the balloon and hold the end closed."
+          },
+          {
+            "pic": "🩹",
+            "t": "Tape the balloon to the straw."
+          },
+          {
+            "pic": "🚀",
+            "t": "Let go! The air rushes out and the balloon flies."
+          },
+          {
+            "pic": "📏",
+            "t": "Measure how far it went."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "You can't see air. It is ___ .",
+            "a": "invisible"
+          },
+          {
+            "s": "The push of air is called air ___ .",
+            "a": "pressure"
+          },
+          {
+            "s": "Moving air is called ___ .",
+            "a": "wind"
+          },
+          {
+            "s": "Dad uses a ___ for my bike tyres.",
+            "a": "pump"
+          },
+          {
+            "s": "There is no air in ___ .",
+            "a": "space"
+          },
+          {
+            "s": "Tape the ___ to the balloon.",
+            "a": "straw"
+          },
+          {
+            "s": "My balloon flies like a ___ !",
+            "a": "rocket"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Engineer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Air is invisible, but it is real.",
+            "a": true,
+            "why": "We can't see it, but we can feel wind and see it fill a balloon."
+          },
+          {
+            "s": "Air can push things.",
+            "a": true,
+            "why": "Wind pushes kites and air pushes the balloon rocket."
+          },
+          {
+            "s": "There is a lot of air in space.",
+            "a": false,
+            "why": "Space has no air, so astronauts need space suits."
+          },
+          {
+            "s": "The balloon rocket moves the same way as the air comes out.",
+            "a": false,
+            "why": "The air rushes out of the back, so the balloon moves forward."
+          },
+          {
+            "s": "A suction cup sticks because air outside pushes it.",
+            "a": true,
+            "why": "There is less air inside the cup, so the air outside presses it on."
+          },
+          {
+            "s": "An empty cup has nothing in it.",
+            "a": false,
+            "why": "It is full of air!"
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Uses air or not?",
+        "vi": "Vật này hoạt động nhờ không khí hay không?",
+        "cats": [
+          {
+            "id": "air",
+            "label": "uses air",
+            "pic": "💨"
+          },
+          {
+            "id": "no",
+            "label": "no air needed",
+            "pic": "🚫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🎈",
+            "label": "balloon",
+            "cat": "air"
+          },
+          {
+            "pic": "🪁",
+            "label": "kite",
+            "cat": "air"
+          },
+          {
+            "pic": "🛞",
+            "label": "bike tyre",
+            "cat": "air"
+          },
+          {
+            "pic": "⛵",
+            "label": "sailboat",
+            "cat": "air"
+          },
+          {
+            "pic": "🔨",
+            "label": "hammer",
+            "cat": "no"
+          },
+          {
+            "pic": "✂️",
+            "label": "scissors",
+            "cat": "no"
+          },
+          {
+            "pic": "📏",
+            "label": "ruler",
+            "cat": "no"
+          },
+          {
+            "pic": "🥄",
+            "label": "spoon",
+            "cat": "no"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "pressure",
+          "suction",
+          "pump",
+          "invisible",
+          "rocket",
+          "wind"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "air",
+          "push",
+          "balloon",
+          "straw",
+          "wind",
+          "pump",
+          "space",
+          "rocket"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Balloon rocket and the upside-down cup trick",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30 phút",
+    "materials": [
+      "2–3 quả bóng bay (to, nhỏ)",
+      "1 sợi dây dài 3–4 m (dây cước, dây len)",
+      "1 ống hút",
+      "Băng dính",
+      "2 cái ghế",
+      "1 cốc nhựa trong",
+      "1 tấm bìa cứng nhỏ (to hơn miệng cốc một chút)",
+      "Chậu hoặc bồn rửa để làm phía trên",
+      "Thước dây, giấy và bút"
+    ],
+    "steps": [
+      {
+        "en": "Put the string through the straw. Tie the string between two chairs.",
+        "vi": "Luồn dây qua ống hút, buộc dây căng giữa 2 cái ghế."
+      },
+      {
+        "en": "A grown-up blows up the balloon. Hold the end and tape it to the straw.",
+        "vi": "Ba mẹ thổi bóng, con giữ miệng bóng và dán bóng vào ống hút."
+      },
+      {
+        "en": "Let go! Measure how far the balloon rocket goes.",
+        "vi": "Thả tay! Đo tên lửa bóng bay đi được bao xa."
+      },
+      {
+        "en": "Try a small balloon and a big balloon. Which goes farther?",
+        "vi": "Thử bóng nhỏ và bóng to – bóng nào đi xa hơn?"
+      },
+      {
+        "en": "Over a bowl, fill the cup with water and put the card on top.",
+        "vi": "Làm trên chậu: rót đầy nước vào cốc, đặt tấm bìa lên miệng cốc."
+      },
+      {
+        "en": "Hold the card, turn the cup upside down, then let go of the card. The air holds it!",
+        "vi": "Giữ bìa, lật ngược cốc rồi buông tay khỏi bìa – không khí giữ bìa lại!"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"cỡ bóng – lần 1 – lần 2 – lần 3\", đo quãng đường bằng cm, khoanh tròn lần xa nhất của mỗi bóng và tính bóng to đi xa hơn bóng nhỏ bao nhiêu cm. Thử thêm: cốc đầy nước và cốc nửa nước – cốc nào giữ bìa tốt hơn? Ghi lại.",
+    "amyExtra": "Amy: đếm ngược \"3, 2, 1… go!\" trước khi thả tên lửa; thổi ống hút vào cốc nước tạo bong bóng; chạy theo tên lửa bóng bay.",
+    "phrases": [
+      "The big balloon went ___ cm.",
+      "The small balloon went ___ cm.",
+      "The air pushed the ___ up, so the water stayed in the cup."
+    ],
+    "safety": "Ba mẹ thổi bóng bay, KHÔNG để Amy tự thổi hay ngậm bóng; bóng vỡ phải nhặt hết mảnh và vứt ngay vì mảnh cao su có thể gây hóc nguy hiểm. Amy thổi ống hút vào nước chỉ thổi ra, không hút vào. Làm trò cốc nước trên chậu/bồn rửa, dùng cốc nhựa (không dùng cốc thủy tinh); lau khô sàn.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about air pressure.",
+      "Air is invisible, but it is all around us and it can push things.",
+      "The push of air is called air pressure, and wind is air that moves.",
+      "I made a balloon rocket with a balloon, a straw and a long string.",
+      "When I let go, the air rushed out and the balloon flew forward like a rocket.",
+      "The big balloon went farther than the small balloon.",
+      "Then I turned a cup of water upside down with a card on top, and the air held the card up!",
+      "There is no air in space, so astronauts need space suits.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about air.",
+      "This is a balloon.",
+      "Blow, blow, blow!",
+      "Whoosh! It flies!",
+      "Thank you!"
+    ]
+  },
+  "next": "My voice (Little Doctor) — Giọng nói: cảm nhận cổ họng rung và làm hộp \"dây thanh quản\" bằng dây chun",
+  "plan": [],
+  "log": []
+}

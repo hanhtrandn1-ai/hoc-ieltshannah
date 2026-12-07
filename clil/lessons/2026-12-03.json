@@ -1,0 +1,617 @@
+{
+  "date": "2026-12-03",
+  "dayLabel": "Thứ Năm · 03/12/2026",
+  "strand": "Earth Scientist",
+  "topic": "The water cycle: Where does rain come from?",
+  "topicVi": "Vòng tuần hoàn của nước: Mưa từ đâu đến?",
+  "session": "1 buổi",
+  "bigQuestion": "Where does rain come from, and where does it go?",
+  "bigQuestionVi": "Mưa từ đâu đến và nước mưa đi đâu?",
+  "clil": {
+    "content": "Mặt Trời làm nóng nước ở biển, sông, hồ, vũng nước → nước bốc hơi (evaporate) thành hơi nước – một chất khí không nhìn thấy. Hơi nước bay lên cao, gặp lạnh thì ngưng tụ (condense) thành những giọt nước li ti → tạo thành mây. Các giọt nhập lại, to và nặng dần → rơi xuống thành mưa. Nước mưa chảy vào sông, suối rồi về biển → vòng lặp lại mãi (water cycle). Nước biển mặn nhưng khi bốc hơi muối ở lại, nên nước mưa là nước ngọt.",
+    "communication": "When the sun heats the sea, the water evaporates. / Water vapour condenses because the air is cold. / The cloud got heavier and heavier, so the rain fell.",
+    "cognition": "Dự đoán khi nào \"mưa\" màu rơi qua đám mây kem cạo râu; đếm số giọt màu; so sánh nước ở thể lỏng và hơi nước; giải thích vì sao ly nước đá \"đổ mồ hôi\"; sắp xếp các bước của vòng tuần hoàn; phân loại cái gì đi LÊN, cái gì rơi XUỐNG.",
+    "culture": "Việt Nam có mùa mưa và mùa khô rõ rệt; ở miền Nam (Đồng Nai) mùa mưa từ khoảng tháng 5 đến tháng 11 với những cơn mưa rào buổi chiều. Nước mưa chảy về sông Đồng Nai, sông Mê Kông rồi ra biển Đông. Nông dân trồng lúa cần mưa; người xưa có câu \"Chuồn chuồn bay thấp thì mưa\"."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What happens when the sun heats the sea?\" / \"What is a cloud made of?\" Với Amy: hát và làm động tác mưa rơi, mở ô theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Water cycle",
+        "q": "Dr Binocs water cycle for kids"
+      },
+      {
+        "label": "SciShow Kids: Where does rain come from",
+        "q": "SciShow Kids water cycle where does rain come from"
+      },
+      {
+        "label": "Crash Course Kids: Water cycle",
+        "q": "Crash Course Kids water cycle"
+      },
+      {
+        "label": "Bài hát mưa (cho Amy)",
+        "q": "rain rain go away song for kids Super Simple"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When the sun heats the sea, the water evaporates.",
+      "Water vapour condenses because the air up high is cold.",
+      "The cloud got heavier and heavier, so the rain fell."
+    ],
+    "amy": [
+      "Drip, drop, rain!",
+      "Big grey cloud!",
+      "Hello, sun!"
+    ]
+  },
+  "words": [
+    {
+      "id": "evaporate",
+      "en": "evaporate",
+      "vi": "bốc hơi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"46\" width=\"52\" height=\"12\" rx=\"4\" fill=\"#3b82f6\"/><g stroke=\"#60a5fa\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M18 42q-4 -6 0 -12q4 -6 0 -12\"/><path d=\"M32 42q-4 -6 0 -12q4 -6 0 -12\"/><path d=\"M46 42q-4 -6 0 -12q4 -6 0 -12\"/></g><g fill=\"#60a5fa\"><path d=\"M13 16l5 -9l5 9z\"/><path d=\"M27 16l5 -9l5 9z\"/><path d=\"M41 16l5 -9l5 9z\"/></g></svg>",
+      "level": "andy",
+      "ex": "The sun heats the sea and the water evaporates.",
+      "def": "When water gets warm, it turns into a gas and goes up into the air."
+    },
+    {
+      "id": "vapour",
+      "en": "water vapour",
+      "vi": "hơi nước",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 36h32v8a12 12 0 0 1 -12 12h-8a12 12 0 0 1 -12 -12z\" fill=\"#f97316\"/><path d=\"M46 40q8 0 8 6t-8 6\" stroke=\"#f97316\" stroke-width=\"3\" fill=\"none\"/><g stroke=\"#94a3b8\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M22 30q-4 -5 0 -10q4 -5 0 -12\"/><path d=\"M30 30q-4 -5 0 -10q4 -5 0 -12\"/><path d=\"M38 30q-4 -5 0 -10q4 -5 0 -12\"/></g></svg>",
+      "level": "andy",
+      "ex": "Water vapour rises into the sky.",
+      "def": "Water as a gas. It is in the air, but we cannot see it."
+    },
+    {
+      "id": "condense",
+      "en": "condense",
+      "vi": "ngưng tụ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"18\" y=\"10\" width=\"28\" height=\"46\" rx=\"4\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"23\" y=\"16\" width=\"9\" height=\"9\" rx=\"2\" fill=\"#ffffff\" stroke=\"#7dd3fc\" stroke-width=\"1.5\"/><rect x=\"33\" y=\"22\" width=\"9\" height=\"9\" rx=\"2\" fill=\"#ffffff\" stroke=\"#7dd3fc\" stroke-width=\"1.5\"/><g fill=\"#0ea5e9\"><path d=\"M14 20q3 5 0 8q-3 -3 0 -8z\"/><path d=\"M50 30q3 5 0 8q-3 -3 0 -8z\"/><path d=\"M13 40q3 5 0 8q-3 -3 0 -8z\"/><path d=\"M51 46q3 5 0 8q-3 -3 0 -8z\"/></g></svg>",
+      "level": "andy",
+      "ex": "Water vapour condenses on a cold glass.",
+      "def": "When water vapour gets cold, it turns back into tiny drops of water."
+    },
+    {
+      "id": "droplet",
+      "en": "droplet",
+      "vi": "giọt nước nhỏ",
+      "pic": "💧",
+      "level": "andy",
+      "ex": "A cloud is made of millions of tiny droplets.",
+      "def": "A very small drop of water."
+    },
+    {
+      "id": "watercycle",
+      "en": "water cycle",
+      "vi": "vòng tuần hoàn của nước",
+      "pic": "<svg viewBox=\"0 0 64 64\"><g stroke=\"#0ea5e9\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M14 36a18 18 0 0 1 30 -20\"/><path d=\"M50 28a18 18 0 0 1 -30 20\"/></g><path d=\"M40 8l8 6l-9 4z\" fill=\"#0ea5e9\"/><path d=\"M24 56l-8 -6l9 -4z\" fill=\"#0ea5e9\"/><circle cx=\"32\" cy=\"32\" r=\"7\" fill=\"#facc15\"/></svg>",
+      "level": "andy",
+      "ex": "The water cycle never stops.",
+      "def": "The journey of water: from the sea up to the clouds, down as rain and back to the sea, again and again."
+    },
+    {
+      "id": "heat",
+      "en": "heat",
+      "vi": "làm nóng / sức nóng",
+      "pic": "🌡️",
+      "level": "andy",
+      "ex": "The sun heats the water in the sea.",
+      "def": "Make something warm or hot."
+    },
+    {
+      "id": "river",
+      "en": "river",
+      "vi": "dòng sông",
+      "pic": "🏞️",
+      "level": "andy",
+      "ex": "Rain water flows into the river.",
+      "def": "A long line of water that flows across the land to the sea."
+    },
+    {
+      "id": "sea",
+      "en": "sea",
+      "vi": "biển",
+      "pic": "🌊",
+      "level": "andy",
+      "ex": "Most of the water on Earth is in the sea.",
+      "def": "A very big area of salty water."
+    },
+    {
+      "id": "cloud",
+      "en": "cloud",
+      "vi": "đám mây",
+      "pic": "☁️",
+      "level": "both",
+      "ex": "Look at the big grey cloud!",
+      "def": "A white or grey shape in the sky, made of tiny water droplets."
+    },
+    {
+      "id": "rain",
+      "en": "rain",
+      "vi": "mưa",
+      "pic": "🌧️",
+      "level": "both",
+      "ex": "The rain is falling. Drip, drop!",
+      "def": "Drops of water that fall from the clouds."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "both",
+      "ex": "The sun is hot.",
+      "def": "The big hot star in our sky. It gives us light and heat."
+    },
+    {
+      "id": "umbrella",
+      "en": "umbrella",
+      "vi": "cái ô / dù",
+      "pic": "☂️",
+      "level": "amy",
+      "ex": "Open the umbrella!",
+      "def": "You hold it over your head when it rains."
+    },
+    {
+      "id": "puddle",
+      "en": "puddle",
+      "vi": "vũng nước",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"44\" rx=\"26\" ry=\"11\" fill=\"#60a5fa\"/><ellipse cx=\"32\" cy=\"44\" rx=\"12\" ry=\"4\" fill=\"none\" stroke=\"#dbeafe\" stroke-width=\"2\"/><ellipse cx=\"32\" cy=\"44\" rx=\"20\" ry=\"7\" fill=\"none\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/><path d=\"M32 12q4 7 0 11q-4 -4 0 -11z\" fill=\"#3b82f6\"/></svg>",
+      "level": "amy",
+      "ex": "Jump in the puddle! Splash!",
+      "def": "A little pool of rain water on the ground."
+    },
+    {
+      "id": "rainbow",
+      "en": "rainbow",
+      "vi": "cầu vồng",
+      "pic": "🌈",
+      "level": "amy",
+      "ex": "Look! A rainbow!",
+      "def": "Colours in the sky when there is sun and rain."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "The never-ending journey of water",
+      "paras": [
+        "The sun heats the sea, rivers and puddles. The water evaporates and becomes water vapour.",
+        "Water vapour is a gas. We cannot see it. It rises up into the sky, where the air is cold.",
+        "In the cold air, the vapour condenses into tiny droplets. Millions of droplets make a cloud.",
+        "The droplets join and get bigger and heavier. Then they fall as rain. The rain flows into rivers and back to the sea. This is the water cycle!"
+      ],
+      "fact": "Science fact: About 97% of the water on Earth is salty sea water. When sea water evaporates, the salt stays in the sea, so rain is fresh water, not salty!"
+    },
+    "amy": {
+      "title": "Rain, rain",
+      "paras": [
+        "The sun is hot.",
+        "Look! A big cloud.",
+        "Drip, drop! Rain!",
+        "Splash in the puddle!"
+      ],
+      "fact": "Khi đọc câu \"Drip, drop! Rain!\", cho Amy gõ nhẹ các ngón tay lên bàn như mưa rơi; câu \"Splash!\" thì nhảy một cái thật vui."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"The water cycle: evaporate, condense, rain, river back to the sea\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eff6ff\"/><text x=\"150\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">The water cycle</text><circle cx=\"38\" cy=\"52\" r=\"18\" fill=\"#facc15\"/><text x=\"38\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">Sun heats</text><path d=\"M0 180 H190 V220 A10 10 0 0 1 180 230 H10 A10 10 0 0 1 0 220 Z\" fill=\"#3b82f6\"/><text x=\"70\" y=\"212\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">Sea</text><polygon points=\"200,230 270,125 340,230\" fill=\"#86efac\"/><path d=\"M262 140 Q250 170 225 185 T188 200\" stroke=\"#2563eb\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"196\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">4 River</text><g stroke=\"#60a5fa\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M95 174q-5 -8 0 -16q5 -8 0 -16\"/><path d=\"M130 174q-5 -8 0 -16q5 -8 0 -16\"/></g><g fill=\"#60a5fa\"><path d=\"M90 140l5 -9l5 9z\"/><path d=\"M125 140l5 -9l5 9z\"/></g><text x=\"112\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">1 Evaporate</text><path d=\"M80 70 Q140 40 205 56\" stroke=\"#94a3b8\" stroke-width=\"2.5\" fill=\"none\" stroke-dasharray=\"5 4\"/><path d=\"M200 50 L212 57 L199 62 Z\" fill=\"#94a3b8\"/><text x=\"140\" y=\"90\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#475569\">vapour rises, cools</text><g fill=\"#cbd5e1\"><ellipse cx=\"245\" cy=\"60\" rx=\"22\" ry=\"14\"/><ellipse cx=\"270\" cy=\"52\" rx=\"24\" ry=\"18\"/><ellipse cx=\"294\" cy=\"62\" rx=\"20\" ry=\"13\"/></g><text x=\"290\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#475569\">2 Condense</text><g stroke=\"#3b82f6\" stroke-width=\"2.5\" stroke-linecap=\"round\"><path d=\"M245 82 l-4 10\"/><path d=\"M260 84 l-4 10\"/><path d=\"M275 82 l-4 10\"/><path d=\"M252 98 l-4 10\"/><path d=\"M268 98 l-4 10\"/></g><text x=\"312\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">3 Rain</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: how many drops of colour will the shaving foam cloud hold before it starts to rain? Guess first, then count!",
+      "Compare: how is water vapour different from the water in your glass? Which one can you see?",
+      "Explain: why do drops of water appear on the outside of a glass of ice water? Because …"
+    ],
+    "amy": [
+      "Point to the cloud! Where is the rain?",
+      "Sun or rain? Do we need an umbrella?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "cloud",
+          "rain",
+          "sun",
+          "umbrella",
+          "puddle",
+          "rainbow"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the rain!",
+        "vi": "Chạm vỡ bong bóng có hình mưa",
+        "target": "rain",
+        "others": [
+          "☀️",
+          "☁️",
+          "🌈",
+          "☂️",
+          "🐟"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "cloud",
+          "sun",
+          "umbrella",
+          "rainbow"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sunny or rainy?",
+        "vi": "Kéo hình vào giỏ NẮNG hoặc MƯA",
+        "cats": [
+          {
+            "id": "sunny",
+            "label": "sunny",
+            "pic": "☀️"
+          },
+          {
+            "id": "rainy",
+            "label": "rainy",
+            "pic": "🌧️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🕶️",
+            "label": "sunglasses",
+            "cat": "sunny"
+          },
+          {
+            "pic": "👒",
+            "label": "sun hat",
+            "cat": "sunny"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "sunny"
+          },
+          {
+            "pic": "☂️",
+            "label": "umbrella",
+            "cat": "rainy"
+          },
+          {
+            "pic": "🥾",
+            "label": "rain boots",
+            "cat": "rainy"
+          },
+          {
+            "pic": "🐸",
+            "label": "frog in the puddle",
+            "cat": "rainy"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "☀️",
+            "say": "Be the hot sun! Arms up, big and round!"
+          },
+          {
+            "pic": "☁️",
+            "say": "Float like a cloud! Slowly, slowly!"
+          },
+          {
+            "pic": "🌧️",
+            "say": "Rain! Wiggle your fingers down, down, down!"
+          },
+          {
+            "pic": "☂️",
+            "say": "Open your umbrella!"
+          },
+          {
+            "pic": "💦",
+            "say": "Jump in the puddle! Splash!"
+          },
+          {
+            "pic": "🌈",
+            "say": "Draw a big rainbow in the air!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "evaporate",
+          "vapour",
+          "condense",
+          "droplet",
+          "watercycle",
+          "heat",
+          "river",
+          "sea",
+          "cloud",
+          "rain",
+          "sun"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "The journey of a raindrop",
+        "vi": "Chạm theo đúng thứ tự vòng tuần hoàn của nước",
+        "steps": [
+          {
+            "pic": "☀️",
+            "t": "The sun heats the water in the sea."
+          },
+          {
+            "pic": "♨️",
+            "t": "The water evaporates and becomes water vapour."
+          },
+          {
+            "pic": "⬆️",
+            "t": "The vapour rises up and gets cold."
+          },
+          {
+            "pic": "☁️",
+            "t": "The vapour condenses into tiny droplets and makes a cloud."
+          },
+          {
+            "pic": "🌧️",
+            "t": "The droplets get big and heavy and fall as rain."
+          },
+          {
+            "pic": "🏞️",
+            "t": "The rain flows into rivers and back to the sea."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The sun can ___ the water in the sea.",
+            "a": "heat"
+          },
+          {
+            "s": "Warm water can ___ and go up into the air.",
+            "a": "evaporate"
+          },
+          {
+            "s": "Water ___ is a gas. We cannot see it.",
+            "a": "vapour"
+          },
+          {
+            "s": "In cold air, the vapour can ___ into tiny drops.",
+            "a": "condense"
+          },
+          {
+            "s": "Millions of tiny droplets make a ___ .",
+            "a": "cloud"
+          },
+          {
+            "s": "Heavy drops fall from the cloud as ___ .",
+            "a": "rain"
+          },
+          {
+            "s": "Rain water flows into the ___ and then to the sea.",
+            "a": "river"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Weather detective",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "We can see water vapour in the air.",
+            "a": false,
+            "why": "Water vapour is a gas and it is invisible. Clouds and steam are tiny droplets."
+          },
+          {
+            "s": "The sun gives the heat that makes water evaporate.",
+            "a": true,
+            "why": "Heat from the sun turns liquid water into vapour."
+          },
+          {
+            "s": "Rain is salty because it comes from the sea.",
+            "a": false,
+            "why": "The salt stays in the sea. Only the water evaporates, so rain is fresh."
+          },
+          {
+            "s": "Clouds are made of tiny water droplets.",
+            "a": true,
+            "why": "Millions of droplets (or tiny bits of ice) float together."
+          },
+          {
+            "s": "Water vapour condenses when it gets cold.",
+            "a": true,
+            "why": "That is why a cold glass gets wet on the outside."
+          },
+          {
+            "s": "The water cycle happens only once.",
+            "a": false,
+            "why": "It goes round and round again and again, all the time."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Going up or coming down?",
+        "vi": "Nước đang đi LÊN hay rơi XUỐNG?",
+        "cats": [
+          {
+            "id": "up",
+            "label": "goes up",
+            "pic": "⬆️"
+          },
+          {
+            "id": "down",
+            "label": "comes down",
+            "pic": "⬇️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🌊",
+            "label": "sea water evaporating",
+            "cat": "up"
+          },
+          {
+            "pic": "🍜",
+            "label": "steam from hot soup",
+            "cat": "up"
+          },
+          {
+            "pic": "👕",
+            "label": "wet clothes drying in the sun",
+            "cat": "up"
+          },
+          {
+            "pic": "♨️",
+            "label": "vapour rising from a puddle",
+            "cat": "up"
+          },
+          {
+            "pic": "🌧️",
+            "label": "rain falling",
+            "cat": "down"
+          },
+          {
+            "pic": "🌨️",
+            "label": "snow falling",
+            "cat": "down"
+          },
+          {
+            "pic": "🏞️",
+            "label": "a river flowing down a hill",
+            "cat": "down"
+          },
+          {
+            "pic": "🏔️",
+            "label": "a waterfall",
+            "cat": "down"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "evaporate",
+          "condense",
+          "vapour",
+          "cloud",
+          "rain",
+          "river"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "cloud",
+          "rain",
+          "sun",
+          "sea",
+          "river",
+          "heat",
+          "droplet",
+          "vapour"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Rain cloud in a jar",
+    "kind": "Thí nghiệm khoa học",
+    "time": "20–25 phút",
+    "materials": [
+      "1 lọ/hũ trong suốt (tốt nhất bằng nhựa) hoặc ly thủy tinh to",
+      "Nước sạch",
+      "Kem cạo râu (bọt) – làm \"đám mây\"",
+      "Màu thực phẩm (xanh dương) pha với chút nước trong 1 ly nhỏ",
+      "Ống nhỏ giọt hoặc muỗng cà phê",
+      "Thêm: 1 ly nước đá, khăn giấy",
+      "Giấy, bút để ghi số giọt"
+    ],
+    "steps": [
+      {
+        "en": "Fill the jar with water. Stop when it is about three quarters full. This is the sky.",
+        "vi": "Đổ nước vào lọ khoảng 3/4 – đây là bầu trời."
+      },
+      {
+        "en": "Squirt shaving foam on top of the water to make a big fluffy cloud.",
+        "vi": "Xịt kem cạo râu lên mặt nước thành một đám mây trắng bông."
+      },
+      {
+        "en": "Predict: how many drops of colour can the cloud hold before it rains?",
+        "vi": "Đoán: đám mây \"chứa\" được bao nhiêu giọt màu thì mới mưa?"
+      },
+      {
+        "en": "Drip the blue water onto the cloud, one drop at a time. Count the drops.",
+        "vi": "Nhỏ từng giọt nước màu lên đám mây và đếm."
+      },
+      {
+        "en": "Look! When the cloud is too full and heavy, blue rain falls into the sky below!",
+        "vi": "Khi mây quá đầy và nặng, \"mưa\" xanh rơi xuống nước bên dưới!"
+      },
+      {
+        "en": "Bonus: put ice water in a glass and wait 5 minutes. Water vapour from the air condenses on the outside!",
+        "vi": "Thêm: rót nước đá vào ly, chờ 5 phút – hơi nước trong không khí ngưng tụ thành giọt bên ngoài ly."
+      }
+    ],
+    "andyExtra": "Andy: (1) Ghi bảng predict / result: đoán bao nhiêu giọt, đếm thật bao nhiêu giọt thì mưa bắt đầu rơi. (2) Bấm giờ: từ giọt đầu tiên đến khi có \"mưa\" mất bao nhiêu giây? (3) Làm lần 2 với lớp mây dày gấp đôi – mây dày cần nhiều giọt hơn hay ít hơn? (4) Ly nước đá: đếm số giọt nước đọng bên ngoài sau 5 phút và 10 phút.",
+    "amyExtra": "Amy: chạm nhẹ vào \"đám mây\" bọt và nói \"Cloud! Soft!\"; nhỏ giọt màu cùng anh (ba mẹ cầm tay) và hô \"Drip, drop, rain!\"; vẽ ngón tay mưa rơi trên thành lọ.",
+    "phrases": [
+      "When the cloud got too heavy, the ___ fell.",
+      "The cloud held ___ drops before it rained.",
+      "Water vapour ___ on the cold glass."
+    ],
+    "safety": "Kem cạo râu không được vào mắt, miệng – nếu dính vào mắt rửa ngay bằng nhiều nước sạch; không để Amy nếm. Màu thực phẩm dễ dính quần áo, trải khăn/báo dưới bàn. Nếu dùng lọ thủy tinh, ba mẹ đặt lọ và giữ chắc, lau khô sàn tránh trơn trượt. Ba mẹ luôn ở cạnh các bé.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about the water cycle.",
+      "The sun heats the water in the sea, rivers and puddles.",
+      "The water evaporates and becomes water vapour, and we cannot see it.",
+      "Up in the sky the air is cold, so the vapour condenses into tiny droplets.",
+      "Millions of droplets make a cloud.",
+      "When the droplets get big and heavy, they fall as rain and flow back to the sea.",
+      "In my experiment, I made a shaving foam cloud in a jar, and blue rain fell after many drops!",
+      "Rain is fresh water because the salt stays in the sea.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about rain.",
+      "This is the sun. It is hot.",
+      "This is a cloud.",
+      "Drip, drop! Rain!",
+      "Thank you!"
+    ]
+  },
+  "next": "My brain & senses (Little Doctor) — hộp bí ẩn đoán đồ vật",
+  "plan": [],
+  "log": []
+}

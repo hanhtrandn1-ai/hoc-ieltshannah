@@ -1,0 +1,599 @@
+{
+  "date": "2027-02-09",
+  "dayLabel": "Thứ Ba · 09/02/2027",
+  "strand": "Nature Lab",
+  "topic": "Trees",
+  "topicVi": "Cây xanh",
+  "session": "1 buổi",
+  "bigQuestion": "Why are trees important for us?",
+  "bigQuestionVi": "Vì sao cây xanh quan trọng với chúng ta?",
+  "clil": {
+    "content": "Cây gồm: rễ (root) hút nước và giữ cây đứng vững; thân (trunk) đưa nước lên lá, bên ngoài có vỏ cây (bark) bảo vệ như 'làn da'; cành (branch) mang lá; lá (leaf) dùng ánh nắng, nước và khí CO₂ để làm thức ăn cho cây và thải ra khí oxy (oxygen) cho người và động vật thở. Cây cho bóng mát (shade), gỗ (wood), quả, và là nhà của chim, côn trùng. Ở nơi có mùa hè – mùa đông rõ, mỗi năm thân cây lớn thêm 1 vòng gỗ (ring): đếm vòng gỗ biết tuổi cây.",
+    "communication": "Trees are important because they give us oxygen and shade. / The trunk is thicker than the branch. / The tree has 12 rings, so it is about 12 years old.",
+    "cognition": "Quan sát và so sánh hoa văn vỏ cây và gân lá qua bản in sáp; đếm vòng gỗ để ước tuổi cây; đo chu vi thân cây bằng dây; giải thích vì sao cây quan trọng; phân loại đồ vật làm từ gỗ / không làm từ gỗ.",
+    "culture": "Việt Nam có nhiều cây quen thuộc: cây bàng ở sân trường, cây đa đầu làng, hàng cây sao dầu trên phố, rừng ngập mặn Cần Giờ chắn sóng. Tết trồng cây do Bác Hồ phát động – mọi người cùng trồng cây đầu xuân. Bàn ghế, đũa, nhà gỗ đều từ cây – nên trồng lại cây mới khi chặt."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What do roots do?\" / \"Why do we need trees?\" Với Amy: hát bài về cây và làm động tác lá rơi, cành đung đưa.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Parts of a tree",
+        "q": "Dr Binocs trees for kids"
+      },
+      {
+        "label": "SciShow Kids: Tree rings",
+        "q": "SciShow Kids how old is a tree rings"
+      },
+      {
+        "label": "Peekaboo Kidz: Why trees are important",
+        "q": "why are trees important for kids video"
+      },
+      {
+        "label": "Bài hát cây xanh (cho Amy)",
+        "q": "The Green Grass Grew All Around song for kids"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Trees are important because they give us oxygen and shade.",
+      "The trunk is thicker than the branch.",
+      "The tree had 12 rings, so it was about 12 years old."
+    ],
+    "amy": [
+      "This is a tree.",
+      "Green leaves!",
+      "A bird is in the tree."
+    ]
+  },
+  "words": [
+    {
+      "id": "tree",
+      "en": "tree",
+      "vi": "cây (cây to)",
+      "pic": "🌳",
+      "level": "both",
+      "ex": "There is a big tree in our school.",
+      "def": "A tall plant with a wooden trunk, branches and leaves."
+    },
+    {
+      "id": "trunk",
+      "en": "trunk",
+      "vi": "thân cây",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"24\" y=\"8\" width=\"16\" height=\"50\" fill=\"#92400e\"/><path d=\"M28 16 v10 M35 30 v12 M29 44 v8\" stroke=\"#451a03\" stroke-width=\"2\"/><rect x=\"8\" y=\"56\" width=\"48\" height=\"4\" fill=\"#65a30d\"/></svg>",
+      "level": "andy",
+      "ex": "The trunk of this tree is very thick.",
+      "def": "The thick main stem of a tree."
+    },
+    {
+      "id": "branch",
+      "en": "branch",
+      "vi": "cành cây",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 50 L58 18\" stroke=\"#92400e\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M30 35 L36 16\" stroke=\"#92400e\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"40\" cy=\"14\" rx=\"7\" ry=\"4\" fill=\"#22c55e\"/><ellipse cx=\"56\" cy=\"12\" rx=\"7\" ry=\"4\" fill=\"#22c55e\"/><ellipse cx=\"22\" cy=\"34\" rx=\"7\" ry=\"4\" fill=\"#22c55e\" transform=\"rotate(30 22 34)\"/></svg>",
+      "level": "both",
+      "ex": "A bird is sitting on the branch.",
+      "def": "A part of a tree that grows out from the trunk."
+    },
+    {
+      "id": "leaf",
+      "en": "leaf",
+      "vi": "lá cây",
+      "pic": "🍃",
+      "level": "both",
+      "ex": "This leaf is green and long.",
+      "def": "A flat green part of a plant. It makes food from sunlight."
+    },
+    {
+      "id": "bark",
+      "en": "bark",
+      "vi": "vỏ cây",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"6\" width=\"48\" height=\"52\" rx=\"4\" fill=\"#a16207\"/><path d=\"M16 8 q4 12 0 24 q-4 12 0 24 M28 8 q-4 14 0 26 q4 10 0 22 M40 8 q4 10 0 22 q-4 14 0 26 M50 8 q-3 12 0 24 q3 12 0 24\" stroke=\"#451a03\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "The bark feels rough.",
+      "def": "The hard outside skin of a tree. It keeps the tree safe."
+    },
+    {
+      "id": "root",
+      "en": "root",
+      "vi": "rễ cây",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"0\" y=\"0\" width=\"64\" height=\"20\" fill=\"#bae6fd\"/><rect x=\"0\" y=\"20\" width=\"64\" height=\"44\" fill=\"#d6a76c\"/><rect x=\"28\" y=\"2\" width=\"8\" height=\"20\" fill=\"#92400e\"/><path d=\"M32 20 L20 36 L12 50 M32 20 L32 44 L28 58 M32 20 L44 34 L54 46 M24 32 L18 30 M40 30 L46 26\" stroke=\"#78350f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Roots take water from the soil.",
+      "def": "The part of a plant under the ground. It drinks water and holds the plant."
+    },
+    {
+      "id": "oxygen",
+      "en": "oxygen",
+      "vi": "khí oxy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"22\" cy=\"40\" r=\"14\" fill=\"#7dd3fc\" stroke=\"#0369a1\" stroke-width=\"2\"/><circle cx=\"42\" cy=\"22\" r=\"10\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"46\" r=\"6\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><text x=\"22\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">O₂</text></svg>",
+      "level": "andy",
+      "ex": "Leaves give us oxygen to breathe.",
+      "def": "A gas in the air. We need it to breathe."
+    },
+    {
+      "id": "shade",
+      "en": "shade",
+      "vi": "bóng mát",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"52\" cy=\"10\" r=\"7\" fill=\"#facc15\"/><rect x=\"28\" y=\"30\" width=\"7\" height=\"24\" fill=\"#92400e\"/><circle cx=\"31\" cy=\"24\" r=\"16\" fill=\"#22c55e\"/><ellipse cx=\"26\" cy=\"56\" rx=\"20\" ry=\"4\" fill=\"#64748b\"/><circle cx=\"16\" cy=\"48\" r=\"3\" fill=\"#fcd9b6\"/><path d=\"M16 51 v5\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
+      "level": "both",
+      "ex": "It is cool in the shade of the tree.",
+      "def": "A cool, dark place where the sun cannot shine."
+    },
+    {
+      "id": "wood",
+      "en": "wood",
+      "vi": "gỗ",
+      "pic": "🪵",
+      "level": "andy",
+      "ex": "My desk is made of wood.",
+      "def": "The hard material inside a tree trunk."
+    },
+    {
+      "id": "rings",
+      "en": "rings",
+      "vi": "vòng gỗ (vòng tuổi)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"28\" fill=\"#a16207\"/><circle cx=\"32\" cy=\"32\" r=\"25\" fill=\"#fde68a\"/><circle cx=\"32\" cy=\"32\" r=\"20\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"14\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"8\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"3\" fill=\"#b45309\"/></svg>",
+      "level": "andy",
+      "ex": "We counted the rings to find the age of the tree.",
+      "def": "Circles inside a tree trunk. In many places, a tree grows one ring every year."
+    },
+    {
+      "id": "forest",
+      "en": "forest",
+      "vi": "rừng",
+      "pic": "🌲",
+      "level": "andy",
+      "ex": "Many animals live in the forest.",
+      "def": "A big place with lots and lots of trees."
+    },
+    {
+      "id": "apple",
+      "en": "apple",
+      "vi": "quả táo",
+      "pic": "🍎",
+      "level": "amy",
+      "ex": "Apples grow on trees.",
+      "def": "A round red or green fruit. It grows on a tree."
+    },
+    {
+      "id": "bird",
+      "en": "bird",
+      "vi": "con chim",
+      "pic": "🐦",
+      "level": "amy",
+      "ex": "The bird has a nest in the tree.",
+      "def": "An animal with feathers and wings. Many birds live in trees."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Our friend, the tree",
+      "paras": [
+        "A tree has roots, a trunk, branches and leaves. The roots drink water from the soil.",
+        "The trunk is covered in bark. Bark is like the tree's skin, and it keeps the wood safe.",
+        "Leaves use sunlight to make food, and they give us oxygen to breathe. Trees give us shade, wood and fruit too.",
+        "Inside the trunk there are rings. In many places, a tree grows one ring every year."
+      ],
+      "fact": "Science fact: Some bristlecone pine trees in the USA are more than 4,000 years old – older than the pyramids in Egypt!"
+    },
+    "amy": {
+      "title": "My tree",
+      "paras": [
+        "This is a tree.",
+        "It has green leaves.",
+        "A bird is on the branch.",
+        "Apples! Yum!"
+      ],
+      "fact": "Dắt Amy ra sân hoặc công viên: sờ vỏ cây (rough – sần sùi), nhặt lá (leaf), đứng dưới bóng cây và nói \"Cool shade!\". Không cho con bỏ lá, quả lạ vào miệng."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Parts of a tree: leaves, branch, trunk with bark, roots; leaves give oxygen and the tree gives shade\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">The parts of a tree</text><ellipse cx=\"110\" cy=\"186\" rx=\"58\" ry=\"5\" fill=\"#cbd5e1\"/><line x1=\"64\" y1=\"185\" x2=\"176\" y2=\"185\" stroke=\"#a16207\" stroke-width=\"2\"/><path d=\"M104 185 L84 200 L70 214 M110 185 L108 206 L102 220 M116 185 L134 198 L150 210 M108 195 L122 214\" stroke=\"#78350f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"108\" width=\"20\" height=\"78\" fill=\"#92400e\"/><path d=\"M105 120 v14 M114 140 v16 M106 160 v14\" stroke=\"#451a03\" stroke-width=\"1.5\"/><path d=\"M120 140 L158 120\" stroke=\"#92400e\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"164\" cy=\"116\" r=\"9\" fill=\"#4ade80\"/><circle cx=\"110\" cy=\"78\" r=\"44\" fill=\"#22c55e\"/><circle cx=\"92\" cy=\"68\" r=\"10\" fill=\"#16a34a\"/><circle cx=\"126\" cy=\"88\" r=\"9\" fill=\"#16a34a\"/><text x=\"10\" y=\"44\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">oxygen</text><path d=\"M64 58 H16 M22 53 L16 58 L22 63\" stroke=\"#0284c7\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"62\" x2=\"196\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"200\" y=\"58\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">leaves</text><text x=\"200\" y=\"72\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#15803d\">make food from sunlight</text><line x1=\"175\" y1=\"114\" x2=\"196\" y2=\"110\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"200\" y=\"113\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">branch</text><line x1=\"122\" y1=\"160\" x2=\"196\" y2=\"152\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"200\" y=\"150\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">trunk</text><text x=\"200\" y=\"164\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#92400e\">bark = the tree's skin</text><line x1=\"152\" y1=\"208\" x2=\"196\" y2=\"204\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"200\" y=\"202\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">roots</text><text x=\"200\" y=\"216\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#78350f\">drink water, hold the tree</text><text x=\"10\" y=\"206\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#475569\">cool shade</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: will the leaf rubbing of a big leaf and a small leaf show the same lines? Guess first!",
+      "Compare: which is warmer – standing in the sun or in the shade of a tree? Why?",
+      "Explain: why should we plant a new tree when we cut one down? Because …"
+    ],
+    "amy": [
+      "Where is the bird? On the branch or on the leaf?",
+      "Big leaf or small leaf? Show me!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "tree",
+          "leaf",
+          "branch",
+          "apple",
+          "shade",
+          "bird"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the leaves!",
+        "vi": "Chạm vỡ bong bóng có chiếc lá",
+        "target": "leaf",
+        "others": [
+          "🍎",
+          "🐦",
+          "🌳",
+          "🌸",
+          "🐿️"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "tree",
+          "leaf",
+          "apple",
+          "bird"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "On a tree or not?",
+        "vi": "Kéo hình vào TRÊN CÂY hoặc KHÔNG Ở TRÊN CÂY",
+        "cats": [
+          {
+            "id": "tree",
+            "label": "on a tree",
+            "pic": "🌳"
+          },
+          {
+            "id": "no",
+            "label": "not on a tree",
+            "pic": "🏠"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "tree"
+          },
+          {
+            "pic": "🍃",
+            "label": "leaf",
+            "cat": "tree"
+          },
+          {
+            "pic": "🥥",
+            "label": "coconut",
+            "cat": "tree"
+          },
+          {
+            "pic": "🐟",
+            "label": "fish",
+            "cat": "no"
+          },
+          {
+            "pic": "🚗",
+            "label": "car",
+            "cat": "no"
+          },
+          {
+            "pic": "👟",
+            "label": "shoe",
+            "cat": "no"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🌱",
+            "say": "You are a little seed. Curl up small!"
+          },
+          {
+            "pic": "🌳",
+            "say": "Grow, grow, grow into a big tree!"
+          },
+          {
+            "pic": "🌬️",
+            "say": "The wind blows. Wave your branches!"
+          },
+          {
+            "pic": "🍂",
+            "say": "Leaves fall down. Wiggle your fingers down!"
+          },
+          {
+            "pic": "🍎",
+            "say": "Pick an apple! Up high!"
+          },
+          {
+            "pic": "🐦",
+            "say": "Fly like a bird to the tree!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "tree",
+          "trunk",
+          "branch",
+          "leaf",
+          "bark",
+          "root",
+          "oxygen",
+          "shade",
+          "wood",
+          "rings",
+          "forest"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "From seed to old tree",
+        "vi": "Chạm theo đúng thứ tự cây lớn lên",
+        "steps": [
+          {
+            "pic": "🌰",
+            "t": "A seed falls into the soil."
+          },
+          {
+            "pic": "🌱",
+            "t": "Roots grow down and a little shoot grows up."
+          },
+          {
+            "pic": "🪴",
+            "t": "The young tree grows a thin trunk and leaves."
+          },
+          {
+            "pic": "🌳",
+            "t": "The trunk gets thicker and grows a new ring every year."
+          },
+          {
+            "pic": "🍎",
+            "t": "The big tree makes flowers, fruit and new seeds."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The ___ drink water from the soil.",
+            "a": "root"
+          },
+          {
+            "s": "The thick main stem of a tree is the ___ .",
+            "a": "trunk"
+          },
+          {
+            "s": "The ___ is the tree's hard skin.",
+            "a": "bark"
+          },
+          {
+            "s": "Leaves give us ___ to breathe.",
+            "a": "oxygen"
+          },
+          {
+            "s": "It is cool in the ___ of the tree.",
+            "a": "shade"
+          },
+          {
+            "s": "We counted the ___ to find the age of the tree.",
+            "a": "rings"
+          },
+          {
+            "s": "My desk is made of ___ .",
+            "a": "wood"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Tree check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Roots take water from the soil.",
+            "a": true,
+            "why": "Roots drink water and hold the tree in the ground."
+          },
+          {
+            "s": "Leaves take oxygen from us and give nothing back.",
+            "a": false,
+            "why": "Leaves give out oxygen when they make food in sunlight."
+          },
+          {
+            "s": "Bark keeps the tree safe, like skin.",
+            "a": true,
+            "why": "It protects the tree from insects, heat and damage."
+          },
+          {
+            "s": "In many places, a tree grows one new ring every year.",
+            "a": true,
+            "why": "So we can count the rings to find its age."
+          },
+          {
+            "s": "It is hotter in the shade than in the sun.",
+            "a": false,
+            "why": "The leaves block the sunlight, so the shade is cooler."
+          },
+          {
+            "s": "Paper is made from trees.",
+            "a": true,
+            "why": "Paper is made from wood."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "From a tree or not?",
+        "vi": "Đồ vật này làm từ cây (gỗ) hay không?",
+        "cats": [
+          {
+            "id": "tree",
+            "label": "comes from trees",
+            "pic": "🌳"
+          },
+          {
+            "id": "not",
+            "label": "not from trees",
+            "pic": "🚫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "📄",
+            "label": "paper",
+            "cat": "tree"
+          },
+          {
+            "pic": "🪑",
+            "label": "wooden chair",
+            "cat": "tree"
+          },
+          {
+            "pic": "✏️",
+            "label": "pencil",
+            "cat": "tree"
+          },
+          {
+            "pic": "🥢",
+            "label": "wooden chopsticks",
+            "cat": "tree"
+          },
+          {
+            "pic": "🥛",
+            "label": "glass",
+            "cat": "not"
+          },
+          {
+            "pic": "🪙",
+            "label": "metal coin",
+            "cat": "not"
+          },
+          {
+            "pic": "🧱",
+            "label": "brick",
+            "cat": "not"
+          },
+          {
+            "pic": "🪨",
+            "label": "stone",
+            "cat": "not"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "trunk",
+          "bark",
+          "root",
+          "rings",
+          "oxygen",
+          "branch"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "tree",
+          "trunk",
+          "branch",
+          "leaf",
+          "bark",
+          "root",
+          "wood",
+          "shade"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Bark and leaf rubbings + ring count",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30 phút",
+    "materials": [
+      "Giấy mỏng (giấy A4 mỏng, giấy pơ-luya hoặc giấy vở)",
+      "Bút sáp màu (bóc bớt giấy bọc để tô bằng cạnh)",
+      "4–5 chiếc lá khác nhau (lá bàng, lá xoài, lá ổi…)",
+      "1 cây to trong sân, công viên (để in vỏ cây)",
+      "1 lát gỗ tròn, gốc cây đã cưa, hoặc ảnh lát cắt thân cây",
+      "Sợi dây và thước dây, băng keo giấy, bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Put a leaf under the paper, vein side up. Rub over it with the side of a crayon.",
+        "vi": "Đặt lá dưới giấy, mặt có gân hướng lên. Tô cạnh bút sáp lên trên."
+      },
+      {
+        "en": "Look: can you see the veins and the edge of the leaf? Do it with 4 different leaves.",
+        "vi": "Nhìn xem: có thấy gân lá và mép lá không? Làm với 4 lá khác nhau."
+      },
+      {
+        "en": "Tape paper on a tree trunk and rub gently to see the bark pattern.",
+        "vi": "Dán giấy lên thân cây, tô nhẹ để thấy hoa văn vỏ cây."
+      },
+      {
+        "en": "Wrap a string around the trunk, then measure the string with a tape measure.",
+        "vi": "Quấn dây quanh thân cây, rồi đo sợi dây bằng thước dây."
+      },
+      {
+        "en": "Count the rings on a wood slice (or a photo). How old was the tree?",
+        "vi": "Đếm vòng gỗ trên lát gỗ (hoặc ảnh). Cây bao nhiêu tuổi?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 'Tree detective': tên cây – chu vi thân (cm) – kiểu vỏ (rough/smooth). Đo 2–3 cây, cây nào to nhất? Hơn cây nhỏ nhất bao nhiêu cm? Đếm vòng gỗ: tô màu từng 5 vòng để đếm nhanh, rồi tính: nếu cây được trồng năm đó, giờ là năm 2027 thì cây được trồng năm nào?",
+    "amyExtra": "Amy: tô sáp lên lá để 'lá hiện ra như phép thuật'; xếp lá từ to đến nhỏ; ôm thân cây và nói \"Big tree!\".",
+    "phrases": [
+      "The bark of the ___ tree feels rough.",
+      "The trunk is ___ cm around.",
+      "The wood slice has ___ rings, so the tree was about ___ years old."
+    ],
+    "safety": "Ba mẹ đi cùng khi ra ngoài sân, công viên. Không trèo cây, không chạm cây có gai hoặc tổ kiến, ong. Không cho Amy bỏ lá, quả, hạt lạ vào miệng. Rửa tay bằng xà phòng sau khi chơi ngoài trời. Không bẻ cành, chỉ nhặt lá rụng.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about trees.",
+      "A tree has roots, a trunk, branches and leaves.",
+      "The roots drink water, and the bark keeps the trunk safe like skin.",
+      "Leaves make food from sunlight and give us oxygen to breathe.",
+      "I made leaf rubbings and a bark rubbing with crayons.",
+      "I measured a tree trunk with a string and a tape measure.",
+      "I counted the rings on a wood slice to find the age of the tree.",
+      "Trees are important because they give us oxygen, shade, wood and fruit.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about trees.",
+      "This is a tree.",
+      "It has green leaves.",
+      "A bird is on the branch.",
+      "Thank you!"
+    ]
+  },
+  "next": "Sugar: Sweet but tricky (Little Doctor) — Đường: đếm số muỗng đường trong đồ uống qua nhãn",
+  "plan": [],
+  "log": []
+}

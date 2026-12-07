@@ -1,0 +1,616 @@
+{
+  "date": "2026-12-21",
+  "dayLabel": "Thứ Hai · 21/12/2026",
+  "strand": "Little Doctor",
+  "topic": "Tongue: The taste team",
+  "topicVi": "Cái lưỡi và vị giác",
+  "session": "1 buổi",
+  "bigQuestion": "How do we taste sweet, salty, sour and bitter?",
+  "bigQuestionVi": "Làm sao chúng ta nếm được vị ngọt, mặn, chua và đắng?",
+  "clil": {
+    "content": "Trên lưỡi có hàng nghìn nốt nhỏ (bumps/gai lưỡi); bên trong chứa nụ vị giác (taste buds). Nước bọt (saliva) hòa tan thức ăn để nụ vị giác nhận ra vị, rồi dây thần kinh gửi tín hiệu lên não. Vị cơ bản: ngọt, mặn, chua, đắng (và umami – vị ngọt thịt như nước dùng). 'Bản đồ lưỡi' (ngọt ở đầu lưỡi, đắng ở cuối) là sai – mọi vùng lưỡi đều nếm được mọi vị. Hương vị (flavour) = vị giác + khứu giác: khi bịt mũi, táo và khoai tây sống có vị gần giống nhau. Vị đắng giúp cảnh báo thức ăn có thể độc hoặc hỏng.",
+    "communication": "When I pinched my nose, the apple tasted like the potato. / Lemon is more sour than apple. / We need saliva because it helps us taste food.",
+    "cognition": "Dự đoán có nhận ra táo và khoai tây khi bịt mũi không; nếm thử và ghi bảng đúng/sai; so sánh vị chua – ngọt – mặn – đắng; giải thích vì sao bị cảm nghẹt mũi thì ăn thấy nhạt; phân loại thức ăn ngọt / mặn.",
+    "culture": "Ẩm thực Việt kết hợp đủ vị: nước mắm chua ngọt (mặn + ngọt + chua), canh khổ qua (đắng), xoài xanh chấm muối ớt (chua + mặn). Ông bà nói 'thuốc đắng dã tật'. Bác sĩ tai mũi họng khám cả mũi và họng vì mũi giúp ta cảm nhận hương vị; khi bị cảm, nghẹt mũi, đồ ăn có vẻ 'nhạt' hơn."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Where are your taste buds?\" / \"Why does food taste different when your nose is blocked?\" Với Amy: hát bài về đồ ăn, làm mặt chua khi nghe 'lemon' và xoa bụng khi nghe 'yummy'.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Taste buds",
+        "q": "Dr Binocs how do we taste food taste buds"
+      },
+      {
+        "label": "SciShow Kids: Your sense of taste",
+        "q": "SciShow Kids sense of taste tongue"
+      },
+      {
+        "label": "Peekaboo Kidz: Tongue",
+        "q": "Peekaboo Kidz tongue sense of taste"
+      },
+      {
+        "label": "Bài hát vị giác (cho Amy)",
+        "q": "yummy yucky food song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I pinched my nose, the apple tasted like the potato.",
+      "Lemon is more sour than apple.",
+      "We need saliva because it helps us taste our food."
+    ],
+    "amy": [
+      "Sweet! Yummy!",
+      "Sour! Eww!",
+      "Lick your lips."
+    ]
+  },
+  "words": [
+    {
+      "id": "tongue",
+      "en": "tongue",
+      "vi": "cái lưỡi",
+      "pic": "👅",
+      "level": "andy",
+      "def": "The soft part in your mouth that tastes food.",
+      "ex": "My tongue can taste sweet and salty food."
+    },
+    {
+      "id": "taste",
+      "en": "taste",
+      "vi": "nếm; vị",
+      "pic": "😋",
+      "level": "andy",
+      "def": "Find out what food is like with your tongue.",
+      "ex": "Close your eyes and taste the sugar."
+    },
+    {
+      "id": "sweet",
+      "en": "sweet",
+      "vi": "ngọt",
+      "pic": "🍭",
+      "level": "both",
+      "def": "Tasting like sugar or honey.",
+      "ex": "Mango is sweet."
+    },
+    {
+      "id": "salty",
+      "en": "salty",
+      "vi": "mặn",
+      "pic": "🧂",
+      "level": "both",
+      "def": "Tasting like salt or the sea.",
+      "ex": "Fish sauce is very salty."
+    },
+    {
+      "id": "sour",
+      "en": "sour",
+      "vi": "chua",
+      "pic": "😖",
+      "level": "both",
+      "def": "Tasting like lemon. It makes your face squeeze!",
+      "ex": "Lemon juice is sour."
+    },
+    {
+      "id": "bitter",
+      "en": "bitter",
+      "vi": "đắng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"34\" rx=\"13\" ry=\"25\" fill=\"#65a30d\" transform=\"rotate(-25 32 34)\"/><g fill=\"#a3e635\"><circle cx=\"26\" cy=\"22\" r=\"2.5\"/><circle cx=\"34\" cy=\"28\" r=\"2.5\"/><circle cx=\"28\" cy=\"36\" r=\"2.5\"/><circle cx=\"37\" cy=\"40\" r=\"2.5\"/><circle cx=\"31\" cy=\"47\" r=\"2.5\"/></g><path d=\"M42 10 q4 -6 10 -4\" stroke=\"#3f6212\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A strong taste, like bitter melon or dark chocolate.",
+      "ex": "Bitter melon soup is a bit bitter."
+    },
+    {
+      "id": "saliva",
+      "en": "saliva",
+      "vi": "nước bọt",
+      "pic": "💧",
+      "level": "andy",
+      "def": "The water in your mouth. It makes food wet and soft.",
+      "ex": "Saliva helps us taste and swallow food."
+    },
+    {
+      "id": "flavour",
+      "en": "flavour",
+      "vi": "hương vị",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 8 L6 30 Q12 36 20 32\" stroke=\"#92400e\" stroke-width=\"2.5\" fill=\"#fcd9b6\" stroke-linejoin=\"round\"/><path d=\"M6 40 Q4 60 16 60 Q28 60 26 40 Z\" fill=\"#f9a8d4\"/><path d=\"M16 44 V56\" stroke=\"#db2777\" stroke-width=\"1.5\"/><path d=\"M33 34 h8 M37 30 v8\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"54\" cy=\"36\" r=\"8\" fill=\"#ef4444\"/><path d=\"M54 28 q2 -5 6 -5\" stroke=\"#16a34a\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Taste and smell together. It tells us what the food is.",
+      "ex": "Strawberry ice cream has a strawberry flavour."
+    },
+    {
+      "id": "bumps",
+      "en": "bumps",
+      "vi": "nốt gai trên lưỡi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 60 Q8 18 32 10 Q56 18 50 60 Z\" fill=\"#f9a8d4\"/><path d=\"M32 22 V52\" stroke=\"#db2777\" stroke-width=\"2\" fill=\"none\"/><g fill=\"#ec4899\"><circle cx=\"22\" cy=\"28\" r=\"2.5\"/><circle cx=\"42\" cy=\"28\" r=\"2.5\"/><circle cx=\"20\" cy=\"40\" r=\"2.5\"/><circle cx=\"44\" cy=\"40\" r=\"2.5\"/><circle cx=\"25\" cy=\"50\" r=\"2.5\"/><circle cx=\"39\" cy=\"50\" r=\"2.5\"/><circle cx=\"27\" cy=\"18\" r=\"2\"/><circle cx=\"37\" cy=\"18\" r=\"2\"/></g></svg>",
+      "level": "andy",
+      "def": "Tiny round parts on your tongue. Taste buds are inside them.",
+      "ex": "Look in the mirror: can you see the bumps on your tongue?"
+    },
+    {
+      "id": "swallow",
+      "en": "swallow",
+      "vi": "nuốt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"28\" cy=\"20\" r=\"14\" fill=\"#fcd9b6\"/><circle cx=\"24\" cy=\"16\" r=\"2\" fill=\"#1f2937\"/><circle cx=\"34\" cy=\"16\" r=\"2\" fill=\"#1f2937\"/><path d=\"M24 26 q5 4 10 0\" stroke=\"#be185d\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"23\" y=\"34\" width=\"10\" height=\"22\" rx=\"4\" fill=\"#fcd9b6\"/><path d=\"M46 28 V54 M41 49 l5 6 l5 -6\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"28\" cy=\"42\" r=\"3.5\" fill=\"#ef4444\"/></svg>",
+      "level": "andy",
+      "def": "Make food go down your throat to your tummy.",
+      "ex": "Chew your food well, then swallow."
+    },
+    {
+      "id": "smell",
+      "en": "smell",
+      "vi": "ngửi; mùi",
+      "pic": "👃",
+      "level": "andy",
+      "def": "Find out about something with your nose.",
+      "ex": "I can smell the flavour of the mango."
+    },
+    {
+      "id": "lemon",
+      "en": "lemon",
+      "vi": "quả chanh",
+      "pic": "🍋",
+      "level": "amy",
+      "def": "A yellow fruit. It is very sour.",
+      "ex": "The lemon is sour!"
+    },
+    {
+      "id": "sugar",
+      "en": "sugar",
+      "vi": "đường",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"30\" width=\"22\" height=\"22\" rx=\"3\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"34\" y=\"30\" width=\"22\" height=\"22\" rx=\"3\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"21\" y=\"8\" width=\"22\" height=\"22\" rx=\"3\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"2\"/><g fill=\"#cbd5e1\"><circle cx=\"15\" cy=\"37\" r=\"1.5\"/><circle cx=\"23\" cy=\"45\" r=\"1.5\"/><circle cx=\"41\" cy=\"38\" r=\"1.5\"/><circle cx=\"49\" cy=\"46\" r=\"1.5\"/><circle cx=\"28\" cy=\"15\" r=\"1.5\"/><circle cx=\"36\" cy=\"23\" r=\"1.5\"/></g></svg>",
+      "level": "amy",
+      "def": "White and sweet. We put it in drinks and cakes.",
+      "ex": "Sugar is sweet."
+    },
+    {
+      "id": "candy",
+      "en": "candy",
+      "vi": "kẹo",
+      "pic": "🍬",
+      "level": "amy",
+      "def": "A small sweet treat.",
+      "ex": "One candy, please!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "The taste team",
+      "paras": [
+        "Your tongue is covered in tiny bumps. Inside the bumps are taste buds.",
+        "First, you chew. Saliva makes the food wet, so your taste buds can taste it.",
+        "Your taste buds tell your brain: sweet, salty, sour or bitter! Then you swallow.",
+        "Your nose helps too. Taste and smell together make flavour. That is why food is boring when you have a cold!"
+      ],
+      "fact": "Doctor fact: Every part of your tongue can taste sweet, salty, sour and bitter. The old 'tongue map' picture is wrong!"
+    },
+    "amy": {
+      "title": "Yummy or eww?",
+      "paras": [
+        "This is sugar. Sweet! Yummy!",
+        "This is a lemon. Sour! Eww!",
+        "This is salt. Salty!",
+        "Stick out your tongue!"
+      ],
+      "fact": "Cho Amy nếm 1 chút đường, 1 chút muối, 1 giọt chanh (bằng đầu muỗng sạch). Mỗi lần ba mẹ nói \"sweet / salty / sour\" và làm mặt vui hoặc mặt nhăn để con bắt chước."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"The tongue has bumps with taste buds; taste and smell messages go to the brain to make flavour\"><defs><marker id=\"tsA\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 Z\" fill=\"#7c3aed\"/></marker></defs><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fdf2f8\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#831843\">How we taste: tongue + nose + brain</text><path d=\"M58 34 L42 70 Q52 78 64 72\" stroke=\"#92400e\" stroke-width=\"2.5\" fill=\"#fcd9b6\" stroke-linejoin=\"round\"/><text x=\"78\" y=\"60\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">nose: smell</text><ellipse cx=\"282\" cy=\"62\" rx=\"42\" ry=\"26\" fill=\"#fbcfe8\" stroke=\"#be185d\" stroke-width=\"2\"/><text x=\"282\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#831843\">brain</text><line x1=\"152\" y1=\"56\" x2=\"234\" y2=\"60\" stroke=\"#7c3aed\" stroke-width=\"2.5\" marker-end=\"url(#tsA)\"/><path d=\"M40 200 Q28 110 90 100 Q152 110 140 200 Z\" fill=\"#f9a8d4\"/><path d=\"M90 116 V186\" stroke=\"#db2777\" stroke-width=\"2\" fill=\"none\"/><g fill=\"#ec4899\"><circle cx=\"66\" cy=\"125\" r=\"3\"/><circle cx=\"114\" cy=\"125\" r=\"3\"/><circle cx=\"60\" cy=\"150\" r=\"3\"/><circle cx=\"120\" cy=\"150\" r=\"4\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/><circle cx=\"62\" cy=\"175\" r=\"3\"/><circle cx=\"118\" cy=\"176\" r=\"3\"/><circle cx=\"76\" cy=\"112\" r=\"2.5\"/><circle cx=\"104\" cy=\"112\" r=\"2.5\"/></g><text x=\"90\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9d174d\">tongue</text><line x1=\"126\" y1=\"150\" x2=\"194\" y2=\"150\" stroke=\"#7c3aed\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"230\" cy=\"150\" r=\"34\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"2\"/><ellipse cx=\"230\" cy=\"154\" rx=\"10\" ry=\"14\" fill=\"#f472b6\"/><path d=\"M222 142 l-4 -8 M230 140 v-9 M238 142 l4 -8\" stroke=\"#be185d\" stroke-width=\"1.5\"/><text x=\"230\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" fill=\"#9d174d\">bump with taste buds</text><line x1=\"252\" y1=\"120\" x2=\"274\" y2=\"92\" stroke=\"#7c3aed\" stroke-width=\"2.5\" marker-end=\"url(#tsA)\"/><text x=\"230\" y=\"222\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6d28d9\">taste + smell = flavour</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you pinch your nose and close your eyes, can you tell an apple from a potato? Guess first!",
+      "Compare: which is more sour – lemon or apple? Which is more salty – fish sauce or rice?",
+      "Explain: why does food taste boring when you have a cold and your nose is blocked? Because …"
+    ],
+    "amy": [
+      "Sugar or lemon? Which one is sweet?",
+      "Show me your tongue! What do you taste?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "sweet",
+          "salty",
+          "sour",
+          "lemon",
+          "sugar",
+          "candy"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the lemons!",
+        "vi": "Chạm vỡ bong bóng có quả chanh",
+        "target": "lemon",
+        "others": [
+          "🍬",
+          "🧂",
+          "🍎",
+          "🍌",
+          "🍉"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "lemon",
+          "sugar",
+          "candy",
+          "salty"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sweet or sour?",
+        "vi": "Kéo hình vào giỏ NGỌT hoặc CHUA",
+        "cats": [
+          {
+            "id": "sweet",
+            "label": "sweet",
+            "pic": "🍭"
+          },
+          {
+            "id": "sour",
+            "label": "sour",
+            "pic": "🍋"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍬",
+            "label": "candy",
+            "cat": "sweet"
+          },
+          {
+            "pic": "🍌",
+            "label": "banana",
+            "cat": "sweet"
+          },
+          {
+            "pic": "🍯",
+            "label": "honey",
+            "cat": "sweet"
+          },
+          {
+            "pic": "🍋",
+            "label": "lemon",
+            "cat": "sour"
+          },
+          {
+            "pic": "🍏",
+            "label": "green apple",
+            "cat": "sour"
+          },
+          {
+            "pic": "🥒",
+            "label": "pickle",
+            "cat": "sour"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👅",
+            "say": "Stick out your tongue!"
+          },
+          {
+            "pic": "😋",
+            "say": "Lick your lips! Yum, yum!"
+          },
+          {
+            "pic": "🍋",
+            "say": "Make a sour face! Eww!"
+          },
+          {
+            "pic": "🍬",
+            "say": "Rub your tummy. Yummy!"
+          },
+          {
+            "pic": "👃",
+            "say": "Pinch your nose!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "tongue",
+          "taste",
+          "sweet",
+          "salty",
+          "sour",
+          "bitter",
+          "saliva",
+          "flavour",
+          "bumps",
+          "swallow",
+          "smell"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How we taste food",
+        "vi": "Chạm theo đúng thứ tự cơ thể nếm thức ăn",
+        "steps": [
+          {
+            "pic": "🍎",
+            "t": "Put a piece of apple in your mouth."
+          },
+          {
+            "pic": "🦷",
+            "t": "Chew the food with your teeth."
+          },
+          {
+            "pic": "💧",
+            "t": "Saliva makes the food wet and mixes with it."
+          },
+          {
+            "pic": "👅",
+            "t": "Taste buds in the bumps on your tongue feel the taste."
+          },
+          {
+            "pic": "🧠",
+            "t": "A message goes to your brain: sweet!"
+          },
+          {
+            "pic": "⬇️",
+            "t": "Swallow the food. It goes down to your tummy."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Taste buds are inside the tiny ___ on your tongue.",
+            "a": "bumps"
+          },
+          {
+            "s": "Food gets wet with ___ in your mouth, so we can taste it.",
+            "a": "saliva"
+          },
+          {
+            "s": "Lemon juice is very ___ .",
+            "a": "sour"
+          },
+          {
+            "s": "Sugar and honey are ___ .",
+            "a": "sweet"
+          },
+          {
+            "s": "Bitter melon tastes ___ .",
+            "a": "bitter"
+          },
+          {
+            "s": "Taste and smell together make ___ .",
+            "a": "flavour"
+          },
+          {
+            "s": "Chew your food well, then ___ it.",
+            "a": "swallow"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "We can only taste sweet food at the tip of the tongue.",
+            "a": false,
+            "why": "Every part of the tongue can taste all the tastes."
+          },
+          {
+            "s": "Taste buds are inside the small bumps on the tongue.",
+            "a": true,
+            "why": "The bumps hold many tiny taste buds."
+          },
+          {
+            "s": "Saliva helps us taste food.",
+            "a": true,
+            "why": "It makes food wet, so the taste buds can feel the taste."
+          },
+          {
+            "s": "When you pinch your nose, an apple and a potato can taste almost the same.",
+            "a": true,
+            "why": "Smell is a big part of flavour."
+          },
+          {
+            "s": "Lemon juice tastes sweet.",
+            "a": false,
+            "why": "Lemon juice is sour."
+          },
+          {
+            "s": "A bitter taste can warn us that some food is not safe.",
+            "a": true,
+            "why": "Many bad or poisonous things taste bitter, so we spit them out."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sweet or salty?",
+        "vi": "Món này ngọt hay mặn?",
+        "cats": [
+          {
+            "id": "sweet",
+            "label": "sweet",
+            "pic": "🍭"
+          },
+          {
+            "id": "salty",
+            "label": "salty",
+            "pic": "🧂"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍯",
+            "label": "honey",
+            "cat": "sweet"
+          },
+          {
+            "pic": "🎂",
+            "label": "cake",
+            "cat": "sweet"
+          },
+          {
+            "pic": "🥭",
+            "label": "ripe mango",
+            "cat": "sweet"
+          },
+          {
+            "pic": "🍬",
+            "label": "candy",
+            "cat": "sweet"
+          },
+          {
+            "pic": "🍟",
+            "label": "chips",
+            "cat": "salty"
+          },
+          {
+            "pic": "🥨",
+            "label": "pretzel",
+            "cat": "salty"
+          },
+          {
+            "pic": "🍿",
+            "label": "salted popcorn",
+            "cat": "salty"
+          },
+          {
+            "pic": "🧀",
+            "label": "cheese",
+            "cat": "salty"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "tongue",
+          "bumps",
+          "saliva",
+          "bitter",
+          "sour",
+          "smell"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "tongue",
+          "taste",
+          "sweet",
+          "salty",
+          "sour",
+          "bitter",
+          "smell",
+          "bumps"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Taste test with a nose pinch",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 chút đường và 1 chút muối (mỗi thứ trên 1 đĩa nhỏ)",
+      "1 lát chanh",
+      "1 miếng khổ qua (mướp đắng) rất nhỏ (thay cho trà đắng – không cho Amy uống trà)",
+      "Vài miếng táo và khoai tây sống nhỏ cỡ hạt lựu, đã gọt vỏ (ba mẹ cắt)",
+      "Muỗng nhỏ sạch, ly nước lọc để súc miệng",
+      "Khăn bịt mắt (hoặc nhắm mắt), gương soi, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Look at your tongue in a mirror. Can you see the tiny bumps?",
+        "vi": "Soi gương xem lưỡi – con có thấy những nốt nhỏ không?"
+      },
+      {
+        "en": "Close your eyes. Taste a tiny bit of sugar, salt, lemon and bitter melon. Say: sweet, salty, sour or bitter?",
+        "vi": "Nhắm mắt, nếm 1 chút đường, muối, chanh, khổ qua. Nói: ngọt, mặn, chua hay đắng?"
+      },
+      {
+        "en": "Drink some water after each taste.",
+        "vi": "Uống một ngụm nước sau mỗi lần nếm."
+      },
+      {
+        "en": "Predict first. Then pinch your nose, close your eyes and taste a piece of apple or potato. Which is it?",
+        "vi": "Đoán trước. Rồi bịt mũi, nhắm mắt, nếm 1 miếng táo hoặc khoai tây (ba mẹ chọn ngẫu nhiên). Đó là gì?"
+      },
+      {
+        "en": "Let go of your nose and taste again. Is it easier now?",
+        "vi": "Thả mũi ra và nếm lại. Giờ có dễ đoán hơn không?"
+      },
+      {
+        "en": "Write your results in a table and tell us what you found.",
+        "vi": "Ghi kết quả vào bảng và kể lại con phát hiện điều gì."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"Món – Đoán – Đúng/Sai\" cho 4 vị (ngọt, mặn, chua, đắng). Phần bịt mũi làm 4 lượt (táo/khoai tây ngẫu nhiên): đếm con đoán đúng mấy/4 lần khi bịt mũi và mấy/4 lần khi thả mũi. So sánh: bịt mũi đúng ít hơn bao nhiêu lần? Mở rộng: cho ba mẹ làm thử và so kết quả.",
+    "amyExtra": "Amy: chỉ nếm đường, muối, chanh bằng đầu muỗng; nói theo \"sweet! / salty! / sour!\" và làm mặt vui hoặc mặt nhăn. Con được bịt mũi anh Andy nhẹ nhàng và đưa miếng táo cho anh nếm.",
+    "phrases": [
+      "When I pinched my nose, the apple tasted ___ .",
+      "I guessed ___ out of 4 right with my nose pinched.",
+      "Lemon is more ___ than apple."
+    ],
+    "safety": "Ba mẹ chuẩn bị và ngồi cùng các con. Mỗi lần chỉ nếm một lượng rất nhỏ; không ăn nhiều muối hay đường. Khoai tây sống phải gọt vỏ, bỏ phần xanh hoặc mọc mầm, chỉ nếm 1–2 miếng nhỏ, có thể nhả ra. Miếng thức ăn cắt nhỏ để không hóc; Amy ngồi yên khi ăn. Chanh không dụi vào mắt. Ba mẹ cầm dao, trẻ không dùng dao. Kiểm tra dị ứng thức ăn trước khi làm. Rửa tay trước và sau.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about the tongue and taste.",
+      "My tongue has tiny bumps, and taste buds are inside them.",
+      "Saliva makes food wet, so my taste buds can taste it.",
+      "We can taste sweet, salty, sour and bitter.",
+      "Every part of my tongue can taste all of them.",
+      "I did a taste test, and lemon was more sour than apple.",
+      "When I pinched my nose, the apple tasted like the potato, because smell is part of flavour.",
+      "A bitter taste can warn us that food is not safe.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about my tongue.",
+      "Sugar is sweet. Yummy!",
+      "Lemon is sour. Eww!",
+      "Salt is salty.",
+      "Thank you!"
+    ]
+  },
+  "next": "Seasons (Space Explorer) — Các mùa: làm vòng tròn bốn mùa và quả cam Trái Đất nghiêng",
+  "plan": [],
+  "log": []
+}

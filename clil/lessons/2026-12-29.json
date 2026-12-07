@@ -1,0 +1,636 @@
+{
+  "date": "2026-12-29",
+  "dayLabel": "Thứ Ba · 29/12/2026",
+  "strand": "Space Explorer",
+  "topic": "Life in space",
+  "topicVi": "Cuộc sống ngoài không gian",
+  "session": "1 buổi",
+  "bigQuestion": "How do astronauts eat and sleep in space?",
+  "bigQuestionVi": "Phi hành gia ăn và ngủ như thế nào ngoài không gian?",
+  "clil": {
+    "content": "Phi hành gia sống và làm việc trên Trạm Vũ trụ Quốc tế (ISS), bay quanh Trái Đất theo quỹ đạo khoảng 90 phút một vòng (khoảng 16 lần bình minh mỗi ngày). Trên trạm, mọi thứ trôi lơ lửng – không phải vì không có trọng lực, mà vì trạm và mọi thứ bên trong cùng đang \"rơi\" vòng quanh Trái Đất. Vì vậy: thức ăn đựng trong túi, tuýp; uống bằng ống hút; ăn bánh tortilla thay bánh mì vì vụn bánh bay vào máy móc, mắt; ngủ trong túi ngủ buộc vào tường; tập thể dục khoảng 2 giờ mỗi ngày để cơ và xương không yếu đi. Ra ngoài trạm phải mặc đồ du hành có ô-xy. Phi hành gia vẫn nuốt được thức ăn vì cơ ở cổ họng đẩy thức ăn xuống dạ dày.",
+    "communication": "In space, astronauts float because the station is falling around the Earth. / Astronauts sleep in sleeping bags on the wall. / They drink with a straw because water floats in blobs. / My pouch was easier than the cup.",
+    "cognition": "So sánh ăn uống trên Trái Đất và trên trạm vũ trụ; dự đoán vì sao không ăn bánh mì nhiều vụn trong không gian; đếm vụn bánh, đo ml và tính thời gian uống hết túi; giải thích vì sao phi hành gia phải tập thể dục mỗi ngày; phân loại việc làm trên Trái Đất / trên trạm.",
+    "culture": "Trạm ISS là ngôi nhà chung của phi hành gia nhiều nước (Mỹ, Nga, Nhật, châu Âu, Canada…) cùng làm thí nghiệm khoa học. Phạm Tuân là người Việt Nam và người châu Á đầu tiên bay vào vũ trụ (năm 1980). Có những đêm trời quang, ta có thể nhìn thấy trạm ISS như một chấm sáng di chuyển nhanh trên bầu trời."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có cảnh thật phi hành gia ăn, ngủ, đánh răng trên trạm vũ trụ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Why does the water float?\" / \"Where does the astronaut sleep?\" Với Amy: hát bài tên lửa và \"bay\" chậm như phi hành gia.",
+    "searches": [
+      {
+        "label": "SciShow Kids: Life in space",
+        "q": "SciShow Kids how do astronauts live in space"
+      },
+      {
+        "label": "NASA: Eating on the space station",
+        "q": "astronaut eating food on the International Space Station for kids"
+      },
+      {
+        "label": "Nat Geo Kids: Astronaut day",
+        "q": "National Geographic Kids a day in the life of an astronaut"
+      },
+      {
+        "label": "Bài hát phi hành gia (cho Amy)",
+        "q": "Super Simple Songs we're going to the moon zoom"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "In space, astronauts float because the station is falling around the Earth.",
+      "Astronauts drink with a straw because water floats in blobs.",
+      "Eating from a pouch was easier than eating from a plate."
+    ],
+    "amy": [
+      "I float!",
+      "I eat. Yum!",
+      "I sleep. Shhh!"
+    ]
+  },
+  "words": [
+    {
+      "id": "astronaut",
+      "en": "astronaut",
+      "vi": "phi hành gia",
+      "pic": "🧑‍🚀",
+      "level": "andy",
+      "def": "A person who travels into space.",
+      "ex": "The astronaut lives on the space station for six months."
+    },
+    {
+      "id": "spacestation",
+      "en": "space station",
+      "vi": "trạm vũ trụ",
+      "pic": "🛰️",
+      "level": "andy",
+      "def": "A big home and science lab that goes round the Earth.",
+      "ex": "Astronauts do experiments on the space station."
+    },
+    {
+      "id": "float",
+      "en": "float",
+      "vi": "trôi lơ lửng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#1e1b4b\"/><g transform=\"rotate(-35 32 32)\"><circle cx=\"32\" cy=\"16\" r=\"7\" fill=\"#f8fafc\"/><rect x=\"28\" y=\"13\" width=\"8\" height=\"5\" rx=\"2\" fill=\"#38bdf8\"/><rect x=\"26\" y=\"23\" width=\"12\" height=\"16\" rx=\"4\" fill=\"#f8fafc\"/><path d=\"M27 39 l-3 12 M37 39 l3 12 M26 27 l-8 6 M38 27 l8 -6\" stroke=\"#f8fafc\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><path d=\"M8 52 q4 -3 8 0 M48 54 q4 -3 8 0\" stroke=\"#a5b4fc\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "both",
+      "def": "To stay up in the air or water and not fall down.",
+      "ex": "In space, astronauts float!"
+    },
+    {
+      "id": "gravity",
+      "en": "gravity",
+      "vi": "trọng lực",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"50\" r=\"22\" fill=\"#3b82f6\"/><path d=\"M22 42 q8 -6 14 0 q2 6 -6 8 Z\" fill=\"#22c55e\"/><circle cx=\"32\" cy=\"8\" r=\"6\" fill=\"#ef4444\"/><path d=\"M32 4 q2 -3 4 -2\" stroke=\"#16a34a\" stroke-width=\"2\" fill=\"none\"/><path d=\"M32 16 V26 M27 21 l5 5 l5 -5\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "The pull that makes things fall down to the Earth.",
+      "ex": "Gravity pulls the apple down from the tree."
+    },
+    {
+      "id": "spacesuit",
+      "en": "spacesuit",
+      "vi": "bộ đồ du hành vũ trụ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"14\" r=\"11\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"25\" y=\"9\" width=\"14\" height=\"9\" rx=\"3\" fill=\"#f59e0b\"/><rect x=\"20\" y=\"25\" width=\"24\" height=\"22\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"27\" y=\"30\" width=\"10\" height=\"7\" rx=\"1\" fill=\"#2563eb\"/><path d=\"M20 30 l-8 12 M44 30 l8 12 M26 47 v12 M38 47 v12\" stroke=\"#cbd5e1\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Special clothes that give astronauts oxygen and keep them safe in space.",
+      "ex": "Astronauts wear a spacesuit outside the station."
+    },
+    {
+      "id": "oxygen",
+      "en": "oxygen",
+      "vi": "khí ô-xy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"20\" y=\"14\" width=\"24\" height=\"44\" rx=\"10\" fill=\"#38bdf8\" stroke=\"#0369a1\" stroke-width=\"2\"/><rect x=\"27\" y=\"6\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#64748b\"/><circle cx=\"12\" cy=\"20\" r=\"4\" fill=\"none\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"14\" r=\"5\" fill=\"none\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><circle cx=\"54\" cy=\"30\" r=\"3\" fill=\"none\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><rect x=\"26\" y=\"30\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#e0f2fe\"/></svg>",
+      "level": "andy",
+      "def": "A gas in the air. We need it to breathe and live.",
+      "ex": "There is no oxygen to breathe in space."
+    },
+    {
+      "id": "sleepingbag",
+      "en": "sleeping bag",
+      "vi": "túi ngủ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"4\" width=\"56\" height=\"56\" rx=\"6\" fill=\"#e2e8f0\"/><rect x=\"20\" y=\"8\" width=\"24\" height=\"50\" rx=\"10\" fill=\"#16a34a\"/><circle cx=\"32\" cy=\"16\" r=\"6\" fill=\"#fcd9b6\"/><path d=\"M29 16 h2 M33 16 h2\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><path d=\"M16 22 H20 M44 22 H48 M16 48 H20 M44 48 H48\" stroke=\"#64748b\" stroke-width=\"3\"/></svg>",
+      "level": "andy",
+      "def": "A warm bag you sleep inside. In space, it is tied to the wall.",
+      "ex": "The astronaut sleeps in a sleeping bag on the wall."
+    },
+    {
+      "id": "exercise",
+      "en": "exercise",
+      "vi": "tập thể dục",
+      "pic": "🚴",
+      "level": "andy",
+      "def": "Moving your body to keep it strong and healthy.",
+      "ex": "Astronauts exercise for two hours every day."
+    },
+    {
+      "id": "tube",
+      "en": "tube",
+      "vi": "ống, tuýp",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 10 H50 L42 48 H22 Z\" fill=\"#f97316\"/><rect x=\"14\" y=\"6\" width=\"36\" height=\"6\" rx=\"2\" fill=\"#c2410c\"/><rect x=\"26\" y=\"48\" width=\"12\" height=\"6\" fill=\"#94a3b8\"/><rect x=\"28\" y=\"54\" width=\"8\" height=\"6\" rx=\"1\" fill=\"#475569\"/><rect x=\"22\" y=\"22\" width=\"20\" height=\"10\" rx=\"2\" fill=\"#fff7ed\"/></svg>",
+      "level": "andy",
+      "def": "A long, soft container. You squeeze it to get food or toothpaste out.",
+      "ex": "Some space food comes in a tube."
+    },
+    {
+      "id": "orbit",
+      "en": "orbit",
+      "vi": "quỹ đạo",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"14\" fill=\"#3b82f6\"/><path d=\"M24 28 q6 -6 12 0 q2 6 -6 6 Z\" fill=\"#22c55e\"/><circle cx=\"32\" cy=\"32\" r=\"26\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><rect x=\"50\" y=\"10\" width=\"8\" height=\"4\" fill=\"#64748b\"/><rect x=\"46\" y=\"8\" width=\"4\" height=\"8\" fill=\"#2563eb\"/><rect x=\"58\" y=\"8\" width=\"4\" height=\"8\" fill=\"#2563eb\"/></svg>",
+      "level": "andy",
+      "def": "The path of something that goes round and round a planet or star.",
+      "ex": "The space station is in orbit around the Earth."
+    },
+    {
+      "id": "pouch",
+      "en": "pouch",
+      "vi": "túi (đựng thức ăn)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"14\" y=\"16\" width=\"36\" height=\"42\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"14\" y=\"20\" width=\"36\" height=\"4\" fill=\"#94a3b8\"/><rect x=\"20\" y=\"32\" width=\"24\" height=\"18\" rx=\"2\" fill=\"#f472b6\"/><path d=\"M38 16 L46 2\" stroke=\"#ef4444\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A small soft bag. Space food and drinks come in pouches.",
+      "ex": "I drink my juice from a pouch with a straw."
+    },
+    {
+      "id": "eat",
+      "en": "eat",
+      "vi": "ăn",
+      "pic": "😋",
+      "level": "amy",
+      "def": "Put food in your mouth. Yum!",
+      "ex": "I eat my banana."
+    },
+    {
+      "id": "sleep",
+      "en": "sleep",
+      "vi": "ngủ",
+      "pic": "😴",
+      "level": "amy",
+      "def": "Close your eyes and rest at night.",
+      "ex": "Good night! Sleep tight!"
+    },
+    {
+      "id": "rocket",
+      "en": "rocket",
+      "vi": "tên lửa",
+      "pic": "🚀",
+      "level": "amy",
+      "def": "It flies up into space. Whoosh!",
+      "ex": "3, 2, 1… blast off, rocket!"
+    },
+    {
+      "id": "helmet",
+      "en": "helmet",
+      "vi": "mũ bảo hiểm (mũ phi hành gia)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"30\" r=\"24\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"3\"/><rect x=\"16\" y=\"20\" width=\"32\" height=\"20\" rx=\"10\" fill=\"#f59e0b\"/><path d=\"M20 26 q6 -4 12 -2\" stroke=\"#fde68a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"18\" y=\"52\" width=\"28\" height=\"8\" rx=\"3\" fill=\"#94a3b8\"/></svg>",
+      "level": "amy",
+      "def": "A hard hat that keeps your head safe.",
+      "ex": "Put on your helmet!"
+    },
+    {
+      "id": "straw",
+      "en": "straw",
+      "vi": "ống hút",
+      "pic": "🥤",
+      "level": "amy",
+      "def": "A thin tube. You drink with it. Sip, sip!",
+      "ex": "I drink with a straw."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "A home in space",
+      "paras": [
+        "Astronauts live and work on a space station. It goes round the Earth in an orbit about every 90 minutes.",
+        "On the station, people, pencils and even water float! The station and everything in it are falling around the Earth together.",
+        "Astronauts eat from pouches and tubes, and they drink with a straw. At night, they sleep in a sleeping bag on the wall.",
+        "They exercise for about two hours every day to keep strong. Outside, they wear a spacesuit with oxygen."
+      ],
+      "fact": "Science fact: The space station goes round the Earth about 16 times a day, so astronauts can see about 16 sunrises every day!"
+    },
+    "amy": {
+      "title": "Up in space",
+      "paras": [
+        "Put on your helmet.",
+        "Up, up! I float!",
+        "I eat with a straw.",
+        "Good night! I sleep."
+      ],
+      "fact": "Cho Amy đội \"mũ phi hành gia\" (mũ bảo hiểm xe đạp hoặc hộp giấy), giả vờ bay lơ lửng thật chậm, uống sữa bằng ống hút và nói \"I float!\", \"Yum!\". Ba mẹ hỏi \"Where is the rocket?\" để con chỉ."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"The space station in orbit around the Earth, pulled by gravity; astronauts eat from pouches, sleep in a bag and exercise\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eef2ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#312e81\">Life on the space station</text><circle cx=\"95\" cy=\"130\" r=\"78\" fill=\"none\" stroke=\"#818cf8\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><circle cx=\"95\" cy=\"130\" r=\"46\" fill=\"#3b82f6\"/><path d=\"M70 112 q14 -12 28 -2 q6 12 -10 16 q-12 2 -18 -14 Z\" fill=\"#22c55e\"/><path d=\"M100 140 q12 -4 18 6 q-4 12 -16 6 Z\" fill=\"#22c55e\"/><text x=\"95\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">Earth</text><rect x=\"144\" y=\"70\" width=\"14\" height=\"10\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"132\" y=\"66\" width=\"10\" height=\"18\" fill=\"#2563eb\"/><rect x=\"160\" y=\"66\" width=\"10\" height=\"18\" fill=\"#2563eb\"/><text x=\"174\" y=\"58\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#312e81\">space station</text><path d=\"M140 88 L126 102\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M125 94 L125 103 L134 103\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"92\" y=\"72\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">gravity pulls</text><text x=\"95\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#312e81\">orbit: once every 90 minutes</text><rect x=\"206\" y=\"98\" width=\"16\" height=\"20\" rx=\"2\" fill=\"#e2e8f0\" stroke=\"#64748b\" stroke-width=\"1.5\"/><rect x=\"209\" y=\"106\" width=\"10\" height=\"8\" fill=\"#f472b6\"/><path d=\"M218 98 L222 88\" stroke=\"#ef4444\" stroke-width=\"2.5\"/><text x=\"230\" y=\"113\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#312e81\">eat from pouches</text><rect x=\"206\" y=\"134\" width=\"16\" height=\"26\" rx=\"6\" fill=\"#16a34a\"/><circle cx=\"214\" cy=\"140\" r=\"4\" fill=\"#fcd9b6\"/><text x=\"230\" y=\"151\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#312e81\">sleep in a bag</text><text x=\"230\" y=\"164\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#312e81\">on the wall</text><rect x=\"204\" y=\"186\" width=\"5\" height=\"12\" fill=\"#475569\"/><rect x=\"219\" y=\"186\" width=\"5\" height=\"12\" fill=\"#475569\"/><path d=\"M209 192 H219\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"230\" y=\"190\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#312e81\">exercise</text><text x=\"230\" y=\"203\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#312e81\">2 hours a day</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what happens to bread crumbs on the space station? Guess first, then count the crumbs from your cracker!",
+      "Compare: how is eating on the space station different from eating at home?",
+      "Explain: why do astronauts tie their sleeping bags to the wall? Because …"
+    ],
+    "amy": [
+      "Can you float? Show me!",
+      "Where do astronauts sleep?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "float",
+          "eat",
+          "sleep",
+          "rocket",
+          "helmet",
+          "straw"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the rockets!",
+        "vi": "Chạm vỡ bong bóng có tên lửa",
+        "target": "rocket",
+        "others": [
+          "⭐",
+          "🌙",
+          "🌍",
+          "🥤",
+          "😴"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "rocket",
+          "helmet",
+          "straw",
+          "sleep"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Eat or sleep?",
+        "vi": "Kéo hình vào giỏ ĂN hoặc NGỦ",
+        "cats": [
+          {
+            "id": "eat",
+            "label": "eat",
+            "pic": "😋"
+          },
+          {
+            "id": "sleep",
+            "label": "sleep",
+            "pic": "😴"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍌",
+            "label": "banana",
+            "cat": "eat"
+          },
+          {
+            "pic": "🍚",
+            "label": "rice",
+            "cat": "eat"
+          },
+          {
+            "pic": "🥄",
+            "label": "spoon",
+            "cat": "eat"
+          },
+          {
+            "pic": "🛏️",
+            "label": "bed",
+            "cat": "sleep"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy",
+            "cat": "sleep"
+          },
+          {
+            "pic": "🌙",
+            "label": "moon",
+            "cat": "sleep"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "⛑️",
+            "say": "Put on your helmet!"
+          },
+          {
+            "pic": "🚀",
+            "say": "5, 4, 3, 2, 1… Blast off! Jump!"
+          },
+          {
+            "pic": "🧑‍🚀",
+            "say": "Float like an astronaut! Slowly, slowly!"
+          },
+          {
+            "pic": "🥤",
+            "say": "Drink with a straw! Sip, sip!"
+          },
+          {
+            "pic": "🚴",
+            "say": "Exercise! Pedal your legs!"
+          },
+          {
+            "pic": "😴",
+            "say": "Sleep in your sleeping bag. Shhh!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "astronaut",
+          "spacestation",
+          "float",
+          "gravity",
+          "spacesuit",
+          "oxygen",
+          "sleepingbag",
+          "exercise",
+          "tube",
+          "orbit",
+          "pouch"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a space food pouch",
+        "vi": "Chạm theo đúng thứ tự làm túi thức ăn phi hành gia",
+        "steps": [
+          {
+            "pic": "🧼",
+            "t": "Wash your hands. Astronauts keep everything clean."
+          },
+          {
+            "pic": "🥄",
+            "t": "Spoon yogurt or smoothie into a zip bag."
+          },
+          {
+            "pic": "🤏",
+            "t": "Press out the air and close the bag."
+          },
+          {
+            "pic": "🥤",
+            "t": "An adult makes a tiny hole, and you put in a straw and tape it."
+          },
+          {
+            "pic": "🪢",
+            "t": "Sit down and strap in with a scarf, like an astronaut."
+          },
+          {
+            "pic": "😋",
+            "t": "Drink from the pouch. Sip, sip – no mess!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "An ___ is a person who travels into space.",
+            "a": "astronaut"
+          },
+          {
+            "s": "On the space station, people and pencils ___ .",
+            "a": "float"
+          },
+          {
+            "s": "On Earth, ___ pulls things down to the ground.",
+            "a": "gravity"
+          },
+          {
+            "s": "Outside the station, astronauts wear a ___ .",
+            "a": "spacesuit"
+          },
+          {
+            "s": "A spacesuit gives astronauts ___ to breathe.",
+            "a": "oxygen"
+          },
+          {
+            "s": "Astronauts ___ for two hours every day to keep strong.",
+            "a": "exercise"
+          },
+          {
+            "s": "The station goes round the Earth in an ___ .",
+            "a": "orbit"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Space Explorer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "There is no gravity on the space station.",
+            "a": false,
+            "why": "Gravity still pulls it. The station is falling around the Earth, so things float."
+          },
+          {
+            "s": "Astronauts sleep in sleeping bags tied to the wall.",
+            "a": true,
+            "why": "The bag stops them from floating around while they sleep."
+          },
+          {
+            "s": "Astronauts can swallow food in space.",
+            "a": true,
+            "why": "Muscles in the throat push the food down to the stomach."
+          },
+          {
+            "s": "Astronauts eat lots of bread with crumbs.",
+            "a": false,
+            "why": "Crumbs float and can get into machines and eyes, so they eat tortillas."
+          },
+          {
+            "s": "The space station goes round the Earth about every 90 minutes.",
+            "a": true,
+            "why": "It is very fast, so astronauts see about 16 sunrises a day."
+          },
+          {
+            "s": "Astronauts do not need to exercise in space.",
+            "a": false,
+            "why": "Floating makes muscles and bones weak, so they exercise every day."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Earth or space station?",
+        "vi": "Việc này làm ở Trái Đất hay trên trạm vũ trụ?",
+        "cats": [
+          {
+            "id": "earth",
+            "label": "on Earth",
+            "pic": "🏠"
+          },
+          {
+            "id": "station",
+            "label": "on the space station",
+            "pic": "🛰️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🛏️",
+            "label": "sleep in a bed",
+            "cat": "earth"
+          },
+          {
+            "pic": "🍞",
+            "label": "eat bread with crumbs",
+            "cat": "earth"
+          },
+          {
+            "pic": "🥛",
+            "label": "drink from a glass",
+            "cat": "earth"
+          },
+          {
+            "pic": "⚽",
+            "label": "throw a ball and it falls down",
+            "cat": "earth"
+          },
+          {
+            "pic": "🧳",
+            "label": "sleep in a bag on the wall",
+            "cat": "station"
+          },
+          {
+            "pic": "🧃",
+            "label": "drink from a pouch with a straw",
+            "cat": "station"
+          },
+          {
+            "pic": "✏️",
+            "label": "pencils float in the air",
+            "cat": "station"
+          },
+          {
+            "pic": "🌅",
+            "label": "see 16 sunrises a day",
+            "cat": "station"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "astronaut",
+          "spacestation",
+          "spacesuit",
+          "sleepingbag",
+          "orbit",
+          "pouch"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "float",
+          "gravity",
+          "spacesuit",
+          "oxygen",
+          "exercise",
+          "tube",
+          "orbit",
+          "astronaut"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Astronaut food pouches",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "2–3 túi zip nhỏ sạch",
+      "Sữa chua uống, sinh tố hoặc nước ép (khoảng 150 ml mỗi túi)",
+      "Ống hút, băng dính",
+      "1 chiếc ly để so sánh",
+      "1 cái bánh quy giòn (cracker) và 1 cái đĩa màu tối",
+      "Ca đong có vạch ml, đồng hồ bấm giờ (điện thoại)",
+      "1 chiếc khăn quàng làm \"dây an toàn\"",
+      "Giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Wash your hands. Measure 150 ml of yogurt drink or smoothie.",
+        "vi": "Rửa tay. Đong 150 ml sữa chua uống hoặc sinh tố."
+      },
+      {
+        "en": "Pour it into a zip bag. Press out the air and close it.",
+        "vi": "Đổ vào túi zip, ép hết không khí ra rồi kéo khóa."
+      },
+      {
+        "en": "An adult makes a tiny hole in the corner. Put in a straw and tape around it.",
+        "vi": "Ba mẹ cắt 1 lỗ nhỏ ở góc túi; con cắm ống hút và quấn băng dính quanh."
+      },
+      {
+        "en": "Sit up and strap in with a scarf, like an astronaut. Drink from the pouch and time it.",
+        "vi": "Ngồi thẳng, quàng khăn làm dây an toàn như phi hành gia. Uống bằng túi và bấm giờ."
+      },
+      {
+        "en": "Crumb test: eat a cracker over a dark plate. Count the crumbs.",
+        "vi": "Thử vụn bánh: ăn 1 bánh quy trên đĩa màu tối và đếm số vụn rơi ra."
+      },
+      {
+        "en": "Talk: why do astronauts use pouches and no crumbly bread?",
+        "vi": "Thảo luận: vì sao phi hành gia dùng túi đựng và không ăn bánh mì nhiều vụn?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"cách uống – thời gian (giây) – có bị đổ không?\". Uống 150 ml bằng túi và bằng ly, so sánh số giây. Đếm vụn bánh quy trên đĩa và viết: \"I counted ___ crumbs. In space, they would float!\" Thử nghiêng/bóp nhẹ túi khi đậy ống hút bằng ngón tay – nước có chảy ra không? Vì sao túi kín giữ thức ăn không bay ra?",
+    "amyExtra": "Amy: đội \"mũ phi hành gia\", uống sinh tố bằng túi và nói \"Yum! I eat!\"; đếm vụn bánh cùng anh \"one, two, three\"; giả vờ ngủ trong \"túi ngủ\" (chăn) và nói \"Good night!\".",
+    "phrases": [
+      "Drinking from the pouch took ___ seconds.",
+      "I counted ___ crumbs on my plate.",
+      "Astronauts use pouches because ___ ."
+    ],
+    "safety": "Luôn ngồi thẳng khi ăn uống – không ăn uống khi đang nằm, chạy nhảy hay lộn ngược để tránh bị sặc, hóc. Ba mẹ cắt lỗ túi bằng kéo. Bánh quy bẻ nhỏ cho Amy và ba mẹ ngồi cạnh. Dùng túi sạch, uống ngay sau khi làm, không để lâu.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about life in space.",
+      "Astronauts live and work on a space station.",
+      "The station goes round the Earth in an orbit about every 90 minutes.",
+      "On the station, everything floats, because the station is falling around the Earth.",
+      "Astronauts sleep in a sleeping bag on the wall and exercise for two hours every day.",
+      "I made an astronaut food pouch with a zip bag, yogurt and a straw.",
+      "I drank from the pouch, and I didn't make a mess!",
+      "I counted the crumbs from my cracker, and now I know why astronauts don't eat crumbly bread.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about astronauts.",
+      "I put on my helmet.",
+      "I float! Up, up!",
+      "I eat with a straw. Yum!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Germ fighters: My immune system (Little Doctor) — Hệ miễn dịch: chơi trò cờ \"bạch cầu bảo vệ lâu đài cơ thể\"",
+  "plan": [],
+  "log": []
+}

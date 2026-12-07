@@ -1,0 +1,763 @@
+{
+ "lessons": [
+  {
+   "date": "2026-11-25",
+   "topic": "Germs & hand-washing",
+   "topicVi": "Vi trùng & rửa tay đúng cách",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-01",
+   "topic": "The Moon: Phases and craters",
+   "topicVi": "Mặt Trăng: các pha trăng và miệng hố",
+   "strand": "Space Explorer"
+  },
+  {
+   "date": "2026-12-02",
+   "topic": "My teeth: Keep them strong",
+   "topicVi": "Răng của em: giữ răng chắc khỏe",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-03",
+   "topic": "The water cycle: Where does rain come from?",
+   "topicVi": "Vòng tuần hoàn của nước: Mưa từ đâu đến?",
+   "strand": "Earth Scientist"
+  },
+  {
+   "date": "2026-12-04",
+   "topic": "My brain: The boss of my body",
+   "topicVi": "Bộ não: Ông chủ của cơ thể",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-05",
+   "topic": "How plants drink water",
+   "topicVi": "Cây uống nước như thế nào?",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2026-12-06",
+   "topic": "Digestion: Where does my food go?",
+   "topicVi": "Tiêu hóa: Thức ăn đi đâu?",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "Simple machines: Levers, wheels and ramps",
+   "topicVi": "Máy cơ đơn giản: đòn bẩy, bánh xe và mặt phẳng nghiêng",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2026-12-08",
+   "topic": "Healthy food & the food plate",
+   "topicVi": "Đĩa ăn cân bằng",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-09",
+   "topic": "Earthquakes",
+   "topicVi": "Động đất",
+   "strand": "Earth Scientist"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "Skin: My body's raincoat",
+   "topicVi": "Làn da: áo mưa của cơ thể",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "Rainforest animals",
+   "topicVi": "Động vật rừng mưa nhiệt đới",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2026-12-12",
+   "topic": "Sleep: Why do we need it?",
+   "topicVi": "Giấc ngủ: Vì sao chúng ta cần ngủ?",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-13",
+   "topic": "Light & shadows",
+   "topicVi": "Ánh sáng và bóng",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2026-12-14",
+   "topic": "Eyes: How do we see?",
+   "topicVi": "Đôi mắt: Chúng ta nhìn thấy như thế nào?",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Recycling",
+   "topicVi": "Tái chế",
+   "strand": "Earth Scientist"
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "Ears: How do we hear?",
+   "topicVi": "Đôi tai",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "Review day 1: Science show",
+   "topicVi": "Ngày ôn tập 1: Trình diễn khoa học",
+   "strand": "Review & Science Show"
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "The Sun: Our star",
+   "topicVi": "Mặt Trời – ngôi sao của chúng ta",
+   "strand": "Space Explorer"
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "Nose: The smell detective",
+   "topicVi": "Cái mũi – thám tử ngửi mùi",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-20",
+   "topic": "Day and night",
+   "topicVi": "Ngày và đêm",
+   "strand": "Space Explorer"
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "Tongue: The taste team",
+   "topicVi": "Cái lưỡi và vị giác",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "Seasons",
+   "topicVi": "Các mùa",
+   "strand": "Space Explorer"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Muscles: How do I move?",
+   "topicVi": "Cơ bắp",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "Stars and constellations",
+   "topicVi": "Các vì sao và chòm sao",
+   "strand": "Space Explorer"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Joints: Bend and move",
+   "topicVi": "Khớp xương",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "Mars: The red planet",
+   "topicVi": "Sao Hỏa – hành tinh đỏ",
+   "strand": "Space Explorer"
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Review day 2: Science show",
+   "topicVi": "Ngày ôn tập 2: Trình diễn khoa học",
+   "strand": "Review & Science Show"
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "Blood cells: Tiny helpers",
+   "topicVi": "Các tế bào máu – những người giúp việc tí hon",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Life in space",
+   "topicVi": "Cuộc sống ngoài không gian",
+   "strand": "Space Explorer"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "Germ fighters: My immune system",
+   "topicVi": "Hệ miễn dịch",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "Gravity: Why things fall",
+   "topicVi": "Trọng lực",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "Vaccines: Training the body",
+   "topicVi": "Vắc-xin",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "Comets, asteroids and meteors",
+   "topicVi": "Sao chổi và tiểu hành tinh",
+   "strand": "Space Explorer"
+  },
+  {
+   "date": "2027-01-03",
+   "topic": "Fever and the thermometer",
+   "topicVi": "Sốt và nhiệt kế",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-04",
+   "topic": "Rocks and minerals",
+   "topicVi": "Đá và khoáng vật",
+   "strand": "Earth Scientist"
+  },
+  {
+   "date": "2027-01-05",
+   "topic": "First aid: Cuts and scrapes",
+   "topicVi": "Sơ cứu vết xước",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-06",
+   "topic": "Review day 3: Science show",
+   "topicVi": "Ngày ôn tập 3: Trình diễn khoa học",
+   "strand": "Review & Science Show"
+  },
+  {
+   "date": "2027-01-07",
+   "topic": "Fossils",
+   "topicVi": "Hóa thạch",
+   "strand": "Earth Scientist"
+  },
+  {
+   "date": "2027-01-08",
+   "topic": "Water: Our body needs it",
+   "topicVi": "Nước và cơ thể",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-09",
+   "topic": "Rivers and mountains",
+   "topicVi": "Sông và núi",
+   "strand": "Earth Scientist"
+  },
+  {
+   "date": "2027-01-10",
+   "topic": "Growing up: Baby to grown-up",
+   "topicVi": "Lớn lên từng ngày",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-11",
+   "topic": "The deep ocean",
+   "topicVi": "Đại dương sâu thẳm",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2027-01-12",
+   "topic": "Why I look like my family",
+   "topicVi": "Vì sao con giống ba mẹ",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-13",
+   "topic": "Clouds",
+   "topicVi": "Mây",
+   "strand": "Earth Scientist"
+  },
+  {
+   "date": "2027-01-14",
+   "topic": "Cells: Tiny building blocks",
+   "topicVi": "Tế bào",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-15",
+   "topic": "Rainbows: Colours of light",
+   "topicVi": "Cầu vồng: màu sắc của ánh sáng",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-01-16",
+   "topic": "Review day 4: Science show",
+   "topicVi": "Ngày ôn tập 4: Trình diễn khoa học",
+   "strand": "Review & Science Show"
+  },
+  {
+   "date": "2027-01-17",
+   "topic": "Microscope: Look closer!",
+   "topicVi": "Kính hiển vi: nhìn gần hơn nữa!",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-18",
+   "topic": "Wind",
+   "topicVi": "Gió",
+   "strand": "Earth Scientist"
+  },
+  {
+   "date": "2027-01-19",
+   "topic": "Good bacteria: Yogurt helpers",
+   "topicVi": "Vi khuẩn có ích",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-20",
+   "topic": "Deserts",
+   "topicVi": "Sa mạc",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2027-01-21",
+   "topic": "Colds and flu",
+   "topicVi": "Cảm lạnh và cúm",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-22",
+   "topic": "Polar animals",
+   "topicVi": "Động vật vùng cực",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2027-01-23",
+   "topic": "Feelings: Happy, sad, angry",
+   "topicVi": "Cảm xúc: vui, buồn, giận",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-24",
+   "topic": "Butterfly life cycle",
+   "topicVi": "Vòng đời con bướm",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2027-01-25",
+   "topic": "Calm body, calm mind",
+   "topicVi": "Bình tĩnh và hít thở",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-26",
+   "topic": "Review day 5: Science show",
+   "topicVi": "Ngày ôn tập 5: Trình diễn khoa học",
+   "strand": "Review & Science Show"
+  },
+  {
+   "date": "2027-01-27",
+   "topic": "Frog life cycle",
+   "topicVi": "Vòng đời con ếch",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2027-01-28",
+   "topic": "Road safety",
+   "topicVi": "An toàn giao thông",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-29",
+   "topic": "Bees and pollination",
+   "topicVi": "Ong và thụ phấn",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2027-01-30",
+   "topic": "At the hospital",
+   "topicVi": "Ở bệnh viện",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-01-31",
+   "topic": "Birds: Feathers and beaks",
+   "topicVi": "Loài chim: lông vũ và mỏ chim",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2027-02-01",
+   "topic": "Emergency! Call 115",
+   "topicVi": "Cấp cứu 115",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-02-02",
+   "topic": "Food chains",
+   "topicVi": "Chuỗi thức ăn",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2027-02-03",
+   "topic": "Medicines: Safe or not safe?",
+   "topicVi": "Thuốc: an toàn hay không an toàn?",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-02-04",
+   "topic": "Insects",
+   "topicVi": "Côn trùng",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2027-02-05",
+   "topic": "Review day 6: Science show",
+   "topicVi": "Ngày ôn tập 6: Trình diễn khoa học",
+   "strand": "Review & Science Show"
+  },
+  {
+   "date": "2027-02-06",
+   "topic": "Doctor tools",
+   "topicVi": "Dụng cụ của bác sĩ",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-02-07",
+   "topic": "Seeds: How plants grow",
+   "topicVi": "Hạt nảy mầm",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2027-02-08",
+   "topic": "Vets: Animal doctors",
+   "topicVi": "Bác sĩ thú y",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-02-09",
+   "topic": "Trees",
+   "topicVi": "Cây xanh",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2027-02-10",
+   "topic": "Sugar: Sweet but tricky",
+   "topicVi": "Đường: ngọt mà nguy hiểm",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-02-11",
+   "topic": "Mushrooms and fungi",
+   "topicVi": "Nấm",
+   "strand": "Nature Lab"
+  },
+  {
+   "date": "2027-02-12",
+   "topic": "Protein: Building food",
+   "topicVi": "Chất đạm: thức ăn xây dựng cơ thể",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-02-13",
+   "topic": "Pollution and clean air",
+   "topicVi": "Ô nhiễm và không khí sạch",
+   "strand": "Earth Scientist"
+  },
+  {
+   "date": "2027-02-14",
+   "topic": "Fruits and vegetables: Vitamins",
+   "topicVi": "Rau củ, trái cây và vitamin",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-02-15",
+   "topic": "Review day 7: Science show",
+   "topicVi": "Ngày ôn tập 7: Trình diễn khoa học",
+   "strand": "Review & Science Show"
+  },
+  {
+   "date": "2027-02-16",
+   "topic": "Electricity and circuits",
+   "topicVi": "Điện và mạch điện",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-02-17",
+   "topic": "Breakfast power",
+   "topicVi": "Bữa sáng năng lượng",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-02-18",
+   "topic": "Sound: Vibrations",
+   "topicVi": "Âm thanh và rung động",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-02-19",
+   "topic": "Exercise and fitness",
+   "topicVi": "Vận động và thể lực",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-02-20",
+   "topic": "Floating and sinking",
+   "topicVi": "Nổi và chìm",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-02-21",
+   "topic": "Posture: Sit and stand tall",
+   "topicVi": "Tư thế đúng",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-02-22",
+   "topic": "Air pressure",
+   "topicVi": "Áp suất không khí",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-02-23",
+   "topic": "My voice",
+   "topicVi": "Giọng nói",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-02-24",
+   "topic": "Robots",
+   "topicVi": "Người máy",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-02-25",
+   "topic": "Review day 8: Science show",
+   "topicVi": "Ngày ôn tập 8: Trình diễn khoa học",
+   "strand": "Review & Science Show"
+  },
+  {
+   "date": "2027-02-26",
+   "topic": "Hair and nails",
+   "topicVi": "Tóc và móng",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-02-27",
+   "topic": "Computers and coding",
+   "topicVi": "Máy tính và lập trình",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-02-28",
+   "topic": "Balance",
+   "topicVi": "Giữ thăng bằng",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-03-01",
+   "topic": "Bridges",
+   "topicVi": "Những cây cầu",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-03-02",
+   "topic": "Sweat and body temperature",
+   "topicVi": "Mồ hôi và thân nhiệt",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-03-03",
+   "topic": "Solids, liquids and gases",
+   "topicVi": "Chất rắn, lỏng, khí",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-03-04",
+   "topic": "Kitchen safety: Hot things",
+   "topicVi": "An toàn trong bếp: đồ vật nóng",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-03-05",
+   "topic": "Melting and freezing",
+   "topicVi": "Tan chảy và đông đá",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-03-06",
+   "topic": "Allergies",
+   "topicVi": "Dị ứng",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-03-07",
+   "topic": "Review day 9: Science show",
+   "topicVi": "Ngày ôn tập 9: Trình diễn khoa học",
+   "strand": "Review & Science Show"
+  },
+  {
+   "date": "2027-03-08",
+   "topic": "Mixing colours",
+   "topicVi": "Pha màu",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-03-09",
+   "topic": "Body cleaners: Liver and kidneys",
+   "topicVi": "Gan và thận",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-03-10",
+   "topic": "Kitchen chemistry: Dissolving",
+   "topicVi": "Hóa học trong bếp: hòa tan",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-03-11",
+   "topic": "Reflexes and nerves",
+   "topicVi": "Phản xạ và dây thần kinh",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-03-12",
+   "topic": "Inventions that changed the world",
+   "topicVi": "Những phát minh thay đổi thế giới",
+   "strand": "Young Engineer"
+  },
+  {
+   "date": "2027-03-13",
+   "topic": "Screens and healthy eyes",
+   "topicVi": "Màn hình và mắt khỏe",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-03-14",
+   "topic": "Clean energy",
+   "topicVi": "Năng lượng sạch",
+   "strand": "Earth Scientist"
+  },
+  {
+   "date": "2027-03-15",
+   "topic": "My body map: Organs",
+   "topicVi": "Bản đồ cơ thể",
+   "strand": "Little Doctor"
+  },
+  {
+   "date": "2027-03-16",
+   "topic": "Maps and compasses",
+   "topicVi": "Bản đồ và la bàn",
+   "strand": "Earth Scientist"
+  },
+  {
+   "date": "2027-03-17",
+   "topic": "Review day 10: Science show",
+   "topicVi": "Ngày ôn tập 10: Trình diễn khoa học",
+   "strand": "Review & Science Show"
+  }
+ ],
+ "log": [
+  {
+   "date": "2026-11-04",
+   "topic": "The Solar System"
+  },
+  {
+   "date": "2026-11-05",
+   "topic": "The Planets (1/2)"
+  },
+  {
+   "date": "2026-11-06",
+   "topic": "The Planets (2/2)"
+  },
+  {
+   "date": "2026-11-07",
+   "topic": "Space travel"
+  },
+  {
+   "date": "2026-11-08",
+   "topic": "Weather (1/2)"
+  },
+  {
+   "date": "2026-11-09",
+   "topic": "Weather (2/2)"
+  },
+  {
+   "date": "2026-11-10",
+   "topic": "Ocean animals (1/2)"
+  },
+  {
+   "date": "2026-11-11",
+   "topic": "Ocean animals (2/2)"
+  },
+  {
+   "date": "2026-11-12",
+   "topic": "Plants (1/2)"
+  },
+  {
+   "date": "2026-11-13",
+   "topic": "Plants (2/2)"
+  },
+  {
+   "date": "2026-11-14",
+   "topic": "My five senses"
+  },
+  {
+   "date": "2026-11-15",
+   "topic": "My body (1/2)"
+  },
+  {
+   "date": "2026-11-16",
+   "topic": "My body (2/2)"
+  },
+  {
+   "date": "2026-11-17",
+   "topic": "Dinosaurs (1/2)"
+  },
+  {
+   "date": "2026-11-20",
+   "topic": "Your amazing heart (CLIL, bản nâng cấp)"
+  },
+  {
+   "date": "2026-11-21",
+   "topic": "Lungs: Breathe in, breathe out"
+  },
+  {
+   "date": "2026-11-22",
+   "topic": "Volcanoes: Mountains of fire"
+  },
+  {
+   "date": "2026-11-23",
+   "topic": "Bones: My skeleton"
+  },
+  {
+   "date": "2026-11-24",
+   "topic": "Magnets: The invisible pull"
+  },
+  {
+   "date": "2026-11-25",
+   "topic": "Germs & hand-washing"
+  },
+  {
+   "date": "2026-12-01",
+   "topic": "The Moon: Phases and craters"
+  },
+  {
+   "date": "2026-12-02",
+   "topic": "My teeth: Keep them strong"
+  },
+  {
+   "date": "2026-12-03",
+   "topic": "The water cycle: Where does rain come from?"
+  },
+  {
+   "date": "2026-12-04",
+   "topic": "My brain: The boss of my body"
+  },
+  {
+   "date": "2026-12-05",
+   "topic": "How plants drink water"
+  },
+  {
+   "date": "2026-12-06",
+   "topic": "Digestion: Where does my food go?"
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "Simple machines: Levers, wheels and ramps"
+  }
+ ],
+ "plan": []
+}

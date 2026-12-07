@@ -1,0 +1,587 @@
+{
+  "date": "2027-02-21",
+  "dayLabel": "Chủ Nhật · 21/02/2027",
+  "strand": "Little Doctor",
+  "topic": "Posture: Sit and stand tall",
+  "topicVi": "Tư thế đúng",
+  "session": "1 buổi",
+  "bigQuestion": "Why is good posture important?",
+  "bigQuestionVi": "Vì sao ngồi và đứng đúng tư thế lại quan trọng?",
+  "clil": {
+    "content": "Tư thế (posture) là cách ta giữ cơ thể khi ngồi, đứng, đi. Cột sống (spine) gồm khoảng 33 đốt xương nhỏ xếp chồng lên nhau, nhìn nghiêng có hình chữ S nhẹ; cơ lưng giữ cột sống thẳng. Ngồi gù, cúi sát bàn, đeo cặp quá nặng một bên làm cơ lưng và cổ mỏi, lâu ngày gây đau lưng. Tư thế đúng: lưng thẳng tựa ghế, hai bàn chân đặt phẳng trên sàn, mắt cách vở khoảng 30 cm, đeo cặp bằng cả 2 quai; cặp sách chỉ nên nặng khoảng 1/10 cân nặng của con.",
+    "communication": "I sit up straight because it is good for my spine. / When I slouch, my back hurts. / My bag is heavier than my lunch box.",
+    "cognition": "Quan sát ảnh chụp tư thế của chính mình, so sánh ngồi đúng – ngồi gù; giải thích vì sao cột sống có nhiều đốt (để cúi, xoay được); đo cân nặng cặp sách và so sánh với 1/10 cân nặng cơ thể; phân loại thói quen tốt/xấu cho lưng.",
+    "culture": "Ở trường Việt Nam, thầy cô hay nhắc \"ngồi thẳng lưng, mắt cách vở một gang tay\". Học sinh tiểu học thường đeo cặp nặng – nhiều trường khuyến khích để bớt sách ở lớp. Bác sĩ vật lý trị liệu (physiotherapist) giúp người bị đau lưng tập lại tư thế đúng."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What is the spine made of?\" / \"How should you sit at your desk?\" Với Amy: hát bài và làm động tác đứng lên – ngồi xuống.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Good posture",
+        "q": "Dr Binocs posture for kids"
+      },
+      {
+        "label": "Peekaboo Kidz: The spine",
+        "q": "Peekaboo Kidz human spine for kids"
+      },
+      {
+        "label": "SciShow Kids: Your skeleton & back",
+        "q": "SciShow Kids skeleton backbone"
+      },
+      {
+        "label": "Bài hát đứng lên ngồi xuống (cho Amy)",
+        "q": "stand up sit down song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "I sit up straight because it is good for my spine.",
+      "When I slouch, my back hurts.",
+      "My school bag is heavier than my water bottle."
+    ],
+    "amy": [
+      "Sit down!",
+      "Stand up tall!",
+      "My back is straight."
+    ]
+  },
+  "words": [
+    {
+      "id": "posture",
+      "en": "posture",
+      "vi": "tư thế",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M46 4 V60\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"30\" cy=\"11\" r=\"7\" fill=\"#fcd9b6\"/><path d=\"M30 18 V40 M30 40 L24 58 M30 40 L36 58 M30 24 L20 34 M30 24 L40 34\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Good posture keeps your back healthy.",
+      "def": "The way you hold your body when you sit or stand."
+    },
+    {
+      "id": "spine",
+      "en": "spine",
+      "vi": "cột sống",
+      "pic": "<svg viewBox=\"0 0 64 64\"><g fill=\"#f5f5f4\" stroke=\"#57534e\" stroke-width=\"2\"><rect x=\"26\" y=\"4\" width=\"12\" height=\"7\" rx=\"2\"/><rect x=\"28\" y=\"13\" width=\"12\" height=\"7\" rx=\"2\"/><rect x=\"28\" y=\"22\" width=\"12\" height=\"7\" rx=\"2\"/><rect x=\"26\" y=\"31\" width=\"12\" height=\"7\" rx=\"2\"/><rect x=\"24\" y=\"40\" width=\"12\" height=\"7\" rx=\"2\"/><rect x=\"26\" y=\"49\" width=\"12\" height=\"7\" rx=\"2\"/></g></svg>",
+      "level": "andy",
+      "ex": "My spine has 33 small bones.",
+      "def": "The line of small bones down the middle of your back."
+    },
+    {
+      "id": "back",
+      "en": "back",
+      "vi": "lưng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"12\" r=\"8\" fill=\"#a16207\"/><path d=\"M16 26 Q32 20 48 26 L46 58 L18 58 Z\" fill=\"#60a5fa\"/><path d=\"M32 24 V56\" stroke=\"#1e3a8a\" stroke-width=\"2.5\" stroke-dasharray=\"3 3\" fill=\"none\"/></svg>",
+      "level": "both",
+      "ex": "Touch your back!",
+      "def": "The part of your body behind you, from your neck to your bottom."
+    },
+    {
+      "id": "sit",
+      "en": "sit",
+      "vi": "ngồi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"40\" y=\"18\" width=\"5\" height=\"40\" fill=\"#a16207\"/><rect x=\"18\" y=\"36\" width=\"27\" height=\"5\" fill=\"#a16207\"/><rect x=\"18\" y=\"41\" width=\"4\" height=\"17\" fill=\"#a16207\"/><circle cx=\"34\" cy=\"10\" r=\"6\" fill=\"#fcd9b6\"/><path d=\"M35 16 L36 34 L22 34 L22 52\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "level": "both",
+      "ex": "Sit with your feet flat on the floor.",
+      "def": "Rest your bottom on a chair or the floor."
+    },
+    {
+      "id": "stand",
+      "en": "stand",
+      "vi": "đứng",
+      "pic": "🧍",
+      "level": "both",
+      "ex": "Stand tall like a tree!",
+      "def": "Be on your feet, with your body up."
+    },
+    {
+      "id": "straight",
+      "en": "straight",
+      "vi": "thẳng",
+      "pic": "📏",
+      "level": "andy",
+      "ex": "Keep your back straight.",
+      "def": "Not bent or curved."
+    },
+    {
+      "id": "chair",
+      "en": "chair",
+      "vi": "cái ghế",
+      "pic": "🪑",
+      "level": "both",
+      "ex": "Sit back on your chair.",
+      "def": "A seat with a back and legs."
+    },
+    {
+      "id": "desk",
+      "en": "desk",
+      "vi": "bàn học",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"24\" width=\"52\" height=\"6\" rx=\"1\" fill=\"#a16207\"/><rect x=\"10\" y=\"30\" width=\"5\" height=\"28\" fill=\"#92400e\"/><rect x=\"49\" y=\"30\" width=\"5\" height=\"28\" fill=\"#92400e\"/><rect x=\"18\" y=\"16\" width=\"16\" height=\"8\" fill=\"#3b82f6\"/><rect x=\"38\" y=\"12\" width=\"3\" height=\"12\" fill=\"#f59e0b\"/></svg>",
+      "level": "andy",
+      "ex": "My book is on my desk.",
+      "def": "A table where you read and write."
+    },
+    {
+      "id": "bag",
+      "en": "bag",
+      "vi": "cặp, túi",
+      "pic": "🎒",
+      "level": "both",
+      "ex": "Carry your bag on both shoulders.",
+      "def": "You carry your books in it."
+    },
+    {
+      "id": "pain",
+      "en": "pain",
+      "vi": "cơn đau",
+      "pic": "🤕",
+      "level": "andy",
+      "ex": "A heavy bag can give you back pain.",
+      "def": "The feeling when part of your body hurts."
+    },
+    {
+      "id": "muscle",
+      "en": "muscle",
+      "vi": "cơ bắp",
+      "pic": "💪",
+      "level": "andy",
+      "ex": "Strong back muscles hold your spine.",
+      "def": "The soft parts of your body that move your bones."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Stand tall, sit tall",
+      "paras": [
+        "Your spine is a line of small bones down your back. Strong muscles hold it.",
+        "Posture is the way you sit and stand. Good posture keeps your spine healthy.",
+        "Sit back on your chair with your back straight and your feet flat. Keep your eyes far from your desk.",
+        "When you slouch or carry a heavy bag on one shoulder, your back can get pain. Use both straps!"
+      ],
+      "fact": "Doctor fact: Your spine has about 33 small bones called vertebrae. Because there are so many, you can bend, twist and touch your toes!"
+    },
+    "amy": {
+      "title": "Sit and stand",
+      "paras": [
+        "This is my chair.",
+        "I sit down.",
+        "I stand up tall.",
+        "My back is straight!"
+      ],
+      "fact": "Chơi trò \"Sit down! / Stand up!\": ba mẹ hô, Amy làm theo; khi đứng, nhắc con ưỡn thẳng lưng như cái cây, đội một cuốn sách mỏng lên đầu đi vài bước."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A child sitting tall on a chair next to a child slouching\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Sit tall to keep your spine happy</text><rect x=\"60\" y=\"150\" width=\"60\" height=\"8\" fill=\"#a16207\"/><rect x=\"112\" y=\"95\" width=\"8\" height=\"63\" fill=\"#a16207\"/><rect x=\"62\" y=\"158\" width=\"5\" height=\"40\" fill=\"#92400e\"/><rect x=\"113\" y=\"158\" width=\"5\" height=\"40\" fill=\"#92400e\"/><circle cx=\"95\" cy=\"70\" r=\"13\" fill=\"#fcd9b6\"/><path d=\"M97 83 L100 143\" stroke=\"#16a34a\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M100 143 L70 143 L70 195 L58 195\" stroke=\"#1e3a8a\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M48 112 L90 112\" stroke=\"#64748b\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"18\" y=\"116\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">spine</text><rect x=\"210\" y=\"150\" width=\"60\" height=\"8\" fill=\"#a16207\"/><rect x=\"262\" y=\"95\" width=\"8\" height=\"63\" fill=\"#a16207\"/><rect x=\"212\" y=\"158\" width=\"5\" height=\"40\" fill=\"#92400e\"/><rect x=\"263\" y=\"158\" width=\"5\" height=\"40\" fill=\"#92400e\"/><circle cx=\"225\" cy=\"90\" r=\"13\" fill=\"#fcd9b6\"/><path d=\"M236 99 Q258 118 252 143\" stroke=\"#dc2626\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M252 143 L222 143 L222 195 L210 195\" stroke=\"#1e3a8a\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"95\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">Sit tall</text><text x=\"240\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">Slouch</text><text x=\"95\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">back straight, feet flat</text><text x=\"245\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">curved back = back pain</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what happens to your neck and back if you play games on a phone looking down for one hour?",
+      "Compare: which is better for your back – a bag on one shoulder or a bag on two shoulders? Why?",
+      "Explain: why does your spine have many small bones and not one long bone? Because …"
+    ],
+    "amy": [
+      "Show me! Sit down. Stand up!",
+      "Is your back straight? Touch your back!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "sit",
+          "stand",
+          "chair",
+          "bag",
+          "back"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the chairs!",
+        "vi": "Chạm vỡ bong bóng có cái ghế",
+        "target": "chair",
+        "others": [
+          "🎒",
+          "🧍",
+          "🛏️",
+          "📚",
+          "🧸"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "chair",
+          "bag",
+          "stand",
+          "sit"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sit on it or carry it?",
+        "vi": "Kéo hình vào giỏ ĐỂ NGỒI hoặc ĐỂ MANG",
+        "cats": [
+          {
+            "id": "sit",
+            "label": "sit on it",
+            "pic": "🪑"
+          },
+          {
+            "id": "carry",
+            "label": "carry it",
+            "pic": "🎒"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🪑",
+            "label": "chair",
+            "cat": "sit"
+          },
+          {
+            "pic": "🛋️",
+            "label": "sofa",
+            "cat": "sit"
+          },
+          {
+            "pic": "🚲",
+            "label": "bike",
+            "cat": "sit"
+          },
+          {
+            "pic": "🎒",
+            "label": "bag",
+            "cat": "carry"
+          },
+          {
+            "pic": "👜",
+            "label": "handbag",
+            "cat": "carry"
+          },
+          {
+            "pic": "🧺",
+            "label": "basket",
+            "cat": "carry"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🪑",
+            "say": "Sit down on your chair!"
+          },
+          {
+            "pic": "🧍",
+            "say": "Stand up tall!"
+          },
+          {
+            "pic": "🌳",
+            "say": "Be a tall tree! Arms up!"
+          },
+          {
+            "pic": "🐢",
+            "say": "Curl up like a turtle!"
+          },
+          {
+            "pic": "🎒",
+            "say": "Put on your bag! Two straps!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "posture",
+          "spine",
+          "back",
+          "sit",
+          "stand",
+          "straight",
+          "chair",
+          "desk",
+          "bag",
+          "pain",
+          "muscle"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Sit well to study",
+        "vi": "Chạm theo đúng thứ tự ngồi học đúng tư thế",
+        "steps": [
+          {
+            "pic": "🪑",
+            "t": "Pull your chair close to the desk."
+          },
+          {
+            "pic": "🍑",
+            "t": "Sit back so your bottom touches the back of the chair."
+          },
+          {
+            "pic": "🦶",
+            "t": "Put your feet flat on the floor."
+          },
+          {
+            "pic": "📏",
+            "t": "Keep your back straight and your shoulders relaxed."
+          },
+          {
+            "pic": "📖",
+            "t": "Keep your eyes about 30 cm from your book."
+          },
+          {
+            "pic": "🤸",
+            "t": "After 30 minutes, stand up and stretch."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "My ___ is a line of small bones down my back.",
+            "a": "spine"
+          },
+          {
+            "s": "Good ___ keeps your back healthy.",
+            "a": "posture"
+          },
+          {
+            "s": "Keep your back ___ when you sit.",
+            "a": "straight"
+          },
+          {
+            "s": "A heavy bag can give you back ___ .",
+            "a": "pain"
+          },
+          {
+            "s": "Strong ___ hold your spine.",
+            "a": "muscle"
+          },
+          {
+            "s": "I read and write at my ___ .",
+            "a": "desk"
+          },
+          {
+            "s": "Carry your ___ on both shoulders.",
+            "a": "bag"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Your spine is made of one long bone.",
+            "a": false,
+            "why": "It has about 33 small bones, so you can bend and twist."
+          },
+          {
+            "s": "Feet flat on the floor is good posture.",
+            "a": true,
+            "why": "It helps your back stay straight and relaxed."
+          },
+          {
+            "s": "Carrying a bag on two shoulders is better than on one shoulder.",
+            "a": true,
+            "why": "The weight is shared, so your back stays straight."
+          },
+          {
+            "s": "Slouching for a long time is good for your back.",
+            "a": false,
+            "why": "It makes your muscles tired and can cause back pain."
+          },
+          {
+            "s": "Your school bag should be very heavy to make you strong.",
+            "a": false,
+            "why": "A good bag weighs about one tenth of your body weight or less."
+          },
+          {
+            "s": "Standing up and stretching after sitting is good for you.",
+            "a": true,
+            "why": "Moving rests your muscles and your spine."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Good or bad for my back?",
+        "vi": "Thói quen này tốt hay không tốt cho lưng?",
+        "cats": [
+          {
+            "id": "good",
+            "label": "good for my back",
+            "pic": "👍"
+          },
+          {
+            "id": "bad",
+            "label": "bad for my back",
+            "pic": "👎"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧍",
+            "label": "standing tall",
+            "cat": "good"
+          },
+          {
+            "pic": "🎒",
+            "label": "bag on two shoulders",
+            "cat": "good"
+          },
+          {
+            "pic": "🤸",
+            "label": "stretching",
+            "cat": "good"
+          },
+          {
+            "pic": "🏊",
+            "label": "swimming",
+            "cat": "good"
+          },
+          {
+            "pic": "📱",
+            "label": "looking down at a phone for hours",
+            "cat": "bad"
+          },
+          {
+            "pic": "🧳",
+            "label": "very heavy bag",
+            "cat": "bad"
+          },
+          {
+            "pic": "🛋️",
+            "label": "slouching on the sofa",
+            "cat": "bad"
+          },
+          {
+            "pic": "📖",
+            "label": "face very close to the book",
+            "cat": "bad"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "posture",
+          "spine",
+          "desk",
+          "pain",
+          "muscle",
+          "straight"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "spine",
+          "back",
+          "sit",
+          "stand",
+          "chair",
+          "desk",
+          "bag",
+          "pain"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Bead spine model and posture check photos",
+    "kind": "Làm thủ công",
+    "time": "30 phút",
+    "materials": [
+      "15–20 lõi chỉ cũ hoặc hạt cườm to / nắp chai nhựa đục lỗ (ba mẹ đục)",
+      "1 sợi dây dài khoảng 50 cm (dây len hoặc dây giày)",
+      "Vài miếng xốp mỏng hoặc bìa cắt tròn (làm đĩa đệm)",
+      "Điện thoại để chụp ảnh",
+      "Cân sức khỏe trong nhà, giấy và bút"
+    ],
+    "steps": [
+      {
+        "en": "Tie a big knot at one end of the string.",
+        "vi": "Thắt một nút to ở đầu dây."
+      },
+      {
+        "en": "Thread a bead, then a foam disc, then a bead. These are your bones and discs.",
+        "vi": "Xâu lần lượt hạt (đốt sống) rồi miếng xốp (đĩa đệm), lặp lại."
+      },
+      {
+        "en": "Tie the top. Bend your spine model. See how it can bend and twist!",
+        "vi": "Thắt nút đầu kia, uốn mô hình xem cột sống cong và xoay thế nào."
+      },
+      {
+        "en": "Ask a grown-up to take a side photo of you sitting at your desk.",
+        "vi": "Nhờ ba mẹ chụp ảnh nghiêng lúc con ngồi học."
+      },
+      {
+        "en": "Look at the photo. Is your back straight? Fix it and take a new photo.",
+        "vi": "Xem ảnh: lưng thẳng chưa? Chỉnh lại tư thế và chụp ảnh mới để so sánh."
+      },
+      {
+        "en": "Weigh your school bag and weigh yourself.",
+        "vi": "Cân cặp sách và cân chính mình."
+      }
+    ],
+    "andyExtra": "Andy: đếm số hạt con xâu (cột sống thật có khoảng 33 đốt). Ghi cân nặng của con và của cặp, tính 1/10 cân nặng của con (ví dụ 24 kg → 2,4 kg). Cặp của con nhẹ hơn hay nặng hơn mức đó? Nếu nặng hơn, lấy bớt đồ ra và cân lại.",
+    "amyExtra": "Amy: xâu 5 hạt to cùng anh và đếm \"one, two, three, four, five\"; chơi đội sách mỏng lên đầu đi thẳng lưng; chụp ảnh \"sit\" và \"stand\".",
+    "phrases": [
+      "My spine model has ___ beads.",
+      "My bag weighs ___ kg.",
+      "In the new photo my back is ___ ."
+    ],
+    "safety": "Hạt cườm nhỏ có thể gây hóc – chỉ dùng hạt to cho Amy và ba mẹ giám sát suốt buổi; cất hạt ngay sau khi làm. Ba mẹ tự đục lỗ nắp chai bằng dụng cụ nhọn, không để trẻ cầm. Khi đội sách đi, dọn đường đi trống để tránh vấp ngã.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about posture.",
+      "Posture is the way we sit and stand.",
+      "My spine is a line of about 33 small bones, and strong muscles hold it.",
+      "I made a spine model with beads on a string, and it can bend and twist.",
+      "My mum took a photo of me sitting at my desk.",
+      "When I slouched, my back was curved, so I sat up straight and took a new photo.",
+      "I weighed my school bag, and I carry it on both shoulders now.",
+      "Good posture stops back pain and keeps my spine healthy.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about sitting and standing.",
+      "This is my chair.",
+      "I sit down.",
+      "I stand up tall!",
+      "Thank you!"
+    ]
+  },
+  "next": "Air pressure (Young Engineer) — Áp suất không khí: tên lửa bóng bay và trò cốc nước úp ngược",
+  "plan": [],
+  "log": []
+}

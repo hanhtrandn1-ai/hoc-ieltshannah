@@ -1,0 +1,640 @@
+{
+  "date": "2027-01-17",
+  "dayLabel": "Chủ Nhật · 17/01/2027",
+  "strand": "Little Doctor",
+  "topic": "Microscope: Look closer!",
+  "topicVi": "Kính hiển vi: nhìn gần hơn nữa!",
+  "session": "1 buổi",
+  "bigQuestion": "How do scientists see tiny things?",
+  "bigQuestionVi": "Các nhà khoa học nhìn thấy những vật rất nhỏ bằng cách nào?",
+  "clil": {
+    "content": "Thấu kính (lens) là miếng thủy tinh/nhựa trong, cong; nó bẻ cong ánh sáng nên vật trông to hơn. Kính lúp có 1 thấu kính, phóng to khoảng 2–10 lần. Kính hiển vi có nhiều thấu kính (thị kính ở trên – eyepiece, vật kính ở dưới), phóng to 40–400 lần hoặc hơn; mẫu vật đặt trên lam kính (slide) và có đèn chiếu từ dưới lên. Nhờ kính hiển vi, bác sĩ xem tế bào máu, tìm vi khuẩn gây bệnh. Qua kính lúp: hạt muối là tinh thể hình khối vuông nhỏ, lá cây có gân, vải có sợi đan, dấu vân tay có đường vòng – mỗi người một kiểu khác nhau.",
+    "communication": "When I looked through the magnifying glass, the salt looked like tiny cubes. / The sugar crystals are bigger than the salt crystals. / A microscope can zoom in more than a magnifying glass.",
+    "cognition": "Dự đoán vật sẽ trông thế nào khi phóng to; quan sát kỹ và vẽ lại có ghi chú tên (label); so sánh muối và đường, lá cây và vải; giải thích vì sao bác sĩ cần kính hiển vi; phân loại vật nhìn được bằng mắt thường / cần kính hiển vi.",
+    "culture": "Ở bệnh viện, các bác sĩ và kỹ thuật viên xét nghiệm dùng kính hiển vi để soi máu khi ta đi khám. Năm 1665, nhà khoa học Robert Hooke nhìn miếng bần qua kính hiển vi và đặt tên \"cell\" (tế bào). Dấu vân tay được dùng để mở khóa điện thoại và làm căn cước công dân vì mỗi người có dấu vân tay riêng."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What does a lens do?\" / \"What can doctors see with a microscope?\" Với Amy: hát bài và làm động tác \"look\" với tay làm ống nhòm.",
+    "searches": [
+      {
+        "label": "SciShow Kids: Microscopes",
+        "q": "SciShow Kids microscope for kids"
+      },
+      {
+        "label": "Peekaboo Kidz: How does a magnifying glass work?",
+        "q": "how does a magnifying glass work for kids"
+      },
+      {
+        "label": "NatGeo Kids: Things under the microscope",
+        "q": "everyday things under a microscope for kids salt sugar leaf"
+      },
+      {
+        "label": "Bài hát nhìn & tìm (cho Amy)",
+        "q": "I see something blue song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I looked through the magnifying glass, the salt looked like tiny cubes.",
+      "A microscope can zoom in more than a magnifying glass.",
+      "Doctors use microscopes because cells are too tiny to see."
+    ],
+    "amy": [
+      "Look!",
+      "It's small!",
+      "A big leaf!"
+    ]
+  },
+  "words": [
+    {
+      "id": "microscope",
+      "en": "microscope",
+      "vi": "kính hiển vi",
+      "pic": "🔬",
+      "level": "andy",
+      "ex": "Doctors use a microscope to look at blood.",
+      "def": "A machine with lenses that makes tiny things look very big."
+    },
+    {
+      "id": "magnifyingglass",
+      "en": "magnifying glass",
+      "vi": "kính lúp",
+      "pic": "🔍",
+      "level": "andy",
+      "ex": "I looked at the leaf with a magnifying glass.",
+      "def": "One curved lens with a handle. It makes things look bigger."
+    },
+    {
+      "id": "lens",
+      "en": "lens",
+      "vi": "thấu kính (mắt kính)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"10\" ry=\"26\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"2\"/><path d=\"M2 20 L32 20 L58 34 M2 44 L32 44 L58 34\" stroke=\"#f59e0b\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"58\" cy=\"34\" r=\"3\" fill=\"#ef4444\"/></svg>",
+      "level": "andy",
+      "ex": "The lens makes the salt look bigger.",
+      "def": "A curved piece of clear glass or plastic that bends light."
+    },
+    {
+      "id": "zoom",
+      "en": "zoom",
+      "vi": "phóng to",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"40\" width=\"12\" height=\"12\" fill=\"#22c55e\"/><rect x=\"30\" y=\"8\" width=\"30\" height=\"30\" fill=\"#22c55e\"/><path d=\"M18 38 L30 26 M24 26 h6 v6\" stroke=\"#ef4444\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "A microscope can zoom in 100 times.",
+      "def": "Make something look bigger and closer."
+    },
+    {
+      "id": "tiny",
+      "en": "tiny",
+      "vi": "rất nhỏ, tí hon",
+      "pic": "🐜",
+      "level": "andy",
+      "ex": "A cell is too tiny to see with your eyes.",
+      "def": "Very, very small."
+    },
+    {
+      "id": "scientist",
+      "en": "scientist",
+      "vi": "nhà khoa học",
+      "pic": "🧑‍🔬",
+      "level": "andy",
+      "ex": "A scientist looks at tiny things with a microscope.",
+      "def": "A person who asks questions and does experiments to find answers."
+    },
+    {
+      "id": "observe",
+      "en": "observe",
+      "vi": "quan sát",
+      "pic": "🧐",
+      "level": "andy",
+      "ex": "I observe the sugar and draw what I see.",
+      "def": "Look at something very carefully."
+    },
+    {
+      "id": "slide",
+      "en": "slide",
+      "vi": "lam kính (tấm kính soi)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"22\" width=\"56\" height=\"20\" rx=\"2\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"24\" y=\"26\" width=\"16\" height=\"12\" fill=\"#bfdbfe\" stroke=\"#94a3b8\" stroke-width=\"1\"/><circle cx=\"32\" cy=\"32\" r=\"3\" fill=\"#db2777\"/></svg>",
+      "level": "andy",
+      "ex": "Put the onion skin on the slide.",
+      "def": "A thin piece of glass. You put tiny things on it to see them under a microscope."
+    },
+    {
+      "id": "detail",
+      "en": "detail",
+      "vi": "chi tiết",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 44 Q14 14 40 10 Q38 38 6 44 Z\" fill=\"#22c55e\"/><path d=\"M8 42 L36 14\" stroke=\"#166534\" stroke-width=\"1.5\"/><circle cx=\"44\" cy=\"40\" r=\"16\" fill=\"#dcfce7\" stroke=\"#334155\" stroke-width=\"3\"/><path d=\"M34 48 L52 32 M40 44 L38 36 M46 38 L44 30 M42 42 L50 42\" stroke=\"#166534\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "With the lens, I can see every detail of the leaf.",
+      "def": "A small part of something that you see when you look closely."
+    },
+    {
+      "id": "label",
+      "en": "label",
+      "vi": "ghi chú tên",
+      "pic": "🏷️",
+      "level": "andy",
+      "ex": "Label your drawing: leaf, salt, sugar.",
+      "def": "Words next to a picture that tell what each part is."
+    },
+    {
+      "id": "fingerprint",
+      "en": "fingerprint",
+      "vi": "dấu vân tay",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"34\" rx=\"22\" ry=\"27\" fill=\"#fde7d4\"/><ellipse cx=\"32\" cy=\"36\" rx=\"4\" ry=\"5.0\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"1.8\"/><ellipse cx=\"32\" cy=\"36\" rx=\"8\" ry=\"10.0\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"1.8\"/><ellipse cx=\"32\" cy=\"36\" rx=\"12\" ry=\"15.0\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"1.8\"/><ellipse cx=\"32\" cy=\"36\" rx=\"16\" ry=\"20.0\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"1.8\"/></svg>",
+      "level": "andy",
+      "ex": "My fingerprint has loops.",
+      "def": "The pattern of lines on the end of your finger. Everyone's is different."
+    },
+    {
+      "id": "crystal",
+      "en": "crystal",
+      "vi": "tinh thể",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#1e293b\"/><path d=\"M14 24 L30 16 L46 24 L30 32 Z\" fill=\"#f8fafc\"/><path d=\"M14 24 L30 32 V50 L14 42 Z\" fill=\"#cbd5e1\"/><path d=\"M30 32 L46 24 V42 L30 50 Z\" fill=\"#e2e8f0\"/></svg>",
+      "level": "andy",
+      "ex": "A salt crystal looks like a tiny cube.",
+      "def": "A small hard piece with flat sides, like a grain of salt."
+    },
+    {
+      "id": "look",
+      "en": "look",
+      "vi": "nhìn",
+      "pic": "👀",
+      "level": "amy",
+      "ex": "Look! It's big!",
+      "def": "Use your eyes."
+    },
+    {
+      "id": "small",
+      "en": "small",
+      "vi": "nhỏ",
+      "pic": "🐭",
+      "level": "amy",
+      "ex": "The mouse is small.",
+      "def": "Not big."
+    },
+    {
+      "id": "leaf",
+      "en": "leaf",
+      "vi": "chiếc lá",
+      "pic": "🍃",
+      "level": "amy",
+      "ex": "A green leaf.",
+      "def": "It is green. It grows on a tree."
+    },
+    {
+      "id": "hair",
+      "en": "hair",
+      "vi": "tóc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"38\" r=\"16\" fill=\"#fcd9b6\"/><path d=\"M14 38 Q12 12 32 12 Q52 12 50 38 Q46 24 32 24 Q18 24 14 38 Z\" fill=\"#1f2937\"/><circle cx=\"26\" cy=\"40\" r=\"2\" fill=\"#1f2937\"/><circle cx=\"38\" cy=\"40\" r=\"2\" fill=\"#1f2937\"/><path d=\"M27 46 Q32 50 37 46\" stroke=\"#b91c1c\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "amy",
+      "ex": "My hair is black.",
+      "def": "It grows on your head."
+    },
+    {
+      "id": "glass",
+      "en": "glass",
+      "vi": "kính lúp (cái kính)",
+      "pic": "🔎",
+      "level": "amy",
+      "ex": "Look through the glass!",
+      "def": "Look through it. Small things look big!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "A closer look",
+      "paras": [
+        "Some things are too tiny to see with our eyes. Scientists use a lens to help them.",
+        "A magnifying glass has one lens. It makes a leaf or a fingerprint look bigger, so you can see every detail.",
+        "A microscope has more lenses. It can zoom in 100 times or more! You put a tiny thing on a glass slide and observe it.",
+        "Scientists draw what they see and label each part. Doctors use microscopes to look at blood cells."
+      ],
+      "fact": "Doctor fact: Your fingerprints started to form before you were born, and nobody else in the world has the same fingerprints – not even twins!"
+    },
+    "amy": {
+      "title": "Look, look!",
+      "paras": [
+        "Look at the leaf.",
+        "It is small.",
+        "Look through the glass.",
+        "Wow! It is big!"
+      ],
+      "fact": "Cho Amy cầm kính lúp nhìn tóc của mẹ, chiếc lá, ngón tay mình; mỗi lần ba mẹ hỏi \"Small or big?\" để con trả lời."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A magnifying glass makes a leaf look bigger; a microscope has an eyepiece, lenses, a slide and a light\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Lenses make tiny things look big</text><path d=\"M20 120 Q26 96 44 92 Q42 114 20 120 Z\" fill=\"#22c55e\"/><circle cx=\"90\" cy=\"96\" r=\"30\" fill=\"#dcfce7\" stroke=\"#334155\" stroke-width=\"4\"/><rect x=\"108\" y=\"118\" width=\"10\" height=\"36\" rx=\"4\" fill=\"#78350f\" transform=\"rotate(-40 113 136)\"/><path d=\"M70 112 L108 80 M80 104 L76 88 M90 96 L86 78 M84 102 L104 102 M94 94 L112 96\" stroke=\"#166534\" stroke-width=\"2.5\" fill=\"none\"/><text x=\"32\" y=\"140\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">leaf</text><text x=\"90\" y=\"58\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">magnifying glass</text><text x=\"80\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">The lens bends light,</text><text x=\"80\" y=\"194\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">so the leaf looks bigger.</text><line x1=\"170\" y1=\"34\" x2=\"170\" y2=\"215\" stroke=\"#bbf7d0\" stroke-width=\"2\"/><rect x=\"236\" y=\"40\" width=\"14\" height=\"22\" rx=\"2\" fill=\"#475569\"/><rect x=\"232\" y=\"62\" width=\"22\" height=\"50\" rx=\"3\" fill=\"#64748b\" transform=\"rotate(-10 243 87)\"/><rect x=\"240\" y=\"112\" width=\"10\" height=\"16\" fill=\"#334155\"/><rect x=\"214\" y=\"130\" width=\"64\" height=\"8\" fill=\"#1e293b\"/><rect x=\"230\" y=\"127\" width=\"30\" height=\"4\" fill=\"#bae6fd\"/><path d=\"M278 60 Q300 90 284 150\" stroke=\"#1e293b\" stroke-width=\"10\" fill=\"none\"/><circle cx=\"245\" cy=\"156\" r=\"7\" fill=\"#fde047\"/><rect x=\"210\" y=\"176\" width=\"90\" height=\"12\" rx=\"3\" fill=\"#1e293b\"/><text x=\"228\" y=\"52\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">eyepiece</text><text x=\"226\" y=\"124\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">lens</text><text x=\"206\" y=\"138\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">slide</text><text x=\"232\" y=\"160\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">light</text><text x=\"255\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">microscope</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what will a grain of salt look like under the magnifying glass? Draw your guess first!",
+      "Compare: how are salt crystals and sugar crystals the same? How are they different?",
+      "Explain: why does a doctor need a microscope to find germs in blood? Because …"
+    ],
+    "amy": [
+      "Look! Is the leaf small or big?",
+      "Where is your hair? Touch it!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "look",
+          "small",
+          "leaf",
+          "hair",
+          "glass"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the leaves!",
+        "vi": "Chạm vỡ bong bóng có chiếc lá",
+        "target": "leaf",
+        "others": [
+          "🔎",
+          "🐭",
+          "👀",
+          "🐜",
+          "🧂"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "look",
+          "leaf",
+          "hair",
+          "glass"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Big or small?",
+        "vi": "Kéo hình vào giỏ TO hoặc NHỎ",
+        "cats": [
+          {
+            "id": "big",
+            "label": "big",
+            "pic": "🐘"
+          },
+          {
+            "id": "small",
+            "label": "small",
+            "pic": "🐭"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🦒",
+            "label": "giraffe",
+            "cat": "big"
+          },
+          {
+            "pic": "🐳",
+            "label": "whale",
+            "cat": "big"
+          },
+          {
+            "pic": "🌳",
+            "label": "tree",
+            "cat": "big"
+          },
+          {
+            "pic": "🐜",
+            "label": "ant",
+            "cat": "small"
+          },
+          {
+            "pic": "🐞",
+            "label": "ladybird",
+            "cat": "small"
+          },
+          {
+            "pic": "🫛",
+            "label": "pea",
+            "cat": "small"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👀",
+            "say": "Make a microscope with your hands. Look!"
+          },
+          {
+            "pic": "🐜",
+            "say": "Be small like an ant!"
+          },
+          {
+            "pic": "🐘",
+            "say": "Now be big like an elephant!"
+          },
+          {
+            "pic": "💇",
+            "say": "Touch your hair!"
+          },
+          {
+            "pic": "🍃",
+            "say": "Wave like a leaf in the wind!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "microscope",
+          "magnifyingglass",
+          "lens",
+          "zoom",
+          "tiny",
+          "scientist",
+          "observe",
+          "slide",
+          "detail",
+          "label",
+          "fingerprint",
+          "crystal"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Look at a fingerprint",
+        "vi": "Chạm theo đúng thứ tự xem dấu vân tay",
+        "steps": [
+          {
+            "pic": "✏️",
+            "t": "Rub a soft pencil on paper to make a dark patch."
+          },
+          {
+            "pic": "👆",
+            "t": "Press your finger on the dark patch."
+          },
+          {
+            "pic": "🩹",
+            "t": "Put clear tape on your finger, then take it off."
+          },
+          {
+            "pic": "📄",
+            "t": "Stick the tape on white paper."
+          },
+          {
+            "pic": "🔍",
+            "t": "Observe it with the magnifying glass."
+          },
+          {
+            "pic": "🏷️",
+            "t": "Draw it and label it: loop, whorl or arch."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ makes tiny things look very big.",
+            "a": "microscope"
+          },
+          {
+            "s": "A curved ___ bends light.",
+            "a": "lens"
+          },
+          {
+            "s": "Put the onion skin on a glass ___ .",
+            "a": "slide"
+          },
+          {
+            "s": "A ___ asks questions and does experiments.",
+            "a": "scientist"
+          },
+          {
+            "s": "Nobody has the same ___ as you.",
+            "a": "fingerprint"
+          },
+          {
+            "s": "A salt ___ looks like a tiny cube.",
+            "a": "crystal"
+          },
+          {
+            "s": "Draw the leaf and ___ each part.",
+            "a": "label"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A magnifying glass makes things look bigger.",
+            "a": true,
+            "why": "Its curved lens bends the light."
+          },
+          {
+            "s": "A microscope can zoom in more than a magnifying glass.",
+            "a": true,
+            "why": "It has more lenses, so it can zoom in 100 times or more."
+          },
+          {
+            "s": "Twins have the same fingerprints.",
+            "a": false,
+            "why": "Every person has different fingerprints, even twins."
+          },
+          {
+            "s": "Salt crystals look like tiny cubes.",
+            "a": true,
+            "why": "Look closely: they have flat sides and square corners."
+          },
+          {
+            "s": "You can look at the sun with a magnifying glass.",
+            "a": false,
+            "why": "Never! It can hurt your eyes very badly."
+          },
+          {
+            "s": "Doctors use microscopes to look at blood cells.",
+            "a": true,
+            "why": "Cells are too tiny to see with our eyes."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Eyes or microscope?",
+        "vi": "Nhìn bằng MẮT THƯỜNG được hay cần KÍNH HIỂN VI?",
+        "cats": [
+          {
+            "id": "eyes",
+            "label": "see with eyes",
+            "pic": "👀"
+          },
+          {
+            "id": "micro",
+            "label": "need a microscope",
+            "pic": "🔬"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍃",
+            "label": "leaf",
+            "cat": "eyes"
+          },
+          {
+            "pic": "🐜",
+            "label": "ant",
+            "cat": "eyes"
+          },
+          {
+            "pic": "🐚",
+            "label": "shell",
+            "cat": "eyes"
+          },
+          {
+            "pic": "🪶",
+            "label": "feather",
+            "cat": "eyes"
+          },
+          {
+            "pic": "🦠",
+            "label": "bacteria",
+            "cat": "micro"
+          },
+          {
+            "pic": "🩸",
+            "label": "blood cells",
+            "cat": "micro"
+          },
+          {
+            "pic": "🧫",
+            "label": "skin cells",
+            "cat": "micro"
+          },
+          {
+            "pic": "🌿",
+            "label": "plant cells",
+            "cat": "micro"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "microscope",
+          "magnifyingglass",
+          "lens",
+          "slide",
+          "fingerprint",
+          "crystal"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "lens",
+          "zoom",
+          "tiny",
+          "slide",
+          "label",
+          "detail",
+          "observe",
+          "crystal"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Magnifying hunt",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30 phút",
+    "materials": [
+      "1 kính lúp (nếu có 2 càng tốt)",
+      "1 thìa nhỏ muối và 1 thìa nhỏ đường",
+      "1 tờ giấy màu đen hoặc màu tối (để rắc muối, đường)",
+      "1 chiếc lá cây",
+      "1 mảnh vải nhỏ (khăn, áo cũ)",
+      "Bút chì mềm (2B), băng keo trong",
+      "Giấy trắng, bút chì màu để vẽ và ghi chú"
+    ],
+    "steps": [
+      {
+        "en": "Draw 5 big circles on paper. Label them: leaf, salt, sugar, fabric, fingerprint.",
+        "vi": "Vẽ 5 vòng tròn to trên giấy, ghi tên: leaf, salt, sugar, fabric, fingerprint."
+      },
+      {
+        "en": "Observe the leaf with the magnifying glass. Draw the lines you see.",
+        "vi": "Quan sát chiếc lá bằng kính lúp, vẽ các đường gân con thấy."
+      },
+      {
+        "en": "Put a little salt and sugar on the black paper. Observe and draw the crystals.",
+        "vi": "Rắc chút muối và đường lên giấy đen, quan sát và vẽ các tinh thể."
+      },
+      {
+        "en": "Look at the fabric. Can you see the threads? Draw them.",
+        "vi": "Nhìn mảnh vải – con có thấy các sợi đan không? Vẽ lại."
+      },
+      {
+        "en": "Make a fingerprint with pencil and tape. Observe it and draw it.",
+        "vi": "Lấy dấu vân tay bằng bút chì và băng keo, quan sát rồi vẽ lại."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 3 cột \"vật – đoán trước – thấy thật\". Đếm xem có bao nhiêu hạt muối nằm trong 1 ô vuông 1 cm (đo bằng thước) và so với đường. Lấy dấu vân tay của cả nhà, so sánh và ghi lại kiểu: loop (vòng móc), whorl (xoáy), arch (vòm). Kiểu nào nhiều nhất nhà mình?",
+    "amyExtra": "Amy: cầm kính lúp nhìn lá, tóc, ngón tay mình và nói \"Look! Big!\"; in ngón tay bằng bút chì lên giấy cùng anh; tô màu chiếc lá.",
+    "phrases": [
+      "The salt crystals look like ___ .",
+      "In 1 square cm, I counted ___ salt crystals.",
+      "My fingerprint is a ___ ."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Tuyệt đối không nhìn mặt trời qua kính lúp và không để kính lúp dưới nắng (có thể gây hại mắt và làm cháy giấy). Muối, đường chỉ dùng một chút; không cho Amy ăn hoặc dụi mắt khi tay còn dính muối. Rửa tay sau khi làm.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about microscopes and magnifying glasses.",
+      "Some things are too tiny to see with our eyes.",
+      "A lens is curved, and it bends light, so things look bigger.",
+      "A microscope has more lenses, so it can zoom in 100 times or more.",
+      "I went on a magnifying hunt and observed a leaf, salt, sugar, fabric and my fingerprint.",
+      "The salt crystals looked like tiny cubes!",
+      "My fingerprint had loops, and nobody has the same fingerprint as me.",
+      "Doctors use microscopes to look at blood cells, and I want to be a doctor too.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about the magnifying glass.",
+      "Look! A leaf!",
+      "It is small.",
+      "Look through the glass. It is big!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Wind (Earth Scientist) — làm chong chóng giấy và thử xem gió làm nó quay thế nào",
+  "plan": [],
+  "log": []
+}

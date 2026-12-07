@@ -1,0 +1,601 @@
+{
+  "date": "2027-03-14",
+  "dayLabel": "Chủ Nhật · 14/03/2027",
+  "strand": "Earth Scientist",
+  "topic": "Clean energy",
+  "topicVi": "Năng lượng sạch",
+  "session": "1 buổi",
+  "bigQuestion": "How can sun, wind and water make energy?",
+  "bigQuestionVi": "Mặt trời, gió và nước tạo ra năng lượng như thế nào?",
+  "clil": {
+    "content": "Năng lượng (energy) làm cho vật chuyển động, sáng lên, nóng lên. Điện của chúng ta có thể được tạo ra từ than, dầu (làm bẩn không khí và cạn dần) hoặc từ năng lượng sạch, không bao giờ hết: tấm pin mặt trời biến ánh nắng thành điện; gió làm quay cánh tua-bin gió, máy phát điện bên trong tạo ra điện; nước chảy mạnh làm quay tua-bin ở nhà máy thủy điện. Tiết kiệm điện (tắt đèn, quạt khi không dùng) cũng giúp bảo vệ hành tinh.",
+    "communication": "When the wind is strong, the turbine turns faster. / Solar power is cleaner than coal. / We switch off the lights because we want to save energy.",
+    "cognition": "Dự đoán guồng nước quay nhanh hơn khi đổ nước chảy mạnh hay chảy nhẹ; đếm số vòng quay trong 10 giây và so sánh; phân loại năng lượng sạch / không sạch; giải thích vì sao gió và nắng không bao giờ hết.",
+    "culture": "Việt Nam có nhiều năng lượng sạch: cánh đồng điện gió ngoài biển ở Bạc Liêu, các trang trại điện mặt trời và điện gió ở Ninh Thuận nhiều nắng gió, nhà máy thủy điện Hòa Bình trên sông Đà. Đồng bào miền núi phía Bắc từ xưa đã dùng guồng nước (cọn nước) – sức nước chảy làm guồng quay để đưa nước lên ruộng bậc thang."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"How does a wind turbine make electricity?\" / \"Why is solar energy clean?\" Với Amy: hát bài mặt trời/gió và làm động tác gió thổi.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz: Renewable energy",
+        "q": "Dr Binocs renewable energy"
+      },
+      {
+        "label": "SciShow Kids: Wind and solar power",
+        "q": "SciShow Kids wind power solar power"
+      },
+      {
+        "label": "Crash Course Kids: Energy",
+        "q": "Crash Course Kids energy sources"
+      },
+      {
+        "label": "Bài hát mặt trời cho Amy",
+        "q": "Mr Golden Sun song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When the wind blows, the wind turbine turns.",
+      "Solar energy is cleaner than coal.",
+      "We switch off the fan because we can save energy."
+    ],
+    "amy": [
+      "The sun is hot.",
+      "Whoosh! Wind!",
+      "Light off. Save!"
+    ]
+  },
+  "words": [
+    {
+      "id": "energy",
+      "en": "energy",
+      "vi": "năng lượng",
+      "pic": "⚡",
+      "level": "andy",
+      "def": "The power that makes things move, grow, light up or get hot.",
+      "ex": "The sun gives us energy."
+    },
+    {
+      "id": "solarpanel",
+      "en": "solar panel",
+      "vi": "tấm pin mặt trời",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"50\" cy=\"12\" r=\"8\" fill=\"#facc15\"/><path d=\"M8 30 L44 26 L52 46 L14 52 Z\" fill=\"#1e3a8a\" stroke=\"#93c5fd\" stroke-width=\"1.5\"/><path d=\"M26 28 L33 49 M11 41 L48 36\" stroke=\"#93c5fd\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"50\" width=\"4\" height=\"10\" fill=\"#64748b\"/></svg>",
+      "level": "andy",
+      "def": "A flat panel that changes sunlight into electricity.",
+      "ex": "There are solar panels on the roof."
+    },
+    {
+      "id": "windturbine",
+      "en": "wind turbine",
+      "vi": "tua-bin gió",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M30 30 L34 30 L36 62 L28 62 Z\" fill=\"#cbd5e1\"/><path d=\"M32 28 L32 4\" stroke=\"#e2e8f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M32 28 L12 40\" stroke=\"#e2e8f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M32 28 L52 40\" stroke=\"#e2e8f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M32 28 L32 4 M32 28 L12 40 M32 28 L52 40\" stroke=\"#64748b\" stroke-width=\"1\"/><circle cx=\"32\" cy=\"28\" r=\"4\" fill=\"#475569\"/></svg>",
+      "level": "andy",
+      "def": "A tall machine with blades. The wind turns it to make electricity.",
+      "ex": "The wind turbine turns faster when the wind is strong."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "both",
+      "def": "We drink it. Rivers and the sea are made of it.",
+      "ex": "Moving water can turn a wheel."
+    },
+    {
+      "id": "power",
+      "en": "power",
+      "vi": "năng lượng, điện năng",
+      "pic": "🔋",
+      "level": "andy",
+      "def": "Energy that makes machines work.",
+      "ex": "Our fan needs power to work."
+    },
+    {
+      "id": "electricity",
+      "en": "electricity",
+      "vi": "điện",
+      "pic": "🔌",
+      "level": "andy",
+      "def": "Energy that goes through wires to make lights and machines work.",
+      "ex": "Electricity makes the light bulb glow."
+    },
+    {
+      "id": "clean",
+      "en": "clean",
+      "vi": "sạch",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 46 Q14 30 26 38 Q34 18 50 30 Q60 30 58 46 Z\" fill=\"#e0f2fe\" stroke=\"#38bdf8\" stroke-width=\"2\"/><path d=\"M32 8 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2 Z\" fill=\"#facc15\"/><path d=\"M48 6 l1.5 4 l4 1.5 l-4 1.5 l-1.5 4 l-1.5 -4 l-4 -1.5 l4 -1.5 Z\" fill=\"#facc15\"/><path d=\"M22 52 q10 8 20 0\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Not dirty. Clean energy does not make the air dirty.",
+      "ex": "Wind and sun give us clean energy."
+    },
+    {
+      "id": "save",
+      "en": "save",
+      "vi": "tiết kiệm",
+      "pic": "🐷",
+      "level": "both",
+      "def": "Use less, so you keep some for later.",
+      "ex": "Switch off the light to save energy."
+    },
+    {
+      "id": "switchoff",
+      "en": "switch off",
+      "vi": "tắt (công tắc)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"14\" y=\"6\" width=\"36\" height=\"52\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"2.5\"/><rect x=\"24\" y=\"16\" width=\"16\" height=\"32\" rx=\"3\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"26\" y=\"32\" width=\"12\" height=\"14\" rx=\"2\" fill=\"#ef4444\"/><circle cx=\"32\" cy=\"22\" r=\"2.5\" fill=\"#94a3b8\"/></svg>",
+      "level": "andy",
+      "def": "Stop a machine or light by pressing the switch.",
+      "ex": "Please switch off the TV when you leave the room."
+    },
+    {
+      "id": "planet",
+      "en": "planet",
+      "vi": "hành tinh, Trái Đất",
+      "pic": "🌍",
+      "level": "andy",
+      "def": "A very big round world in space. We live on planet Earth.",
+      "ex": "Clean energy helps our planet."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "amy",
+      "def": "It is big, hot and bright in the sky.",
+      "ex": "Hello, sun!"
+    },
+    {
+      "id": "wind",
+      "en": "wind",
+      "vi": "gió",
+      "pic": "🌬️",
+      "level": "amy",
+      "def": "Moving air. It blows the trees.",
+      "ex": "Whoosh! The wind blows."
+    },
+    {
+      "id": "light",
+      "en": "light",
+      "vi": "ánh sáng, đèn",
+      "pic": "💡",
+      "level": "amy",
+      "def": "It helps us see. The sun and lamps give it.",
+      "ex": "Light on! Light off!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Power from sun, wind and water",
+      "paras": [
+        "We need energy for lights, fans and TVs. Electricity comes to our homes through long wires.",
+        "A solar panel changes sunlight into electricity. A wind turbine turns when the wind blows, and it makes power too.",
+        "Moving water can turn a big wheel. Then it makes electricity. Sun, wind and water never run out.",
+        "This is clean energy: it does not make the air dirty. When we switch off lights, we save energy and help our planet."
+      ],
+      "fact": "Science fact: Sunlight travels about 150 million kilometres to reach the Earth, and it takes only about 8 minutes!"
+    },
+    "amy": {
+      "title": "Sun, wind, water",
+      "paras": [
+        "The sun is hot.",
+        "The wind blows. Whoosh!",
+        "Water goes splash!",
+        "Light off. Save!"
+      ],
+      "fact": "Mỗi khi ra khỏi phòng, ba mẹ cho Amy là \"đội trưởng tắt đèn\": con bấm công tắc và nói \"Light off! Save!\" (ba mẹ đứng cạnh, chỉ dùng công tắc an toàn)."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Sun, wind and water make clean electricity for our home\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fefce8\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">Clean energy from sun, wind and water</text><circle cx=\"34\" cy=\"50\" r=\"12\" fill=\"#facc15\"/><path d=\"M50 84 L86 80 L94 100 L56 104 Z\" fill=\"#1e3a8a\" stroke=\"#93c5fd\" stroke-width=\"1.5\"/><rect x=\"72\" y=\"102\" width=\"4\" height=\"8\" fill=\"#64748b\"/><line x1=\"44.0\" y1=\"58.0\" x2=\"56.6\" y2=\"72.1\" stroke=\"#f59e0b\" stroke-width=\"2\"/><path d=\"M62.0 78.0 L52.9 75.4 L60.4 68.7 Z\" fill=\"#f59e0b\"/><path d=\"M168 64 L172 64 L174 110 L166 110 Z\" fill=\"#cbd5e1\"/><path d=\"M170 62 L170 36 M170 62 L148 74 M170 62 L192 74\" stroke=\"#94a3b8\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"62\" r=\"4\" fill=\"#475569\"/><path d=\"M120 46 q8 -6 16 0 q8 6 16 0\" stroke=\"#38bdf8\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"280\" cy=\"84\" r=\"22\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"3\"/><path d=\"M280 62 V106 M258 84 H302 M264 68 L296 100 M296 68 L264 100\" stroke=\"#92400e\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"84\" r=\"4\" fill=\"#78350f\"/><path d=\"M246 40 h28 v10\" stroke=\"#0ea5e9\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"274\" cy=\"56\" r=\"2.5\" fill=\"#0ea5e9\"/><text x=\"70\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">solar panel</text><text x=\"170\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">wind turbine</text><text x=\"280\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">water wheel</text><line x1=\"70.0\" y1=\"132.0\" x2=\"70.0\" y2=\"142.0\" stroke=\"#ca8a04\" stroke-width=\"2\"/><path d=\"M70.0 150.0 L65.0 142.0 L75.0 142.0 Z\" fill=\"#ca8a04\"/><line x1=\"170.0\" y1=\"132.0\" x2=\"170.0\" y2=\"142.0\" stroke=\"#ca8a04\" stroke-width=\"2\"/><path d=\"M170.0 150.0 L165.0 142.0 L175.0 142.0 Z\" fill=\"#ca8a04\"/><line x1=\"280.0\" y1=\"132.0\" x2=\"280.0\" y2=\"142.0\" stroke=\"#ca8a04\" stroke-width=\"2\"/><path d=\"M280.0 150.0 L275.0 142.0 L285.0 142.0 Z\" fill=\"#ca8a04\"/><rect x=\"40\" y=\"152\" width=\"270\" height=\"5\" rx=\"2\" fill=\"#facc15\"/><path d=\"M170 157 V168\" stroke=\"#ca8a04\" stroke-width=\"2\"/><path d=\"M144 186 L170 168 L196 186 Z\" fill=\"#ef4444\"/><rect x=\"150\" y=\"186\" width=\"40\" height=\"26\" fill=\"#fef3c7\" stroke=\"#92400e\" stroke-width=\"1.5\"/><rect x=\"164\" y=\"196\" width=\"12\" height=\"16\" fill=\"#92400e\"/><text x=\"30\" y=\"190\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">clean electricity</text><text x=\"210\" y=\"198\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">for our home</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: will your water wheel turn faster with a slow trickle or a fast pour? Guess first!",
+      "Compare: which is cleaner – electricity from the sun or electricity from coal? Which one runs out?",
+      "Explain: why do people build wind turbines on windy hills and by the sea? Because …"
+    ],
+    "amy": [
+      "Where is the sun? Point up!",
+      "Blow like the wind! Whoosh! Can you move the paper?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "sun",
+          "wind",
+          "water",
+          "light",
+          "save"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the suns!",
+        "vi": "Chạm vỡ bong bóng có mặt trời",
+        "target": "sun",
+        "others": [
+          "🌬️",
+          "💧",
+          "💡",
+          "🐷",
+          "🌙"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "sun",
+          "wind",
+          "water",
+          "light"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hot or cold?",
+        "vi": "Kéo hình vào NÓNG hoặc LẠNH",
+        "cats": [
+          {
+            "id": "hot",
+            "label": "hot",
+            "pic": "☀️"
+          },
+          {
+            "id": "cold",
+            "label": "cold",
+            "pic": "❄️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🔥",
+            "label": "fire",
+            "cat": "hot"
+          },
+          {
+            "pic": "🌞",
+            "label": "sun",
+            "cat": "hot"
+          },
+          {
+            "pic": "☕",
+            "label": "hot tea",
+            "cat": "hot"
+          },
+          {
+            "pic": "🧊",
+            "label": "ice",
+            "cat": "cold"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "cold"
+          },
+          {
+            "pic": "⛄",
+            "label": "snowman",
+            "cat": "cold"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "☀️",
+            "say": "Be the sun! Arms up, big and round!"
+          },
+          {
+            "pic": "🌬️",
+            "say": "Blow like the wind! Whoosh!"
+          },
+          {
+            "pic": "🌀",
+            "say": "Turn around like a wind turbine!"
+          },
+          {
+            "pic": "💧",
+            "say": "Splash the water! Splash, splash!"
+          },
+          {
+            "pic": "💡",
+            "say": "Light on! Open your hands!"
+          },
+          {
+            "pic": "🌙",
+            "say": "Light off! Close your hands!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "energy",
+          "solarpanel",
+          "windturbine",
+          "water",
+          "power",
+          "electricity",
+          "clean",
+          "save",
+          "switchoff",
+          "planet"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "From wind to light",
+        "vi": "Chạm theo đúng thứ tự: gió tạo ra điện thế nào?",
+        "steps": [
+          {
+            "pic": "🌬️",
+            "t": "The wind blows."
+          },
+          {
+            "pic": "🌀",
+            "t": "The blades of the wind turbine turn."
+          },
+          {
+            "pic": "⚙️",
+            "t": "A generator inside the turbine makes electricity."
+          },
+          {
+            "pic": "🔌",
+            "t": "Electricity travels through long wires."
+          },
+          {
+            "pic": "💡",
+            "t": "The light in our home turns on."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ changes sunlight into electricity.",
+            "a": "solar panel"
+          },
+          {
+            "s": "The ___ turns when the wind blows.",
+            "a": "wind turbine"
+          },
+          {
+            "s": "___ makes the light bulb glow.",
+            "a": "electricity"
+          },
+          {
+            "s": "Moving ___ can turn a wheel.",
+            "a": "water"
+          },
+          {
+            "s": "Sun and wind give us ___ energy.",
+            "a": "clean"
+          },
+          {
+            "s": "Please ___ the lights when you leave the room.",
+            "a": "switch off"
+          },
+          {
+            "s": "Clean energy helps our ___ .",
+            "a": "planet"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Energy check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Solar panels work best on sunny days.",
+            "a": true,
+            "why": "More sunlight means more electricity."
+          },
+          {
+            "s": "Wind will run out one day.",
+            "a": false,
+            "why": "The wind keeps blowing, so wind energy never runs out."
+          },
+          {
+            "s": "Burning coal makes the air dirty.",
+            "a": true,
+            "why": "Coal makes smoke, so it is not clean energy."
+          },
+          {
+            "s": "A wind turbine turns faster in strong wind.",
+            "a": true,
+            "why": "Stronger wind pushes the blades harder."
+          },
+          {
+            "s": "Leaving the TV on all night saves energy.",
+            "a": false,
+            "why": "Switch it off to save energy."
+          },
+          {
+            "s": "Moving water can make electricity.",
+            "a": true,
+            "why": "Water turns a turbine in a hydropower station."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Clean or not clean?",
+        "vi": "Năng lượng SẠCH hay KHÔNG SẠCH?",
+        "cats": [
+          {
+            "id": "clean",
+            "label": "clean energy",
+            "pic": "🌱"
+          },
+          {
+            "id": "dirty",
+            "label": "makes the air dirty",
+            "pic": "🏭"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☀️",
+            "label": "sunlight",
+            "cat": "clean"
+          },
+          {
+            "pic": "🌬️",
+            "label": "wind",
+            "cat": "clean"
+          },
+          {
+            "pic": "🌊",
+            "label": "moving water",
+            "cat": "clean"
+          },
+          {
+            "pic": "🔆",
+            "label": "solar panel",
+            "cat": "clean"
+          },
+          {
+            "pic": "🪨",
+            "label": "burning coal",
+            "cat": "dirty"
+          },
+          {
+            "pic": "🛢️",
+            "label": "burning oil",
+            "cat": "dirty"
+          },
+          {
+            "pic": "⛽",
+            "label": "petrol in old cars",
+            "cat": "dirty"
+          },
+          {
+            "pic": "🏭",
+            "label": "smoky factory",
+            "cat": "dirty"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "solarpanel",
+          "windturbine",
+          "electricity",
+          "energy",
+          "planet",
+          "save"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "energy",
+          "water",
+          "power",
+          "clean",
+          "save",
+          "planet",
+          "electricity",
+          "sun"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Paper plate water wheel",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–35 phút",
+    "materials": [
+      "2 đĩa giấy",
+      "6–8 cốc giấy nhỏ (hoặc cốc giấy cắt đôi)",
+      "1 que xiên tre (ba mẹ cắt bỏ đầu nhọn) hoặc ống hút cứng",
+      "Băng dính",
+      "Ca/bình nước, chậu hoặc bồn rửa",
+      "Đồng hồ bấm giờ, giấy, bút; 1 sợi chỉ và 1 kẹp giấy (mở rộng)"
+    ],
+    "steps": [
+      {
+        "en": "Tape the small cups around the edge of one plate. All cups face the same way.",
+        "vi": "Dán các cốc nhỏ quanh mép một đĩa giấy, tất cả cốc quay cùng một chiều."
+      },
+      {
+        "en": "Tape the second plate on top, like a sandwich.",
+        "vi": "Dán đĩa thứ hai úp lên như chiếc bánh kẹp."
+      },
+      {
+        "en": "An adult makes a hole in the middle. Push the stick through.",
+        "vi": "Ba mẹ đục lỗ giữa đĩa, luồn que xiên qua làm trục."
+      },
+      {
+        "en": "Hold the stick over a basin. Pour water slowly onto the cups. Watch it turn!",
+        "vi": "Cầm hai đầu que trên chậu, rót nước từ từ vào cốc – xem guồng quay!"
+      },
+      {
+        "en": "Pour fast, then slow. Count the turns in 10 seconds each time.",
+        "vi": "Rót nhanh rồi rót chậm, mỗi lần đếm số vòng quay trong 10 giây."
+      },
+      {
+        "en": "Extension: tie a string with a paper clip to the stick. Can your wheel lift it?",
+        "vi": "Mở rộng: buộc sợi chỉ có kẹp giấy vào trục – guồng nước có kéo kẹp lên được không?"
+      }
+    ],
+    "andyExtra": "Andy: đánh dấu một cốc bằng bút màu để dễ đếm vòng. Kẻ bảng: \"rót chậm / rót nhanh / rót từ cao / rót từ thấp\" – \"đoán\" – \"số vòng trong 10 giây\". Mỗi cách thử 2 lần, lấy số lớn hơn. Cách nào làm guồng quay nhanh nhất? Nhanh hơn bao nhiêu vòng?",
+    "amyExtra": "Amy: rót nước cùng anh và hô \"Splash! Turn, turn, turn!\"; đếm cốc \"one, two, three…\"; thổi vào guồng giả làm gió \"Whoosh!\" để xem guồng có quay không.",
+    "phrases": [
+      "When I poured fast, the wheel turned ___ times in 10 seconds.",
+      "The wheel turns faster when ___ .",
+      "Water gives the wheel ___ ."
+    ],
+    "safety": "Ba mẹ cắt đầu nhọn que xiên và đục lỗ đĩa. Làm trong bồn rửa, nhà tắm hoặc ngoài sân; lau khô sàn ngay để không trơn ngã. Không làm gần ổ điện. Amy chơi nước luôn có người lớn bên cạnh, đổ nước thừa trong chậu ngay sau khi chơi.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about clean energy.",
+      "We need energy and electricity for lights, fans and TVs.",
+      "A solar panel changes sunlight into electricity.",
+      "When the wind blows, a wind turbine turns and makes power.",
+      "Moving water can make electricity too, so I made a water wheel with paper plates and cups.",
+      "When I poured the water fast, the wheel turned faster than when I poured slowly.",
+      "Sun, wind and water are clean, and they never run out.",
+      "I switch off the lights to save energy and help our planet.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about the sun and the wind.",
+      "The sun is hot.",
+      "The wind blows. Whoosh!",
+      "Light off. Save!",
+      "Thank you!"
+    ]
+  },
+  "next": "My body map: Organs (Little Doctor) — vẽ bản đồ cơ thể to bằng người thật và dán các cơ quan",
+  "plan": [],
+  "log": []
+}

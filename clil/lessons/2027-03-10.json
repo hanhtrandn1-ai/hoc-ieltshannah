@@ -1,0 +1,602 @@
+{
+  "date": "2027-03-10",
+  "dayLabel": "Thứ Tư · 10/03/2027",
+  "strand": "Young Engineer",
+  "topic": "Kitchen chemistry: Dissolving",
+  "topicVi": "Hóa học trong bếp: hòa tan",
+  "session": "1 buổi",
+  "bigQuestion": "What dissolves in water?",
+  "bigQuestionVi": "Những chất nào tan được trong nước?",
+  "clil": {
+    "content": "Hòa tan (dissolve): khi bỏ đường hoặc muối vào nước và khuấy, các hạt nhỏ tách ra li ti đến mức mắt không nhìn thấy nữa – nhưng chúng vẫn ở trong nước (nếm vẫn thấy ngọt/mặn). Nước có đường tan gọi là dung dịch (solution). Cát không tan, chìm xuống đáy. Dầu ăn không tan, nhẹ hơn nước nên nổi thành lớp trên mặt. Nước ấm và khuấy (stir) giúp đường tan nhanh hơn nước lạnh.",
+    "communication": "Sugar dissolves in water, but sand does not. / Sugar dissolves faster in warm water than in cold water. / When I stirred the oil, it floated to the top again.",
+    "cognition": "Dự đoán chất nào tan / không tan; làm thí nghiệm công bằng (cùng lượng nước, cùng 1 muỗng, cùng số lần khuấy); đo thời gian đường tan trong nước ấm và nước lạnh; phân loại tan / không tan; giải thích vì sao không thấy đường nhưng vẫn thấy ngọt.",
+    "culture": "Hòa tan có khắp căn bếp Việt: pha nước chanh đường, pha sữa, nêm muối vào canh, pha nước mắm chua ngọt (đường tan trong nước ấm nhanh hơn). Ở ruộng muối Cần Giờ, Bạc Liêu, nước biển phơi nắng bay hơi để lại muối – nghĩa là muối đã hòa tan trong nước biển."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Does sand dissolve in water?\" / \"Why does sugar dissolve faster in warm water?\" Với Amy: hát bài khuấy/nấu ăn và làm động tác khuấy theo nhạc.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz: Dissolving",
+        "q": "Peekaboo Kidz soluble and insoluble substances"
+      },
+      {
+        "label": "SciShow Kids: Mixtures and solutions",
+        "q": "SciShow Kids mixtures and solutions dissolve"
+      },
+      {
+        "label": "Crash Course Kids: Dissolving",
+        "q": "Crash Course Kids dissolving solutions"
+      },
+      {
+        "label": "Bài hát khuấy khuấy (cho Amy)",
+        "q": "stir it up cooking song for kids Super Simple"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Sugar dissolves in water, but sand does not.",
+      "Sugar dissolves faster in warm water than in cold water.",
+      "When I stirred the oil and water, the oil floated to the top again."
+    ],
+    "amy": [
+      "Stir, stir, stir!",
+      "Sugar in the water.",
+      "Where is the sugar?"
+    ]
+  },
+  "words": [
+    {
+      "id": "dissolve",
+      "en": "dissolve",
+      "vi": "hòa tan",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 18 L50 18 L46 60 L18 60 Z\" fill=\"#bae6fd\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"24\" y=\"4\" width=\"8\" height=\"8\" fill=\"#ffffff\" stroke=\"#94a3b8\"/><rect x=\"30\" y=\"26\" width=\"5\" height=\"5\" fill=\"#ffffff\" stroke=\"#94a3b8\" opacity=\"0.6\"/><circle cx=\"26\" cy=\"40\" r=\"1.5\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"46\" r=\"1.5\" fill=\"#ffffff\"/><circle cx=\"30\" cy=\"52\" r=\"1.2\" fill=\"#ffffff\"/></svg>",
+      "level": "andy",
+      "def": "When something breaks into tiny bits in water and you cannot see it.",
+      "ex": "Sugar dissolves in water."
+    },
+    {
+      "id": "mix",
+      "en": "mix",
+      "vi": "trộn",
+      "pic": "🥣",
+      "level": "andy",
+      "def": "Put things together.",
+      "ex": "Mix the salt and the water."
+    },
+    {
+      "id": "stir",
+      "en": "stir",
+      "vi": "khuấy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M12 24 L52 24 L48 60 L16 60 Z\" fill=\"#bae6fd\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M40 4 L30 46\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M20 42 C24 34 42 34 44 42\" stroke=\"#2563eb\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M44 42 l-5 -1 M44 42 l1 -5\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+      "level": "both",
+      "def": "Move a spoon round and round in a drink or food.",
+      "ex": "Stir the water with a spoon."
+    },
+    {
+      "id": "sugar",
+      "en": "sugar",
+      "vi": "đường",
+      "pic": "🍬",
+      "level": "both",
+      "def": "Sweet white crystals we put in food and drinks.",
+      "ex": "Sugar makes lemonade sweet."
+    },
+    {
+      "id": "salt",
+      "en": "salt",
+      "vi": "muối",
+      "pic": "🧂",
+      "level": "both",
+      "def": "Small white crystals that taste salty. We put them in food.",
+      "ex": "The sea has salt in it."
+    },
+    {
+      "id": "sand",
+      "en": "sand",
+      "vi": "cát",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 54 C16 36 48 36 58 54 Z\" fill=\"#e5b567\"/><circle cx=\"22\" cy=\"48\" r=\"1.5\" fill=\"#a16207\"/><circle cx=\"34\" cy=\"44\" r=\"1.5\" fill=\"#a16207\"/><circle cx=\"44\" cy=\"50\" r=\"1.5\" fill=\"#a16207\"/><circle cx=\"28\" cy=\"52\" r=\"1.2\" fill=\"#a16207\"/></svg>",
+      "level": "both",
+      "def": "Tiny bits of rock on the beach.",
+      "ex": "Sand sinks to the bottom of the cup."
+    },
+    {
+      "id": "oil",
+      "en": "oil",
+      "vi": "dầu ăn",
+      "pic": "🫒",
+      "level": "andy",
+      "def": "A thick, yellow liquid we use for cooking.",
+      "ex": "Oil floats on water."
+    },
+    {
+      "id": "warm",
+      "en": "warm",
+      "vi": "ấm",
+      "pic": "♨️",
+      "level": "andy",
+      "def": "A little bit hot, not cold.",
+      "ex": "Sugar dissolves fast in warm water."
+    },
+    {
+      "id": "cold",
+      "en": "cold",
+      "vi": "lạnh",
+      "pic": "🧊",
+      "level": "andy",
+      "def": "Not warm. Like ice.",
+      "ex": "Sugar dissolves slowly in cold water."
+    },
+    {
+      "id": "solution",
+      "en": "solution",
+      "vi": "dung dịch",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 14 L50 14 L46 60 L18 60 Z\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M16 26 L48 26 L46 59 L18 59 Z\" fill=\"#7dd3fc\"/><circle cx=\"26\" cy=\"38\" r=\"1.5\" fill=\"#ffffff\"/><circle cx=\"36\" cy=\"44\" r=\"1.5\" fill=\"#ffffff\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"#ffffff\"/><circle cx=\"40\" cy=\"34\" r=\"1.5\" fill=\"#ffffff\"/></svg>",
+      "level": "andy",
+      "def": "A liquid with something dissolved in it.",
+      "ex": "Salt water is a solution."
+    },
+    {
+      "id": "float",
+      "en": "float",
+      "vi": "nổi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M12 14 L52 14 L48 60 L16 60 Z\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M13.5 24 L50.5 24 L49.8 32 L14.2 32 Z\" fill=\"#facc15\"/><path d=\"M14.2 32 L49.8 32 L48 59 L16 59 Z\" fill=\"#7dd3fc\"/><path d=\"M32 46 V36 M28 40 l4 -4 l4 4\" stroke=\"#1e3a8a\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Stay on the top of water.",
+      "ex": "The oil floats on the water."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "amy",
+      "def": "A clear liquid we drink.",
+      "ex": "Pour the water in the cup."
+    },
+    {
+      "id": "spoon",
+      "en": "spoon",
+      "vi": "cái muỗng",
+      "pic": "🥄",
+      "level": "amy",
+      "def": "We use it to eat and to stir.",
+      "ex": "Stir with a spoon."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Where did the sugar go?",
+      "paras": [
+        "Put a spoon of sugar in water and stir. Soon you cannot see it. The sugar dissolves.",
+        "The sugar is still there! The water tastes sweet. Sugar water is a solution. Salt dissolves in water too.",
+        "Sand does not dissolve. It sinks to the bottom. Oil does not dissolve. It floats on the top.",
+        "Sugar dissolves faster in warm water than in cold water, and faster when you stir."
+      ],
+      "fact": "Science fact: The sea is salty because salt from rocks is dissolved in the water."
+    },
+    "amy": {
+      "title": "Stir, stir, stir!",
+      "paras": [
+        "This is water.",
+        "This is sugar.",
+        "Stir, stir, stir!",
+        "Where is the sugar? It's gone!"
+      ],
+      "fact": "Cho Amy tự khuấy 1 muỗng đường trong cốc nước, sau đó nếm một ngụm – ba mẹ hỏi \"Is it sweet?\" để con hiểu đường vẫn còn ở trong nước."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Four cups of water: sugar and salt dissolve, sand sinks, oil floats\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eff6ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">What dissolves in water?</text><text x=\"52\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">sugar</text><path d=\"M22 70 L82 70 L76 150 L28 150 Z\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"1.5\"/><path d=\"M24 84 L80 84 L76 149 L28 149 Z\" fill=\"#bae6fd\"/><text x=\"52\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">dissolves</text><text x=\"132\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">salt</text><path d=\"M102 70 L162 70 L156 150 L108 150 Z\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"1.5\"/><path d=\"M104 84 L160 84 L156 149 L108 149 Z\" fill=\"#bae6fd\"/><text x=\"132\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">dissolves</text><text x=\"212\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">sand</text><path d=\"M182 70 L242 70 L236 150 L188 150 Z\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"1.5\"/><path d=\"M184 84 L240 84 L236 149 L188 149 Z\" fill=\"#bae6fd\"/><text x=\"212\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">sinks</text><text x=\"292\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">oil</text><path d=\"M262 70 L322 70 L316 150 L268 150 Z\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"1.5\"/><path d=\"M264 84 L320 84 L316 149 L268 149 Z\" fill=\"#bae6fd\"/><text x=\"292\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">floats</text><path d=\"M187 138 L233 138 L234 149 L186 149 Z\" fill=\"#d6a756\"/><path d=\"M264 84 L320 84 L319.4 92 L264.6 92 Z\" fill=\"#facc15\"/><path d=\"M52 66 L60 120\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M132 66 L140 120\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"170\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">Dissolved: you cannot see it, but it is still there.</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">Warm water + stirring = sugar dissolves faster.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: will the sugar dissolve faster in warm water or in cold water? Guess first!",
+      "Compare: sand and salt are both small bits. Which one dissolves? Which one sinks?",
+      "Explain: you cannot see the sugar in the water. How do you know it is still there? Because …"
+    ],
+    "amy": [
+      "Stir the sugar. Where did it go?",
+      "Sand in water. Can you see it?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "sugar",
+          "salt",
+          "sand",
+          "water",
+          "stir",
+          "spoon"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the spoons!",
+        "vi": "Chạm vỡ bong bóng có cái muỗng",
+        "target": "spoon",
+        "others": [
+          "🍬",
+          "🧂",
+          "💧",
+          "🥛",
+          "🍋"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "sugar",
+          "salt",
+          "water",
+          "spoon"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sweet or salty?",
+        "vi": "Kéo hình vào giỏ NGỌT hoặc MẶN",
+        "cats": [
+          {
+            "id": "sweet",
+            "label": "sweet",
+            "pic": "🍬"
+          },
+          {
+            "id": "salty",
+            "label": "salty",
+            "pic": "🧂"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍰",
+            "label": "cake",
+            "cat": "sweet"
+          },
+          {
+            "pic": "🍭",
+            "label": "lollipop",
+            "cat": "sweet"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "sweet"
+          },
+          {
+            "pic": "🍟",
+            "label": "chips",
+            "cat": "salty"
+          },
+          {
+            "pic": "🥨",
+            "label": "pretzel",
+            "cat": "salty"
+          },
+          {
+            "pic": "🍿",
+            "label": "salty popcorn",
+            "cat": "salty"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🥄",
+            "say": "Stir, stir, stir! Round and round!"
+          },
+          {
+            "pic": "💧",
+            "say": "Pour the water! Splash!"
+          },
+          {
+            "pic": "🧂",
+            "say": "Shake, shake the salt!"
+          },
+          {
+            "pic": "🫒",
+            "say": "Float like oil! Stand on your tiptoes!"
+          },
+          {
+            "pic": "🏖️",
+            "say": "Sink like sand! Sit down slowly!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "dissolve",
+          "mix",
+          "stir",
+          "sugar",
+          "salt",
+          "sand",
+          "oil",
+          "warm",
+          "cold",
+          "solution",
+          "float"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "A fair dissolving test",
+        "vi": "Chạm theo đúng thứ tự làm thí nghiệm hòa tan",
+        "steps": [
+          {
+            "pic": "🥤",
+            "t": "Pour the same amount of water into four cups."
+          },
+          {
+            "pic": "🥄",
+            "t": "Put one spoon of sugar, salt, sand or oil in each cup."
+          },
+          {
+            "pic": "🔄",
+            "t": "Stir each cup ten times."
+          },
+          {
+            "pic": "👀",
+            "t": "Wait one minute and look carefully."
+          },
+          {
+            "pic": "📝",
+            "t": "Write 'dissolves' or 'does not dissolve' in your table."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Sugar can ___ in water.",
+            "a": "dissolve"
+          },
+          {
+            "s": "Please ___ the water with a spoon.",
+            "a": "stir"
+          },
+          {
+            "s": "The ___ sinks to the bottom of the cup.",
+            "a": "sand"
+          },
+          {
+            "s": "Oil does not dissolve. It ___ on the water.",
+            "a": "float"
+          },
+          {
+            "s": "Salt water is a ___ .",
+            "a": "solution"
+          },
+          {
+            "s": "Sugar dissolves faster in ___ water.",
+            "a": "warm"
+          },
+          {
+            "s": "The sea tastes salty because it has ___ in it.",
+            "a": "salt"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Kitchen chemist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Sugar dissolves in water.",
+            "a": true,
+            "why": "It breaks into tiny bits that we cannot see."
+          },
+          {
+            "s": "Sand dissolves in water.",
+            "a": false,
+            "why": "Sand sinks to the bottom and stays there."
+          },
+          {
+            "s": "Oil floats on water.",
+            "a": true,
+            "why": "Oil does not dissolve, and it is lighter than water."
+          },
+          {
+            "s": "When sugar dissolves, it disappears for ever.",
+            "a": false,
+            "why": "It is still in the water. The water tastes sweet."
+          },
+          {
+            "s": "Stirring helps sugar dissolve faster.",
+            "a": true,
+            "why": "Stirring moves the water around the sugar."
+          },
+          {
+            "s": "Sugar dissolves faster in cold water than in warm water.",
+            "a": false,
+            "why": "Warm water makes sugar dissolve faster."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Dissolves or not?",
+        "vi": "Chất này có tan trong nước không?",
+        "cats": [
+          {
+            "id": "yes",
+            "label": "dissolves",
+            "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 18 L50 18 L46 60 L18 60 Z\" fill=\"#bae6fd\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"24\" y=\"4\" width=\"8\" height=\"8\" fill=\"#ffffff\" stroke=\"#94a3b8\"/><rect x=\"30\" y=\"26\" width=\"5\" height=\"5\" fill=\"#ffffff\" stroke=\"#94a3b8\" opacity=\"0.6\"/><circle cx=\"26\" cy=\"40\" r=\"1.5\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"46\" r=\"1.5\" fill=\"#ffffff\"/><circle cx=\"30\" cy=\"52\" r=\"1.2\" fill=\"#ffffff\"/></svg>"
+          },
+          {
+            "id": "no",
+            "label": "does not dissolve",
+            "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 54 C16 36 48 36 58 54 Z\" fill=\"#e5b567\"/><circle cx=\"22\" cy=\"48\" r=\"1.5\" fill=\"#a16207\"/><circle cx=\"34\" cy=\"44\" r=\"1.5\" fill=\"#a16207\"/><circle cx=\"44\" cy=\"50\" r=\"1.5\" fill=\"#a16207\"/><circle cx=\"28\" cy=\"52\" r=\"1.2\" fill=\"#a16207\"/></svg>"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍬",
+            "label": "sugar",
+            "cat": "yes"
+          },
+          {
+            "pic": "🧂",
+            "label": "salt",
+            "cat": "yes"
+          },
+          {
+            "pic": "🍫",
+            "label": "cocoa drink powder",
+            "cat": "yes"
+          },
+          {
+            "pic": "☕",
+            "label": "instant coffee",
+            "cat": "yes"
+          },
+          {
+            "pic": "🏖️",
+            "label": "sand",
+            "cat": "no"
+          },
+          {
+            "pic": "🫒",
+            "label": "cooking oil",
+            "cat": "no"
+          },
+          {
+            "pic": "🪨",
+            "label": "small stones",
+            "cat": "no"
+          },
+          {
+            "pic": "🖍️",
+            "label": "crayon",
+            "cat": "no"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "dissolve",
+          "stir",
+          "sugar",
+          "sand",
+          "oil",
+          "solution"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "mix",
+          "stir",
+          "sugar",
+          "salt",
+          "sand",
+          "oil",
+          "warm",
+          "cold"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "The great dissolving test",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "6 cốc nhựa trong",
+      "Đường, muối, cát (hoặc đất cát sạch), dầu ăn",
+      "Muỗng cà phê",
+      "Nước lạnh và nước ấm (ba mẹ pha nước ấm, khoảng 40–50°C, không dùng nước sôi)",
+      "Đồng hồ bấm giờ, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Pour the same amount of cold water into 4 cups.",
+        "vi": "Rót lượng nước lạnh bằng nhau vào 4 cốc."
+      },
+      {
+        "en": "Predict: which will dissolve – sugar, salt, sand or oil?",
+        "vi": "Đoán xem: đường, muối, cát, dầu – chất nào sẽ tan?"
+      },
+      {
+        "en": "Put one spoon of each in a different cup. Stir ten times. Look after one minute.",
+        "vi": "Cho mỗi chất 1 muỗng vào 1 cốc, khuấy 10 lần, quan sát sau 1 phút."
+      },
+      {
+        "en": "Fill one cup with warm water and one cup with cold water. An adult pours the warm water.",
+        "vi": "Một cốc nước ấm, một cốc nước lạnh – ba mẹ rót nước ấm."
+      },
+      {
+        "en": "Put one spoon of sugar in each cup and stir. Time it: which dissolves first?",
+        "vi": "Cho 1 muỗng đường vào mỗi cốc và khuấy, bấm giờ: cốc nào tan trước?"
+      },
+      {
+        "en": "Extension: stir the oil cup hard and wait one minute. Does the oil float again?",
+        "vi": "Mở rộng: khuấy cốc dầu và nước thật mạnh rồi chờ 1 phút – dầu có nổi lên lại không?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"chất – đoán – kết quả (tan / chìm / nổi)\". Phần 2: bấm giờ số giây để đường tan hết trong nước ấm và nước lạnh (khuấy đều tay, mỗi giây 1 vòng). Tính: nước ấm nhanh hơn nước lạnh bao nhiêu giây?",
+    "amyExtra": "Amy: đổ muỗng đường vào nước và khuấy cùng anh, hô \"Stir, stir, stir!\"; chỉ vào cốc cát nói \"Sand! I can see it!\" và cốc đường nói \"Sugar! It's gone!\"; nếm thử một ngụm nước đường (cốc sạch, ba mẹ pha riêng).",
+    "phrases": [
+      "___ dissolves in water, but ___ does not.",
+      "The sugar dissolved in ___ seconds in warm water.",
+      "Sugar dissolves faster in ___ water."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con và tự rót nước ấm (không dùng nước sôi). Chỉ nếm cốc nước đường ba mẹ pha riêng bằng cốc sạch – không nếm cốc có cát hay dầu. Lau khô dầu và nước đổ ra sàn ngay để không trơn ngã.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about dissolving.",
+      "When sugar dissolves, it breaks into tiny bits that we cannot see.",
+      "The sugar is still in the water, because the water tastes sweet.",
+      "I tested sugar, salt, sand and oil in four cups of water.",
+      "Sugar and salt dissolved, but sand sank to the bottom.",
+      "Oil did not dissolve, and it floated on the top.",
+      "Sugar dissolved faster in warm water than in cold water.",
+      "Sugar water is a solution, and the sea is a salt solution!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about sugar and water.",
+      "This is sugar.",
+      "Stir, stir, stir!",
+      "Where is the sugar? It's gone!",
+      "Thank you!"
+    ]
+  },
+  "next": "Reflexes and nerves (Little Doctor) — Phản xạ và dây thần kinh: chơi trò gõ đầu gối, chớp mắt, bắt tờ giấy rơi",
+  "plan": [],
+  "log": []
+}

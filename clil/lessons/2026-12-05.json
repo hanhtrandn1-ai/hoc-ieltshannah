@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-05",
+  "dayLabel": "Thứ Bảy · 05/12/2026",
+  "strand": "Nature Lab",
+  "topic": "How plants drink water",
+  "topicVi": "Cây uống nước như thế nào?",
+  "session": "1 buổi",
+  "bigQuestion": "How does water get from the soil to the top of a flower?",
+  "bigQuestionVi": "Nước đi từ đất lên tới tận bông hoa bằng cách nào?",
+  "clil": {
+    "content": "Cây không có miệng nhưng vẫn \"uống\" nước: rễ hút (absorb) nước từ đất; nước đi lên qua những ống rất nhỏ (mạch dẫn) trong thân/cuống tới lá và cánh hoa. Lá dùng nước + không khí + ánh nắng để tự làm thức ăn. Một phần nước bay hơi ra khỏi lá vào không khí, kéo dòng nước bên dưới đi lên tiếp. Cây thiếu nước thì lá héo, rũ xuống.",
+    "communication": "Plants need water because they cannot make food without it. / When roots absorb water, it travels up the stem. / This morning the colour was higher than last night.",
+    "cognition": "Dự đoán màu sẽ leo cao bao nhiêu cm; quan sát và đo sau 1 giờ, 3 giờ, sáng hôm sau; so sánh cốc để chỗ sáng ấm với cốc để chỗ tối; giải thích vì sao cánh hoa trắng đổi màu; sắp xếp đường đi của nước từ rễ lên lá; phân loại thứ cây cần / không cần.",
+    "culture": "Ở Việt Nam, ông bà, nông dân tưới nước vào gốc cây, ruộng lúa luôn có nước – vì rễ là nơi hút nước. Khi cắm hoa ngày Tết (cúc, hoa hồng), người bán hoa dặn cắt chéo cuống và thay nước thường xuyên để hoa tươi lâu. Rau muống, cải thảo mua về hơi héo, ngâm vào nước một lúc lại tươi giòn."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Which part of the plant drinks water?\" / \"How does water go up the stem?\" Với Amy: hát và làm động tác cây lớn lên theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: How do plants drink water",
+        "q": "Dr Binocs how do plants drink water"
+      },
+      {
+        "label": "SciShow Kids: Plants and water",
+        "q": "SciShow Kids how do plants drink water"
+      },
+      {
+        "label": "Peekaboo Kidz: Parts of a plant",
+        "q": "Peekaboo Kidz parts of a plant for kids"
+      },
+      {
+        "label": "Bài hát cây lớn lên (cho Amy)",
+        "q": "plant song for kids seed grow Super Simple"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Plants need water because they cannot make food without it.",
+      "When roots absorb water, it travels up the stem.",
+      "This morning the colour was higher than last night."
+    ],
+    "amy": [
+      "Drink, drink, drink!",
+      "A big flower!",
+      "Hello, sun!"
+    ]
+  },
+  "words": [
+    {
+      "id": "root",
+      "en": "root",
+      "vi": "rễ cây",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"0\" y=\"24\" width=\"64\" height=\"40\" fill=\"#a16207\"/><path d=\"M32 24V8\" stroke=\"#16a34a\" stroke-width=\"4\"/><path d=\"M32 10q-10 -6 -16 2q8 6 16 -2z\" fill=\"#4ade80\"/><g stroke=\"#fde68a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M32 24v28\"/><path d=\"M32 32l-12 12\"/><path d=\"M32 32l12 12\"/><path d=\"M32 42l-8 14\"/><path d=\"M32 42l8 14\"/></g></svg>",
+      "level": "andy",
+      "ex": "The roots are under the soil.",
+      "def": "The part of a plant under the soil. It drinks water."
+    },
+    {
+      "id": "stem",
+      "en": "stem",
+      "vi": "thân cây / cuống",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"27\" y=\"8\" width=\"10\" height=\"52\" rx=\"4\" fill=\"#22c55e\"/><path d=\"M32 56V16M27 22l5 -7l5 7\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"17\" cy=\"28\" rx=\"10\" ry=\"5\" fill=\"#4ade80\"/><ellipse cx=\"47\" cy=\"40\" rx=\"10\" ry=\"5\" fill=\"#4ade80\"/></svg>",
+      "level": "andy",
+      "ex": "Water goes up the stem.",
+      "def": "The long part of a plant. It holds the plant up and carries water."
+    },
+    {
+      "id": "leaf",
+      "en": "leaf",
+      "vi": "lá cây",
+      "pic": "🍃",
+      "level": "both",
+      "ex": "A leaf is green.",
+      "def": "The flat green part of a plant. It makes food from sunlight."
+    },
+    {
+      "id": "petal",
+      "en": "petal",
+      "vi": "cánh hoa",
+      "pic": "<svg viewBox=\"0 0 64 64\"><g fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"2\"><ellipse cx=\"17\" cy=\"30\" rx=\"11\" ry=\"8\"/><ellipse cx=\"47\" cy=\"30\" rx=\"11\" ry=\"8\"/><ellipse cx=\"22\" cy=\"49\" rx=\"10\" ry=\"8\"/><ellipse cx=\"42\" cy=\"49\" rx=\"10\" ry=\"8\"/></g><ellipse cx=\"32\" cy=\"16\" rx=\"9\" ry=\"13\" fill=\"#f9a8d4\" stroke=\"#db2777\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"36\" r=\"8\" fill=\"#facc15\"/></svg>",
+      "level": "andy",
+      "ex": "The white petals turned blue!",
+      "def": "One of the coloured parts of a flower."
+    },
+    {
+      "id": "flower",
+      "en": "flower",
+      "vi": "bông hoa",
+      "pic": "💮",
+      "level": "both",
+      "ex": "This flower is white.",
+      "def": "The pretty part of a plant. It has petals."
+    },
+    {
+      "id": "absorb",
+      "en": "absorb",
+      "vi": "hút, thấm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"44\" width=\"56\" height=\"16\" rx=\"3\" fill=\"#93c5fd\"/><rect x=\"14\" y=\"20\" width=\"36\" height=\"26\" rx=\"4\" fill=\"#facc15\"/><g fill=\"#ca8a04\"><circle cx=\"22\" cy=\"28\" r=\"2.5\"/><circle cx=\"34\" cy=\"34\" r=\"3\"/><circle cx=\"43\" cy=\"26\" r=\"2\"/><circle cx=\"26\" cy=\"40\" r=\"2\"/></g><path d=\"M32 17V5M27 10l5 -6l5 6\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Roots absorb water from the soil.",
+      "def": "Take in water, like a sponge."
+    },
+    {
+      "id": "tube",
+      "en": "tube",
+      "vi": "ống (mạch dẫn)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"24\" y=\"4\" width=\"16\" height=\"56\" rx=\"8\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"27\" y=\"24\" width=\"10\" height=\"33\" rx=\"5\" fill=\"#3b82f6\"/><path d=\"M12 50V14M7 20l5 -6l5 6M52 50V14M47 20l5 -6l5 6\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Tiny tubes carry water up the stem.",
+      "def": "A long, thin, empty shape. Water can move inside it."
+    },
+    {
+      "id": "sunlight",
+      "en": "sunlight",
+      "vi": "ánh nắng mặt trời",
+      "pic": "🌞",
+      "level": "andy",
+      "ex": "Leaves need sunlight to make food.",
+      "def": "The light from the sun. Leaves use it to make food."
+    },
+    {
+      "id": "thirsty",
+      "en": "thirsty",
+      "vi": "khát nước",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M20 46h24l-4 14H24z\" fill=\"#c2410c\"/><path d=\"M32 46V26q0 -10 -12 -6\" stroke=\"#65a30d\" stroke-width=\"3\" fill=\"none\"/><path d=\"M20 20q-8 4 -6 14q8 -4 6 -14z\" fill=\"#a3e635\"/><path d=\"M32 34q10 -2 12 10q-10 0 -12 -10z\" fill=\"#a3e635\"/><path d=\"M50 6q5 8 0 12q-5 -4 0 -12z\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" stroke-dasharray=\"3 2\"/></svg>",
+      "level": "andy",
+      "ex": "The plant was thirsty, so its leaves went down.",
+      "def": "You need to drink water."
+    },
+    {
+      "id": "celery",
+      "en": "celery",
+      "vi": "cần tây",
+      "pic": "<svg viewBox=\"0 0 64 64\"><g fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"1.5\"><rect x=\"20\" y=\"22\" width=\"8\" height=\"40\" rx=\"3\"/><rect x=\"28\" y=\"18\" width=\"8\" height=\"44\" rx=\"3\"/><rect x=\"36\" y=\"22\" width=\"8\" height=\"40\" rx=\"3\"/></g><g fill=\"#22c55e\"><circle cx=\"22\" cy=\"16\" r=\"7\"/><circle cx=\"32\" cy=\"10\" r=\"8\"/><circle cx=\"42\" cy=\"16\" r=\"7\"/></g></svg>",
+      "level": "andy",
+      "ex": "The celery leaves turned red.",
+      "def": "A green vegetable with a long stem. We can see its tubes!"
+    },
+    {
+      "id": "colouring",
+      "en": "food colouring",
+      "vi": "phẩm màu thực phẩm",
+      "pic": "🎨",
+      "level": "andy",
+      "ex": "I put blue food colouring in the water.",
+      "def": "Coloured liquid we put in food or water."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "amy",
+      "ex": "Water for the flower!",
+      "def": "We drink it. Plants drink it too."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "amy",
+      "ex": "Hello, sun!",
+      "def": "The big hot star in the sky. It gives us light."
+    },
+    {
+      "id": "glass",
+      "en": "glass",
+      "vi": "cốc thủy tinh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M16 8h32l-4 50H20z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><path d=\"M18.5 26h27l-2.6 30H21z\" fill=\"#60a5fa\"/></svg>",
+      "level": "amy",
+      "ex": "A glass of water.",
+      "def": "We put water or milk in it."
+    },
+    {
+      "id": "tree",
+      "en": "tree",
+      "vi": "cái cây",
+      "pic": "🌳",
+      "level": "amy",
+      "ex": "A big green tree.",
+      "def": "A very big plant with a trunk and leaves."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "A drink for a plant",
+      "paras": [
+        "Plants cannot walk to a tap, but they get thirsty too! A plant drinks with its roots under the soil.",
+        "The roots absorb water, like a sponge. Then the water travels up tiny tubes in the stem.",
+        "The tubes carry water to every leaf and petal. The leaves use water, air and sunlight to make food.",
+        "Some water goes out of the leaves into the air. This pulls more water up the stem. With no water, the leaves go down."
+      ],
+      "fact": "Science fact: The tallest trees in the world are more than 100 metres tall – higher than a 30-floor building! Water still climbs all the way up to the top leaves through tiny tubes."
+    },
+    "amy": {
+      "title": "Flowers drink",
+      "paras": [
+        "This is a flower.",
+        "The flower drinks water.",
+        "The leaf loves the sun.",
+        "Grow, grow, grow!"
+      ],
+      "fact": "Cho Amy tự tưới một chậu cây nhỏ mỗi sáng và nói \"Drink, flower!\"; mỗi lần đi qua cốc thí nghiệm, hỏi Amy \"What colour?\" để bé chỉ và gọi tên màu."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"How water travels from the roots up the stem to the leaves and petals\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">How a plant drinks water</text><rect x=\"0\" y=\"175\" width=\"340\" height=\"55\" fill=\"#92400e\"/><circle cx=\"40\" cy=\"195\" r=\"4\" fill=\"#60a5fa\"/><circle cx=\"62\" cy=\"210\" r=\"4\" fill=\"#60a5fa\"/><circle cx=\"84\" cy=\"196\" r=\"3\" fill=\"#60a5fa\"/><g stroke=\"#fde68a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M120 175v38\"/><path d=\"M120 182l-18 22\"/><path d=\"M120 182l18 22\"/><path d=\"M120 195l-10 20\"/><path d=\"M120 195l10 20\"/></g><rect x=\"114\" y=\"68\" width=\"12\" height=\"108\" rx=\"4\" fill=\"#22c55e\"/><path d=\"M120 172V78M115 160l5 -7l5 7M115 125l5 -7l5 7M115 90l5 -7l5 7\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"98\" cy=\"128\" rx=\"18\" ry=\"7\" transform=\"rotate(-25 98 128)\" fill=\"#4ade80\"/><ellipse cx=\"142\" cy=\"112\" rx=\"18\" ry=\"7\" transform=\"rotate(25 142 112)\" fill=\"#4ade80\"/><g fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"1.5\"><circle cx=\"120\" cy=\"44\" r=\"9\"/><circle cx=\"133\" cy=\"53\" r=\"9\"/><circle cx=\"128\" cy=\"68\" r=\"9\"/><circle cx=\"112\" cy=\"68\" r=\"9\"/><circle cx=\"107\" cy=\"53\" r=\"9\"/></g><circle cx=\"120\" cy=\"57\" r=\"7\" fill=\"#facc15\"/><circle cx=\"40\" cy=\"52\" r=\"15\" fill=\"#facc15\"/><g stroke=\"#f59e0b\" stroke-width=\"2.5\" stroke-linecap=\"round\"><path d=\"M40 30v-5M40 79v-5M18 52h-5M67 52h-5M24 36l-4 -4M60 72l-4 -4M56 36l4 -4M24 68l-4 4\"/></g><text x=\"40\" y=\"96\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">sunlight</text><path d=\"M62 70L84 108\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-dasharray=\"4 3\" fill=\"none\"/><g stroke=\"#60a5fa\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M50 140q4 -4 8 0q4 4 8 0\"/><path d=\"M54 130q4 -4 8 0q4 4 8 0\"/></g><text x=\"40\" y=\"156\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e40af\">water goes out</text><text x=\"40\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e40af\">into the air</text><g stroke=\"#475569\" stroke-width=\"1.5\"><path d=\"M144 58L205 58\"/><path d=\"M162 108L205 108\"/><path d=\"M128 146L205 146\"/><path d=\"M140 198L205 198\"/></g><text x=\"210\" y=\"62\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">petals turn blue</text><text x=\"210\" y=\"112\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">leaves</text><text x=\"210\" y=\"142\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">stem: tiny tubes</text><text x=\"210\" y=\"156\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">carry water up</text><text x=\"210\" y=\"202\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">roots absorb water</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: how high will the colour climb in 1 hour? In one night? Guess in centimetres first, then measure!",
+      "Compare: which celery drinks faster – the one by a sunny window or the one in a dark cupboard? How do you know?",
+      "Explain: why do farmers water the roots, not the flowers? Because …"
+    ],
+    "amy": [
+      "Show me a leaf!",
+      "Is the flower thirsty? Give it water!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "flower",
+          "leaf",
+          "water",
+          "sun",
+          "glass",
+          "tree"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the water!",
+        "vi": "Chạm vỡ bong bóng có giọt nước",
+        "target": "water",
+        "others": [
+          "🌸",
+          "🍃",
+          "☀️",
+          "🌳",
+          "🐞"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "flower",
+          "leaf",
+          "sun",
+          "tree"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Plant or not a plant?",
+        "vi": "Kéo hình vào giỏ CÂY hoặc KHÔNG PHẢI CÂY",
+        "cats": [
+          {
+            "id": "plant",
+            "label": "plant",
+            "pic": "🌱"
+          },
+          {
+            "id": "notplant",
+            "label": "not a plant",
+            "pic": "🧸"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🌻",
+            "label": "sunflower",
+            "cat": "plant"
+          },
+          {
+            "pic": "🌵",
+            "label": "cactus",
+            "cat": "plant"
+          },
+          {
+            "pic": "🌳",
+            "label": "tree",
+            "cat": "plant"
+          },
+          {
+            "pic": "🐶",
+            "label": "dog",
+            "cat": "notplant"
+          },
+          {
+            "pic": "🚗",
+            "label": "car",
+            "cat": "notplant"
+          },
+          {
+            "pic": "🪨",
+            "label": "rock",
+            "cat": "notplant"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🌰",
+            "say": "Be a tiny seed. Curl up small!"
+          },
+          {
+            "pic": "🌱",
+            "say": "Grow, grow, grow! Stand up tall!"
+          },
+          {
+            "pic": "🍃",
+            "say": "Stretch your arms like leaves!"
+          },
+          {
+            "pic": "🦶",
+            "say": "Wiggle your toes like roots!"
+          },
+          {
+            "pic": "💧",
+            "say": "Drink, drink! Slurp!"
+          },
+          {
+            "pic": "☀️",
+            "say": "Look up at the sun!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "root",
+          "stem",
+          "leaf",
+          "petal",
+          "flower",
+          "absorb",
+          "tube",
+          "sunlight",
+          "thirsty",
+          "celery",
+          "colouring"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "The journey of a water drop",
+        "vi": "Chạm theo đúng thứ tự đường đi của nước trong cây",
+        "steps": [
+          {
+            "pic": "🌧️",
+            "t": "Rain makes the soil wet."
+          },
+          {
+            "pic": "🪱",
+            "t": "The roots absorb water from the soil."
+          },
+          {
+            "pic": "🌱",
+            "t": "The water travels up tiny tubes in the stem."
+          },
+          {
+            "pic": "🍃",
+            "t": "The water reaches the leaves and the petals."
+          },
+          {
+            "pic": "🌞",
+            "t": "The leaves use water, air and sunlight to make food."
+          },
+          {
+            "pic": "💨",
+            "t": "Some water goes out of the leaves into the air."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ grows under the soil and drinks water.",
+            "a": "root"
+          },
+          {
+            "s": "Roots ___ water like a sponge.",
+            "a": "absorb"
+          },
+          {
+            "s": "Water travels up a tiny ___ in the stem.",
+            "a": "tube"
+          },
+          {
+            "s": "The ___ holds the plant up and carries water.",
+            "a": "stem"
+          },
+          {
+            "s": "Leaves need water, air and ___ to make food.",
+            "a": "sunlight"
+          },
+          {
+            "s": "Each white ___ on the flower turned blue.",
+            "a": "petal"
+          },
+          {
+            "s": "My plant has no water. It is ___ !",
+            "a": "thirsty"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Plant detective",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Plants drink water mostly with their flowers.",
+            "a": false,
+            "why": "Plants drink mostly with their roots under the soil."
+          },
+          {
+            "s": "Water travels up tiny tubes in the stem.",
+            "a": true,
+            "why": "The tubes carry water from the roots to the leaves and petals."
+          },
+          {
+            "s": "Leaves need sunlight to make food.",
+            "a": true,
+            "why": "Leaves use water, air and sunlight to make food for the plant."
+          },
+          {
+            "s": "In our experiment, the colour went down the celery, not up.",
+            "a": false,
+            "why": "The coloured water climbed up the tubes to the leaves."
+          },
+          {
+            "s": "Some water goes out of the leaves into the air.",
+            "a": true,
+            "why": "This pulls more water up the stem, like drinking with a straw."
+          },
+          {
+            "s": "A plant with no water stays fresh for ever.",
+            "a": false,
+            "why": "Without water, the leaves go soft and droop. The plant can die."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "What does a plant need?",
+        "vi": "Cây cần hay không cần?",
+        "cats": [
+          {
+            "id": "need",
+            "label": "plants need",
+            "pic": "✅"
+          },
+          {
+            "id": "noneed",
+            "label": "plants don't need",
+            "pic": "❌"
+          }
+        ],
+        "items": [
+          {
+            "pic": "💧",
+            "label": "water",
+            "cat": "need"
+          },
+          {
+            "pic": "🌞",
+            "label": "sunlight",
+            "cat": "need"
+          },
+          {
+            "pic": "💨",
+            "label": "air",
+            "cat": "need"
+          },
+          {
+            "pic": "🟫",
+            "label": "soil",
+            "cat": "need"
+          },
+          {
+            "pic": "🍭",
+            "label": "sweets",
+            "cat": "noneed"
+          },
+          {
+            "pic": "📺",
+            "label": "TV",
+            "cat": "noneed"
+          },
+          {
+            "pic": "👟",
+            "label": "shoes",
+            "cat": "noneed"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "noneed"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "root",
+          "stem",
+          "petal",
+          "tube",
+          "celery",
+          "thirsty"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "root",
+          "stem",
+          "leaf",
+          "petal",
+          "flower",
+          "tube",
+          "thirsty",
+          "celery"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Rainbow celery and flowers",
+    "kind": "Thí nghiệm khoa học",
+    "time": "20 phút chuẩn bị + quan sát 1 ngày",
+    "materials": [
+      "2–3 cọng cần tây còn lá (hoặc lá cải thảo – lấy phần cuống trắng)",
+      "2–3 bông hoa màu trắng (cúc trắng, hoa hồng trắng, cẩm chướng trắng)",
+      "Phẩm màu thực phẩm xanh dương và đỏ (càng đậm càng tốt)",
+      "3 cốc thủy tinh trong, nước sạch",
+      "Thước kẻ (cm), giấy, bút để ghi kết quả",
+      "Dao hoặc kéo (ba mẹ dùng)",
+      "Báo cũ lót bàn, đồng hồ/điện thoại hẹn giờ"
+    ],
+    "steps": [
+      {
+        "en": "Fill the glasses halfway with water. Add lots of food colouring – one colour in each glass.",
+        "vi": "Đổ nước vào nửa cốc, nhỏ thật nhiều phẩm màu (10–20 giọt), mỗi cốc một màu."
+      },
+      {
+        "en": "An adult cuts the bottom of each stem. Put them in the coloured water straight away.",
+        "vi": "Ba mẹ cắt chéo phần đáy cuống cần tây/hoa rồi cắm ngay vào cốc nước màu."
+      },
+      {
+        "en": "Predict: how high will the colour climb? Write your guess in centimetres.",
+        "vi": "Đoán: màu sẽ leo lên cao bao nhiêu cm? Viết số dự đoán ra giấy."
+      },
+      {
+        "en": "Look after 1 hour, 3 hours and the next morning. What happens to the leaves and petals?",
+        "vi": "Quan sát sau 1 giờ, 3 giờ và sáng hôm sau: lá và cánh hoa thay đổi thế nào?"
+      },
+      {
+        "en": "Measure how high the colour climbed with a ruler. Write the number.",
+        "vi": "Dùng thước đo màu đã leo lên cao bao nhiêu cm (từ mặt nước tới chỗ màu cao nhất) và ghi lại."
+      },
+      {
+        "en": "An adult cuts the celery across. Look for little coloured dots – these are the tubes!",
+        "vi": "Ba mẹ cắt ngang cọng cần tây: những chấm màu nhỏ chính là các ống dẫn nước!"
+      }
+    ],
+    "andyExtra": "Andy: (1) Kẻ bảng 3 cột: thời gian / dự đoán (cm) / đo được (cm), đo sau 1 giờ, 3 giờ, sáng hôm sau. (2) Tính màu leo thêm bao nhiêu cm từ tối tới sáng (phép trừ). (3) Thử thêm: 1 cọng để cạnh cửa sổ sáng, 1 cọng để trong tủ tối – sáng hôm sau cọng nào màu leo cao hơn, cao hơn bao nhiêu cm? (4) Vẽ biểu đồ cột đơn giản và đếm số chấm màu trên lát cắt ngang.",
+    "amyExtra": "Amy: nhỏ phẩm màu cùng anh và gọi tên màu \"Blue! Red!\"; sáng hôm sau tìm bông hoa đổi màu và chỉ: \"Look! A blue flower!\"; tưới một chậu cây thật và nói \"Drink, drink!\".",
+    "phrases": [
+      "After one night, the colour climbed ___ centimetres.",
+      "The white petals turned ___ .",
+      "The celery by the window drank ___ than the celery in the cupboard."
+    ],
+    "safety": "Ba mẹ dùng dao/kéo, không để bé tự cắt. Phẩm màu có thể dính áo, tay, bàn – mặc áo cũ, lót báo. Không uống nước màu, không để Amy nghịch cốc thủy tinh một mình; đặt cốc ở chỗ chắc chắn, xa mép bàn để tránh đổ vỡ.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about how plants drink water.",
+      "A plant drinks with its roots under the soil.",
+      "The roots absorb water, like a sponge.",
+      "Then the water travels up tiny tubes in the stem.",
+      "The water goes to every leaf and petal.",
+      "Leaves use water, air and sunlight to make food.",
+      "In my experiment, I put celery and a white flower in blue water, and the colour climbed up!",
+      "I measured how high the colour climbed with a ruler, and the white petals turned blue.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about flowers.",
+      "This is my flower.",
+      "The flower drinks water.",
+      "Look! It is blue now!",
+      "Thank you!"
+    ]
+  },
+  "next": "Digestion (Little Doctor) — mô hình dạ dày bằng túi zip",
+  "plan": [],
+  "log": []
+}

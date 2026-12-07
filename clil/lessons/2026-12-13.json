@@ -1,0 +1,599 @@
+{
+  "date": "2026-12-13",
+  "dayLabel": "Chủ Nhật · 13/12/2026",
+  "strand": "Young Engineer",
+  "topic": "Light & shadows",
+  "topicVi": "Ánh sáng và bóng",
+  "session": "1 buổi",
+  "bigQuestion": "How are shadows made?",
+  "bigQuestionVi": "Cái bóng được tạo ra như thế nào?",
+  "clil": {
+    "content": "Ánh sáng đến từ nguồn sáng (mặt trời, đèn, đèn pin) và đi theo đường thẳng. Khi một vật không cho ánh sáng đi qua (vật mờ đục – opaque: gỗ, bìa, bàn tay) chắn đường đi của ánh sáng, phía sau vật có một vùng tối – đó là cái bóng. Vật trong suốt (transparent: kính, nước, túi nilon trong) cho ánh sáng đi qua nên gần như không có bóng tối. Bóng luôn nằm ở phía ngược với nguồn sáng. Đưa vật lại gần đèn → bóng to hơn; xa đèn → bóng nhỏ hơn. Ngoài trời: buổi trưa mặt trời lên cao → bóng ngắn; sáng sớm và chiều tối mặt trời thấp → bóng dài.",
+    "communication": "A shadow is made when an opaque thing blocks the light. / When I moved the puppet closer to the torch, the shadow got bigger. / My shadow is longer in the evening than at lunchtime.",
+    "cognition": "Dự đoán bóng to hay nhỏ khi dời con rối lại gần/ra xa đèn pin rồi đo chiều cao bóng; thử và phân loại vật mờ đục / trong suốt; so sánh bóng của mình buổi sáng – trưa – chiều; giải thích vì sao bóng luôn ở phía đối diện với nguồn sáng.",
+    "culture": "Múa rối bóng là nghệ thuật cổ ở nhiều nước châu Á (rối bóng Trung Quốc, wayang kulit của Indonesia). Ở Việt Nam, đèn kéo quân dịp Trung thu dùng ánh nến chiếu bóng các hình người, con vật xoay vòng trên vách đèn. Ngày xưa người ta xem giờ bằng đồng hồ mặt trời – nhìn bóng của một cây que."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"How is a shadow made?\" / \"Why is a shadow long in the evening?\" Với Amy: bật bài hát, rồi tắt đèn và chơi làm bóng bàn tay trên tường bằng đèn pin.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Shadows",
+        "q": "Dr Binocs how are shadows formed"
+      },
+      {
+        "label": "SciShow Kids: Shadows",
+        "q": "SciShow Kids shadows"
+      },
+      {
+        "label": "Crash Course Kids: Light",
+        "q": "Crash Course Kids light and shadows"
+      },
+      {
+        "label": "Bài hát cái bóng (cho Amy)",
+        "q": "my shadow song for kids preschool"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "A shadow is made when an opaque thing blocks the light.",
+      "When I moved the puppet closer to the torch, the shadow got bigger.",
+      "My shadow is longer in the evening than at lunchtime."
+    ],
+    "amy": [
+      "Light on!",
+      "It's dark!",
+      "Look, a shadow!"
+    ]
+  },
+  "words": [
+    {
+      "id": "light",
+      "en": "light",
+      "vi": "ánh sáng",
+      "pic": "💡",
+      "level": "both",
+      "ex": "Light comes from the torch.",
+      "def": "It helps us see. It comes from the sun, a lamp or a torch."
+    },
+    {
+      "id": "shadow",
+      "en": "shadow",
+      "vi": "cái bóng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"10\" cy=\"10\" r=\"7\" fill=\"#facc15\"/><circle cx=\"24\" cy=\"20\" r=\"5\" fill=\"#fcd9b6\"/><path d=\"M24 25 V40 M24 40 L19 54 M24 40 L29 54 M24 30 L17 36 M24 30 L31 36\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"4\" y=\"55\" width=\"56\" height=\"2\" fill=\"#65a30d\"/><path d=\"M28 55 L60 52 L60 56 Z\" fill=\"#1f2937\"/></svg>",
+      "level": "both",
+      "ex": "My shadow is behind me.",
+      "def": "A dark shape that appears when something blocks the light."
+    },
+    {
+      "id": "torch",
+      "en": "torch",
+      "vi": "đèn pin",
+      "pic": "🔦",
+      "level": "both",
+      "ex": "Turn on the torch!",
+      "def": "A small light you hold in your hand."
+    },
+    {
+      "id": "block",
+      "en": "block",
+      "vi": "chặn, cản",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"26\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#64748b\"/><path d=\"M14 26 L34 18 L34 46 L14 38 Z\" fill=\"#fde68a\"/><rect x=\"34\" y=\"12\" width=\"7\" height=\"40\" fill=\"#78350f\"/><path d=\"M41 18 L62 12 L62 52 L41 46 Z\" fill=\"#1f2937\"/></svg>",
+      "level": "andy",
+      "ex": "The card blocks the light.",
+      "def": "Stop something from going through."
+    },
+    {
+      "id": "dark",
+      "en": "dark",
+      "vi": "tối",
+      "pic": "🌑",
+      "level": "both",
+      "ex": "Turn off the light. It is dark!",
+      "def": "When there is no light, it is dark."
+    },
+    {
+      "id": "opaque",
+      "en": "opaque",
+      "vi": "không cho ánh sáng đi qua (mờ đục)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 20 H24 M4 32 H24 M4 44 H24\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M20 16 L25 20 L20 24 M20 28 L25 32 L20 36 M20 40 L25 44 L20 48\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\"/><rect x=\"28\" y=\"10\" width=\"12\" height=\"44\" rx=\"2\" fill=\"#a16207\"/><rect x=\"40\" y=\"10\" width=\"22\" height=\"44\" fill=\"#334155\"/></svg>",
+      "level": "andy",
+      "ex": "A book is opaque, so it makes a dark shadow.",
+      "def": "Light cannot go through it, so it makes a shadow. Wood and card are opaque."
+    },
+    {
+      "id": "transparent",
+      "en": "transparent",
+      "vi": "trong suốt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M2 20 H62 M2 32 H62 M2 44 H62\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M56 16 L61 20 L56 24 M56 28 L61 32 L56 36 M56 40 L61 44 L56 48\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\"/><rect x=\"26\" y=\"8\" width=\"12\" height=\"48\" rx=\"2\" fill=\"#bae6fd\" fill-opacity=\"0.6\" stroke=\"#0284c7\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "ex": "The window is transparent, so it does not make a dark shadow.",
+      "def": "Light can go through it, so you can see through it. Glass is transparent."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "andy",
+      "ex": "The sun is high at lunchtime.",
+      "def": "The big star in our sky. It gives us light in the day."
+    },
+    {
+      "id": "long",
+      "en": "long",
+      "vi": "dài",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"8\" cy=\"44\" r=\"6\" fill=\"#f97316\"/><rect x=\"2\" y=\"52\" width=\"60\" height=\"2\" fill=\"#65a30d\"/><rect x=\"18\" y=\"30\" width=\"5\" height=\"22\" fill=\"#a16207\"/><rect x=\"23\" y=\"52\" width=\"38\" height=\"4\" fill=\"#1f2937\"/></svg>",
+      "level": "andy",
+      "ex": "In the evening my shadow is long.",
+      "def": "Far from one end to the other end."
+    },
+    {
+      "id": "short",
+      "en": "short",
+      "vi": "ngắn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"22\" cy=\"10\" r=\"7\" fill=\"#facc15\"/><rect x=\"2\" y=\"52\" width=\"60\" height=\"2\" fill=\"#65a30d\"/><rect x=\"30\" y=\"30\" width=\"5\" height=\"22\" fill=\"#a16207\"/><rect x=\"35\" y=\"52\" width=\"7\" height=\"4\" fill=\"#1f2937\"/></svg>",
+      "level": "andy",
+      "ex": "At lunchtime my shadow is short.",
+      "def": "Not long."
+    },
+    {
+      "id": "puppet",
+      "en": "puppet",
+      "vi": "con rối",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"13\" ry=\"10\" fill=\"#111827\"/><ellipse cx=\"26\" cy=\"14\" rx=\"4\" ry=\"11\" fill=\"#111827\"/><ellipse cx=\"38\" cy=\"14\" rx=\"4\" ry=\"11\" fill=\"#111827\"/><circle cx=\"36\" cy=\"30\" r=\"2\" fill=\"#f8fafc\"/><rect x=\"30\" y=\"41\" width=\"4\" height=\"21\" fill=\"#a16207\"/></svg>",
+      "level": "both",
+      "ex": "My rabbit puppet makes a big shadow.",
+      "def": "A toy you move with your hand or a stick to tell a story."
+    },
+    {
+      "id": "hand",
+      "en": "hand",
+      "vi": "bàn tay",
+      "pic": "✋",
+      "level": "amy",
+      "ex": "Wave your hand!",
+      "def": "You have two. Each one has five fingers."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Where does a shadow come from?",
+      "paras": [
+        "Light comes from the sun, a lamp or a torch. It travels in straight lines.",
+        "Some things are opaque, like card and your hand. They block the light, and a dark shadow appears behind them.",
+        "Glass is transparent. Light goes through it, so it makes almost no shadow.",
+        "At lunchtime the sun is high, so your shadow is short. In the evening the sun is low, so your shadow is long!"
+      ],
+      "fact": "Science fact: Your shadow is always on the other side from the light. If the sun is in front of you, your shadow is behind you!"
+    },
+    "amy": {
+      "title": "My shadow",
+      "paras": [
+        "Turn on the torch.",
+        "Light!",
+        "Look at my hand.",
+        "A big shadow! Hello, shadow!"
+      ],
+      "fact": "Buổi tối ba mẹ tắt đèn, chiếu đèn pin lên tường, cho Amy giơ tay làm bóng con chim, con thỏ. Hỏi \"Where is the shadow?\" để con chỉ vào bóng; bật – tắt đèn và nói \"Light! / Dark!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A torch shines on an opaque card and makes a shadow on a screen; a high sun makes a short shadow and a low sun makes a long shadow\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f8fafc\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">How is a shadow made?</text><path d=\"M64 72 L250 40 L250 120 L64 86 Z\" fill=\"#fef08a\"/><rect x=\"20\" y=\"72\" width=\"34\" height=\"14\" rx=\"3\" fill=\"#475569\"/><path d=\"M54 70 L64 66 L64 92 L54 88 Z\" fill=\"#334155\"/><rect x=\"130\" y=\"72\" width=\"8\" height=\"14\" fill=\"#1f2937\"/><rect x=\"132\" y=\"86\" width=\"3\" height=\"14\" fill=\"#a16207\"/><rect x=\"250\" y=\"36\" width=\"10\" height=\"88\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"250\" y=\"59\" width=\"10\" height=\"40\" fill=\"#1f2937\"/><path d=\"M64 79 L250 59 M64 79 L250 99\" stroke=\"#ca8a04\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"/><text x=\"37\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">torch</text><text x=\"134\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">opaque card</text><text x=\"266\" y=\"46\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#475569\">screen</text><text x=\"266\" y=\"83\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">shadow</text><text x=\"170\" y=\"136\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#854d0e\">Light travels in straight lines. The card blocks it.</text><line x1=\"20\" y1=\"146\" x2=\"320\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"160\" r=\"9\" fill=\"#facc15\"/><rect x=\"20\" y=\"200\" width=\"130\" height=\"2\" fill=\"#65a30d\"/><rect x=\"82\" y=\"176\" width=\"6\" height=\"24\" fill=\"#a16207\"/><rect x=\"88\" y=\"200\" width=\"10\" height=\"4\" fill=\"#1f2937\"/><text x=\"85\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">sun high: short shadow</text><circle cx=\"196\" cy=\"186\" r=\"9\" fill=\"#f97316\"/><rect x=\"190\" y=\"200\" width=\"130\" height=\"2\" fill=\"#65a30d\"/><rect x=\"222\" y=\"176\" width=\"6\" height=\"24\" fill=\"#a16207\"/><rect x=\"228\" y=\"200\" width=\"80\" height=\"4\" fill=\"#1f2937\"/><text x=\"255\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">sun low: long shadow</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you move the puppet closer to the torch, will the shadow get bigger or smaller? Guess first!",
+      "Compare: which makes a darker shadow – a book or a clear plastic bottle? Why?",
+      "Explain: why is your shadow long in the evening but short at lunchtime? Because …"
+    ],
+    "amy": [
+      "Torch on or torch off? Is it light or dark?",
+      "Where is your shadow? Show me!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "light",
+          "dark",
+          "shadow",
+          "torch",
+          "hand",
+          "puppet"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the torches!",
+        "vi": "Chạm vỡ bong bóng có đèn pin",
+        "target": "torch",
+        "others": [
+          "✋",
+          "🌙",
+          "🐰",
+          "⭐",
+          "🍌"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "light",
+          "torch",
+          "hand",
+          "dark"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Light or dark?",
+        "vi": "Kéo hình vào giỏ SÁNG hoặc TỐI",
+        "cats": [
+          {
+            "id": "light",
+            "label": "light",
+            "pic": "💡"
+          },
+          {
+            "id": "dark",
+            "label": "dark",
+            "pic": "🌑"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☀️",
+            "label": "sun",
+            "cat": "light"
+          },
+          {
+            "pic": "🔦",
+            "label": "torch",
+            "cat": "light"
+          },
+          {
+            "pic": "🕯️",
+            "label": "candle",
+            "cat": "light"
+          },
+          {
+            "pic": "🌃",
+            "label": "night",
+            "cat": "dark"
+          },
+          {
+            "pic": "🦉",
+            "label": "owl at night",
+            "cat": "dark"
+          },
+          {
+            "pic": "🦇",
+            "label": "bat in a cave",
+            "cat": "dark"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "✋",
+            "say": "Show me your hand!"
+          },
+          {
+            "pic": "🐦",
+            "say": "Make a bird! Flap, flap!"
+          },
+          {
+            "pic": "🙈",
+            "say": "Close your eyes. It's dark!"
+          },
+          {
+            "pic": "👀",
+            "say": "Open your eyes. It's light!"
+          },
+          {
+            "pic": "🕺",
+            "say": "Dance with your shadow!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "light",
+          "shadow",
+          "torch",
+          "block",
+          "dark",
+          "opaque",
+          "transparent",
+          "sun",
+          "long",
+          "short",
+          "puppet"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a shadow puppet show",
+        "vi": "Chạm theo đúng thứ tự làm rạp múa rối bóng",
+        "steps": [
+          {
+            "pic": "✏️",
+            "t": "Draw an animal on black card."
+          },
+          {
+            "pic": "✂️",
+            "t": "Cut out the animal shape."
+          },
+          {
+            "pic": "🥢",
+            "t": "Tape the animal to a stick."
+          },
+          {
+            "pic": "🖼️",
+            "t": "Hang a white cloth or paper as a screen."
+          },
+          {
+            "pic": "🔦",
+            "t": "Turn off the room light and shine the torch on the screen."
+          },
+          {
+            "pic": "🎭",
+            "t": "Hold the puppet between the torch and the screen and tell a story."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is made when something blocks the light.",
+            "a": "shadow"
+          },
+          {
+            "s": "The card is ___ , so light cannot go through it.",
+            "a": "opaque"
+          },
+          {
+            "s": "Glass is ___ , so you can see through it.",
+            "a": "transparent"
+          },
+          {
+            "s": "Turn on the ___ and shine it on the wall.",
+            "a": "torch"
+          },
+          {
+            "s": "In the evening my shadow is ___ .",
+            "a": "long"
+          },
+          {
+            "s": "At lunchtime the ___ is high in the sky.",
+            "a": "sun"
+          },
+          {
+            "s": "My hand can ___ the light and make a bird shadow.",
+            "a": "block"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Engineer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Light travels in straight lines.",
+            "a": true,
+            "why": "That is why an object in its way makes a shadow."
+          },
+          {
+            "s": "A window made of clear glass makes a very dark shadow.",
+            "a": false,
+            "why": "Clear glass is transparent, so most light goes through it."
+          },
+          {
+            "s": "Your shadow is always on the same side as the light.",
+            "a": false,
+            "why": "The shadow is on the other side, away from the light."
+          },
+          {
+            "s": "A puppet close to the torch makes a bigger shadow.",
+            "a": true,
+            "why": "Close to the light, it blocks more of the light."
+          },
+          {
+            "s": "At lunchtime your shadow is shorter than in the evening.",
+            "a": true,
+            "why": "The sun is high at lunchtime and low in the evening."
+          },
+          {
+            "s": "You can make a shadow in a totally dark room with no light.",
+            "a": false,
+            "why": "You need light to make a shadow."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Opaque or transparent?",
+        "vi": "Vật này chặn ánh sáng hay cho ánh sáng đi qua?",
+        "cats": [
+          {
+            "id": "opaque",
+            "label": "opaque",
+            "pic": "🧱"
+          },
+          {
+            "id": "trans",
+            "label": "transparent",
+            "pic": "🔍"
+          }
+        ],
+        "items": [
+          {
+            "pic": "📕",
+            "label": "book",
+            "cat": "opaque"
+          },
+          {
+            "pic": "🪵",
+            "label": "wood",
+            "cat": "opaque"
+          },
+          {
+            "pic": "✋",
+            "label": "hand",
+            "cat": "opaque"
+          },
+          {
+            "pic": "🥄",
+            "label": "metal spoon",
+            "cat": "opaque"
+          },
+          {
+            "pic": "🥛",
+            "label": "clear glass",
+            "cat": "trans"
+          },
+          {
+            "pic": "💧",
+            "label": "water",
+            "cat": "trans"
+          },
+          {
+            "pic": "🪟",
+            "label": "window glass",
+            "cat": "trans"
+          },
+          {
+            "pic": "👓",
+            "label": "glasses lens",
+            "cat": "trans"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "shadow",
+          "torch",
+          "opaque",
+          "transparent",
+          "long",
+          "short"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "light",
+          "shadow",
+          "torch",
+          "block",
+          "dark",
+          "sun",
+          "long",
+          "short"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Shadow puppet theatre",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–40 phút",
+    "materials": [
+      "1 đèn pin (hoặc đèn flash điện thoại)",
+      "2–3 tờ bìa đen hoặc bìa hộp bánh tô đen",
+      "Que đũa, que kem hoặc ống hút cứng",
+      "Kéo, băng keo, bút chì",
+      "1 tấm vải trắng mỏng hoặc tờ giấy trắng lớn làm màn (căng giữa 2 ghế hoặc dán lên khung hộp giấy)",
+      "Vài vật để thử: ly thủy tinh trong, túi nilon trong, quyển sách",
+      "Thước kẻ hoặc thước dây, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Draw animals on the black card and cut them out.",
+        "vi": "Vẽ con vật lên bìa đen rồi cắt ra."
+      },
+      {
+        "en": "Tape each animal to a stick. Now you have puppets.",
+        "vi": "Dán mỗi con vật vào một que – đã có con rối."
+      },
+      {
+        "en": "Hang the white screen. Turn off the room light and shine the torch on the screen.",
+        "vi": "Căng màn trắng, tắt đèn phòng, chiếu đèn pin lên màn."
+      },
+      {
+        "en": "Hold a puppet between the torch and the screen. Move it closer to the torch, then farther away. What happens?",
+        "vi": "Cầm con rối giữa đèn và màn. Dời lại gần đèn rồi ra xa – bóng thay đổi thế nào?"
+      },
+      {
+        "en": "Test a book, a clear glass and a plastic bag. Which ones make a dark shadow?",
+        "vi": "Thử sách, ly thủy tinh trong, túi nilon trong – vật nào có bóng tối đậm?"
+      },
+      {
+        "en": "Tell a short story with your puppets for the family.",
+        "vi": "Diễn một câu chuyện ngắn bằng con rối cho cả nhà xem."
+      }
+    ],
+    "andyExtra": "Andy: đặt đèn pin cố định cách màn 1 m. Đặt con rối cách đèn 20 cm, 50 cm, 80 cm; mỗi lần đoán trước rồi đo chiều cao bóng trên màn (cm) và ghi bảng \"Khoảng cách – Đoán – Chiều cao bóng\". Con rối cách đèn bao xa thì bóng to nhất? Mở rộng: ngày nắng ra sân đo bóng của chính mình lúc 8 giờ sáng, 12 giờ trưa và 4 giờ chiều (ba mẹ đánh dấu bằng phấn), so sánh lúc nào bóng dài nhất.",
+    "amyExtra": "Amy: làm bóng bàn tay (con chim, con thỏ) trên màn; bật – tắt đèn pin cùng ba mẹ và hô \"Light! / Dark!\"; giữ con rối thỏ và nói \"Hello, shadow!\".",
+    "phrases": [
+      "When the puppet was ___ cm from the torch, the shadow was ___ cm tall.",
+      "The ___ is opaque, so it makes a dark shadow.",
+      "My shadow is longer in the ___ ."
+    ],
+    "safety": "Ba mẹ cắt bìa dày, Amy chỉ dùng kéo an toàn đầu tròn khi có người lớn bên cạnh. Không chiếu đèn pin vào mắt nhau. Không dùng nến hay lửa để làm bóng. Ly thủy tinh do ba mẹ cầm khi thử. Khi đo bóng ngoài sân, tuyệt đối không nhìn thẳng vào mặt trời; tránh nắng gắt buổi trưa (đội mũ, chỉ ra vài phút).",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about light and shadows.",
+      "Light comes from the sun, a lamp or a torch, and it travels in straight lines.",
+      "A shadow is made when an opaque thing blocks the light.",
+      "Glass is transparent, so light goes through it and the shadow is very light.",
+      "I made a shadow puppet theatre with black card, sticks and a torch.",
+      "When I moved my puppet closer to the torch, the shadow got bigger.",
+      "My shadow is short at lunchtime because the sun is high.",
+      "In the evening the sun is low, so my shadow is long.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about shadows.",
+      "This is my torch.",
+      "Light on! Look at my hand.",
+      "A big shadow! Hello, shadow!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Eyes: How do we see? (Little Doctor) — Đôi mắt: quan sát con ngươi bằng gương và làm mắt giấy có tròng xoay",
+  "plan": [],
+  "log": []
+}

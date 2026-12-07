@@ -1,0 +1,620 @@
+{
+  "date": "2027-03-12",
+  "dayLabel": "Thứ Sáu · 12/03/2027",
+  "strand": "Young Engineer",
+  "topic": "Inventions that changed the world",
+  "topicVi": "Những phát minh thay đổi thế giới",
+  "session": "1 buổi",
+  "bigQuestion": "Which inventions help us every day?",
+  "bigQuestionVi": "Những phát minh nào giúp chúng ta mỗi ngày?",
+  "clil": {
+    "content": "Phát minh (invention) là một thứ mới chưa ai làm ra trước đó. Bánh xe (khoảng 5.500 năm trước) giúp chở đồ nặng; nghề in (giấy và in khắc gỗ có từ Trung Quốc, máy in của Gutenberg khoảng năm 1440) giúp có nhiều sách; điện thoại (Alexander Graham Bell, 1876) giúp nói chuyện ở xa; bóng đèn bền lâu (Thomas Edison, 1879) cho ánh sáng ban đêm; máy bay đầu tiên của anh em nhà Wright (1903) chỉ bay 12 giây. Nhà phát minh làm việc theo vòng: ý tưởng → thiết kế → làm → thử → cải tiến.",
+    "communication": "The telephone helps us because we can talk to people far away. / My invention is better than my first design. / First I had an idea, then I drew a design.",
+    "cognition": "Xếp các phát minh theo thứ tự thời gian (cũ → mới); so sánh cuộc sống trước và sau khi có bóng đèn/điện thoại; giải thích vì sao bánh xe quan trọng; thiết kế – làm – thử – cải tiến một phát minh nhỏ, ghi lại số lần thử.",
+    "culture": "Quanh ta có rất nhiều phát minh: xe máy, quạt điện, nồi cơm điện, điện thoại để gọi video cho ông bà. Người Việt xưa cũng sáng tạo: guồng nước (cọn nước) đưa nước lên ruộng, nỏ, đèn kéo quân Trung thu. Ai cũng có thể là nhà phát minh nếu biết quan sát và giải quyết một vấn đề nhỏ."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Which invention is the oldest?\" / \"How did people talk before the telephone?\" Với Amy: hát bài máy bay/xe ô tô và làm động tác theo.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz: Inventions",
+        "q": "Peekaboo Kidz Dr Binocs inventions that changed the world"
+      },
+      {
+        "label": "SciShow Kids: Be an inventor",
+        "q": "SciShow Kids inventors invention for kids"
+      },
+      {
+        "label": "National Geographic Kids: Wright brothers",
+        "q": "Wright brothers first airplane flight for kids"
+      },
+      {
+        "label": "Bài hát máy bay cho Amy",
+        "q": "aeroplane song for toddlers Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "The telephone is useful because we can talk to people far away.",
+      "The Wright brothers flew the first aeroplane in 1903.",
+      "My second design was stronger than my first design."
+    ],
+    "amy": [
+      "I have an idea!",
+      "The plane flies.",
+      "Hello, phone!"
+    ]
+  },
+  "words": [
+    {
+      "id": "invention",
+      "en": "invention",
+      "vi": "phát minh",
+      "pic": "🛠️",
+      "level": "andy",
+      "def": "A new thing that nobody made before.",
+      "ex": "The telephone was a great invention."
+    },
+    {
+      "id": "inventor",
+      "en": "inventor",
+      "vi": "nhà phát minh",
+      "pic": "🧑‍🔬",
+      "level": "andy",
+      "def": "A person who makes a new thing for the first time.",
+      "ex": "An inventor has lots of ideas."
+    },
+    {
+      "id": "wheel",
+      "en": "wheel",
+      "vi": "bánh xe",
+      "pic": "🛞",
+      "level": "both",
+      "def": "A round thing that turns, so things can roll.",
+      "ex": "The wheel is more than 5,000 years old."
+    },
+    {
+      "id": "lightbulb",
+      "en": "light bulb",
+      "vi": "bóng đèn",
+      "pic": "💡",
+      "level": "andy",
+      "def": "A glass thing that makes light when electricity goes through it.",
+      "ex": "Thomas Edison made a light bulb that lasted a long time."
+    },
+    {
+      "id": "telephone",
+      "en": "telephone",
+      "vi": "điện thoại (bàn)",
+      "pic": "☎️",
+      "level": "andy",
+      "def": "A machine that lets you talk to people far away.",
+      "ex": "Alexander Graham Bell made the first telephone in 1876."
+    },
+    {
+      "id": "aeroplane",
+      "en": "aeroplane",
+      "vi": "máy bay",
+      "pic": "✈️",
+      "level": "andy",
+      "def": "A machine with wings that flies in the sky.",
+      "ex": "The first aeroplane flew for only 12 seconds."
+    },
+    {
+      "id": "printing",
+      "en": "printing",
+      "vi": "in ấn",
+      "pic": "🖨️",
+      "level": "andy",
+      "def": "Making many copies of words and pictures on paper.",
+      "ex": "Printing helps us make lots of books."
+    },
+    {
+      "id": "idea",
+      "en": "idea",
+      "vi": "ý tưởng",
+      "pic": "💭",
+      "level": "both",
+      "def": "A new thought in your head.",
+      "ex": "I have a good idea!"
+    },
+    {
+      "id": "design",
+      "en": "design",
+      "vi": "bản thiết kế / thiết kế",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"8\" width=\"40\" height=\"48\" rx=\"3\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M16 22 h24 M16 32 h18\" stroke=\"#93c5fd\" stroke-width=\"3\"/><circle cx=\"24\" cy=\"44\" r=\"5\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.5\"/><rect x=\"34\" y=\"40\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><path d=\"M50 14 L58 22 L36 50 L28 52 L30 44 Z\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.5\"/></svg>",
+      "level": "andy",
+      "def": "A drawing or plan that shows how to make something.",
+      "ex": "First I drew a design of my robot."
+    },
+    {
+      "id": "test",
+      "en": "test",
+      "vi": "thử nghiệm",
+      "pic": "✅",
+      "level": "andy",
+      "def": "Try something to see if it works.",
+      "ex": "We test the invention to see if it works."
+    },
+    {
+      "id": "recycle",
+      "en": "recycle",
+      "vi": "tái chế",
+      "pic": "♻️",
+      "level": "andy",
+      "def": "Use old things again to make something new.",
+      "ex": "I recycled a box to make my invention."
+    },
+    {
+      "id": "phone",
+      "en": "phone",
+      "vi": "điện thoại",
+      "pic": "📱",
+      "level": "amy",
+      "def": "You talk to Grandma on it.",
+      "ex": "Hello! This is my phone."
+    },
+    {
+      "id": "plane",
+      "en": "plane",
+      "vi": "máy bay",
+      "pic": "🛩️",
+      "level": "amy",
+      "def": "It flies in the sky.",
+      "ex": "The plane goes up, up, up!"
+    },
+    {
+      "id": "car",
+      "en": "car",
+      "vi": "xe ô tô",
+      "pic": "🚗",
+      "level": "amy",
+      "def": "It has four wheels. We ride in it.",
+      "ex": "Beep beep! My car goes fast."
+    },
+    {
+      "id": "lamp",
+      "en": "lamp",
+      "vi": "cái đèn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M20 10 L44 10 L52 30 L12 30 Z\" fill=\"#f59e0b\"/><circle cx=\"32\" cy=\"34\" r=\"5\" fill=\"#fde047\"/><rect x=\"30\" y=\"30\" width=\"4\" height=\"22\" fill=\"#475569\"/><rect x=\"18\" y=\"52\" width=\"28\" height=\"6\" rx=\"2\" fill=\"#334155\"/></svg>",
+      "level": "amy",
+      "def": "It gives us light at night.",
+      "ex": "Turn on the lamp, please."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Great ideas, great inventions",
+      "paras": [
+        "An invention is something new. The person who makes it is an inventor. Every invention starts with an idea.",
+        "The wheel is more than 5,000 years old. Before the wheel, people carried heavy things on their backs.",
+        "Printing gave us many books. The telephone let people talk far away, and the light bulb gave us light at night.",
+        "In 1903, the first aeroplane flew for 12 seconds. Inventors draw a design, then test it again and again."
+      ],
+      "fact": "Science fact: The Wright brothers' first flight in 1903 lasted only 12 seconds – shorter than a song! Today, aeroplanes can fly for more than 18 hours without stopping."
+    },
+    "amy": {
+      "title": "Thank you, inventors!",
+      "paras": [
+        "This is a car.",
+        "This is a plane.",
+        "This is a phone.",
+        "I have an idea!"
+      ],
+      "fact": "Đi một vòng trong nhà, ba mẹ chỉ vào đèn, điện thoại, xe đồ chơi và hỏi \"What's this?\" – Amy trả lời và bật/tắt đèn cùng ba mẹ (\"Lamp on! Lamp off!\")."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"The inventor cycle: idea, design, build, test, improve\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">How inventors work</text><line x1=\"185.3\" y1=\"61.2\" x2=\"219.2\" y2=\"86.0\" stroke=\"#94a3b8\" stroke-width=\"2.5\"/><path d=\"M225.7 90.8 L216.3 90.1 L222.2 82.0 Z\" fill=\"#94a3b8\"/><line x1=\"235.2\" y1=\"120.1\" x2=\"222.3\" y2=\"160.3\" stroke=\"#94a3b8\" stroke-width=\"2.5\"/><path d=\"M219.8 167.9 L217.5 158.8 L227.0 161.8 Z\" fill=\"#94a3b8\"/><line x1=\"195.0\" y1=\"186.0\" x2=\"153.0\" y2=\"186.0\" stroke=\"#94a3b8\" stroke-width=\"2.5\"/><path d=\"M145.0 186.0 L153.0 181.0 L153.0 191.0 Z\" fill=\"#94a3b8\"/><line x1=\"120.2\" y1=\"167.9\" x2=\"107.3\" y2=\"127.7\" stroke=\"#94a3b8\" stroke-width=\"2.5\"/><path d=\"M104.8 120.1 L112.0 126.2 L102.5 129.2 Z\" fill=\"#94a3b8\"/><line x1=\"114.3\" y1=\"90.8\" x2=\"148.2\" y2=\"66.0\" stroke=\"#94a3b8\" stroke-width=\"2.5\"/><path d=\"M154.7 61.2 L151.2 70.0 L145.3 61.9 Z\" fill=\"#94a3b8\"/><circle cx=\"170\" cy=\"50\" r=\"14\" fill=\"#f59e0b\"/><circle cx=\"241\" cy=\"102\" r=\"14\" fill=\"#2563eb\"/><circle cx=\"214\" cy=\"186\" r=\"14\" fill=\"#16a34a\"/><circle cx=\"126\" cy=\"186\" r=\"14\" fill=\"#db2777\"/><circle cx=\"99\" cy=\"102\" r=\"14\" fill=\"#7c3aed\"/><circle cx=\"170\" cy=\"50\" r=\"5\" fill=\"#fef9c3\"/><text x=\"150\" y=\"54\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">1. Idea</text><text x=\"261\" y=\"106\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">2. Design</text><text x=\"214\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">3. Build</text><text x=\"126\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be185d\">4. Test</text><text x=\"79\" y=\"106\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6d28d9\">5. Improve</text><text x=\"170\" y=\"124\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">Repeat</text><text x=\"170\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">until it works!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what would happen at night if there were no light bulbs? Guess first!",
+      "Compare: which is faster – travelling by aeroplane or by car? Which invention is older – the wheel or the telephone?",
+      "Explain: why is the wheel one of the most important inventions? Because …"
+    ],
+    "amy": [
+      "Which one flies – the car or the plane?",
+      "Show me the lamp! Is it on or off?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "phone",
+          "plane",
+          "car",
+          "lamp",
+          "wheel",
+          "idea"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the planes!",
+        "vi": "Chạm vỡ bong bóng có máy bay",
+        "target": "plane",
+        "others": [
+          "🚗",
+          "📱",
+          "🛞",
+          "💡",
+          "🚲"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "phone",
+          "plane",
+          "car",
+          "lamp"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sky or road?",
+        "vi": "Kéo hình vào BẦU TRỜI hoặc ĐƯỜNG",
+        "cats": [
+          {
+            "id": "sky",
+            "label": "in the sky",
+            "pic": "☁️"
+          },
+          {
+            "id": "road",
+            "label": "on the road",
+            "pic": "🛣️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🛩️",
+            "label": "plane",
+            "cat": "sky"
+          },
+          {
+            "pic": "🚁",
+            "label": "helicopter",
+            "cat": "sky"
+          },
+          {
+            "pic": "🎈",
+            "label": "balloon",
+            "cat": "sky"
+          },
+          {
+            "pic": "🚗",
+            "label": "car",
+            "cat": "road"
+          },
+          {
+            "pic": "🚌",
+            "label": "bus",
+            "cat": "road"
+          },
+          {
+            "pic": "🚲",
+            "label": "bike",
+            "cat": "road"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "✈️",
+            "say": "Fly like a plane! Arms out!"
+          },
+          {
+            "pic": "🚗",
+            "say": "Drive the car! Beep beep!"
+          },
+          {
+            "pic": "📱",
+            "say": "Pick up the phone. Say hello!"
+          },
+          {
+            "pic": "💡",
+            "say": "Lamp on! Open your hands!"
+          },
+          {
+            "pic": "🌙",
+            "say": "Lamp off! Close your eyes!"
+          },
+          {
+            "pic": "💭",
+            "say": "Tap your head. I have an idea!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "invention",
+          "inventor",
+          "wheel",
+          "lightbulb",
+          "telephone",
+          "aeroplane",
+          "printing",
+          "idea",
+          "design",
+          "test",
+          "recycle"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Inventions in time order",
+        "vi": "Chạm theo thứ tự: phát minh cũ nhất → mới nhất",
+        "steps": [
+          {
+            "pic": "🛞",
+            "t": "The wheel (about 5,500 years ago)"
+          },
+          {
+            "pic": "📜",
+            "t": "Paper (China, about 1,900 years ago)"
+          },
+          {
+            "pic": "🖨️",
+            "t": "Printing press (about 1440)"
+          },
+          {
+            "pic": "☎️",
+            "t": "Telephone (1876)"
+          },
+          {
+            "pic": "💡",
+            "t": "Long-lasting light bulb (1879)"
+          },
+          {
+            "pic": "✈️",
+            "t": "Aeroplane (1903)"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "An ___ is a person who makes something new.",
+            "a": "inventor"
+          },
+          {
+            "s": "Every invention starts with an ___ .",
+            "a": "idea"
+          },
+          {
+            "s": "The ___ lets us talk to people far away.",
+            "a": "telephone"
+          },
+          {
+            "s": "The ___ gives us light at night.",
+            "a": "light bulb"
+          },
+          {
+            "s": "The first ___ flew for 12 seconds.",
+            "a": "aeroplane"
+          },
+          {
+            "s": "I drew a ___ before I built my robot.",
+            "a": "design"
+          },
+          {
+            "s": "We ___ our invention to see if it works.",
+            "a": "test"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Inventor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "The wheel is older than the telephone.",
+            "a": true,
+            "why": "The wheel is about 5,500 years old. The telephone is about 150 years old."
+          },
+          {
+            "s": "The first aeroplane flew for 12 hours.",
+            "a": false,
+            "why": "It flew for only 12 seconds in 1903."
+          },
+          {
+            "s": "Printing helps us make many books.",
+            "a": true,
+            "why": "A printing machine can copy the same page many times."
+          },
+          {
+            "s": "Inventors never make mistakes.",
+            "a": false,
+            "why": "Inventors test, fail and try again many times."
+          },
+          {
+            "s": "A light bulb needs electricity to make light.",
+            "a": true,
+            "why": "Electricity goes through the bulb and it glows."
+          },
+          {
+            "s": "Children can be inventors too.",
+            "a": true,
+            "why": "Anyone with an idea can design and test an invention."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Talk or travel?",
+        "vi": "Phát minh này giúp NÓI CHUYỆN hay ĐI LẠI?",
+        "cats": [
+          {
+            "id": "talk",
+            "label": "helps us talk",
+            "pic": "💬"
+          },
+          {
+            "id": "travel",
+            "label": "helps us travel",
+            "pic": "🧭"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☎️",
+            "label": "telephone",
+            "cat": "talk"
+          },
+          {
+            "pic": "📱",
+            "label": "mobile phone",
+            "cat": "talk"
+          },
+          {
+            "pic": "📻",
+            "label": "radio",
+            "cat": "talk"
+          },
+          {
+            "pic": "✉️",
+            "label": "letter",
+            "cat": "talk"
+          },
+          {
+            "pic": "✈️",
+            "label": "aeroplane",
+            "cat": "travel"
+          },
+          {
+            "pic": "🚲",
+            "label": "bike",
+            "cat": "travel"
+          },
+          {
+            "pic": "🚂",
+            "label": "train",
+            "cat": "travel"
+          },
+          {
+            "pic": "🚢",
+            "label": "ship",
+            "cat": "travel"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "wheel",
+          "lightbulb",
+          "telephone",
+          "aeroplane",
+          "printing",
+          "recycle"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "wheel",
+          "idea",
+          "test",
+          "design",
+          "inventor",
+          "invention",
+          "telephone",
+          "printing"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "My recycled invention",
+    "kind": "Làm thủ công",
+    "time": "35–45 phút",
+    "materials": [
+      "Đồ tái chế sạch: hộp sữa giấy, lõi giấy vệ sinh, nắp chai, hộp bánh, ống hút",
+      "Băng dính, keo dán",
+      "Bút màu, giấy",
+      "Kéo trẻ em (ba mẹ cắt phần cứng)",
+      "Thước kẻ hoặc thước dây"
+    ],
+    "steps": [
+      {
+        "en": "Think of a problem at home. Example: my pencils are always lost.",
+        "vi": "Nghĩ về một vấn đề nhỏ trong nhà, ví dụ: bút chì hay bị mất."
+      },
+      {
+        "en": "Have an idea and draw a design. Label the parts.",
+        "vi": "Nghĩ ý tưởng và vẽ bản thiết kế, ghi tên các bộ phận."
+      },
+      {
+        "en": "Build your invention with recycled things and tape.",
+        "vi": "Làm phát minh bằng đồ tái chế và băng dính."
+      },
+      {
+        "en": "Test it. Does it work? Write what happened.",
+        "vi": "Thử nghiệm: nó có hoạt động không? Ghi lại kết quả."
+      },
+      {
+        "en": "Improve it and test again. Give your invention a name!",
+        "vi": "Cải tiến rồi thử lại. Đặt tên cho phát minh của con!"
+      }
+    ],
+    "andyExtra": "Andy: đo chiều cao, chiều rộng phát minh (cm) và ghi lên bản thiết kế. Kẻ bảng thử nghiệm: Lần thử 1 / 2 / 3 – \"Hoạt động? Có/Không\" – \"Con đã sửa gì?\". Ví dụ hộp đựng bút: đếm xem chứa được bao nhiêu cây bút. Thêm: xếp 6 thẻ phát minh theo năm và tính phát minh nào cách nay bao nhiêu năm (2027 − 1903 = ?).",
+    "amyExtra": "Amy: chọn màu và tô trang trí phát minh của anh; dán nắp chai làm \"bánh xe\" và đếm \"one, two, three, four wheels\"; giả làm máy bay bay quanh phòng.",
+    "phrases": [
+      "My invention is called ___ .",
+      "It helps people because ___ .",
+      "After the test, I changed ___ ."
+    ],
+    "safety": "Ba mẹ cắt phần bìa cứng và đục lỗ; con dùng kéo đầu tròn. Rửa sạch, lau khô hộp sữa trước khi dùng. Nắp chai nhỏ – không để Amy cho vào miệng, cất ngay sau khi chơi.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about inventions that changed the world.",
+      "An invention is something new, and the person who makes it is an inventor.",
+      "The wheel is more than 5,000 years old, and it is still very useful.",
+      "The telephone helps us because we can talk to people far away.",
+      "The first aeroplane flew in 1903, but only for 12 seconds.",
+      "Today I was an inventor too: I had an idea and drew a design.",
+      "I built my invention with recycled boxes and tape.",
+      "I tested it three times, and my second design was better than my first.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about inventions.",
+      "This is a plane. It flies!",
+      "This is a car. Beep beep!",
+      "I have an idea!",
+      "Thank you!"
+    ]
+  },
+  "next": "Screens and healthy eyes (Little Doctor) — làm bảng hẹn giờ dùng màn hình và tập quy tắc 20-20-20",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,595 @@
+{
+  "date": "2027-01-07",
+  "dayLabel": "Thứ Năm · 07/01/2027",
+  "strand": "Earth Scientist",
+  "topic": "Fossils",
+  "topicVi": "Hóa thạch",
+  "session": "1 buổi",
+  "bigQuestion": "How do we know what dinosaurs looked like?",
+  "bigQuestionVi": "Làm sao chúng ta biết khủng long trông như thế nào?",
+  "clil": {
+    "content": "Hóa thạch (fossil) là dấu vết của cây cối, động vật sống từ rất lâu (hàng triệu năm trước) được giữ lại trong đá. Khi con vật chết, bùn và cát phủ lên; phần mềm bị phân hủy, xương, răng, vỏ cứng còn lại. Lớp này chồng lớp khác, sau hàng triệu năm thành đá, khoáng chất dần thay thế xương → hóa thạch. Có cả hóa thạch dấu in (imprint) như dấu chân, dấu lá, dấu vỏ ốc. Lớp đá ở dưới thường cũ hơn lớp ở trên. Nhà khoa học (palaeontologist) đào cẩn thận, ghép xương lại để biết khủng long to bao nhiêu, ăn gì, đi thế nào.",
+    "communication": "Scientists dig carefully because the bones are old and easy to break. / The bottom layer is older than the top layer. / Dinosaurs lived millions of years ago.",
+    "cognition": "Sắp xếp 4 bước hình thành hóa thạch; dự đoán đồ vật nào để lại dấu in rõ nhất; so sánh dấu in của vỏ ốc – đồ chơi khủng long – lá cây; đo kích thước dấu in (cm); suy luận: nhìn dấu chân đoán con vật to hay nhỏ.",
+    "culture": "Hóa thạch có ở khắp thế giới, kể cả Việt Nam: các nhà khoa học đã tìm thấy hóa thạch cá, ốc, cây cổ và cả xương khủng long ở một số tỉnh. Ở các bảo tàng (ví dụ Bảo tàng Thiên nhiên Việt Nam ở Hà Nội) trẻ em có thể xem hóa thạch thật. Bác sĩ cũng đọc xương qua phim X-quang – giống nhà khoa học đọc xương khủng long!"
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"How does a fossil form?\" / \"Why do scientists dig slowly?\" Với Amy: hát bài khủng long và dậm chân như khủng long.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Fossils",
+        "q": "Dr Binocs fossils for kids"
+      },
+      {
+        "label": "SciShow Kids: How fossils form",
+        "q": "SciShow Kids how do fossils form"
+      },
+      {
+        "label": "National Geographic Kids: Dinosaur fossils",
+        "q": "National Geographic Kids dinosaur fossils palaeontologist"
+      },
+      {
+        "label": "Bài hát khủng long (cho Amy)",
+        "q": "We are the dinosaurs song for kids"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Scientists dig carefully because the bones are old.",
+      "The bottom layer of rock is older than the top layer.",
+      "Dinosaurs lived millions of years ago, but we can see their bones in a museum."
+    ],
+    "amy": [
+      "Dig, dig, dig!",
+      "A big bone!",
+      "Stomp like a dinosaur!"
+    ]
+  },
+  "words": [
+    {
+      "id": "fossil",
+      "en": "fossil",
+      "vi": "hóa thạch",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"8\" width=\"56\" height=\"48\" rx=\"8\" fill=\"#d6d3d1\"/><path d=\"M32 32 m0 0 a3 3 0 0 1 3 3 a6 6 0 0 1 -6 6 a9 9 0 0 1 -9 -9 a12 12 0 0 1 12 -12 a15 15 0 0 1 15 15\" stroke=\"#78350f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "We found a shell fossil in the rock.",
+      "def": "What is left of a plant or animal from a very long time ago, kept in rock."
+    },
+    {
+      "id": "bone",
+      "en": "bone",
+      "vi": "xương",
+      "pic": "🦴",
+      "level": "both",
+      "ex": "Scientists found a big dinosaur bone.",
+      "def": "A hard white part inside the body of people and animals."
+    },
+    {
+      "id": "shell",
+      "en": "shell",
+      "vi": "vỏ ốc, vỏ sò",
+      "pic": "🐚",
+      "level": "both",
+      "ex": "I pressed a shell into the dough.",
+      "def": "The hard outside part of a snail or a sea animal."
+    },
+    {
+      "id": "dinosaur",
+      "en": "dinosaur",
+      "vi": "khủng long",
+      "pic": "🦕",
+      "level": "both",
+      "ex": "Dinosaurs lived a very long time ago.",
+      "def": "A big animal that lived millions of years ago."
+    },
+    {
+      "id": "rock",
+      "en": "rock",
+      "vi": "đá",
+      "pic": "🪨",
+      "level": "both",
+      "ex": "Fossils are found in rock.",
+      "def": "Hard stuff that makes up the ground and mountains."
+    },
+    {
+      "id": "imprint",
+      "en": "imprint",
+      "vi": "dấu in",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"10\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#a8a29e\"/><path d=\"M32 46 L16 22 Q32 12 48 22 Z\" fill=\"#78716c\"/><path d=\"M32 46 L22 22 M32 46 L28 18 M32 46 L36 18 M32 46 L42 22\" stroke=\"#57534e\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "The leaf made an imprint in the mud.",
+      "def": "A shape that is pressed into something soft."
+    },
+    {
+      "id": "ancient",
+      "en": "ancient",
+      "vi": "cổ xưa",
+      "pic": "⏳",
+      "level": "andy",
+      "ex": "This is an ancient fish fossil.",
+      "def": "From a very, very long time ago."
+    },
+    {
+      "id": "scientist",
+      "en": "scientist",
+      "vi": "nhà khoa học",
+      "pic": "🧑‍🔬",
+      "level": "andy",
+      "ex": "A fossil scientist is called a palaeontologist.",
+      "def": "A person who studies the world to find out how it works."
+    },
+    {
+      "id": "dig",
+      "en": "dig",
+      "vi": "đào",
+      "pic": "⛏️",
+      "level": "both",
+      "ex": "Scientists dig carefully with small tools.",
+      "def": "Move earth or sand away to make a hole."
+    },
+    {
+      "id": "museum",
+      "en": "museum",
+      "vi": "bảo tàng",
+      "pic": "🏛️",
+      "level": "andy",
+      "ex": "We can see dinosaur bones in a museum.",
+      "def": "A building where you can see old and special things."
+    },
+    {
+      "id": "layer",
+      "en": "layer",
+      "vi": "lớp (đất, đá)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"8\" width=\"52\" height=\"12\" fill=\"#fde68a\"/><rect x=\"6\" y=\"20\" width=\"52\" height=\"12\" fill=\"#d97706\"/><rect x=\"6\" y=\"32\" width=\"52\" height=\"12\" fill=\"#a8a29e\"/><rect x=\"6\" y=\"44\" width=\"52\" height=\"12\" fill=\"#78716c\"/><path d=\"M20 50 h14 M22 47 v6 M32 47 v6\" stroke=\"#f5f5f4\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "ex": "The oldest layer of rock is at the bottom.",
+      "def": "One flat part on top of or under another part."
+    },
+    {
+      "id": "footprint",
+      "en": "footprint",
+      "vi": "dấu chân",
+      "pic": "👣",
+      "level": "amy",
+      "ex": "Look! A dinosaur footprint!",
+      "def": "The mark your foot makes."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Clues in the rock",
+      "paras": [
+        "Dinosaurs lived millions of years ago. How do we know about them? We find fossils!",
+        "When an ancient animal died in a lake, mud covered its bones and shell.",
+        "Over a very long time, the mud became layers of rock. The bones became hard fossils. Some animals left only an imprint, like a footprint.",
+        "Scientists dig carefully. They put the bones together, and we can see them in a museum."
+      ],
+      "fact": "Science fact: Mary Anning was only 12 years old when she and her brother found the skeleton of a big sea animal in England, more than 200 years ago."
+    },
+    "amy": {
+      "title": "Dig, dig, dig!",
+      "paras": [
+        "This is a rock.",
+        "Dig, dig, dig!",
+        "Look! A bone!",
+        "It is a dinosaur bone!"
+      ],
+      "fact": "Giấu vài vỏ ốc và đồ chơi khủng long trong khay cát/gạo, cho Amy đào tìm; mỗi lần tìm thấy, ba mẹ hỏi \"What is it?\" để con nói \"bone / shell / dinosaur\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"How a fossil forms in four steps\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fff7ed\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c2d12\">How a fossil forms</text><rect x=\"10\" y=\"34\" width=\"76\" height=\"80\" fill=\"#93c5fd\"/><rect x=\"10\" y=\"114\" width=\"76\" height=\"36\" fill=\"#a16207\"/><path d=\"M24 110 h44 M30 104 v12 M39 104 v12 M48 104 v12 M57 104 v12\" stroke=\"#fef3c7\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"72\" cy=\"108\" r=\"4\" fill=\"#fef3c7\"/><text x=\"48\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c2d12\">1. It dies</text><text x=\"48\" y=\"182\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">in a lake</text><rect x=\"92\" y=\"34\" width=\"76\" height=\"52\" fill=\"#93c5fd\"/><rect x=\"92\" y=\"86\" width=\"76\" height=\"16\" fill=\"#ca8a04\"/><rect x=\"92\" y=\"102\" width=\"76\" height=\"48\" fill=\"#a16207\"/><path d=\"M106 118 h44 M112 112 v12 M121 112 v12 M130 112 v12 M139 112 v12\" stroke=\"#fef3c7\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"154\" cy=\"116\" r=\"4\" fill=\"#fef3c7\"/><text x=\"130\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c2d12\">2. Mud covers</text><text x=\"130\" y=\"182\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">the bones</text><rect x=\"174\" y=\"34.0\" width=\"76\" height=\"23.2\" fill=\"#fde68a\"/><rect x=\"174\" y=\"57.2\" width=\"76\" height=\"23.2\" fill=\"#d6d3d1\"/><rect x=\"174\" y=\"80.4\" width=\"76\" height=\"23.2\" fill=\"#d97706\"/><rect x=\"174\" y=\"103.6\" width=\"76\" height=\"23.2\" fill=\"#a8a29e\"/><rect x=\"174\" y=\"126.8\" width=\"76\" height=\"23.2\" fill=\"#78716c\"/><path d=\"M188 132 h44 M194 126 v12 M203 126 v12 M212 126 v12 M221 126 v12\" stroke=\"#57534e\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"236\" cy=\"130\" r=\"4\" fill=\"#57534e\"/><text x=\"212\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c2d12\">3. Layers turn</text><text x=\"212\" y=\"182\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">to rock</text><rect x=\"256\" y=\"34\" width=\"76\" height=\"50\" fill=\"#e0f2fe\"/><rect x=\"256\" y=\"84\" width=\"76\" height=\"66\" fill=\"#a8a29e\"/><path d=\"M314 60 l10 -10 M319 47 l8 8\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M270 96 h44 M276 90 v12 M285 90 v12 M294 90 v12 M303 90 v12\" stroke=\"#f5f5f4\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"318\" cy=\"94\" r=\"4\" fill=\"#f5f5f4\"/><text x=\"294\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c2d12\">4. Scientists</text><text x=\"294\" y=\"182\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7c2d12\">dig it up</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">It takes millions of years to make a fossil!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which will make the clearest imprint in the dough – a shell, a leaf or a toy dinosaur? Guess first!",
+      "Compare: which layer of rock is older – the top layer or the bottom layer? How do you know?",
+      "Explain: why do scientists use small brushes, not big spades, to dig up fossils? Because …"
+    ],
+    "amy": [
+      "Where is the shell? Can you dig and find it?",
+      "Big footprint or small footprint? Which dinosaur is big?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "bone",
+          "shell",
+          "dinosaur",
+          "rock",
+          "dig",
+          "footprint"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the dinosaurs!",
+        "vi": "Chạm vỡ bong bóng có khủng long",
+        "target": "dinosaur",
+        "others": [
+          "🐚",
+          "🦴",
+          "🪨",
+          "👣",
+          "🐟"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "bone",
+          "shell",
+          "dinosaur",
+          "footprint"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Old or new?",
+        "vi": "Kéo hình vào giỏ NGÀY XƯA (khủng long) hoặc BÂY GIỜ",
+        "cats": [
+          {
+            "id": "long",
+            "label": "long ago",
+            "pic": "🦕"
+          },
+          {
+            "id": "now",
+            "label": "now",
+            "pic": "🏠"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🦖",
+            "label": "T-rex",
+            "cat": "long"
+          },
+          {
+            "pic": "🦴",
+            "label": "dinosaur bone",
+            "cat": "long"
+          },
+          {
+            "pic": "🦕",
+            "label": "dinosaur",
+            "cat": "long"
+          },
+          {
+            "pic": "🚗",
+            "label": "car",
+            "cat": "now"
+          },
+          {
+            "pic": "📱",
+            "label": "phone",
+            "cat": "now"
+          },
+          {
+            "pic": "🚲",
+            "label": "bike",
+            "cat": "now"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🦖",
+            "say": "Stomp like a dinosaur!"
+          },
+          {
+            "pic": "⛏️",
+            "say": "Dig, dig, dig!"
+          },
+          {
+            "pic": "🔍",
+            "say": "Look closely!"
+          },
+          {
+            "pic": "🐚",
+            "say": "Hold a shell in your hand!"
+          },
+          {
+            "pic": "🦕",
+            "say": "Stretch your neck up high!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "fossil",
+          "bone",
+          "shell",
+          "dinosaur",
+          "rock",
+          "imprint",
+          "ancient",
+          "scientist",
+          "dig",
+          "museum",
+          "layer"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How a fossil forms",
+        "vi": "Chạm theo đúng thứ tự hóa thạch hình thành",
+        "steps": [
+          {
+            "pic": "🦕",
+            "t": "An animal dies near a lake or river."
+          },
+          {
+            "pic": "🟫",
+            "t": "Mud and sand cover its bones."
+          },
+          {
+            "pic": "📚",
+            "t": "More layers cover it, again and again."
+          },
+          {
+            "pic": "🪨",
+            "t": "After millions of years, the layers and bones turn into rock."
+          },
+          {
+            "pic": "⛏️",
+            "t": "Scientists find it and dig it up carefully."
+          },
+          {
+            "pic": "🏛️",
+            "t": "People see the fossil in a museum."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is what is left of an animal or plant from long ago.",
+            "a": "fossil"
+          },
+          {
+            "s": "Dinosaurs lived millions of years ago, so they are ___ animals.",
+            "a": "ancient"
+          },
+          {
+            "s": "The bottom ___ of rock is older than the top one.",
+            "a": "layer"
+          },
+          {
+            "s": "A shell pressed into mud leaves an ___ .",
+            "a": "imprint"
+          },
+          {
+            "s": "Scientists ___ carefully with small tools.",
+            "a": "dig"
+          },
+          {
+            "s": "We can see dinosaur bones in a ___ .",
+            "a": "museum"
+          },
+          {
+            "s": "A ___ studies fossils to learn about the past.",
+            "a": "scientist"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Fossil detective",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Fossils are usually found in rock.",
+            "a": true,
+            "why": "Mud and sand turn into rock over millions of years and keep the fossil."
+          },
+          {
+            "s": "People and dinosaurs lived at the same time.",
+            "a": false,
+            "why": "Most dinosaurs died out about 66 million years ago, long before people."
+          },
+          {
+            "s": "A footprint in rock can be a fossil.",
+            "a": true,
+            "why": "An imprint, like a footprint or a leaf shape, is a kind of fossil."
+          },
+          {
+            "s": "A fossil forms in one week.",
+            "a": false,
+            "why": "It takes thousands or millions of years."
+          },
+          {
+            "s": "The bottom layer of rock is usually older than the top layer.",
+            "a": true,
+            "why": "New layers go on top of old layers."
+          },
+          {
+            "s": "Scientists dig fast with big machines to find small bones.",
+            "a": false,
+            "why": "They dig slowly with small tools and brushes so the bones do not break."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Fossil or not?",
+        "vi": "Cái nào có thể thành hóa thạch, cái nào không?",
+        "cats": [
+          {
+            "id": "yes",
+            "label": "can be a fossil",
+            "pic": "🦴"
+          },
+          {
+            "id": "no",
+            "label": "not a fossil",
+            "pic": "🚫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐚",
+            "label": "sea shell",
+            "cat": "yes"
+          },
+          {
+            "pic": "🦷",
+            "label": "tooth",
+            "cat": "yes"
+          },
+          {
+            "pic": "👣",
+            "label": "footprint in mud",
+            "cat": "yes"
+          },
+          {
+            "pic": "🍃",
+            "label": "leaf in mud",
+            "cat": "yes"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy bear",
+            "cat": "no"
+          },
+          {
+            "pic": "📱",
+            "label": "phone",
+            "cat": "no"
+          },
+          {
+            "pic": "🥤",
+            "label": "plastic cup",
+            "cat": "no"
+          },
+          {
+            "pic": "🧦",
+            "label": "sock",
+            "cat": "no"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "fossil",
+          "bone",
+          "shell",
+          "imprint",
+          "layer",
+          "museum"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "fossil",
+          "bone",
+          "shell",
+          "rock",
+          "dig",
+          "layer",
+          "museum",
+          "ancient"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Salt-dough fossils",
+    "kind": "Làm thủ công",
+    "time": "30 phút (+ 1–2 ngày phơi khô)",
+    "materials": [
+      "2 chén bột mì",
+      "1 chén muối",
+      "khoảng 3/4 chén nước",
+      "Vỏ ốc, vỏ sò, lá cây",
+      "Đồ chơi khủng long nhỏ (có chân, răng rõ)",
+      "Tô to, khay, nắp chai hoặc cốc để cắt tròn",
+      "Thước kẻ, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Mix the flour and salt. Add water slowly and knead until the dough is soft.",
+        "vi": "Trộn bột mì với muối, thêm nước từ từ, nhồi đến khi bột mềm."
+      },
+      {
+        "en": "Make small flat circles with the dough, like rocks.",
+        "vi": "Nặn bột thành các miếng tròn dẹt như những hòn đá."
+      },
+      {
+        "en": "Press a shell, a leaf or a dinosaur foot into the dough. Lift it carefully.",
+        "vi": "Ấn vỏ ốc, lá cây hoặc chân khủng long vào bột rồi nhấc ra nhẹ nhàng."
+      },
+      {
+        "en": "Look at the imprint. Which object made the clearest shape?",
+        "vi": "Quan sát dấu in. Vật nào tạo dấu rõ nhất?"
+      },
+      {
+        "en": "Let the fossils dry for 1–2 days. Then hide them in sand and dig like a scientist!",
+        "vi": "Phơi khô 1–2 ngày, sau đó giấu trong cát/gạo rồi đào lên như nhà khoa học!"
+      }
+    ],
+    "andyExtra": "Andy: dùng thước đo chiều dài mỗi dấu in (cm) và ghi vào bảng 3 cột: \"vật\" – \"đoán: rõ/không rõ\" – \"dài bao nhiêu cm\". Tìm dấu in dài nhất và ngắn nhất, tính chênh lệch. Thử thách: một bạn giấu fossil, Andy nhìn dấu in và đoán là vật gì.",
+    "amyExtra": "Amy: nhồi bột cùng mẹ, ấn vỏ ốc và chân khủng long vào bột, nói \"shell!\", \"dinosaur!\"; đếm số fossil \"one, two, three…\"; đào tìm fossil trong khay cát.",
+    "phrases": [
+      "The ___ made the clearest imprint.",
+      "My longest imprint is ___ cm long.",
+      "A dinosaur footprint is bigger than a ___ ."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Bột muối mặn – không ăn; rửa tay sau khi chơi. Vỏ ốc có cạnh sắc, ba mẹ kiểm tra trước. Đồ chơi nhỏ – không để Amy cho vào miệng. Nếu muốn sấy bột bằng lò nướng, chỉ người lớn làm.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about fossils.",
+      "A fossil is what is left of an ancient animal or plant.",
+      "When a dinosaur died, mud covered its bones.",
+      "After millions of years, the layers of mud became rock.",
+      "Some fossils are bones and some are imprints, like footprints.",
+      "I made salt-dough fossils with a shell, a leaf and a toy dinosaur.",
+      "The shell made the clearest imprint, and I measured it with a ruler.",
+      "Scientists dig carefully, and we can see the bones in a museum.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about dinosaurs.",
+      "This is a bone.",
+      "This is a shell.",
+      "Dig, dig, dig!",
+      "Thank you!"
+    ]
+  },
+  "next": "Water: Our body needs it (Little Doctor) — làm bảng theo dõi uống nước và mô hình cơ thể bằng cốc nước",
+  "plan": [],
+  "log": []
+}

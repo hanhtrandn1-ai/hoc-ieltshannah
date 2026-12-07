@@ -1,0 +1,607 @@
+{
+  "date": "2027-03-08",
+  "dayLabel": "Thứ Hai · 08/03/2027",
+  "strand": "Young Engineer",
+  "topic": "Mixing colours",
+  "topicVi": "Pha màu",
+  "session": "1 buổi",
+  "bigQuestion": "What happens when we mix colours?",
+  "bigQuestionVi": "Điều gì xảy ra khi ta trộn các màu với nhau?",
+  "clil": {
+    "content": "Màu cơ bản (primary colours) trong pha màu vẽ: đỏ, vàng, xanh dương – không pha từ màu khác ra được. Trộn 2 màu cơ bản được màu thứ cấp (secondary colours): đỏ + vàng = cam, vàng + xanh dương = xanh lá, xanh dương + đỏ = tím. Thêm trắng thì màu nhạt hơn, thêm đen thì màu đậm hơn (các sắc độ – shades). Thí nghiệm nước biết đi: khăn giấy hút nước (absorb) qua những khe nhỏ li ti giữa các sợi giấy, nước \"leo\" sang cốc trống và hai màu trộn vào nhau.",
+    "communication": "When I mixed red and yellow, I got orange. / Green is a secondary colour because we mix yellow and blue. / This blue is darker than that blue.",
+    "cognition": "Dự đoán màu sẽ xuất hiện ở cốc trống; quan sát và ghi lại sau 10, 30, 60 phút; so sánh màu nào \"đi\" nhanh hơn; phân loại màu cơ bản / màu thứ cấp; giải thích vì sao khăn giấy làm nước di chuyển.",
+    "culture": "Màu sắc quanh ta: cờ đỏ sao vàng, áo dài nhiều màu, tranh Đông Hồ dùng màu từ thiên nhiên (vỏ sò điệp, lá chàm, gạch non). Người xưa làm màu xanh từ lá chàm, màu vàng từ hoa hòe, màu đỏ từ gấc. Họa sĩ, nhà thiết kế và cả kỹ sư màn hình đều cần hiểu cách pha màu."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What colour do red and yellow make?\" / \"Why does the water walk up the paper towel?\" Với Amy: hát bài màu sắc và chỉ vào đồ vật cùng màu trong nhà.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz: Primary and secondary colours",
+        "q": "Peekaboo Kidz primary and secondary colors for kids"
+      },
+      {
+        "label": "SciShow Kids: Walking water",
+        "q": "SciShow Kids walking water rainbow experiment"
+      },
+      {
+        "label": "Mixing colours for kids",
+        "q": "mixing colours for kids science red yellow blue"
+      },
+      {
+        "label": "Bài hát màu sắc (cho Amy)",
+        "q": "colors song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I mixed red and yellow, I got orange.",
+      "Green is a secondary colour because we make it from yellow and blue.",
+      "The water in the yellow cup moved faster than the water in the blue cup."
+    ],
+    "amy": [
+      "Red and blue!",
+      "Mix, mix, mix!",
+      "It's purple!"
+    ]
+  },
+  "words": [
+    {
+      "id": "primary",
+      "en": "primary colour",
+      "vi": "màu cơ bản",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"18\" r=\"13\" fill=\"#ef4444\"/><circle cx=\"18\" cy=\"44\" r=\"13\" fill=\"#facc15\"/><circle cx=\"46\" cy=\"44\" r=\"13\" fill=\"#3b82f6\"/></svg>",
+      "level": "andy",
+      "def": "Red, yellow and blue. We cannot make them by mixing other colours.",
+      "ex": "Red is a primary colour."
+    },
+    {
+      "id": "secondary",
+      "en": "secondary colour",
+      "vi": "màu thứ cấp",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"18\" r=\"13\" fill=\"#f97316\"/><circle cx=\"18\" cy=\"44\" r=\"13\" fill=\"#22c55e\"/><circle cx=\"46\" cy=\"44\" r=\"13\" fill=\"#a855f7\"/></svg>",
+      "level": "andy",
+      "def": "A colour we make by mixing two primary colours.",
+      "ex": "Orange is a secondary colour."
+    },
+    {
+      "id": "mix",
+      "en": "mix",
+      "vi": "trộn, pha",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 30 L50 30 L46 58 L18 58 Z\" fill=\"#a855f7\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M20 6 C14 14 14 20 20 20 C26 20 26 14 20 6 Z\" fill=\"#ef4444\"/><path d=\"M44 6 C38 14 38 20 44 20 C50 20 50 14 44 6 Z\" fill=\"#3b82f6\"/><path d=\"M22 24 L28 28 M42 24 L36 28\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "level": "both",
+      "def": "Put two or more things together.",
+      "ex": "Mix red and blue to make purple."
+    },
+    {
+      "id": "red",
+      "en": "red",
+      "vi": "màu đỏ",
+      "pic": "🔴",
+      "level": "both",
+      "def": "The colour of a ripe tomato.",
+      "ex": "A strawberry is red."
+    },
+    {
+      "id": "yellow",
+      "en": "yellow",
+      "vi": "màu vàng",
+      "pic": "🟡",
+      "level": "both",
+      "def": "The colour of a banana or the sun.",
+      "ex": "A banana is yellow."
+    },
+    {
+      "id": "blue",
+      "en": "blue",
+      "vi": "màu xanh dương",
+      "pic": "🔵",
+      "level": "both",
+      "def": "The colour of the sky on a sunny day.",
+      "ex": "The sky is blue."
+    },
+    {
+      "id": "purple",
+      "en": "purple",
+      "vi": "màu tím",
+      "pic": "🟣",
+      "level": "andy",
+      "def": "The colour we get when we mix red and blue.",
+      "ex": "Red and blue make purple."
+    },
+    {
+      "id": "orange",
+      "en": "orange",
+      "vi": "màu cam",
+      "pic": "🟠",
+      "level": "andy",
+      "def": "The colour we get when we mix red and yellow.",
+      "ex": "Red and yellow make orange."
+    },
+    {
+      "id": "green",
+      "en": "green",
+      "vi": "màu xanh lá",
+      "pic": "🟢",
+      "level": "andy",
+      "def": "The colour we get when we mix yellow and blue.",
+      "ex": "Leaves are green."
+    },
+    {
+      "id": "shade",
+      "en": "shade",
+      "vi": "sắc độ (đậm – nhạt)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"18\" width=\"14\" height=\"28\" rx=\"3\" fill=\"#bfdbfe\"/><rect x=\"18\" y=\"18\" width=\"14\" height=\"28\" fill=\"#60a5fa\"/><rect x=\"32\" y=\"18\" width=\"14\" height=\"28\" fill=\"#2563eb\"/><rect x=\"46\" y=\"18\" width=\"14\" height=\"28\" rx=\"3\" fill=\"#1e3a8a\"/></svg>",
+      "level": "andy",
+      "def": "A lighter or darker kind of one colour.",
+      "ex": "Add black to make a darker shade of blue."
+    },
+    {
+      "id": "absorb",
+      "en": "absorb",
+      "vi": "hút, thấm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M10 34 L28 34 L26 60 L12 60 Z\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M12 46 L26 46 L26 59 L12 59 Z\" fill=\"#3b82f6\"/><path d=\"M19 52 C19 20 44 6 52 30\" stroke=\"#93c5fd\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M19 52 C19 36 24 26 30 20\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Take in water, like a sponge or paper towel.",
+      "ex": "The paper towel absorbs the water."
+    },
+    {
+      "id": "paint",
+      "en": "paint",
+      "vi": "màu vẽ, sơn",
+      "pic": "🎨",
+      "level": "amy",
+      "def": "Coloured stuff you put on paper with a brush.",
+      "ex": "I paint a red flower."
+    },
+    {
+      "id": "rainbow",
+      "en": "rainbow",
+      "vi": "cầu vồng",
+      "pic": "🌈",
+      "level": "amy",
+      "def": "A big arch of colours in the sky after rain.",
+      "ex": "Look! A rainbow!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "The magic of mixing",
+      "paras": [
+        "Red, yellow and blue are primary colours. We cannot make them by mixing other colours.",
+        "When we mix two primary colours, we get a secondary colour. Red and yellow make orange. Yellow and blue make green. Blue and red make purple.",
+        "If you add white, you get a lighter shade. If you add black, the shade is darker.",
+        "A paper towel can absorb water. The water walks into an empty cup, and the colours mix!"
+      ],
+      "fact": "Science fact: Light mixes in a different way from paint. A TV screen makes every colour from tiny red, green and blue lights."
+    },
+    "amy": {
+      "title": "Mix, mix, mix!",
+      "paras": [
+        "This is red.",
+        "This is blue.",
+        "Mix, mix, mix!",
+        "It's purple! Wow!"
+      ],
+      "fact": "Cho Amy nhúng ngón tay vào 2 màu (đỏ + xanh dương) rồi xoa lên giấy – ba mẹ hỏi \"What colour is it now?\" và cùng hô \"Purple!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Walking water rainbow: six cups, paper towel bridges, primary colours mix into secondary colours\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fffbeb\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">Walking water rainbow</text><text x=\"170\" y=\"38\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#b91c1c\">Primary: red, yellow, blue</text><text x=\"170\" y=\"52\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#15803d\">Secondary: orange, green, purple</text><path d=\"M34 124 Q60.0 70 86 124\" stroke=\"#cbd5e1\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M86 124 Q112.0 70 138 124\" stroke=\"#cbd5e1\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M138 124 Q164.0 70 190 124\" stroke=\"#cbd5e1\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M190 124 Q216.0 70 242 124\" stroke=\"#cbd5e1\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M242 124 Q268.0 70 294 124\" stroke=\"#cbd5e1\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M294 124 Q164 40 34 124\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"5 4\" fill=\"none\"/><path d=\"M14 120 L54 120 L50 170 L18 170 Z\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.5\"/><path d=\"M16.8 135 L51.2 135 L50 169 L18 169 Z\" fill=\"#ef4444\"/><text x=\"34\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">red</text><path d=\"M66 120 L106 120 L102 170 L70 170 Z\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.5\"/><path d=\"M68.8 150 L103.2 150 L102 169 L70 169 Z\" fill=\"#f97316\"/><text x=\"86\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">orange</text><path d=\"M118 120 L158 120 L154 170 L122 170 Z\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.5\"/><path d=\"M120.8 135 L155.2 135 L154 169 L122 169 Z\" fill=\"#facc15\"/><text x=\"138\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">yellow</text><path d=\"M170 120 L210 120 L206 170 L174 170 Z\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.5\"/><path d=\"M172.8 150 L207.2 150 L206 169 L174 169 Z\" fill=\"#22c55e\"/><text x=\"190\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">green</text><path d=\"M222 120 L262 120 L258 170 L226 170 Z\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.5\"/><path d=\"M224.8 135 L259.2 135 L258 169 L226 169 Z\" fill=\"#3b82f6\"/><text x=\"242\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">blue</text><path d=\"M274 120 L314 120 L310 170 L278 170 Z\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.5\"/><path d=\"M276.8 150 L311.2 150 L310 169 L278 169 Z\" fill=\"#a855f7\"/><text x=\"294\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">purple</text><text x=\"170\" y=\"207\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#475569\">Grey bridges = paper towels. Water walks up and mixes.</text><text x=\"170\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#475569\">Dashed line: cups in a circle, so blue and red meet.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: the empty cup is between the yellow cup and the blue cup. What colour will it be after one hour? Guess first!",
+      "Compare: is orange or green made faster in your experiment? Why do you think so?",
+      "Explain: why does the water climb up the paper towel? Because …"
+    ],
+    "amy": [
+      "Red and yellow. What colour now?",
+      "Show me something blue in our house!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "red",
+          "blue",
+          "yellow",
+          "paint",
+          "rainbow",
+          "mix"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the red bubbles!",
+        "vi": "Chạm vỡ bong bóng màu đỏ",
+        "target": "red",
+        "others": [
+          "🔵",
+          "🟡",
+          "🟢",
+          "🟣",
+          "🟠"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "red",
+          "blue",
+          "yellow",
+          "rainbow"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Red or yellow?",
+        "vi": "Kéo hình vào giỏ MÀU ĐỎ hoặc MÀU VÀNG",
+        "cats": [
+          {
+            "id": "red",
+            "label": "red",
+            "pic": "🔴"
+          },
+          {
+            "id": "yellow",
+            "label": "yellow",
+            "pic": "🟡"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍓",
+            "label": "strawberry",
+            "cat": "red"
+          },
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "red"
+          },
+          {
+            "pic": "🍅",
+            "label": "tomato",
+            "cat": "red"
+          },
+          {
+            "pic": "🍌",
+            "label": "banana",
+            "cat": "yellow"
+          },
+          {
+            "pic": "🐥",
+            "label": "chick",
+            "cat": "yellow"
+          },
+          {
+            "pic": "🌻",
+            "label": "sunflower",
+            "cat": "yellow"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🔴",
+            "say": "Touch something red!"
+          },
+          {
+            "pic": "🔵",
+            "say": "Point to something blue!"
+          },
+          {
+            "pic": "🥣",
+            "say": "Stir and mix! Mix, mix, mix!"
+          },
+          {
+            "pic": "🖌️",
+            "say": "Paint in the air with your finger!"
+          },
+          {
+            "pic": "🌈",
+            "say": "Make a big rainbow with your arms!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "primary",
+          "secondary",
+          "mix",
+          "red",
+          "yellow",
+          "blue",
+          "purple",
+          "orange",
+          "green",
+          "shade",
+          "absorb"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a walking water rainbow",
+        "vi": "Chạm theo đúng thứ tự làm thí nghiệm nước biết đi",
+        "steps": [
+          {
+            "pic": "🥤",
+            "t": "Put 6 cups in a circle."
+          },
+          {
+            "pic": "💧",
+            "t": "Fill every second cup with water."
+          },
+          {
+            "pic": "🎨",
+            "t": "Add red, yellow and blue food colouring to the full cups."
+          },
+          {
+            "pic": "🧻",
+            "t": "Fold paper towels and make bridges between the cups."
+          },
+          {
+            "pic": "⏱️",
+            "t": "Wait and check after 10, 30 and 60 minutes."
+          },
+          {
+            "pic": "📝",
+            "t": "Write the new colours in your table."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Red, yellow and blue are ___ colours.",
+            "a": "primary"
+          },
+          {
+            "s": "Red and yellow make ___ .",
+            "a": "orange"
+          },
+          {
+            "s": "Yellow and blue make ___ .",
+            "a": "green"
+          },
+          {
+            "s": "Blue and red make ___ .",
+            "a": "purple"
+          },
+          {
+            "s": "Orange is a ___ colour.",
+            "a": "secondary"
+          },
+          {
+            "s": "The paper towel can ___ water.",
+            "a": "absorb"
+          },
+          {
+            "s": "Add black to make a darker ___ .",
+            "a": "shade"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Colour scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Red and blue make purple.",
+            "a": true,
+            "why": "Mixing these two primary colours gives purple."
+          },
+          {
+            "s": "Green is a primary colour.",
+            "a": false,
+            "why": "We make green by mixing yellow and blue, so it is a secondary colour."
+          },
+          {
+            "s": "Adding white paint makes a colour lighter.",
+            "a": true,
+            "why": "White makes a lighter shade."
+          },
+          {
+            "s": "We can make red by mixing other paint colours.",
+            "a": false,
+            "why": "Red is a primary colour. We cannot mix it from other colours."
+          },
+          {
+            "s": "A paper towel absorbs water.",
+            "a": true,
+            "why": "Water moves into the tiny spaces between the paper fibres."
+          },
+          {
+            "s": "Yellow and red make green.",
+            "a": false,
+            "why": "Yellow and red make orange."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Primary or secondary?",
+        "vi": "Màu này là màu cơ bản hay màu thứ cấp?",
+        "cats": [
+          {
+            "id": "pri",
+            "label": "primary",
+            "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"18\" r=\"13\" fill=\"#ef4444\"/><circle cx=\"18\" cy=\"44\" r=\"13\" fill=\"#facc15\"/><circle cx=\"46\" cy=\"44\" r=\"13\" fill=\"#3b82f6\"/></svg>"
+          },
+          {
+            "id": "sec",
+            "label": "secondary",
+            "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"18\" r=\"13\" fill=\"#f97316\"/><circle cx=\"18\" cy=\"44\" r=\"13\" fill=\"#22c55e\"/><circle cx=\"46\" cy=\"44\" r=\"13\" fill=\"#a855f7\"/></svg>"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍅",
+            "label": "red tomato",
+            "cat": "pri"
+          },
+          {
+            "pic": "🍌",
+            "label": "yellow banana",
+            "cat": "pri"
+          },
+          {
+            "pic": "🫐",
+            "label": "blue blueberries",
+            "cat": "pri"
+          },
+          {
+            "pic": "🚕",
+            "label": "yellow taxi",
+            "cat": "pri"
+          },
+          {
+            "pic": "🥕",
+            "label": "orange carrot",
+            "cat": "sec"
+          },
+          {
+            "pic": "🥦",
+            "label": "green broccoli",
+            "cat": "sec"
+          },
+          {
+            "pic": "🍇",
+            "label": "purple grapes",
+            "cat": "sec"
+          },
+          {
+            "pic": "🐸",
+            "label": "green frog",
+            "cat": "sec"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "primary",
+          "secondary",
+          "purple",
+          "orange",
+          "green",
+          "shade"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "red",
+          "blue",
+          "yellow",
+          "green",
+          "purple",
+          "orange",
+          "mix",
+          "shade"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Walking water rainbow",
+    "kind": "Thí nghiệm khoa học",
+    "time": "20 phút chuẩn bị + 1–2 giờ chờ quan sát",
+    "materials": [
+      "6 cốc nhựa trong (hoặc ly thủy tinh)",
+      "Khăn giấy (giấy lau bếp loại dày thấm tốt)",
+      "Màu thực phẩm đỏ, vàng, xanh dương",
+      "Nước",
+      "Đồng hồ, giấy và bút màu để ghi kết quả",
+      "Khay hoặc báo lót dưới (tránh dây màu)"
+    ],
+    "steps": [
+      {
+        "en": "Put 6 cups in a circle. Fill cups 1, 3 and 5 with water. Leave cups 2, 4 and 6 empty.",
+        "vi": "Xếp 6 cốc thành vòng tròn. Đổ nước vào cốc 1, 3, 5; để trống cốc 2, 4, 6."
+      },
+      {
+        "en": "Add red colouring to cup 1, yellow to cup 3 and blue to cup 5.",
+        "vi": "Nhỏ màu đỏ vào cốc 1, vàng vào cốc 3, xanh dương vào cốc 5."
+      },
+      {
+        "en": "Fold 6 paper towels into long strips. Make a bridge from each cup to the next cup.",
+        "vi": "Gấp 6 tờ khăn giấy thành dải dài, bắc cầu từ mỗi cốc sang cốc bên cạnh."
+      },
+      {
+        "en": "Predict the colour of each empty cup. Draw your guess.",
+        "vi": "Đoán màu sẽ xuất hiện ở mỗi cốc trống, vẽ dự đoán ra giấy."
+      },
+      {
+        "en": "Check after 10, 30 and 60 minutes. Draw what you see.",
+        "vi": "Quan sát sau 10, 30 và 60 phút, vẽ lại những gì thấy."
+      },
+      {
+        "en": "Extension: mix paint on a plate. Add a little white or black to make lighter and darker shades.",
+        "vi": "Mở rộng: pha màu vẽ trên đĩa, thêm chút trắng hoặc đen để tạo sắc độ nhạt – đậm."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 4 cột: \"cốc\" – \"đoán màu\" – \"màu thật\" – \"mực nước (cm) sau 60 phút\". Dùng thước đo chiều cao nước trong các cốc trống lúc 30 và 60 phút. Cốc nào có nhiều nước nhất? Hơn kém nhau bao nhiêu mm?",
+    "amyExtra": "Amy: nhỏ màu vào cốc cùng ba mẹ và gọi tên màu \"Red! Yellow! Blue!\"; mỗi lần ghé xem thì chỉ vào màu mới và nói \"Orange!\", \"Green!\", \"Purple!\"; vẽ ngón tay bằng màu đỏ + xanh dương.",
+    "phrases": [
+      "When I mixed ___ and ___, I got ___.",
+      "After 60 minutes, the water in the empty cup was ___ cm high.",
+      "The ___ cup changed colour first."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Màu thực phẩm có thể làm dính màu tay và quần áo – mặc áo cũ, lót khay. Không uống nước màu thí nghiệm. Dùng cốc nhựa cho Amy để tránh vỡ; lau khô nước đổ trên sàn để không trơn ngã.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about mixing colours.",
+      "Red, yellow and blue are primary colours.",
+      "When we mix two primary colours, we get a secondary colour.",
+      "Red and yellow make orange, yellow and blue make green, and blue and red make purple.",
+      "I made a walking water rainbow with six cups and paper towels.",
+      "The paper towels absorbed the water, and it walked into the empty cups.",
+      "After one hour, the empty cups were orange, green and purple!",
+      "If you add black paint, you get a darker shade.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about colours.",
+      "This is red. This is blue.",
+      "Mix, mix, mix!",
+      "It's purple!",
+      "Thank you!"
+    ]
+  },
+  "next": "Body cleaners: Liver and kidneys (Little Doctor) — Gan và thận: làm \"quả thận\" bằng giấy lọc cà phê để lọc nước bùn",
+  "plan": [],
+  "log": []
+}

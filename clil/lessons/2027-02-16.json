@@ -1,0 +1,605 @@
+{
+ "date": "2027-02-16",
+ "dayLabel": "Thứ Ba · 16/02/2027",
+ "strand": "Young Engineer",
+ "topic": "Electricity and circuits",
+ "topicVi": "Điện và mạch điện",
+ "session": "1 buổi",
+ "bigQuestion": "How does electricity light a bulb?",
+ "bigQuestionVi": "Điện làm bóng đèn sáng lên như thế nào?",
+ "clil": {
+  "content": "Điện (electricity) là một dạng năng lượng (energy) chạy được trong dây dẫn. Muốn đèn sáng phải có mạch điện kín (circuit): pin (battery) → dây (wire) → bóng đèn (bulb/LED) → quay lại pin, thành một vòng không bị hở. Công tắc (switch) mở = mạch hở, đèn tắt; đóng = mạch kín, đèn sáng. Kim loại (đồng xu, kẹp giấy, giấy bạc) cho điện đi qua; nhựa, giấy, gỗ, cao su thì không. Đèn LED có 2 chân: chân dài là cực dương (+). Pin nhỏ có ít điện nên an toàn để thí nghiệm có người lớn; điện ở ổ cắm (plug, socket) rất mạnh và nguy hiểm – trẻ không bao giờ được chạm vào.",
+  "communication": "When I closed the switch, the LED lit up. / The paper clip lets electricity through because it is metal. / A battery is safer than a plug in the wall.",
+  "cognition": "Dự đoán vật nào làm đèn LED sáng khi nối vào mạch; thử và ghi bảng có/không; phân loại vật cho điện đi qua / không cho điện đi qua; giải thích vì sao mạch phải là một vòng kín; so sánh pin và ổ điện về độ an toàn.",
+  "culture": "Điện có ở khắp nhà: đèn, quạt, nồi cơm điện, tivi, sạc điện thoại. Ở Việt Nam, khi có bão hay cúp điện, cả nhà dùng đèn pin và pin dự phòng. Thợ điện luôn mang găng tay cao su và tắt cầu dao trước khi sửa. Ở bệnh viện, bác sĩ dùng máy đo tim chạy bằng điện – và tim của con cũng có những tín hiệu điện rất nhỏ!"
+ },
+ "video": {
+  "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What do we need to make a circuit?\" / \"Why does the light go off when the switch is open?\" Với Amy: hát bài bật/tắt đèn, bật tay \"click\" khi nghe 'on' và che mắt khi nghe 'off'.",
+  "searches": [
+   {
+    "label": "Dr. Binocs: Electricity",
+    "q": "Dr Binocs electricity for kids"
+   },
+   {
+    "label": "SciShow Kids: Circuits",
+    "q": "SciShow Kids electricity circuits"
+   },
+   {
+    "label": "Crash Course Kids: Simple circuit",
+    "q": "Crash Course Kids electric circuit conductors"
+   },
+   {
+    "label": "Bài hát bật tắt đèn (cho Amy)",
+    "q": "lights on lights off song for kids"
+   }
+  ]
+ },
+ "patterns": {
+  "andy": [
+   "When I closed the switch, the LED lit up.",
+   "The paper clip lets electricity through because it is metal.",
+   "A battery is safer than a plug in the wall."
+  ],
+  "amy": [
+   "Light on!",
+   "Light off!",
+   "Click!"
+  ]
+ },
+ "words": [
+  {
+   "id": "electricity",
+   "en": "electricity",
+   "vi": "điện",
+   "pic": "⚡",
+   "level": "andy",
+   "ex": "Electricity makes the fan go round.",
+   "def": "A kind of energy that moves in wires and makes things work."
+  },
+  {
+   "id": "circuit",
+   "en": "circuit",
+   "vi": "mạch điện",
+   "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"10\" y=\"12\" width=\"44\" height=\"40\" rx=\"4\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3\"/><rect x=\"4\" y=\"24\" width=\"12\" height=\"18\" rx=\"2\" fill=\"#16a34a\"/><circle cx=\"32\" cy=\"12\" r=\"7\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"52\" r=\"3\" fill=\"#334155\"/><path d=\"M40 8 l6 -4 M24 8 l-6 -4\" stroke=\"#f59e0b\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "level": "andy",
+   "ex": "The bulb lights up when the circuit is closed.",
+   "def": "A closed loop that electricity goes round."
+  },
+  {
+   "id": "battery",
+   "en": "battery",
+   "vi": "cục pin",
+   "pic": "🔋",
+   "level": "both",
+   "ex": "My toy car needs a new battery.",
+   "def": "It keeps electricity inside. We put it in toys and torches."
+  },
+  {
+   "id": "wire",
+   "en": "wire",
+   "vi": "dây điện",
+   "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 50 C 20 10, 40 60, 58 14\" stroke=\"#dc2626\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M54 18 L60 10\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M8 48 L4 54\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+   "level": "andy",
+   "ex": "A wire joins the battery to the bulb.",
+   "def": "A thin metal string. Electricity moves along it."
+  },
+  {
+   "id": "bulb",
+   "en": "bulb",
+   "vi": "bóng đèn",
+   "pic": "💡",
+   "level": "andy",
+   "ex": "The bulb in the kitchen is very bright.",
+   "def": "A glass light that shines when electricity goes through it."
+  },
+  {
+   "id": "switch",
+   "en": "switch",
+   "vi": "công tắc",
+   "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"14\" y=\"6\" width=\"36\" height=\"52\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"24\" y=\"16\" width=\"16\" height=\"32\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"24\" y=\"16\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#2563eb\"/></svg>",
+   "level": "both",
+   "ex": "Press the switch to turn on the light.",
+   "def": "You press it to turn a light on or off."
+  },
+  {
+   "id": "plug",
+   "en": "plug",
+   "vi": "phích cắm",
+   "pic": "🔌",
+   "level": "both",
+   "ex": "Mum puts the plug of the fan into the wall.",
+   "def": "It goes into the wall to get electricity. Only grown-ups use it."
+  },
+  {
+   "id": "safe",
+   "en": "safe",
+   "vi": "an toàn",
+   "pic": "🦺",
+   "level": "andy",
+   "ex": "A small battery is safe for our test with Mum.",
+   "def": "Not dangerous. Nobody gets hurt."
+  },
+  {
+   "id": "energy",
+   "en": "energy",
+   "vi": "năng lượng",
+   "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"26\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"3\"/><path d=\"M36 8 L18 36 H30 L26 56 L46 26 H34 Z\" fill=\"#facc15\" stroke=\"#b45309\" stroke-width=\"2\"/></svg>",
+   "level": "andy",
+   "ex": "Electricity is a kind of energy.",
+   "def": "The power that makes things move, shine, get hot or make sound."
+  },
+  {
+   "id": "led",
+   "en": "LED",
+   "vi": "đèn LED",
+   "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M20 30 a12 12 0 0 1 24 0 v10 h-24 Z\" fill=\"#ef4444\"/><rect x=\"18\" y=\"40\" width=\"28\" height=\"4\" fill=\"#b91c1c\"/><path d=\"M26 44 V60 M38 44 V54\" stroke=\"#94a3b8\" stroke-width=\"3\" fill=\"none\"/><path d=\"M12 14 l6 6 M52 14 l-6 6 M32 4 v8\" stroke=\"#f59e0b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "level": "andy",
+   "ex": "I put the LED legs on the battery pack.",
+   "def": "A tiny light with two legs. The long leg is plus (+)."
+  },
+  {
+   "id": "metal",
+   "en": "metal",
+   "vi": "kim loại",
+   "pic": "🔩",
+   "level": "andy",
+   "ex": "A coin is made of metal.",
+   "def": "Hard material like iron, copper or steel. Electricity goes through it."
+  },
+  {
+   "id": "light",
+   "en": "light",
+   "vi": "ánh sáng, đèn",
+   "pic": "🔦",
+   "level": "amy",
+   "ex": "Turn on the light!",
+   "def": "It helps us see in the dark."
+  },
+  {
+   "id": "lamp",
+   "en": "lamp",
+   "vi": "đèn bàn",
+   "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M20 8 H44 L52 30 H12 Z\" fill=\"#f59e0b\"/><rect x=\"30\" y=\"30\" width=\"4\" height=\"22\" fill=\"#78716c\"/><rect x=\"16\" y=\"52\" width=\"32\" height=\"6\" rx=\"3\" fill=\"#57534e\"/><path d=\"M22 36 l-6 8 M42 36 l6 8 M32 36 v6\" stroke=\"#fde047\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "level": "amy",
+   "ex": "I read a book under my lamp.",
+   "def": "A light on a table or desk."
+  }
+ ],
+ "reading": {
+  "andy": {
+   "title": "Round and round the circuit",
+   "paras": [
+    "Electricity is a kind of energy. It moves along a metal wire and makes lights, fans and TVs work.",
+    "To light a bulb, you need a circuit. A battery, wires and a bulb make a closed loop.",
+    "A switch can open the loop. When it is open, the light goes off. When it is closed, the light comes on.",
+    "Batteries are safe for tests with a grown-up. A plug in the wall is not safe for children!"
+   ],
+   "fact": "Science fact: Electricity is very fast. When you press the switch, the light comes on almost at once!"
+  },
+  "amy": {
+   "title": "Click! Light on!",
+   "paras": [
+    "This is a lamp.",
+    "Click! Light on!",
+    "Click! Light off!",
+    "No touching plugs!"
+   ],
+   "fact": "Cho Amy bấm công tắc đèn (ba mẹ đứng cạnh) và hô \"Light on!\" / \"Light off!\". Dạy con quy tắc: không bao giờ chạm vào ổ cắm và phích cắm – chỉ người lớn mới dùng."
+  },
+  "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A simple circuit: battery, wires, switch and LED bulb in a loop\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">A circuit is a loop for electricity</text><path d=\"M100 66 H280 V180 H100 Z\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"4\"/><rect x=\"88\" y=\"100\" width=\"24\" height=\"44\" rx=\"3\" fill=\"#16a34a\"/><rect x=\"94\" y=\"94\" width=\"12\" height=\"6\" fill=\"#15803d\"/><text x=\"82\" y=\"126\" text-anchor=\"end\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">battery</text><text x=\"120\" y=\"104\" text-anchor=\"start\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">+</text><text x=\"120\" y=\"146\" text-anchor=\"start\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">–</text><circle cx=\"190\" cy=\"66\" r=\"14\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"2\"/><path d=\"M168 50 l-8 -6 M212 50 l8 -6\" stroke=\"#f59e0b\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"230\" y=\"46\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">bulb / LED</text><rect x=\"166\" y=\"174\" width=\"48\" height=\"12\" fill=\"#f0f9ff\"/><circle cx=\"170\" cy=\"180\" r=\"4\" fill=\"#334155\"/><circle cx=\"210\" cy=\"180\" r=\"4\" fill=\"#334155\"/><path d=\"M170 180 L210 180\" stroke=\"#334155\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"190\" y=\"202\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">switch (closed)</text><text x=\"290\" y=\"126\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">wire</text><path d=\"M136 60 l9 6 l-9 6 Z\" fill=\"#dc2626\"/><path d=\"M274 120 l6 9 l6 -9 Z\" fill=\"#dc2626\"/><path d=\"M250 186 l-9 -6 l9 -6 Z\" fill=\"#dc2626\"/><text x=\"200\" y=\"118\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0c4a6e\">Switch closed = loop closed</text><text x=\"200\" y=\"132\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0c4a6e\">= light ON</text><text x=\"200\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0c4a6e\">Switch open = gap = light OFF</text><text x=\"170\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#dc2626\">red arrows: electricity flows round the loop</text></svg>"
+ },
+ "thinking": {
+  "andy": [
+   "Predict: if you put a paper clip in the gap of your circuit, will the LED light up? What about a piece of paper? Guess first!",
+   "Compare: which is safer for a science test – a small battery or a plug in the wall? Why?",
+   "Explain: why does the light go off when there is a gap in the circuit? Because …"
+  ],
+  "amy": [
+   "Click! Is the light on or off?",
+   "Battery or plug? Which one goes in a toy?"
+  ]
+ },
+ "games": {
+  "amy": [
+   {
+    "type": "findit",
+    "title": "Listen and tap",
+    "vi": "Nghe và chạm vào đúng hình",
+    "words": [
+     "light",
+     "battery",
+     "switch",
+     "plug",
+     "lamp"
+    ]
+   },
+   {
+    "type": "bubbles",
+    "title": "Pop the lights!",
+    "vi": "Chạm vỡ bong bóng có đèn pin",
+    "target": "light",
+    "others": [
+     "🔋",
+     "🔌",
+     "🧸",
+     "⚽",
+     "🍎"
+    ],
+    "goal": 6
+   },
+   {
+    "type": "memory",
+    "title": "Picture pairs",
+    "vi": "Lật thẻ tìm 2 hình giống nhau",
+    "mode": "picpic",
+    "words": [
+     "light",
+     "battery",
+     "lamp",
+     "plug"
+    ]
+   },
+   {
+    "type": "sort",
+    "title": "Electricity or not?",
+    "vi": "Kéo hình vào giỏ CẦN ĐIỆN hoặc KHÔNG CẦN ĐIỆN",
+    "cats": [
+     {
+      "id": "power",
+      "label": "needs electricity",
+      "pic": "⚡"
+     },
+     {
+      "id": "nopower",
+      "label": "no electricity",
+      "pic": "🧸"
+     }
+    ],
+    "items": [
+     {
+      "pic": "📺",
+      "label": "TV",
+      "cat": "power"
+     },
+     {
+      "pic": "💡",
+      "label": "light",
+      "cat": "power"
+     },
+     {
+      "pic": "📱",
+      "label": "phone",
+      "cat": "power"
+     },
+     {
+      "pic": "📕",
+      "label": "book",
+      "cat": "nopower"
+     },
+     {
+      "pic": "⚽",
+      "label": "ball",
+      "cat": "nopower"
+     },
+     {
+      "pic": "🥄",
+      "label": "spoon",
+      "cat": "nopower"
+     }
+    ]
+   },
+   {
+    "type": "tpr",
+    "title": "Listen and move",
+    "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+    "items": [
+     {
+      "pic": "💡",
+      "say": "Switch on the light! Click!"
+     },
+     {
+      "pic": "🌙",
+      "say": "Switch off the light! Close your eyes!"
+     },
+     {
+      "pic": "✨",
+      "say": "Shine like a bulb! Open your hands!"
+     },
+     {
+      "pic": "🔋",
+      "say": "Be a battery! Stand tall and strong!"
+     },
+     {
+      "pic": "🌀",
+      "say": "Spin like a fan! Round and round!"
+     },
+     {
+      "pic": "👏",
+      "say": "Good job! Clap, clap!"
+     }
+    ]
+   }
+  ],
+  "andy": [
+   {
+    "type": "match",
+    "title": "Word to picture",
+    "vi": "Kéo chữ vào đúng hình",
+    "words": [
+     "electricity",
+     "circuit",
+     "battery",
+     "wire",
+     "bulb",
+     "switch",
+     "plug",
+     "safe",
+     "energy",
+     "led",
+     "metal"
+    ]
+   },
+   {
+    "type": "sequence",
+    "title": "Build an LED circuit",
+    "vi": "Chạm theo đúng thứ tự làm mạch đèn LED",
+    "steps": [
+     {
+      "pic": "🔋",
+      "t": "A grown-up gives you the battery pack."
+     },
+     {
+      "pic": "🔍",
+      "t": "Find the long leg of the LED. It is plus (+)."
+     },
+     {
+      "pic": "➕",
+      "t": "Find the + side of the battery. It has writing on it."
+     },
+     {
+      "pic": "🤏",
+      "t": "Slide the battery between the LED legs: long leg on the + side."
+     },
+     {
+      "pic": "💡",
+      "t": "The circuit is closed. The LED lights up!"
+     },
+     {
+      "pic": "📦",
+      "t": "Give the battery back to the grown-up."
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "title": "Complete the sentences",
+    "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+    "items": [
+     {
+      "s": "A ___ is a closed loop for electricity.",
+      "a": "circuit"
+     },
+     {
+      "s": "Electricity moves along a metal ___ .",
+      "a": "wire"
+     },
+     {
+      "s": "The ___ keeps electricity for the toy.",
+      "a": "battery"
+     },
+     {
+      "s": "Press the ___ to turn the light off.",
+      "a": "switch"
+     },
+     {
+      "s": "A ___ in the wall is not safe for children.",
+      "a": "plug"
+     },
+     {
+      "s": "The long leg of the ___ is plus.",
+      "a": "led"
+     },
+     {
+      "s": "Electricity is a kind of ___ .",
+      "a": "energy"
+     }
+    ]
+   },
+   {
+    "type": "truefalse",
+    "title": "Engineer check",
+    "vi": "Đúng hay sai?",
+    "items": [
+     {
+      "s": "A circuit must be a closed loop for the bulb to light.",
+      "a": true,
+      "why": "Electricity needs a full loop to go round."
+     },
+     {
+      "s": "When the switch is open, the light is on.",
+      "a": false,
+      "why": "An open switch makes a gap, so the light goes off."
+     },
+     {
+      "s": "A metal paper clip lets electricity through.",
+      "a": true,
+      "why": "Metals let electricity go through them."
+     },
+     {
+      "s": "Plastic and paper let electricity through easily.",
+      "a": false,
+      "why": "Plastic and paper stop electricity. That is why wires have plastic covers."
+     },
+     {
+      "s": "It is fine for children to play with plugs and sockets.",
+      "a": false,
+      "why": "Electricity in the wall is very strong and can hurt you. Only grown-ups use plugs."
+     },
+     {
+      "s": "The long leg of an LED is the plus (+) leg.",
+      "a": true,
+      "why": "The LED only lights when the long leg goes to the + side."
+     }
+    ]
+   },
+   {
+    "type": "sort",
+    "title": "Let it through or stop it?",
+    "vi": "Vật này cho điện đi qua hay chặn điện?",
+    "cats": [
+     {
+      "id": "yes",
+      "label": "lets electricity through",
+      "pic": "⚡"
+     },
+     {
+      "id": "no",
+      "label": "stops electricity",
+      "pic": "🚫"
+     }
+    ],
+    "items": [
+     {
+      "pic": "🪙",
+      "label": "coin",
+      "cat": "yes"
+     },
+     {
+      "pic": "📎",
+      "label": "paper clip",
+      "cat": "yes"
+     },
+     {
+      "pic": "🔑",
+      "label": "key",
+      "cat": "yes"
+     },
+     {
+      "pic": "🥄",
+      "label": "metal spoon",
+      "cat": "yes"
+     },
+     {
+      "pic": "📄",
+      "label": "paper",
+      "cat": "no"
+     },
+     {
+      "pic": "🧽",
+      "label": "sponge",
+      "cat": "no"
+     },
+     {
+      "pic": "🪵",
+      "label": "wood",
+      "cat": "no"
+     },
+     {
+      "pic": "🎈",
+      "label": "balloon",
+      "cat": "no"
+     }
+    ]
+   },
+   {
+    "type": "memory",
+    "title": "Word memory",
+    "vi": "Lật thẻ: ghép hình với chữ",
+    "mode": "picword",
+    "words": [
+     "circuit",
+     "battery",
+     "wire",
+     "bulb",
+     "switch",
+     "led"
+    ]
+   },
+   {
+    "type": "spell",
+    "title": "Spelling",
+    "vi": "Nhìn hình, nghe, gõ đúng từ",
+    "words": [
+     "battery",
+     "wire",
+     "bulb",
+     "switch",
+     "plug",
+     "safe",
+     "energy",
+     "metal"
+    ]
+   }
+  ]
+ },
+ "make": {
+  "title": "Light up an LED",
+  "kind": "Thí nghiệm khoa học",
+  "time": "20–25 phút",
+  "materials": [
+   "2–3 đèn LED 5 mm (mua ở tiệm điện tử, khoảng vài nghìn đồng/cái)",
+   "1 đế pin 2 viên AA có 2 dây đỏ-đen (tiệm điện tử) + 2 pin tiểu AA",
+   "Băng dính giấy",
+   "Đồ để thử: kẹp giấy, đồng xu, giấy bạc, chìa khóa, mẩu giấy, ống hút nhựa, cục tẩy, que gỗ",
+   "Giấy và bút ghi kết quả"
+  ],
+  "steps": [
+   {
+    "en": "Look at the LED. Find the long leg (+) and the short leg (–).",
+    "vi": "Quan sát đèn LED: tìm chân dài (+) và chân ngắn (–)."
+   },
+   {
+    "en": "A grown-up holds the battery. Find the + side with the writing.",
+    "vi": "Ba mẹ cầm pin, cùng con tìm mặt (+) có chữ."
+   },
+   {
+    "en": "Slide the battery between the legs: long leg on +, short leg on –. Does it light up?",
+    "vi": "Kẹp pin vào giữa 2 chân: chân dài chạm mặt (+), chân ngắn chạm mặt (–). Đèn có sáng không?"
+   },
+   {
+    "en": "Turn the battery the wrong way. What happens? Then tape it the right way.",
+    "vi": "Lật ngược pin – chuyện gì xảy ra? Rồi dán băng dính đúng chiều để đèn sáng."
+   },
+   {
+    "en": "Make a gap: touch the long leg to +. Join the short leg to – with a test object. Predict, then test.",
+    "vi": "Tạo khoảng hở: chân dài chạm (+); dùng từng đồ vật nối chân ngắn với mặt (–). Đoán trước rồi thử."
+   },
+   {
+    "en": "Write yes or no for each object. Give the battery back to the grown-up.",
+    "vi": "Ghi \"có/không sáng\" cho từng vật. Trả pin lại cho ba mẹ cất."
+   }
+  ],
+  "andyExtra": "Andy: kẻ bảng 3 cột \"Đồ vật – Đoán – Kết quả (sáng/không)\" cho 8 vật. Đếm: bao nhiêu vật làm đèn sáng, bao nhiêu không? Tô màu các vật bằng kim loại. Tìm quy luật: vật nào cho điện đi qua đều làm bằng gì?",
+  "amyExtra": "Amy: đứng xem anh làm, hô \"Light on!\" khi đèn sáng; chạy quanh nhà chỉ 3 thứ dùng điện (đèn, quạt, tivi) và nói \"light\", \"lamp\". Amy KHÔNG cầm pin.",
+  "phrases": [
+   "When I closed the circuit, the LED ___ .",
+   "The ___ let electricity through because it is metal.",
+   "The ___ did not let electricity through."
+  ],
+  "safety": "Dùng pin tiểu AA trong đế pin có dây, KHÔNG dùng pin cúc áo (rất nguy hiểm nếu trẻ nuốt). Ba mẹ lắp pin vào đế; không cắm gì vào ổ điện; tháo pin ra cất sau khi chơi. Amy chỉ nhìn và bật/tắt cùng ba mẹ.",
+  "record": false
+ },
+ "showtell": {
+  "andy": [
+   "Hi everyone! Today I learnt about electricity and circuits.",
+   "Electricity is a kind of energy that moves along a metal wire.",
+   "A circuit is a closed loop with a battery, wires and a bulb.",
+   "I made an LED light up with a battery pack and my mum's help.",
+   "The long leg of the LED must touch the plus side of the battery.",
+   "When I put a paper clip in the gap, the LED lit up because it is metal.",
+   "When I used paper, the light stayed off.",
+   "Batteries are safe for tests with a grown-up, but plugs in the wall are not safe for children.",
+   "Thank you for listening!"
+  ],
+  "amy": [
+   "Hi everyone! Today I learnt about light.",
+   "This is a lamp.",
+   "Click! Light on!",
+   "No touching plugs!",
+   "Thank you!"
+  ]
+ },
+ "next": "Breakfast power (Little Doctor) — Bữa sáng năng lượng: lên thực đơn và làm bữa sáng lành mạnh, vẽ biểu đồ năng lượng",
+ "plan": [],
+ "log": []
+}

@@ -1,0 +1,612 @@
+{
+  "date": "2026-12-20",
+  "dayLabel": "Chủ Nhật · 20/12/2026",
+  "strand": "Space Explorer",
+  "topic": "Day and night",
+  "topicVi": "Ngày và đêm",
+  "session": "1 buổi",
+  "bigQuestion": "Why do we have day and night?",
+  "bigQuestionVi": "Vì sao chúng ta có ngày và đêm?",
+  "clil": {
+    "content": "Trái Đất luôn tự quay (spin/rotate) quanh trục của nó, mỗi vòng mất khoảng 24 giờ. Mặt Trời chỉ chiếu sáng được một nửa Trái Đất: nửa hướng về Mặt Trời là ban ngày (sáng), nửa quay đi là ban đêm (tối). Mặt Trời không hề 'đi' qua bầu trời – chính Trái Đất quay nên ta thấy Mặt Trời mọc ở hướng Đông (buổi sáng) và lặn ở hướng Tây (buổi tối). Khi Việt Nam là ban ngày thì ở bên kia Trái Đất (như nước Mỹ) đang là ban đêm.",
+    "communication": "When Earth spins, our side turns towards the Sun and it is day. / The side away from the Sun is dark because there is no sunlight. / My shadow was longer in the morning than at midday.",
+    "cognition": "Dự đoán nhãn dán 'Việt Nam' đang ở ngày hay đêm khi quay quả bóng; quan sát và ghi lại 4 thời điểm (sáng – trưa – tối – đêm); so sánh nửa sáng – nửa tối; giải thích vì sao Mặt Trời 'mọc' và 'lặn'; tính 1 vòng = 24 giờ, nửa vòng = 12 giờ.",
+    "culture": "Mỗi nước trên Trái Đất có giờ khác nhau: khi Andy và Amy ăn sáng ở Đồng Nai thì bạn nhỏ ở New York (Mỹ) đang chuẩn bị đi ngủ. Ông bà ta xem Mặt Trời để biết giờ làm đồng; ngày nay phi hành gia trên trạm vũ trụ ISS thấy khoảng 16 lần mặt trời mọc mỗi ngày vì trạm bay rất nhanh quanh Trái Đất."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Which side of Earth is day?\" / \"Does the Sun move, or does Earth spin?\" Với Amy: hát bài ngày và đêm, giả vờ thức dậy và đi ngủ theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Day and night",
+        "q": "Dr Binocs day and night for kids"
+      },
+      {
+        "label": "SciShow Kids: Why is there day and night?",
+        "q": "SciShow Kids why do we have day and night"
+      },
+      {
+        "label": "Crash Course Kids: Earth spins",
+        "q": "Crash Course Kids Earth rotation day night"
+      },
+      {
+        "label": "Bài hát ngày và đêm (cho Amy)",
+        "q": "day and night song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When Earth spins, our side turns towards the Sun and it is day.",
+      "It is dark at night because our side of Earth is away from the Sun.",
+      "My shadow was longer in the evening than at midday."
+    ],
+    "amy": [
+      "Good morning, Sun!",
+      "Good night, Moon!",
+      "Sleep, sleep, sleep."
+    ]
+  },
+  "words": [
+    {
+      "id": "day",
+      "en": "day",
+      "vi": "ban ngày",
+      "pic": "🏙️",
+      "level": "both",
+      "def": "The time when it is light outside.",
+      "ex": "We go to school in the day."
+    },
+    {
+      "id": "night",
+      "en": "night",
+      "vi": "ban đêm",
+      "pic": "🌃",
+      "level": "both",
+      "def": "The time when it is dark outside.",
+      "ex": "We can see stars at night."
+    },
+    {
+      "id": "sun",
+      "en": "Sun",
+      "vi": "Mặt Trời",
+      "pic": "☀️",
+      "level": "both",
+      "def": "The big hot star that gives us light.",
+      "ex": "The Sun is very hot and bright."
+    },
+    {
+      "id": "earth",
+      "en": "Earth",
+      "vi": "Trái Đất",
+      "pic": "🌍",
+      "level": "andy",
+      "def": "The planet we live on.",
+      "ex": "Earth spins all the time."
+    },
+    {
+      "id": "spin",
+      "en": "spin",
+      "vi": "quay tròn",
+      "pic": "🌀",
+      "level": "andy",
+      "def": "Turn round and round fast.",
+      "ex": "I can spin the ball on my finger."
+    },
+    {
+      "id": "rotate",
+      "en": "rotate",
+      "vi": "tự quay quanh trục",
+      "pic": "🔄",
+      "level": "andy",
+      "def": "Turn around a middle line or point.",
+      "ex": "Earth rotates once every day."
+    },
+    {
+      "id": "light",
+      "en": "light",
+      "vi": "ánh sáng; sáng",
+      "pic": "💡",
+      "level": "andy",
+      "def": "It lets us see. The Sun gives us light.",
+      "ex": "The side facing the Sun has light."
+    },
+    {
+      "id": "dark",
+      "en": "dark",
+      "vi": "tối",
+      "pic": "🌑",
+      "level": "andy",
+      "def": "With no light, so it is hard to see.",
+      "ex": "It is dark when the Sun goes down."
+    },
+    {
+      "id": "morning",
+      "en": "morning",
+      "vi": "buổi sáng",
+      "pic": "🌅",
+      "level": "andy",
+      "def": "The first part of the day. The Sun rises.",
+      "ex": "I eat breakfast in the morning."
+    },
+    {
+      "id": "evening",
+      "en": "evening",
+      "vi": "buổi tối, chiều tối",
+      "pic": "🌆",
+      "level": "andy",
+      "def": "The end of the day. The Sun sets.",
+      "ex": "In the evening, the sky turns orange."
+    },
+    {
+      "id": "shadow",
+      "en": "shadow",
+      "vi": "cái bóng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"12\" cy=\"12\" r=\"7\" fill=\"#facc15\"/><rect x=\"0\" y=\"52\" width=\"64\" height=\"12\" fill=\"#bbf7d0\"/><circle cx=\"24\" cy=\"26\" r=\"5\" fill=\"#fcd9b6\"/><path d=\"M24 31 V44 M24 44 L19 52 M24 44 L29 52 M18 36 H30\" stroke=\"#2563eb\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M27 52 L60 58 L60 54 Z\" fill=\"#334155\"/></svg>",
+      "level": "andy",
+      "def": "A dark shape on the ground when something blocks the light.",
+      "ex": "My shadow is long in the evening."
+    },
+    {
+      "id": "moon",
+      "en": "moon",
+      "vi": "Mặt Trăng",
+      "pic": "🌙",
+      "level": "amy",
+      "def": "It shines in the sky at night.",
+      "ex": "Look! The moon!"
+    },
+    {
+      "id": "star",
+      "en": "star",
+      "vi": "ngôi sao",
+      "pic": "⭐",
+      "level": "amy",
+      "def": "A tiny bright light in the night sky.",
+      "ex": "Twinkle, twinkle, little star."
+    },
+    {
+      "id": "sleep",
+      "en": "sleep",
+      "vi": "ngủ",
+      "pic": "😴",
+      "level": "amy",
+      "def": "Close your eyes and rest at night.",
+      "ex": "I sleep in my bed."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Earth spins, day and night",
+      "paras": [
+        "The Sun gives us light. But it can only light one side of Earth.",
+        "Earth is always spinning. It rotates once every 24 hours.",
+        "In the morning, our side turns towards the Sun. It is day. In the evening, our side turns away.",
+        "At night, our side is dark. Then Earth keeps spinning, and morning comes again!"
+      ],
+      "fact": "Science fact: The Sun does not really move across the sky. Earth spins, so the Sun looks like it rises in the east and sets in the west."
+    },
+    "amy": {
+      "title": "Good morning, good night",
+      "paras": [
+        "The Sun is up. It is day!",
+        "The moon is up. It is night!",
+        "I see a star.",
+        "Good night. Sleep, sleep!"
+      ],
+      "fact": "Buổi tối ba mẹ cùng Amy ra cửa sổ nhìn trăng sao và nói \"Good night, Moon!\"; sáng ra kéo rèm và nói \"Good morning, Sun!\" để con nối từ với cảnh thật."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"The Sun shines on one side of the spinning Earth: day side and night side\"><defs><marker id=\"dnA\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 Z\" fill=\"#16a34a\"/></marker></defs><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eff6ff\"/><text x=\"120\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">Earth spins: day and night</text><g stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\"><line x1=\"55\" y1=\"78\" x2=\"55\" y2=\"70\"/><line x1=\"55\" y1=\"162\" x2=\"55\" y2=\"170\"/><line x1=\"13\" y1=\"120\" x2=\"5\" y2=\"120\"/><line x1=\"97\" y1=\"120\" x2=\"105\" y2=\"120\"/><line x1=\"25\" y1=\"90\" x2=\"19\" y2=\"84\"/><line x1=\"85\" y1=\"150\" x2=\"91\" y2=\"156\"/><line x1=\"85\" y1=\"90\" x2=\"91\" y2=\"84\"/><line x1=\"25\" y1=\"150\" x2=\"19\" y2=\"156\"/></g><circle cx=\"55\" cy=\"120\" r=\"34\" fill=\"#facc15\"/><text x=\"55\" y=\"125\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">Sun</text><g stroke=\"#fbbf24\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"><line x1=\"115\" y1=\"100\" x2=\"192\" y2=\"100\"/><line x1=\"115\" y1=\"120\" x2=\"192\" y2=\"120\"/><line x1=\"115\" y1=\"140\" x2=\"192\" y2=\"140\"/></g><text x=\"153\" y=\"90\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#b45309\">sunlight</text><path d=\"M250 70 A50 50 0 0 0 250 170 Z\" fill=\"#fde68a\"/><path d=\"M250 70 A50 50 0 0 1 250 170 Z\" fill=\"#1e3a8a\"/><circle cx=\"250\" cy=\"120\" r=\"50\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"226\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">DAY</text><text x=\"275\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">NIGHT</text><circle cx=\"318\" cy=\"84\" r=\"2.5\" fill=\"#facc15\"/><circle cx=\"326\" cy=\"150\" r=\"2.5\" fill=\"#facc15\"/><circle cx=\"312\" cy=\"170\" r=\"2\" fill=\"#facc15\"/><path d=\"M212 60 Q250 36 288 60\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" marker-end=\"url(#dnA)\"/><text x=\"250\" y=\"32\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">Earth spins</text><text x=\"170\" y=\"198\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" fill=\"#1e3a8a\">Facing the Sun = day · Away from the Sun = night</text><text x=\"170\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">1 spin = 1 day (about 24 hours)</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you spin the ball half a turn, will the Vietnam sticker be in the day or in the night? Guess first!",
+      "Compare: is your shadow longer in the morning or at midday? Why?",
+      "Explain: when it is day in Vietnam, why is it night in America? Because …"
+    ],
+    "amy": [
+      "Where is the Sun? Day or night?",
+      "Point to the moon! When do we sleep?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "day",
+          "night",
+          "sun",
+          "moon",
+          "star",
+          "sleep"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the stars!",
+        "vi": "Chạm vỡ bong bóng có ngôi sao",
+        "target": "star",
+        "others": [
+          "🌙",
+          "☀️",
+          "😴",
+          "🌍",
+          "💡"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "sun",
+          "moon",
+          "star",
+          "sleep"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Day or night?",
+        "vi": "Kéo hình vào giỏ NGÀY hoặc ĐÊM",
+        "cats": [
+          {
+            "id": "day",
+            "label": "day",
+            "pic": "☀️"
+          },
+          {
+            "id": "night",
+            "label": "night",
+            "pic": "🌙"
+          }
+        ],
+        "items": [
+          {
+            "pic": "☀️",
+            "label": "sun",
+            "cat": "day"
+          },
+          {
+            "pic": "🐓",
+            "label": "rooster",
+            "cat": "day"
+          },
+          {
+            "pic": "🌈",
+            "label": "rainbow",
+            "cat": "day"
+          },
+          {
+            "pic": "🌙",
+            "label": "moon",
+            "cat": "night"
+          },
+          {
+            "pic": "⭐",
+            "label": "star",
+            "cat": "night"
+          },
+          {
+            "pic": "🦉",
+            "label": "owl",
+            "cat": "night"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🌅",
+            "say": "Wake up! Stretch your arms!"
+          },
+          {
+            "pic": "☀️",
+            "say": "Make a big Sun with your arms!"
+          },
+          {
+            "pic": "🌀",
+            "say": "Spin around slowly, like Earth!"
+          },
+          {
+            "pic": "⭐",
+            "say": "Twinkle your fingers like stars!"
+          },
+          {
+            "pic": "😴",
+            "say": "Lie down and sleep. Shhh!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "day",
+          "night",
+          "sun",
+          "earth",
+          "spin",
+          "rotate",
+          "light",
+          "dark",
+          "morning",
+          "evening",
+          "shadow"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "One day on Earth",
+        "vi": "Chạm theo đúng thứ tự một ngày trên Trái Đất",
+        "steps": [
+          {
+            "pic": "🌅",
+            "t": "Morning: our side of Earth turns towards the Sun. The Sun rises in the east."
+          },
+          {
+            "pic": "☀️",
+            "t": "Midday: the Sun is high in the sky. Shadows are short."
+          },
+          {
+            "pic": "🌆",
+            "t": "Evening: our side turns away from the Sun. The Sun sets in the west."
+          },
+          {
+            "pic": "🌃",
+            "t": "Night: our side is away from the Sun. It is dark."
+          },
+          {
+            "pic": "🔄",
+            "t": "Earth keeps spinning, and morning comes again."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "We live on the planet ___ .",
+            "a": "Earth"
+          },
+          {
+            "s": "Earth is always moving. It can ___ like a top, round and round.",
+            "a": "spin"
+          },
+          {
+            "s": "The side facing the Sun has ___ .",
+            "a": "light"
+          },
+          {
+            "s": "The side away from the Sun is ___ .",
+            "a": "dark"
+          },
+          {
+            "s": "We see the Sun rise in the ___ .",
+            "a": "morning"
+          },
+          {
+            "s": "My ___ is long when the Sun is low.",
+            "a": "shadow"
+          },
+          {
+            "s": "We can see the stars at ___ .",
+            "a": "night"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Space explorer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Earth spins all the time.",
+            "a": true,
+            "why": "It rotates once about every 24 hours."
+          },
+          {
+            "s": "The Sun moves around Earth every day.",
+            "a": false,
+            "why": "Earth spins, so the Sun only looks like it moves."
+          },
+          {
+            "s": "The Sun lights half of Earth at one time.",
+            "a": true,
+            "why": "The side facing the Sun has day; the other side has night."
+          },
+          {
+            "s": "When it is day in Vietnam, it is day everywhere on Earth.",
+            "a": false,
+            "why": "The other side of Earth, like America, has night."
+          },
+          {
+            "s": "The Sun rises in the east and sets in the west.",
+            "a": true,
+            "why": "That is how it looks because of the way Earth spins."
+          },
+          {
+            "s": "Shadows are longest at midday.",
+            "a": false,
+            "why": "At midday the Sun is high, so shadows are short."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Day or night?",
+        "vi": "Việc này thường xảy ra ban ngày hay ban đêm?",
+        "cats": [
+          {
+            "id": "day",
+            "label": "day",
+            "pic": "☀️"
+          },
+          {
+            "id": "night",
+            "label": "night",
+            "pic": "🌙"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🌻",
+            "label": "sunflowers open",
+            "cat": "day"
+          },
+          {
+            "pic": "🐓",
+            "label": "rooster crows",
+            "cat": "day"
+          },
+          {
+            "pic": "🏫",
+            "label": "go to school",
+            "cat": "day"
+          },
+          {
+            "pic": "🦋",
+            "label": "butterflies fly",
+            "cat": "day"
+          },
+          {
+            "pic": "🦉",
+            "label": "owls hunt",
+            "cat": "night"
+          },
+          {
+            "pic": "🦇",
+            "label": "bats fly",
+            "cat": "night"
+          },
+          {
+            "pic": "⭐",
+            "label": "we see stars",
+            "cat": "night"
+          },
+          {
+            "pic": "🛌",
+            "label": "we sleep",
+            "cat": "night"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "earth",
+          "sun",
+          "spin",
+          "morning",
+          "evening",
+          "shadow"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "day",
+          "night",
+          "spin",
+          "light",
+          "dark",
+          "morning",
+          "evening",
+          "shadow"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Torch and ball Earth: find day and night",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 đèn pin (hoặc đèn điện thoại) làm Mặt Trời",
+      "1 quả bóng nhỏ hoặc quả cam làm Trái Đất",
+      "1 cây xiên que/đũa cắm xuyên quả cam làm trục (ba mẹ cắm giúp) – nếu dùng bóng thì cầm tay",
+      "2 nhãn dán (hoặc băng keo giấy viết chữ): \"Vietnam\" và \"America\"",
+      "1 mẩu giấy nhỏ hình người + băng keo (để xem bóng)",
+      "Phòng tối, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Put the Vietnam sticker on the ball. Put the America sticker on the other side.",
+        "vi": "Dán nhãn \"Vietnam\" lên quả bóng, dán nhãn \"America\" ở phía đối diện."
+      },
+      {
+        "en": "Make the room dark. A parent holds the torch. It is the Sun.",
+        "vi": "Tắt đèn cho phòng tối. Ba/mẹ cầm đèn pin – đó là Mặt Trời."
+      },
+      {
+        "en": "Shine the torch on the ball. Which half is light? Which half is dark?",
+        "vi": "Chiếu đèn vào quả bóng. Nửa nào sáng, nửa nào tối?"
+      },
+      {
+        "en": "Spin the ball slowly. Say when Vietnam has morning, day, evening and night.",
+        "vi": "Quay quả bóng thật chậm. Hô to khi \"Vietnam\" đến buổi sáng, ban ngày, buổi tối, ban đêm."
+      },
+      {
+        "en": "Stop when Vietnam has day. Look: does America have day or night?",
+        "vi": "Dừng lại khi Việt Nam là ban ngày. Nhìn xem: nước Mỹ đang ngày hay đêm?"
+      },
+      {
+        "en": "Extension: tape a paper person on Vietnam. Watch the shadow: long in the morning, short at midday.",
+        "vi": "Mở rộng: dán hình người giấy lên chỗ Việt Nam, quan sát cái bóng: dài lúc sáng/tối, ngắn lúc giữa trưa."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 3 cột \"Lần quay – Đoán (ngày/đêm) – Kết quả\" cho 4 vị trí của nhãn Vietnam. Tính: 1 vòng = 24 giờ, vậy nửa vòng = ? giờ, một phần tư vòng = ? giờ. Bấm đồng hồ xem con quay 1 vòng hết bao nhiêu giây. Nếu trời nắng: đo bóng cây bút cắm đứng ngoài sân lúc 8 giờ sáng và 12 giờ trưa (cm), so sánh lúc nào bóng dài hơn.",
+    "amyExtra": "Amy: cầm quả cam và quay theo anh; khi nhãn ra chỗ sáng con nói \"Good morning!\", vào chỗ tối con nói \"Good night!\" và giả vờ ngủ.",
+    "phrases": [
+      "When the Vietnam sticker faced the torch, it was ___ .",
+      "When it is day in Vietnam, it is ___ in America.",
+      "My shadow was ___ at midday than in the morning."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Không chiếu đèn pin thẳng vào mắt. Ba mẹ tự cắm xiên que vào quả cam và bẻ bớt đầu nhọn; không cho Amy cầm xiên que. Phòng tối: dọn đồ chơi dưới sàn để không vấp ngã. Không bao giờ nhìn thẳng vào Mặt Trời thật.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about day and night.",
+      "The Sun gives light to only one half of Earth.",
+      "Earth spins all the time, and it rotates once every 24 hours.",
+      "When our side turns towards the Sun, it is morning and then day.",
+      "When our side turns away, it is evening and then dark night.",
+      "I made a model with a torch and a ball, and I spun the ball slowly.",
+      "When the Vietnam sticker had day, the America sticker had night.",
+      "My shadow was long in the morning and short at midday.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about day and night.",
+      "This is the Sun. It is day!",
+      "This is the moon. It is night!",
+      "I sleep at night.",
+      "Thank you!"
+    ]
+  },
+  "next": "Tongue: The taste team (Little Doctor) — Cái lưỡi và vị giác: thử nếm khi bịt mũi",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,607 @@
+{
+  "date": "2027-01-25",
+  "dayLabel": "Thứ Hai · 25/01/2027",
+  "strand": "Little Doctor",
+  "topic": "Calm body, calm mind",
+  "topicVi": "Bình tĩnh và hít thở",
+  "session": "1 buổi",
+  "bigQuestion": "How can breathing help us feel calm?",
+  "bigQuestionVi": "Hít thở giúp chúng ta bình tĩnh như thế nào?",
+  "clil": {
+    "content": "Khi căng thẳng (stress), giận hay sợ, cơ thể tiết adrenaline: tim đập nhanh, thở nhanh và nông, vai gồng cứng. Hít vào chậm bằng mũi (phổi và bụng phồng như quả bóng), thở ra thật chậm và dài hơn (đếm đến 6) giúp nhịp tim chậm lại và cơ thể thả lỏng (relax). Chánh niệm (mindful) = chú ý vào hiện tại: con thấy gì, nghe gì, cảm thấy gì. Lọ bình tĩnh: lắc lên, kim tuyến xoay như suy nghĩ rối; ngồi yên thở chậm, kim tuyến lắng xuống như tâm trí bình tĩnh lại. Keo làm nước đặc hơn nên kim tuyến chìm chậm hơn.",
+    "communication": "When I feel stress, my heartbeat is fast. / I breathe in slowly and count to four. / After balloon breathing, my heartbeat was slower than before.",
+    "cognition": "Dự đoán kim tuyến lắng nhanh hơn trong nước thường hay nước có keo; bấm giờ và ghi kết quả; đếm và so sánh nhịp tim sau khi nhảy và sau khi thở chậm; giải thích vì sao thở chậm giúp bình tĩnh.",
+    "culture": "Ông bà Việt Nam hay tập dưỡng sinh, hít thở sâu ở công viên buổi sáng. Ở trường có giờ ngủ trưa yên lặng. Bác sĩ dùng ống nghe để nghe nhịp tim và đếm nhịp thở khi khám. Vận động viên, phi hành gia và bác sĩ phẫu thuật đều tập thở chậm để tập trung (focus) và bình tĩnh."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết và thở theo video. Lần 2 dừng lại hỏi: \"What happens to your heartbeat when you are scared?\" / \"How do you breathe to feel calm?\" Với Amy: nghe bài ngôi sao, mở – nắm bàn tay như ngôi sao theo nhịp thở.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: How do lungs work?",
+        "q": "Dr Binocs how do lungs work"
+      },
+      {
+        "label": "Cosmic Kids: Calm breathing",
+        "q": "Cosmic Kids Yoga breathing exercises calm for kids"
+      },
+      {
+        "label": "SciShow Kids: Your heartbeat",
+        "q": "SciShow Kids heart heartbeat for kids"
+      },
+      {
+        "label": "Bài hát ngôi sao (cho Amy)",
+        "q": "Twinkle Twinkle Little Star Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I feel stress, my heartbeat is fast and I breathe quickly.",
+      "I breathe in slowly because it helps my body relax.",
+      "After balloon breathing, my heartbeat was slower than before."
+    ],
+    "amy": [
+      "Breathe in.",
+      "Breathe out.",
+      "Shh! Quiet."
+    ]
+  },
+  "words": [
+    {
+      "id": "calm",
+      "en": "calm",
+      "vi": "bình tĩnh",
+      "pic": "😌",
+      "level": "both",
+      "def": "Quiet and relaxed. Not angry or worried.",
+      "ex": "I feel calm after balloon breathing."
+    },
+    {
+      "id": "breathe",
+      "en": "breathe",
+      "vi": "hít thở",
+      "pic": "🌬️",
+      "level": "both",
+      "def": "Take air into your body and let it out.",
+      "ex": "Breathe in through your nose."
+    },
+    {
+      "id": "quiet",
+      "en": "quiet",
+      "vi": "yên lặng",
+      "pic": "🤫",
+      "level": "both",
+      "def": "With very little or no sound.",
+      "ex": "Sit in a quiet place and listen."
+    },
+    {
+      "id": "slowly",
+      "en": "slowly",
+      "vi": "một cách chậm rãi",
+      "pic": "🐢",
+      "level": "andy",
+      "def": "Not fast.",
+      "ex": "Breathe out slowly and count to six."
+    },
+    {
+      "id": "relax",
+      "en": "relax",
+      "vi": "thả lỏng, thư giãn",
+      "pic": "🛋️",
+      "level": "andy",
+      "def": "Let your body go soft and rest.",
+      "ex": "Drop your shoulders and relax."
+    },
+    {
+      "id": "heartbeat",
+      "en": "heartbeat",
+      "vi": "nhịp tim",
+      "pic": "💓",
+      "level": "andy",
+      "def": "The sound and push of your heart working.",
+      "ex": "My heartbeat was fast after jumping."
+    },
+    {
+      "id": "stress",
+      "en": "stress",
+      "vi": "căng thẳng",
+      "pic": "😫",
+      "level": "andy",
+      "def": "A worried, tight feeling in your body and mind.",
+      "ex": "Breathing slowly helps when I feel stress."
+    },
+    {
+      "id": "mindful",
+      "en": "mindful",
+      "vi": "chánh niệm (chú tâm vào hiện tại)",
+      "pic": "🧘",
+      "level": "andy",
+      "def": "Thinking about now: what you see, hear and feel.",
+      "ex": "Be mindful and listen to the sounds around you."
+    },
+    {
+      "id": "count",
+      "en": "count",
+      "vi": "đếm",
+      "pic": "🔢",
+      "level": "andy",
+      "def": "Say numbers in order: 1, 2, 3 …",
+      "ex": "Count to four when you breathe in."
+    },
+    {
+      "id": "focus",
+      "en": "focus",
+      "vi": "tập trung",
+      "pic": "🎯",
+      "level": "andy",
+      "def": "Look and think about one thing only.",
+      "ex": "Focus on the glitter in the jar."
+    },
+    {
+      "id": "lungs",
+      "en": "lungs",
+      "vi": "phổi",
+      "pic": "🫁",
+      "level": "andy",
+      "def": "Two soft bags in your chest. They fill with air.",
+      "ex": "My lungs fill with air like a balloon."
+    },
+    {
+      "id": "balloon",
+      "en": "balloon",
+      "vi": "quả bóng bay",
+      "pic": "🎈",
+      "level": "amy",
+      "def": "A soft toy you fill with air.",
+      "ex": "My tummy is a big balloon!"
+    },
+    {
+      "id": "star",
+      "en": "star",
+      "vi": "ngôi sao",
+      "pic": "⭐",
+      "level": "amy",
+      "def": "It shines in the sky at night.",
+      "ex": "Open your hand like a star."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Breathe like a balloon",
+      "paras": [
+        "When we feel stress, our body changes. Our heartbeat gets fast and we breathe quickly.",
+        "Slow breathing helps us feel calm. Breathe in slowly through your nose. Your lungs fill with air like a balloon.",
+        "Then breathe out slowly and count to six. Do it five times. Your heartbeat slows down and your body can relax.",
+        "Being mindful means you focus on now: what you can see, hear and feel. Sit quietly and listen. Now you are calm!"
+      ],
+      "fact": "Doctor fact: When you rest, a 7-year-old's heart beats about 70–110 times a minute. Breathing out slowly can make your heart beat a little slower."
+    },
+    "amy": {
+      "title": "My tummy balloon",
+      "paras": [
+        "Smell the flower. Breathe in.",
+        "My tummy is a big balloon!",
+        "Breathe out. Shhh.",
+        "Quiet. I am calm."
+      ],
+      "fact": "Ba mẹ cho Amy nằm, đặt 1 con thú bông lên bụng: hít vào thì thú bông đi lên, thở ra thì đi xuống. Dùng cách này mỗi tối trước khi ngủ hoặc khi con khóc, giận."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Balloon breathing: breathe in for 4, breathe out slowly for 6; heartbeat goes from fast to slow\"><defs><marker id=\"ah2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 Z\" fill=\"#64748b\"/></marker></defs><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eef2ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#312e81\">Balloon breathing calms your body</text><circle cx=\"90\" cy=\"76\" r=\"34\" fill=\"#60a5fa\"/><path d=\"M86 110 L94 110 L90 116 Z\" fill=\"#2563eb\"/><path d=\"M90 116 Q86 122 90 126\" stroke=\"#475569\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"90\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">Breathe in: 1, 2, 3, 4</text><text x=\"90\" y=\"153\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">(tummy gets big)</text><circle cx=\"250\" cy=\"88\" r=\"18\" fill=\"#93c5fd\"/><path d=\"M247 106 L253 106 L250 111 Z\" fill=\"#2563eb\"/><path d=\"M250 111 Q247 117 250 121\" stroke=\"#475569\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"250\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">Breathe out slowly: 1 … 6</text><text x=\"250\" y=\"153\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">(tummy gets small)</text><path d=\"M132 86 H224\" stroke=\"#64748b\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#ah2)\"/><text x=\"178\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#475569\">repeat 5 times</text><line x1=\"20\" y1=\"164\" x2=\"320\" y2=\"164\" stroke=\"#c7d2fe\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"186\" r=\"6\" fill=\"#ef4444\"/><circle cx=\"42\" cy=\"186\" r=\"6\" fill=\"#ef4444\"/><path d=\"M24.5 189 L36 202 L47.5 189 Z\" fill=\"#ef4444\"/><polyline points=\"56,192 66,192 71,176 78,206 84,192 94,192 99,176 106,206 112,192 122,192 127,176 134,206 140,192 150,192\" stroke=\"#dc2626\" stroke-width=\"2\" fill=\"none\"/><text x=\"95\" y=\"223\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#991b1b\">stressed: fast heartbeat</text><circle cx=\"190\" cy=\"186\" r=\"6\" fill=\"#22c55e\"/><circle cx=\"202\" cy=\"186\" r=\"6\" fill=\"#22c55e\"/><path d=\"M184.5 189 L196 202 L207.5 189 Z\" fill=\"#22c55e\"/><path d=\"M216 192 Q234 180 252 192 T288 192 T324 192\" stroke=\"#16a34a\" stroke-width=\"2\" fill=\"none\"/><text x=\"268\" y=\"223\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">calm: slower heartbeat</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: in which jar will the glitter settle faster – water only, or water with glue? Guess first!",
+      "Compare: count your heartbeat after 30 jumps and after balloon breathing. Which is faster? By how many beats?",
+      "Explain: why does slow breathing help when you feel angry or worried? Because …"
+    ],
+    "amy": [
+      "Make your tummy a big balloon! Breathe in!",
+      "Shh! Can you be quiet like a little mouse?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "breathe",
+          "balloon",
+          "calm",
+          "quiet",
+          "star"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the balloons!",
+        "vi": "Chạm vỡ bong bóng có quả bóng bay",
+        "target": "balloon",
+        "others": [
+          "⭐",
+          "🌸",
+          "🐢",
+          "🌙",
+          "☁️"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "balloon",
+          "star",
+          "quiet",
+          "calm"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Loud or quiet?",
+        "vi": "Kéo hình vào giỏ ỒN hoặc YÊN LẶNG",
+        "cats": [
+          {
+            "id": "loud",
+            "label": "loud",
+            "pic": "📢"
+          },
+          {
+            "id": "quiet",
+            "label": "quiet",
+            "pic": "🤫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🥁",
+            "label": "drum",
+            "cat": "loud"
+          },
+          {
+            "pic": "🦁",
+            "label": "lion",
+            "cat": "loud"
+          },
+          {
+            "pic": "🚒",
+            "label": "fire engine",
+            "cat": "loud"
+          },
+          {
+            "pic": "😴",
+            "label": "sleeping baby",
+            "cat": "quiet"
+          },
+          {
+            "pic": "🐌",
+            "label": "snail",
+            "cat": "quiet"
+          },
+          {
+            "pic": "📖",
+            "label": "book",
+            "cat": "quiet"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🌸",
+            "say": "Smell the flower. Breathe in!"
+          },
+          {
+            "pic": "🌬️",
+            "say": "Blow slowly. Breathe out!"
+          },
+          {
+            "pic": "🎈",
+            "say": "Hands on your tummy. Make a big balloon!"
+          },
+          {
+            "pic": "⭐",
+            "say": "Open your hand like a star. Close it. Open it."
+          },
+          {
+            "pic": "🤫",
+            "say": "Finger on your lips. Shhh!"
+          },
+          {
+            "pic": "😌",
+            "say": "Lie down. Be calm and still."
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "calm",
+          "breathe",
+          "quiet",
+          "slowly",
+          "relax",
+          "heartbeat",
+          "stress",
+          "mindful",
+          "count",
+          "focus",
+          "lungs"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a calm-down jar",
+        "vi": "Chạm theo đúng thứ tự làm lọ bình tĩnh",
+        "steps": [
+          {
+            "pic": "🫙",
+            "t": "Fill a plastic bottle with warm water."
+          },
+          {
+            "pic": "🧴",
+            "t": "Add two spoons of clear glue and mix."
+          },
+          {
+            "pic": "✨",
+            "t": "Add glitter and one drop of food colouring."
+          },
+          {
+            "pic": "🔒",
+            "t": "A grown-up closes the lid tightly."
+          },
+          {
+            "pic": "🔄",
+            "t": "Shake the jar."
+          },
+          {
+            "pic": "🌬️",
+            "t": "Breathe slowly and watch the glitter settle."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Breathe in ___ through your nose.",
+            "a": "slowly"
+          },
+          {
+            "s": "My ___ fill with air like a balloon.",
+            "a": "lungs"
+          },
+          {
+            "s": "After jumping, my ___ was fast.",
+            "a": "heartbeat"
+          },
+          {
+            "s": "Shh! Please be ___ .",
+            "a": "quiet"
+          },
+          {
+            "s": "Breathe out and ___ to six.",
+            "a": "count"
+          },
+          {
+            "s": "Slow breathing helps me feel ___ .",
+            "a": "calm"
+          },
+          {
+            "s": "Look at the glitter and ___ on it.",
+            "a": "focus"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "When you feel stress, your heartbeat gets faster.",
+            "a": true,
+            "why": "Your body makes adrenaline, so your heart works faster."
+          },
+          {
+            "s": "Breathing out slowly can help you relax.",
+            "a": true,
+            "why": "Long, slow breaths help your heart and body slow down."
+          },
+          {
+            "s": "Your lungs fill with air when you breathe out.",
+            "a": false,
+            "why": "They fill with air when you breathe in."
+          },
+          {
+            "s": "Glitter settles faster in thick, gluey water.",
+            "a": false,
+            "why": "Glue makes the water thicker, so the glitter sinks more slowly."
+          },
+          {
+            "s": "Being mindful means thinking about tomorrow all the time.",
+            "a": false,
+            "why": "Being mindful means thinking about now."
+          },
+          {
+            "s": "Counting slowly can help you focus.",
+            "a": true,
+            "why": "Your mind thinks about the numbers, not the worry."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Calm or stressed?",
+        "vi": "Đây là cơ thể BÌNH TĨNH hay CĂNG THẲNG?",
+        "cats": [
+          {
+            "id": "calm",
+            "label": "calm",
+            "pic": "😌"
+          },
+          {
+            "id": "stress",
+            "label": "stressed",
+            "pic": "😫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐢",
+            "label": "slow breathing",
+            "cat": "calm"
+          },
+          {
+            "pic": "🧘",
+            "label": "soft shoulders",
+            "cat": "calm"
+          },
+          {
+            "pic": "🤫",
+            "label": "quiet voice",
+            "cat": "calm"
+          },
+          {
+            "pic": "💤",
+            "label": "slow heartbeat",
+            "cat": "calm"
+          },
+          {
+            "pic": "💓",
+            "label": "fast heartbeat",
+            "cat": "stress"
+          },
+          {
+            "pic": "📢",
+            "label": "shouting",
+            "cat": "stress"
+          },
+          {
+            "pic": "✊",
+            "label": "tight fists",
+            "cat": "stress"
+          },
+          {
+            "pic": "💨",
+            "label": "quick breathing",
+            "cat": "stress"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "breathe",
+          "heartbeat",
+          "lungs",
+          "mindful",
+          "focus",
+          "slowly"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "calm",
+          "quiet",
+          "slowly",
+          "relax",
+          "count",
+          "focus",
+          "lungs",
+          "stress"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Calm-down jar and balloon breathing",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30 phút",
+    "materials": [
+      "2 chai/lọ nhựa trong có nắp (không dùng lọ thủy tinh)",
+      "Nước ấm",
+      "Keo dán trong (keo sữa trong) hoặc vài thìa dầu ăn",
+      "Nhũ kim tuyến, 1 giọt màu thực phẩm",
+      "Băng keo hoặc keo để người lớn dán chặt nắp",
+      "1 quả bóng bay (người lớn thổi)",
+      "Đồng hồ bấm giờ (điện thoại), giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Fill two plastic bottles with warm water.",
+        "vi": "Đổ nước ấm vào 2 chai nhựa."
+      },
+      {
+        "en": "Bottle 1: water only. Bottle 2: add two big spoons of clear glue and mix.",
+        "vi": "Chai 1: chỉ có nước. Chai 2: thêm 2 thìa to keo trong và khuấy đều."
+      },
+      {
+        "en": "Add glitter to both bottles. A grown-up closes the lids tightly with tape.",
+        "vi": "Cho kim tuyến vào cả 2 chai. Người lớn đóng và dán chặt nắp."
+      },
+      {
+        "en": "Predict, then shake both bottles. Time how long the glitter takes to settle.",
+        "vi": "Đoán trước, rồi lắc cả 2 chai, bấm giờ đến khi kim tuyến lắng hết."
+      },
+      {
+        "en": "Balloon breathing: watch Mum blow up a balloon, then let the air out slowly. Breathe in for 4, out for 6.",
+        "vi": "Thở bóng bay: xem mẹ thổi bóng rồi xả hơi từ từ. Con hít vào đếm 4, thở ra đếm 6."
+      },
+      {
+        "en": "Shake your calm-down jar and breathe slowly until the glitter settles.",
+        "vi": "Lắc lọ bình tĩnh và thở chậm đến khi kim tuyến lắng xuống."
+      }
+    ],
+    "andyExtra": "Andy: (1) Ghi bảng thời gian kim tuyến lắng: chai nước thường – chai có keo (giây), thử 2 lần mỗi chai, chai nào chậm hơn bao nhiêu giây? (2) Đo nhịp tim: đặt 2 ngón tay lên cổ tay, đếm nhịp trong 15 giây rồi nhân 4. Đo 3 lần: lúc ngồi yên, sau 30 cái nhảy, sau 1 phút thở bóng bay. Vẽ biểu đồ cột 3 cột.",
+    "amyExtra": "Amy: lắc lọ và nhìn kim tuyến rơi như \"sao rơi\"; nằm thở với thú bông trên bụng; nói \"Breathe in – breathe out\" cùng mẹ.",
+    "phrases": [
+      "The glitter in the water-only bottle settled in ___ seconds.",
+      "After 30 jumps, my heartbeat was ___ beats a minute.",
+      "After balloon breathing, I felt ___ ."
+    ],
+    "safety": "Dùng chai nhựa, không dùng lọ thủy tinh. Người lớn dán chặt nắp để kim tuyến không dính vào mắt, miệng. Chỉ người lớn thổi bóng bay; bóng vỡ phải nhặt bỏ ngay vì mảnh bóng có thể gây hóc cho Amy. Khi tập thở, nếu thấy chóng mặt thì dừng lại và thở bình thường. Nhảy 30 cái trên sàn rộng, không trơn.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about how to keep my body and mind calm.",
+      "When I feel stress, my heartbeat is fast and I breathe quickly.",
+      "Slow breathing helps my body relax.",
+      "I breathe in slowly for four, and my lungs fill with air like a balloon.",
+      "Then I breathe out slowly and count to six.",
+      "I made a calm-down jar with water, glue and glitter.",
+      "The glitter settled more slowly in the gluey water than in plain water.",
+      "After balloon breathing, my heartbeat was slower than after jumping, and I could focus again.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about breathing.",
+      "My tummy is a balloon.",
+      "Breathe in. Breathe out.",
+      "Shh. I am calm.",
+      "Thank you!"
+    ]
+  },
+  "next": "Review day 5: Science show (Review & Science Show) — ngày ôn tập 5: trình diễn khoa học",
+  "plan": [],
+  "log": []
+}

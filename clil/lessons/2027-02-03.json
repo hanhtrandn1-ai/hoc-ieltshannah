@@ -1,0 +1,616 @@
+{
+  "date": "2027-02-03",
+  "dayLabel": "Thứ Tư · 03/02/2027",
+  "strand": "Little Doctor",
+  "topic": "Medicines: Safe or not safe?",
+  "topicVi": "Thuốc: an toàn hay không an toàn?",
+  "session": "1 buổi",
+  "bigQuestion": "Why must only adults give us medicine?",
+  "bigQuestionVi": "Vì sao chỉ người lớn mới được cho chúng ta uống thuốc?",
+  "clil": {
+    "content": "Thuốc giúp cơ thể khỏi bệnh khi được dùng đúng thuốc, đúng liều (dose), đúng lúc. Liều thuốc của trẻ em do bác sĩ tính theo tuổi và cân nặng, nên khác liều người lớn. Uống quá liều hoặc uống nhầm thuốc của người khác có thể gây ngộ độc (poison). Thuốc viên và siro có thể trông giống kẹo nhưng KHÔNG phải kẹo. Nhãn (label) ghi tên thuốc, liều dùng, hạn sử dụng – người lớn đọc nhãn và đo liều bằng cốc/muỗng chia vạch. Quy tắc cho trẻ: không tự lấy thuốc, không ăn thứ lạ, luôn hỏi người lớn. Chất tẩy rửa, pin cúc áo cũng nguy hiểm.",
+    "communication": "Only an adult can give me medicine because the dose must be right. / Pills look like sweets, but they are not sweets. / I must ask an adult before I take anything.",
+    "cognition": "Phân loại đồ vật an toàn / phải hỏi người lớn; giải thích vì sao liều trẻ em khác liều người lớn; sắp xếp các bước từ lúc bị ốm đến lúc uống thuốc; so sánh kẹo và thuốc (giống nhau ở đâu, khác nhau ở đâu); thống kê kết quả phân loại bằng biểu đồ cột.",
+    "culture": "Ở Việt Nam, nhà thuốc thường có biển chữ thập xanh lá. Nhiều nhà có tủ thuốc gia đình – nên đặt trên cao, có khóa, xa tầm tay trẻ. Ông bà đôi khi chia thuốc của mình cho cháu – điều này không an toàn; mỗi người cần thuốc và liều riêng do bác sĩ kê."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Is it a sweet or medicine?\" / \"Who can give you medicine?\" Với Amy: hát bài \"No, no\" và lắc đầu khi thấy thuốc.",
+    "searches": [
+      {
+        "label": "Medicine safety for kids",
+        "q": "medicine safety for kids video"
+      },
+      {
+        "label": "Peekaboo Kidz / Dr. Binocs: How medicine works",
+        "q": "Dr Binocs how do medicines work"
+      },
+      {
+        "label": "Sesame Street: Medicine safety",
+        "q": "Sesame Street medicine safety"
+      },
+      {
+        "label": "Bài hát \"No, no\" (cho Amy)",
+        "q": "No No song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Only an adult can give me medicine because the dose must be right.",
+      "Pills look like sweets, but they are not sweets.",
+      "When I felt sick, Mum took me to the doctor."
+    ],
+    "amy": [
+      "No, no!",
+      "Ask Mummy!",
+      "One spoon."
+    ]
+  },
+  "words": [
+    {
+      "id": "medicine",
+      "en": "medicine",
+      "vi": "thuốc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"22\" y=\"6\" width=\"20\" height=\"10\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"16\" y=\"16\" width=\"32\" height=\"42\" rx=\"6\" fill=\"#f59e0b\"/><rect x=\"20\" y=\"26\" width=\"24\" height=\"22\" rx=\"2\" fill=\"#ffffff\"/><rect x=\"29\" y=\"29\" width=\"6\" height=\"16\" fill=\"#16a34a\"/><rect x=\"24\" y=\"34\" width=\"16\" height=\"6\" fill=\"#16a34a\"/></svg>",
+      "level": "both",
+      "ex": "Only an adult can give me medicine.",
+      "def": "Something a doctor gives you to make you better when you are sick."
+    },
+    {
+      "id": "pill",
+      "en": "pill",
+      "vi": "viên thuốc",
+      "pic": "💊",
+      "level": "andy",
+      "ex": "Pills can look like sweets, but they are not sweets.",
+      "def": "A small, hard piece of medicine that you swallow."
+    },
+    {
+      "id": "syrup",
+      "en": "syrup",
+      "vi": "siro thuốc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"12\" y=\"6\" width=\"16\" height=\"8\" rx=\"2\" fill=\"#1e3a8a\"/><rect x=\"8\" y=\"14\" width=\"24\" height=\"44\" rx=\"5\" fill=\"#fecaca\" stroke=\"#991b1b\" stroke-width=\"2\"/><rect x=\"10\" y=\"28\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#dc2626\"/><ellipse cx=\"48\" cy=\"46\" rx=\"9\" ry=\"6\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"2\"/><ellipse cx=\"48\" cy=\"46\" rx=\"6\" ry=\"3.5\" fill=\"#dc2626\"/><rect x=\"46\" y=\"14\" width=\"4\" height=\"27\" rx=\"2\" fill=\"#94a3b8\"/></svg>",
+      "level": "andy",
+      "ex": "Mum gave me cough syrup on a spoon.",
+      "def": "Medicine that is a sweet liquid."
+    },
+    {
+      "id": "dose",
+      "en": "dose",
+      "vi": "liều lượng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M16 12 L48 12 L44 58 L20 58 Z\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2.5\"/><path d=\"M18 36 L46 36 L44 58 L20 58 Z\" fill=\"#f87171\"/><path d=\"M32 20 H46 M34 28 H46 M36 36 H45 M38 44 H44\" stroke=\"#0369a1\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "The dose for me is 5 ml, two times a day.",
+      "def": "How much medicine you should take, and when."
+    },
+    {
+      "id": "label",
+      "en": "label",
+      "vi": "nhãn (trên hộp/chai)",
+      "pic": "🏷️",
+      "level": "andy",
+      "ex": "The label tells the adult the right dose.",
+      "def": "Words on a bottle or box that tell you about what is inside."
+    },
+    {
+      "id": "adult",
+      "en": "adult",
+      "vi": "người lớn",
+      "pic": "🧑",
+      "level": "both",
+      "ex": "Always ask an adult before you take medicine.",
+      "def": "A grown-up person, like Mum, Dad or a teacher."
+    },
+    {
+      "id": "safe",
+      "en": "safe",
+      "vi": "an toàn",
+      "pic": "✅",
+      "level": "andy",
+      "ex": "Medicine is safe only when an adult gives the right dose.",
+      "def": "Not dangerous."
+    },
+    {
+      "id": "poison",
+      "en": "poison",
+      "vi": "chất độc",
+      "pic": "☠️",
+      "level": "andy",
+      "ex": "Too much medicine can be like poison.",
+      "def": "Something that makes you very sick if you eat or drink it."
+    },
+    {
+      "id": "doctor",
+      "en": "doctor",
+      "vi": "bác sĩ",
+      "pic": "👩‍⚕️",
+      "level": "andy",
+      "ex": "The doctor told us which medicine to take.",
+      "def": "A person who helps sick people get better."
+    },
+    {
+      "id": "pharmacy",
+      "en": "pharmacy",
+      "vi": "nhà thuốc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"4\" width=\"56\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"3\"/><rect x=\"25\" y=\"12\" width=\"14\" height=\"40\" rx=\"2\" fill=\"#16a34a\"/><rect x=\"12\" y=\"25\" width=\"40\" height=\"14\" rx=\"2\" fill=\"#16a34a\"/></svg>",
+      "level": "andy",
+      "ex": "The pharmacy has a green cross.",
+      "def": "A shop where people buy medicine."
+    },
+    {
+      "id": "sick",
+      "en": "sick",
+      "vi": "bị ốm",
+      "pic": "🤒",
+      "level": "both",
+      "ex": "I feel sick. I have a fever.",
+      "def": "Not well. Your body does not feel good."
+    },
+    {
+      "id": "sweet",
+      "en": "sweet",
+      "vi": "kẹo",
+      "pic": "🍬",
+      "level": "amy",
+      "ex": "A sweet is not medicine.",
+      "def": "A small sugary food. Yummy!"
+    },
+    {
+      "id": "spoon",
+      "en": "spoon",
+      "vi": "cái muỗng",
+      "pic": "🥄",
+      "level": "amy",
+      "ex": "One spoon, please.",
+      "def": "We eat soup and take syrup with it."
+    },
+    {
+      "id": "no",
+      "en": "no",
+      "vi": "không",
+      "pic": "🙅",
+      "level": "amy",
+      "ex": "No, no! Ask Mummy!",
+      "def": "We say it when we do not do something."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Medicine is not candy",
+      "paras": [
+        "When we are sick, a doctor can tell us to take medicine. It can be a pill or a syrup.",
+        "Some pills look like sweets, but they are not sweets. Too much medicine can be poison!",
+        "The label tells an adult the right dose. The adult measures it with a spoon or a cup.",
+        "So never take medicine alone. Always ask an adult. Then medicine is safe."
+      ],
+      "fact": "Doctor fact: A child's dose is worked out by age and body weight, so a child must never take an adult's medicine."
+    },
+    "amy": {
+      "title": "No, no!",
+      "paras": [
+        "This is medicine.",
+        "It is not a sweet.",
+        "No, no! Ask Mummy!",
+        "Mummy gives one spoon."
+      ],
+      "fact": "Dạy Amy quy tắc một câu: thấy thuốc hay chai lạ thì \"No, no! Ask Mummy!\" – không chạm, đi gọi người lớn. Ba mẹ tránh gọi thuốc là \"kẹo\" khi dỗ con uống thuốc."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A medicine bottle with a label, a measuring cup for the dose, and five medicine rules\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdfa\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#115e59\">Medicine: safe only with an adult</text><rect x=\"24\" y=\"46\" width=\"34\" height=\"16\" rx=\"3\" fill=\"#ef4444\"/><rect x=\"16\" y=\"62\" width=\"50\" height=\"108\" rx=\"8\" fill=\"#f59e0b\"/><rect x=\"21\" y=\"88\" width=\"40\" height=\"52\" rx=\"3\" fill=\"#ffffff\" stroke=\"#92400e\" stroke-width=\"1.5\"/><rect x=\"36\" y=\"94\" width=\"10\" height=\"24\" fill=\"#16a34a\"/><rect x=\"29\" y=\"101\" width=\"24\" height=\"10\" fill=\"#16a34a\"/><rect x=\"26\" y=\"124\" width=\"30\" height=\"3\" fill=\"#94a3b8\"/><rect x=\"26\" y=\"131\" width=\"22\" height=\"3\" fill=\"#94a3b8\"/><path d=\"M62 108 H80\" stroke=\"#334155\" stroke-width=\"2\" fill=\"none\"/><text x=\"84\" y=\"104\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">label</text><text x=\"84\" y=\"118\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">name, dose</text><path d=\"M90 140 L124 140 L120 180 L94 180 Z\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><path d=\"M92 160 L122 160 L120 180 L94 180 Z\" fill=\"#f87171\"/><path d=\"M110 150 H122 M112 160 H122 M114 170 H121\" stroke=\"#0369a1\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"130\" y=\"164\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">5 ml</text><text x=\"88\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">dose = how much</text><text x=\"88\" y=\"214\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">the adult measures it</text><rect x=\"176\" y=\"36\" width=\"154\" height=\"184\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"253\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#166534\">Medicine rules</text><text x=\"184\" y=\"80\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0f172a\">1. Only adults give it.</text><text x=\"184\" y=\"102\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0f172a\">2. Read the label.</text><text x=\"184\" y=\"124\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0f172a\">3. Take the right dose.</text><text x=\"184\" y=\"146\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0f172a\">4. Medicine is not candy!</text><text x=\"184\" y=\"168\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0f172a\">5. Never take other</text><text x=\"184\" y=\"182\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0f172a\">    people's medicine.</text><text x=\"253\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#dc2626\">Ask an adult!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: you find some colourful pills on the table. What will you do? Why?",
+      "Compare: how are pills and sweets the same? How are they different?",
+      "Explain: why can't you take your grandpa's medicine when you feel sick? Because …"
+    ],
+    "amy": [
+      "Sweet or medicine? Point!",
+      "Who gives you medicine? Mummy or you?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "medicine",
+          "adult",
+          "sweet",
+          "spoon",
+          "no",
+          "sick"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the spoons!",
+        "vi": "Chạm vỡ bong bóng có cái muỗng",
+        "target": "spoon",
+        "others": [
+          "🍬",
+          "🍎",
+          "🧸",
+          "🥛",
+          "🍌"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "medicine",
+          "sweet",
+          "spoon",
+          "adult"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Eat it or ask an adult?",
+        "vi": "Kéo hình vào giỏ ĂN ĐƯỢC hoặc HỎI NGƯỜI LỚN",
+        "cats": [
+          {
+            "id": "ok",
+            "label": "OK to eat",
+            "pic": "😋"
+          },
+          {
+            "id": "ask",
+            "label": "No! Ask an adult",
+            "pic": "🙅"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "ok"
+          },
+          {
+            "pic": "🍌",
+            "label": "banana",
+            "cat": "ok"
+          },
+          {
+            "pic": "🍞",
+            "label": "bread",
+            "cat": "ok"
+          },
+          {
+            "pic": "💊",
+            "label": "pills",
+            "cat": "ask"
+          },
+          {
+            "pic": "🧴",
+            "label": "cleaning spray",
+            "cat": "ask"
+          },
+          {
+            "pic": "🔋",
+            "label": "battery",
+            "cat": "ask"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🙅",
+            "say": "Medicine? Shake your head! No, no!"
+          },
+          {
+            "pic": "🧑",
+            "say": "Walk to Mummy and say \"Ask Mummy!\""
+          },
+          {
+            "pic": "🧼",
+            "say": "Wash your hands! Rub, rub, rub!"
+          },
+          {
+            "pic": "👄",
+            "say": "Open your mouth. Aaah! Like at the doctor."
+          },
+          {
+            "pic": "🥄",
+            "say": "Hold a spoon. One spoon!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "medicine",
+          "pill",
+          "syrup",
+          "dose",
+          "label",
+          "adult",
+          "safe",
+          "poison",
+          "doctor",
+          "pharmacy",
+          "sick"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "From sick to better",
+        "vi": "Chạm theo đúng thứ tự: từ lúc ốm đến lúc uống thuốc",
+        "steps": [
+          {
+            "pic": "🤒",
+            "t": "I feel sick and I tell an adult."
+          },
+          {
+            "pic": "👩‍⚕️",
+            "t": "The adult takes me to the doctor."
+          },
+          {
+            "pic": "🩺",
+            "t": "The doctor checks me and chooses the medicine."
+          },
+          {
+            "pic": "🏪",
+            "t": "The adult buys the medicine at the pharmacy."
+          },
+          {
+            "pic": "🏷️",
+            "t": "The adult reads the label and measures the dose."
+          },
+          {
+            "pic": "🛌",
+            "t": "I take the medicine, drink water and rest."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Only an ___ can give me medicine.",
+            "a": "adult"
+          },
+          {
+            "s": "A ___ can look like a sweet.",
+            "a": "pill"
+          },
+          {
+            "s": "Cough ___ is a sweet liquid medicine.",
+            "a": "syrup"
+          },
+          {
+            "s": "The ___ tells you how much medicine to take.",
+            "a": "dose"
+          },
+          {
+            "s": "Read the ___ on the bottle.",
+            "a": "label"
+          },
+          {
+            "s": "We buy medicine at the ___ .",
+            "a": "pharmacy"
+          },
+          {
+            "s": "Too much medicine can be ___ .",
+            "a": "poison"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Medicine safety check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Pills are sweets.",
+            "a": false,
+            "why": "Some pills look like sweets, but they are medicine."
+          },
+          {
+            "s": "Only an adult should give you medicine.",
+            "a": true,
+            "why": "An adult can read the label and give the right dose."
+          },
+          {
+            "s": "More medicine makes you better faster.",
+            "a": false,
+            "why": "Too much medicine can make you very sick. The dose must be right."
+          },
+          {
+            "s": "You can take your friend's medicine if you feel sick too.",
+            "a": false,
+            "why": "The doctor chooses medicine and the dose for each person."
+          },
+          {
+            "s": "The label tells us the name and the dose.",
+            "a": true,
+            "why": "Adults read it before they give the medicine."
+          },
+          {
+            "s": "A child's dose can be different from an adult's dose.",
+            "a": true,
+            "why": "Doctors think about age and body weight."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "OK for me or ask an adult?",
+        "vi": "Con tự dùng được hay phải hỏi người lớn?",
+        "cats": [
+          {
+            "id": "ok",
+            "label": "OK for me",
+            "pic": "👍"
+          },
+          {
+            "id": "ask",
+            "label": "Ask an adult!",
+            "pic": "🧑"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍎",
+            "label": "an apple",
+            "cat": "ok"
+          },
+          {
+            "pic": "🥛",
+            "label": "a glass of milk",
+            "cat": "ok"
+          },
+          {
+            "pic": "🪥",
+            "label": "my toothbrush",
+            "cat": "ok"
+          },
+          {
+            "pic": "📚",
+            "label": "a book",
+            "cat": "ok"
+          },
+          {
+            "pic": "💊",
+            "label": "pills on the table",
+            "cat": "ask"
+          },
+          {
+            "pic": "🧴",
+            "label": "cleaning spray",
+            "cat": "ask"
+          },
+          {
+            "pic": "🔋",
+            "label": "a small battery",
+            "cat": "ask"
+          },
+          {
+            "pic": "🍶",
+            "label": "a bottle with no label",
+            "cat": "ask"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "pill",
+          "syrup",
+          "dose",
+          "label",
+          "poison",
+          "pharmacy"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "pill",
+          "dose",
+          "safe",
+          "sick",
+          "label",
+          "adult",
+          "doctor",
+          "medicine"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Safe or not safe? Sorting cards and an \"Ask an adult\" poster",
+    "kind": "Làm thủ công",
+    "time": "25–30 phút",
+    "materials": [
+      "2 tờ giấy A4 (1 tờ làm poster, 1 tờ cắt thẻ)",
+      "Bút chì, bút màu",
+      "Kéo trẻ em",
+      "Ảnh in hoặc tự vẽ: táo, sữa, bàn chải, sách, vỉ thuốc, chai siro, chai nước tẩy, viên pin",
+      "1 cốc hoặc muỗng đong chia vạch sạch (của bếp) và nước lọc",
+      "Thước kẻ"
+    ],
+    "steps": [
+      {
+        "en": "Cut a paper into 8 cards. Draw one thing on each card.",
+        "vi": "Cắt giấy thành 8 thẻ, mỗi thẻ vẽ một đồ vật."
+      },
+      {
+        "en": "Make two piles: \"OK for me\" and \"Ask an adult!\".",
+        "vi": "Chia thành 2 nhóm: \"Con tự dùng được\" và \"Hỏi người lớn!\"."
+      },
+      {
+        "en": "Explain each card: \"I must ask an adult because …\"",
+        "vi": "Giải thích từng thẻ: \"Con phải hỏi người lớn vì …\""
+      },
+      {
+        "en": "Make a poster: write \"ASK AN ADULT!\" and draw a medicine bottle with a big stop sign.",
+        "vi": "Làm poster: viết \"ASK AN ADULT!\" và vẽ chai thuốc với biển STOP thật to."
+      },
+      {
+        "en": "With Mum, measure 5 ml of water in the measuring cup. This is how adults measure a dose.",
+        "vi": "Cùng mẹ đong 5 ml nước lọc bằng cốc chia vạch – người lớn đo liều thuốc như thế này."
+      },
+      {
+        "en": "Stick the poster near the medicine cabinet (high up!).",
+        "vi": "Dán poster gần tủ thuốc (tủ thuốc phải để trên cao!)."
+      }
+    ],
+    "andyExtra": "Andy: đếm số thẻ ở mỗi nhóm, vẽ biểu đồ cột 2 cột (mỗi ô = 1 thẻ). Đong nước: 5 ml, 10 ml – 10 ml gấp mấy lần 5 ml? Nếu uống 5 ml mỗi lần, 2 lần một ngày thì một ngày là bao nhiêu ml? Cùng ba mẹ tìm trên nhãn một hộp thuốc (ba mẹ cầm): tên thuốc, liều dùng, hạn sử dụng.",
+    "amyExtra": "Amy: tô màu poster; ba mẹ giơ thẻ, con nói \"Yum!\" với đồ ăn được và \"No, no! Ask Mummy!\" với thuốc, chai nước tẩy, pin.",
+    "phrases": [
+      "I must ask an adult because ___ .",
+      "There are ___ cards in the \"Ask an adult\" pile.",
+      "Pills look like ___ , but they are medicine."
+    ],
+    "safety": "KHÔNG dùng thuốc thật hoặc chai hóa chất thật trong trò chơi – chỉ dùng hình vẽ/ảnh in và nước lọc. Ba mẹ cầm hộp thuốc khi đọc nhãn rồi cất lại ngay lên cao, có khóa. Kéo đầu tròn, có người lớn ngồi cạnh. Nếu trẻ lỡ nuốt thuốc/hóa chất, gọi ngay 115.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about medicine safety.",
+      "Medicine helps us when we are sick, but only an adult can give it to us.",
+      "Some pills look like sweets, but they are not sweets.",
+      "Too much medicine can be poison, so the dose must be right.",
+      "An adult reads the label and measures the dose with a spoon or a cup.",
+      "I made sorting cards and put them in two piles: \"OK for me\" and \"Ask an adult!\".",
+      "I also made an \"Ask an adult\" poster and measured 5 ml of water.",
+      "We buy medicine at the pharmacy with the green cross.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about medicine.",
+      "This is medicine.",
+      "It is not a sweet.",
+      "No, no! Ask Mummy!",
+      "Thank you!"
+    ]
+  },
+  "next": "Insects (Nature Lab) — Côn trùng: đi săn côn trùng ngoài vườn và nặn côn trùng bằng đất nặn",
+  "plan": [],
+  "log": []
+}

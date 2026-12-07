@@ -1,0 +1,620 @@
+{
+  "date": "2027-01-10",
+  "dayLabel": "Chủ Nhật · 10/01/2027",
+  "strand": "Little Doctor",
+  "topic": "Growing up: Baby to grown-up",
+  "topicVi": "Lớn lên từng ngày",
+  "session": "1 buổi",
+  "bigQuestion": "How do we change as we grow?",
+  "bigQuestionVi": "Chúng ta thay đổi thế nào khi lớn lên?",
+  "clil": {
+    "content": "Con người lớn lên qua các giai đoạn của vòng đời (life cycle): em bé (0–1 tuổi) → trẻ mới biết đi (1–3) → trẻ em (4–12) → thiếu niên (13–19) → người lớn → người già. Em bé mới sinh dài khoảng 50 cm; năm đầu lớn rất nhanh. Trẻ em thường cao thêm khoảng 5–6 cm mỗi năm; tuổi dậy thì lớn vọt; khoảng 18–20 tuổi thì ngừng cao thêm. Cơ thể còn thay đổi về răng (răng sữa → răng vĩnh viễn), sức mạnh, kỹ năng (lẫy, bò, đi, nói, đọc). Ngủ đủ, ăn đủ chất, uống nước và vận động giúp cơ thể lớn khỏe.",
+    "communication": "When I was a baby, I could not walk. Now I can run! / Andy is taller and older than Amy. / I grow because I eat well and sleep well.",
+    "cognition": "Sắp xếp các giai đoạn vòng đời theo thứ tự; đo chiều cao (cm) và ghi lên thước dán tường; so sánh chiều cao các thành viên trong nhà; tính chênh lệch chiều cao; so sánh ảnh lúc bé và bây giờ: con đã thay đổi gì?",
+    "culture": "Ở Việt Nam, sinh nhật tròn 1 tuổi có lễ thôi nôi với trò \"bốc đồ vật\". Ở trường, các bạn được đo chiều cao, cân nặng hằng năm và bác sĩ nhi theo dõi biểu đồ tăng trưởng trong sổ sức khỏe. Nhiều nhà kẻ vạch chiều cao của con lên khung cửa mỗi năm để thấy con lớn lên."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What can a toddler do that a baby cannot?\" / \"What helps us grow?\" Với Amy: hát bài lớn lên và làm động tác từ nhỏ xíu đến cao thật cao.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz: Human life cycle",
+        "q": "Peekaboo Kidz human life cycle for kids"
+      },
+      {
+        "label": "SciShow Kids: How do we grow?",
+        "q": "SciShow Kids how do we grow taller"
+      },
+      {
+        "label": "Dr. Binocs: Why do we grow?",
+        "q": "Dr Binocs growth spurt why do we grow"
+      },
+      {
+        "label": "Bài hát lớn lên (cho Amy)",
+        "q": "I'm growing song for kids small and tall"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I was a baby, I could not walk or talk.",
+      "Andy is taller and older than Amy.",
+      "I grow because I eat well, drink water and sleep well."
+    ],
+    "amy": [
+      "I am big!",
+      "Baby is small.",
+      "Grow, grow, tall!"
+    ]
+  },
+  "words": [
+    {
+      "id": "baby",
+      "en": "baby",
+      "vi": "em bé",
+      "pic": "👶",
+      "level": "both",
+      "ex": "I was a baby in this photo.",
+      "def": "A very young child who cannot walk or talk yet."
+    },
+    {
+      "id": "toddler",
+      "en": "toddler",
+      "vi": "trẻ mới biết đi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"18\" r=\"9\" fill=\"#fcd9b6\"/><path d=\"M26 12 q6 -6 12 0\" stroke=\"#78350f\" stroke-width=\"3\" fill=\"none\"/><rect x=\"24\" y=\"27\" width=\"16\" height=\"16\" rx=\"5\" fill=\"#f472b6\"/><path d=\"M24 31 L16 38 M40 31 L48 26 M28 43 L24 56 M36 43 L42 56\" stroke=\"#fcd9b6\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"24\" r=\"4\" fill=\"#ef4444\"/></svg>",
+      "level": "andy",
+      "ex": "Amy was a toddler two years ago.",
+      "def": "A young child (1–3 years old) who is learning to walk and talk."
+    },
+    {
+      "id": "child",
+      "en": "child",
+      "vi": "trẻ em",
+      "pic": "🧒",
+      "level": "andy",
+      "ex": "I am a child. I am seven years old.",
+      "def": "A boy or a girl, older than a toddler and younger than a teenager."
+    },
+    {
+      "id": "teenager",
+      "en": "teenager",
+      "vi": "thiếu niên",
+      "pic": "🧑‍🎓",
+      "level": "andy",
+      "ex": "Teenagers grow very fast.",
+      "def": "A young person from 13 to 19 years old."
+    },
+    {
+      "id": "adult",
+      "en": "adult",
+      "vi": "người lớn",
+      "pic": "🧑",
+      "level": "andy",
+      "ex": "When I am an adult, I want to be a doctor.",
+      "def": "A grown-up person, like a mum, dad or teacher."
+    },
+    {
+      "id": "grow",
+      "en": "grow",
+      "vi": "lớn lên",
+      "pic": "🌱",
+      "level": "both",
+      "ex": "Children grow about 5 cm every year.",
+      "def": "Get bigger and taller."
+    },
+    {
+      "id": "height",
+      "en": "height",
+      "vi": "chiều cao",
+      "pic": "📏",
+      "level": "andy",
+      "ex": "My height is 122 cm.",
+      "def": "How tall someone or something is."
+    },
+    {
+      "id": "change",
+      "en": "change",
+      "vi": "thay đổi",
+      "pic": "🔄",
+      "level": "andy",
+      "ex": "Our bodies change as we grow.",
+      "def": "Become different."
+    },
+    {
+      "id": "lifecycle",
+      "en": "life cycle",
+      "vi": "vòng đời",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"22\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"20 8\"/><path d=\"M50 18 l4 -8 l2 9 Z\" fill=\"#16a34a\"/><circle cx=\"32\" cy=\"10\" r=\"5\" fill=\"#fbbf24\"/><circle cx=\"54\" cy=\"36\" r=\"6\" fill=\"#f97316\"/><circle cx=\"32\" cy=\"54\" r=\"7\" fill=\"#ef4444\"/><circle cx=\"10\" cy=\"36\" r=\"8\" fill=\"#a855f7\"/></svg>",
+      "level": "andy",
+      "ex": "Baby, child, teenager and adult are stages in the human life cycle.",
+      "def": "All the stages of a life, from baby to old."
+    },
+    {
+      "id": "older",
+      "en": "older",
+      "vi": "lớn tuổi hơn",
+      "pic": "🎂",
+      "level": "andy",
+      "ex": "Andy is older than Amy.",
+      "def": "Having more birthdays."
+    },
+    {
+      "id": "measure",
+      "en": "measure",
+      "vi": "đo",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"22\" width=\"40\" height=\"22\" rx=\"6\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"33\" r=\"6\" fill=\"#a16207\"/><rect x=\"44\" y=\"36\" width=\"16\" height=\"8\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><path d=\"M48 36 v4 M52 36 v4 M56 36 v4\" stroke=\"#a16207\" stroke-width=\"1.5\"/></svg>",
+      "level": "andy",
+      "ex": "Mum measures my height on the wall.",
+      "def": "Find out how long, tall or heavy something is."
+    },
+    {
+      "id": "big",
+      "en": "big",
+      "vi": "to, lớn",
+      "pic": "🐘",
+      "level": "amy",
+      "ex": "I am big now!",
+      "def": "Large. Not small."
+    },
+    {
+      "id": "small",
+      "en": "small",
+      "vi": "nhỏ",
+      "pic": "🐭",
+      "level": "amy",
+      "ex": "The baby shoe is small.",
+      "def": "Little. Not big."
+    },
+    {
+      "id": "tall",
+      "en": "tall",
+      "vi": "cao",
+      "pic": "🦒",
+      "level": "amy",
+      "ex": "Daddy is tall.",
+      "def": "High from your feet to your head."
+    },
+    {
+      "id": "hand",
+      "en": "hand",
+      "vi": "bàn tay",
+      "pic": "✋",
+      "level": "amy",
+      "ex": "My hand is bigger than a baby's hand.",
+      "def": "The part at the end of your arm, with five fingers."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "From baby to grown-up",
+      "paras": [
+        "Every person has a life cycle. First, you are a baby. A baby cannot walk or talk.",
+        "Then you are a toddler. A toddler learns to walk and say words.",
+        "Now I am a child. I grow about 5 cm every year! Mum can measure my height on the wall.",
+        "Later, I will be a teenager and then an adult. My body will change, and I will be older and taller."
+      ],
+      "fact": "Doctor fact: You are about 1 cm taller in the morning than at night! In the day, the soft parts between the bones in your back get squeezed a little."
+    },
+    "amy": {
+      "title": "I am big now",
+      "paras": [
+        "I was a baby.",
+        "The baby is small.",
+        "Now I am big!",
+        "Grow, grow, tall!"
+      ],
+      "fact": "Cho Amy xem ảnh lúc con còn là em bé, đặt bàn tay con lên bàn tay mẹ để so sánh, và hỏi \"Big or small?\" để con trả lời."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"The human life cycle: baby, toddler, child, teenager, adult, getting older and taller\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fdf4ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#701a75\">How we grow: the human life cycle</text><line x1=\"12\" y1=\"165\" x2=\"328\" y2=\"165\" stroke=\"#a21caf\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"141.0\" r=\"6.0\" fill=\"#fcd9b6\"/><path d=\"M35.2 138.9 Q40 132.0 44.8 138.9\" stroke=\"#78350f\" stroke-width=\"2.4\" fill=\"none\"/><rect x=\"35.0\" y=\"148.0\" width=\"10.0\" height=\"5.6\" rx=\"4\" fill=\"#fde68a\"/><path d=\"M37.5 153.6 V165 M42.5 153.6 V165\" stroke=\"#1e3a8a\" stroke-width=\"3.0\" stroke-linecap=\"round\"/><path d=\"M35.0 151.0 L32.6 153.6 M45.0 151.0 L47.4 153.6\" stroke=\"#fcd9b6\" stroke-width=\"3.0\" stroke-linecap=\"round\"/><text x=\"40\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">baby</text><text x=\"40\" y=\"195\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#64748b\">0–1 years</text><circle cx=\"105\" cy=\"121.0\" r=\"6.0\" fill=\"#fcd9b6\"/><path d=\"M100.2 118.9 Q105 112.0 109.8 118.9\" stroke=\"#78350f\" stroke-width=\"2.4\" fill=\"none\"/><rect x=\"98.5\" y=\"128.0\" width=\"13.0\" height=\"18.0\" rx=\"4\" fill=\"#f9a8d4\"/><path d=\"M101.8 146.0 V165 M108.2 146.0 V165\" stroke=\"#1e3a8a\" stroke-width=\"3.0\" stroke-linecap=\"round\"/><path d=\"M98.5 131.0 L94.5 146.0 M111.5 131.0 L115.5 146.0\" stroke=\"#fcd9b6\" stroke-width=\"3.0\" stroke-linecap=\"round\"/><text x=\"105\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">toddler</text><text x=\"105\" y=\"195\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#64748b\">1–3 years</text><circle cx=\"170\" cy=\"99.0\" r=\"9.0\" fill=\"#fcd9b6\"/><path d=\"M162.8 95.8 Q170 85.5 177.2 95.8\" stroke=\"#78350f\" stroke-width=\"3.6\" fill=\"none\"/><rect x=\"160.2\" y=\"109.0\" width=\"19.5\" height=\"27.5\" rx=\"4\" fill=\"#86efac\"/><path d=\"M165.1 136.5 V165 M174.9 136.5 V165\" stroke=\"#1e3a8a\" stroke-width=\"3.8\" stroke-linecap=\"round\"/><path d=\"M160.2 112.0 L154.2 136.5 M179.8 112.0 L185.8 136.5\" stroke=\"#fcd9b6\" stroke-width=\"3.8\" stroke-linecap=\"round\"/><text x=\"170\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">child</text><text x=\"170\" y=\"195\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#64748b\">4–12 years</text><circle cx=\"235\" cy=\"72.6\" r=\"12.6\" fill=\"#fcd9b6\"/><path d=\"M224.9 68.2 Q235 53.7 245.1 68.2\" stroke=\"#78350f\" stroke-width=\"5.0\" fill=\"none\"/><rect x=\"221.3\" y=\"86.2\" width=\"27.3\" height=\"38.9\" rx=\"4\" fill=\"#93c5fd\"/><path d=\"M228.2 125.1 V165 M241.8 125.1 V165\" stroke=\"#1e3a8a\" stroke-width=\"5.2\" stroke-linecap=\"round\"/><path d=\"M221.3 89.2 L212.9 125.1 M248.7 89.2 L257.1 125.1\" stroke=\"#fcd9b6\" stroke-width=\"5.2\" stroke-linecap=\"round\"/><text x=\"235\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">teenager</text><text x=\"235\" y=\"195\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#64748b\">13–19 years</text><circle cx=\"300\" cy=\"59.4\" r=\"14.4\" fill=\"#fcd9b6\"/><path d=\"M288.5 54.4 Q300 37.8 311.5 54.4\" stroke=\"#78350f\" stroke-width=\"5.8\" fill=\"none\"/><rect x=\"284.4\" y=\"74.8\" width=\"31.2\" height=\"44.6\" rx=\"4\" fill=\"#c4b5fd\"/><path d=\"M292.2 119.4 V165 M307.8 119.4 V165\" stroke=\"#1e3a8a\" stroke-width=\"6.0\" stroke-linecap=\"round\"/><path d=\"M284.4 77.8 L274.8 119.4 M315.6 77.8 L325.2 119.4\" stroke=\"#fcd9b6\" stroke-width=\"6.0\" stroke-linecap=\"round\"/><text x=\"300\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">adult</text><text x=\"300\" y=\"195\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#64748b\">20+ years</text><path d=\"M30 207 H306 M300 202 L308 207 L300 212\" stroke=\"#a21caf\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"170\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a21caf\">getting older and taller</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: how tall will you be next year if you grow 5 cm? Use your height today to work it out!",
+      "Compare: what can you do now that you could not do when you were a baby? Name 3 things.",
+      "Explain: why do doctors measure children's height every year? Because …"
+    ],
+    "amy": [
+      "Who is big? Who is small?",
+      "Show me your hand! Is it big or small?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "baby",
+          "big",
+          "small",
+          "tall",
+          "grow",
+          "hand"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the babies!",
+        "vi": "Chạm vỡ bong bóng có em bé",
+        "target": "baby",
+        "others": [
+          "🐘",
+          "🐭",
+          "🦒",
+          "✋",
+          "🌱"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "baby",
+          "big",
+          "small",
+          "tall"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Big or small?",
+        "vi": "Kéo hình vào giỏ TO hoặc NHỎ",
+        "cats": [
+          {
+            "id": "big",
+            "label": "big",
+            "pic": "🐘"
+          },
+          {
+            "id": "small",
+            "label": "small",
+            "pic": "🐭"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🦒",
+            "label": "giraffe",
+            "cat": "big"
+          },
+          {
+            "pic": "🐋",
+            "label": "whale",
+            "cat": "big"
+          },
+          {
+            "pic": "🌳",
+            "label": "tree",
+            "cat": "big"
+          },
+          {
+            "pic": "🐜",
+            "label": "ant",
+            "cat": "small"
+          },
+          {
+            "pic": "🐣",
+            "label": "chick",
+            "cat": "small"
+          },
+          {
+            "pic": "🍓",
+            "label": "strawberry",
+            "cat": "small"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👶",
+            "say": "Be a baby! Curl up small!"
+          },
+          {
+            "pic": "🌱",
+            "say": "Grow, grow, grow!"
+          },
+          {
+            "pic": "🦒",
+            "say": "Stand up tall! Reach up high!"
+          },
+          {
+            "pic": "✋",
+            "say": "Show me your hands!"
+          },
+          {
+            "pic": "🐘",
+            "say": "Make a big circle with your arms!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "baby",
+          "toddler",
+          "child",
+          "teenager",
+          "adult",
+          "grow",
+          "height",
+          "change",
+          "lifecycle",
+          "older",
+          "measure"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "The human life cycle",
+        "vi": "Chạm theo đúng thứ tự các giai đoạn lớn lên",
+        "steps": [
+          {
+            "pic": "👶",
+            "t": "A baby drinks milk and sleeps a lot."
+          },
+          {
+            "pic": "🚼",
+            "t": "A toddler learns to walk and say words."
+          },
+          {
+            "pic": "🧒",
+            "t": "A child goes to school and learns to read."
+          },
+          {
+            "pic": "🧑‍🎓",
+            "t": "A teenager grows very fast."
+          },
+          {
+            "pic": "🧑",
+            "t": "An adult stops growing taller and can work."
+          },
+          {
+            "pic": "👵",
+            "t": "An old person has grey hair and many birthdays."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ cannot walk or talk yet.",
+            "a": "baby"
+          },
+          {
+            "s": "A ___ is learning to walk and say words.",
+            "a": "toddler"
+          },
+          {
+            "s": "A ___ is 13 to 19 years old.",
+            "a": "teenager"
+          },
+          {
+            "s": "Mum uses a tape to ___ my height.",
+            "a": "measure"
+          },
+          {
+            "s": "My ___ is 122 cm.",
+            "a": "height"
+          },
+          {
+            "s": "Andy is ___ than Amy because he has more birthdays.",
+            "a": "older"
+          },
+          {
+            "s": "Baby, child, teenager and adult are parts of the human ___ .",
+            "a": "life cycle"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A new baby is about 50 cm long.",
+            "a": true,
+            "why": "Most new babies are about 50 cm – as long as a big ruler and a half."
+          },
+          {
+            "s": "Children grow about 1 metre every year.",
+            "a": false,
+            "why": "Children grow about 5–6 cm every year."
+          },
+          {
+            "s": "Teenagers often grow very fast.",
+            "a": true,
+            "why": "This is called a growth spurt."
+          },
+          {
+            "s": "Adults keep getting taller every year.",
+            "a": false,
+            "why": "Most people stop getting taller at about 18–20 years old."
+          },
+          {
+            "s": "Sleep helps children grow.",
+            "a": true,
+            "why": "The body makes a growing hormone when you are in deep sleep."
+          },
+          {
+            "s": "A toddler is older than a teenager.",
+            "a": false,
+            "why": "A toddler is 1–3 years old. A teenager is 13–19."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Baby or child?",
+        "vi": "Việc này em bé làm hay trẻ lớn (như Andy) làm?",
+        "cats": [
+          {
+            "id": "baby",
+            "label": "baby",
+            "pic": "👶"
+          },
+          {
+            "id": "child",
+            "label": "child",
+            "pic": "🧒"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍼",
+            "label": "drinks from a bottle",
+            "cat": "baby"
+          },
+          {
+            "pic": "🧷",
+            "label": "wears a nappy",
+            "cat": "baby"
+          },
+          {
+            "pic": "😭",
+            "label": "cries to ask for help",
+            "cat": "baby"
+          },
+          {
+            "pic": "🛏️",
+            "label": "sleeps in a cot",
+            "cat": "baby"
+          },
+          {
+            "pic": "📖",
+            "label": "reads a book",
+            "cat": "child"
+          },
+          {
+            "pic": "🚲",
+            "label": "rides a bike",
+            "cat": "child"
+          },
+          {
+            "pic": "🎒",
+            "label": "goes to school",
+            "cat": "child"
+          },
+          {
+            "pic": "⚽",
+            "label": "plays football",
+            "cat": "child"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "baby",
+          "toddler",
+          "teenager",
+          "adult",
+          "height",
+          "lifecycle"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "baby",
+          "child",
+          "adult",
+          "grow",
+          "older",
+          "change",
+          "height",
+          "measure"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Height chart and baby photo timeline",
+    "kind": "Làm thủ công",
+    "time": "30 phút",
+    "materials": [
+      "1 tờ giấy dài (giấy A4 dán nối thành dải khoảng 1,5 m) hoặc giấy cuộn",
+      "Thước dây hoặc thước kẻ 30 cm",
+      "Băng dính giấy (không làm hỏng tường)",
+      "3–5 ảnh của bé từ lúc mới sinh đến bây giờ (in hoặc vẽ lại)",
+      "Bút màu, bút lông, kéo"
+    ],
+    "steps": [
+      {
+        "en": "Tape the long paper on the wall. Measure from the floor and mark every 10 cm.",
+        "vi": "Dán giấy dài lên tường, đo từ sàn lên và đánh dấu mỗi 10 cm."
+      },
+      {
+        "en": "Stand straight with your back to the wall, no shoes. Mum marks your height.",
+        "vi": "Đứng thẳng, lưng sát tường, không mang giày. Mẹ đánh dấu chiều cao."
+      },
+      {
+        "en": "Measure everyone in the family and write the names and heights.",
+        "vi": "Đo cả nhà và ghi tên, chiều cao của từng người."
+      },
+      {
+        "en": "Put your photos in order: baby, toddler, child. Stick them in a line.",
+        "vi": "Xếp ảnh theo thứ tự: em bé – mới biết đi – bây giờ, dán thành một hàng."
+      },
+      {
+        "en": "Under each photo, write what you could do then: \"I could crawl.\" \"I can read!\"",
+        "vi": "Dưới mỗi ảnh viết con làm được gì lúc đó: \"I could crawl.\" \"I can read!\""
+      }
+    ],
+    "andyExtra": "Andy: ghi bảng chiều cao cả nhà (cm), xếp từ cao nhất đến thấp nhất; tính Andy cao hơn Amy bao nhiêu cm. Hỏi mẹ chiều dài lúc mới sinh, tính con đã cao thêm bao nhiêu cm. Dự đoán: nếu mỗi năm cao thêm 5 cm thì năm sau con cao bao nhiêu?",
+    "amyExtra": "Amy: đứng đo chiều cao và tô màu vạch của mình; so bàn tay con với bàn tay ba mẹ, nói \"big / small\"; chỉ vào ảnh em bé và nói \"baby!\".",
+    "phrases": [
+      "My height is ___ cm.",
+      "I am ___ cm taller than Amy.",
+      "When I was a baby, I could not ___ ."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Không đứng lên ghế để dán giấy – người lớn dán phần trên cao. Dùng kéo đầu tròn; Amy chỉ cắt khi có người lớn cầm tay hướng dẫn. Dùng băng dính giấy để không bong sơn tường.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about growing up.",
+      "Every person has a life cycle: baby, toddler, child, teenager and adult.",
+      "When I was a baby, I could not walk or talk.",
+      "Now I am a child, and I can read and ride a bike.",
+      "I made a height chart on the wall, and Mum helped me measure my height.",
+      "I am taller and older than Amy, so I measured the difference in centimetres.",
+      "Children grow about 5 cm every year, and teenagers grow very fast.",
+      "I grow because I eat well, drink water and sleep well.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about growing.",
+      "I was a baby.",
+      "The baby is small.",
+      "Now I am big and tall!",
+      "Thank you!"
+    ]
+  },
+  "next": "The deep ocean (Nature Lab) — làm lọ các tầng đại dương với mật ong, nước rửa chén, nước và dầu ăn",
+  "plan": [],
+  "log": []
+}

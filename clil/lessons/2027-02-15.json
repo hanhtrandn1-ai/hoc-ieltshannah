@@ -1,0 +1,624 @@
+{
+  "date": "2027-02-15",
+  "dayLabel": "Thứ Hai · 15/02/2027",
+  "strand": "Review & Science Show",
+  "topic": "Review day 7: Science show",
+  "topicVi": "Ngày ôn tập 7: Trình diễn khoa học",
+  "session": "1 buổi",
+  "bigQuestion": "What was your favourite discovery this time?",
+  "bigQuestionVi": "Khám phá nào con thích nhất trong 9 ngày qua?",
+  "clil": {
+    "content": "Ôn lại 9 chủ đề (06–14/02/2027): dụng cụ của bác sĩ (ống nghe, nhiệt kế, cân); hạt nảy mầm (hạt cần nước, không khí, nhiệt độ ấm; rễ mọc trước, rồi mầm); bác sĩ thú y chăm sóc thú cưng; cây xanh (thân, cành, lá, vỏ; vòng gỗ cho biết tuổi cây; cây cho oxy và bóng mát); đường (đọc nhãn, đổi gam ra muỗng cà phê – khoảng 4 g = 1 muỗng; nhiều đường hại răng); nấm (không phải thực vật, sinh sản bằng bào tử, phân hủy thức ăn cũ – mốc bánh mì); chất đạm xây và sửa chữa cơ thể; ô nhiễm không khí, nước và cách bảo vệ; rau quả nhiều màu cho nhiều loại vitamin.",
+    "communication": "My favourite experiment was … because … / First I …, then I …, finally I … / I predicted …, and the result was … / A mushroom is not a plant because it has no leaves and grows from spores.",
+    "cognition": "Nhớ lại và phân loại từ vựng theo chủ đề (Little Doctor / Nature Lab / Earth Scientist); chọn và lặp lại một thí nghiệm, nói câu hỏi – dự đoán – kết quả; so sánh kết quả lần này với lần trước; trả lời quiz Đúng/Sai trộn tất cả chủ đề.",
+    "culture": "Buổi \"Science show\" trong gia đình giống hội chợ khoa học ở trường: con làm nhà khoa học nhỏ trình bày trước khán giả (ông bà, ba mẹ), tập nói to, rõ, nhìn khán giả, trả lời câu hỏi. Ba mẹ có thể quay video và gửi ông bà xem."
+  },
+  "video": {
+    "note": "Hôm nay là ngày ôn tập: ba mẹ cho con chọn 1 chủ đề yêu thích, bấm ô tìm kiếm, chọn 1 video 3–6 phút để xem lại. Dừng 2 lần hỏi: \"What do you remember about this?\" / \"What new thing did you see?\" Với Amy: hát bài trái cây/rau củ và chỉ hình.",
+    "searches": [
+      {
+        "label": "Ôn lại: Seeds & how plants grow",
+        "q": "SciShow Kids how do seeds grow"
+      },
+      {
+        "label": "Ôn lại: Fungi & mushrooms",
+        "q": "Dr Binocs fungi mushrooms for kids"
+      },
+      {
+        "label": "Ôn lại: Doctor tools / stethoscope",
+        "q": "how does a stethoscope work for kids"
+      },
+      {
+        "label": "Bài hát rau củ (cho Amy)",
+        "q": "Vegetables song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My favourite experiment was the bean jar because I watched the root grow.",
+      "A guava has more vitamin C than an orange.",
+      "When I listened with my funnel stethoscope, I heard my mum's heartbeat."
+    ],
+    "amy": [
+      "I like carrots!",
+      "Look! A seed!",
+      "Woof! A dog!"
+    ]
+  },
+  "words": [
+    {
+      "id": "stethoscope",
+      "en": "stethoscope",
+      "vi": "ống nghe",
+      "pic": "🩺",
+      "level": "andy",
+      "ex": "The doctor used a stethoscope to listen to my heart.",
+      "def": "A doctor's tool for listening to your heart and lungs."
+    },
+    {
+      "id": "thermometer",
+      "en": "thermometer",
+      "vi": "nhiệt kế",
+      "pic": "🌡️",
+      "level": "andy",
+      "ex": "The thermometer said 37 degrees.",
+      "def": "A tool that measures how hot something is."
+    },
+    {
+      "id": "seed",
+      "en": "seed",
+      "vi": "hạt (giống)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"34\" rx=\"14\" ry=\"20\" fill=\"#a16207\"/><path d=\"M32 18 q-6 16 0 32\" stroke=\"#713f12\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "both",
+      "ex": "The seed needs water to grow.",
+      "def": "A small thing from a plant. A new plant grows from it."
+    },
+    {
+      "id": "sprout",
+      "en": "sprout",
+      "vi": "mầm; nảy mầm",
+      "pic": "🌱",
+      "level": "andy",
+      "ex": "My bean sprout is three centimetres tall.",
+      "def": "A new young plant that comes out of a seed."
+    },
+    {
+      "id": "vet",
+      "en": "vet",
+      "vi": "bác sĩ thú y",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"10\" fill=\"#dcfce7\"/><circle cx=\"30\" cy=\"40\" r=\"10\" fill=\"#92400e\"/><circle cx=\"17\" cy=\"27\" r=\"5\" fill=\"#92400e\"/><circle cx=\"25\" cy=\"19\" r=\"5\" fill=\"#92400e\"/><circle cx=\"35\" cy=\"19\" r=\"5\" fill=\"#92400e\"/><circle cx=\"43\" cy=\"27\" r=\"5\" fill=\"#92400e\"/><rect x=\"47\" y=\"40\" width=\"12\" height=\"4\" fill=\"#dc2626\"/><rect x=\"51\" y=\"36\" width=\"4\" height=\"12\" fill=\"#dc2626\"/></svg>",
+      "level": "andy",
+      "ex": "The vet put a bandage on the dog's leg.",
+      "def": "A doctor for animals."
+    },
+    {
+      "id": "trunk",
+      "en": "trunk",
+      "vi": "thân cây",
+      "pic": "🪵",
+      "level": "andy",
+      "ex": "The tree trunk has rings inside.",
+      "def": "The thick main part of a tree."
+    },
+    {
+      "id": "sugar",
+      "en": "sugar",
+      "vi": "đường",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"12\" y=\"24\" width=\"30\" height=\"28\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M12 24 L22 14 L52 14 L42 24 Z\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M42 24 L52 14 L52 42 L42 52 Z\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"34\" r=\"1.5\" fill=\"#cbd5e1\"/><circle cx=\"32\" cy=\"42\" r=\"1.5\" fill=\"#cbd5e1\"/><circle cx=\"28\" cy=\"30\" r=\"1.5\" fill=\"#cbd5e1\"/></svg>",
+      "level": "andy",
+      "ex": "This drink has six teaspoons of sugar.",
+      "def": "A sweet food. Too much is bad for your teeth."
+    },
+    {
+      "id": "mushroom",
+      "en": "mushroom",
+      "vi": "cây nấm",
+      "pic": "🍄",
+      "level": "both",
+      "ex": "A mushroom grows from spores.",
+      "def": "A fungus with a cap and a stem. It is not a plant."
+    },
+    {
+      "id": "protein",
+      "en": "protein",
+      "vi": "chất đạm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"34\" r=\"26\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><ellipse cx=\"24\" cy=\"27\" rx=\"10\" ry=\"8\" fill=\"#ffffff\"/><circle cx=\"24\" cy=\"27\" r=\"4\" fill=\"#f59e0b\"/><path d=\"M33 41 q8 -8 16 0 q-8 8 -16 0 Z\" fill=\"#f97316\"/><path d=\"M48 41 l6 -5 v10 Z\" fill=\"#f97316\"/><circle cx=\"20\" cy=\"44\" r=\"3\" fill=\"#7c2d12\"/><circle cx=\"27\" cy=\"47\" r=\"3\" fill=\"#7c2d12\"/><circle cx=\"22\" cy=\"51\" r=\"3\" fill=\"#7c2d12\"/></svg>",
+      "level": "andy",
+      "ex": "Eggs and tofu have protein.",
+      "def": "A part of food that helps your body grow and repair."
+    },
+    {
+      "id": "pollution",
+      "en": "pollution",
+      "vi": "sự ô nhiễm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#d6d3d1\"/><rect x=\"8\" y=\"34\" width=\"12\" height=\"24\" fill=\"#57534e\"/><rect x=\"24\" y=\"26\" width=\"14\" height=\"32\" fill=\"#44403c\"/><rect x=\"42\" y=\"38\" width=\"14\" height=\"20\" fill=\"#57534e\"/><circle cx=\"18\" cy=\"16\" r=\"8\" fill=\"#78716c\"/><circle cx=\"30\" cy=\"12\" r=\"9\" fill=\"#78716c\"/><circle cx=\"44\" cy=\"16\" r=\"8\" fill=\"#78716c\"/></svg>",
+      "level": "andy",
+      "ex": "Car smoke causes air pollution.",
+      "def": "Dirty and harmful things in the air, water or land."
+    },
+    {
+      "id": "vitamin",
+      "en": "vitamin",
+      "vi": "vitamin",
+      "pic": "🍊",
+      "level": "andy",
+      "ex": "Carrots help our body make vitamin A.",
+      "def": "Something in food that your body needs in very small amounts to stay healthy."
+    },
+    {
+      "id": "carrot",
+      "en": "carrot",
+      "vi": "cà rốt",
+      "pic": "🥕",
+      "level": "both",
+      "ex": "A carrot is crunchy.",
+      "def": "A long orange vegetable."
+    },
+    {
+      "id": "mask",
+      "en": "mask",
+      "vi": "khẩu trang",
+      "pic": "😷",
+      "level": "amy",
+      "ex": "The doctor wears a mask.",
+      "def": "You wear it on your mouth and nose."
+    },
+    {
+      "id": "dog",
+      "en": "dog",
+      "vi": "con chó",
+      "pic": "🐶",
+      "level": "amy",
+      "ex": "The vet helps the dog.",
+      "def": "A pet animal. It says \"woof\"."
+    },
+    {
+      "id": "egg",
+      "en": "egg",
+      "vi": "quả trứng",
+      "pic": "🥚",
+      "level": "amy",
+      "ex": "I eat an egg.",
+      "def": "A round food from a hen."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "What we learnt this time",
+      "paras": [
+        "Doctors use a stethoscope and a thermometer to check our health. Vets are doctors who help sick and injured animals.",
+        "A seed needs water and warmth to sprout. A tree has a trunk, and you can count its rings to find its age. A mushroom is not a plant – it is a fungus and grows from spores.",
+        "Too much sugar is bad for our teeth. Protein helps our muscles grow and repair. Fruit and vegetables of every colour give us vitamins.",
+        "Smoke and plastic cause pollution, but we can protect our air and our ocean."
+      ],
+      "fact": "Science fact: A tree grows one new ring every year, so a tree with 50 rings is about 50 years old!"
+    },
+    "amy": {
+      "title": "I remember!",
+      "paras": [
+        "The doctor has a mask.",
+        "The vet helps the dog.",
+        "A seed can grow.",
+        "I like carrots and eggs!"
+      ],
+      "fact": "Ba mẹ lấy lại đồ vật/hình của 9 ngày qua (khẩu trang, hạt đậu, thú bông, cà rốt, trứng), để lên bàn rồi hỏi Amy: \"Where is the seed?\" – con chỉ và nói từ. Cho con chọn 1 thứ thích nhất để \"trình diễn\" cùng anh."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Map of the nine topics we learnt, coloured by strand\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f5f3ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#4c1d95\">What we learnt this time</text><circle cx=\"27\" cy=\"52\" r=\"9\" fill=\"#dc2626\"/><text x=\"41\" y=\"56\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">doctor tools</text><text x=\"41\" y=\"70\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#4b5563\">stethoscope</text><circle cx=\"137\" cy=\"52\" r=\"9\" fill=\"#16a34a\"/><text x=\"151\" y=\"56\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">seeds</text><text x=\"151\" y=\"70\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#4b5563\">sprout, root</text><circle cx=\"247\" cy=\"52\" r=\"9\" fill=\"#dc2626\"/><text x=\"261\" y=\"56\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">vets</text><text x=\"261\" y=\"70\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#4b5563\">pets, bandage</text><circle cx=\"27\" cy=\"100\" r=\"9\" fill=\"#16a34a\"/><text x=\"41\" y=\"104\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">trees</text><text x=\"41\" y=\"118\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#4b5563\">trunk, rings</text><circle cx=\"137\" cy=\"100\" r=\"9\" fill=\"#dc2626\"/><text x=\"151\" y=\"104\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">sugar</text><text x=\"151\" y=\"118\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#4b5563\">teaspoons</text><circle cx=\"247\" cy=\"100\" r=\"9\" fill=\"#16a34a\"/><text x=\"261\" y=\"104\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">mushrooms</text><text x=\"261\" y=\"118\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#4b5563\">spores, mould</text><circle cx=\"27\" cy=\"148\" r=\"9\" fill=\"#dc2626\"/><text x=\"41\" y=\"152\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">protein</text><text x=\"41\" y=\"166\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#4b5563\">muscle, repair</text><circle cx=\"137\" cy=\"148\" r=\"9\" fill=\"#2563eb\"/><text x=\"151\" y=\"152\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">pollution</text><text x=\"151\" y=\"166\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#4b5563\">smoke, plastic</text><circle cx=\"247\" cy=\"148\" r=\"9\" fill=\"#dc2626\"/><text x=\"261\" y=\"152\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1f2937\">fruit &amp; veg</text><text x=\"261\" y=\"166\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#4b5563\">vitamins</text><line x1=\"20\" y1=\"182\" x2=\"320\" y2=\"182\" stroke=\"#ddd6fe\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"204\" r=\"6\" fill=\"#dc2626\"/><text x=\"41\" y=\"208\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">Little Doctor</text><circle cx=\"135\" cy=\"204\" r=\"6\" fill=\"#16a34a\"/><text x=\"146\" y=\"208\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">Nature Lab</text><circle cx=\"232\" cy=\"204\" r=\"6\" fill=\"#2563eb\"/><text x=\"243\" y=\"208\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">Earth Scientist</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you repeat your favourite experiment today, will you get the same result as last time? Why?",
+      "Compare: how is a mushroom different from a plant like a bean sprout?",
+      "Explain: which experiment helped you understand your body best? Because …"
+    ],
+    "amy": [
+      "Which one can grow – a seed or an egg?",
+      "Show me! What does the doctor wear?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "mask",
+          "dog",
+          "egg",
+          "seed",
+          "mushroom",
+          "carrot"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the carrots!",
+        "vi": "Chạm vỡ bong bóng có củ cà rốt",
+        "target": "carrot",
+        "others": [
+          "🍄",
+          "🐶",
+          "🥚",
+          "😷",
+          "🍎"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "dog",
+          "mushroom",
+          "carrot",
+          "mask"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Animal or plant?",
+        "vi": "Kéo hình vào giỏ CON VẬT hoặc CÂY CỎ",
+        "cats": [
+          {
+            "id": "animal",
+            "label": "animal",
+            "pic": "🐾"
+          },
+          {
+            "id": "plant",
+            "label": "plant",
+            "pic": "🌿"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐶",
+            "label": "dog",
+            "cat": "animal"
+          },
+          {
+            "pic": "🐱",
+            "label": "cat",
+            "cat": "animal"
+          },
+          {
+            "pic": "🐰",
+            "label": "rabbit",
+            "cat": "animal"
+          },
+          {
+            "pic": "🌳",
+            "label": "tree",
+            "cat": "plant"
+          },
+          {
+            "pic": "🌱",
+            "label": "sprout",
+            "cat": "plant"
+          },
+          {
+            "pic": "🌻",
+            "label": "flower",
+            "cat": "plant"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🌱",
+            "say": "Grow like a seed! Small, small… big!"
+          },
+          {
+            "pic": "🌳",
+            "say": "Be a tree! Wave your branches!"
+          },
+          {
+            "pic": "🐶",
+            "say": "Walk like a dog! Woof!"
+          },
+          {
+            "pic": "🩺",
+            "say": "Listen to your heart! Boom, boom!"
+          },
+          {
+            "pic": "💪",
+            "say": "Show me your strong muscles!"
+          },
+          {
+            "pic": "👏",
+            "say": "Take a bow! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "stethoscope",
+          "thermometer",
+          "seed",
+          "sprout",
+          "vet",
+          "trunk",
+          "sugar",
+          "mushroom",
+          "protein",
+          "pollution",
+          "vitamin",
+          "carrot"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "From seed to sprout",
+        "vi": "Chạm theo đúng thứ tự: hạt nảy mầm thế nào?",
+        "steps": [
+          {
+            "pic": "🫘",
+            "t": "Put a bean seed on wet cotton in a jar."
+          },
+          {
+            "pic": "💧",
+            "t": "The seed takes in water and gets bigger."
+          },
+          {
+            "pic": "🟤",
+            "t": "The seed coat splits open."
+          },
+          {
+            "pic": "〰️",
+            "t": "A little root grows down first."
+          },
+          {
+            "pic": "🌱",
+            "t": "A green shoot grows up towards the light."
+          },
+          {
+            "pic": "🍃",
+            "t": "The first leaves open."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The doctor listens to my heart with a ___ .",
+            "a": "stethoscope"
+          },
+          {
+            "s": "A ___ measures how hot your body is.",
+            "a": "thermometer"
+          },
+          {
+            "s": "A ___ is a doctor for animals.",
+            "a": "vet"
+          },
+          {
+            "s": "You can count the rings in a tree ___ .",
+            "a": "trunk"
+          },
+          {
+            "s": "A ___ grows from spores, not from seeds.",
+            "a": "mushroom"
+          },
+          {
+            "s": "Eggs and tofu have lots of ___ .",
+            "a": "protein"
+          },
+          {
+            "s": "Car smoke causes air ___ .",
+            "a": "pollution"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Science show quiz",
+        "vi": "Đúng hay sai? (trộn tất cả chủ đề)",
+        "items": [
+          {
+            "s": "A mushroom is a kind of plant.",
+            "a": false,
+            "why": "It is a fungus. It has no leaves and grows from spores."
+          },
+          {
+            "s": "A seed's root grows before its shoot.",
+            "a": true,
+            "why": "The root comes out first to find water."
+          },
+          {
+            "s": "A tree grows one new ring every year.",
+            "a": true,
+            "why": "So we can count the rings to find its age."
+          },
+          {
+            "s": "About 4 grams of sugar is one teaspoon.",
+            "a": true,
+            "why": "So a drink with 24 g of sugar has about 6 teaspoons."
+          },
+          {
+            "s": "Oil sinks to the bottom of water.",
+            "a": false,
+            "why": "Oil floats on top of water."
+          },
+          {
+            "s": "Vitamin A from orange food helps our eyes.",
+            "a": true,
+            "why": "Carrots and mangoes help our body make vitamin A."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Little Doctor or Nature Lab?",
+        "vi": "Từ này thuộc chủ đề Bác sĩ nhí hay Phòng thí nghiệm thiên nhiên?",
+        "cats": [
+          {
+            "id": "doctor",
+            "label": "Little Doctor",
+            "pic": "🩺"
+          },
+          {
+            "id": "nature",
+            "label": "Nature Lab",
+            "pic": "🌿"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🌡️",
+            "label": "thermometer",
+            "cat": "doctor"
+          },
+          {
+            "pic": "🍬",
+            "label": "too much sugar",
+            "cat": "doctor"
+          },
+          {
+            "pic": "💪",
+            "label": "protein for muscles",
+            "cat": "doctor"
+          },
+          {
+            "pic": "🍊",
+            "label": "vitamins",
+            "cat": "doctor"
+          },
+          {
+            "pic": "🌱",
+            "label": "sprout",
+            "cat": "nature"
+          },
+          {
+            "pic": "🪵",
+            "label": "tree rings",
+            "cat": "nature"
+          },
+          {
+            "pic": "🍄",
+            "label": "mushroom spores",
+            "cat": "nature"
+          },
+          {
+            "pic": "🍃",
+            "label": "leaf",
+            "cat": "nature"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "stethoscope",
+          "sprout",
+          "vet",
+          "mushroom",
+          "protein",
+          "vitamin"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "seed",
+          "sprout",
+          "vet",
+          "trunk",
+          "sugar",
+          "mushroom",
+          "vitamin",
+          "carrot"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Science show: my favourite experiment",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–40 phút",
+    "materials": [
+      "Đồ dùng của thí nghiệm bé chọn (xem các lựa chọn ở các bước)",
+      "Giấy A4 làm \"poster\": Question – Prediction – What I did – Result",
+      "Bút màu, điện thoại để ba mẹ quay video (nếu muốn)",
+      "Ghế xếp làm \"khán đài\" cho khán giả"
+    ],
+    "steps": [
+      {
+        "en": "Choose one Little Doctor show: the funnel stethoscope (listen to heartbeats), the sugar-cube count from drink labels, the protein hunt chart, or the vet clinic with a toy animal.",
+        "vi": "Chọn 1 tiết mục Bác sĩ nhí: ống nghe bằng phễu (nghe nhịp tim), đếm viên đường theo nhãn đồ uống, bảng \"săn đạm\", hoặc phòng khám thú y với thú bông."
+      },
+      {
+        "en": "Or choose one Nature Lab show: measure your bean sprouts, bark and leaf rubbings, or rainbow fruit skewers with a tally chart.",
+        "vi": "Hoặc chọn 1 tiết mục Thiên nhiên: đo mầm đậu trong lọ, in vỏ cây – lá cây bằng bút sáp, hoặc xiên trái cây cầu vồng + bảng kiểm đếm."
+      },
+      {
+        "en": "Or choose the Earth Scientist show: the oil spill clean-up challenge in a tray.",
+        "vi": "Hoặc chọn tiết mục Nhà khoa học Trái Đất: thử thách làm sạch dầu loang trong khay."
+      },
+      {
+        "en": "Get your materials and practise the experiment once.",
+        "vi": "Chuẩn bị đồ dùng và làm thử thí nghiệm một lần."
+      },
+      {
+        "en": "Make a poster: question, prediction, what I did, result.",
+        "vi": "Làm poster: câu hỏi, dự đoán, cách làm, kết quả."
+      },
+      {
+        "en": "Present your show to the family, then ask them 3 quiz questions.",
+        "vi": "Trình diễn trước cả nhà, sau đó đố khán giả 3 câu hỏi."
+      }
+    ],
+    "andyExtra": "Andy: trên poster ghi ít nhất 1 con số đo được (ví dụ: mầm đậu cao bao nhiêu cm, mấy viên đường, đếm được bao nhiêu nhịp tim trong 15 giây rồi nhân 4 ra nhịp/phút). So sánh với kết quả lần trước và nói: \"Last time …, today …\". Tự soạn 3 câu quiz từ các chủ đề khác nhau cho khán giả.",
+    "amyExtra": "Amy: chọn 1 tiết mục dễ (in lá cây bằng bút sáp, xiên trái cây, hoặc băng bó thú bông), giơ đồ vật lên và nói tên tiếng Anh; làm \"trợ lý\" đưa đồ cho anh và cúi chào khán giả.",
+    "phrases": [
+      "My favourite experiment was ___ because ___ .",
+      "I predicted ___, and the result was ___ .",
+      "Last time ___, but today ___ ."
+    ],
+    "safety": "Ba mẹ giám sát suốt buổi; dao, que xiên nhọn chỉ ba mẹ dùng. Túi bánh mì mốc của thí nghiệm nấm KHÔNG được mở – nếu bé thích chủ đề nấm thì chỉ cho xem ảnh/vẽ lại, ba mẹ bỏ túi kín vào thùng rác. Thí nghiệm dầu: trải khăn, lau sàn ngay, rửa tay bằng xà phòng. Đồ nhỏ (hạt đậu, viên đường, đậu phộng) cất xa tầm tay Amy.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about all the topics again, and I am going to show you my favourite discovery.",
+      "My favourite experiment was the funnel stethoscope.",
+      "A doctor uses a stethoscope to listen to our heart and lungs.",
+      "I made one with a funnel and a tube, and I listened to my mum's heartbeat.",
+      "I counted her heartbeats for 15 seconds and multiplied by four.",
+      "After I jumped for one minute, my heart was faster than before.",
+      "I also remember that a mushroom is not a plant, and that a tree grows one ring every year.",
+      "Now I have three quiz questions for you!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about many things.",
+      "This is a seed. It can grow.",
+      "The vet helps the dog.",
+      "I like carrots!",
+      "Thank you!"
+    ]
+  },
+  "next": "Electricity and circuits (Young Engineer) — mạch đèn LED đơn giản với pin tiểu AA (ba mẹ hỗ trợ)",
+  "plan": [],
+  "log": []
+}

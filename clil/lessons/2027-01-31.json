@@ -1,0 +1,601 @@
+{
+  "date": "2027-01-31",
+  "dayLabel": "Chủ Nhật · 31/01/2027",
+  "strand": "Nature Lab",
+  "topic": "Birds: Feathers and beaks",
+  "topicVi": "Loài chim: lông vũ và mỏ chim",
+  "session": "1 buổi",
+  "bigQuestion": "Why do birds have different beaks?",
+  "bigQuestionVi": "Vì sao các loài chim có mỏ khác nhau?",
+  "clil": {
+    "content": "Chim là loài động vật duy nhất có lông vũ (feathers); chim có mỏ, có cánh, đẻ trứng. Lông vũ giữ ấm và giúp chim bay. Chim con nở (hatch) từ trứng trong tổ, được bố mẹ mớm mồi đến khi lông mọc đủ và tập bay. Hình dạng mỏ hợp với thức ăn: mỏ ngắn, khỏe (chim sẻ) để tách hạt; mỏ quặp (đại bàng) để xé thịt; mỏ dài, mảnh (chim ruồi) để hút mật hoa; mỏ dẹt, rộng (vịt) để xúc thức ăn trong nước. Không phải chim nào cũng bay được (chim cánh cụt, đà điểu).",
+    "communication": "A sparrow has a short, strong beak because it eats seeds. / The tweezers picked up more beans than the spoon. / The chick hatched from an egg.",
+    "cognition": "Dự đoán dụng cụ nào (nhíp, muỗng, đũa, kẹp) gắp được nhiều 'thức ăn' nhất; đếm và ghi bảng trong 30 giây; so sánh dụng cụ với mỏ chim thật; giải thích vì sao mỏ mỗi loài khác nhau; phân loại con vật có lông vũ (chim) và con vật biết bay nhưng không phải chim.",
+    "culture": "Chim quanh ta ở Việt Nam: chim sẻ trên mái nhà, chim én bay về mùa xuân, cò trắng trên cánh đồng lúa, vịt ở ao làng, gà mổ thóc ngoài sân. Người ta làm tổ nhân tạo (nhà yến) cho chim yến. Các nhà khoa học nghiên cứu chim gọi là nhà điểu học (ornithologist)."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What does this bird eat?\" / \"Why is its beak long and thin?\" Với Amy: hát bài chim nhỏ và vỗ cánh theo bài hát.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz / Dr. Binocs: Birds",
+        "q": "Dr Binocs birds for kids"
+      },
+      {
+        "label": "SciShow Kids: Bird beaks",
+        "q": "SciShow Kids bird beaks"
+      },
+      {
+        "label": "National Geographic Kids: Birds",
+        "q": "National Geographic Kids birds feathers"
+      },
+      {
+        "label": "Bài hát chim nhỏ (cho Amy)",
+        "q": "little bird song for kids Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "A sparrow has a short, strong beak because it eats seeds.",
+      "The tweezers picked up more beans than the spoon.",
+      "When the chick hatched, it was wet and small."
+    ],
+    "amy": [
+      "A bird!",
+      "Fly, fly, fly!",
+      "Eggs in the nest."
+    ]
+  },
+  "words": [
+    {
+      "id": "bird",
+      "en": "bird",
+      "vi": "con chim",
+      "pic": "🐦",
+      "level": "both",
+      "ex": "A bird is sitting on the tree.",
+      "def": "An animal with feathers, wings and a beak."
+    },
+    {
+      "id": "feather",
+      "en": "feather",
+      "vi": "lông vũ",
+      "pic": "🪶",
+      "level": "andy",
+      "ex": "Feathers keep a bird warm and help it fly.",
+      "def": "A soft, light part that covers a bird's body."
+    },
+    {
+      "id": "beak",
+      "en": "beak",
+      "vi": "cái mỏ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"24\" cy=\"32\" r=\"18\" fill=\"#3b82f6\"/><circle cx=\"28\" cy=\"26\" r=\"3\" fill=\"#111827\"/><path d=\"M40 24 L60 32 L40 40 Z\" fill=\"#f59e0b\" stroke=\"#b45309\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "ex": "A sparrow has a short, strong beak.",
+      "def": "The hard mouth of a bird."
+    },
+    {
+      "id": "wing",
+      "en": "wing",
+      "vi": "cánh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 40 Q20 10 58 12 Q50 22 40 24 Q50 28 44 34 Q34 34 30 40 Q22 46 8 40 Z\" fill=\"#60a5fa\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><path d=\"M20 36 Q32 26 50 18\" stroke=\"#1e3a8a\" stroke-width=\"1.5\" fill=\"none\"/></svg>",
+      "level": "both",
+      "ex": "The bird flaps its wings.",
+      "def": "The part of a bird's body that it moves to fly."
+    },
+    {
+      "id": "nest",
+      "en": "nest",
+      "vi": "tổ chim",
+      "pic": "🪺",
+      "level": "both",
+      "ex": "The bird made a nest with sticks and grass.",
+      "def": "A home that birds make for their eggs."
+    },
+    {
+      "id": "egg",
+      "en": "egg",
+      "vi": "quả trứng",
+      "pic": "🥚",
+      "level": "both",
+      "ex": "There are three eggs in the nest.",
+      "def": "A baby bird grows inside it."
+    },
+    {
+      "id": "fly",
+      "en": "fly",
+      "vi": "bay",
+      "pic": "🕊️",
+      "level": "both",
+      "ex": "Most birds can fly, but penguins can't.",
+      "def": "Move through the air with wings."
+    },
+    {
+      "id": "hatch",
+      "en": "hatch",
+      "vi": "nở (ra khỏi trứng)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 40 Q14 58 32 58 Q50 58 50 40 L44 44 L38 38 L32 44 L26 38 L20 44 Z\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"30\" r=\"12\" fill=\"#facc15\"/><circle cx=\"28\" cy=\"27\" r=\"2\" fill=\"#111827\"/><circle cx=\"36\" cy=\"27\" r=\"2\" fill=\"#111827\"/><path d=\"M30 32 L34 32 L32 36 Z\" fill=\"#f97316\"/><path d=\"M14 14 L18 20 M50 14 L46 20 M32 6 V12\" stroke=\"#f59e0b\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "The chick hatched after two weeks.",
+      "def": "When a baby bird breaks the egg and comes out."
+    },
+    {
+      "id": "seed",
+      "en": "seed",
+      "vi": "hạt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"20\" cy=\"26\" rx=\"9\" ry=\"6\" fill=\"#a16207\" transform=\"rotate(-20 20 26)\"/><ellipse cx=\"42\" cy=\"22\" rx=\"9\" ry=\"6\" fill=\"#ca8a04\" transform=\"rotate(25 42 22)\"/><ellipse cx=\"30\" cy=\"44\" rx=\"9\" ry=\"6\" fill=\"#78350f\" transform=\"rotate(10 30 44)\"/><ellipse cx=\"50\" cy=\"46\" rx=\"7\" ry=\"5\" fill=\"#a16207\"/></svg>",
+      "level": "andy",
+      "ex": "Sparrows crack seeds with their beaks.",
+      "def": "A small hard part of a plant. Many birds eat seeds."
+    },
+    {
+      "id": "worm",
+      "en": "worm",
+      "vi": "con giun",
+      "pic": "🪱",
+      "level": "andy",
+      "ex": "The robin pulled a worm out of the ground.",
+      "def": "A long, thin, soft animal with no legs. It lives in the soil."
+    },
+    {
+      "id": "peck",
+      "en": "peck",
+      "vi": "mổ (thức ăn)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"26\" cy=\"22\" r=\"12\" fill=\"#ef4444\"/><circle cx=\"29\" cy=\"18\" r=\"2.5\" fill=\"#111827\"/><path d=\"M34 26 L42 40 L30 32 Z\" fill=\"#f59e0b\"/><ellipse cx=\"46\" cy=\"52\" rx=\"4\" ry=\"3\" fill=\"#78350f\"/><rect x=\"4\" y=\"56\" width=\"56\" height=\"4\" fill=\"#84cc16\"/><path d=\"M48 36 l4 -4 M52 42 l5 -1\" stroke=\"#64748b\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The chicken pecks at the rice.",
+      "def": "Hit or pick up food quickly with a beak."
+    },
+    {
+      "id": "chick",
+      "en": "chick",
+      "vi": "chim non, gà con",
+      "pic": "🐥",
+      "level": "amy",
+      "ex": "Cheep, cheep! A little chick!",
+      "def": "A baby bird."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Feathers, wings and beaks",
+      "paras": [
+        "A bird has feathers, two wings and a beak. Feathers keep it warm and help it fly.",
+        "A mother bird lays eggs in a nest. The chick hatches and its parents bring it food.",
+        "Beaks are like tools. A sparrow cracks seeds with a short, strong beak. A robin pulls worms from the soil.",
+        "A duck has a flat beak to scoop food from water. Different food, different beaks!"
+      ],
+      "fact": "Science fact: Birds are the only animals in the world with feathers. A chick has a tiny \"egg tooth\" on its beak to break the shell when it hatches."
+    },
+    "amy": {
+      "title": "Little bird",
+      "paras": [
+        "This is a bird.",
+        "It has wings.",
+        "Fly, fly, fly!",
+        "Eggs in the nest."
+      ],
+      "fact": "Cho Amy dang tay vỗ như cánh chim và mổ như chim (chụm ngón tay mổ hạt đậu). Mỗi lần ba mẹ nói \"bird\", \"egg\", \"nest\" con chỉ vào hình."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Four bird beaks and the food each beak is good for\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Different beaks for different food</text><rect x=\"8\" y=\"36\" width=\"76\" height=\"124\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#67e8f9\" stroke-width=\"1.5\"/><circle cx=\"36\" cy=\"80\" r=\"18\" fill=\"#a16207\"/><circle cx=\"42\" cy=\"74\" r=\"3\" fill=\"#111827\"/><path d=\"M52 73 L70 80 L52 87 Z\" fill=\"#f59e0b\"/><ellipse cx=\"32\" cy=\"134\" rx=\"5\" ry=\"3\" fill=\"#78350f\"/><ellipse cx=\"46\" cy=\"138\" rx=\"5\" ry=\"3\" fill=\"#78350f\"/><ellipse cx=\"60\" cy=\"132\" rx=\"5\" ry=\"3\" fill=\"#78350f\"/><text x=\"46\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">sparrow</text><text x=\"46\" y=\"194\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#0e7490\">short, strong</text><text x=\"46\" y=\"208\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">cracks seeds</text><rect x=\"91\" y=\"36\" width=\"76\" height=\"124\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#67e8f9\" stroke-width=\"1.5\"/><circle cx=\"119\" cy=\"80\" r=\"18\" fill=\"#78350f\"/><circle cx=\"125\" cy=\"74\" r=\"3\" fill=\"#111827\"/><path d=\"M135 71 Q159 70 156 92 L151 85 L135 89 Z\" fill=\"#eab308\"/><ellipse cx=\"125\" cy=\"135\" rx=\"16\" ry=\"7\" fill=\"#60a5fa\"/><path d=\"M141 135 L151 127 L151 143 Z\" fill=\"#60a5fa\"/><text x=\"129\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">eagle</text><text x=\"129\" y=\"194\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#0e7490\">hooked</text><text x=\"129\" y=\"208\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">tears meat</text><rect x=\"174\" y=\"36\" width=\"76\" height=\"124\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#67e8f9\" stroke-width=\"1.5\"/><circle cx=\"202\" cy=\"80\" r=\"18\" fill=\"#16a34a\"/><circle cx=\"208\" cy=\"74\" r=\"3\" fill=\"#111827\"/><path d=\"M218 77 L248 80 L218 83 Z\" fill=\"#1f2937\"/><circle cx=\"212\" cy=\"136\" r=\"5\" fill=\"#facc15\"/><circle cx=\"204\" cy=\"136\" r=\"6\" fill=\"#f472b6\"/><circle cx=\"220\" cy=\"136\" r=\"6\" fill=\"#f472b6\"/><circle cx=\"212\" cy=\"128\" r=\"6\" fill=\"#f472b6\"/><circle cx=\"212\" cy=\"144\" r=\"6\" fill=\"#f472b6\"/><circle cx=\"212\" cy=\"136\" r=\"4\" fill=\"#facc15\"/><text x=\"212\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">hummingbird</text><text x=\"212\" y=\"194\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#0e7490\">long, thin</text><text x=\"212\" y=\"208\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">drinks nectar</text><rect x=\"257\" y=\"36\" width=\"76\" height=\"124\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#67e8f9\" stroke-width=\"1.5\"/><circle cx=\"285\" cy=\"80\" r=\"18\" fill=\"#15803d\"/><circle cx=\"291\" cy=\"74\" r=\"3\" fill=\"#111827\"/><path d=\"M301 73 L321 75 Q327 80 321 86 L301 87 Z\" fill=\"#f97316\"/><path d=\"M269 136 q6 -6 12 0 t12 0 t12 0 t12 0\" stroke=\"#0284c7\" stroke-width=\"3\" fill=\"none\"/><path d=\"M269 146 q6 -6 12 0 t12 0 t12 0 t12 0\" stroke=\"#0284c7\" stroke-width=\"3\" fill=\"none\"/><text x=\"295\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">duck</text><text x=\"295\" y=\"194\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#0e7490\">flat, wide</text><text x=\"295\" y=\"208\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">scoops food</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which tool will pick up the most beans in 30 seconds – tweezers, spoon, chopsticks or a clothes peg? Guess first!",
+      "Compare: how is a duck's beak different from an eagle's beak?",
+      "Explain: why can't a sparrow eat nectar from a flower like a hummingbird? Because …"
+    ],
+    "amy": [
+      "Where is the bird's egg? Point!",
+      "Can a bird fly? Can a fish fly?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "bird",
+          "nest",
+          "egg",
+          "wing",
+          "fly",
+          "chick"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the eggs!",
+        "vi": "Chạm vỡ bong bóng có quả trứng",
+        "target": "egg",
+        "others": [
+          "🐦",
+          "🪺",
+          "🐥",
+          "🐟",
+          "🍎"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "bird",
+          "nest",
+          "egg",
+          "chick"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Fly or not fly?",
+        "vi": "Kéo hình vào giỏ BAY ĐƯỢC hoặc KHÔNG BAY",
+        "cats": [
+          {
+            "id": "fly",
+            "label": "can fly",
+            "pic": "🕊️"
+          },
+          {
+            "id": "nofly",
+            "label": "cannot fly",
+            "pic": "🚫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐦",
+            "label": "bird",
+            "cat": "fly"
+          },
+          {
+            "pic": "🦋",
+            "label": "butterfly",
+            "cat": "fly"
+          },
+          {
+            "pic": "✈️",
+            "label": "plane",
+            "cat": "fly"
+          },
+          {
+            "pic": "🐟",
+            "label": "fish",
+            "cat": "nofly"
+          },
+          {
+            "pic": "🐱",
+            "label": "cat",
+            "cat": "nofly"
+          },
+          {
+            "pic": "🐶",
+            "label": "dog",
+            "cat": "nofly"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🐦",
+            "say": "Flap your wings like a bird!"
+          },
+          {
+            "pic": "🕊️",
+            "say": "Fly, fly around the room!"
+          },
+          {
+            "pic": "🐔",
+            "say": "Peck, peck, peck like a chicken!"
+          },
+          {
+            "pic": "🪺",
+            "say": "Sit in your nest! Make a circle with your arms."
+          },
+          {
+            "pic": "🐥",
+            "say": "You are a little chick. Cheep, cheep!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "bird",
+          "feather",
+          "beak",
+          "wing",
+          "nest",
+          "egg",
+          "fly",
+          "hatch",
+          "seed",
+          "worm",
+          "peck"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "From egg to flying bird",
+        "vi": "Chạm theo đúng thứ tự vòng đời của chim",
+        "steps": [
+          {
+            "pic": "🪺",
+            "t": "The mother bird lays eggs in a nest."
+          },
+          {
+            "pic": "🥚",
+            "t": "The parents sit on the eggs to keep them warm."
+          },
+          {
+            "pic": "🐣",
+            "t": "The chick hatches from the egg."
+          },
+          {
+            "pic": "🪱",
+            "t": "The parents bring worms and seeds to the chick."
+          },
+          {
+            "pic": "🪶",
+            "t": "Feathers grow on the chick's wings."
+          },
+          {
+            "pic": "🐦",
+            "t": "The young bird learns to fly."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A bird has a hard mouth called a ___ .",
+            "a": "beak"
+          },
+          {
+            "s": "Soft ___ keep a bird warm.",
+            "a": "feather"
+          },
+          {
+            "s": "The bird flaps its ___ to fly.",
+            "a": "wing"
+          },
+          {
+            "s": "The mother bird lays eggs in a ___ .",
+            "a": "nest"
+          },
+          {
+            "s": "The chick will ___ from the egg.",
+            "a": "hatch"
+          },
+          {
+            "s": "A sparrow cracks a ___ with its short beak.",
+            "a": "seed"
+          },
+          {
+            "s": "The robin pulled a ___ out of the soil.",
+            "a": "worm"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Bird scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "All birds have feathers.",
+            "a": true,
+            "why": "Feathers are what make a bird a bird."
+          },
+          {
+            "s": "All birds can fly.",
+            "a": false,
+            "why": "Penguins and ostriches are birds, but they cannot fly."
+          },
+          {
+            "s": "A bat is a bird.",
+            "a": false,
+            "why": "A bat can fly, but it has fur, not feathers. It is a mammal."
+          },
+          {
+            "s": "An eagle has a hooked beak to tear meat.",
+            "a": true,
+            "why": "The sharp hook helps it pull meat into small pieces."
+          },
+          {
+            "s": "A hummingbird uses its long, thin beak to drink nectar.",
+            "a": true,
+            "why": "The beak goes deep into the flower."
+          },
+          {
+            "s": "Baby birds hatch from seeds.",
+            "a": false,
+            "why": "Baby birds hatch from eggs. Plants grow from seeds."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Bird or not a bird?",
+        "vi": "Con này có phải là chim không? (gợi ý: có lông vũ không?)",
+        "cats": [
+          {
+            "id": "bird",
+            "label": "bird (feathers)",
+            "pic": "🪶"
+          },
+          {
+            "id": "not",
+            "label": "not a bird",
+            "pic": "❌"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐧",
+            "label": "penguin",
+            "cat": "bird"
+          },
+          {
+            "pic": "🦉",
+            "label": "owl",
+            "cat": "bird"
+          },
+          {
+            "pic": "🦆",
+            "label": "duck",
+            "cat": "bird"
+          },
+          {
+            "pic": "🦩",
+            "label": "flamingo",
+            "cat": "bird"
+          },
+          {
+            "pic": "🦇",
+            "label": "bat",
+            "cat": "not"
+          },
+          {
+            "pic": "🦋",
+            "label": "butterfly",
+            "cat": "not"
+          },
+          {
+            "pic": "🐝",
+            "label": "bee",
+            "cat": "not"
+          },
+          {
+            "pic": "✈️",
+            "label": "plane",
+            "cat": "not"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "beak",
+          "feather",
+          "wing",
+          "nest",
+          "hatch",
+          "worm"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "bird",
+          "beak",
+          "wing",
+          "nest",
+          "egg",
+          "seed",
+          "worm",
+          "peck"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Beak tools challenge",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "1 cái nhíp (giống mỏ mảnh)",
+      "1 cái muỗng (giống mỏ vịt)",
+      "1 đôi đũa (giống mỏ dài của cò)",
+      "1 cái kẹp phơi đồ (giống mỏ khỏe của chim sẻ)",
+      "1 nắm hạt đậu (\"hạt\")",
+      "1 nắm mì sợi đã luộc, để nguội (\"giun\")",
+      "1 bát nước có vài miếng xốp/lá nhỏ nổi (\"thức ăn trong ao\")",
+      "4 cái cốc nhỏ làm \"bụng chim\"",
+      "Đồng hồ bấm giờ (điện thoại), giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Put the beans, the noodles and the bowl of water on the table. This is the bird food.",
+        "vi": "Bày hạt đậu, mì sợi và bát nước lên bàn – đây là thức ăn của chim."
+      },
+      {
+        "en": "Choose a beak: tweezers, spoon, chopsticks or a peg. Predict which one is best for each food.",
+        "vi": "Chọn một \"mỏ\": nhíp, muỗng, đũa hoặc kẹp. Đoán xem mỏ nào hợp với loại thức ăn nào."
+      },
+      {
+        "en": "You have 30 seconds. Pick up beans and put them in your cup. Count them.",
+        "vi": "Có 30 giây: gắp hạt đậu bỏ vào cốc, rồi đếm."
+      },
+      {
+        "en": "Do it again with the noodles and with the floating food in the water.",
+        "vi": "Làm lại với mì sợi và với thức ăn nổi trong bát nước."
+      },
+      {
+        "en": "Change the beak and test again. Which beak was the best for each food?",
+        "vi": "Đổi \"mỏ\" và thử lại. Mỏ nào gắp giỏi nhất với mỗi loại thức ăn?"
+      },
+      {
+        "en": "Match each tool to a real bird: sparrow, robin, heron or duck.",
+        "vi": "Ghép mỗi dụng cụ với một loài chim thật: chim sẻ, chim cổ đỏ, cò, vịt."
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 4 hàng (nhíp, muỗng, đũa, kẹp) × 3 cột (hạt, giun, thức ăn trong nước). Ghi số gắp được trong 30 giây. Tô màu ô có số lớn nhất ở mỗi cột, tính tổng mỗi hàng: \"mỏ\" nào giỏi nhất tổng cộng? Mỏ nào gắp nhiều hơn mỏ kia bao nhiêu?",
+    "amyExtra": "Amy: dùng muỗng (mỏ vịt) xúc đồ nổi trong nước và đếm \"one, two, three\" cùng anh; vỗ cánh và kêu \"tweet, tweet!\" mỗi lần gắp được.",
+    "phrases": [
+      "The ___ picked up the most beans.",
+      "The spoon is like a ___ 's beak.",
+      "I picked up ___ noodles in 30 seconds."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Hạt đậu nhỏ – không để Amy cho vào miệng, mũi, tai; cất ngay sau khi chơi. Đầu nhíp và đũa không chọc vào mặt. Lau khô nước đổ trên sàn để không trơn trượt.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about birds.",
+      "All birds have feathers, wings and a beak.",
+      "A mother bird lays eggs in a nest, and the chicks hatch from the eggs.",
+      "Birds have different beaks because they eat different food.",
+      "A sparrow has a short, strong beak to crack seeds.",
+      "I did a beak tools challenge with tweezers, a spoon, chopsticks and a peg.",
+      "The tweezers picked up more beans than the spoon, but the spoon was better in the water, like a duck's beak.",
+      "Penguins are birds too, but they cannot fly.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about birds.",
+      "This is a bird.",
+      "It has wings. Fly, fly!",
+      "Eggs in the nest.",
+      "Thank you!"
+    ]
+  },
+  "next": "Emergency! Call 115 (Little Doctor) — Cấp cứu 115: tập gọi cấp cứu bằng điện thoại đồ chơi và học thuộc địa chỉ nhà",
+  "plan": [],
+  "log": []
+}

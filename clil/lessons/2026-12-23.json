@@ -1,0 +1,630 @@
+{
+  "date": "2026-12-23",
+  "dayLabel": "Thứ Tư · 23/12/2026",
+  "strand": "Little Doctor",
+  "topic": "Muscles: How do I move?",
+  "topicVi": "Cơ bắp",
+  "session": "1 buổi",
+  "bigQuestion": "How do muscles make my body move?",
+  "bigQuestionVi": "Cơ bắp làm cơ thể con cử động như thế nào?",
+  "clil": {
+    "content": "Cơ thể có hơn 600 cơ. Cơ nối với xương bằng gân và KÉO xương để cơ thể cử động. Cơ chỉ kéo được, không đẩy được, nên chúng làm việc theo cặp: cơ nhị đầu (biceps) ở mặt trước cánh tay co lại (contract – ngắn và phình to) → tay gập; cơ tam đầu (triceps) ở mặt sau co lại → tay duỗi thẳng, còn biceps giãn ra (relax). Tim cũng là một cơ, đập suốt đời; khi tập thể dục tim đập nhanh hơn. Tập luyện đều giúp cơ khỏe hơn; khởi động (stretch) trước khi chơi thể thao giúp tránh chấn thương.",
+    "communication": "When my biceps contracts, my arm bends. / My heart beats faster when I exercise. / Muscles can pull, but they can't push.",
+    "cognition": "Dự đoán và đếm nhịp tim trước – sau khi bật nhảy; sờ cơ biceps khi gập và duỗi tay để so sánh; giải thích vì sao cơ phải làm việc theo cặp; phân loại thói quen tốt / chưa tốt cho cơ bắp.",
+    "culture": "Bài thể dục giữa giờ ở trường, đá cầu, nhảy dây, võ Vovinam đều giúp cơ khỏe. Các vận động viên Việt Nam ở SEA Games tập luyện mỗi ngày. Ở bệnh viện, bác sĩ vật lý trị liệu giúp người bệnh tập lại cơ sau khi bị thương."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Which muscle bends your arm?\" / \"Can muscles push?\" Với Amy: hát bài vận động, chạy, nhảy tại chỗ theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Muscles",
+        "q": "Dr Binocs muscular system for kids"
+      },
+      {
+        "label": "SciShow Kids: How muscles work",
+        "q": "SciShow Kids how do muscles work"
+      },
+      {
+        "label": "Operation Ouch: Muscles",
+        "q": "Operation Ouch muscles for kids"
+      },
+      {
+        "label": "Bài hát vận động (cho Amy)",
+        "q": "walking walking song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When my biceps contracts, my arm bends.",
+      "My heart beats faster when I exercise.",
+      "Muscles can pull, but they can't push."
+    ],
+    "amy": [
+      "I can run!",
+      "I can jump!",
+      "I'm strong!"
+    ]
+  },
+  "words": [
+    {
+      "id": "muscle",
+      "en": "muscle",
+      "vi": "cơ, cơ bắp",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"25\" ry=\"14\" fill=\"#dc2626\"/><path d=\"M10 28 Q32 22 54 28 M8 33 Q32 30 56 33 M10 38 Q32 42 54 38\" stroke=\"#fca5a5\" stroke-width=\"2\" fill=\"none\"/><rect x=\"1\" y=\"29\" width=\"7\" height=\"6\" rx=\"2\" fill=\"#e5e7eb\"/><rect x=\"56\" y=\"29\" width=\"7\" height=\"6\" rx=\"2\" fill=\"#e5e7eb\"/></svg>",
+      "level": "andy",
+      "ex": "I use my leg muscles to run.",
+      "def": "A part of your body that pulls on bones to make you move."
+    },
+    {
+      "id": "biceps",
+      "en": "biceps",
+      "vi": "cơ nhị đầu (mặt trước cánh tay)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 46 L38 46 L46 12\" stroke=\"#fcd9b6\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"24\" cy=\"39\" rx=\"11\" ry=\"6\" fill=\"#ef4444\"/><circle cx=\"47\" cy=\"8\" r=\"6\" fill=\"#fcd9b6\"/></svg>",
+      "level": "andy",
+      "ex": "My biceps is hard when I bend my arm.",
+      "def": "The muscle on the front of your upper arm. It bends your arm."
+    },
+    {
+      "id": "triceps",
+      "en": "triceps",
+      "vi": "cơ tam đầu (mặt sau cánh tay)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 46 L38 46 L46 12\" stroke=\"#fcd9b6\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"22\" cy=\"52\" rx=\"12\" ry=\"4\" fill=\"#ef4444\"/><circle cx=\"47\" cy=\"8\" r=\"6\" fill=\"#fcd9b6\"/></svg>",
+      "level": "andy",
+      "ex": "The triceps makes my arm straight.",
+      "def": "The muscle on the back of your upper arm. It makes your arm straight."
+    },
+    {
+      "id": "contract",
+      "en": "contract",
+      "vi": "co lại",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"12\" fill=\"#ef4444\"/><path d=\"M4 32 h12 M11 27 l5 5 l-5 5 M60 32 h-12 M53 27 l-5 5 l5 5\" stroke=\"#1d4ed8\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "When the biceps contracts, my arm bends.",
+      "def": "When a muscle gets shorter and fatter to pull a bone."
+    },
+    {
+      "id": "relax",
+      "en": "relax",
+      "vi": "giãn ra, thả lỏng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"34\" rx=\"22\" ry=\"6\" fill=\"#fca5a5\"/><path d=\"M14 18 h-10 M8 14 l-4 4 l4 4 M50 18 h10 M56 14 l4 4 l-4 4\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The triceps can relax when the biceps works.",
+      "def": "When a muscle gets long and soft again."
+    },
+    {
+      "id": "strong",
+      "en": "strong",
+      "vi": "khỏe, mạnh",
+      "pic": "🏋️",
+      "level": "both",
+      "ex": "Exercise makes my muscles strong.",
+      "def": "Able to lift or push heavy things."
+    },
+    {
+      "id": "stretch",
+      "en": "stretch",
+      "vi": "khởi động, kéo giãn",
+      "pic": "🧘",
+      "level": "andy",
+      "ex": "We stretch before football.",
+      "def": "Make your body long to get your muscles ready."
+    },
+    {
+      "id": "exercise",
+      "en": "exercise",
+      "vi": "tập thể dục",
+      "pic": "🤸",
+      "level": "andy",
+      "ex": "I exercise every morning.",
+      "def": "Moving your body to keep it healthy and strong."
+    },
+    {
+      "id": "tired",
+      "en": "tired",
+      "vi": "mệt",
+      "pic": "😫",
+      "level": "andy",
+      "ex": "After the race, my legs were tired.",
+      "def": "When you need to rest."
+    },
+    {
+      "id": "heart",
+      "en": "heart",
+      "vi": "tim",
+      "pic": "🫀",
+      "level": "andy",
+      "ex": "My heart beats faster when I run.",
+      "def": "A strong muscle in your chest. It pumps blood."
+    },
+    {
+      "id": "bone",
+      "en": "bone",
+      "vi": "xương",
+      "pic": "🦴",
+      "level": "andy",
+      "ex": "Muscles pull on my bones.",
+      "def": "A hard, white part inside your body."
+    },
+    {
+      "id": "arm",
+      "en": "arm",
+      "vi": "cánh tay",
+      "pic": "💪",
+      "level": "amy",
+      "ex": "Show me your arm!",
+      "def": "The long part from your shoulder to your hand."
+    },
+    {
+      "id": "leg",
+      "en": "leg",
+      "vi": "chân",
+      "pic": "🦵",
+      "level": "amy",
+      "ex": "I have two legs.",
+      "def": "You stand and walk on your legs."
+    },
+    {
+      "id": "run",
+      "en": "run",
+      "vi": "chạy",
+      "pic": "🏃",
+      "level": "amy",
+      "ex": "Run, run, run!",
+      "def": "Move your legs very fast."
+    },
+    {
+      "id": "jump",
+      "en": "jump",
+      "vi": "nhảy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"10\" r=\"6\" fill=\"#fcd9b6\"/><path d=\"M32 16 V34 M32 21 L20 11 M32 21 L44 11 M32 34 L24 44 M32 34 L40 44\" stroke=\"#f97316\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M14 58 h36\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M22 52 l-3 3 M42 52 l3 3\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "level": "amy",
+      "ex": "Jump up high!",
+      "def": "Push your feet off the ground and go up."
+    },
+    {
+      "id": "hand",
+      "en": "hand",
+      "vi": "bàn tay",
+      "pic": "✋",
+      "level": "amy",
+      "ex": "Clap your hands!",
+      "def": "It is at the end of your arm. It has five fingers."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Muscles pull, bones move",
+      "paras": [
+        "You have more than 600 muscles. Muscles pull on your bones to make you move.",
+        "Muscles work in pairs. When your biceps contracts, it gets short and fat and pulls your arm up.",
+        "To make your arm straight, the triceps contracts and the biceps can relax.",
+        "Your heart is a strong muscle too. When you exercise, it beats faster. After lots of exercise, your muscles feel tired."
+      ],
+      "fact": "Doctor fact: Muscles can only pull – they never push! That is why they work in pairs."
+    },
+    "amy": {
+      "title": "I can move!",
+      "paras": [
+        "This is my arm.",
+        "This is my leg.",
+        "I run and jump!",
+        "I am strong!"
+      ],
+      "fact": "Cho Amy chạm vào tay, chân của mình khi ba mẹ nói \"arm\", \"leg\". Chơi trò ba mẹ hô \"Run!\" / \"Jump!\" / \"Stop!\" – con làm theo, rất tốt cho cả tiếng Anh và vận động."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A bent arm: the biceps contracts and the triceps relaxes; muscles pull on bones\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fef2f2\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7f1d1d\">How muscles bend your arm</text><text x=\"90\" y=\"44\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">shoulder</text><rect x=\"84\" y=\"58\" width=\"12\" height=\"104\" rx=\"5\" fill=\"#e7e5e4\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/><circle cx=\"90\" cy=\"58\" r=\"8\" fill=\"#d6d3d1\"/><line x1=\"90\" y1=\"165\" x2=\"180\" y2=\"110\" stroke=\"#e7e5e4\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"165\" r=\"7\" fill=\"#f59e0b\"/><circle cx=\"188\" cy=\"105\" r=\"9\" fill=\"#fcd9b6\"/><ellipse cx=\"109\" cy=\"112\" rx=\"12\" ry=\"32\" fill=\"#ef4444\"/><ellipse cx=\"74\" cy=\"110\" rx=\"6\" ry=\"42\" fill=\"#f9a8d4\"/><line x1=\"120\" y1=\"98\" x2=\"225\" y2=\"62\" stroke=\"#b91c1c\" stroke-width=\"1.5\"/><text x=\"230\" y=\"60\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">biceps contracts</text><text x=\"230\" y=\"74\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#b91c1c\">(short and fat)</text><line x1=\"72\" y1=\"152\" x2=\"45\" y2=\"190\" stroke=\"#be185d\" stroke-width=\"1.5\"/><text x=\"10\" y=\"205\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be185d\">triceps relaxes</text><text x=\"10\" y=\"219\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#be185d\">(long and thin)</text><text x=\"102\" y=\"186\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#92400e\">elbow</text><text x=\"150\" y=\"160\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#57534e\">bones</text><rect x=\"228\" y=\"118\" width=\"102\" height=\"70\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.5\"/><text x=\"279\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7f1d1d\">Muscles only PULL.</text><text x=\"279\" y=\"156\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">They work</text><text x=\"279\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">in pairs.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: you count your heartbeats before and after 30 jumping jacks. Which number will be bigger? Guess first!",
+      "Compare: put your hand on your biceps. Bend your arm, then make it straight. When is the biceps harder?",
+      "Explain: why do muscles need to work in pairs? Because …"
+    ],
+    "amy": [
+      "Can you jump? Jump, jump!",
+      "Show me your strong arm!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "arm",
+          "leg",
+          "run",
+          "jump",
+          "strong",
+          "hand"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the arms!",
+        "vi": "Chạm vỡ bong bóng có cánh tay",
+        "target": "arm",
+        "others": [
+          "🦵",
+          "✋",
+          "🏃",
+          "🦴",
+          "🫀"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "arm",
+          "leg",
+          "hand",
+          "run"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Arms or legs?",
+        "vi": "Kéo hình vào giỏ DÙNG TAY hoặc DÙNG CHÂN",
+        "cats": [
+          {
+            "id": "arm",
+            "label": "arms",
+            "pic": "💪"
+          },
+          {
+            "id": "leg",
+            "label": "legs",
+            "pic": "🦵"
+          }
+        ],
+        "items": [
+          {
+            "pic": "👏",
+            "label": "clap",
+            "cat": "arm"
+          },
+          {
+            "pic": "👋",
+            "label": "wave",
+            "cat": "arm"
+          },
+          {
+            "pic": "🤾",
+            "label": "throw a ball",
+            "cat": "arm"
+          },
+          {
+            "pic": "⚽",
+            "label": "kick a ball",
+            "cat": "leg"
+          },
+          {
+            "pic": "🏃",
+            "label": "run",
+            "cat": "leg"
+          },
+          {
+            "pic": "🚲",
+            "label": "ride a bike",
+            "cat": "leg"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "💪",
+            "say": "Show me your strong arms!"
+          },
+          {
+            "pic": "🏃",
+            "say": "Run on the spot! Run, run!"
+          },
+          {
+            "pic": "🦘",
+            "say": "Jump, jump, jump!"
+          },
+          {
+            "pic": "🙆",
+            "say": "Stretch up high!"
+          },
+          {
+            "pic": "👏",
+            "say": "Clap your hands!"
+          },
+          {
+            "pic": "🦵",
+            "say": "Stamp your legs! Stamp, stamp!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "muscle",
+          "biceps",
+          "triceps",
+          "contract",
+          "relax",
+          "strong",
+          "stretch",
+          "exercise",
+          "tired",
+          "heart",
+          "bone"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How your arm bends",
+        "vi": "Chạm theo đúng thứ tự: cánh tay gập lại như thế nào",
+        "steps": [
+          {
+            "pic": "🧠",
+            "t": "Your brain sends a message to the muscle."
+          },
+          {
+            "pic": "💪",
+            "t": "The biceps contracts: it gets short and fat."
+          },
+          {
+            "pic": "🦴",
+            "t": "It pulls on the bone in your lower arm."
+          },
+          {
+            "pic": "↗️",
+            "t": "Your elbow bends and your hand goes up."
+          },
+          {
+            "pic": "↘️",
+            "t": "To make the arm straight, the triceps contracts and the biceps relaxes."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Muscles pull on your ___ to make you move.",
+            "a": "bone"
+          },
+          {
+            "s": "When muscles ___ , they get short and fat.",
+            "a": "contract"
+          },
+          {
+            "s": "The ___ is on the front of your upper arm.",
+            "a": "biceps"
+          },
+          {
+            "s": "The ___ is on the back of your upper arm.",
+            "a": "triceps"
+          },
+          {
+            "s": "Your ___ is a muscle that pumps blood.",
+            "a": "heart"
+          },
+          {
+            "s": "After running a lot, I feel ___ .",
+            "a": "tired"
+          },
+          {
+            "s": "Before sport, we ___ our muscles.",
+            "a": "stretch"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Muscles can push and pull.",
+            "a": false,
+            "why": "Muscles can only pull. That is why they work in pairs."
+          },
+          {
+            "s": "The biceps and the triceps work as a pair.",
+            "a": true,
+            "why": "One contracts while the other relaxes."
+          },
+          {
+            "s": "Your heart is a muscle.",
+            "a": true,
+            "why": "It is a special muscle that never stops working."
+          },
+          {
+            "s": "Your heart beats more slowly when you run.",
+            "a": false,
+            "why": "It beats faster, to send more blood to your muscles."
+          },
+          {
+            "s": "Exercise helps your muscles get stronger.",
+            "a": true,
+            "why": "Muscles grow stronger when we use them often."
+          },
+          {
+            "s": "When the biceps contracts, your arm gets straight.",
+            "a": false,
+            "why": "When the biceps contracts, your arm bends."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Good for muscles?",
+        "vi": "Thói quen này tốt hay chưa tốt cho cơ bắp?",
+        "cats": [
+          {
+            "id": "good",
+            "label": "good for muscles",
+            "pic": "👍"
+          },
+          {
+            "id": "bad",
+            "label": "not good",
+            "pic": "👎"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🚴",
+            "label": "cycling",
+            "cat": "good"
+          },
+          {
+            "pic": "🏊",
+            "label": "swimming",
+            "cat": "good"
+          },
+          {
+            "pic": "🥚",
+            "label": "eating eggs and fish",
+            "cat": "good"
+          },
+          {
+            "pic": "😴",
+            "label": "sleeping well",
+            "cat": "good"
+          },
+          {
+            "pic": "📱",
+            "label": "games all day",
+            "cat": "bad"
+          },
+          {
+            "pic": "🛋️",
+            "label": "sitting all day",
+            "cat": "bad"
+          },
+          {
+            "pic": "🍭",
+            "label": "too many sweets",
+            "cat": "bad"
+          },
+          {
+            "pic": "🥤",
+            "label": "lots of fizzy drinks",
+            "cat": "bad"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "muscle",
+          "biceps",
+          "triceps",
+          "heart",
+          "bone",
+          "exercise"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "muscle",
+          "strong",
+          "relax",
+          "stretch",
+          "tired",
+          "heart",
+          "bone",
+          "biceps"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Paper arm with rubber-band muscles",
+    "kind": "Làm thủ công",
+    "time": "30 phút",
+    "materials": [
+      "2 dải bìa cứng khoảng 25 × 5 cm (cánh tay trên và cẳng tay)",
+      "1 ghim mũ (ghim xòe 2 chân) làm khớp khuỷu tay",
+      "2 dây chun hoặc 2 bóng bay dài (1 màu đỏ = biceps, 1 màu khác = triceps)",
+      "Băng dính, kéo, bút màu",
+      "Thước kẻ",
+      "Đồng hồ hoặc điện thoại bấm giờ (đếm nhịp tim)"
+    ],
+    "steps": [
+      {
+        "en": "Cut two card strips: the upper arm and the lower arm. Draw a hand on one end.",
+        "vi": "Cắt 2 dải bìa: cánh tay trên và cẳng tay. Vẽ bàn tay ở một đầu."
+      },
+      {
+        "en": "Join the strips with a split pin. This is the elbow.",
+        "vi": "Ghép 2 dải bìa bằng ghim mũ – đây là khuỷu tay."
+      },
+      {
+        "en": "Tape one rubber band on top: it is the biceps. Tape one underneath: it is the triceps.",
+        "vi": "Dán 1 dây chun ở mặt trên làm biceps, 1 dây ở mặt dưới làm triceps."
+      },
+      {
+        "en": "Pull the top band to contract the biceps. Watch the arm bend.",
+        "vi": "Kéo dây trên (biceps co lại) – xem cánh tay gập lên."
+      },
+      {
+        "en": "Pull the bottom band to contract the triceps. Watch the arm get straight.",
+        "vi": "Kéo dây dưới (triceps co lại) – xem cánh tay duỗi thẳng."
+      },
+      {
+        "en": "Feel your own biceps as you bend and straighten your arm.",
+        "vi": "Sờ cơ biceps của con khi gập và duỗi tay thật."
+      }
+    ],
+    "andyExtra": "Andy: đo bàn tay bìa nâng lên được bao nhiêu cm khi kéo dây biceps. Đếm nhịp tim (đặt 2 ngón tay ở cổ tay) trong 15 giây rồi nhân 4 – trước và sau 30 cái bật nhảy; ghi bảng và tính tim đập nhanh hơn bao nhiêu nhịp/phút.",
+    "amyExtra": "Amy: tô màu bàn tay bìa; kéo dây cùng anh và hô \"Up!\" – \"Down!\"; chạy và nhảy tại chỗ cùng anh khi anh đếm nhịp tim.",
+    "phrases": [
+      "When I pulled the biceps band, the arm ___ .",
+      "Before exercise, my heart beat ___ times in one minute.",
+      "After exercise, my heart was ___ than before."
+    ],
+    "safety": "Người lớn cầm kéo và ghim mũ; Amy không ngậm dây chun hay bóng bay (mảnh bóng vỡ rất nguy hiểm nếu hít vào) – cất ngay sau khi chơi. Không bắn dây chun vào mặt. Bật nhảy trên sàn không trơn, nghỉ khi thấy mệt.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about muscles.",
+      "I have more than 600 muscles in my body.",
+      "Muscles pull on my bones to make me move.",
+      "They work in pairs, like the biceps and the triceps.",
+      "When my biceps contracts, my arm bends.",
+      "I made a paper arm with rubber bands as muscles.",
+      "When I pulled the top band, the arm went up!",
+      "After 30 jumping jacks, my heart beat faster, because the heart is a muscle too.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about muscles.",
+      "This is my arm. This is my leg.",
+      "I can run and jump!",
+      "I am strong!",
+      "Thank you!"
+    ]
+  },
+  "next": "Stars and constellations (Space Explorer) — Các vì sao và chòm sao: làm cốc chiếu chòm sao bằng đèn pin",
+  "plan": [],
+  "log": []
+}

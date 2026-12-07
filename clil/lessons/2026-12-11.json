@@ -1,0 +1,613 @@
+{
+  "date": "2026-12-11",
+  "dayLabel": "Thứ Sáu · 11/12/2026",
+  "strand": "Nature Lab",
+  "topic": "Rainforest animals",
+  "topicVi": "Động vật rừng mưa nhiệt đới",
+  "session": "1 buổi",
+  "bigQuestion": "Why do so many animals live in the rainforest?",
+  "bigQuestionVi": "Vì sao có rất nhiều con vật sống trong rừng mưa nhiệt đới?",
+  "clil": {
+    "content": "Rừng mưa nhiệt đới nóng và ẩm, mưa gần như mỗi ngày, nên cây cối xanh tốt quanh năm, có nhiều lá, hoa, quả – thức ăn và chỗ ở cho rất nhiều con vật. Hơn một nửa các loài động vật và thực vật trên Trái Đất sống ở rừng mưa nhiệt đới. Rừng có 4 tầng: tầng vượt tán (emergent – cây cao nhất), tầng tán (canopy – mái lá dày, nhiều quả: vẹt, chim tu-can, con lười, khỉ), tầng dưới tán (understory – tối và ẩm: ếch, rắn), tầng mặt đất (forest floor – rất ít ánh sáng: báo đốm, kiến). Mỗi con vật có môi trường sống (habitat) phù hợp với cơ thể của nó.",
+    "communication": "Sloths live in the canopy because they eat leaves. / A sloth is slower than a monkey. / The jaguar can climb trees and swim.",
+    "cognition": "Phân loại con vật theo tầng rừng; so sánh con vật (nhanh – chậm, bay – leo – nhảy); giải thích vì sao rừng mưa có nhiều con vật (nhiều mưa, nhiều thức ăn, nhiều chỗ ở); sắp xếp vòng đời của ếch theo đúng thứ tự.",
+    "culture": "Việt Nam cũng có rừng nhiệt đới: Vườn quốc gia Cát Tiên ngay ở Đồng Nai, Cúc Phương ở Ninh Bình – có vượn, voọc, chim công, ếch cây, nhiều loài bướm. Rừng mưa lớn nhất thế giới là rừng Amazon ở Nam Mỹ. Các nhà khoa học và kiểm lâm làm việc để bảo vệ rừng và động vật."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Which layer does the sloth live in?\" / \"Why do so many animals live in the rainforest?\" Với Amy: hát bài con vật và làm động tác khỉ, ếch, rắn theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Rainforest",
+        "q": "Dr Binocs tropical rainforest for kids"
+      },
+      {
+        "label": "National Geographic Kids: Rainforest animals",
+        "q": "National Geographic Kids rainforest animals"
+      },
+      {
+        "label": "SciShow Kids: Layers of the rainforest",
+        "q": "SciShow Kids rainforest layers"
+      },
+      {
+        "label": "Bài hát động vật rừng (cho Amy)",
+        "q": "walking in the jungle song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Sloths live in the canopy because they eat leaves.",
+      "A sloth is slower than a monkey.",
+      "A jaguar can climb trees and it can swim."
+    ],
+    "amy": [
+      "I'm a monkey!",
+      "Jump like a frog!",
+      "The parrot flies."
+    ]
+  },
+  "words": [
+    {
+      "id": "rainforest",
+      "en": "rainforest",
+      "vi": "rừng mưa nhiệt đới",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"12\" rx=\"20\" ry=\"8\" fill=\"#94a3b8\"/><path d=\"M20 22 l-2 6 M32 22 l-2 6 M44 22 l-2 6\" stroke=\"#3b82f6\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"14\" y=\"44\" width=\"5\" height=\"16\" fill=\"#78350f\"/><rect x=\"40\" y=\"44\" width=\"5\" height=\"16\" fill=\"#78350f\"/><circle cx=\"16\" cy=\"40\" r=\"11\" fill=\"#16a34a\"/><circle cx=\"32\" cy=\"42\" r=\"10\" fill=\"#15803d\"/><circle cx=\"46\" cy=\"40\" r=\"11\" fill=\"#22c55e\"/></svg>",
+      "level": "andy",
+      "ex": "It rains almost every day in the rainforest.",
+      "def": "A hot, wet forest where it rains a lot."
+    },
+    {
+      "id": "jungle",
+      "en": "jungle",
+      "vi": "rừng rậm",
+      "pic": "🌴",
+      "level": "andy",
+      "ex": "Tigers and monkeys live in the jungle.",
+      "def": "A thick forest in a hot country with many plants."
+    },
+    {
+      "id": "canopy",
+      "en": "canopy",
+      "vi": "tầng tán rừng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"0\" y=\"0\" width=\"64\" height=\"64\" fill=\"#e0f2fe\"/><rect x=\"12\" y=\"34\" width=\"4\" height=\"30\" fill=\"#78350f\"/><rect x=\"30\" y=\"34\" width=\"4\" height=\"30\" fill=\"#78350f\"/><rect x=\"48\" y=\"34\" width=\"4\" height=\"30\" fill=\"#78350f\"/><ellipse cx=\"32\" cy=\"26\" rx=\"32\" ry=\"13\" fill=\"#15803d\"/><ellipse cx=\"18\" cy=\"20\" rx=\"12\" ry=\"8\" fill=\"#22c55e\"/><ellipse cx=\"44\" cy=\"20\" rx=\"12\" ry=\"8\" fill=\"#16a34a\"/><path d=\"M2 8 h12 M8 2 v12\" stroke=\"#facc15\" stroke-width=\"3\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "Parrots fly in the canopy.",
+      "def": "The top part of the forest, where the tree leaves meet like a roof."
+    },
+    {
+      "id": "habitat",
+      "en": "habitat",
+      "vi": "môi trường sống",
+      "pic": "🪺",
+      "level": "andy",
+      "ex": "The rainforest is the habitat of the sloth.",
+      "def": "The natural home of a plant or an animal."
+    },
+    {
+      "id": "rain",
+      "en": "rain",
+      "vi": "mưa",
+      "pic": "🌧️",
+      "level": "andy",
+      "ex": "The rain makes the trees grow tall.",
+      "def": "Water that falls from clouds."
+    },
+    {
+      "id": "sloth",
+      "en": "sloth",
+      "vi": "con lười",
+      "pic": "🦥",
+      "level": "andy",
+      "ex": "The sloth moves more slowly than the monkey.",
+      "def": "A very slow animal that hangs upside down in trees."
+    },
+    {
+      "id": "jaguar",
+      "en": "jaguar",
+      "vi": "báo đốm",
+      "pic": "🐆",
+      "level": "andy",
+      "ex": "A jaguar can swim and climb trees.",
+      "def": "A big wild cat with spots. It is a strong hunter."
+    },
+    {
+      "id": "toucan",
+      "en": "toucan",
+      "vi": "chim tu-can (mỏ to)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"24\" cy=\"38\" rx=\"13\" ry=\"17\" fill=\"#111827\"/><circle cx=\"26\" cy=\"22\" r=\"9\" fill=\"#111827\"/><ellipse cx=\"26\" cy=\"28\" rx=\"6\" ry=\"5\" fill=\"#fef3c7\"/><path d=\"M33 18 Q56 16 60 26 Q50 30 33 27 Z\" fill=\"#f97316\"/><path d=\"M33 25 Q50 28 60 26\" stroke=\"#dc2626\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"28\" cy=\"20\" r=\"2.5\" fill=\"#60a5fa\"/><path d=\"M22 54 L20 62 M28 54 L30 62\" stroke=\"#f59e0b\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "The toucan eats fruit with its big beak.",
+      "def": "A bird with a very big, colourful beak."
+    },
+    {
+      "id": "parrot",
+      "en": "parrot",
+      "vi": "con vẹt",
+      "pic": "🦜",
+      "level": "both",
+      "ex": "The parrot is red, blue and yellow.",
+      "def": "A colourful bird. Some parrots can copy words."
+    },
+    {
+      "id": "monkey",
+      "en": "monkey",
+      "vi": "con khỉ",
+      "pic": "🐒",
+      "level": "both",
+      "ex": "The monkey swings from tree to tree.",
+      "def": "An animal with a long tail. It climbs trees."
+    },
+    {
+      "id": "frog",
+      "en": "frog",
+      "vi": "con ếch",
+      "pic": "🐸",
+      "level": "both",
+      "ex": "The frog jumps! Hop, hop!",
+      "def": "A small green animal that jumps. It lives near water."
+    },
+    {
+      "id": "tree",
+      "en": "tree",
+      "vi": "cái cây",
+      "pic": "🌳",
+      "level": "amy",
+      "ex": "The monkey is in the tree.",
+      "def": "A tall plant with leaves and branches."
+    },
+    {
+      "id": "snake",
+      "en": "snake",
+      "vi": "con rắn",
+      "pic": "🐍",
+      "level": "amy",
+      "ex": "The snake is long.",
+      "def": "A long animal with no legs. Ssss!"
+    },
+    {
+      "id": "butterfly",
+      "en": "butterfly",
+      "vi": "con bướm",
+      "pic": "🦋",
+      "level": "amy",
+      "ex": "The butterfly flies.",
+      "def": "An insect with big, pretty wings."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "A home for many animals",
+      "paras": [
+        "A rainforest is a hot, wet jungle. It rains almost every day, so the trees grow very tall.",
+        "The top of the trees is called the canopy. Parrots, toucans and monkeys live there. They eat lots of fruit.",
+        "A sloth hangs in the canopy too. It is slower than any other animal in the forest.",
+        "Frogs and snakes live lower down. On the dark forest floor, a jaguar hunts. Every animal has its own habitat."
+      ],
+      "fact": "Science fact: Sloths move so slowly that tiny green plants called algae grow on their fur. It helps them hide in the trees!"
+    },
+    "amy": {
+      "title": "In the jungle",
+      "paras": [
+        "Look! A monkey in the tree.",
+        "A parrot. It flies!",
+        "A frog. Hop, hop!",
+        "A snake. Ssss!"
+      ],
+      "fact": "Ba mẹ nói tên con vật, Amy làm động tác: monkey – gãi đầu kêu \"oo-oo\", frog – nhảy cóc, snake – bò và kêu \"ssss\", parrot – vẫy tay như cánh. Đổi vai: Amy làm, ba mẹ đoán."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Four layers of the rainforest and animals that live in each layer\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Layers of the rainforest</text><rect x=\"10\" y=\"28\" width=\"320\" height=\"44\" fill=\"#bae6fd\"/><rect x=\"10\" y=\"72\" width=\"320\" height=\"50\" fill=\"#15803d\"/><rect x=\"10\" y=\"122\" width=\"320\" height=\"50\" fill=\"#4d7c0f\"/><rect x=\"10\" y=\"172\" width=\"320\" height=\"48\" fill=\"#78350f\"/><rect x=\"148\" y=\"48\" width=\"8\" height=\"172\" fill=\"#451a03\"/><ellipse cx=\"152\" cy=\"46\" rx=\"28\" ry=\"13\" fill=\"#166534\"/><path d=\"M196 36 l-3 8 M208 40 l-3 8 M220 34 l-3 8 M202 52 l-3 8 M214 54 l-3 8\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"18\" y=\"46\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">emergent</text><text x=\"18\" y=\"60\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#0c4a6e\">tallest trees</text><text x=\"322\" y=\"54\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0c4a6e\">eagle, butterfly</text><text x=\"18\" y=\"94\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">canopy</text><text x=\"18\" y=\"108\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#dcfce7\">leafy roof, lots of fruit</text><text x=\"322\" y=\"101\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#ffffff\">parrot, toucan, sloth, monkey</text><text x=\"18\" y=\"144\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">understory</text><text x=\"18\" y=\"158\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#ecfccb\">dark and damp</text><text x=\"322\" y=\"151\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#ffffff\">frog, snake</text><text x=\"18\" y=\"193\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">forest floor</text><text x=\"18\" y=\"207\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#fde68a\">very little sunlight</text><text x=\"322\" y=\"200\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#ffffff\">jaguar, ants</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if people cut down the trees in the canopy, what will happen to the sloths and parrots? Guess first!",
+      "Compare: which animal is faster – a jaguar or a sloth? Which one can fly – a parrot or a monkey?",
+      "Explain: why do so many animals live in the rainforest? Because …"
+    ],
+    "amy": [
+      "Where is the monkey? In the tree or in the water?",
+      "Can a frog jump? Show me!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "monkey",
+          "parrot",
+          "frog",
+          "tree",
+          "snake",
+          "butterfly"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the frogs!",
+        "vi": "Chạm vỡ bong bóng có con ếch",
+        "target": "frog",
+        "others": [
+          "🐒",
+          "🦜",
+          "🐍",
+          "🦋",
+          "🌳"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "monkey",
+          "parrot",
+          "frog",
+          "snake"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Fly or not fly?",
+        "vi": "Kéo hình vào giỏ BAY ĐƯỢC hoặc KHÔNG BAY",
+        "cats": [
+          {
+            "id": "fly",
+            "label": "can fly",
+            "pic": "🪽"
+          },
+          {
+            "id": "nofly",
+            "label": "cannot fly",
+            "pic": "🚫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🦜",
+            "label": "parrot",
+            "cat": "fly"
+          },
+          {
+            "pic": "🦋",
+            "label": "butterfly",
+            "cat": "fly"
+          },
+          {
+            "pic": "🦇",
+            "label": "bat",
+            "cat": "fly"
+          },
+          {
+            "pic": "🐸",
+            "label": "frog",
+            "cat": "nofly"
+          },
+          {
+            "pic": "🐍",
+            "label": "snake",
+            "cat": "nofly"
+          },
+          {
+            "pic": "🐒",
+            "label": "monkey",
+            "cat": "nofly"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🐒",
+            "say": "Climb like a monkey! Oo-oo!"
+          },
+          {
+            "pic": "🐸",
+            "say": "Jump like a frog! Hop, hop!"
+          },
+          {
+            "pic": "🐍",
+            "say": "Wiggle like a snake! Ssss!"
+          },
+          {
+            "pic": "🦜",
+            "say": "Fly like a parrot! Flap your wings!"
+          },
+          {
+            "pic": "🦥",
+            "say": "Move slowly like a sloth… slowly…"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "rainforest",
+          "jungle",
+          "canopy",
+          "habitat",
+          "rain",
+          "sloth",
+          "jaguar",
+          "toucan",
+          "parrot",
+          "monkey",
+          "frog"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "A frog's life cycle",
+        "vi": "Chạm theo đúng thứ tự vòng đời của ếch",
+        "steps": [
+          {
+            "pic": "🫧",
+            "t": "A frog lays eggs in the water."
+          },
+          {
+            "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"22\" cy=\"32\" rx=\"12\" ry=\"10\" fill=\"#365314\"/><path d=\"M33 32 Q46 24 58 32 Q46 40 33 32 Z\" fill=\"#65a30d\"/><circle cx=\"18\" cy=\"29\" r=\"2.5\" fill=\"#ffffff\"/></svg>",
+            "t": "A tadpole comes out of the egg. It swims with its tail."
+          },
+          {
+            "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"24\" cy=\"30\" rx=\"12\" ry=\"10\" fill=\"#4d7c0f\"/><path d=\"M35 30 Q46 24 58 30 Q46 36 35 30 Z\" fill=\"#65a30d\"/><path d=\"M20 39 L14 50 M28 39 L32 50\" stroke=\"#4d7c0f\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"20\" cy=\"27\" r=\"2.5\" fill=\"#ffffff\"/></svg>",
+            "t": "The tadpole grows back legs, then front legs."
+          },
+          {
+            "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"30\" cy=\"36\" rx=\"14\" ry=\"10\" fill=\"#22c55e\"/><path d=\"M44 38 L54 40\" stroke=\"#22c55e\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"24\" cy=\"28\" r=\"4\" fill=\"#22c55e\"/><circle cx=\"34\" cy=\"28\" r=\"4\" fill=\"#22c55e\"/><circle cx=\"24\" cy=\"28\" r=\"1.6\" fill=\"#111827\"/><circle cx=\"34\" cy=\"28\" r=\"1.6\" fill=\"#111827\"/><path d=\"M18 44 L12 52 M40 44 L46 52\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+            "t": "It becomes a froglet with a short tail."
+          },
+          {
+            "pic": "🐸",
+            "t": "The tail is gone. Now it is a frog and it can jump!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "It rains almost every day in the ___ .",
+            "a": "rainforest"
+          },
+          {
+            "s": "The top of the trees is called the ___ .",
+            "a": "canopy"
+          },
+          {
+            "s": "A ___ is very slow and hangs upside down.",
+            "a": "sloth"
+          },
+          {
+            "s": "A ___ is a big cat with spots.",
+            "a": "jaguar"
+          },
+          {
+            "s": "The ___ has a very big, colourful beak.",
+            "a": "toucan"
+          },
+          {
+            "s": "The rainforest is the ___ of many animals.",
+            "a": "habitat"
+          },
+          {
+            "s": "The ___ swings from tree to tree.",
+            "a": "monkey"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Nature check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "It rains a lot in the rainforest.",
+            "a": true,
+            "why": "Rainforests are hot and wet. It rains almost every day."
+          },
+          {
+            "s": "A sloth is faster than a jaguar.",
+            "a": false,
+            "why": "Sloths are very slow. Jaguars are fast hunters."
+          },
+          {
+            "s": "The canopy is at the top of the trees.",
+            "a": true,
+            "why": "The leaves at the top make a roof called the canopy."
+          },
+          {
+            "s": "The forest floor gets a lot of sunlight.",
+            "a": false,
+            "why": "The canopy stops most of the sunlight, so the floor is dark."
+          },
+          {
+            "s": "A tadpole grows into a frog.",
+            "a": true,
+            "why": "It grows legs, loses its tail and becomes a frog."
+          },
+          {
+            "s": "Every animal can live in every habitat.",
+            "a": false,
+            "why": "Animals need the right food and home. A sloth needs trees."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Canopy or forest floor?",
+        "vi": "Con vật này sống ở tầng tán hay mặt đất?",
+        "cats": [
+          {
+            "id": "canopy",
+            "label": "canopy",
+            "pic": "🌳"
+          },
+          {
+            "id": "floor",
+            "label": "forest floor",
+            "pic": "🍂"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🦜",
+            "label": "parrot",
+            "cat": "canopy"
+          },
+          {
+            "pic": "🦥",
+            "label": "sloth",
+            "cat": "canopy"
+          },
+          {
+            "pic": "🐒",
+            "label": "monkey",
+            "cat": "canopy"
+          },
+          {
+            "pic": "🦇",
+            "label": "fruit bat",
+            "cat": "canopy"
+          },
+          {
+            "pic": "🐆",
+            "label": "jaguar",
+            "cat": "floor"
+          },
+          {
+            "pic": "🐜",
+            "label": "ant",
+            "cat": "floor"
+          },
+          {
+            "pic": "🪲",
+            "label": "beetle",
+            "cat": "floor"
+          },
+          {
+            "pic": "🍄",
+            "label": "mushroom",
+            "cat": "floor"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "sloth",
+          "jaguar",
+          "parrot",
+          "toucan",
+          "canopy",
+          "rainforest"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "frog",
+          "rain",
+          "sloth",
+          "monkey",
+          "parrot",
+          "jungle",
+          "jaguar",
+          "canopy"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Animal masks and a rainforest layers poster",
+    "kind": "Làm thủ công",
+    "time": "35–40 phút",
+    "materials": [
+      "2–3 đĩa giấy",
+      "Giấy màu (xanh lá, nâu, vàng, đỏ, xanh dương) hoặc giấy A4 trắng và bút màu",
+      "Dây chun (thun) hoặc que kem/đũa để cầm mặt nạ",
+      "Kéo (kéo trẻ em đầu tròn cho Andy, ba mẹ cắt giúp Amy)",
+      "Keo dán hoặc hồ dán, băng keo",
+      "1 tờ giấy to (A3 hoặc 2 tờ A4 dán lại) làm poster",
+      "Thước kẻ, bút chì"
+    ],
+    "steps": [
+      {
+        "en": "Choose an animal: monkey, parrot, frog, sloth or jaguar.",
+        "vi": "Chọn một con vật: khỉ, vẹt, ếch, con lười hoặc báo đốm."
+      },
+      {
+        "en": "Ask an adult to cut two eye holes in a paper plate. Colour the plate and stick on ears, a beak or spots.",
+        "vi": "Nhờ ba mẹ khoét 2 lỗ mắt trên đĩa giấy. Tô màu, dán tai, mỏ hoặc đốm."
+      },
+      {
+        "en": "Tape an elastic band or a stick to the mask.",
+        "vi": "Dán dây chun hoặc que vào mặt nạ."
+      },
+      {
+        "en": "Make the poster: draw 4 layers – emergent, canopy, understory and forest floor.",
+        "vi": "Làm poster: chia tờ giấy thành 4 tầng – vượt tán, tán rừng, dưới tán, mặt đất."
+      },
+      {
+        "en": "Draw or stick each animal in its layer and write its name.",
+        "vi": "Vẽ hoặc dán mỗi con vật vào đúng tầng và viết tên con vật."
+      },
+      {
+        "en": "Put on your mask and tell your family: \"I'm a sloth. I live in the canopy.\"",
+        "vi": "Đeo mặt nạ và giới thiệu với cả nhà: \"I'm a sloth. I live in the canopy.\""
+      }
+    ],
+    "andyExtra": "Andy: dùng thước chia poster cao 40 cm thành 4 tầng bằng nhau (mỗi tầng bao nhiêu cm?). Vẽ ít nhất 8 con vật, đếm xem tầng nào có nhiều con vật nhất và viết số bên cạnh mỗi tầng. Thêm mũi tên mưa và mặt trời ở trên cùng.",
+    "amyExtra": "Amy: tô màu và dán đốm cho mặt nạ ếch hoặc khỉ; dán con vật (ba mẹ cắt sẵn) lên poster và gọi tên \"monkey, parrot, frog, snake\"; đeo mặt nạ làm động tác con vật.",
+    "phrases": [
+      "I'm a ___ . I live in the ___ .",
+      "The ___ is slower than the monkey.",
+      "There are ___ animals in the canopy."
+    ],
+    "safety": "Ba mẹ cắt lỗ mắt và các hình khó; Andy dùng kéo đầu tròn khi có ba mẹ ngồi cạnh, Amy không tự dùng kéo. Dây chun không quấn quanh cổ, không kéo căng bắn vào mặt. Keo dán không cho vào miệng, rửa tay sau khi làm.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about rainforest animals.",
+      "A rainforest is a hot, wet jungle, and it rains almost every day.",
+      "So many animals live there because there is lots of food and lots of trees.",
+      "The top of the trees is called the canopy, and parrots, toucans and monkeys live there.",
+      "A sloth lives in the canopy too, and it is slower than any other animal.",
+      "A jaguar hunts on the dark forest floor.",
+      "I made a jaguar mask with a paper plate and a poster of the four rainforest layers.",
+      "Every animal has its own habitat, so we must protect the rainforest.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about jungle animals.",
+      "This is my monkey mask.",
+      "The monkey is in the tree.",
+      "The frog jumps. Hop, hop!",
+      "Thank you!"
+    ]
+  },
+  "next": "Sleep: Why do we need it? (Little Doctor) — Giấc ngủ: làm nhật ký giấc ngủ và đồng hồ giờ đi ngủ bằng giấy",
+  "plan": [],
+  "log": []
+}

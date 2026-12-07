@@ -1,0 +1,589 @@
+{
+  "date": "2027-01-08",
+  "dayLabel": "Thứ Sáu · 08/01/2027",
+  "strand": "Little Doctor",
+  "topic": "Water: Our body needs it",
+  "topicVi": "Nước và cơ thể",
+  "session": "1 buổi",
+  "bigQuestion": "Why must we drink water every day?",
+  "bigQuestionVi": "Vì sao chúng ta phải uống nước mỗi ngày?",
+  "clil": {
+    "content": "Hơn một nửa cơ thể là nước (người lớn khoảng 60%, trẻ em còn nhiều hơn một chút). Nước có trong máu, giúp mang thức ăn và oxy đi khắp cơ thể, giữ nhiệt độ cơ thể (đổ mồ hôi để làm mát) và giúp thận (kidneys) lọc chất thải ra ngoài thành nước tiểu. Mỗi ngày cơ thể mất nước qua mồ hôi, nước tiểu, hơi thở nên phải uống bù. Thiếu nước: khát, mệt, đau đầu, nước tiểu vàng đậm. Nước tiểu vàng nhạt = uống đủ nước. Trẻ 7 tuổi cần khoảng 5–6 cốc nước mỗi ngày (thêm khi trời nóng, chạy nhảy).",
+    "communication": "I drink water because my body needs it. / When I run, I sweat and I feel thirsty. / Water is better than soft drinks.",
+    "cognition": "Dự đoán cơ thể có bao nhiêu phần là nước bằng mô hình 10 cốc; đếm và ghi số cốc nước uống mỗi ngày vào bảng; so sánh ngày nóng – ngày mát, ngày chạy nhảy – ngày nghỉ; giải thích vì sao ta khát sau khi chơi thể thao; phân loại đồ uống tốt/không tốt cho cơ thể.",
+    "culture": "Việt Nam trời nóng nên dễ mất nước qua mồ hôi – học sinh mang bình nước đến trường. Các món có nhiều nước như canh, dưa hấu, cam cũng giúp cơ thể. Bác sĩ khuyên uống nước lọc, sữa thay cho nước ngọt có ga. Nhiều nơi trên thế giới thiếu nước sạch, nên mỗi giọt nước đều quý."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Why does our body need water?\" / \"How does water go out of our body?\" Với Amy: hát bài uống nước và giả vờ uống từng ngụm.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Why do we need water?",
+        "q": "Dr Binocs why do we need to drink water"
+      },
+      {
+        "label": "SciShow Kids: Water in your body",
+        "q": "SciShow Kids why do we need water body"
+      },
+      {
+        "label": "Peekaboo Kidz: Kidneys",
+        "q": "Peekaboo Kidz kidneys for kids"
+      },
+      {
+        "label": "Bài hát uống nước (cho Amy)",
+        "q": "drink water song for kids toddlers"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "I drink water because my body needs it.",
+      "When I run in the hot sun, I sweat and I feel thirsty.",
+      "Water is better for my body than soft drinks."
+    ],
+    "amy": [
+      "I am thirsty!",
+      "Water, please!",
+      "Drink, drink, drink!"
+    ]
+  },
+  "words": [
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "both",
+      "ex": "My body needs water every day.",
+      "def": "A clear liquid. People, animals and plants need it to live."
+    },
+    {
+      "id": "thirsty",
+      "en": "thirsty",
+      "vi": "khát nước",
+      "pic": "🥵",
+      "level": "both",
+      "ex": "I am thirsty after playing football.",
+      "def": "When you need to drink something."
+    },
+    {
+      "id": "kidneys",
+      "en": "kidneys",
+      "vi": "thận",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M24 10 C10 10 8 30 14 42 C18 52 30 50 28 38 C26 30 34 26 32 18 C31 12 28 10 24 10 Z\" fill=\"#b91c1c\"/><path d=\"M40 10 C54 10 56 30 50 42 C46 52 34 50 36 38 C38 30 30 26 32 18 C33 12 36 10 40 10 Z\" fill=\"#b91c1c\"/><path d=\"M27 40 Q30 48 30 60 M37 40 Q34 48 34 60\" stroke=\"#facc15\" stroke-width=\"3\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "My kidneys clean my blood.",
+      "def": "Two bean-shaped organs that clean your blood and make urine."
+    },
+    {
+      "id": "sweat",
+      "en": "sweat",
+      "vi": "mồ hôi",
+      "pic": "💦",
+      "level": "andy",
+      "ex": "When I run, I sweat.",
+      "def": "Salty water that comes out of your skin when you are hot."
+    },
+    {
+      "id": "urine",
+      "en": "urine",
+      "vi": "nước tiểu",
+      "pic": "🚽",
+      "level": "andy",
+      "ex": "Pale yellow urine means you drink enough water.",
+      "def": "The yellow water your body sends out when you go to the toilet."
+    },
+    {
+      "id": "drink",
+      "en": "drink",
+      "vi": "uống",
+      "pic": "🥤",
+      "level": "both",
+      "ex": "I drink a cup of water in the morning.",
+      "def": "Take water or milk into your mouth and swallow it."
+    },
+    {
+      "id": "healthy",
+      "en": "healthy",
+      "vi": "khỏe mạnh",
+      "pic": "💪",
+      "level": "andy",
+      "ex": "Water helps me stay healthy.",
+      "def": "Strong and well, not ill."
+    },
+    {
+      "id": "bottle",
+      "en": "bottle",
+      "vi": "chai, bình nước",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"26\" y=\"4\" width=\"12\" height=\"8\" rx=\"2\" fill=\"#1d4ed8\"/><path d=\"M24 12 h16 l4 8 v36 a4 4 0 0 1 -4 4 h-16 a4 4 0 0 1 -4 -4 v-36 Z\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><path d=\"M22 30 h20 v26 a3 3 0 0 1 -3 3 h-14 a3 3 0 0 1 -3 -3 Z\" fill=\"#60a5fa\"/></svg>",
+      "level": "both",
+      "ex": "I take my water bottle to school.",
+      "def": "A tall container for water or other drinks."
+    },
+    {
+      "id": "cup",
+      "en": "cup",
+      "vi": "cái cốc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 14 h36 l-5 42 a4 4 0 0 1 -4 4 h-18 a4 4 0 0 1 -4 -4 Z\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M17 28 h30 l-3 28 a3 3 0 0 1 -3 3 h-18 a3 3 0 0 1 -3 -3 Z\" fill=\"#60a5fa\"/></svg>",
+      "level": "both",
+      "ex": "Amy has a cup of water.",
+      "def": "A small container you drink from."
+    },
+    {
+      "id": "body",
+      "en": "body",
+      "vi": "cơ thể",
+      "pic": "🧍",
+      "level": "andy",
+      "ex": "More than half of my body is water.",
+      "def": "All of a person: head, arms, legs and everything inside."
+    },
+    {
+      "id": "tired",
+      "en": "tired",
+      "vi": "mệt",
+      "pic": "😴",
+      "level": "andy",
+      "ex": "When I do not drink enough water, I feel tired.",
+      "def": "When you need rest or sleep."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "amy",
+      "ex": "The sun is hot. I am thirsty!",
+      "def": "The big hot star in the sky. It gives us light."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Water for my body",
+      "paras": [
+        "More than half of my body is water! It is in my blood, my brain and my muscles.",
+        "Every day, water goes out of my body. When I am hot, I sweat. My kidneys clean my blood and make urine.",
+        "So I must drink every day. When I do not drink enough, I feel thirsty and tired.",
+        "I take my bottle to school. Water helps me stay healthy."
+      ],
+      "fact": "Doctor fact: Your brain is about three quarters water. When you drink enough water, it is easier to think and learn!"
+    },
+    "amy": {
+      "title": "Water, please!",
+      "paras": [
+        "The sun is hot.",
+        "I am thirsty.",
+        "I have a cup.",
+        "Drink, drink, drink! Ahh!"
+      ],
+      "fact": "Dán một nhãn dán lên bảng mỗi khi Amy uống hết một cốc nước; mỗi lần ba mẹ hỏi \"Are you thirsty?\" để con trả lời \"Yes! Water, please!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Body cup model: about 6 of 10 parts water, and how water goes in and out of the body\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Water in my body</text><rect x=\"45\" y=\"40\" width=\"60\" height=\"16\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"56\" width=\"60\" height=\"16\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"72\" width=\"60\" height=\"16\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"88\" width=\"60\" height=\"16\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"104\" width=\"60\" height=\"16\" fill=\"#60a5fa\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"120\" width=\"60\" height=\"16\" fill=\"#60a5fa\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"136\" width=\"60\" height=\"16\" fill=\"#60a5fa\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"152\" width=\"60\" height=\"16\" fill=\"#60a5fa\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"168\" width=\"60\" height=\"16\" fill=\"#60a5fa\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"184\" width=\"60\" height=\"16\" fill=\"#60a5fa\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"75\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">Body: about 60% water</text><text x=\"118\" y=\"140\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">6 of 10</text><rect x=\"170\" y=\"36\" width=\"155\" height=\"76\" rx=\"8\" fill=\"#dbeafe\"/><text x=\"247\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">Water IN</text><text x=\"247\" y=\"74\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">drinks: water, milk</text><text x=\"247\" y=\"92\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">food: fruit, soup</text><rect x=\"170\" y=\"122\" width=\"155\" height=\"92\" rx=\"8\" fill=\"#fee2e2\"/><text x=\"247\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7f1d1d\">Water OUT</text><text x=\"247\" y=\"160\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">sweat (skin)</text><text x=\"247\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">urine (kidneys)</text><text x=\"247\" y=\"196\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">breath (lungs)</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: will you drink more water on a hot day or on a cool day? Guess, then check your tracker!",
+      "Compare: which is better for your body – a cup of water or a can of soft drink? Why?",
+      "Explain: why do you feel thirsty after playing football? Because …"
+    ],
+    "amy": [
+      "Are you thirsty? Show me your cup!",
+      "Big cup or small cup? Which has more water?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "water",
+          "cup",
+          "bottle",
+          "drink",
+          "thirsty",
+          "sun"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the water drops!",
+        "vi": "Chạm vỡ bong bóng có giọt nước",
+        "target": "water",
+        "others": [
+          "☀️",
+          "🥤",
+          "🍉",
+          "🐟",
+          "🌸"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "water",
+          "cup",
+          "bottle",
+          "sun"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Can I drink it?",
+        "vi": "Kéo hình vào giỏ UỐNG ĐƯỢC hoặc KHÔNG UỐNG ĐƯỢC",
+        "cats": [
+          {
+            "id": "yes",
+            "label": "drink it",
+            "pic": "🥤"
+          },
+          {
+            "id": "no",
+            "label": "do not drink",
+            "pic": "🚫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "💧",
+            "label": "water",
+            "cat": "yes"
+          },
+          {
+            "pic": "🥛",
+            "label": "milk",
+            "cat": "yes"
+          },
+          {
+            "pic": "🧃",
+            "label": "juice",
+            "cat": "yes"
+          },
+          {
+            "pic": "🧼",
+            "label": "soap",
+            "cat": "no"
+          },
+          {
+            "pic": "🖍️",
+            "label": "crayon",
+            "cat": "no"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy",
+            "cat": "no"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🥤",
+            "say": "Hold your cup!"
+          },
+          {
+            "pic": "💧",
+            "say": "Drink, drink, drink! Ahh!"
+          },
+          {
+            "pic": "☀️",
+            "say": "The sun is hot! Fan your face!"
+          },
+          {
+            "pic": "🏃",
+            "say": "Run on the spot!"
+          },
+          {
+            "pic": "🥵",
+            "say": "Phew! I am thirsty!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "water",
+          "thirsty",
+          "kidneys",
+          "sweat",
+          "urine",
+          "drink",
+          "healthy",
+          "bottle",
+          "cup",
+          "body",
+          "tired"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Water's trip through the body",
+        "vi": "Chạm theo đúng thứ tự đường đi của nước trong cơ thể",
+        "steps": [
+          {
+            "pic": "🥤",
+            "t": "I drink a cup of water."
+          },
+          {
+            "pic": "🫃",
+            "t": "The water goes into my stomach and intestines."
+          },
+          {
+            "pic": "🩸",
+            "t": "The water goes into my blood."
+          },
+          {
+            "pic": "🫘",
+            "t": "My kidneys clean my blood."
+          },
+          {
+            "pic": "🚽",
+            "t": "Waste goes out of my body as urine."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "More than half of my ___ is water.",
+            "a": "body"
+          },
+          {
+            "s": "My ___ clean my blood and make urine.",
+            "a": "kidneys"
+          },
+          {
+            "s": "When I am hot, I ___ .",
+            "a": "sweat"
+          },
+          {
+            "s": "After football, I am ___ , so I drink water.",
+            "a": "thirsty"
+          },
+          {
+            "s": "Pale yellow ___ means I drink enough water.",
+            "a": "urine"
+          },
+          {
+            "s": "I take my water ___ to school.",
+            "a": "bottle"
+          },
+          {
+            "s": "Without enough water, I feel ___ .",
+            "a": "tired"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "More than half of your body is water.",
+            "a": true,
+            "why": "An adult's body is about 60% water."
+          },
+          {
+            "s": "We only need to drink water when it is hot.",
+            "a": false,
+            "why": "We lose water every day from sweat, urine and breath."
+          },
+          {
+            "s": "Your kidneys make urine.",
+            "a": true,
+            "why": "They clean waste out of your blood and send it out as urine."
+          },
+          {
+            "s": "Dark yellow urine can mean you need more water.",
+            "a": true,
+            "why": "When you drink enough, urine is pale yellow."
+          },
+          {
+            "s": "Soft drinks are better than water for your body.",
+            "a": false,
+            "why": "They have lots of sugar. Water is the best drink."
+          },
+          {
+            "s": "Sweat helps to cool your body down.",
+            "a": true,
+            "why": "When sweat dries on your skin, it takes heat away."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Water in or water out?",
+        "vi": "Cách này đưa nước VÀO hay RA khỏi cơ thể?",
+        "cats": [
+          {
+            "id": "in",
+            "label": "water in",
+            "pic": "⬇️"
+          },
+          {
+            "id": "out",
+            "label": "water out",
+            "pic": "⬆️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "💧",
+            "label": "drinking water",
+            "cat": "in"
+          },
+          {
+            "pic": "🍉",
+            "label": "eating watermelon",
+            "cat": "in"
+          },
+          {
+            "pic": "🍲",
+            "label": "eating soup",
+            "cat": "in"
+          },
+          {
+            "pic": "🥛",
+            "label": "drinking milk",
+            "cat": "in"
+          },
+          {
+            "pic": "💦",
+            "label": "sweating",
+            "cat": "out"
+          },
+          {
+            "pic": "🚽",
+            "label": "going to the toilet",
+            "cat": "out"
+          },
+          {
+            "pic": "🌬️",
+            "label": "breathing out",
+            "cat": "out"
+          },
+          {
+            "pic": "😢",
+            "label": "crying tears",
+            "cat": "out"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "kidneys",
+          "sweat",
+          "bottle",
+          "cup",
+          "thirsty",
+          "healthy"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "water",
+          "drink",
+          "sweat",
+          "cup",
+          "bottle",
+          "body",
+          "tired",
+          "thirsty"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Body cup model and water tracker",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25 phút (+ theo dõi 3 ngày)",
+    "materials": [
+      "10 cốc nhựa giống nhau (hoặc 10 ô vẽ trên giấy)",
+      "1 bình nước",
+      "1 cốc đong có vạch (ml)",
+      "Màu thực phẩm xanh (không bắt buộc)",
+      "Giấy kẻ bảng, bút màu, nhãn dán"
+    ],
+    "steps": [
+      {
+        "en": "Put 10 cups in a line. The 10 cups are your whole body.",
+        "vi": "Xếp 10 cốc thành hàng – 10 cốc là cả cơ thể con."
+      },
+      {
+        "en": "Predict: how many cups are water? Then fill 6 cups with blue water. About 6 out of 10 parts of the body are water!",
+        "vi": "Đoán xem mấy cốc là nước? Rồi rót nước xanh vào 6 cốc – khoảng 6/10 cơ thể là nước!"
+      },
+      {
+        "en": "Measure your own cup with the measuring jug. How many ml does it hold?",
+        "vi": "Dùng cốc đong đo xem cốc uống nước của con chứa bao nhiêu ml."
+      },
+      {
+        "en": "Make a water tracker: draw 6 cups for each day on a chart.",
+        "vi": "Vẽ bảng theo dõi: mỗi ngày 6 cái cốc."
+      },
+      {
+        "en": "Colour one cup every time you drink a cup of water. Do it for 3 days.",
+        "vi": "Mỗi lần uống hết một cốc nước, tô màu một cốc. Làm trong 3 ngày."
+      }
+    ],
+    "andyExtra": "Andy: ghi số ml của cốc, nhân với số cốc uống mỗi ngày để biết tổng ml (ví dụ 200 ml × 6 = 1200 ml). Ghi thêm cột \"trời nóng/mát\" và \"có chạy nhảy không\" để so sánh ngày nào uống nhiều hơn.",
+    "amyExtra": "Amy: đếm 10 cốc \"one… ten\", rót nước vào cốc cùng anh; mỗi lần uống nước được dán một nhãn dán lên bảng và nói \"Water, please!\".",
+    "phrases": [
+      "About ___ out of 10 parts of my body are water.",
+      "My cup holds ___ ml.",
+      "Today I drank ___ cups of water."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Lau khô nước đổ trên sàn để không trơn ngã. Nước pha màu thực phẩm chỉ để quan sát, không uống. Không dùng cốc thủy tinh cho Amy.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about water and my body.",
+      "More than half of my body is water.",
+      "Water goes out of my body when I sweat and when I go to the toilet.",
+      "My kidneys clean my blood and make urine.",
+      "I made a body model with 10 cups, and 6 cups were water.",
+      "My cup holds 200 ml, and I coloured my water tracker every day.",
+      "When I do not drink enough, I feel thirsty and tired.",
+      "Water is better for my body than soft drinks, so I take my bottle to school.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about water.",
+      "The sun is hot.",
+      "I am thirsty.",
+      "I drink water from my cup.",
+      "Thank you!"
+    ]
+  },
+  "next": "Rivers and mountains (Earth Scientist) — làm núi bằng giấy bạc, đổ nước xem sông hình thành",
+  "plan": [],
+  "log": []
+}

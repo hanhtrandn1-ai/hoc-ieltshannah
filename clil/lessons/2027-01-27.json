@@ -1,0 +1,616 @@
+{
+  "date": "2027-01-27",
+  "dayLabel": "Thứ Tư · 27/01/2027",
+  "strand": "Nature Lab",
+  "topic": "Frog life cycle",
+  "topicVi": "Vòng đời con ếch",
+  "session": "1 buổi",
+  "bigQuestion": "How does a tadpole become a frog?",
+  "bigQuestionVi": "Nòng nọc biến thành con ếch như thế nào?",
+  "clil": {
+    "content": "Ếch là động vật lưỡng cư (amphibian): sống được cả dưới nước và trên cạn. Vòng đời: ếch mẹ đẻ trứng thành từng đám trong ao (frogspawn) → trứng nở thành nòng nọc (tadpole) sống dưới nước, thở bằng mang (gills), bơi bằng đuôi → mọc chân sau trước, rồi đến chân trước, đuôi ngắn dần → ếch con (froglet) bắt đầu lên bờ → ếch trưởng thành thở bằng phổi (lungs) và cả qua da, nhảy xa nhờ đôi chân sau dài khỏe, bắt côn trùng bằng lưỡi dính. Ếch lớn lên lại đẻ trứng → vòng đời lặp lại.",
+    "communication": "First the frog lays frogspawn, then a tadpole hatches. / A tadpole breathes with gills, but a frog breathes with lungs. / A frog's back legs are longer than its front legs, so it can jump far.",
+    "cognition": "Sắp xếp 4 giai đoạn theo đúng thứ tự; so sánh nòng nọc và ếch (nơi sống, cách thở, cách di chuyển); dự đoán chân nào mọc trước; đo độ dài lưỡi ếch giấy và ghi số lần 'bắt mồi' trúng; giải thích vì sao gọi là 'vòng' đời.",
+    "culture": "Ở Việt Nam mùa mưa là mùa ếch nhái: buổi tối nghe tiếng ếch kêu 'ộp ộp' ngoài ruộng lúa, ao làng; trẻ con miền quê hay vớt nòng nọc ngoài ruộng. Truyện 'Ếch ngồi đáy giếng' và câu 'Con cóc là cậu ông trời' rất quen thuộc. Ếch ăn sâu bọ, muỗi nên giúp nông dân bảo vệ lúa – cần giữ ao hồ sạch để ếch sống."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình thật rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What comes out of the frogspawn?\" / \"Which legs grow first – back legs or front legs?\" Với Amy: hát bài 5 chú ếch và nhảy như ếch theo nhạc.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Frog life cycle",
+        "q": "Dr Binocs life cycle of a frog"
+      },
+      {
+        "label": "SciShow Kids: Tadpole to frog",
+        "q": "SciShow Kids frog life cycle tadpole"
+      },
+      {
+        "label": "National Geographic Kids: Frogs",
+        "q": "National Geographic Kids frogs tadpole to frog"
+      },
+      {
+        "label": "Bài hát 5 chú ếch (cho Amy)",
+        "q": "Five little speckled frogs song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When the tadpole gets bigger, it grows back legs.",
+      "A frog's back legs are longer than its front legs.",
+      "A frog can jump far because its legs are strong."
+    ],
+    "amy": [
+      "Jump, frog, jump!",
+      "A green frog.",
+      "Ribbit, ribbit!"
+    ]
+  },
+  "words": [
+    {
+      "id": "frogspawn",
+      "en": "frogspawn",
+      "vi": "trứng ếch (cả đám)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"22\" cy=\"24\" r=\"10\" fill=\"#dbeafe\" stroke=\"#93c5fd\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"24\" r=\"3\" fill=\"#111827\"/><circle cx=\"40\" cy=\"22\" r=\"10\" fill=\"#dbeafe\" stroke=\"#93c5fd\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"22\" r=\"3\" fill=\"#111827\"/><circle cx=\"30\" cy=\"40\" r=\"10\" fill=\"#dbeafe\" stroke=\"#93c5fd\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"40\" r=\"3\" fill=\"#111827\"/><circle cx=\"46\" cy=\"40\" r=\"9\" fill=\"#dbeafe\" stroke=\"#93c5fd\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"40\" r=\"3\" fill=\"#111827\"/><circle cx=\"16\" cy=\"42\" r=\"8\" fill=\"#dbeafe\" stroke=\"#93c5fd\" stroke-width=\"2\"/><circle cx=\"16\" cy=\"42\" r=\"3\" fill=\"#111827\"/></svg>",
+      "level": "andy",
+      "ex": "The frog laid frogspawn in the pond.",
+      "def": "A group of soft frog eggs in the water. It looks like jelly."
+    },
+    {
+      "id": "tadpole",
+      "en": "tadpole",
+      "vi": "nòng nọc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M30 32 C40 24 48 40 60 30\" stroke=\"#57534e\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"22\" cy=\"32\" rx=\"13\" ry=\"10\" fill=\"#44403c\"/><circle cx=\"16\" cy=\"29\" r=\"2.5\" fill=\"#ffffff\"/></svg>",
+      "level": "andy",
+      "ex": "The tadpole swims with its tail.",
+      "def": "A baby frog. It lives in water and has a long tail."
+    },
+    {
+      "id": "froglet",
+      "en": "froglet",
+      "vi": "ếch con",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M40 38 L56 42\" stroke=\"#65a30d\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M18 40 L10 52 M26 42 L24 54 M36 40 L44 52\" stroke=\"#4d7c0f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"28\" cy=\"34\" rx=\"16\" ry=\"10\" fill=\"#84cc16\"/><circle cx=\"20\" cy=\"26\" r=\"5\" fill=\"#84cc16\"/><circle cx=\"20\" cy=\"25\" r=\"2\" fill=\"#111827\"/></svg>",
+      "level": "andy",
+      "ex": "The froglet climbed out of the pond.",
+      "def": "A young frog with four legs and a short tail."
+    },
+    {
+      "id": "frog",
+      "en": "frog",
+      "vi": "con ếch",
+      "pic": "🐸",
+      "level": "both",
+      "ex": "The frog jumped into the pond.",
+      "def": "A small green animal. It can jump and swim."
+    },
+    {
+      "id": "pond",
+      "en": "pond",
+      "vi": "cái ao",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"40\" rx=\"28\" ry=\"16\" fill=\"#38bdf8\"/><ellipse cx=\"32\" cy=\"40\" rx=\"20\" ry=\"10\" fill=\"#7dd3fc\"/><ellipse cx=\"22\" cy=\"38\" rx=\"7\" ry=\"4\" fill=\"#16a34a\"/><path d=\"M8 26 v-12 M14 26 v-16\" stroke=\"#15803d\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"8\" cy=\"13\" rx=\"2\" ry=\"4\" fill=\"#92400e\"/><ellipse cx=\"14\" cy=\"9\" rx=\"2\" ry=\"4\" fill=\"#92400e\"/></svg>",
+      "level": "both",
+      "ex": "There are tadpoles in the pond.",
+      "def": "A small area of water. Frogs and fish live there."
+    },
+    {
+      "id": "legs",
+      "en": "legs",
+      "vi": "chân",
+      "pic": "🦵",
+      "level": "andy",
+      "ex": "The tadpole grew back legs first.",
+      "def": "The parts of the body we use to walk, run and jump."
+    },
+    {
+      "id": "tail",
+      "en": "tail",
+      "vi": "cái đuôi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"16\" cy=\"32\" r=\"10\" fill=\"#9ca3af\"/><path d=\"M24 32 C34 20 42 44 58 30\" stroke=\"#ef4444\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The froglet's tail gets shorter and shorter.",
+      "def": "The long part at the back of an animal's body."
+    },
+    {
+      "id": "gills",
+      "en": "gills",
+      "vi": "mang (để thở dưới nước)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 32 C16 14 40 14 50 32 C40 50 16 50 6 32 Z\" fill=\"#60a5fa\"/><path d=\"M50 32 L60 22 L60 42 Z\" fill=\"#3b82f6\"/><circle cx=\"16\" cy=\"28\" r=\"3\" fill=\"#111827\"/><path d=\"M26 22 Q30 32 26 42 M31 22 Q35 32 31 42\" stroke=\"#dc2626\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "A tadpole breathes with gills.",
+      "def": "Parts that help an animal breathe under water."
+    },
+    {
+      "id": "lungs",
+      "en": "lungs",
+      "vi": "phổi",
+      "pic": "🫁",
+      "level": "andy",
+      "ex": "A frog breathes air with its lungs.",
+      "def": "Two parts in your chest. They help you breathe air."
+    },
+    {
+      "id": "jump",
+      "en": "jump",
+      "vi": "nhảy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 54 Q32 0 56 54\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"4 4\" fill=\"none\"/><ellipse cx=\"32\" cy=\"22\" rx=\"10\" ry=\"7\" fill=\"#22c55e\"/><circle cx=\"27\" cy=\"16\" r=\"3\" fill=\"#22c55e\"/><circle cx=\"37\" cy=\"16\" r=\"3\" fill=\"#22c55e\"/><circle cx=\"27\" cy=\"15\" r=\"1.3\" fill=\"#111827\"/><circle cx=\"37\" cy=\"15\" r=\"1.3\" fill=\"#111827\"/><rect x=\"4\" y=\"54\" width=\"56\" height=\"4\" fill=\"#a16207\"/></svg>",
+      "level": "both",
+      "ex": "Jump like a frog!",
+      "def": "Push up with your legs and go into the air."
+    },
+    {
+      "id": "amphibian",
+      "en": "amphibian",
+      "vi": "động vật lưỡng cư",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"8\" width=\"56\" height=\"26\" fill=\"#bbf7d0\"/><rect x=\"4\" y=\"34\" width=\"56\" height=\"22\" fill=\"#38bdf8\"/><ellipse cx=\"32\" cy=\"34\" rx=\"13\" ry=\"8\" fill=\"#16a34a\"/><circle cx=\"26\" cy=\"27\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"38\" cy=\"27\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"26\" cy=\"26\" r=\"1.6\" fill=\"#111827\"/><circle cx=\"38\" cy=\"26\" r=\"1.6\" fill=\"#111827\"/></svg>",
+      "level": "andy",
+      "ex": "A frog is an amphibian.",
+      "def": "An animal that can live in water and on land, like a frog."
+    },
+    {
+      "id": "egg",
+      "en": "egg",
+      "vi": "quả trứng",
+      "pic": "🥚",
+      "level": "amy",
+      "ex": "Look! Little eggs!",
+      "def": "Baby animals come out of it."
+    },
+    {
+      "id": "green",
+      "en": "green",
+      "vi": "màu xanh lá",
+      "pic": "🟢",
+      "level": "amy",
+      "ex": "The frog is green.",
+      "def": "The colour of grass and leaves."
+    },
+    {
+      "id": "fly",
+      "en": "fly",
+      "vi": "con ruồi",
+      "pic": "🪰",
+      "level": "amy",
+      "ex": "Yum! The frog eats a fly.",
+      "def": "A small insect with wings. Frogs eat it."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "From egg to frog",
+      "paras": [
+        "A frog is an amphibian. It can live in water and on land. A mother frog lays frogspawn in a pond.",
+        "First, tadpoles hatch from the eggs. A tadpole has a long tail and it breathes with gills.",
+        "Then the tadpole grows back legs and front legs. Its tail gets shorter. Now it is a froglet.",
+        "Finally, it is a frog! It breathes with lungs and it can jump far. Later it lays eggs, and the life cycle starts again."
+      ],
+      "fact": "Science fact: A frog does not drink with its mouth. It takes in water through its skin – and it can breathe through its skin too, so it needs to stay wet!"
+    },
+    "amy": {
+      "title": "Little frog",
+      "paras": [
+        "This is a pond.",
+        "Look! A green frog.",
+        "Jump, frog, jump!",
+        "Yum! A fly!"
+      ],
+      "fact": "Cho Amy ngồi xổm rồi bật nhảy như ếch, mỗi lần nhảy ba mẹ hô \"Jump!\" và đếm cùng con \"one, two, three\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Frog life cycle: frogspawn, tadpole, froglet, frog\"><defs><marker id=\"fa\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 Z\" fill=\"#15803d\"/></marker></defs><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">The life cycle of a frog</text><circle cx=\"160\" cy=\"46\" r=\"6\" fill=\"#dbeafe\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/><circle cx=\"160\" cy=\"46\" r=\"2\" fill=\"#111827\"/><circle cx=\"172\" cy=\"40\" r=\"6\" fill=\"#dbeafe\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/><circle cx=\"172\" cy=\"40\" r=\"2\" fill=\"#111827\"/><circle cx=\"184\" cy=\"47\" r=\"6\" fill=\"#dbeafe\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/><circle cx=\"184\" cy=\"47\" r=\"2\" fill=\"#111827\"/><circle cx=\"166\" cy=\"58\" r=\"6\" fill=\"#dbeafe\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/><circle cx=\"166\" cy=\"58\" r=\"2\" fill=\"#111827\"/><circle cx=\"179\" cy=\"59\" r=\"6\" fill=\"#dbeafe\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/><circle cx=\"179\" cy=\"59\" r=\"2\" fill=\"#111827\"/><text x=\"170\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">1 frogspawn</text><path d=\"M275 108 C285 100 292 116 304 106\" stroke=\"#57534e\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"266\" cy=\"108\" rx=\"10\" ry=\"7\" fill=\"#44403c\"/><circle cx=\"262\" cy=\"106\" r=\"1.8\" fill=\"#ffffff\"/><text x=\"280\" y=\"134\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#44403c\">2 tadpole</text><text x=\"280\" y=\"147\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#44403c\">breathes with gills</text><path d=\"M183 179 L194 183\" stroke=\"#65a30d\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M162 184 L156 192 M178 184 L184 192\" stroke=\"#4d7c0f\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"170\" cy=\"178\" rx=\"14\" ry=\"8\" fill=\"#84cc16\"/><circle cx=\"158\" cy=\"172\" r=\"5\" fill=\"#84cc16\"/><circle cx=\"157\" cy=\"171\" r=\"1.6\" fill=\"#111827\"/><text x=\"170\" y=\"207\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3f6212\">3 froglet</text><text x=\"170\" y=\"220\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#3f6212\">legs + short tail</text><ellipse cx=\"46\" cy=\"122\" rx=\"8\" ry=\"4\" fill=\"#15803d\"/><ellipse cx=\"78\" cy=\"122\" rx=\"8\" ry=\"4\" fill=\"#15803d\"/><ellipse cx=\"62\" cy=\"112\" rx=\"18\" ry=\"12\" fill=\"#16a34a\"/><circle cx=\"54\" cy=\"100\" r=\"5\" fill=\"#16a34a\"/><circle cx=\"70\" cy=\"100\" r=\"5\" fill=\"#16a34a\"/><circle cx=\"54\" cy=\"99\" r=\"2\" fill=\"#111827\"/><circle cx=\"70\" cy=\"99\" r=\"2\" fill=\"#111827\"/><text x=\"62\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">4 frog</text><text x=\"62\" y=\"159\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#14532d\">breathes with lungs</text><path d=\"M196 50 Q246 56 260 93\" stroke=\"#15803d\" stroke-width=\"2.5\" fill=\"none\" marker-end=\"url(#fa)\"/><path d=\"M282 156 Q272 188 204 188\" stroke=\"#15803d\" stroke-width=\"2.5\" fill=\"none\" marker-end=\"url(#fa)\"/><path d=\"M148 186 Q80 192 68 170\" stroke=\"#15803d\" stroke-width=\"2.5\" fill=\"none\" marker-end=\"url(#fa)\"/><path d=\"M72 90 Q90 44 147 46\" stroke=\"#15803d\" stroke-width=\"2.5\" fill=\"none\" marker-end=\"url(#fa)\"/><text x=\"170\" y=\"118\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">It starts</text><text x=\"170\" y=\"132\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">again!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which legs grow first on a tadpole – the back legs or the front legs? Guess, then check in the video!",
+      "Compare: how is a tadpole different from a frog? Think about where it lives, how it breathes and how it moves.",
+      "Explain: why do we call it a life cycle? Because …"
+    ],
+    "amy": [
+      "Where does the frog live?",
+      "Can you jump like a frog? How many jumps?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "frog",
+          "pond",
+          "egg",
+          "green",
+          "fly",
+          "jump"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the frogs!",
+        "vi": "Chạm vỡ bong bóng có con ếch",
+        "target": "frog",
+        "others": [
+          "🪰",
+          "🥚",
+          "🐟",
+          "🦆",
+          "🐢"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "frog",
+          "egg",
+          "fly",
+          "pond"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Water or land?",
+        "vi": "Kéo con vật vào giỏ DƯỚI NƯỚC hoặc TRÊN CẠN",
+        "cats": [
+          {
+            "id": "water",
+            "label": "in the water",
+            "pic": "🌊"
+          },
+          {
+            "id": "land",
+            "label": "on land",
+            "pic": "🌳"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐟",
+            "label": "fish",
+            "cat": "water"
+          },
+          {
+            "pic": "🐙",
+            "label": "octopus",
+            "cat": "water"
+          },
+          {
+            "pic": "🐳",
+            "label": "whale",
+            "cat": "water"
+          },
+          {
+            "pic": "🐄",
+            "label": "cow",
+            "cat": "land"
+          },
+          {
+            "pic": "🐕",
+            "label": "dog",
+            "cat": "land"
+          },
+          {
+            "pic": "🐘",
+            "label": "elephant",
+            "cat": "land"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🐸",
+            "say": "Jump like a frog!"
+          },
+          {
+            "pic": "🏊",
+            "say": "Swim like a tadpole! Wiggle, wiggle!"
+          },
+          {
+            "pic": "👅",
+            "say": "Stick out your tongue! Catch a fly!"
+          },
+          {
+            "pic": "🍃",
+            "say": "Sit very still like a frog on a leaf."
+          },
+          {
+            "pic": "🗣️",
+            "say": "Say ribbit, ribbit!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "frogspawn",
+          "tadpole",
+          "froglet",
+          "frog",
+          "pond",
+          "legs",
+          "tail",
+          "gills",
+          "lungs",
+          "jump",
+          "amphibian"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "The frog life cycle",
+        "vi": "Chạm theo đúng thứ tự vòng đời con ếch",
+        "steps": [
+          {
+            "pic": "🫧",
+            "t": "A mother frog lays frogspawn in the pond."
+          },
+          {
+            "pic": "🥚",
+            "t": "Tiny tadpoles hatch from the eggs."
+          },
+          {
+            "pic": "🌊",
+            "t": "The tadpole swims with its tail and breathes with gills."
+          },
+          {
+            "pic": "🦵",
+            "t": "It grows back legs, then front legs."
+          },
+          {
+            "pic": "🌿",
+            "t": "Its tail gets shorter. The froglet climbs onto land."
+          },
+          {
+            "pic": "🐸",
+            "t": "The adult frog breathes with lungs and jumps."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A mother frog lays ___ in the pond.",
+            "a": "frogspawn"
+          },
+          {
+            "s": "A ___ has a long tail and lives in water.",
+            "a": "tadpole"
+          },
+          {
+            "s": "Tadpoles breathe with ___ .",
+            "a": "gills"
+          },
+          {
+            "s": "A ___ has four legs and a short tail.",
+            "a": "froglet"
+          },
+          {
+            "s": "A frog breathes air with its ___ .",
+            "a": "lungs"
+          },
+          {
+            "s": "A frog is an ___ because it lives in water and on land.",
+            "a": "amphibian"
+          },
+          {
+            "s": "Frogs ___ with their strong back legs.",
+            "a": "jump"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Nature check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A tadpole breathes with gills.",
+            "a": true,
+            "why": "Gills take air from the water."
+          },
+          {
+            "s": "Tadpoles grow front legs first.",
+            "a": false,
+            "why": "The back legs grow first, then the front legs."
+          },
+          {
+            "s": "A frog is an amphibian.",
+            "a": true,
+            "why": "It can live in water and on land."
+          },
+          {
+            "s": "A froglet has no legs.",
+            "a": false,
+            "why": "A froglet has four legs and a short tail."
+          },
+          {
+            "s": "Frogs can breathe through their skin.",
+            "a": true,
+            "why": "That is why frogs need to stay wet."
+          },
+          {
+            "s": "A frog's tail gets longer when it grows up.",
+            "a": false,
+            "why": "The tail gets shorter and then it is gone."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Tadpole or frog?",
+        "vi": "Đặc điểm này của nòng nọc hay của ếch?",
+        "cats": [
+          {
+            "id": "tadpole",
+            "label": "tadpole",
+            "pic": "💧"
+          },
+          {
+            "id": "frog",
+            "label": "frog",
+            "pic": "🐸"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🫧",
+            "label": "has gills",
+            "cat": "tadpole"
+          },
+          {
+            "pic": "〰️",
+            "label": "swims with a long tail",
+            "cat": "tadpole"
+          },
+          {
+            "pic": "🌊",
+            "label": "lives only in water",
+            "cat": "tadpole"
+          },
+          {
+            "pic": "🌱",
+            "label": "eats tiny water plants",
+            "cat": "tadpole"
+          },
+          {
+            "pic": "🫁",
+            "label": "has lungs",
+            "cat": "frog"
+          },
+          {
+            "pic": "🦵",
+            "label": "jumps on land",
+            "cat": "frog"
+          },
+          {
+            "pic": "🪰",
+            "label": "catches flies with its tongue",
+            "cat": "frog"
+          },
+          {
+            "pic": "🐾",
+            "label": "has four strong legs",
+            "cat": "frog"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "frogspawn",
+          "tadpole",
+          "froglet",
+          "frog",
+          "gills",
+          "lungs"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "frog",
+          "pond",
+          "legs",
+          "tail",
+          "gills",
+          "lungs",
+          "jump",
+          "tadpole"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Paper-plate frog and life-cycle wheel",
+    "kind": "Làm thủ công",
+    "time": "30–35 phút",
+    "materials": [
+      "3 đĩa giấy (hoặc 2 đĩa giấy + 1 tấm bìa cứng cắt tròn)",
+      "Giấy màu xanh lá, đỏ, trắng, đen",
+      "Kéo đầu tròn cho trẻ (ba mẹ cắt phần khó)",
+      "Bút màu, bút chì, keo dán hoặc băng keo",
+      "1 ghim hai chân (hoặc đinh ghim giấy – ba mẹ giữ) làm trục quay",
+      "Thước kẻ để đo, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Fold a paper plate in half and colour it green. This is the frog's mouth.",
+        "vi": "Gấp đôi đĩa giấy, tô màu xanh lá – đây là miệng ếch."
+      },
+      {
+        "en": "Glue two big eyes on top and draw a smile.",
+        "vi": "Dán 2 mắt to lên trên, vẽ miệng cười."
+      },
+      {
+        "en": "Fold a long red paper strip like a fan. Glue it inside the mouth and put a paper fly on the end.",
+        "vi": "Gấp dải giấy đỏ dài kiểu xếp quạt, dán vào trong miệng, dán con ruồi giấy ở đầu – kéo ra thả vào là lưỡi 'bật'."
+      },
+      {
+        "en": "Divide the second plate into 4 parts. Draw frogspawn, tadpole, froglet and frog in order.",
+        "vi": "Chia đĩa thứ hai làm 4 phần, vẽ trứng ếch – nòng nọc – ếch con – ếch theo đúng thứ tự."
+      },
+      {
+        "en": "Cut a window in the third plate, put it on top and join the plates with the pin in the centre.",
+        "vi": "Khoét 1 ô cửa sổ trên đĩa thứ ba, đặt lên trên, ghim 2 đĩa ở tâm."
+      },
+      {
+        "en": "Turn the wheel and say each stage: 'First … then … finally …'",
+        "vi": "Xoay bánh xe và nói từng giai đoạn: 'First … then … finally …'"
+      }
+    ],
+    "andyExtra": "Andy: đo lưỡi ếch khi gấp lại và khi kéo thẳng (cm), tính lưỡi dài thêm bao nhiêu cm. Đặt 3 con ruồi giấy cách miệng ếch 10 cm, 20 cm, 30 cm; thử 'bắt' mỗi con 3 lần và ghi bảng số lần trúng. Trên bánh xe, ghi thêm thời gian: trứng nở sau khoảng 1–3 tuần, nòng nọc thành ếch sau khoảng 3–4 tháng (tùy loài).",
+    "amyExtra": "Amy: dán mắt và tô màu xanh cho ếch; cầm ếch giấy 'bắt ruồi' và hô \"Yum!\"; nhảy ếch 5 lần cùng anh và đếm \"one, two, three, four, five\".",
+    "phrases": [
+      "First the frog lays ___ , then a tadpole hatches.",
+      "My frog's tongue is ___ cm long.",
+      "A frog can jump far because ___ ."
+    ],
+    "safety": "Ba mẹ cắt phần khó và giữ ghim/đinh ghim, cất ngay sau khi làm xong – không để Amy cầm. Andy dùng kéo đầu tròn. Nếu đi xem nòng nọc ngoài ao, ruộng: luôn có người lớn đi cùng, không đứng sát mép nước; quan sát xong rửa tay bằng xà phòng.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about the life cycle of a frog.",
+      "A frog is an amphibian, so it can live in water and on land.",
+      "First, a mother frog lays frogspawn in a pond.",
+      "Then tadpoles hatch. A tadpole has a long tail and breathes with gills.",
+      "Next, it grows back legs and front legs, and its tail gets shorter. Now it is a froglet.",
+      "Finally, it becomes a frog. It breathes with lungs and it can jump far.",
+      "I made a paper-plate frog with a jumping tongue and a life-cycle wheel.",
+      "When I pulled the tongue out, it was longer than my hand!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about frogs.",
+      "This is my frog.",
+      "It is green.",
+      "Jump, frog, jump! Ribbit!",
+      "Thank you!"
+    ]
+  },
+  "next": "Road safety (Little Doctor) — làm đèn giao thông bằng hộp giấy và chơi 'đỏ – vàng – xanh'",
+  "plan": [],
+  "log": []
+}

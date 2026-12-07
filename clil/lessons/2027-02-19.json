@@ -1,0 +1,615 @@
+{
+  "date": "2027-02-19",
+  "dayLabel": "Thứ Sáu · 19/02/2027",
+  "strand": "Little Doctor",
+  "topic": "Exercise and fitness",
+  "topicVi": "Vận động và thể lực",
+  "session": "1 buổi",
+  "bigQuestion": "Why is exercise good for my whole body?",
+  "bigQuestionVi": "Vì sao vận động tốt cho toàn bộ cơ thể con?",
+  "clil": {
+    "content": "Khi vận động (exercise), cơ bắp (muscles) cần nhiều oxy hơn. Phổi (lungs) thở nhanh hơn để lấy oxy; tim (heart) đập nhanh hơn để bơm máu mang oxy đến cơ. Tập đều đặn làm tim, phổi và cơ khỏe hơn (strong), xương chắc hơn, ngủ ngon và vui hơn. Trẻ em nên vận động tích cực khoảng 60 phút (minutes) mỗi ngày. Trước khi tập nên khởi động, giãn cơ (stretch) nhẹ; sau khi tập đi chậm để hạ nhịp tim và uống nước. Đo mạch: đặt 2 ngón tay lên cổ tay, đếm nhịp tim trong 30 giây rồi nhân 2.",
+    "communication": "When I jumped for one minute, my heart beat faster. / After exercise, my heart beats faster than when I am resting. / I exercise every day because it makes my heart strong.",
+    "cognition": "Dự đoán nhịp tim trước và sau khi nhảy; đếm nhịp tim 30 giây × 2; đếm số lần nhảy/đá bóng trong 30 giây và ghi bảng; so sánh kết quả các thành viên; phân loại hoạt động vận động / nghỉ ngơi; giải thích vì sao thở nhanh khi chạy.",
+    "culture": "Người Việt tập thể dục buổi sáng ở công viên: đi bộ, nhảy dân vũ, đánh cầu lông, đá cầu. Ở trường có giờ thể dục và bài thể dục giữa giờ. Trò chơi dân gian như nhảy dây, ô ăn quan, bịt mắt bắt dê, kéo co cũng là vận động. Bác sĩ thể thao giúp vận động viên tập đúng cách và chữa chấn thương."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What happens to your heart when you run?\" / \"Why do you breathe faster when you exercise?\" Với Amy: hát bài vận động, chạy tại chỗ, nhảy, đá chân và nhảy múa theo bài hát.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Exercise",
+        "q": "Dr Binocs why should we exercise"
+      },
+      {
+        "label": "SciShow Kids: Heart and exercise",
+        "q": "SciShow Kids your heart exercise"
+      },
+      {
+        "label": "Peekaboo Kidz: Muscles",
+        "q": "Peekaboo Kidz muscles for kids"
+      },
+      {
+        "label": "Bài hát vận động (cho Amy)",
+        "q": "walking walking hop hop song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I jumped for one minute, my heart beat faster.",
+      "After exercise, my heart beats faster than when I am resting.",
+      "I exercise every day because it makes my heart strong."
+    ],
+    "amy": [
+      "I can run!",
+      "I can jump!",
+      "Kick the ball!"
+    ]
+  },
+  "words": [
+    {
+      "id": "exercise",
+      "en": "exercise",
+      "vi": "vận động, tập thể dục",
+      "pic": "🤸",
+      "level": "andy",
+      "ex": "We do exercise in the park every morning.",
+      "def": "Moving your body to stay healthy, like running or swimming."
+    },
+    {
+      "id": "fitness",
+      "en": "fitness",
+      "vi": "thể lực",
+      "pic": "🏅",
+      "level": "andy",
+      "ex": "Swimming is good for your fitness.",
+      "def": "How healthy and strong your body is."
+    },
+    {
+      "id": "heart",
+      "en": "heart",
+      "vi": "tim",
+      "pic": "🫀",
+      "level": "andy",
+      "ex": "My heart beats fast when I run.",
+      "def": "It pumps blood all around your body."
+    },
+    {
+      "id": "lungs",
+      "en": "lungs",
+      "vi": "phổi",
+      "pic": "🫁",
+      "level": "andy",
+      "ex": "My lungs work hard when I swim.",
+      "def": "Two parts inside your chest. They take in air when you breathe."
+    },
+    {
+      "id": "muscles",
+      "en": "muscles",
+      "vi": "cơ bắp",
+      "pic": "💪",
+      "level": "andy",
+      "ex": "Exercise makes my muscles strong.",
+      "def": "Parts of your body that pull your bones to move you."
+    },
+    {
+      "id": "stretch",
+      "en": "stretch",
+      "vi": "giãn cơ, vươn người",
+      "pic": "🧘",
+      "level": "andy",
+      "ex": "I stretch before I play football.",
+      "def": "Make your body long by reaching out your arms and legs."
+    },
+    {
+      "id": "jump",
+      "en": "jump",
+      "vi": "nhảy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"10\" r=\"6\" fill=\"#fcd9b6\"/><path d=\"M32 16 V34 M32 22 L20 12 M32 22 L44 12 M32 34 L22 44 M32 34 L42 44\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M14 58 h36\" stroke=\"#16a34a\" stroke-width=\"3\"/><path d=\"M10 50 v-8 M54 50 v-8\" stroke=\"#f59e0b\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+      "level": "both",
+      "ex": "I can jump high!",
+      "def": "Push off the ground with your legs and go up."
+    },
+    {
+      "id": "run",
+      "en": "run",
+      "vi": "chạy",
+      "pic": "🏃",
+      "level": "both",
+      "ex": "I run in the park.",
+      "def": "Move fast on your legs."
+    },
+    {
+      "id": "minutes",
+      "en": "minutes",
+      "vi": "phút",
+      "pic": "⏱️",
+      "level": "andy",
+      "ex": "Children need 60 minutes of active play every day.",
+      "def": "We measure time in minutes. One hour has sixty minutes."
+    },
+    {
+      "id": "strong",
+      "en": "strong",
+      "vi": "khỏe, mạnh",
+      "pic": "🏋️",
+      "level": "andy",
+      "ex": "Exercise makes my heart strong.",
+      "def": "Having a lot of power. Able to lift heavy things."
+    },
+    {
+      "id": "breathe",
+      "en": "breathe",
+      "vi": "thở",
+      "pic": "🌬️",
+      "level": "andy",
+      "ex": "I breathe fast after running.",
+      "def": "Take air in and out of your lungs."
+    },
+    {
+      "id": "kick",
+      "en": "kick",
+      "vi": "đá",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"18\" cy=\"10\" r=\"6\" fill=\"#fcd9b6\"/><path d=\"M18 16 V34 M18 22 L8 30 M18 22 L28 28 M18 34 L14 56 M18 34 L36 44\" stroke=\"#dc2626\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"46\" r=\"9\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"2.5\"/><path d=\"M44 42 l4 3 l4 -3 l-1 5 l-6 0 Z\" fill=\"#111827\"/></svg>",
+      "level": "amy",
+      "ex": "Kick the ball!",
+      "def": "Hit something with your foot."
+    },
+    {
+      "id": "swim",
+      "en": "swim",
+      "vi": "bơi",
+      "pic": "🏊",
+      "level": "amy",
+      "ex": "I swim in the pool.",
+      "def": "Move in the water with your arms and legs."
+    },
+    {
+      "id": "dance",
+      "en": "dance",
+      "vi": "nhảy múa",
+      "pic": "💃",
+      "level": "amy",
+      "ex": "Let's dance!",
+      "def": "Move your body to music."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Move it, body!",
+      "paras": [
+        "When you run or jump, your muscles work hard. They need more oxygen.",
+        "Your lungs breathe faster to take in air. Your heart beats faster to pump blood to your muscles.",
+        "Exercise makes your heart, lungs and muscles strong. It also helps you sleep well and feel happy.",
+        "Stretch before you start, and drink water after. Play for 60 minutes every day!"
+      ],
+      "fact": "Doctor fact: Your heart is a muscle too. It beats about 100,000 times every day, and exercise makes it stronger!"
+    },
+    "amy": {
+      "title": "I can move!",
+      "paras": [
+        "I can run.",
+        "I can jump.",
+        "I can kick the ball.",
+        "I can dance!"
+      ],
+      "fact": "Chơi \"Simon says\" với Amy: ba mẹ nói \"Run!\", \"Jump!\", \"Kick!\", \"Swim!\", \"Dance!\" và làm mẫu; khen con khi con làm đúng và lặp lại từ."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Exercise: lungs take in oxygen, the heart pumps blood faster, muscles move; heartbeats are higher after jumping\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">What happens when we exercise?</text><rect x=\"58\" y=\"40\" width=\"4\" height=\"22\" fill=\"#be185d\"/><ellipse cx=\"47\" cy=\"80\" rx=\"14\" ry=\"26\" fill=\"#f9a8d4\" stroke=\"#be185d\" stroke-width=\"2\"/><ellipse cx=\"73\" cy=\"80\" rx=\"14\" ry=\"26\" fill=\"#f9a8d4\" stroke=\"#be185d\" stroke-width=\"2\"/><path d=\"M170 108 C 132 82, 140 48, 170 64 C 200 48, 208 82, 170 108 Z\" fill=\"#dc2626\"/><rect x=\"246\" y=\"86\" width=\"50\" height=\"16\" rx=\"7\" fill=\"#fcd9b6\"/><rect x=\"286\" y=\"54\" width=\"14\" height=\"44\" rx=\"6\" fill=\"#fcd9b6\"/><ellipse cx=\"270\" cy=\"84\" rx=\"17\" ry=\"11\" fill=\"#fdba74\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"293\" cy=\"50\" r=\"9\" fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"1.5\"/><path d=\"M98 80 H124\" stroke=\"#15803d\" stroke-width=\"3\"/><path d=\"M124 74 l8 6 l-8 6 Z\" fill=\"#15803d\"/><path d=\"M210 80 H232\" stroke=\"#15803d\" stroke-width=\"3\"/><path d=\"M232 74 l8 6 l-8 6 Z\" fill=\"#15803d\"/><text x=\"60\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9d174d\">lungs</text><text x=\"60\" y=\"140\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#9d174d\">breathe in oxygen</text><text x=\"170\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">heart</text><text x=\"170\" y=\"140\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#b91c1c\">pumps blood faster</text><text x=\"275\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#c2410c\">muscles</text><text x=\"275\" y=\"140\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#c2410c\">get oxygen and move</text><line x1=\"20\" y1=\"150\" x2=\"320\" y2=\"150\" stroke=\"#bbf7d0\" stroke-width=\"2\"/><text x=\"112\" y=\"175\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">resting</text><rect x=\"120\" y=\"164\" width=\"90\" height=\"14\" rx=\"3\" fill=\"#86efac\"/><text x=\"216\" y=\"175\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">about 90</text><text x=\"112\" y=\"199\" text-anchor=\"end\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#334155\">after jumping</text><rect x=\"120\" y=\"188\" width=\"150\" height=\"14\" rx=\"3\" fill=\"#16a34a\"/><text x=\"276\" y=\"199\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">about 140</text><text x=\"170\" y=\"222\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">heartbeats in 1 minute (a child)</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: how many times will your heart beat in 30 seconds after one minute of jumping? Guess first, then count!",
+      "Compare: who can do more star jumps in 30 seconds – you or Dad? Who is faster at the end?",
+      "Explain: why do you breathe faster when you run? Because …"
+    ],
+    "amy": [
+      "Can you jump like a frog? Show me!",
+      "Fish swim. Can you swim? Show me your arms!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "run",
+          "jump",
+          "kick",
+          "swim",
+          "dance"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the runners!",
+        "vi": "Chạm vỡ bong bóng có bạn đang chạy",
+        "target": "run",
+        "others": [
+          "🏊",
+          "💃",
+          "⚽",
+          "🚲",
+          "🛝"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "run",
+          "swim",
+          "dance",
+          "kick"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Land or water?",
+        "vi": "Kéo hình vào giỏ TRÊN CẠN hoặc DƯỚI NƯỚC",
+        "cats": [
+          {
+            "id": "land",
+            "label": "on land",
+            "pic": "🌳"
+          },
+          {
+            "id": "water",
+            "label": "in water",
+            "pic": "🌊"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🏃",
+            "label": "run",
+            "cat": "land"
+          },
+          {
+            "pic": "💃",
+            "label": "dance",
+            "cat": "land"
+          },
+          {
+            "pic": "🚴",
+            "label": "ride a bike",
+            "cat": "land"
+          },
+          {
+            "pic": "🏊",
+            "label": "swim",
+            "cat": "water"
+          },
+          {
+            "pic": "🏄",
+            "label": "surf",
+            "cat": "water"
+          },
+          {
+            "pic": "🚣",
+            "label": "row a boat",
+            "cat": "water"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🏃",
+            "say": "Run on the spot! Fast, fast!"
+          },
+          {
+            "pic": "🐸",
+            "say": "Jump like a frog! Jump, jump!"
+          },
+          {
+            "pic": "⚽",
+            "say": "Kick the ball! Kick!"
+          },
+          {
+            "pic": "🏊",
+            "say": "Swim with your arms!"
+          },
+          {
+            "pic": "💃",
+            "say": "Dance and spin around!"
+          },
+          {
+            "pic": "🙆",
+            "say": "Stretch up high! Touch the sky!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "exercise",
+          "fitness",
+          "heart",
+          "lungs",
+          "muscles",
+          "stretch",
+          "jump",
+          "run",
+          "minutes",
+          "strong",
+          "breathe"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Family fitness circuit",
+        "vi": "Chạm theo đúng thứ tự vòng tập thể lực",
+        "steps": [
+          {
+            "pic": "🚶",
+            "t": "Warm up: walk around the room for one minute."
+          },
+          {
+            "pic": "🧘",
+            "t": "Stretch your arms and legs gently."
+          },
+          {
+            "pic": "⭐",
+            "t": "Do star jumps for 30 seconds and count them."
+          },
+          {
+            "pic": "🏃",
+            "t": "Run on the spot for 30 seconds."
+          },
+          {
+            "pic": "🐢",
+            "t": "Cool down: walk slowly and breathe deeply."
+          },
+          {
+            "pic": "💧",
+            "t": "Drink water and check your heartbeat."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "My ___ pumps blood all around my body.",
+            "a": "heart"
+          },
+          {
+            "s": "My ___ take in air when I breathe.",
+            "a": "lungs"
+          },
+          {
+            "s": "Exercise makes my ___ strong.",
+            "a": "muscles"
+          },
+          {
+            "s": "I ___ my arms and legs before I play.",
+            "a": "stretch"
+          },
+          {
+            "s": "Children need 60 ___ of active play every day.",
+            "a": "minutes"
+          },
+          {
+            "s": "I ___ fast after running.",
+            "a": "breathe"
+          },
+          {
+            "s": "Swimming is good for your ___ .",
+            "a": "fitness"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Your heart beats faster when you exercise.",
+            "a": true,
+            "why": "It pumps more blood to your muscles."
+          },
+          {
+            "s": "You breathe faster when you run.",
+            "a": true,
+            "why": "Your lungs take in more oxygen for your muscles."
+          },
+          {
+            "s": "Exercise makes your muscles weaker.",
+            "a": false,
+            "why": "Exercise makes muscles stronger."
+          },
+          {
+            "s": "Children need about 60 minutes of active play every day.",
+            "a": true,
+            "why": "Doctors say one hour of moving a day keeps you healthy."
+          },
+          {
+            "s": "The heart is a muscle.",
+            "a": true,
+            "why": "It is a strong muscle that never stops working."
+          },
+          {
+            "s": "You should never drink water when you exercise.",
+            "a": false,
+            "why": "Drink water before and after exercise, because you lose water when you sweat."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Active or resting?",
+        "vi": "Hoạt động này là VẬN ĐỘNG hay NGHỈ NGƠI?",
+        "cats": [
+          {
+            "id": "active",
+            "label": "active",
+            "pic": "🏃"
+          },
+          {
+            "id": "rest",
+            "label": "resting",
+            "pic": "🛋️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "⚽",
+            "label": "playing football",
+            "cat": "active"
+          },
+          {
+            "pic": "🏊",
+            "label": "swimming",
+            "cat": "active"
+          },
+          {
+            "pic": "🚴",
+            "label": "riding a bike",
+            "cat": "active"
+          },
+          {
+            "pic": "💃",
+            "label": "dancing",
+            "cat": "active"
+          },
+          {
+            "pic": "😴",
+            "label": "sleeping",
+            "cat": "rest"
+          },
+          {
+            "pic": "📖",
+            "label": "reading",
+            "cat": "rest"
+          },
+          {
+            "pic": "📺",
+            "label": "watching TV",
+            "cat": "rest"
+          },
+          {
+            "pic": "🖍️",
+            "label": "drawing",
+            "cat": "rest"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "heart",
+          "lungs",
+          "muscles",
+          "stretch",
+          "minutes",
+          "exercise"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "heart",
+          "lungs",
+          "jump",
+          "run",
+          "strong",
+          "stretch",
+          "breathe",
+          "muscles"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Family fitness circuit and heartbeat check",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "Đồng hồ hẹn giờ (điện thoại) hoặc đồng hồ có kim giây",
+      "Dây nhảy",
+      "1 quả bóng",
+      "4 tờ giấy ghi tên trạm (dán xuống sàn)",
+      "Bình nước",
+      "Giấy, bút, bảng ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Rest for one minute. Find your pulse on your wrist and count the beats for 30 seconds.",
+        "vi": "Ngồi nghỉ 1 phút. Tìm mạch ở cổ tay, đếm nhịp tim trong 30 giây."
+      },
+      {
+        "en": "Warm up: walk and stretch your arms and legs.",
+        "vi": "Khởi động: đi bộ và giãn tay chân."
+      },
+      {
+        "en": "Do 4 stations, 30 seconds each: star jumps, skipping, kicking the ball, running on the spot.",
+        "vi": "Tập 4 trạm, mỗi trạm 30 giây: bật nhảy dang tay, nhảy dây, đá bóng vào tường, chạy tại chỗ."
+      },
+      {
+        "en": "Count how many times you do each one and write it down.",
+        "vi": "Đếm số lần làm được ở mỗi trạm và ghi lại."
+      },
+      {
+        "en": "Check your pulse again for 30 seconds. Is it faster or slower?",
+        "vi": "Đo lại mạch trong 30 giây. Nhanh hơn hay chậm hơn?"
+      },
+      {
+        "en": "Cool down: walk slowly, breathe deeply and drink water.",
+        "vi": "Thả lỏng: đi chậm, hít thở sâu và uống nước."
+      }
+    ],
+    "andyExtra": "Andy: làm người bấm giờ và ghi bảng \"Trạm – Andy – Ba/Mẹ – Amy\" (số lần trong 30 giây). Nhịp tim: số đếm 30 giây × 2 = nhịp/phút, trước và sau khi tập; tính xem tăng thêm bao nhiêu. Ai được nhiều lần nhất ở mỗi trạm?",
+    "amyExtra": "Amy: nhảy như ếch, đá bóng, chạy tại chỗ theo lệnh \"Run!\", \"Jump!\", \"Kick!\"; đặt tay lên ngực cảm nhận tim đập \"boom, boom\" trước và sau khi chạy.",
+    "phrases": [
+      "Before exercise, my heart beat ___ times in one minute.",
+      "After exercise, my heart beat ___ times in one minute.",
+      "I did ___ star jumps in 30 seconds."
+    ],
+    "safety": "Tập ở chỗ rộng, sàn khô không trơn, dẹp đồ dễ vỡ và đồ sắc cạnh. Dây nhảy không quấn quanh cổ; Amy không nhảy dây gần anh. Khởi động trước, uống nước sau. Dừng ngay nếu con chóng mặt, khó thở hay đau. Không tập ngay sau khi ăn no. Ba mẹ quan sát suốt buổi.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about exercise and fitness.",
+      "When we exercise, our muscles need more oxygen.",
+      "Our lungs breathe faster, and our heart beats faster to pump blood to the muscles.",
+      "Today my family did a fitness circuit with a timer.",
+      "I counted my star jumps, and I did 25 in 30 seconds!",
+      "Before exercise, my heart was slow, but after jumping it beat much faster.",
+      "Exercise makes our heart, lungs and muscles strong.",
+      "Children need 60 minutes of active play every day, so let's move!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about exercise.",
+      "I can run.",
+      "I can jump like a frog!",
+      "I can kick the ball. Boom, boom goes my heart!",
+      "Thank you!"
+    ]
+  },
+  "next": "Floating and sinking (Young Engineer) — Nổi và chìm: đoán và thử vật nổi/chìm, thử thách làm thuyền giấy bạc",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,626 @@
+{
+  "date": "2027-01-04",
+  "dayLabel": "Thứ Hai · 04/01/2027",
+  "strand": "Earth Scientist",
+  "topic": "Rocks and minerals",
+  "topicVi": "Đá và khoáng vật",
+  "session": "1 buổi",
+  "bigQuestion": "How are rocks different?",
+  "bigQuestionVi": "Các loại đá khác nhau như thế nào?",
+  "clil": {
+    "content": "Đá được tạo thành từ các khoáng vật (mineral) trộn với nhau – ví dụ thạch anh, muối, mica. Khoáng vật có thể kết tinh thành tinh thể (crystal) có mặt phẳng, cạnh sắc; tinh thể muối có dạng khối lập phương. Đá khác nhau về màu, độ cứng (cứng/mềm), bề mặt (nhẵn/nhám). Thử độ cứng bằng cách cào: móng tay < đồng xu < đinh sắt; khoáng vật mềm nhất là talc, cứng nhất là kim cương. Cát là những mảnh đá rất nhỏ; cát và bùn lắng thành từng lớp (layer) qua hàng triệu năm và ép thành đá. Đá ở sông bị nước bào mòn nên nhẵn.",
+    "communication": "This rock is harder than that rock. / When I scratched it with a coin, it made a line. / Salt is a mineral, and it makes crystals.",
+    "cognition": "Quan sát và mô tả đá bằng tính từ (smooth, rough, hard, soft, big, small); dự đoán đá nào bị xước; làm thí nghiệm cào và xếp đá theo thứ tự mềm → cứng; phân loại đá theo bề mặt; giải thích vì sao đá ở sông nhẵn; theo dõi tinh thể muối lớn lên qua nhiều ngày.",
+    "culture": "Việt Nam có nhiều đá đẹp: vịnh Hạ Long với núi đá vôi, ruộng muối ở Bạc Liêu, Ninh Thuận – nơi nước biển bay hơi để lại tinh thể muối. Đá được dùng làm nhà, đường, bia mộ; người xưa dùng đá để làm công cụ. Nhà địa chất (geologist) nghiên cứu đá để hiểu lịch sử Trái Đất."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What are rocks made of?\" / \"Why are river stones smooth?\" Với Amy: hát bài và nhặt đá, đếm đá.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Rocks",
+        "q": "Dr Binocs types of rocks"
+      },
+      {
+        "label": "SciShow Kids: Rocks and minerals",
+        "q": "SciShow Kids rocks and minerals"
+      },
+      {
+        "label": "Crash Course Kids: Crystals",
+        "q": "how to grow salt crystals for kids"
+      },
+      {
+        "label": "Bài hát đếm đá (cho Amy)",
+        "q": "big and small song for kids Super Simple"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "This rock is harder than that rock.",
+      "When I scratched the rock with a coin, it made a white line.",
+      "River stones are smooth because water rubs them for many years."
+    ],
+    "amy": [
+      "A big stone.",
+      "A small stone.",
+      "It's smooth!"
+    ]
+  },
+  "words": [
+    {
+      "id": "rock",
+      "en": "rock",
+      "vi": "đá (khối đá)",
+      "pic": "🪨",
+      "level": "andy",
+      "def": "A hard natural thing from the ground. It is made of minerals.",
+      "ex": "I found a grey rock in the garden."
+    },
+    {
+      "id": "mineral",
+      "en": "mineral",
+      "vi": "khoáng vật",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M10 40 L20 16 L44 12 L56 30 L48 52 L22 54 Z\" fill=\"#a8a29e\" stroke=\"#57534e\" stroke-width=\"2\"/><path d=\"M22 26 l6 -4 l4 6 l-6 4 Z\" fill=\"#f472b6\"/><path d=\"M38 22 l6 2 l-2 6 l-6 -2 Z\" fill=\"#facc15\"/><path d=\"M28 40 l7 -3 l3 6 l-7 3 Z\" fill=\"#e5e7eb\"/><path d=\"M42 38 l5 1 l-1 6 l-5 -1 Z\" fill=\"#111827\"/></svg>",
+      "level": "andy",
+      "def": "A natural material that makes up rocks, like salt or quartz.",
+      "ex": "Salt is a mineral that we can eat."
+    },
+    {
+      "id": "crystal",
+      "en": "crystal",
+      "vi": "tinh thể",
+      "pic": "💎",
+      "level": "andy",
+      "def": "A mineral with flat, shiny sides and sharp edges.",
+      "ex": "My salt crystals look like tiny cubes."
+    },
+    {
+      "id": "hard",
+      "en": "hard",
+      "vi": "cứng",
+      "pic": "🔨",
+      "level": "andy",
+      "def": "Not easy to break, bend or scratch.",
+      "ex": "Diamond is the hardest mineral."
+    },
+    {
+      "id": "soft",
+      "en": "soft",
+      "vi": "mềm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"10\" y=\"30\" width=\"44\" height=\"22\" rx=\"10\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M30 30 Q32 40 34 30\" fill=\"#cbd5e1\"/><path d=\"M24 10 v14 M20 20 l4 4 l4 -4\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M40 10 v14 M36 20 l4 4 l4 -4\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Easy to press, cut or scratch.",
+      "ex": "Chalk is soft, so I can draw with it."
+    },
+    {
+      "id": "smooth",
+      "en": "smooth",
+      "vi": "nhẵn, trơn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"36\" rx=\"24\" ry=\"15\" fill=\"#94a3b8\" stroke=\"#475569\" stroke-width=\"2\"/><ellipse cx=\"24\" cy=\"30\" rx=\"8\" ry=\"3\" fill=\"#e2e8f0\"/></svg>",
+      "level": "both",
+      "def": "Flat with no bumps. It feels nice to touch.",
+      "ex": "River water makes stones smooth."
+    },
+    {
+      "id": "rough",
+      "en": "rough",
+      "vi": "sần sùi, nhám",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 44 L12 30 L18 34 L22 20 L28 28 L34 14 L40 26 L46 18 L50 30 L56 26 L58 44 Z\" fill=\"#78716c\" stroke=\"#44403c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"6\" y=\"44\" width=\"54\" height=\"10\" rx=\"2\" fill=\"#a8a29e\"/></svg>",
+      "level": "both",
+      "def": "Full of bumps. It is not smooth.",
+      "ex": "This rock is rough and sharp."
+    },
+    {
+      "id": "sand",
+      "en": "sand",
+      "vi": "cát",
+      "pic": "🏖️",
+      "level": "both",
+      "def": "Very tiny bits of rock.",
+      "ex": "Sand is made of tiny pieces of rock."
+    },
+    {
+      "id": "layer",
+      "en": "layer",
+      "vi": "lớp, tầng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"10\" width=\"52\" height=\"10\" fill=\"#fde68a\"/><rect x=\"6\" y=\"20\" width=\"52\" height=\"10\" fill=\"#d97706\"/><rect x=\"6\" y=\"30\" width=\"52\" height=\"10\" fill=\"#fcd34d\"/><rect x=\"6\" y=\"40\" width=\"52\" height=\"10\" fill=\"#92400e\"/><rect x=\"6\" y=\"50\" width=\"52\" height=\"8\" fill=\"#a8a29e\"/><rect x=\"6\" y=\"10\" width=\"52\" height=\"48\" fill=\"none\" stroke=\"#57534e\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "def": "One flat part on top of or under another part.",
+      "ex": "I can see many layers in the cliff."
+    },
+    {
+      "id": "collect",
+      "en": "collect",
+      "vi": "sưu tầm, thu thập",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"20\" width=\"52\" height=\"36\" rx=\"3\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><path d=\"M6 32 H58 M6 44 H58 M23 20 V56 M41 20 V56\" stroke=\"#b45309\" stroke-width=\"1.5\"/><circle cx=\"14\" cy=\"26\" r=\"4\" fill=\"#78716c\"/><circle cx=\"32\" cy=\"26\" r=\"4\" fill=\"#f472b6\"/><circle cx=\"50\" cy=\"26\" r=\"4\" fill=\"#94a3b8\"/><circle cx=\"14\" cy=\"38\" r=\"4\" fill=\"#1f2937\"/><circle cx=\"32\" cy=\"38\" r=\"4\" fill=\"#fbbf24\"/><circle cx=\"50\" cy=\"50\" r=\"4\" fill=\"#e5e7eb\" stroke=\"#78716c\"/><path d=\"M22 8 h20 l-4 12 h-12 Z\" fill=\"#60a5fa\"/></svg>",
+      "level": "andy",
+      "def": "Find things and keep them together.",
+      "ex": "I collect rocks in an egg box."
+    },
+    {
+      "id": "scratch",
+      "en": "scratch",
+      "vi": "cào, làm xước",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 46 L14 28 L40 24 L54 36 L48 54 L16 56 Z\" fill=\"#d6d3d1\" stroke=\"#57534e\" stroke-width=\"2\"/><path d=\"M18 46 L40 34\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"38\" y=\"6\" width=\"5\" height=\"26\" rx=\"1\" fill=\"#64748b\" transform=\"rotate(35 40 19)\"/><rect x=\"43\" y=\"2\" width=\"12\" height=\"5\" rx=\"2\" fill=\"#475569\" transform=\"rotate(35 49 4)\"/></svg>",
+      "level": "andy",
+      "def": "Rub something sharp on a thing and make a line.",
+      "ex": "The nail can scratch the soft rock."
+    },
+    {
+      "id": "salt",
+      "en": "salt",
+      "vi": "muối",
+      "pic": "🧂",
+      "level": "andy",
+      "def": "A white mineral. We put it in food.",
+      "ex": "We can grow crystals from salt water."
+    },
+    {
+      "id": "stone",
+      "en": "stone",
+      "vi": "hòn đá, viên sỏi",
+      "pic": "🪨",
+      "level": "amy",
+      "def": "A small piece of rock.",
+      "ex": "I have a little stone."
+    },
+    {
+      "id": "big",
+      "en": "big",
+      "vi": "to, lớn",
+      "pic": "🐘",
+      "level": "amy",
+      "def": "Not small.",
+      "ex": "This stone is big!"
+    },
+    {
+      "id": "small",
+      "en": "small",
+      "vi": "nhỏ",
+      "pic": "🐜",
+      "level": "amy",
+      "def": "Not big. Little.",
+      "ex": "This stone is small."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "A rock detective",
+      "paras": [
+        "Rocks are made of minerals. Salt is a mineral, too!",
+        "Some minerals make crystals. A crystal has flat, shiny sides.",
+        "Rocks can be hard or soft, rough or smooth. Scratch a rock with a coin. A soft rock gets a line.",
+        "Sand is tiny bits of rock. Over millions of years, layers of sand can turn into new rock."
+      ],
+      "fact": "Science fact: Diamond is the hardest natural mineral – it can scratch every other mineral. Talc is the softest; you can scratch it with your fingernail."
+    },
+    "amy": {
+      "title": "My stones",
+      "paras": [
+        "This is a big stone.",
+        "This is a small stone.",
+        "It is smooth.",
+        "I like sand!"
+      ],
+      "fact": "Cho Amy sờ từng viên đá, ba mẹ hỏi \"Big or small?\", \"Smooth or rough?\". Xếp đá thành hàng từ to đến nhỏ và đếm bằng tiếng Anh."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"A rock made of minerals, layers of rock, a cube-shaped salt crystal, and a scratch test from soft to hard\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fafaf9\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#44403c\">Rocks and minerals</text><path d=\"M24 100 L36 62 L72 54 L98 78 L92 116 L50 124 Z\" fill=\"#a8a29e\" stroke=\"#57534e\" stroke-width=\"2\"/><path d=\"M42 80 l9 -6 l6 9 l-9 6 Z\" fill=\"#f472b6\"/><path d=\"M66 70 l9 3 l-3 9 l-9 -3 Z\" fill=\"#facc15\"/><path d=\"M50 100 l10 -4 l4 9 l-10 4 Z\" fill=\"#f8fafc\"/><path d=\"M76 96 l8 1 l-1 9 l-8 -1 Z\" fill=\"#1f2937\"/><rect x=\"125\" y=\"55\" width=\"90\" height=\"14\" fill=\"#fde68a\"/><rect x=\"125\" y=\"69\" width=\"90\" height=\"14\" fill=\"#d97706\"/><rect x=\"125\" y=\"83\" width=\"90\" height=\"14\" fill=\"#fcd34d\"/><rect x=\"125\" y=\"97\" width=\"90\" height=\"14\" fill=\"#92400e\"/><rect x=\"125\" y=\"111\" width=\"90\" height=\"13\" fill=\"#a8a29e\"/><rect x=\"125\" y=\"55\" width=\"90\" height=\"69\" fill=\"none\" stroke=\"#57534e\" stroke-width=\"2\"/><path d=\"M258 82 L296 82 L296 120 L258 120 Z\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><path d=\"M258 82 L272 68 L310 68 L296 82 Z\" fill=\"#f0f9ff\" stroke=\"#0369a1\" stroke-width=\"2\"/><path d=\"M296 82 L310 68 L310 106 L296 120 Z\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"2\"/><text x=\"60\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#44403c\">rock =</text><text x=\"60\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#44403c\">mixed minerals</text><text x=\"170\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">layers</text><text x=\"170\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#92400e\">sand turns to rock</text><text x=\"284\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">salt crystal</text><text x=\"284\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#0369a1\">flat faces, a cube</text><line x1=\"14\" y1=\"168\" x2=\"326\" y2=\"168\" stroke=\"#e7e5e4\" stroke-width=\"2\"/><text x=\"170\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#44403c\">Scratch test: soft to hard</text><defs><marker id=\"rkA\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 Z\" fill=\"#57534e\"/></marker></defs><line x1=\"30\" y1=\"196\" x2=\"318\" y2=\"196\" stroke=\"#57534e\" stroke-width=\"2.5\" marker-end=\"url(#rkA)\"/><circle cx=\"40\" cy=\"196\" r=\"4\" fill=\"#f1f5f9\" stroke=\"#57534e\"/><circle cx=\"105\" cy=\"196\" r=\"4\" fill=\"#fcd9b6\" stroke=\"#57534e\"/><circle cx=\"170\" cy=\"196\" r=\"4\" fill=\"#d97706\" stroke=\"#57534e\"/><circle cx=\"235\" cy=\"196\" r=\"4\" fill=\"#64748b\" stroke=\"#57534e\"/><circle cx=\"295\" cy=\"196\" r=\"4\" fill=\"#bae6fd\" stroke=\"#57534e\"/><text x=\"40\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#44403c\">talc</text><text x=\"105\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#44403c\">fingernail</text><text x=\"170\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#44403c\">coin</text><text x=\"235\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#44403c\">nail</text><text x=\"295\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#44403c\">diamond</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which rock will a coin scratch – the soft one or the hard one? Guess first!",
+      "Compare: which is rougher – a stone from the garden or a stone from a river?",
+      "Explain: why do salt crystals grow when the salt water dries? Because …"
+    ],
+    "amy": [
+      "Big stone or small stone? Show me!",
+      "Touch it. Smooth or rough?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "stone",
+          "sand",
+          "smooth",
+          "rough",
+          "big",
+          "small"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the stones!",
+        "vi": "Chạm vỡ bong bóng có hòn đá",
+        "target": "stone",
+        "others": [
+          "🏖️",
+          "🐘",
+          "🐜",
+          "🧂",
+          "🐚"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "stone",
+          "sand",
+          "big",
+          "small"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Smooth or rough?",
+        "vi": "Kéo hình vào giỏ NHẴN hoặc SẦN SÙI",
+        "cats": [
+          {
+            "id": "smooth",
+            "label": "smooth",
+            "pic": "🥚"
+          },
+          {
+            "id": "rough",
+            "label": "rough",
+            "pic": "🍍"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🎈",
+            "label": "balloon",
+            "cat": "smooth"
+          },
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "smooth"
+          },
+          {
+            "pic": "🥚",
+            "label": "egg",
+            "cat": "smooth"
+          },
+          {
+            "pic": "🍍",
+            "label": "pineapple",
+            "cat": "rough"
+          },
+          {
+            "pic": "🥥",
+            "label": "coconut",
+            "cat": "rough"
+          },
+          {
+            "pic": "🧽",
+            "label": "sponge",
+            "cat": "rough"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🪨",
+            "say": "Pick up a stone!"
+          },
+          {
+            "pic": "🐘",
+            "say": "Make a big shape! Big, big!"
+          },
+          {
+            "pic": "🐜",
+            "say": "Make a small shape! Small, small!"
+          },
+          {
+            "pic": "🏖️",
+            "say": "Dig in the sand!"
+          },
+          {
+            "pic": "✋",
+            "say": "Touch something smooth!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "rock",
+          "mineral",
+          "crystal",
+          "hard",
+          "soft",
+          "smooth",
+          "rough",
+          "sand",
+          "layer",
+          "collect",
+          "scratch",
+          "salt"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Grow salt crystals",
+        "vi": "Chạm theo đúng thứ tự nuôi tinh thể muối",
+        "steps": [
+          {
+            "pic": "🫖",
+            "t": "A grown-up pours warm water into a cup."
+          },
+          {
+            "pic": "🧂",
+            "t": "Stir in salt, spoon by spoon, until no more salt can dissolve."
+          },
+          {
+            "pic": "🍽️",
+            "t": "Pour a little salt water onto a dark plate."
+          },
+          {
+            "pic": "☀️",
+            "t": "Put the plate in a warm, sunny place."
+          },
+          {
+            "pic": "⏳",
+            "t": "Wait 2–3 days while the water dries."
+          },
+          {
+            "pic": "🔍",
+            "t": "Look at the crystals with a magnifying glass. Are they cubes?"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Rocks are made of ___ .",
+            "a": "mineral"
+          },
+          {
+            "s": "A ___ has flat, shiny sides.",
+            "a": "crystal"
+          },
+          {
+            "s": "Diamond is very ___ .",
+            "a": "hard"
+          },
+          {
+            "s": "River stones are ___ because water rubs them.",
+            "a": "smooth"
+          },
+          {
+            "s": "___ is made of tiny bits of rock.",
+            "a": "sand"
+          },
+          {
+            "s": "I can see many ___ in the cliff.",
+            "a": "layer"
+          },
+          {
+            "s": "The coin can ___ the soft rock.",
+            "a": "scratch"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Rock detective check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Rocks are made of minerals.",
+            "a": true,
+            "why": "Most rocks are a mix of different minerals."
+          },
+          {
+            "s": "Salt is a mineral.",
+            "a": true,
+            "why": "Salt is a mineral called halite. It makes cube crystals."
+          },
+          {
+            "s": "A soft rock is hard to scratch.",
+            "a": false,
+            "why": "Soft rocks are easy to scratch."
+          },
+          {
+            "s": "Sand is made of tiny bits of rock.",
+            "a": true,
+            "why": "Wind and water break rocks into tiny pieces."
+          },
+          {
+            "s": "Talc is harder than diamond.",
+            "a": false,
+            "why": "Talc is the softest mineral. Diamond is the hardest."
+          },
+          {
+            "s": "Water can make stones smooth.",
+            "a": true,
+            "why": "River water rolls stones and rubs their sharp edges away."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "From rocks or from living things?",
+        "vi": "Vật này đến từ đá/khoáng vật hay từ sinh vật?",
+        "cats": [
+          {
+            "id": "rock",
+            "label": "rocks & minerals",
+            "pic": "🪨"
+          },
+          {
+            "id": "life",
+            "label": "living things",
+            "pic": "🌱"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧂",
+            "label": "salt",
+            "cat": "rock"
+          },
+          {
+            "pic": "💎",
+            "label": "diamond",
+            "cat": "rock"
+          },
+          {
+            "pic": "🏖️",
+            "label": "sand",
+            "cat": "rock"
+          },
+          {
+            "pic": "⛰️",
+            "label": "mountain",
+            "cat": "rock"
+          },
+          {
+            "pic": "🪵",
+            "label": "wood",
+            "cat": "life"
+          },
+          {
+            "pic": "🪶",
+            "label": "feather",
+            "cat": "life"
+          },
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "life"
+          },
+          {
+            "pic": "🧶",
+            "label": "wool",
+            "cat": "life"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "rock",
+          "mineral",
+          "crystal",
+          "layer",
+          "rough",
+          "salt"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "rock",
+          "hard",
+          "soft",
+          "sand",
+          "salt",
+          "rough",
+          "layer",
+          "smooth"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Rock collection, scratch test and salt crystals",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–35 phút (+ quan sát tinh thể 2–3 ngày)",
+    "materials": [
+      "5–8 hòn đá nhặt ngoài vườn, sân, bờ sông (rửa sạch, lau khô)",
+      "1 hộp đựng trứng hoặc khay nhỏ để làm bộ sưu tập",
+      "1 đồng xu và 1 cây đinh sắt (ba mẹ cầm đinh)",
+      "1 cốc nước ấm, muối ăn, muỗng",
+      "1 đĩa màu tối (để dễ thấy tinh thể), kính lúp nếu có",
+      "Giấy, bút để ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Collect 5–8 rocks. Wash them and put them in an egg box.",
+        "vi": "Sưu tầm 5–8 hòn đá, rửa sạch và xếp vào hộp trứng."
+      },
+      {
+        "en": "Look and touch: is each rock big or small, smooth or rough? Write it down.",
+        "vi": "Nhìn và sờ: mỗi hòn to hay nhỏ, nhẵn hay nhám? Ghi lại."
+      },
+      {
+        "en": "Scratch test: scratch each rock with your fingernail, then a coin. A grown-up tries the nail.",
+        "vi": "Thử độ cứng: cào bằng móng tay, rồi đồng xu; ba mẹ thử bằng đinh."
+      },
+      {
+        "en": "Put the rocks in order from soft to hard.",
+        "vi": "Xếp đá theo thứ tự từ mềm đến cứng."
+      },
+      {
+        "en": "A grown-up stirs lots of salt into warm water. Pour a little onto a dark plate.",
+        "vi": "Ba mẹ hòa thật nhiều muối vào nước ấm; đổ một ít ra đĩa màu tối."
+      },
+      {
+        "en": "Put the plate in a sunny place. Check it every day. Look for cube crystals!",
+        "vi": "Đặt đĩa chỗ có nắng, kiểm tra mỗi ngày – tìm tinh thể hình khối vuông!"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng \"số đá – to/nhỏ – nhẵn/nhám – móng tay – đồng xu – đinh\" (đánh dấu ✓ nếu có vết xước). Đếm muối: mấy muỗng thì nước không tan thêm được? Dùng thước đo tinh thể lớn nhất mỗi ngày (mm) và ghi lại.",
+    "amyExtra": "Amy: nhặt đá cùng anh, chọn \"big stone\" và \"small stone\", sờ và nói \"smooth\" / \"rough\"; đếm đá trong hộp trứng \"one, two, three…\".",
+    "phrases": [
+      "My hardest rock is the ___ one.",
+      "The coin scratched ___ rocks.",
+      "After 2 days, my biggest crystal was ___ mm."
+    ],
+    "safety": "Ba mẹ cầm đinh khi thử cào, con không tự dùng đinh. Đá nhỏ và muối: không để Amy cho vào miệng. Nhặt đá ở chỗ an toàn có người lớn, không lại gần mép nước. Nước muối không uống; rửa tay sau khi chơi.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about rocks and minerals.",
+      "Rocks are made of minerals, and salt is a mineral too.",
+      "I collected seven rocks and put them in an egg box.",
+      "Some rocks were smooth and some were rough.",
+      "Then I did a scratch test with my fingernail and a coin.",
+      "The coin scratched the soft rocks, but it couldn't scratch the hard ones.",
+      "I also made salt water to grow crystals, and the crystals look like tiny cubes.",
+      "River stones are smooth because water rubs them for many years.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about stones.",
+      "This is a big stone.",
+      "This is a small stone.",
+      "It is smooth!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: First aid: Cuts and scrapes (Little Doctor) — Sơ cứu vết xước: làm hộp sơ cứu mini và tập rửa \"vết thương\" trên quả chuối",
+  "plan": [],
+  "log": []
+}

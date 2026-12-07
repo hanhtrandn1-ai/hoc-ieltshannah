@@ -1,0 +1,608 @@
+{
+  "date": "2026-12-15",
+  "dayLabel": "Thứ Ba · 15/12/2026",
+  "strand": "Earth Scientist",
+  "topic": "Recycling",
+  "topicVi": "Tái chế",
+  "session": "1 buổi",
+  "bigQuestion": "Why should we recycle?",
+  "bigQuestionVi": "Vì sao chúng ta nên tái chế?",
+  "clil": {
+    "content": "Rác (rubbish) nếu chỉ đem chôn hoặc vứt ra sông biển sẽ làm bẩn đất, nước và hại động vật. Nhựa (plastic) cần hàng trăm năm mới phân hủy. Quy tắc 3R: Reduce (giảm bớt – dùng ít đồ dùng một lần), Reuse (tái sử dụng – dùng lại chai, hộp), Recycle (tái chế – phân loại giấy, nhựa, kim loại, thủy tinh để nhà máy làm thành đồ mới). Vòng tái chế: bỏ vào thùng → phân loại, rửa sạch → nghiền/nấu chảy → làm sản phẩm mới. Tái chế giúp tiết kiệm cây, năng lượng và bảo vệ hành tinh.",
+    "communication": "We should recycle because it helps our planet. / A glass jar is heavier than a plastic bottle. / Yesterday I reused an old box to make a robot.",
+    "cognition": "Phân loại rác theo vật liệu (giấy – nhựa – kim loại – thủy tinh); đếm và lập bảng kiểm đếm (tally chart) số món mỗi loại; so sánh nặng – nhẹ, cứng – mềm của các vật liệu; giải thích vì sao tái chế tốt cho Trái Đất; sáng tạo đồ chơi từ vật liệu cũ.",
+    "culture": "Ở Việt Nam, các cô chú \"ve chai, đồng nát\" đi thu mua giấy báo, lon, chai nhựa để đưa đi tái chế. Nhiều nơi đang thực hiện phân loại rác tại nguồn: rác thực phẩm, rác tái chế, rác khác. Khi đi chợ, mang túi vải hoặc giỏ thay cho túi ni lông là cách \"reduce\" rất dễ làm mỗi ngày."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What can we make from old bottles?\" / \"Why is plastic bad for the sea?\" Với Amy: hát bài dọn dẹp và cùng nhặt đồ chơi bỏ vào hộp.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Recycling",
+        "q": "Dr Binocs recycling for kids"
+      },
+      {
+        "label": "SciShow Kids: Where does rubbish go?",
+        "q": "SciShow Kids recycling where does trash go"
+      },
+      {
+        "label": "National Geographic Kids: Reduce, reuse, recycle",
+        "q": "reduce reuse recycle for kids National Geographic Kids"
+      },
+      {
+        "label": "Bài hát dọn dẹp (cho Amy)",
+        "q": "clean up song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "We should recycle because it helps our planet.",
+      "A glass jar is heavier than a plastic bottle.",
+      "Yesterday I reused an old box to make a robot."
+    ],
+    "amy": [
+      "In the bin!",
+      "A big box!",
+      "Clean up!"
+    ]
+  },
+  "words": [
+    {
+      "id": "recycle",
+      "en": "recycle",
+      "vi": "tái chế",
+      "pic": "♻️",
+      "level": "andy",
+      "ex": "We recycle paper to make new paper.",
+      "def": "Make old things into new things."
+    },
+    {
+      "id": "rubbish",
+      "en": "rubbish",
+      "vi": "rác",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"54\" rx=\"28\" ry=\"6\" fill=\"#a8a29e\"/><rect x=\"8\" y=\"34\" width=\"14\" height=\"18\" rx=\"2\" fill=\"#dc2626\"/><rect x=\"8\" y=\"34\" width=\"14\" height=\"4\" fill=\"#9ca3af\"/><path d=\"M26 52 L34 30 L46 36 L42 52 Z\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><path d=\"M44 50 q4 -14 14 -12 q-2 8 -8 12 Z\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"1.5\"/><path d=\"M30 24 l3 -6 M38 22 l1 -6 M46 26 l4 -5\" stroke=\"#65a30d\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Please put your rubbish in the bin.",
+      "def": "Things we do not want any more and throw away."
+    },
+    {
+      "id": "plastic",
+      "en": "plastic",
+      "vi": "nhựa",
+      "pic": "🛍️",
+      "level": "andy",
+      "ex": "This bag is made of plastic.",
+      "def": "A light material. Bags and bottles can be made of it."
+    },
+    {
+      "id": "paper",
+      "en": "paper",
+      "vi": "giấy",
+      "pic": "📄",
+      "level": "both",
+      "ex": "Old paper can become new paper.",
+      "def": "We write and draw on it. It is made from trees."
+    },
+    {
+      "id": "glass",
+      "en": "glass",
+      "vi": "thủy tinh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"20\" y=\"6\" width=\"24\" height=\"8\" rx=\"2\" fill=\"#d97706\"/><rect x=\"16\" y=\"14\" width=\"32\" height=\"44\" rx=\"6\" fill=\"#ccfbf1\" stroke=\"#0d9488\" stroke-width=\"2.5\"/><path d=\"M22 22 v26\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Glass can be recycled again and again.",
+      "def": "A hard material you can see through. Jars are made of it."
+    },
+    {
+      "id": "metal",
+      "en": "metal",
+      "vi": "kim loại",
+      "pic": "🔩",
+      "level": "andy",
+      "ex": "Drink cans are made of metal.",
+      "def": "A hard, strong material. Cans and keys are made of it."
+    },
+    {
+      "id": "bin",
+      "en": "bin",
+      "vi": "thùng rác",
+      "pic": "🗑️",
+      "level": "both",
+      "ex": "Put the bottle in the recycling bin.",
+      "def": "A box or can for rubbish."
+    },
+    {
+      "id": "reuse",
+      "en": "reuse",
+      "vi": "tái sử dụng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M10 28 h26 l6 6 v20 h-32 Z\" fill=\"#c4b5fd\" stroke=\"#6d28d9\" stroke-width=\"2\"/><path d=\"M16 34 v14 M22 34 v14 M28 34 v14\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"30\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"22\" cy=\"30\" r=\"3\" fill=\"#f59e0b\"/><circle cx=\"28\" cy=\"30\" r=\"3\" fill=\"#ec4899\"/><path d=\"M44 18 a10 10 0 1 1 -2 -10\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M38 4 l5 4 l-5 4\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "I reuse a jar to keep my pencils.",
+      "def": "Use something again."
+    },
+    {
+      "id": "reduce",
+      "en": "reduce",
+      "vi": "giảm bớt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"14\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#94a3b8\"/><rect x=\"38\" y=\"38\" width=\"20\" height=\"16\" rx=\"3\" fill=\"#22c55e\"/><path d=\"M30 20 L46 32\" stroke=\"#ef4444\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M40 33 L46 32 L45 26\" stroke=\"#ef4444\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "We reduce rubbish when we bring our own bag.",
+      "def": "Make or use less of something."
+    },
+    {
+      "id": "planet",
+      "en": "planet",
+      "vi": "hành tinh (Trái Đất)",
+      "pic": "🌍",
+      "level": "andy",
+      "ex": "Recycling helps our planet.",
+      "def": "A very big round world in space. We live on planet Earth."
+    },
+    {
+      "id": "bottle",
+      "en": "bottle",
+      "vi": "cái chai",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"26\" y=\"4\" width=\"12\" height=\"7\" rx=\"2\" fill=\"#2563eb\"/><path d=\"M27 11 h10 v6 q8 4 8 12 v27 q0 4 -4 4 h-18 q-4 0 -4 -4 v-27 q0 -8 8 -12 Z\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"19\" y=\"32\" width=\"26\" height=\"12\" fill=\"#38bdf8\"/></svg>",
+      "level": "both",
+      "ex": "I made a rocket from a bottle.",
+      "def": "We keep water or juice in it."
+    },
+    {
+      "id": "box",
+      "en": "box",
+      "vi": "cái hộp",
+      "pic": "📦",
+      "level": "amy",
+      "ex": "A big box!",
+      "def": "It has six sides. We put things in it."
+    },
+    {
+      "id": "can",
+      "en": "can",
+      "vi": "lon",
+      "pic": "🥫",
+      "level": "amy",
+      "ex": "Put the can in the bin.",
+      "def": "A metal tin for drinks or food."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Old things, new things",
+      "paras": [
+        "Every day, people throw away lots of rubbish. Too much rubbish is bad for our planet.",
+        "Plastic bottles can stay in the sea for hundreds of years. Animals can get sick when they eat plastic.",
+        "We can help! We can reduce: use less. We can reuse: use things again, like an old box or jar.",
+        "We can recycle paper, plastic, glass and metal. Put them in the right bin, and factories make new things!"
+      ],
+      "fact": "Science fact: Glass and metal cans can be recycled again and again, and they are still strong and good!"
+    },
+    "amy": {
+      "title": "In the bin",
+      "paras": [
+        "This is a bottle.",
+        "This is a can.",
+        "Put it in the bin!",
+        "Clean up, clean up!"
+      ],
+      "fact": "Cho Amy giúp bỏ chai, lon, giấy đã rửa sạch vào đúng hộp – mỗi lần ba mẹ hỏi \"Bottle or paper?\" rồi khen \"Good job! In the bin!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"The recycling loop: into the bin, sort and wash, melt and make new, new things\"><defs><marker id=\"arr8\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 Z\" fill=\"#15803d\"/></marker></defs><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">The recycling loop</text><rect x=\"115\" y=\"38\" width=\"110\" height=\"36\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><text x=\"170\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">1. Into the bin</text><rect x=\"225\" y=\"102\" width=\"105\" height=\"36\" rx=\"8\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"277\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">2. Sort and wash</text><rect x=\"115\" y=\"166\" width=\"110\" height=\"36\" rx=\"8\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"170\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#78350f\">3. Melt, make new</text><rect x=\"10\" y=\"102\" width=\"105\" height=\"36\" rx=\"8\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><text x=\"62\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#831843\">4. New things!</text><path d=\"M227 56 Q272 56 277 98\" stroke=\"#15803d\" stroke-width=\"2.5\" fill=\"none\" marker-end=\"url(#arr8)\"/><path d=\"M277 140 Q272 184 229 184\" stroke=\"#15803d\" stroke-width=\"2.5\" fill=\"none\" marker-end=\"url(#arr8)\"/><path d=\"M113 184 Q66 184 62 142\" stroke=\"#15803d\" stroke-width=\"2.5\" fill=\"none\" marker-end=\"url(#arr8)\"/><path d=\"M62 100 Q66 56 111 56\" stroke=\"#15803d\" stroke-width=\"2.5\" fill=\"none\" marker-end=\"url(#arr8)\"/><text x=\"170\" y=\"128\" text-anchor=\"middle\" font-size=\"30\" font-family=\"sans-serif\" fill=\"#16a34a\">♻</text><text x=\"170\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">recycle</text><text x=\"170\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Reduce · Reuse · Recycle</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which will be heavier – a glass jar or a plastic bottle of the same size? Guess first, then hold them!",
+      "Compare: which rubbish do we have more of at home – paper or plastic? Count and see!",
+      "Explain: why is it good to bring our own bag to the market? Because …"
+    ],
+    "amy": [
+      "Bottle or box? Which one is big?",
+      "Where does the rubbish go? Point to the bin!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "bin",
+          "bottle",
+          "paper",
+          "box",
+          "can"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the cans!",
+        "vi": "Chạm vỡ bong bóng có cái lon",
+        "target": "can",
+        "others": [
+          "📦",
+          "📄",
+          "🗑️",
+          "🍎",
+          "🧸"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "bin",
+          "bottle",
+          "box",
+          "can"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Paper or plastic?",
+        "vi": "Kéo hình vào giỏ GIẤY hoặc NHỰA",
+        "cats": [
+          {
+            "id": "paper",
+            "label": "paper",
+            "pic": "📄"
+          },
+          {
+            "id": "plastic",
+            "label": "plastic",
+            "pic": "🧴"
+          }
+        ],
+        "items": [
+          {
+            "pic": "📦",
+            "label": "box",
+            "cat": "paper"
+          },
+          {
+            "pic": "📰",
+            "label": "newspaper",
+            "cat": "paper"
+          },
+          {
+            "pic": "✉️",
+            "label": "envelope",
+            "cat": "paper"
+          },
+          {
+            "pic": "🛍️",
+            "label": "bag",
+            "cat": "plastic"
+          },
+          {
+            "pic": "🪣",
+            "label": "bucket",
+            "cat": "plastic"
+          },
+          {
+            "pic": "🪥",
+            "label": "toothbrush",
+            "cat": "plastic"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🧸",
+            "say": "Pick up the toy!"
+          },
+          {
+            "pic": "🗑️",
+            "say": "Put it in the bin!"
+          },
+          {
+            "pic": "📦",
+            "say": "Open the box! Close the box!"
+          },
+          {
+            "pic": "🧴",
+            "say": "Shake the bottle! Shake, shake!"
+          },
+          {
+            "pic": "🧹",
+            "say": "Clean up, clean up!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "recycle",
+          "rubbish",
+          "plastic",
+          "paper",
+          "glass",
+          "metal",
+          "bin",
+          "reuse",
+          "reduce",
+          "planet",
+          "bottle"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "A bottle's recycling trip",
+        "vi": "Chạm theo đúng thứ tự hành trình tái chế của chai nhựa",
+        "steps": [
+          {
+            "pic": "🥤",
+            "t": "You finish your drink and wash the plastic bottle."
+          },
+          {
+            "pic": "🗑️",
+            "t": "You put the bottle in the recycling bin."
+          },
+          {
+            "pic": "🚛",
+            "t": "A truck takes it to the recycling factory."
+          },
+          {
+            "pic": "🏭",
+            "t": "The factory sorts, cleans and cuts the plastic into small pieces."
+          },
+          {
+            "pic": "🔥",
+            "t": "The pieces are melted and made into something new."
+          },
+          {
+            "pic": "🎁",
+            "t": "A new thing, like a T-shirt or a toy, goes to the shop!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "We ___ old paper to make new paper.",
+            "a": "recycle"
+          },
+          {
+            "s": "Please put your rubbish in the ___ .",
+            "a": "bin"
+          },
+          {
+            "s": "Drink cans are made of ___ .",
+            "a": "metal"
+          },
+          {
+            "s": "This jar is made of ___ . You can see through it.",
+            "a": "glass"
+          },
+          {
+            "s": "I ___ an old jar to keep my pencils.",
+            "a": "reuse"
+          },
+          {
+            "s": "Recycling helps our ___ .",
+            "a": "planet"
+          },
+          {
+            "s": "Bags and bottles can be made of ___ .",
+            "a": "plastic"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Earth scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Paper is made from trees.",
+            "a": true,
+            "why": "So recycling paper helps to save trees."
+          },
+          {
+            "s": "A plastic bottle goes away in the sea in one week.",
+            "a": false,
+            "why": "Plastic can stay for hundreds of years."
+          },
+          {
+            "s": "Glass can be recycled again and again.",
+            "a": true,
+            "why": "It can be melted and made into new jars many times."
+          },
+          {
+            "s": "Reuse means throw something away.",
+            "a": false,
+            "why": "Reuse means use something again."
+          },
+          {
+            "s": "Bringing your own bag to the market helps to reduce rubbish.",
+            "a": true,
+            "why": "We use fewer plastic bags."
+          },
+          {
+            "s": "Drink cans are made of paper.",
+            "a": false,
+            "why": "They are made of metal."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Paper or plastic?",
+        "vi": "Kéo vào thùng GIẤY hoặc NHỰA",
+        "cats": [
+          {
+            "id": "paper",
+            "label": "paper",
+            "pic": "📄"
+          },
+          {
+            "id": "plastic",
+            "label": "plastic",
+            "pic": "🧴"
+          }
+        ],
+        "items": [
+          {
+            "pic": "📦",
+            "label": "cardboard box",
+            "cat": "paper"
+          },
+          {
+            "pic": "📰",
+            "label": "newspaper",
+            "cat": "paper"
+          },
+          {
+            "pic": "✉️",
+            "label": "envelope",
+            "cat": "paper"
+          },
+          {
+            "pic": "📚",
+            "label": "old notebook",
+            "cat": "paper"
+          },
+          {
+            "pic": "🛍️",
+            "label": "shopping bag",
+            "cat": "plastic"
+          },
+          {
+            "pic": "🪣",
+            "label": "bucket",
+            "cat": "plastic"
+          },
+          {
+            "pic": "🧴",
+            "label": "shampoo bottle",
+            "cat": "plastic"
+          },
+          {
+            "pic": "🪥",
+            "label": "toothbrush",
+            "cat": "plastic"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "recycle",
+          "rubbish",
+          "glass",
+          "metal",
+          "reuse",
+          "planet"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "rubbish",
+          "plastic",
+          "paper",
+          "glass",
+          "metal",
+          "bin",
+          "reuse",
+          "planet"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Bottle-and-box robot and a home recycling sort",
+    "kind": "Làm thủ công",
+    "time": "30–35 phút",
+    "materials": [
+      "2–3 chai nhựa đã rửa sạch, có nắp",
+      "3–4 hộp giấy cũ (hộp sữa, hộp bánh, hộp kem đánh răng)",
+      "Băng dính (băng keo giấy hoặc trong)",
+      "Bút màu, giấy màu hoặc giấy báo cũ",
+      "Kéo (ba mẹ cắt giúp)",
+      "3 hộp hoặc giỏ để phân loại: giấy – nhựa – kim loại",
+      "Đồ tái chế sạch trong nhà: giấy báo, lon, chai, hộp",
+      "Thước dây hoặc thước kẻ, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Wash and dry the bottles. Find some old boxes.",
+        "vi": "Rửa sạch, lau khô chai nhựa; tìm vài hộp giấy cũ."
+      },
+      {
+        "en": "Make a robot: use a big box for the body and a small box for the head.",
+        "vi": "Làm robot: hộp to làm thân, hộp nhỏ làm đầu."
+      },
+      {
+        "en": "Tape two bottles on as legs and add bottle caps for eyes and buttons.",
+        "vi": "Dán 2 chai làm chân, dùng nắp chai làm mắt và nút bấm."
+      },
+      {
+        "en": "Colour your robot and give it a name.",
+        "vi": "Tô màu, trang trí robot và đặt tên cho nó."
+      },
+      {
+        "en": "Make three bins: paper, plastic and metal. Sort the clean recycling from home.",
+        "vi": "Làm 3 thùng: giấy – nhựa – kim loại, phân loại đồ tái chế sạch trong nhà."
+      },
+      {
+        "en": "Count the things in each bin. Which bin has the most?",
+        "vi": "Đếm số món mỗi thùng – thùng nào nhiều nhất?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng kiểm đếm (tally chart) 3 cột giấy – nhựa – kim loại, gạch mỗi món một vạch, tính tổng và trả lời: loại nào nhiều nhất, nhiều hơn loại ít nhất mấy món? Đo chiều cao robot bằng thước (cm) và ghi lại. Thử thách: nêu 2 cách nhà mình có thể \"reduce\" rác.",
+    "amyExtra": "Amy: dán nắp chai làm mắt robot; giúp bỏ đồ vào đúng hộp khi ba mẹ hỏi \"Bottle or paper?\"; đếm nắp chai cùng anh \"one, two, three…\".",
+    "phrases": [
+      "My robot is ___ cm tall.",
+      "We found ___ plastic things and ___ paper things.",
+      "We should recycle because ___ ."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Chỉ dùng chai nhựa và hộp giấy; KHÔNG dùng chai thủy tinh, và không để trẻ cầm lon có mép sắc. Rửa sạch, lau khô mọi đồ trước khi chơi. Ba mẹ cầm kéo cắt giúp. Nắp chai nhỏ – không để Amy cho vào miệng; rửa tay sau khi phân loại rác.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about recycling.",
+      "Too much rubbish is bad for our planet.",
+      "Plastic can stay in the sea for hundreds of years.",
+      "We can reduce, reuse and recycle.",
+      "I reused old boxes and bottles to make a robot.",
+      "Then I sorted paper, plastic and metal into three bins.",
+      "We had more plastic than paper, so we want to use fewer plastic bags.",
+      "We should recycle because it helps our planet.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about recycling.",
+      "This is a bottle.",
+      "This is a box.",
+      "Put it in the bin!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ears: How do we hear? (Little Doctor) — Đôi tai: làm điện thoại cốc giấy và trống bằng bát",
+  "plan": [],
+  "log": []
+}

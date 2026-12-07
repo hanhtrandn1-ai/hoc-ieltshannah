@@ -1,0 +1,603 @@
+{
+  "date": "2027-01-01",
+  "dayLabel": "Thứ Sáu · 01/01/2027",
+  "strand": "Little Doctor",
+  "topic": "Vaccines: Training the body",
+  "topicVi": "Vắc-xin",
+  "session": "1 buổi",
+  "bigQuestion": "How does a vaccine help my body?",
+  "bigQuestionVi": "Vắc-xin giúp cơ thể con như thế nào?",
+  "clil": {
+    "content": "Vắc-xin chứa vi trùng đã bị làm yếu, đã chết, hoặc chỉ một phần nhỏ của vi trùng (hoặc \"bản hướng dẫn\" để cơ thể nhận ra nó) – không làm mình bị bệnh thật. Hệ miễn dịch \"tập luyện\" (practice): bạch cầu học cách nhận ra vi trùng và ghi nhớ. Khi vi trùng thật tới, cơ thể đã sẵn sàng và chiến thắng rất nhanh – ta được bảo vệ (immune). Sau khi tiêm, tay có thể hơi đau hoặc hơi sốt một chút, rồi sẽ hết. Vắc-xin bảo vệ cả những người xung quanh, ví dụ em bé chưa đủ tuổi tiêm.",
+    "communication": "A vaccine protects me because my body practises fighting the germ. / I was brave when the nurse gave me an injection. / After the vaccine, my body can fight the germ faster.",
+    "cognition": "Sắp xếp 4 bước vắc-xin hoạt động; so sánh cơ thể chưa tiêm – đã tiêm khi gặp vi trùng; giải thích vì sao cần tiêm nhắc lại; đọc sổ tiêm chủng: tìm ngày, tính tuổi lúc tiêm, đếm số mũi.",
+    "culture": "Ở Việt Nam có Chương trình Tiêm chủng mở rộng: trẻ em được tiêm vắc-xin ở trạm y tế phường/xã, mỗi bé có sổ tiêm chủng ghi ngày tiêm. Bác sĩ người Anh Edward Jenner làm ra vắc-xin đầu tiên năm 1796 (bệnh đậu mùa). Nhờ vắc-xin, bệnh đậu mùa đã bị xóa sổ trên toàn thế giới."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What is in a vaccine?\" / \"How does a vaccine help white blood cells?\" Với Amy: hát bài đi khám bác sĩ và chơi giả vờ làm y tá.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Vaccines",
+        "q": "Dr Binocs vaccines for kids"
+      },
+      {
+        "label": "SciShow Kids: How vaccines work",
+        "q": "SciShow Kids vaccines how do they work"
+      },
+      {
+        "label": "Peekaboo Kidz: Vaccination",
+        "q": "Peekaboo Kidz vaccination immune system"
+      },
+      {
+        "label": "Bài hát đi tiêm, đi bác sĩ (cho Amy)",
+        "q": "Cocomelon shots song doctor checkup song"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "A vaccine protects me because my body practises fighting the germ.",
+      "I was brave when the nurse gave me an injection.",
+      "After a vaccine, my body can fight the germ faster than before."
+    ],
+    "amy": [
+      "I am brave!",
+      "Hello, nurse!",
+      "A plaster on my arm."
+    ]
+  },
+  "words": [
+    {
+      "id": "vaccine",
+      "en": "vaccine",
+      "vi": "vắc-xin",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"24\" y=\"6\" width=\"16\" height=\"8\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"26\" y=\"14\" width=\"12\" height=\"6\" fill=\"#cbd5e1\"/><rect x=\"20\" y=\"20\" width=\"24\" height=\"38\" rx=\"5\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"22\" y=\"36\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#7dd3fc\"/><rect x=\"22\" y=\"26\" width=\"20\" height=\"7\" fill=\"#ffffff\"/><path d=\"M26 29.5 h12\" stroke=\"#0284c7\" stroke-width=\"2\"/></svg>",
+      "level": "andy",
+      "def": "Medicine that teaches your body to fight a germ before you get sick.",
+      "ex": "The vaccine helps my body fight measles."
+    },
+    {
+      "id": "injection",
+      "en": "injection",
+      "vi": "mũi tiêm",
+      "pic": "💉",
+      "level": "andy",
+      "def": "When a nurse puts medicine into your body with a needle.",
+      "ex": "The injection was quick, and then it was over."
+    },
+    {
+      "id": "nurse",
+      "en": "nurse",
+      "vi": "y tá, điều dưỡng",
+      "pic": "👩‍⚕️",
+      "level": "both",
+      "def": "A person who looks after sick people and gives injections.",
+      "ex": "The nurse gave me a vaccine."
+    },
+    {
+      "id": "doctor",
+      "en": "doctor",
+      "vi": "bác sĩ",
+      "pic": "🩺",
+      "level": "both",
+      "def": "A person who helps sick people get better.",
+      "ex": "The doctor listened to my heart."
+    },
+    {
+      "id": "protect",
+      "en": "protect",
+      "vi": "bảo vệ",
+      "pic": "🛡️",
+      "level": "andy",
+      "def": "Keep someone or something safe.",
+      "ex": "Vaccines protect us from diseases."
+    },
+    {
+      "id": "disease",
+      "en": "disease",
+      "vi": "bệnh",
+      "pic": "🤒",
+      "level": "andy",
+      "def": "An illness. Some diseases are caused by germs.",
+      "ex": "Measles is a disease."
+    },
+    {
+      "id": "immune",
+      "en": "immune",
+      "vi": "miễn dịch (không bị bệnh nữa)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 4 L54 12 V30 C54 46 44 55 32 60 C20 55 10 46 10 30 V12 Z\" fill=\"#22c55e\"/><circle cx=\"32\" cy=\"31\" r=\"12\" fill=\"#f8fafc\"/><circle cx=\"32\" cy=\"31\" r=\"5\" fill=\"#a855f7\"/></svg>",
+      "level": "andy",
+      "def": "Safe from a disease because your body knows how to fight it.",
+      "ex": "After the vaccine, I am immune to measles."
+    },
+    {
+      "id": "practice",
+      "en": "practice",
+      "vi": "sự luyện tập",
+      "pic": "🎯",
+      "level": "andy",
+      "def": "Doing something again and again to get better at it.",
+      "ex": "A vaccine is practice for my immune system."
+    },
+    {
+      "id": "brave",
+      "en": "brave",
+      "vi": "dũng cảm",
+      "pic": "🦁",
+      "level": "both",
+      "def": "Not afraid, or doing something even when you feel afraid.",
+      "ex": "I was brave at the clinic."
+    },
+    {
+      "id": "record",
+      "en": "record",
+      "vi": "sổ ghi chép, hồ sơ",
+      "pic": "📋",
+      "level": "andy",
+      "def": "Writing that keeps information, like the date of a vaccine.",
+      "ex": "Mum keeps my vaccine record in a book."
+    },
+    {
+      "id": "germ",
+      "en": "germ",
+      "vi": "vi trùng",
+      "pic": "🦠",
+      "level": "andy",
+      "def": "A very tiny living thing that can make you sick.",
+      "ex": "The vaccine teaches my body about the germ."
+    },
+    {
+      "id": "arm",
+      "en": "arm",
+      "vi": "cánh tay",
+      "pic": "💪",
+      "level": "amy",
+      "def": "The part of your body between your shoulder and your hand.",
+      "ex": "The nurse gave me a vaccine in my arm."
+    },
+    {
+      "id": "plaster",
+      "en": "plaster",
+      "vi": "băng cá nhân",
+      "pic": "🩹",
+      "level": "amy",
+      "def": "A small sticky bandage for a little cut.",
+      "ex": "A plaster on my arm!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Training for my body",
+      "paras": [
+        "A vaccine is like a practice game for your body. It has a weak or dead germ, or a small part of a germ.",
+        "A nurse gives you the vaccine with an injection. It hurts a little, but you can be brave!",
+        "Your white blood cells learn the germ and remember it.",
+        "When the real germ comes, your body fights it fast. The vaccine protects you from the disease."
+      ],
+      "fact": "Doctor fact: In 1796, a doctor called Edward Jenner made the first vaccine. Thanks to vaccines, a disease called smallpox is gone from the whole world!"
+    },
+    "amy": {
+      "title": "At the clinic",
+      "paras": [
+        "Hello, nurse!",
+        "Hello, doctor!",
+        "A plaster on my arm.",
+        "I am brave!"
+      ],
+      "fact": "Ba mẹ chơi giả vờ đi tiêm với Amy (dùng búp bê, gấu bông): con làm y tá, dán băng cá nhân lên tay gấu và nói \"You are brave!\". Trò chơi giúp con bớt sợ khi đi tiêm thật."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"How a vaccine trains the body in four steps\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">How a vaccine trains your body</text><rect x=\"16\" y=\"38\" width=\"140\" height=\"74\" rx=\"10\" fill=\"#ffffff\" stroke=\"#bbf7d0\" stroke-width=\"2\"/><rect x=\"34\" y=\"62\" width=\"20\" height=\"30\" rx=\"4\" fill=\"#7dd3fc\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"38\" y=\"54\" width=\"12\" height=\"8\" rx=\"2\" fill=\"#ef4444\"/><text x=\"66\" y=\"62\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">1. Vaccine</text><text x=\"66\" y=\"80\" text-anchor=\"start\" font-size=\"9.5\" font-family=\"sans-serif\" fill=\"#334155\">a weak germ</text><text x=\"66\" y=\"94\" text-anchor=\"start\" font-size=\"9.5\" font-family=\"sans-serif\" fill=\"#334155\">or a germ part</text><rect x=\"184\" y=\"38\" width=\"140\" height=\"74\" rx=\"10\" fill=\"#ffffff\" stroke=\"#bbf7d0\" stroke-width=\"2\"/><circle cx=\"206\" cy=\"78\" r=\"15\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"206\" cy=\"78\" r=\"5\" fill=\"#a855f7\"/><path d=\"M196 96 l20 0\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"234\" y=\"62\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">2. Practice</text><text x=\"234\" y=\"80\" text-anchor=\"start\" font-size=\"9.5\" font-family=\"sans-serif\" fill=\"#334155\">white cells</text><text x=\"234\" y=\"94\" text-anchor=\"start\" font-size=\"9.5\" font-family=\"sans-serif\" fill=\"#334155\">learn the germ</text><rect x=\"184\" y=\"134\" width=\"140\" height=\"74\" rx=\"10\" fill=\"#ffffff\" stroke=\"#bbf7d0\" stroke-width=\"2\"/><circle cx=\"206\" cy=\"173\" r=\"15\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"206\" cy=\"173\" r=\"5\" fill=\"#a855f7\"/><path d=\"M214 156 l6 -6 M220 162 l8 -2\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/><text x=\"234\" y=\"158\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">3. Remember</text><text x=\"234\" y=\"176\" text-anchor=\"start\" font-size=\"9.5\" font-family=\"sans-serif\" fill=\"#334155\">the body keeps</text><text x=\"234\" y=\"190\" text-anchor=\"start\" font-size=\"9.5\" font-family=\"sans-serif\" fill=\"#334155\">fighters ready</text><rect x=\"16\" y=\"134\" width=\"140\" height=\"74\" rx=\"10\" fill=\"#ffffff\" stroke=\"#bbf7d0\" stroke-width=\"2\"/><path d=\"M44 152 L62 158 V172 C62 183 54 189 44 192 C34 189 26 183 26 172 V158 Z\" fill=\"#22c55e\"/><path d=\"M36 172 l6 6 l10 -12\" stroke=\"#ffffff\" stroke-width=\"3\" fill=\"none\"/><text x=\"66\" y=\"158\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">4. Protect</text><text x=\"66\" y=\"176\" text-anchor=\"start\" font-size=\"9.5\" font-family=\"sans-serif\" fill=\"#334155\">real germ comes?</text><text x=\"66\" y=\"190\" text-anchor=\"start\" font-size=\"9.5\" font-family=\"sans-serif\" fill=\"#334155\">body wins fast!</text><g stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M159 75 h22 M175 69 l6 6 l-6 6\"/><path d=\"M254 115 v16 M248 125 l6 6 l6 -6\"/><path d=\"M181 171 h-22 M165 165 l-6 6 l6 6\"/></g><text x=\"170\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">Vaccines protect us from diseases.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: a germ comes to two children. One had the vaccine and one did not. Who will get better faster? Guess first!",
+      "Compare: how is a vaccine like football practice before a big match?",
+      "Explain: why does Mum keep a vaccine record book for you? Because …"
+    ],
+    "amy": [
+      "Who gives injections? Show me the nurse!",
+      "Where is the plaster? On your arm or on your nose?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "nurse",
+          "doctor",
+          "brave",
+          "arm",
+          "plaster"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the plasters!",
+        "vi": "Chạm vỡ bong bóng có băng cá nhân",
+        "target": "plaster",
+        "others": [
+          "👩‍⚕️",
+          "🩺",
+          "🦁",
+          "💪",
+          "🧸"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "nurse",
+          "doctor",
+          "brave",
+          "plaster"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "At the clinic or at the playground?",
+        "vi": "Kéo hình vào giỏ PHÒNG KHÁM hoặc SÂN CHƠI",
+        "cats": [
+          {
+            "id": "clinic",
+            "label": "clinic",
+            "pic": "🏥"
+          },
+          {
+            "id": "play",
+            "label": "playground",
+            "pic": "🛝"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🩺",
+            "label": "stethoscope",
+            "cat": "clinic"
+          },
+          {
+            "pic": "🩹",
+            "label": "plaster",
+            "cat": "clinic"
+          },
+          {
+            "pic": "💉",
+            "label": "injection",
+            "cat": "clinic"
+          },
+          {
+            "pic": "⚽",
+            "label": "ball",
+            "cat": "play"
+          },
+          {
+            "pic": "🪁",
+            "label": "kite",
+            "cat": "play"
+          },
+          {
+            "pic": "🛴",
+            "label": "scooter",
+            "cat": "play"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "💪",
+            "say": "Show me your arm!"
+          },
+          {
+            "pic": "🦁",
+            "say": "Be brave like a lion! Roar!"
+          },
+          {
+            "pic": "🩹",
+            "say": "Put a plaster on teddy's arm!"
+          },
+          {
+            "pic": "🩺",
+            "say": "Listen to teddy's heart. Boom, boom!"
+          },
+          {
+            "pic": "😮‍💨",
+            "say": "Breathe in… breathe out."
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "vaccine",
+          "injection",
+          "nurse",
+          "doctor",
+          "protect",
+          "disease",
+          "immune",
+          "practice",
+          "brave",
+          "record",
+          "germ"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How a vaccine works",
+        "vi": "Chạm theo đúng thứ tự vắc-xin hoạt động",
+        "steps": [
+          {
+            "pic": "💉",
+            "t": "The nurse gives a vaccine with an injection."
+          },
+          {
+            "pic": "🦠",
+            "t": "The vaccine has a weak germ or a germ part."
+          },
+          {
+            "pic": "🎯",
+            "t": "White blood cells practise fighting it."
+          },
+          {
+            "pic": "🧠",
+            "t": "The body remembers the germ."
+          },
+          {
+            "pic": "🛡️",
+            "t": "The real germ comes, and the body wins fast."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ teaches your body to fight a germ.",
+            "a": "vaccine"
+          },
+          {
+            "s": "The ___ gave me an injection at the clinic.",
+            "a": "nurse"
+          },
+          {
+            "s": "Vaccines ___ us from diseases.",
+            "a": "protect"
+          },
+          {
+            "s": "Measles is a ___ .",
+            "a": "disease"
+          },
+          {
+            "s": "I did not cry. I was ___ !",
+            "a": "brave"
+          },
+          {
+            "s": "Mum writes the date in my vaccine ___ .",
+            "a": "record"
+          },
+          {
+            "s": "A vaccine is ___ for my immune system.",
+            "a": "practice"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A vaccine makes you very sick with the disease.",
+            "a": false,
+            "why": "The germ in a vaccine is weak, dead or only a small part. It cannot give you the real disease."
+          },
+          {
+            "s": "Your arm can feel a little sore after an injection.",
+            "a": true,
+            "why": "That is normal, and it goes away in a day or two."
+          },
+          {
+            "s": "After a vaccine, your body remembers the germ.",
+            "a": true,
+            "why": "White blood cells remember it and fight fast next time."
+          },
+          {
+            "s": "Edward Jenner made the first vaccine.",
+            "a": true,
+            "why": "He made it in 1796 to stop smallpox."
+          },
+          {
+            "s": "Vaccines protect only you, not other people.",
+            "a": false,
+            "why": "When many people have vaccines, germs cannot spread easily, so babies are protected too."
+          },
+          {
+            "s": "Some vaccines need a second injection later.",
+            "a": true,
+            "why": "The second one helps the body remember for longer."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Who does it?",
+        "vi": "Việc này do bác sĩ/y tá làm hay hệ miễn dịch làm?",
+        "cats": [
+          {
+            "id": "people",
+            "label": "doctor or nurse",
+            "pic": "🩺"
+          },
+          {
+            "id": "body",
+            "label": "immune system",
+            "pic": "🛡️"
+          }
+        ],
+        "items": [
+          {
+            "pic": "💉",
+            "label": "gives the injection",
+            "cat": "people"
+          },
+          {
+            "pic": "📋",
+            "label": "writes the vaccine record",
+            "cat": "people"
+          },
+          {
+            "pic": "🩹",
+            "label": "puts on a plaster",
+            "cat": "people"
+          },
+          {
+            "pic": "🌡️",
+            "label": "checks your temperature",
+            "cat": "people"
+          },
+          {
+            "pic": "⚪",
+            "label": "white blood cells learn the germ",
+            "cat": "body"
+          },
+          {
+            "pic": "🧠",
+            "label": "remembers the germ",
+            "cat": "body"
+          },
+          {
+            "pic": "⚔️",
+            "label": "fights the real germ",
+            "cat": "body"
+          },
+          {
+            "pic": "🦠",
+            "label": "eats germs",
+            "cat": "body"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "vaccine",
+          "injection",
+          "nurse",
+          "doctor",
+          "brave",
+          "record"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "vaccine",
+          "nurse",
+          "doctor",
+          "protect",
+          "disease",
+          "brave",
+          "record",
+          "germ"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Pretend clinic: vaccine record card and brave badge",
+    "kind": "Làm thủ công",
+    "time": "30–40 phút",
+    "materials": [
+      "2–3 tờ giấy bìa cứng (hoặc bìa hộp giấy)",
+      "Bút màu, bút chì, thước kẻ",
+      "Kéo (ba mẹ dùng hoặc kéo an toàn cho trẻ), băng keo",
+      "Băng cá nhân đồ chơi hoặc giấy dán",
+      "1 chiếc ly tròn để vẽ hình tròn",
+      "Gấu bông/búp bê làm \"bệnh nhân\"",
+      "(Nếu có) sổ tiêm chủng thật của Andy và Amy để xem cùng"
+    ],
+    "steps": [
+      {
+        "en": "Fold a card in half. Write 'My Vaccine Record' and your name on the front.",
+        "vi": "Gấp đôi tấm bìa, viết \"My Vaccine Record\" và tên con ở mặt trước."
+      },
+      {
+        "en": "Inside, draw a table: date, vaccine, nurse, next date.",
+        "vi": "Bên trong kẻ bảng 4 cột: ngày (date) – vắc-xin – y tá – ngày tiêm tiếp theo."
+      },
+      {
+        "en": "Draw a circle round a cup and cut it out. Write 'I was brave!' on it. This is your brave badge.",
+        "vi": "Vẽ hình tròn theo miệng ly, cắt ra, viết \"I was brave!\" – đó là huy hiệu dũng cảm."
+      },
+      {
+        "en": "Play clinic: one person is the nurse, teddy is the patient. Give a pretend injection and a plaster.",
+        "vi": "Chơi phòng khám: một người làm y tá, gấu bông làm bệnh nhân – tiêm giả vờ và dán băng cá nhân."
+      },
+      {
+        "en": "Write teddy's vaccine in the record and give teddy a brave badge.",
+        "vi": "Ghi mũi tiêm của gấu vào sổ và tặng gấu huy hiệu dũng cảm."
+      },
+      {
+        "en": "Look at your real vaccine book with Mum. Find one vaccine and its date.",
+        "vi": "Cùng mẹ xem sổ tiêm chủng thật, tìm một mũi tiêm và ngày tiêm."
+      }
+    ],
+    "andyExtra": "Andy: đọc sổ tiêm chủng thật, đếm tổng số mũi đã tiêm và viết số đó vào thẻ. Chọn 3 mũi, tính con bao nhiêu tháng/tuổi lúc tiêm (ví dụ tiêm lúc 9 tháng tuổi). Ghi vào bảng \"ngày tiêm tiếp theo\" cho gấu: nếu tiêm nhắc lại sau 1 tháng thì là ngày nào?",
+    "amyExtra": "Amy: tô màu huy hiệu, làm y tá dán băng cá nhân lên tay gấu và nói \"You are brave!\"; chỉ vào tay (arm) và nói \"arm\".",
+    "phrases": [
+      "I have had ___ vaccines.",
+      "The nurse gave teddy a vaccine on ___ .",
+      "A vaccine protects me because ___ ."
+    ],
+    "safety": "Ba mẹ cắt bìa; không dùng kim tiêm, bút nhọn hay đồ vật nhọn để \"tiêm\" – chỉ chạm nhẹ bằng ngón tay hoặc nắp bút. Băng cá nhân nhỏ: không để Amy cho vào miệng. Sổ tiêm chủng thật là giấy tờ quan trọng – ba mẹ giữ và cất lại sau khi xem.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about vaccines.",
+      "A vaccine has a weak or dead germ, or a small part of a germ.",
+      "A nurse gives the vaccine with an injection, and I can be brave.",
+      "The vaccine is practice for my immune system.",
+      "My white blood cells learn the germ and remember it.",
+      "When the real germ comes, my body fights it fast, so vaccines protect me from diseases.",
+      "I made a vaccine record card and a brave badge, and we played clinic with teddy.",
+      "I found out that I have had lots of vaccines in my record book.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about the nurse and the doctor.",
+      "The nurse looks at my arm.",
+      "A plaster on my arm!",
+      "I am brave!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai / Next: Comets, asteroids and meteors (Space Explorer) — thí nghiệm tạo hố va chạm bằng bột mì và cacao",
+  "plan": [],
+  "log": []
+}

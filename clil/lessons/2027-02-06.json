@@ -1,0 +1,594 @@
+{
+  "date": "2027-02-06",
+  "dayLabel": "Thứ Bảy · 06/02/2027",
+  "strand": "Little Doctor",
+  "topic": "Doctor tools",
+  "topicVi": "Dụng cụ của bác sĩ",
+  "session": "1 buổi",
+  "bigQuestion": "What tools help doctors check our health?",
+  "bigQuestionVi": "Những dụng cụ nào giúp bác sĩ kiểm tra sức khỏe của chúng ta?",
+  "clil": {
+    "content": "Bác sĩ dùng dụng cụ để kiểm tra (check) và đo (measure) cơ thể: ống nghe (stethoscope) nghe tim và phổi – âm thanh đi vào mặt chuông rồi theo ống đến tai; nhiệt kế đo thân nhiệt (bình thường khoảng 36,5–37,5°C, trên 38°C là sốt); cân đo cân nặng, thước đo chiều cao; đèn soi tai (otoscope) xem bên trong tai; đèn pin xem họng; máy đo huyết áp quấn vào cánh tay. Găng tay và khẩu trang giúp ngăn vi trùng. Tim trẻ em lúc nghỉ đập khoảng 70–110 lần/phút, chạy nhảy xong thì đập nhanh hơn.",
+    "communication": "The doctor uses a stethoscope to listen to my heart. / After jumping, my heart beats faster than before. / Dad is taller and heavier than me.",
+    "cognition": "Ghép dụng cụ với việc nó làm (nghe – đo nhiệt – cân – soi tai); dự đoán nhịp tim trước/sau khi nhảy; đếm nhịp tim 15 giây rồi nhân 4; đo và so sánh chiều cao, cân nặng các thành viên; giải thích vì sao bác sĩ đeo găng tay, khẩu trang.",
+    "culture": "Khám sức khỏe định kỳ ở trường và trạm y tế phường: cô y tá cân, đo chiều cao, khám răng, soi tai. Sổ tiêm chủng và sổ khám sức khỏe của con. Ống nghe được bác sĩ người Pháp René Laennec phát minh năm 1816 – lúc đầu chỉ là một ống giấy cuộn tròn!"
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What does a stethoscope do?\" / \"Why does the doctor wear gloves?\" Với Amy: hát bài đi khám bác sĩ và chỉ vào tai, miệng, tim theo bài hát.",
+    "searches": [
+      {
+        "label": "Peekaboo Kidz: Doctor tools",
+        "q": "doctor tools for kids stethoscope thermometer"
+      },
+      {
+        "label": "SciShow Kids: Your heartbeat",
+        "q": "SciShow Kids heart beat stethoscope"
+      },
+      {
+        "label": "Nat Geo Kids: Going to the doctor",
+        "q": "going to the doctor check-up for kids"
+      },
+      {
+        "label": "Bài hát đi khám bác sĩ (cho Amy)",
+        "q": "doctor checkup song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "The doctor uses a stethoscope to listen to my heart.",
+      "After jumping, my heart beats faster than before.",
+      "Dad is taller and heavier than me."
+    ],
+    "amy": [
+      "Say ahh!",
+      "Put on your mask.",
+      "I'm a doctor!"
+    ]
+  },
+  "words": [
+    {
+      "id": "stethoscope",
+      "en": "stethoscope",
+      "vi": "ống nghe",
+      "pic": "🩺",
+      "level": "andy",
+      "def": "A doctor's tool for listening to your heart and lungs.",
+      "ex": "The doctor listened to my heart with a stethoscope."
+    },
+    {
+      "id": "thermometer",
+      "en": "thermometer",
+      "vi": "nhiệt kế",
+      "pic": "🌡️",
+      "level": "andy",
+      "def": "A tool that measures how hot your body is.",
+      "ex": "The thermometer says 37 degrees."
+    },
+    {
+      "id": "scale",
+      "en": "scale",
+      "vi": "cái cân",
+      "pic": "⚖️",
+      "level": "both",
+      "def": "A machine that shows how heavy you are.",
+      "ex": "I stood on the scale. I am 24 kilograms."
+    },
+    {
+      "id": "otoscope",
+      "en": "otoscope",
+      "vi": "đèn soi tai",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"26\" y=\"30\" width=\"12\" height=\"28\" rx=\"4\" fill=\"#334155\"/><path d=\"M24 30 L40 30 L36 14 L28 14 Z\" fill=\"#94a3b8\"/><path d=\"M29 14 L35 14 L33 4 L31 4 Z\" fill=\"#1f2937\"/><circle cx=\"32\" cy=\"22\" r=\"3\" fill=\"#facc15\"/><path d=\"M44 10 l8 -4 M44 16 l10 0\" stroke=\"#f59e0b\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A small torch with a cone. Doctors use it to look inside your ears.",
+      "ex": "The doctor looked in my ear with an otoscope."
+    },
+    {
+      "id": "bloodpressure",
+      "en": "blood pressure",
+      "vi": "huyết áp",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"22\" width=\"30\" height=\"20\" rx=\"5\" fill=\"#2563eb\"/><rect x=\"40\" y=\"10\" width=\"20\" height=\"26\" rx=\"3\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M44 28 L50 18 L56 28\" stroke=\"#ef4444\" stroke-width=\"2\" fill=\"none\"/><path d=\"M34 32 Q40 40 44 48\" stroke=\"#1f2937\" stroke-width=\"2.5\" fill=\"none\"/><circle cx=\"46\" cy=\"52\" r=\"6\" fill=\"#1f2937\"/></svg>",
+      "level": "andy",
+      "def": "How hard your blood pushes as your heart pumps it. A cuff on your arm measures it.",
+      "ex": "The nurse put a cuff on my arm to check my blood pressure."
+    },
+    {
+      "id": "torch",
+      "en": "torch",
+      "vi": "đèn pin",
+      "pic": "🔦",
+      "level": "both",
+      "def": "A small light you hold in your hand.",
+      "ex": "The doctor uses a torch to look in my mouth."
+    },
+    {
+      "id": "gloves",
+      "en": "gloves",
+      "vi": "găng tay",
+      "pic": "🧤",
+      "level": "both",
+      "def": "Doctors wear thin gloves on their hands to stop germs.",
+      "ex": "The nurse put on clean gloves."
+    },
+    {
+      "id": "mask",
+      "en": "mask",
+      "vi": "khẩu trang",
+      "pic": "😷",
+      "level": "both",
+      "def": "It covers your nose and mouth and stops germs.",
+      "ex": "The doctor wears a mask."
+    },
+    {
+      "id": "check",
+      "en": "check",
+      "vi": "kiểm tra",
+      "pic": "✅",
+      "level": "andy",
+      "def": "Look at something carefully to see if it is OK.",
+      "ex": "The doctor checks my ears and throat."
+    },
+    {
+      "id": "measure",
+      "en": "measure",
+      "vi": "đo",
+      "pic": "📏",
+      "level": "andy",
+      "def": "Find out how big, long, heavy or hot something is.",
+      "ex": "We measure how tall I am."
+    },
+    {
+      "id": "heartbeat",
+      "en": "heartbeat",
+      "vi": "nhịp tim",
+      "pic": "💓",
+      "level": "andy",
+      "def": "The sound of your heart pumping: lub-dub, lub-dub.",
+      "ex": "I counted my heartbeat for 15 seconds."
+    },
+    {
+      "id": "doctor",
+      "en": "doctor",
+      "vi": "bác sĩ",
+      "pic": "🧑‍⚕️",
+      "level": "amy",
+      "def": "A person who helps sick people get better.",
+      "ex": "The doctor is kind."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "A visit to the doctor",
+      "paras": [
+        "Doctors use tools to check our health. First, the nurse puts me on a scale and measures how tall I am.",
+        "The doctor listens to my heartbeat with a stethoscope. Then she checks my temperature with a thermometer.",
+        "She looks in my ears with an otoscope and uses a torch to look in my mouth. Say ahh!",
+        "Doctors wear gloves and a mask because they stop germs."
+      ],
+      "fact": "Doctor fact: The first stethoscope was made in 1816 by a French doctor, René Laennec. It was just a rolled-up tube of paper!"
+    },
+    "amy": {
+      "title": "My doctor",
+      "paras": [
+        "This is the doctor.",
+        "She has a mask.",
+        "She has a torch. Say ahh!",
+        "I stand on the scale."
+      ],
+      "fact": "Cho Amy đóng vai bác sĩ: đeo khẩu trang, găng tay, cầm đèn pin soi miệng gấu bông và nói \"Say ahh!\"; ba mẹ đóng bệnh nhân."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Home-made stethoscope: sound from the heart goes into the funnel, along the tube to the ear\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eff6ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">How a stethoscope works</text><rect x=\"20\" y=\"70\" width=\"90\" height=\"120\" rx=\"30\" fill=\"#fcd9b6\"/><path d=\"M52 112 C44 100 30 108 40 122 L56 138 L72 122 C82 108 68 100 60 112 Z\" fill=\"#ef4444\"/><path d=\"M118 104 L146 92 L146 136 L118 124 Z\" fill=\"#f59e0b\"/><path d=\"M146 114 C190 114 190 180 240 170 C280 162 280 110 270 96\" stroke=\"#16a34a\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"282\" cy=\"80\" rx=\"14\" ry=\"20\" fill=\"#fcd9b6\" stroke=\"#b45309\" stroke-width=\"2\"/><path d=\"M88 96 q8 18 0 36 M98 92 q10 22 0 44\" stroke=\"#2563eb\" stroke-width=\"2\" fill=\"none\"/><text x=\"65\" y=\"208\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">heart: lub-dub</text><text x=\"132\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">funnel</text><text x=\"208\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">tube carries the sound</text><text x=\"282\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">ear</text><text x=\"196\" y=\"66\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">sound waves</text><text x=\"196\" y=\"80\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1e3a8a\">travel → → →</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: will your heart beat faster or slower after 20 jumps? How many beats in 15 seconds?",
+      "Compare: who is the tallest and who is the heaviest in your family?",
+      "Explain: why does the doctor wear gloves and a mask? Because …"
+    ],
+    "amy": [
+      "Show me the torch! What does the doctor look at?",
+      "Big or small – who is heavy on the scale?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "mask",
+          "gloves",
+          "scale",
+          "torch",
+          "doctor"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the masks!",
+        "vi": "Chạm vỡ bong bóng có khẩu trang",
+        "target": "mask",
+        "others": [
+          "🧤",
+          "🔦",
+          "⚖️",
+          "🧑‍⚕️",
+          "🩹"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "mask",
+          "gloves",
+          "torch",
+          "doctor"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Doctor's bag or toy box?",
+        "vi": "Kéo hình vào TÚI BÁC SĨ hoặc HỘP ĐỒ CHƠI",
+        "cats": [
+          {
+            "id": "doc",
+            "label": "doctor's bag",
+            "pic": "🧑‍⚕️"
+          },
+          {
+            "id": "toy",
+            "label": "toy box",
+            "pic": "🧸"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🩺",
+            "label": "stethoscope",
+            "cat": "doc"
+          },
+          {
+            "pic": "🌡️",
+            "label": "thermometer",
+            "cat": "doc"
+          },
+          {
+            "pic": "🩹",
+            "label": "plaster",
+            "cat": "doc"
+          },
+          {
+            "pic": "⚽",
+            "label": "ball",
+            "cat": "toy"
+          },
+          {
+            "pic": "🪀",
+            "label": "yo-yo",
+            "cat": "toy"
+          },
+          {
+            "pic": "🚗",
+            "label": "toy car",
+            "cat": "toy"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👄",
+            "say": "Open your mouth. Say ahh!"
+          },
+          {
+            "pic": "👂",
+            "say": "Touch your ears!"
+          },
+          {
+            "pic": "❤️",
+            "say": "Put your hand on your heart!"
+          },
+          {
+            "pic": "🧤",
+            "say": "Put on your gloves!"
+          },
+          {
+            "pic": "⚖️",
+            "say": "Stand on the scale. Stand still!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "stethoscope",
+          "thermometer",
+          "scale",
+          "otoscope",
+          "bloodpressure",
+          "torch",
+          "gloves",
+          "mask",
+          "check",
+          "measure",
+          "heartbeat"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "A check-up at the clinic",
+        "vi": "Chạm theo đúng thứ tự một buổi khám sức khỏe",
+        "steps": [
+          {
+            "pic": "🧼",
+            "t": "The doctor washes her hands and puts on gloves."
+          },
+          {
+            "pic": "⚖️",
+            "t": "The nurse weighs you on the scale and measures your height."
+          },
+          {
+            "pic": "🌡️",
+            "t": "She takes your temperature with a thermometer."
+          },
+          {
+            "pic": "🩺",
+            "t": "The doctor listens to your heart and lungs with a stethoscope."
+          },
+          {
+            "pic": "🔦",
+            "t": "She looks in your ears and throat with a light."
+          },
+          {
+            "pic": "📝",
+            "t": "She writes the results in your health book."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The doctor listens to my heart with a ___ .",
+            "a": "stethoscope"
+          },
+          {
+            "s": "A ___ shows how hot my body is.",
+            "a": "thermometer"
+          },
+          {
+            "s": "I stand on the ___ to see how heavy I am.",
+            "a": "scale"
+          },
+          {
+            "s": "The doctor looks in my ear with an ___ .",
+            "a": "otoscope"
+          },
+          {
+            "s": "Doctors wear a ___ over their nose and mouth.",
+            "a": "mask"
+          },
+          {
+            "s": "We ___ how tall I am with a tape.",
+            "a": "measure"
+          },
+          {
+            "s": "After running, my ___ is faster.",
+            "a": "heartbeat"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A stethoscope helps doctors hear your heart.",
+            "a": true,
+            "why": "The sound goes into the bell and along the tube to the doctor's ears."
+          },
+          {
+            "s": "Normal body temperature is about 37 degrees.",
+            "a": true,
+            "why": "Above 38 degrees is a fever."
+          },
+          {
+            "s": "Your heart beats slower after you run and jump.",
+            "a": false,
+            "why": "Your muscles need more blood, so your heart beats faster."
+          },
+          {
+            "s": "A thermometer measures how heavy you are.",
+            "a": false,
+            "why": "A scale measures weight. A thermometer measures temperature."
+          },
+          {
+            "s": "Gloves help stop germs going from person to person.",
+            "a": true,
+            "why": "Doctors use clean new gloves for each patient."
+          },
+          {
+            "s": "An otoscope is for looking inside your ears.",
+            "a": true,
+            "why": "It has a light and a cone that fits in the ear."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Listen, look or measure?",
+        "vi": "Dụng cụ này để NGHE/NHÌN hay để ĐO?",
+        "cats": [
+          {
+            "id": "look",
+            "label": "listen or look",
+            "pic": "👀"
+          },
+          {
+            "id": "measure",
+            "label": "measure",
+            "pic": "📏"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🩺",
+            "label": "stethoscope",
+            "cat": "look"
+          },
+          {
+            "pic": "🔦",
+            "label": "torch",
+            "cat": "look"
+          },
+          {
+            "pic": "🔍",
+            "label": "otoscope",
+            "cat": "look"
+          },
+          {
+            "pic": "🩻",
+            "label": "X-ray",
+            "cat": "look"
+          },
+          {
+            "pic": "🌡️",
+            "label": "thermometer",
+            "cat": "measure"
+          },
+          {
+            "pic": "⚖️",
+            "label": "scale",
+            "cat": "measure"
+          },
+          {
+            "pic": "📏",
+            "label": "height chart",
+            "cat": "measure"
+          },
+          {
+            "pic": "💪",
+            "label": "blood pressure cuff",
+            "cat": "measure"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "stethoscope",
+          "thermometer",
+          "otoscope",
+          "scale",
+          "gloves",
+          "heartbeat"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "scale",
+          "torch",
+          "gloves",
+          "mask",
+          "check",
+          "measure",
+          "heartbeat",
+          "thermometer"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Funnel stethoscope and family check-up",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–40 phút",
+    "materials": [
+      "1 phễu nhựa nhỏ (phễu rót nước mắm/dầu ăn, rửa sạch)",
+      "1 đoạn ống nhựa mềm dài 40–60 cm vừa khít đầu phễu",
+      "Băng dính",
+      "1 cái cân sức khỏe",
+      "1 thước dây",
+      "Đồng hồ hoặc điện thoại bấm giờ",
+      "Giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Push the end of the tube onto the funnel. Tape it so no air gets out.",
+        "vi": "Lắp đầu ống vào phễu, quấn băng dính cho kín."
+      },
+      {
+        "en": "Put the funnel on your partner's chest. Hold the other end near your ear (not inside).",
+        "vi": "Áp phễu lên ngực bạn; đầu ống kia để sát tai (không nhét vào trong tai)."
+      },
+      {
+        "en": "Listen: lub-dub! Count the beats for 15 seconds.",
+        "vi": "Lắng nghe \"thình-thịch\", đếm số nhịp trong 15 giây."
+      },
+      {
+        "en": "Do 20 jumps. Listen and count again. Is it faster?",
+        "vi": "Nhảy tại chỗ 20 cái, nghe và đếm lại – nhanh hơn không?"
+      },
+      {
+        "en": "Weigh and measure everyone in your family. Write it down.",
+        "vi": "Cân và đo chiều cao cả nhà, ghi vào bảng."
+      }
+    ],
+    "andyExtra": "Andy: làm bảng \"Family check-up\": tên | cân nặng (kg) | chiều cao (cm) | nhịp tim 15 giây | × 4 = nhịp/phút (trước và sau khi nhảy). Ai cao nhất, nặng nhất? Nhịp tim tăng bao nhiêu sau khi nhảy? Đánh dấu chiều cao của con lên cạnh cửa để so sánh tháng sau.",
+    "amyExtra": "Amy: đeo khẩu trang, găng tay làm \"bác sĩ\"; dùng đèn pin soi miệng gấu bông (\"Say ahh!\"); đứng lên cân và đứng sát tường để ba mẹ đánh dấu chiều cao; nghe tim ba mẹ qua phễu.",
+    "phrases": [
+      "My heart beat ___ times in 15 seconds.",
+      "After jumping, my heart beat ___ than before.",
+      "Dad is ___ cm tall and I am ___ cm tall."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. KHÔNG nhét ống hoặc vật gì vào trong tai – chỉ để sát bên ngoài và nói nhỏ khi thử. Không dùng nhiệt kế thủy ngân (dễ vỡ, độc) – chỉ dùng nhiệt kế điện tử nếu muốn đo thật. Nhảy trên sàn không trơn, tránh góc bàn. Găng tay và khẩu trang dùng xong bỏ đúng chỗ.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about doctor tools.",
+      "Doctors use tools to check our health and measure our bodies.",
+      "A stethoscope helps the doctor listen to your heartbeat.",
+      "A thermometer measures your temperature, and a scale shows how heavy you are.",
+      "An otoscope is a small light for looking inside your ears.",
+      "I made a stethoscope with a funnel and a tube.",
+      "My heart beat faster after twenty jumps than before.",
+      "Then I measured my family, and Dad is taller and heavier than me.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about doctors.",
+      "I am a doctor.",
+      "I have a mask and gloves.",
+      "Say ahh! I look with my torch.",
+      "Thank you!"
+    ]
+  },
+  "next": "Seeds: How plants grow (Nature Lab) — Hạt nảy mầm: nhật ký ươm hạt đậu trong lọ",
+  "plan": [],
+  "log": []
+}

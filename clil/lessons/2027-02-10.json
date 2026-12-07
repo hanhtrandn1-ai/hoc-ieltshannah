@@ -1,0 +1,608 @@
+{
+  "date": "2027-02-10",
+  "dayLabel": "Thứ Tư · 10/02/2027",
+  "strand": "Little Doctor",
+  "topic": "Sugar: Sweet but tricky",
+  "topicVi": "Đường: ngọt mà nguy hiểm",
+  "session": "1 buổi",
+  "bigQuestion": "How much sugar is in our drinks?",
+  "bigQuestionVi": "Trong đồ uống của chúng ta có bao nhiêu đường?",
+  "clil": {
+    "content": "Đường cho cơ thể năng lượng (energy), nhưng ăn uống quá nhiều đường thêm vào (nước ngọt, trà sữa, bánh kẹo) gây sâu răng và không tốt cho sức khỏe. Vi khuẩn trong miệng ăn đường và tạo ra axit làm hỏng men răng. Bác sĩ khuyên trẻ em ăn dưới khoảng 25 g đường thêm vào mỗi ngày (khoảng 6 muỗng cà phê). Đọc nhãn (label): tìm dòng 'Sugars/Đường' (g), chia cho 4 → ra số muỗng cà phê. Một lon nước ngọt 330 ml có khoảng 35 g đường ≈ 9 muỗng! Nước lọc là lựa chọn tốt nhất khi khát.",
+    "communication": "This drink has 35 grams of sugar, so it has about 9 teaspoons. / Juice is sweeter than milk. / Water is the best choice when I am thirsty because it has no sugar.",
+    "cognition": "Đọc nhãn dinh dưỡng, tìm số gam đường; chia cho 4 để đổi ra muỗng cà phê; đong muỗng đường vào cốc để 'nhìn thấy' lượng đường; so sánh và xếp đồ uống từ ít đến nhiều đường; đưa ra lựa chọn lành mạnh và giải thích.",
+    "culture": "Ở Việt Nam trẻ em hay uống trà sữa, nước ngọt có ga, sữa có đường, nước mía, chè. Nhãn đồ uống ở Việt Nam ghi 'Đường' hoặc 'Sugars' theo gam trên 100 ml. Nha sĩ ở trường thường nhắc: uống nước lọc, súc miệng sau khi ăn ngọt và đánh răng 2 lần mỗi ngày."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What does sugar do to our teeth?\" / \"Which drink is the best choice?\" Với Amy: hát bài đánh răng và làm động tác chải răng.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Sugar",
+        "q": "Dr Binocs sugar for kids"
+      },
+      {
+        "label": "SciShow Kids: Why sugar is bad for teeth",
+        "q": "SciShow Kids sugar teeth cavities"
+      },
+      {
+        "label": "How much sugar is in drinks",
+        "q": "how much sugar in drinks sugar cubes experiment for kids"
+      },
+      {
+        "label": "Bài hát đánh răng (cho Amy)",
+        "q": "brush your teeth song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "This drink has 35 grams of sugar, so it has about 9 teaspoons.",
+      "Juice is sweeter than water.",
+      "Water is the best choice because it has no sugar."
+    ],
+    "amy": [
+      "Cake is sweet.",
+      "I like water.",
+      "Brush my teeth!"
+    ]
+  },
+  "words": [
+    {
+      "id": "sugar",
+      "en": "sugar",
+      "vi": "đường",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M14 24 L32 14 L50 24 L32 34 Z\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M14 24 L14 44 L32 54 L32 34 Z\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M50 24 L50 44 L32 54 L32 34 Z\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"38\" r=\"1.5\" fill=\"#cbd5e1\"/><circle cx=\"40\" cy=\"42\" r=\"1.5\" fill=\"#cbd5e1\"/><circle cx=\"30\" cy=\"22\" r=\"1.5\" fill=\"#cbd5e1\"/></svg>",
+      "level": "both",
+      "ex": "There is a lot of sugar in this soda.",
+      "def": "A sweet white food. We put it in drinks and cakes."
+    },
+    {
+      "id": "sweet",
+      "en": "sweet",
+      "vi": "ngọt",
+      "pic": "🍭",
+      "level": "both",
+      "ex": "This juice tastes very sweet.",
+      "def": "Tasting like sugar or honey."
+    },
+    {
+      "id": "teaspoon",
+      "en": "teaspoon",
+      "vi": "muỗng cà phê",
+      "pic": "🥄",
+      "level": "andy",
+      "ex": "One teaspoon of sugar is about 4 grams.",
+      "def": "A small spoon. We use it to measure sugar."
+    },
+    {
+      "id": "drink",
+      "en": "drink",
+      "vi": "đồ uống; uống",
+      "pic": "🥤",
+      "level": "andy",
+      "ex": "Water is my favourite drink.",
+      "def": "Something we drink, like water, milk or juice."
+    },
+    {
+      "id": "juice",
+      "en": "juice",
+      "vi": "nước ép trái cây",
+      "pic": "🧃",
+      "level": "both",
+      "ex": "A box of juice has about 5 teaspoons of sugar.",
+      "def": "A drink made from fruit."
+    },
+    {
+      "id": "soda",
+      "en": "soda",
+      "vi": "nước ngọt có ga",
+      "pic": "🥫",
+      "level": "andy",
+      "ex": "A can of soda has about 9 teaspoons of sugar.",
+      "def": "A sweet drink with bubbles."
+    },
+    {
+      "id": "label",
+      "en": "label",
+      "vi": "nhãn (trên vỏ hộp)",
+      "pic": "🏷️",
+      "level": "andy",
+      "ex": "Read the label to find the sugar.",
+      "def": "A piece of paper on a box or bottle that tells you what is inside."
+    },
+    {
+      "id": "teeth",
+      "en": "teeth",
+      "vi": "răng",
+      "pic": "🦷",
+      "level": "andy",
+      "ex": "Too much sugar is bad for your teeth.",
+      "def": "The hard white things in your mouth. You bite and chew with them."
+    },
+    {
+      "id": "energy",
+      "en": "energy",
+      "vi": "năng lượng",
+      "pic": "⚡",
+      "level": "andy",
+      "ex": "Food gives us energy to run and play.",
+      "def": "The power your body needs to move, think and grow."
+    },
+    {
+      "id": "healthy",
+      "en": "healthy",
+      "vi": "lành mạnh, tốt cho sức khỏe",
+      "pic": "🥗",
+      "level": "andy",
+      "ex": "Water and fruit are healthy choices.",
+      "def": "Good for your body."
+    },
+    {
+      "id": "choice",
+      "en": "choice",
+      "vi": "sự lựa chọn",
+      "pic": "🤔",
+      "level": "andy",
+      "ex": "Water is the best choice when you are thirsty.",
+      "def": "The thing you pick when you can have one or another."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước lọc",
+      "pic": "💧",
+      "level": "amy",
+      "ex": "I drink water every day.",
+      "def": "A clear drink with no sugar."
+    },
+    {
+      "id": "cake",
+      "en": "cake",
+      "vi": "bánh ngọt",
+      "pic": "🍰",
+      "level": "amy",
+      "ex": "Birthday cake is very sweet.",
+      "def": "A sweet food for parties."
+    },
+    {
+      "id": "milk",
+      "en": "milk",
+      "vi": "sữa",
+      "pic": "🥛",
+      "level": "amy",
+      "ex": "I drink milk in the morning.",
+      "def": "A white drink. It helps your bones grow."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "The sugar detective",
+      "paras": [
+        "Sugar is sweet, and it gives us energy. But too much sugar is not healthy.",
+        "Germs in our mouth love sugar. They make acid, and the acid makes holes in our teeth.",
+        "Be a sugar detective! Read the label on a drink. Find the sugar in grams, then divide by 4. That is the number of teaspoons.",
+        "A can of soda has about 9 teaspoons! Water has none, so it is the best choice."
+      ],
+      "fact": "Doctor fact: Doctors say children should have less than about 6 teaspoons (25 g) of added sugar a day. One can of soda has more than that!"
+    },
+    "amy": {
+      "title": "Sweet or not?",
+      "paras": [
+        "Cake is sweet.",
+        "Juice is sweet.",
+        "Water is not sweet.",
+        "I drink water. Yum!"
+      ],
+      "fact": "Cho Amy nếm 1 giọt nước lọc và 1 giọt nước trái cây, hỏi \"Sweet or not sweet?\". Khen con mỗi lần chọn nước lọc; sau khi ăn ngọt nhắc con súc miệng."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Teaspoons of sugar: water 0, juice box about 5, can of soda about 9; daily limit for children 6\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fff7ed\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7c2d12\">How many teaspoons of sugar? (1 tsp = 4 g)</text><line x1=\"20\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"#78350f\" stroke-width=\"2\"/><path d=\"M50 150 L70 150 L67 189 L53 189 Z\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"1.5\"/><rect x=\"163\" y=\"175\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"163\" y=\"159\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"163\" y=\"143\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"163\" y=\"127\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"163\" y=\"111\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"273\" y=\"175\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"273\" y=\"159\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"273\" y=\"143\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"273\" y=\"127\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"273\" y=\"111\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"273\" y=\"95\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"273\" y=\"79\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"273\" y=\"63\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"273\" y=\"47\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"20\" y1=\"94\" x2=\"320\" y2=\"94\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"85\" y=\"86\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">6 tsp = daily limit for kids</text><text x=\"60\" y=\"206\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">water</text><text x=\"60\" y=\"220\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#0369a1\">0 tsp</text><text x=\"170\" y=\"206\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#c2410c\">juice box</text><text x=\"170\" y=\"220\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#c2410c\">about 5 tsp</text><text x=\"280\" y=\"206\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">can of soda</text><text x=\"280\" y=\"220\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#b91c1c\">about 9 tsp</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which drink has the most sugar – milk, juice or soda? Put them in order before you read the labels!",
+      "Compare: a drink has 20 g of sugar, another has 32 g. How many more teaspoons is that?",
+      "Explain: why is water the best choice when you are thirsty after football? Because …"
+    ],
+    "amy": [
+      "Is cake sweet? Yes or no?",
+      "Water or juice? Which is not sweet?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "sugar",
+          "sweet",
+          "water",
+          "juice",
+          "cake",
+          "milk"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the water!",
+        "vi": "Chạm vỡ bong bóng có giọt nước",
+        "target": "water",
+        "others": [
+          "🍰",
+          "🍭",
+          "🧃",
+          "🍩",
+          "🍬"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "cake",
+          "water",
+          "juice",
+          "milk"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sweet or not sweet?",
+        "vi": "Kéo hình vào NGỌT hoặc KHÔNG NGỌT",
+        "cats": [
+          {
+            "id": "sweet",
+            "label": "sweet",
+            "pic": "🍭"
+          },
+          {
+            "id": "not",
+            "label": "not sweet",
+            "pic": "💧"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍰",
+            "label": "cake",
+            "cat": "sweet"
+          },
+          {
+            "pic": "🍬",
+            "label": "candy",
+            "cat": "sweet"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "sweet"
+          },
+          {
+            "pic": "💧",
+            "label": "water",
+            "cat": "not"
+          },
+          {
+            "pic": "🥦",
+            "label": "broccoli",
+            "cat": "not"
+          },
+          {
+            "pic": "🥚",
+            "label": "egg",
+            "cat": "not"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "💧",
+            "say": "Drink some water! Glug, glug!"
+          },
+          {
+            "pic": "🍰",
+            "say": "Cake is sweet! Rub your tummy!"
+          },
+          {
+            "pic": "🪥",
+            "say": "Brush your teeth! Up and down!"
+          },
+          {
+            "pic": "😁",
+            "say": "Show me your big smile!"
+          },
+          {
+            "pic": "⚡",
+            "say": "Run on the spot! Lots of energy!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "sugar",
+          "sweet",
+          "teaspoon",
+          "drink",
+          "juice",
+          "soda",
+          "label",
+          "teeth",
+          "energy",
+          "healthy",
+          "choice"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Be a sugar detective",
+        "vi": "Chạm theo đúng thứ tự tìm lượng đường trong đồ uống",
+        "steps": [
+          {
+            "pic": "🥫",
+            "t": "Pick a drink box or can."
+          },
+          {
+            "pic": "🏷️",
+            "t": "Find the label on the back."
+          },
+          {
+            "pic": "🔍",
+            "t": "Find the word 'Sugars' and the number of grams."
+          },
+          {
+            "pic": "➗",
+            "t": "Divide the grams by 4 to get teaspoons."
+          },
+          {
+            "pic": "🥄",
+            "t": "Put that many teaspoons of sugar in a glass and look!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "One ___ of sugar is about 4 grams.",
+            "a": "teaspoon"
+          },
+          {
+            "s": "Read the ___ to find the sugar.",
+            "a": "label"
+          },
+          {
+            "s": "Too much sugar is bad for your ___ .",
+            "a": "teeth"
+          },
+          {
+            "s": "A can of ___ has about 9 teaspoons of sugar.",
+            "a": "soda"
+          },
+          {
+            "s": "Food gives us ___ to run and play.",
+            "a": "energy"
+          },
+          {
+            "s": "Water is the best ___ when you are thirsty.",
+            "a": "choice"
+          },
+          {
+            "s": "Honey and cake taste ___ .",
+            "a": "sweet"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Sugar check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Sugar gives our body energy.",
+            "a": true,
+            "why": "But we only need a little."
+          },
+          {
+            "s": "Germs in our mouth make acid from sugar.",
+            "a": true,
+            "why": "The acid can make holes in our teeth."
+          },
+          {
+            "s": "Water has lots of sugar.",
+            "a": false,
+            "why": "Water has no sugar at all."
+          },
+          {
+            "s": "20 grams of sugar is about 5 teaspoons.",
+            "a": true,
+            "why": "20 ÷ 4 = 5."
+          },
+          {
+            "s": "A can of soda has less sugar than a glass of water.",
+            "a": false,
+            "why": "Soda has about 9 teaspoons; water has 0."
+          },
+          {
+            "s": "Brushing your teeth after sweet food helps keep them healthy.",
+            "a": true,
+            "why": "It cleans away the sugar and germs."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Everyday drink or sometimes treat?",
+        "vi": "Uống HẰNG NGÀY hay THỈNH THOẢNG thôi?",
+        "cats": [
+          {
+            "id": "every",
+            "label": "every day",
+            "pic": "✅"
+          },
+          {
+            "id": "some",
+            "label": "sometimes treat",
+            "pic": "⏳"
+          }
+        ],
+        "items": [
+          {
+            "pic": "💧",
+            "label": "water",
+            "cat": "every"
+          },
+          {
+            "pic": "🥛",
+            "label": "plain milk",
+            "cat": "every"
+          },
+          {
+            "pic": "🍵",
+            "label": "unsweetened tea",
+            "cat": "every"
+          },
+          {
+            "pic": "🍉",
+            "label": "watermelon",
+            "cat": "every"
+          },
+          {
+            "pic": "🥤",
+            "label": "soda",
+            "cat": "some"
+          },
+          {
+            "pic": "🧋",
+            "label": "bubble tea",
+            "cat": "some"
+          },
+          {
+            "pic": "🍰",
+            "label": "cake",
+            "cat": "some"
+          },
+          {
+            "pic": "🍭",
+            "label": "lollipop",
+            "cat": "some"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "sugar",
+          "teaspoon",
+          "label",
+          "teeth",
+          "soda",
+          "energy"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "sugar",
+          "sweet",
+          "drink",
+          "juice",
+          "label",
+          "teeth",
+          "soda",
+          "choice"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Sugar detective: how many teaspoons?",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "3–4 vỏ hộp/chai đồ uống có nhãn (nước ngọt, nước trái cây hộp, sữa có đường, trà sữa đóng chai…)",
+      "1 chai nước lọc",
+      "Đường cát hoặc đường viên, 1 muỗng cà phê",
+      "3–4 cốc nhựa trong hoặc túi zip nhỏ",
+      "Giấy, bút, giấy ghi chú để dán nhãn cốc",
+      "Máy tính bỏ túi (nếu cần)"
+    ],
+    "steps": [
+      {
+        "en": "Predict: put the drinks in order from least sugar to most sugar.",
+        "vi": "Dự đoán: xếp đồ uống từ ít đường đến nhiều đường."
+      },
+      {
+        "en": "Read each label. Find 'Sugars' (Đường) and write the grams for the whole bottle.",
+        "vi": "Đọc nhãn, tìm dòng 'Sugars/Đường', ghi số gam của cả chai/hộp."
+      },
+      {
+        "en": "Divide the grams by 4. That is the number of teaspoons.",
+        "vi": "Chia số gam cho 4 – ra số muỗng cà phê."
+      },
+      {
+        "en": "Put that many teaspoons of sugar into a cup next to each drink.",
+        "vi": "Đong đúng số muỗng đường vào cốc đặt cạnh mỗi đồ uống."
+      },
+      {
+        "en": "Compare the cups. Was your prediction right? Which is the best choice?",
+        "vi": "So sánh các cốc. Dự đoán có đúng không? Lựa chọn nào tốt nhất?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng: tên đồ uống – dung tích (ml) – đường (g) – số muỗng (g ÷ 4). Lưu ý nếu nhãn ghi 'trên 100 ml' thì nhân lên theo dung tích (ví dụ 10 g/100 ml × 3 = 30 g cho chai 300 ml). Đồ uống nào nhiều hơn 6 muỗng (giới hạn mỗi ngày cho trẻ)? Vẽ biểu đồ cột bằng hình vuông mỗi ô = 1 muỗng.",
+    "amyExtra": "Amy: đếm muỗng đường cùng anh \"one, two, three…\"; nếm 1 giọt nước lọc và nước trái cây rồi nói \"sweet\" / \"not sweet\"; chọn cốc nước lọc cho mình.",
+    "phrases": [
+      "The ___ has ___ grams of sugar, so it has about ___ teaspoons.",
+      "___ has more sugar than ___ .",
+      "The best choice is ___ because it has no sugar."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Không cho các con uống hết các đồ uống ngọt trong thí nghiệm – chỉ nếm 1 ngụm nhỏ hoặc 1 giọt. Đường dùng xong cất lại hoặc dùng nấu ăn, không ăn bốc. Lau bàn sạch để không có kiến. Súc miệng bằng nước lọc sau khi nếm.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about sugar.",
+      "Sugar is sweet and it gives us energy, but too much is not healthy.",
+      "Germs in our mouth eat sugar and make acid, and the acid hurts our teeth.",
+      "I was a sugar detective and I read the labels on drinks.",
+      "I divided the grams by 4 to find the teaspoons of sugar.",
+      "Then I put the teaspoons of sugar into cups to see them.",
+      "A can of soda has about 9 teaspoons, and water has none!",
+      "Water is the best choice when I am thirsty.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about sugar.",
+      "Cake is sweet.",
+      "Juice is sweet.",
+      "I like water!",
+      "Thank you!"
+    ]
+  },
+  "next": "Mushrooms and fungi (Nature Lab) — Nấm: thí nghiệm bánh mì mốc trong túi kín",
+  "plan": [],
+  "log": []
+}

@@ -1,0 +1,626 @@
+{
+  "date": "2027-03-09",
+  "dayLabel": "Thứ Ba · 09/03/2027",
+  "strand": "Little Doctor",
+  "topic": "Body cleaners: Liver and kidneys",
+  "topicVi": "Gan và thận",
+  "session": "1 buổi",
+  "bigQuestion": "How does my body clean my blood?",
+  "bigQuestionVi": "Cơ thể con làm sạch máu như thế nào?",
+  "clil": {
+    "content": "Máu chở thức ăn và oxy đi khắp cơ thể, đồng thời nhặt cả chất thải (waste). Hai quả thận hình hạt đậu, to cỡ nắm tay, nằm ở lưng hai bên cột sống: thận lọc (filter) máu, giữ lại những gì cơ thể cần và đẩy chất thải cùng nước thừa thành nước tiểu (urine). Nước tiểu chảy xuống bàng quang (bladder) rồi ra ngoài khi đi vệ sinh. Gan là cơ quan lớn nhất bên trong cơ thể, nằm bên phải dưới xương sườn: gan làm sạch máu, giúp tiêu hóa chất béo và cất giữ năng lượng. Uống đủ nước giúp thận làm việc tốt.",
+    "communication": "My kidneys filter my blood. / The liver is bigger than the kidneys. / When I drink enough water, my urine is light yellow.",
+    "cognition": "Dự đoán nước bùn sau khi lọc sẽ trông thế nào; so sánh nước trước và sau khi lọc; thử lọc 1 lớp và 2 lớp giấy rồi so sánh; giải thích vì sao bộ lọc giống thận (giữ lại thứ to, cho nước đi qua) và vì sao nước lọc này vẫn KHÔNG được uống.",
+    "culture": "Bác sĩ xét nghiệm máu và nước tiểu để kiểm tra gan, thận có khỏe không. Ở Việt Nam trời nóng, ra nhiều mồ hôi nên càng cần uống đủ nước (nước lọc thay nước ngọt). Máy lọc nước trong nhà, phin cà phê của ba mẹ cũng là những \"bộ lọc\" – kỹ sư y khoa còn làm được máy chạy thận nhân tạo giúp người bệnh thận."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What do the kidneys do?\" / \"Where does urine go?\" Với Amy: hát bài uống nước / rửa tay và làm động tác uống nước theo nhạc.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Kidneys",
+        "q": "Dr Binocs kidneys for kids"
+      },
+      {
+        "label": "Peekaboo Kidz: Liver",
+        "q": "Peekaboo Kidz liver for kids"
+      },
+      {
+        "label": "SciShow Kids: Why do we pee?",
+        "q": "SciShow Kids why do we pee kidneys"
+      },
+      {
+        "label": "Bài hát uống nước (cho Amy)",
+        "q": "drink water song for kids"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My kidneys clean my blood because they filter out waste.",
+      "The liver is bigger than the kidneys.",
+      "When I drink enough water, my urine is light yellow."
+    ],
+    "amy": [
+      "Drink water!",
+      "Clean, clean!",
+      "Water is good for my body."
+    ]
+  },
+  "words": [
+    {
+      "id": "kidney",
+      "en": "kidney",
+      "vi": "quả thận",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M30 8 C10 8 6 30 12 46 C18 60 36 58 36 46 C36 40 28 38 30 30 C32 22 40 22 40 16 C40 10 36 8 30 8 Z\" fill=\"#dc2626\"/><path d=\"M36 30 L52 30 M38 36 L50 56\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A bean-shaped organ. We have two. They clean our blood.",
+      "ex": "I have two kidneys in my back."
+    },
+    {
+      "id": "liver",
+      "en": "liver",
+      "vi": "gan",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 26 C10 12 54 10 60 22 C62 30 52 34 44 40 C34 48 14 48 8 40 C4 36 4 30 6 26 Z\" fill=\"#92400e\"/><path d=\"M30 18 C32 28 30 38 26 44\" stroke=\"#78350f\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "A big organ under your ribs. It cleans blood and stores energy.",
+      "ex": "The liver is the biggest organ inside the body."
+    },
+    {
+      "id": "filter",
+      "en": "filter",
+      "vi": "lọc, bộ lọc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M8 10 L56 10 L36 36 L28 36 Z\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"16\" r=\"3\" fill=\"#78350f\"/><circle cx=\"36\" cy=\"20\" r=\"2.5\" fill=\"#78350f\"/><circle cx=\"30\" cy=\"14\" r=\"2\" fill=\"#78350f\"/><path d=\"M32 38 C28 44 28 48 32 48 C36 48 36 44 32 38 Z\" fill=\"#38bdf8\"/><path d=\"M20 52 L44 52 L42 62 L22 62 Z\" fill=\"#bae6fd\" stroke=\"#64748b\" stroke-width=\"1.5\"/></svg>",
+      "level": "andy",
+      "def": "Let water pass through but keep the big bits out.",
+      "ex": "The coffee filter keeps the mud out."
+    },
+    {
+      "id": "clean",
+      "en": "clean",
+      "vi": "sạch, làm sạch",
+      "pic": "🧼",
+      "level": "both",
+      "def": "Not dirty.",
+      "ex": "My hands are clean."
+    },
+    {
+      "id": "blood",
+      "en": "blood",
+      "vi": "máu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 6 C20 24 14 34 14 42 C14 52 22 58 32 58 C42 58 50 52 50 42 C50 34 44 24 32 6 Z\" fill=\"#dc2626\"/><circle cx=\"26\" cy=\"42\" r=\"4\" fill=\"#fca5a5\"/></svg>",
+      "level": "andy",
+      "def": "Red liquid that moves around your body in tubes.",
+      "ex": "My heart pumps blood around my body."
+    },
+    {
+      "id": "waste",
+      "en": "waste",
+      "vi": "chất thải",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M18 20 L46 20 L43 58 L21 58 Z\" fill=\"#94a3b8\"/><rect x=\"14\" y=\"13\" width=\"36\" height=\"7\" rx=\"2\" fill=\"#64748b\"/><rect x=\"27\" y=\"8\" width=\"10\" height=\"5\" rx=\"2\" fill=\"#64748b\"/><path d=\"M27 28 V50 M37 28 V50\" stroke=\"#e2e8f0\" stroke-width=\"2.5\"/></svg>",
+      "level": "andy",
+      "def": "Things the body does not need and must get rid of.",
+      "ex": "The kidneys take waste out of the blood."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "both",
+      "def": "A clear liquid we drink. All living things need it.",
+      "ex": "I drink water every day."
+    },
+    {
+      "id": "urine",
+      "en": "urine",
+      "vi": "nước tiểu",
+      "pic": "🚽",
+      "level": "andy",
+      "def": "Wee. Water and waste that come out when you go to the toilet.",
+      "ex": "Light yellow urine shows you drink enough water."
+    },
+    {
+      "id": "organ",
+      "en": "organ",
+      "vi": "cơ quan (trong cơ thể)",
+      "pic": "🫀",
+      "level": "andy",
+      "def": "A body part that does a special job, like the heart or the liver.",
+      "ex": "The heart is an organ."
+    },
+    {
+      "id": "healthy",
+      "en": "healthy",
+      "vi": "khỏe mạnh",
+      "pic": "💪",
+      "level": "andy",
+      "def": "Strong and well, not sick.",
+      "ex": "Water keeps my kidneys healthy."
+    },
+    {
+      "id": "bladder",
+      "en": "bladder",
+      "vi": "bàng quang",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M16 6 L28 30 M48 6 L36 30\" stroke=\"#f59e0b\" stroke-width=\"3\" fill=\"none\"/><ellipse cx=\"32\" cy=\"40\" rx=\"16\" ry=\"13\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><path d=\"M32 53 V62\" stroke=\"#f59e0b\" stroke-width=\"3\"/></svg>",
+      "level": "andy",
+      "def": "A small bag in your body that keeps urine until you go to the toilet.",
+      "ex": "Urine goes from the kidneys to the bladder."
+    },
+    {
+      "id": "dirty",
+      "en": "dirty",
+      "vi": "bẩn",
+      "pic": "🐷",
+      "level": "amy",
+      "def": "Not clean. It has mud on it.",
+      "ex": "My shoes are dirty."
+    },
+    {
+      "id": "body",
+      "en": "body",
+      "vi": "cơ thể",
+      "pic": "🧍",
+      "level": "amy",
+      "def": "All of you: head, arms, legs and tummy.",
+      "ex": "This is my body."
+    },
+    {
+      "id": "drink",
+      "en": "drink",
+      "vi": "uống",
+      "pic": "🥤",
+      "level": "amy",
+      "def": "Put water or milk in your mouth and swallow it.",
+      "ex": "I drink water."
+    },
+    {
+      "id": "cup",
+      "en": "cup",
+      "vi": "cái cốc",
+      "pic": "🥛",
+      "level": "amy",
+      "def": "We put water or milk in it to drink.",
+      "ex": "A cup of water, please!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "The body's cleaning team",
+      "paras": [
+        "Your blood carries food to every part of your body. It also picks up waste.",
+        "You have two kidneys. They are organs shaped like beans. They filter your blood and make urine from waste and extra water.",
+        "The urine goes to your bladder. Then you go to the toilet. The liver is a bigger organ. It cleans blood too, and it stores energy.",
+        "Drink clean water every day to keep your kidneys healthy!"
+      ],
+      "fact": "Doctor fact: Each kidney is only about as big as your fist, but your kidneys clean all your blood many times every day."
+    },
+    "amy": {
+      "title": "Water for my body",
+      "paras": [
+        "This is water.",
+        "I drink water.",
+        "Water is good for my body.",
+        "Clean water. Yummy!"
+      ],
+      "fact": "Mỗi lần Amy uống một cốc nước, ba mẹ cho con dán 1 hình dán lên bảng \"Water chart\" và cùng nói \"I drink water!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Body outline showing the liver, two kidneys, tubes and bladder\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">My body cleaners</text><circle cx=\"85\" cy=\"54\" r=\"18\" fill=\"#fcd9b6\"/><rect x=\"50\" y=\"76\" width=\"70\" height=\"138\" rx=\"18\" fill=\"#fde68a\"/><path d=\"M56 98 C60 88 98 88 104 98 C104 110 80 114 58 110 Z\" fill=\"#92400e\"/><ellipse cx=\"68\" cy=\"142\" rx=\"8\" ry=\"12\" fill=\"#dc2626\"/><ellipse cx=\"102\" cy=\"142\" rx=\"8\" ry=\"12\" fill=\"#dc2626\"/><path d=\"M70 154 L80 186 M100 154 L90 186\" stroke=\"#f59e0b\" stroke-width=\"2.5\" fill=\"none\"/><ellipse cx=\"85\" cy=\"192\" rx=\"12\" ry=\"9\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"1.5\"/><path d=\"M104 100 L146 100 M110 142 L146 142 M97 192 L146 192\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 2\" fill=\"none\"/><text x=\"150\" y=\"98\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">liver</text><text x=\"150\" y=\"111\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\">cleans blood, stores energy</text><text x=\"150\" y=\"140\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\">2 kidneys</text><text x=\"150\" y=\"153\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\">filter blood, make urine</text><text x=\"150\" y=\"190\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#a16207\">bladder</text><text x=\"150\" y=\"203\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\">keeps urine until the toilet</text><text x=\"150\" y=\"50\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#166534\">Blood in: with waste</text><text x=\"150\" y=\"64\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#166534\">Blood out: clean!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what will the muddy water look like after it goes through the filter? Guess first!",
+      "Compare: is water cleaner with one filter or with two filters?",
+      "Explain: why must we NOT drink the filtered water, even if it looks clean? Because …"
+    ],
+    "amy": [
+      "Dirty water or clean water? Show me!",
+      "What do you drink every day?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "water",
+          "clean",
+          "dirty",
+          "body",
+          "drink",
+          "cup"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the water drops!",
+        "vi": "Chạm vỡ bong bóng có giọt nước",
+        "target": "water",
+        "others": [
+          "🧼",
+          "🐷",
+          "🧍",
+          "🥤",
+          "🥛"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "water",
+          "cup",
+          "clean",
+          "dirty"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Clean or dirty?",
+        "vi": "Kéo hình vào giỏ SẠCH hoặc BẨN",
+        "cats": [
+          {
+            "id": "clean",
+            "label": "clean",
+            "pic": "✨"
+          },
+          {
+            "id": "dirty",
+            "label": "dirty",
+            "pic": "🟫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧼",
+            "label": "soap",
+            "cat": "clean"
+          },
+          {
+            "pic": "🛁",
+            "label": "bath",
+            "cat": "clean"
+          },
+          {
+            "pic": "🪥",
+            "label": "toothbrush",
+            "cat": "clean"
+          },
+          {
+            "pic": "🐷",
+            "label": "muddy pig",
+            "cat": "dirty"
+          },
+          {
+            "pic": "🗑️",
+            "label": "rubbish bin",
+            "cat": "dirty"
+          },
+          {
+            "pic": "🥾",
+            "label": "muddy boot",
+            "cat": "dirty"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🥤",
+            "say": "Drink some water! Glug, glug!"
+          },
+          {
+            "pic": "🧼",
+            "say": "Wash your hands! Scrub, scrub!"
+          },
+          {
+            "pic": "🧍",
+            "say": "Touch your tummy!"
+          },
+          {
+            "pic": "🫸",
+            "say": "Touch your back! Your kidneys are here!"
+          },
+          {
+            "pic": "💪",
+            "say": "Show me your strong arms!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "kidney",
+          "liver",
+          "filter",
+          "clean",
+          "blood",
+          "waste",
+          "water",
+          "urine",
+          "organ",
+          "healthy",
+          "bladder"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How blood is cleaned",
+        "vi": "Chạm theo đúng thứ tự: máu được làm sạch thế nào",
+        "steps": [
+          {
+            "pic": "🫀",
+            "t": "The heart pumps blood around the body."
+          },
+          {
+            "pic": "🩸",
+            "t": "The blood picks up waste."
+          },
+          {
+            "pic": "🫘",
+            "t": "The kidneys filter the blood."
+          },
+          {
+            "pic": "💧",
+            "t": "Waste and extra water become urine."
+          },
+          {
+            "pic": "🎈",
+            "t": "Urine waits in the bladder."
+          },
+          {
+            "pic": "🚽",
+            "t": "We go to the toilet."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Each ___ is shaped like a bean.",
+            "a": "kidney"
+          },
+          {
+            "s": "The kidneys ___ the blood.",
+            "a": "filter"
+          },
+          {
+            "s": "The ___ is the biggest organ inside the body.",
+            "a": "liver"
+          },
+          {
+            "s": "The kidneys take ___ out of the blood.",
+            "a": "waste"
+          },
+          {
+            "s": "Urine waits in the ___ .",
+            "a": "bladder"
+          },
+          {
+            "s": "The heart is an ___ .",
+            "a": "organ"
+          },
+          {
+            "s": "Drinking water keeps my kidneys ___ .",
+            "a": "healthy"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Most people have two kidneys.",
+            "a": true,
+            "why": "They are on each side of the back, under the ribs."
+          },
+          {
+            "s": "The kidneys make urine.",
+            "a": true,
+            "why": "They take waste and extra water out of the blood."
+          },
+          {
+            "s": "The liver is a very small organ.",
+            "a": false,
+            "why": "It is the biggest organ inside the body."
+          },
+          {
+            "s": "Water from our coffee filter is safe to drink.",
+            "a": false,
+            "why": "It can still have germs we cannot see. Never drink it!"
+          },
+          {
+            "s": "Drinking enough water helps your kidneys.",
+            "a": true,
+            "why": "Water helps the kidneys wash waste out of the body."
+          },
+          {
+            "s": "Urine goes from the bladder to the kidneys.",
+            "a": false,
+            "why": "It goes from the kidneys down to the bladder."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Good or bad for my kidneys?",
+        "vi": "Thói quen này tốt hay không tốt cho thận?",
+        "cats": [
+          {
+            "id": "good",
+            "label": "good for kidneys",
+            "pic": "👍"
+          },
+          {
+            "id": "bad",
+            "label": "not good",
+            "pic": "👎"
+          }
+        ],
+        "items": [
+          {
+            "pic": "💧",
+            "label": "drinking water",
+            "cat": "good"
+          },
+          {
+            "pic": "🥦",
+            "label": "eating vegetables",
+            "cat": "good"
+          },
+          {
+            "pic": "🚽",
+            "label": "going to the toilet when you need to",
+            "cat": "good"
+          },
+          {
+            "pic": "🍉",
+            "label": "eating fruit",
+            "cat": "good"
+          },
+          {
+            "pic": "🥤",
+            "label": "lots of fizzy drinks",
+            "cat": "bad"
+          },
+          {
+            "pic": "🍟",
+            "label": "very salty snacks every day",
+            "cat": "bad"
+          },
+          {
+            "pic": "⏳",
+            "label": "waiting too long to wee",
+            "cat": "bad"
+          },
+          {
+            "pic": "🥵",
+            "label": "no water on a hot day",
+            "cat": "bad"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "kidney",
+          "liver",
+          "filter",
+          "blood",
+          "bladder",
+          "urine"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "kidney",
+          "liver",
+          "filter",
+          "clean",
+          "blood",
+          "waste",
+          "water",
+          "organ"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Coffee-filter kidney",
+    "kind": "Thí nghiệm khoa học",
+    "time": "25–30 phút",
+    "materials": [
+      "2–3 tờ giấy lọc cà phê (hoặc khăn giấy dày gấp đôi)",
+      "1 cái phễu (hoặc cắt nửa trên chai nhựa úp ngược)",
+      "2 cốc nhựa trong",
+      "Nước sạch",
+      "1–2 muỗng đất vườn hoặc cát",
+      "Vài mẩu lá vụn, hạt gạo (làm \"chất thải to\")",
+      "Thước kẻ, đồng hồ, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Mix water, soil, rice and leaf bits in a cup. This is our 'dirty blood'.",
+        "vi": "Trộn nước với đất, hạt gạo, lá vụn trong cốc – đây là \"máu bẩn\" giả."
+      },
+      {
+        "en": "Put the coffee filter in the funnel. Put the funnel on the empty cup. This is our 'kidney'.",
+        "vi": "Đặt giấy lọc vào phễu, đặt phễu lên cốc trống – đây là \"quả thận\"."
+      },
+      {
+        "en": "Predict: what will the water look like? Then pour slowly.",
+        "vi": "Đoán xem nước sẽ ra sao, rồi rót từ từ."
+      },
+      {
+        "en": "Look at the filter. What did it keep? Look at the water. What changed?",
+        "vi": "Nhìn giấy lọc: nó giữ lại gì? Nhìn nước: thay đổi thế nào?"
+      },
+      {
+        "en": "Filter the water again with a new filter. Compare one filter and two filters.",
+        "vi": "Lọc lại lần 2 bằng giấy lọc mới, so sánh lọc 1 lần và 2 lần."
+      },
+      {
+        "en": "Remember: this water is NOT safe to drink. Pour it on the plants.",
+        "vi": "Nhớ: nước này KHÔNG uống được – đem tưới cây."
+      }
+    ],
+    "andyExtra": "Andy: dùng đồng hồ bấm giờ đo xem mất bao nhiêu giây để nước chảy hết qua phễu ở lần lọc 1 và lần lọc 2; dùng thước đo lớp cặn trên giấy lọc (mm). Chấm điểm độ trong của nước từ 1 (rất đục) đến 5 (rất trong) và ghi vào bảng. Mở rộng: tự đếm số cốc nước con uống trong ngày (mục tiêu khoảng 5–6 cốc).",
+    "amyExtra": "Amy: khuấy \"nước bẩn\" cùng anh và nói \"Dirty!\"; nhìn nước sau khi lọc và nói \"Cleaner!\"; sau đó uống một cốc nước sạch thật và nói \"I drink water!\".",
+    "phrases": [
+      "The filter kept the ___ out.",
+      "After two filters, the water was ___ than after one filter.",
+      "My kidneys ___ my blood."
+    ],
+    "safety": "Ba mẹ ngồi cùng các con. Nước sau khi lọc vẫn KHÔNG uống được (vẫn còn vi khuẩn). Rửa tay bằng xà phòng sau khi chạm vào đất. Hạt gạo nhỏ – không để Amy cho vào miệng. Dùng cốc nhựa, lau sạch sàn ướt.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about my liver and my kidneys.",
+      "My blood carries food around my body, and it also picks up waste.",
+      "I have two kidneys, and they filter my blood.",
+      "The kidneys make urine from waste and extra water.",
+      "Urine waits in my bladder until I go to the toilet.",
+      "The liver is the biggest organ inside my body, and it cleans blood too.",
+      "I made a kidney with a coffee filter, and it filtered muddy water.",
+      "The water was cleaner after two filters, but we did not drink it!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about water.",
+      "Water is good for my body.",
+      "I drink water.",
+      "Clean water. Yummy!",
+      "Thank you!"
+    ]
+  },
+  "next": "Kitchen chemistry: Dissolving (Young Engineer) — Hóa học trong bếp: thử xem đường, muối, cát, dầu ăn có tan trong nước không",
+  "plan": [],
+  "log": []
+}

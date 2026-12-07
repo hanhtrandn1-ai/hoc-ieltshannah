@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Andy and Amy's CLIL</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap">
+<style>
+/* VOICE: warm, playful, tidy — a family science lab for a 7- and a 4-year-old
+   IDEA: an explorer's mission board: today's checklist, a lab lesson, and a prize wheel
+   PICTURE: the big rounded checklist + streak trail up top; game cards below; the spinning wheel at the end
+   COLOUR and TYPE: cobalt (Andy) and berry pink (Amy) on a clean sky-white ground, tangerine for rewards; Fredoka + Nunito
+   LAYOUT: one 820px column, sticky kid switcher, sections stacked in lesson order */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f5f8ff,#0d1430);--paper:light-dark(#ffffff,#161f45);--ink:light-dark(#1a2140,#eef1ff);
+  --muted:light-dark(#5b6585,#a7b0d6);--line:light-dark(#dbe2f3,#2b3667);--soft:light-dark(#eef2fd,#1d2858);
+  --andy:light-dark(#2854c5,#7f9dff);--andy-soft:light-dark(#e2e9fc,#22306a);
+  --amy:light-dark(#d23d7c,#ff86b8);--amy-soft:light-dark(#fde4ef,#4a2140);
+  --sun:light-dark(#ff8a1f,#ffad5c);--sun-soft:light-dark(#fff0dc,#3d2c17);
+  --good:light-dark(#178a5d,#56d6a0);--good-soft:light-dark(#dcf5ea,#163d31);
+  --bad:light-dark(#cf3b30,#ff8a7e);--bad-soft:light-dark(#fde4e1,#4a2226);
+  --display:"Fredoka","Baloo 2","Trebuchet MS",system-ui,sans-serif;--body:"Nunito","Segoe UI",system-ui,sans-serif;
+  --kid:var(--andy);--kid-soft:var(--andy-soft)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body.amy{--kid:var(--amy);--kid-soft:var(--amy-soft)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 72px;display:flex;flex-direction:column;gap:18px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;text-wrap:balance;margin:0;font-weight:600}
+h1{font-size:clamp(28px,6vw,40px)}h2{font-size:24px}h3{font-size:19px}
+p{margin:0}
+.note{color:var(--muted);font-size:15px}
+.hero{display:flex;flex-direction:column;gap:6px}
+.date{font-weight:800;color:var(--muted);font-size:14px}
+.kids{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-block:8px;background:var(--bg)}
+.kidbtn{font:600 20px var(--display);border:3px solid var(--line);background:var(--paper);color:var(--ink);border-radius:18px;padding:10px;min-height:56px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
+.kidbtn small{font:800 13px var(--body);color:var(--muted)}
+.kidbtn[aria-pressed=true]#k-andy{border-color:var(--andy);background:var(--andy-soft)}
+.kidbtn[aria-pressed=true]#k-amy{border-color:var(--amy);background:var(--amy-soft)}
+section{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.sh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sh .k{font:700 15px var(--display);color:var(--kid);background:var(--kid-soft);padding:2px 10px;border-radius:99px}
+.streak{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.trail{display:flex;gap:8px;align-items:center}
+.dot{width:38px;height:38px;border-radius:50%;border:3px dashed var(--line);display:grid;place-items:center;font:700 15px var(--display);color:var(--muted)}
+.dot.on{border:3px solid var(--kid);background:var(--kid);color:var(--paper)}
+.dot.gift{border-color:var(--sun);color:var(--sun);font-size:20px}
+.stats{display:flex;gap:16px;flex-wrap:wrap}
+.stat b{display:block;font:700 26px var(--display);color:var(--kid);font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--muted);font-weight:800}
+.tasks{display:flex;flex-direction:column;gap:10px}
+.task{display:flex;align-items:center;gap:14px;border:2px solid var(--line);border-radius:18px;padding:12px 14px;cursor:pointer}
+.task input{width:30px;height:30px;accent-color:var(--good);flex:none}
+.task.done{border-color:var(--good);background:var(--good-soft)}
+.task .t{flex:1}
+.task b{font:600 18px var(--display);display:block}
+.task span.s{color:var(--muted);font-size:14px}
+.tag{font-size:13px;font-weight:800;background:var(--kid-soft);color:var(--kid);padding:3px 10px;border-radius:99px;white-space:nowrap}
+.bar{height:14px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--kid);transition:width .4s}
+button,.btn{font:800 16px var(--body);border:0;border-radius:14px;padding:10px 16px;min-height:44px;cursor:pointer;background:var(--kid);color:var(--paper);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+button.ghost,.btn.ghost{background:var(--kid-soft);color:var(--kid)}
+button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.bq{background:var(--sun-soft);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.bq b{font:600 22px var(--display)}
+.patterns{display:flex;flex-direction:column;gap:6px}
+.patterns p{background:var(--soft);border-radius:12px;padding:8px 12px;font-weight:700;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.say{background:transparent;color:var(--kid);padding:4px 8px;min-height:36px;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{color:var(--ink);font:inherit;border:2px solid var(--line);border-radius:18px;padding:12px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;background:var(--bg);cursor:pointer}
+.pic{font-size:52px;line-height:1;height:66px;display:flex;align-items:center;justify-content:center}
+.pic svg{width:66px;height:66px}
+.card .en{font:600 21px var(--display)}
+.card .vi{color:var(--muted);font-size:14px;font-weight:700}
+.card .def{font-size:13px}
+.read{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:center}
+.read p{font-size:18px;line-height:1.65;margin-bottom:8px}
+.read mark{background:var(--kid-soft);color:var(--ink);border-radius:5px;padding:0 3px}
+.diagram{background:var(--bg);border-radius:18px;padding:8px;color:var(--ink)}
+.diagram svg{width:100%;height:auto;display:block}
+.fact{background:var(--good-soft);border-radius:14px;padding:10px 14px;font-weight:700}
+.think{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px;font-weight:700}
+.game{border:2px solid var(--line);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:12px;background:var(--bg)}
+.game.won{border-color:var(--good)}
+.gh{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.gh .star{font-size:26px;filter:grayscale(1);opacity:.35}.game.won .star{filter:none;opacity:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--sun-soft);border:2px solid var(--sun);color:var(--ink);border-radius:99px;padding:8px 16px;min-height:44px;font:600 18px var(--display);cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none;display:inline-flex;align-items:center;gap:6px}
+.chip.sel{background:var(--sun);color:#1a2140}
+.chip.used{visibility:hidden}
+.ghost-drag{position:fixed;z-index:999;pointer-events:none;transform:translate(-50%,-50%) scale(1.08);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.targets{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.target{border:3px dashed var(--line);border-radius:16px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;min-height:120px;background:var(--paper);cursor:pointer}
+.target .slot{font:600 17px var(--display);min-height:1.4em;text-align:center}
+.target.ok{border-style:solid;border-color:var(--good);background:var(--good-soft)}
+.no{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.baskets{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.basket{border:3px dashed var(--line);border-radius:18px;min-height:140px;padding:10px;display:flex;flex-direction:column;gap:8px;align-items:center;background:var(--paper)}
+.basket h4{margin:0;font:600 18px var(--display);text-align:center}
+.basket .in{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;font-size:30px}
+.picks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pick{font-size:64px;line-height:1;min-height:110px;border-radius:20px;border:3px solid var(--line);background:var(--paper);color:var(--ink);padding:0}
+.pick svg{width:72px;height:72px}
+.pick.right{border-color:var(--good);background:var(--good-soft)}
+.pond{position:relative;height:330px;border-radius:18px;background:var(--kid-soft);overflow:hidden;touch-action:manipulation}
+.bub{position:absolute;bottom:-90px;width:84px;height:84px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.9),rgba(255,255,255,.25) 40%,transparent 70%),var(--paper);border:3px solid var(--kid);font-size:42px;padding:0;color:var(--ink);animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-440px)}}
+.bub.pop{animation:none;transform:scale(1.4);opacity:0;transition:.25s}
+.mem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.mc{aspect-ratio:3/4;max-width:100%;border-radius:14px;border:3px solid var(--kid);background:var(--kid);color:var(--paper);font:600 16px var(--display);padding:4px;display:flex;align-items:center;justify-content:center;text-align:center}
+.mc .face{display:none}.mc.open,.mc.got{background:var(--paper);color:var(--ink)}
+.mc.open .face,.mc.got .face{display:block}.mc.open .back,.mc.got .back{display:none}
+.mc.got{border-color:var(--good);background:var(--good-soft)}
+.mc .face{font-size:clamp(14px,3.6vw,18px)}.mc .face .e{font-size:clamp(34px,8vw,48px);line-height:1}
+.mc svg{width:52px;height:52px}
+.seq{display:flex;flex-direction:column;gap:8px}
+.seqbtn{justify-content:flex-start;text-align:left;background:var(--paper);color:var(--ink);border:2px solid var(--line);font-weight:700}
+.seqbtn.placed{background:var(--good-soft);border-color:var(--good)}
+.fillrow{font-size:18px;font-weight:700;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.blank{color:var(--ink);min-width:110px;min-height:42px;border:3px dashed var(--line);border-radius:12px;display:inline-flex;align-items:center;justify-content:center;padding:2px 10px;font:600 18px var(--display);cursor:pointer;background:var(--paper)}
+.blank.ok{border-style:solid;border-color:var(--good);background:var(--good-soft)}
+.tf{display:flex;flex-direction:column;gap:12px;align-items:stretch}
+.tf .q{font:600 22px var(--display);text-align:center;min-height:3em;display:flex;align-items:center;justify-content:center}
+.tf .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tf .two button{min-height:64px;font-size:20px}
+.spell{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.sp{display:flex;gap:10px;align-items:center;border:2px solid var(--line);border-radius:16px;padding:10px;background:var(--paper)}
+.sp .pic{font-size:38px;height:48px;width:52px;flex:none}.sp .pic svg{width:48px;height:48px}
+.sp .f{display:flex;flex-direction:column;gap:4px;flex:1}
+.sp small{color:var(--muted);font-weight:700}
+input[type=text],input[type=number]{font:700 18px var(--body);border:2px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--paper);color:var(--ink);width:100%}
+input.ok{border-color:var(--good);background:var(--good-soft)}input.bad{border-color:var(--bad);background:var(--bad-soft)}
+.tpr{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.tpr .e{font-size:90px;line-height:1}.tpr .c{font:600 26px var(--display)}
+.score{font:600 18px var(--display);color:var(--good)}
+.make{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px}
+.make ul,.make ol{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px}
+.make ol li b{display:block}.make ol li span{color:var(--muted);font-size:15px}
+.extra{background:var(--kid-soft);border-radius:14px;padding:10px 14px;font-weight:700}
+.rec{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;align-items:end}
+.rec label{font-weight:800;font-size:14px;display:flex;flex-direction:column;gap:4px}
+.timer{font:600 40px var(--display);font-variant-numeric:tabular-nums}
+.script{background:var(--kid-soft);border-radius:18px;padding:16px 18px;font-size:20px;line-height:1.75}
+.script p{margin:0}
+.ticks{display:flex;gap:12px;flex-wrap:wrap}
+.ticks label{display:flex;align-items:center;gap:6px;font-weight:800;min-height:44px}
+.ticks input{width:24px;height:24px;accent-color:var(--good)}
+.mov{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:start}
+.mov .big{font:600 22px var(--display)}
+.pages{font:700 34px var(--display);color:var(--kid);font-variant-numeric:tabular-nums;white-space:nowrap}
+.mov ul{margin:0;padding-left:1.2em}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.week span{height:10px;border-radius:99px;background:var(--line)}.week span.on{background:var(--kid)}.week span.cur{background:var(--sun)}
+.timers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.tbox{border:2px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.wheelbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center}
+.wheel{position:relative;width:100%;max-width:320px;aspect-ratio:1;margin:0 auto}
+.wheel canvas{width:100%;height:100%;display:block}
+.wheel .ptr{position:absolute;left:50%;top:-6px;transform:translateX(-50%);width:0;height:0;border-left:16px solid transparent;border-right:16px solid transparent;border-top:28px solid var(--ink)}
+.prize{font:600 28px var(--display);color:var(--sun)}
+ul.won{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.giftbox{border:3px solid var(--sun);background:var(--sun-soft);border-radius:22px;padding:18px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.gift{font-size:96px;line-height:1;background:none;border:0;padding:0;min-height:0;animation:wiggle 1.2s infinite}
+@keyframes wiggle{0%,100%{transform:rotate(0)}20%{transform:rotate(-10deg)}40%{transform:rotate(10deg)}60%{transform:rotate(-6deg)}}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--muted)}
+.scroll{overflow-x:auto}
+details summary{cursor:pointer;font:600 18px var(--display);min-height:44px;display:flex;align-items:center}
+.status{font-size:13px;color:var(--muted)}
+.banner{background:var(--sun-soft);border-radius:14px;padding:10px 14px;font-weight:700}
+.weektabs{display:flex;gap:8px;overflow-x:auto;padding-block:4px 6px;scrollbar-width:thin}
+.wt{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:118px;max-width:160px;text-align:left;background:var(--paper);color:var(--ink);border:2px solid var(--line);border-radius:16px;padding:8px 12px;font:700 13px var(--body)}
+.wt b{font:600 16px var(--display)}.wt span{color:var(--muted);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.wt[aria-pressed=true]{border-color:var(--kid);background:var(--kid-soft)}
+.wt.done b::after{content:" ✓";color:var(--good)}
+.rvgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.rv{border:2px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.rv.won{border-color:var(--good)}.rv.weak{border-color:var(--sun)}
+.rv .stage{font-size:13px;font-weight:800;color:var(--muted)}
+.rv .qpic{font-size:64px;line-height:1;text-align:center;min-height:72px;display:flex;align-items:center;justify-content:center}.rv .qpic svg{width:72px;height:72px}
+.opts{display:grid;grid-template-columns:1fr;gap:8px}
+.opt{background:var(--paper);color:var(--ink);border:2px solid var(--line);font:600 18px var(--display)}
+.opt.right{border-color:var(--good);background:var(--good-soft)}
+.recall{background:var(--paper);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.recall .a{font-weight:800;color:var(--good)}
+@media (max-width:640px){.read,.make,.wheelbox,.mov{grid-template-columns:minmax(0,1fr)}.pick{font-size:52px;min-height:92px}.dot{width:32px;height:32px}}
+@media (max-width:640px){#syltable thead{display:none}#syltable tr{display:grid;gap:2px;padding-block:8px;border-bottom:1px solid var(--line)}#syltable td{border:0;padding:2px 0}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition:none!important}.gift{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="date" id="date">Đang tải bài học…</span>
+    <h1>Andy and Amy's CLIL</h1>
+    <p class="note" id="topicline"></p>
+    <div class="weektabs" id="weektabs" aria-label="Bài học trong tuần"></div>
+  </header>
+
+  <div class="kids" role="group" aria-label="Chọn bé">
+    <button class="kidbtn" id="k-andy" aria-pressed="true">Andy <small>7 tuổi</small></button>
+    <button class="kidbtn" id="k-amy" aria-pressed="false">Amy <small>4 tuổi</small></button>
+  </div>
+
+  <section id="s-today">
+    <div class="streak">
+      <div>
+        <h2 id="kidname">Hôm nay của Andy</h2>
+        <p class="note" id="streaktext">Học 5 ngày liên tiếp để mở quà to!</p>
+      </div>
+      <div class="trail" id="trail" aria-label="Chuỗi 5 ngày"></div>
+    </div>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="tasks" id="tasks"></div>
+    <div class="stats" id="stats"></div>
+    <a class="btn" id="spinbadge" href="#reward" hidden>You have a spin! Go to the prize wheel</a>
+    <p class="status" id="status">Tiến trình đang được lưu trên máy này.</p>
+  </section>
+
+  <div id="bigprize"></div>
+  <div id="review"></div>
+  <div id="lesson"></div>
+  <div id="movers"></div>
+
+  <section>
+    <div class="sh"><h2>Đồng hồ hẹn giờ</h2></div>
+    <div class="timers" id="timers"></div>
+  </section>
+
+  <section id="reward">
+    <div class="sh"><h2>Prize wheel</h2><span class="k" id="rewardkid">Andy</span></div>
+    <div class="wheelbox">
+      <div class="wheel"><canvas id="wheel" width="640" height="640" aria-label="Prize wheel"></canvas><span class="ptr"></span></div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <p class="note" id="spinnote">Finish a mission to get 1 spin.</p>
+        <button id="spin" disabled>Spin!</button>
+        <div class="prize" id="prize" aria-live="polite"></div>
+        <ul class="won" id="wonlist"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="s-syl" hidden>
+    <details>
+      <summary id="sylsum">Lộ trình 100 ngày</summary>
+      <div style="display:flex;flex-direction:column;gap:12px;padding-top:10px">
+        <div class="bar"><i id="sylbar"></i></div>
+        <p class="note" id="sylnote"></p>
+        <div class="scroll"><table class="stack" id="syltable"><thead><tr><th>Ngày</th><th>Chủ đề</th><th>Thực hành</th><th>Chuẩn bị</th></tr></thead><tbody></tbody></table></div>
+      </div>
+    </details>
+  </section>
+
+  <section>
+    <details>
+      <summary>Góc ba mẹ: lịch sử học, sticker và quà</summary>
+      <div style="display:flex;flex-direction:column;gap:14px;padding-top:10px">
+        <div class="scroll"><table><thead><tr><th>Ngày</th><th>Andy</th><th>Amy</th></tr></thead><tbody id="history"></tbody></table></div>
+        <div id="clil"></div>
+        <div id="planbox"></div>
+      </div>
+    </details>
+  </section>
+</div>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pad = n => String(n).padStart(2, "0");
+const dkey = d => d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+const TODAY = dkey(new Date());
+const KIDS = { andy: "Andy", amy: "Amy" };
+const PRIZES = ["2 stickers", "3 stickers", "4 stickers", "5 stickers", "10 minutes phone time", "15 minutes phone time"];
+const BIG = ["Đi nhà banh", "Ăn gà rán", "Ăn kem", "Mua 1 món đồ chơi"];
+const BIGPIC = ["🤾", "🍗", "🍦", "🧸"];
+
+/* ---------- speech ---------- */
+let voice = null;
+function pickVoice() { try { const v = speechSynthesis.getVoices(); voice = v.find(x => /en[-_]US/i.test(x.lang) && /female|samantha|aria|jenny|google us/i.test(x.name)) || v.find(x => /en[-_](US|GB)/i.test(x.lang)) || null; } catch (e) {} }
+try { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; } catch (e) {}
+function say(t, slow) { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = "en-US"; if (voice) u.voice = voice; u.rate = slow ? .7 : (kid === "amy" ? .75 : .85); speechSynthesis.speak(u); } catch (e) {} }
+
+/* ---------- state ---------- */
+let L = null, kid = "andy", days = {}, db = null, dirty = false;
+try { kid = localStorage.getItem("aa-kid") === "amy" ? "amy" : "andy"; } catch (e) {}
+try { days = JSON.parse(localStorage.getItem("aa-days") || "{}") || {}; } catch (e) { days = {}; }
+const blankKid = () => ({ tasks: {}, games: {}, show: [false, false, false], explore: false, exp: { rest: "", after: "" }, spin: null, spins: {}, big: null, moversStep: null, moversScore: "" });
+function rec(k, date = TODAY) { days[date] = days[date] || {}; days[date][k] = Object.assign(blankKid(), days[date][k] || {}); return days[date][k]; }
+
+function lp(k = kid) { const r = rec(k); r.lp = r.lp || {}; const key = L ? L.date : "x"; r.lp[key] = Object.assign({ games: {}, show: [false, false, false], explore: false, exp: { rest: "", after: "" }, done: false }, r.lp[key] || {}); return r.lp[key]; }
+const doneBy = (k, date) => Object.values(days).some(d => d && d[k] && d[k].lp && d[k].lp[date] && d[k].lp[date].done);
+let saveTimer = null, chain = Promise.resolve();
+/* Web version (hoc.ieltshannah.com/clil): sync through the same Google Sheet as Amy's hub, if mum set it up there */
+const SYNC = (() => { try { return JSON.parse(localStorage.getItem("amy-sync-v1") || "null"); } catch (e) { return null; } })();
+let stamps = {}; try { stamps = JSON.parse(localStorage.getItem("aa-stamps") || "{}") || {}; } catch (e) {}
+let sheetTimer = null, sheetBusy = false;
+async function sheetSync(push) {
+  if (!SYNC || !SYNC.url || db) return;
+  if (sheetBusy) { setTimeout(() => sheetSync(push), 2000); return; }
+  sheetBusy = true;
+  try {
+    const recs = {}; (push || []).forEach(d => { if (days[d]) recs["clil:" + d] = { t: stamps[d] || Date.now(), d: days[d] }; });
+    const r = await fetch(SYNC.url, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({ key: SYNC.key, action: "sync", recs }) });
+    const j = await r.json(); if (!j.ok) throw new Error(j.error || "sync");
+    let ch = false;
+    for (const k in j.recs) { if (!k.startsWith("clil:")) continue; const d = k.slice(5), x = j.recs[k]; if (x && x.d && (!stamps[d] || x.t > stamps[d])) { days[d] = x.d; stamps[d] = x.t; ch = true; } }
+    try { localStorage.setItem("aa-days", JSON.stringify(days)); localStorage.setItem("aa-stamps", JSON.stringify(stamps)); } catch (e) {}
+    $("status").textContent = "Đã đồng bộ tiến trình qua Google Sheet – mở trên máy nào cũng thấy.";
+    if (ch && L) { renderWeek(); renderToday(); renderMovers(); renderHistory(); renderSyl(); }
+  } catch (e) { $("status").textContent = "Chưa đồng bộ được với Google Sheet, tiến trình tạm lưu trên máy này."; }
+  finally { sheetBusy = false; }
+}
+function save() {
+  dirty = true; stamps[TODAY] = Date.now();
+  try { localStorage.setItem("aa-days", JSON.stringify(days)); localStorage.setItem("aa-stamps", JSON.stringify(stamps)); } catch (e) {}
+  clearTimeout(sheetTimer); sheetTimer = setTimeout(() => sheetSync([TODAY]), 1500);
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => {
+    if (!db) { dirty = false; return; }
+    const body = JSON.parse(JSON.stringify(days[TODAY] || {}));
+    chain = chain.then(() => db.doc("days/" + TODAY).set(body)).then(() => { dirty = false; $("status").textContent = "Đã lưu tiến trình (mở trên máy nào cũng thấy)."; })
+      .catch(err => { $("status").textContent = "Chưa lưu lên mạng được, tạm lưu trên máy này."; });
+  }, 700);
+}
+
+/* ---------- tasks ---------- */
+function taskList(k) {
+  const t = L ? L.topic : "";
+  if (k === "andy") return [
+    { id: "english", t: "English CLIL: " + t, s: "Video · từ vựng · đọc hiểu · trò chơi · thí nghiệm · thuyết trình", tag: "~35 phút" },
+    { id: "ioe", t: "IOE: Tiếng Anh, Tiếng Việt, Toán", s: "Làm trên app", tag: "20 phút" },
+    { id: "chinese", t: "Học tiếng Trung với em Amy", s: "Hai anh em cùng học", tag: "30 phút" },
+    { id: "movers", t: "Giải đề Movers", s: moversShort(), tag: "~20 phút" }];
+  return [
+    { id: "english", t: "English CLIL: " + t, s: "Video · từ vựng · trò chơi · làm cùng Andy · thuyết trình", tag: "~20 phút" },
+    { id: "chinese", t: "Học tiếng Trung với Andy", s: "Hai anh em cùng học", tag: "30 phút" }];
+}
+const complete = (k, date) => { const r = days[date] && days[date][k]; if (!r) return false; const ids = k === "andy" ? ["english", "ioe", "chinese", "movers"] : ["english", "chinese"]; return ids.every(i => r.tasks && r.tasks[i]); };
+function streak(k) {
+  const d = new Date(); let n = 0;
+  if (!complete(k, dkey(d))) d.setDate(d.getDate() - 1);
+  while (complete(k, dkey(d))) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+function totals(k) {
+  let st = 0, phone = 0, big = [];
+  for (const [date, r] of Object.entries(days)) { const x = r && r[k]; if (!x) continue;
+    for (const v of [x.spin, ...Object.values(x.spins || {})]) { if (!v) continue; const m = /^(\d+) sticker/.exec(v); if (m) st += +m[1]; const p = /^(\d+) (phút|minutes)/.exec(v); if (p) phone += +p[1]; }
+    if (x.big) big.push(x.big); }
+  return { st, phone, big };
+}
+
+function renderToday() {
+  document.body.classList.toggle("amy", kid === "amy");
+  $("k-andy").setAttribute("aria-pressed", kid === "andy"); $("k-amy").setAttribute("aria-pressed", kid === "amy");
+  $("kidname").textContent = "Hôm nay của " + KIDS[kid];
+  $("rewardkid").textContent = KIDS[kid];
+  const r = rec(kid), list = taskList(kid);
+  $("tasks").innerHTML = list.map(t => `<label class="task ${r.tasks[t.id] ? "done" : ""}"><input type="checkbox" data-task="${t.id}" ${r.tasks[t.id] ? "checked" : ""}><span class="t"><b>${esc(t.t)}</b><span class="s">${esc(t.s)}</span></span><span class="tag">${t.tag}</span></label>`).join("");
+  const n = list.filter(t => r.tasks[t.id]).length;
+  $("bar").style.width = (n / list.length * 100) + "%";
+  const s = streak(kid), inCycle = complete(kid, TODAY) ? ((s - 1) % 5) + 1 : s % 5;
+  $("trail").innerHTML = [1, 2, 3, 4, 5].map(i => `<span class="dot ${i <= inCycle ? "on" : ""} ${i === 5 && i > inCycle ? "gift" : ""}">${i === 5 && i > inCycle ? "🎁" : i}</span>`).join("");
+  $("streaktext").textContent = n === list.length ? `Xong hết nhiệm vụ! Chuỗi hiện tại: ${s} ngày liên tiếp.` : `${n}/${list.length} nhiệm vụ · chuỗi ${s} ngày · còn ${5 - inCycle} ngày nữa là mở quà to`;
+  const tt = totals(kid);
+  $("stats").innerHTML = `<div class="stat"><b>${tt.st}</b><span>stickers won</span></div><div class="stat"><b>${tt.phone}</b><span>minutes of phone time won</span></div><div class="stat"><b>${tt.big.length}</b><span>quà to đã mở</span></div>`;
+  renderBig(); renderSpin();
+}
+$("tasks").addEventListener("change", e => {
+  const id = e.target.dataset.task; if (!id) return;
+  const r = rec(kid); r.tasks[id] = e.target.checked;
+  if (id === "movers" && kid === "andy") r.moversStep = e.target.checked ? moversNext() : r.moversStep;
+  save(); renderToday(); if (id === "movers") renderMovers();
+  if (e.target.checked && !rec(kid).spins[id]) { say("Mission complete! You can spin the wheel!"); setTimeout(() => $("reward").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" }), 700); }
+});
+function setKid(k) { kid = k; try { localStorage.setItem("aa-kid", k); } catch (e) {} if (INDEX && !manualSel) { const d = defaultDate(); if (d !== (L && L.date)) { loadLesson(d); return; } } renderAll(); }
+$("k-andy").onclick = () => setKid("andy"); $("k-amy").onclick = () => setKid("amy");
+
+/* ---------- big prize ---------- */
+function renderBig() {
+  const r = rec(kid), s = streak(kid), box = $("bigprize");
+  if (r.big) { box.innerHTML = `<div class="giftbox"><div style="font-size:72px;line-height:1">${BIGPIC[BIG.indexOf(r.big)] || "🎉"}</div><h2>Quà to của ${KIDS[kid]}: ${esc(r.big)}!</h2><p class="note">Phần thưởng cho ${s} ngày học liên tiếp. Ba mẹ nhớ thực hiện nhé.</p></div>`; return; }
+  if (complete(kid, TODAY) && s > 0 && s % 5 === 0) {
+    box.innerHTML = `<div class="giftbox"><h2>${KIDS[kid]} học ${s} ngày liên tiếp!</h2><button class="gift" id="opengift" aria-label="Mở quà">🎁</button><p class="note">Chạm vào hộp quà để mở</p></div>`;
+    $("opengift").onclick = () => { const last = Object.values(days).map(d => d[kid] && d[kid].big).filter(Boolean).pop(); const pool = BIG.filter(b => b !== last); r.big = pool[Math.floor(Math.random() * pool.length)]; save(); say("Wow! A big prize!"); renderToday(); };
+  } else box.innerHTML = "";
+}
+
+/* ---------- spin wheel ---------- */
+const COLORS = ["#2854c5", "#ff8a1f", "#d23d7c", "#178a5d", "#7a4fd6", "#e8b100", "#e2563b"];
+let angle = 0, spinning = false;
+function drawWheel() {
+  const c = $("wheel"), x = c.getContext("2d"), W = c.width, R = W / 2 - 8, n = PRIZES.length, seg = Math.PI * 2 / n;
+  x.clearRect(0, 0, W, W); x.save(); x.translate(W / 2, W / 2); x.rotate(angle);
+  for (let i = 0; i < n; i++) {
+    x.beginPath(); x.moveTo(0, 0); x.arc(0, 0, R, i * seg - Math.PI / 2, (i + 1) * seg - Math.PI / 2); x.closePath(); x.fillStyle = COLORS[i]; x.fill();
+    x.strokeStyle = "#ffffff"; x.lineWidth = 4; x.stroke();
+    x.save(); x.rotate(i * seg + seg / 2 - Math.PI / 2); x.fillStyle = "#ffffff"; x.textAlign = "right"; x.font = "700 30px Fredoka, sans-serif";
+    const parts = PRIZES[i].replace(" phone time", "|phone time").split("|");
+    parts.forEach((p, j) => x.fillText(p, R - 18, 10 + (j - (parts.length - 1) / 2) * 32)); x.restore();
+  }
+  x.beginPath(); x.arc(0, 0, 40, 0, Math.PI * 2); x.fillStyle = "#ffffff"; x.fill(); x.restore();
+}
+function renderSpin() {
+  const r = rec(kid), ok = complete(kid, TODAY);
+  const pend = pending(kid), names = Object.fromEntries(taskList(kid).map(t => [t.id, t.t]));
+  $("spin").disabled = spinning || !pend.length;
+  $("spin").textContent = pend.length > 1 ? `Spin! (${pend.length} spins)` : "Spin!";
+  $("spinnote").textContent = pend.length ? `Well done, ${KIDS[kid]}! You have ${pend.length} spin${pend.length > 1 ? "s" : ""}. Tap "Spin!"` : ok ? `All missions done today. Great job, ${KIDS[kid]}! See you tomorrow!` : `Finish a mission to get 1 spin.`;
+  if (!spinning) $("prize").textContent = "";
+  $("wonlist").innerHTML = Object.entries(r.spins || {}).map(([t, v]) => `<li><b>${esc(v)}</b> <span class="note">for ${esc((names[t] || t).split(":")[0])}</span></li>`).join("");
+  const sb = $("spinbadge"); if (sb) sb.hidden = !pend.length;
+  if (!spinning) drawWheel();
+}
+function pending(k) { const r = rec(k); r.spins = r.spins || {}; if (r.spin) { const first = taskList(k).map(t => t.id).find(id => r.tasks[id] && !r.spins[id]); if (first) { r.spins[first] = r.spin; r.spin = null; } } return taskList(k).map(t => t.id).filter(id => r.tasks[id] && !r.spins[id]); }
+$("spin").onclick = () => {
+  const r = rec(kid), pend = pending(kid); if (!pend.length || spinning) return; const forTask = pend[0];
+  const n = PRIZES.length, seg = Math.PI * 2 / n, pick = Math.floor(Math.random() * n);
+  const T2 = Math.PI * 2, target = -(pick * seg + seg / 2), start = angle, base = start - (((start - target) % T2) + T2) % T2, end = base - T2 * 6;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, dur = reduce ? 300 : 4200, t0 = performance.now();
+  spinning = true; $("spin").disabled = true; $("prize").textContent = "";
+  const step = now => { const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3); angle = start + (end - start) * e; drawWheel();
+    if (p < 1) requestAnimationFrame(step); else { spinning = false; angle = end % (Math.PI * 2); r.spins[forTask] = PRIZES[pick]; save(); say("You got " + PRIZES[pick] + "!"); renderToday(); $("prize").textContent = "You got: " + PRIZES[pick] + "!"; renderHistory(); } };
+  requestAnimationFrame(step);
+};
+
+/* ---------- drag or tap ---------- */
+function dragTap(root, dragSel, onDrop) {
+  let sel = null, st = null, ghost = null;
+  root.addEventListener("pointerdown", e => { const d = e.target.closest(dragSel); if (!d || !root.contains(d) || d.classList.contains("used")) return; st = { d, x: e.clientX, y: e.clientY }; d.setPointerCapture && d.setPointerCapture(e.pointerId); });
+  root.addEventListener("pointermove", e => { if (!st) return; if (!ghost && Math.hypot(e.clientX - st.x, e.clientY - st.y) > 8) { ghost = st.d.cloneNode(true); ghost.classList.add("ghost-drag"); document.body.appendChild(ghost); }
+    if (ghost) { ghost.style.left = e.clientX + "px"; ghost.style.top = e.clientY + "px"; } });
+  const end = e => { if (!st) return; const d = st.d; st = null;
+    if (ghost) { ghost.remove(); ghost = null; const el = document.elementFromPoint(e.clientX, e.clientY); const t = el && el.closest("[data-drop]"); if (t && root.contains(t)) onDrop(d, t); }
+    else { root.querySelectorAll(dragSel + ".sel").forEach(x => x.classList.remove("sel")); if (sel === d) sel = null; else { sel = d; d.classList.add("sel"); if (d.dataset.say) say(d.dataset.say); } } };
+  root.addEventListener("pointerup", end); root.addEventListener("pointercancel", () => { if (ghost) ghost.remove(); ghost = null; st = null; });
+  root.addEventListener("click", e => { const t = e.target.closest("[data-drop]"); if (t && sel && root.contains(t)) { const d = sel; sel = null; d.classList.remove("sel"); onDrop(d, t); } });
+}
+
+/* ---------- games ---------- */
+const W = id => L.words.find(w => w.id === id) || { id, en: id, vi: "", pic: "❓" };
+const pic = p => String(p).trim().startsWith("<svg") ? p : esc(p);
+function gameShell(g, i) {
+  const el = document.createElement("div"); el.className = "game" + (lp().games[i] ? " won" : "");
+  el.innerHTML = `<div class="gh"><div><h3>${esc(g.title)}</h3><p class="note">${esc(g.vi || "")}</p></div><span class="star" aria-hidden="true">⭐</span></div><div class="gb"></div>`;
+  return el;
+}
+function win(el, i, msg) { el.classList.add("won"); lp().games[i] = true; save(); say(msg || "Well done!"); checkEnglish(); }
+const G = {};
+G.findit = (g, el, i) => {
+  const b = el.querySelector(".gb"); const order = shuffle(g.words); let k = 0, ok = 0;
+  b.innerHTML = `<button class="ghost" data-a="start">▶ Bắt đầu nghe</button>`;
+  const round = () => {
+    if (k >= order.length) { b.innerHTML = `<p class="score">Giỏi quá! ${ok}/${order.length} ⭐</p><button class="ghost" data-a="start">Chơi lại</button>`; win(el, i, "Great listening!"); return; }
+    const t = W(order[k]), opts = shuffle([t.id, ...shuffle(g.words.filter(w => w !== t.id)).slice(0, 2)]);
+    b.innerHTML = `<div class="row"><button class="ghost" data-a="again">🔊 Nghe lại</button><span class="note">${k + 1}/${order.length}</span></div><div class="picks">${opts.map(o => `<button class="pick" data-o="${o}" aria-label="${esc(W(o).en)}">${pic(W(o).pic)}</button>`).join("")}</div>`;
+    say("Where is the " + t.en + "?"); let first = true;
+    b.onclick = e => { const a = e.target.closest("[data-a]"); if (a) { if (a.dataset.a === "again") say(t.en); else { k = 0; ok = 0; round(); } return; }
+      const p = e.target.closest(".pick"); if (!p) return;
+      if (p.dataset.o === t.id) { if (first) ok++; p.classList.add("right"); say("Yes! " + t.en); k++; b.onclick = null; setTimeout(round, 1000); }
+      else { first = false; p.classList.remove("no"); void p.offsetWidth; p.classList.add("no"); say("Try again"); } };
+  };
+  b.onclick = e => { if (e.target.closest("[data-a]")) round(); };
+};
+G.bubbles = (g, el, i) => {
+  const b = el.querySelector(".gb"), t = W(g.target);
+  b.innerHTML = `<div class="row"><button class="ghost" data-a="go">▶ Thả bong bóng</button><span class="score" data-s>0/${g.goal}</span></div><div class="pond"></div>`;
+  const pond = b.querySelector(".pond"); let got = 0, timer = null;
+  const spawn = () => { const isT = Math.random() < .45, bb = document.createElement("button"); bb.className = "bub"; bb.dataset.t = isT ? 1 : 0;
+    bb.innerHTML = isT ? pic(t.pic) : esc(g.others[Math.floor(Math.random() * g.others.length)]);
+    bb.style.left = (5 + Math.random() * 70) + "%"; bb.style.animationDuration = (5 + Math.random() * 2.5) + "s";
+    bb.addEventListener("animationend", () => bb.remove()); pond.appendChild(bb); };
+  pond.addEventListener("pointerdown", e => { const bb = e.target.closest(".bub"); if (!bb || bb.classList.contains("pop")) return;
+    if (bb.dataset.t === "1") { bb.classList.add("pop"); setTimeout(() => bb.remove(), 260); got++; b.querySelector("[data-s]").textContent = `${got}/${g.goal}`; say(t.en);
+      if (got >= g.goal) { clearInterval(timer); timer = null; pond.innerHTML = `<p class="score" style="padding:20px;text-align:center">Pop, pop! Giỏi lắm! ⭐</p>`; win(el, i, "Pop pop! Great job!"); } }
+    else { bb.classList.remove("no"); void bb.offsetWidth; bb.classList.add("no"); } });
+  b.querySelector("[data-a]").onclick = () => { got = 0; b.querySelector("[data-s]").textContent = `0/${g.goal}`; pond.innerHTML = ""; clearInterval(timer); say("Pop the " + t.en + "!"); spawn(); timer = setInterval(() => { if (!document.body.contains(pond)) { clearInterval(timer); return; } spawn(); }, 900); };
+};
+G.memory = (g, el, i) => {
+  const b = el.querySelector(".gb");
+  const deal = () => {
+    const cards = shuffle(g.words.flatMap(id => [{ id, f: "pic" }, { id, f: g.mode === "picword" ? "word" : "pic" }]));
+    b.innerHTML = `<div class="mem">${cards.map((c, j) => `<button class="mc" data-id="${c.id}" aria-label="Thẻ ${j + 1}"><span class="back">?</span><span class="face">${c.f === "pic" ? `<span class="e">${pic(W(c.id).pic)}</span>` : esc(W(c.id).en)}</span></button>`).join("")}</div><div class="row"><button class="ghost" data-a="re">Chơi lại</button><span class="note" data-m></span></div>`;
+    let open = [], moves = 0, pairs = 0;
+    b.onclick = e => { if (e.target.closest("[data-a]")) { deal(); return; }
+      const c = e.target.closest(".mc"); if (!c || c.classList.contains("open") || c.classList.contains("got") || open.length === 2) return;
+      c.classList.add("open"); open.push(c);
+      if (open.length === 2) { moves++; b.querySelector("[data-m]").textContent = moves + " lượt";
+        const [a, z] = open;
+        if (a.dataset.id === z.dataset.id) { setTimeout(() => { a.classList.add("got"); z.classList.add("got"); open = []; say(W(a.dataset.id).en); if (++pairs === g.words.length) win(el, i, "You found them all!"); }, 350); }
+        else setTimeout(() => { a.classList.remove("open"); z.classList.remove("open"); open = []; }, 900); } };
+  };
+  deal();
+};
+G.sort = (g, el, i) => {
+  const b = el.querySelector(".gb");
+  const deal = () => {
+    b.innerHTML = `<div class="chips">${shuffle(g.items).map(it => `<span class="chip" data-cat="${it.cat}" data-say="${esc(it.label)}"><span style="font-size:28px">${esc(it.pic)}</span>${kid === "andy" ? esc(it.label) : ""}</span>`).join("")}</div>
+      <div class="baskets">${g.cats.map(c => `<div class="basket" data-drop data-cat="${c.id}"><h4>${esc(c.pic)} ${esc(c.label)}</h4><div class="in"></div></div>`).join("")}</div><div class="row"><button class="ghost" data-a="re">Chơi lại</button></div>`;
+    let left = g.items.length;
+    b.querySelector("[data-a]").onclick = deal;
+    dragTap(b, ".chip", (chip, bk) => { if (chip.dataset.cat === bk.dataset.cat) { chip.classList.add("used"); bk.querySelector(".in").insertAdjacentHTML("beforeend", `<span title="${esc(chip.dataset.say)}">${chip.firstElementChild.textContent}</span>`); say(chip.dataset.say + "!"); if (--left === 0) win(el, i, "Super sorting!"); } else { bk.classList.remove("no"); void bk.offsetWidth; bk.classList.add("no"); say("Hmm, try again"); } });
+  };
+  deal();
+};
+G.tpr = (g, el, i) => {
+  const b = el.querySelector(".gb"); let k = 0;
+  const show = () => { const it = g.items[k]; b.innerHTML = `<div class="tpr"><div class="e">${esc(it.pic)}</div><div class="c">${esc(it.say)}</div><div class="row"><button class="ghost" data-a="say">🔊 Nghe</button><button data-a="next">${k < g.items.length - 1 ? "Next ▶" : "Xong!"}</button></div><span class="note">${k + 1}/${g.items.length}</span></div>`; };
+  show();
+  b.onclick = e => { const a = e.target.closest("[data-a]"); if (!a) return; if (a.dataset.a === "say") say(g.items[k].say); else { if (k < g.items.length - 1) { k++; show(); say(g.items[k].say); } else { win(el, i, "Great moving!"); k = 0; show(); } } };
+};
+G.match = (g, el, i) => {
+  const b = el.querySelector(".gb");
+  const deal = () => {
+    b.innerHTML = `<div class="chips">${shuffle(g.words).map(id => `<span class="chip" data-id="${id}" data-say="${esc(W(id).en)}">${esc(W(id).en)}</span>`).join("")}</div>
+      <div class="targets">${g.words.map(id => `<div class="target" data-drop data-id="${id}"><div class="pic">${pic(W(id).pic)}</div><div class="slot">?</div></div>`).join("")}</div><div class="row"><button class="ghost" data-a="re">Chơi lại</button><span class="score" data-s></span></div>`;
+    let left = g.words.length; b.querySelector("[data-a]").onclick = deal;
+    dragTap(b, ".chip", (chip, t) => { if (t.classList.contains("ok")) return;
+      if (chip.dataset.id === t.dataset.id) { t.classList.add("ok"); t.querySelector(".slot").textContent = W(t.dataset.id).en; chip.classList.add("used"); say(W(t.dataset.id).en); if (--left === 0) { b.querySelector("[data-s]").textContent = "Hoàn thành! ⭐"; win(el, i, "All matched!"); } }
+      else { t.classList.remove("no"); void t.offsetWidth; t.classList.add("no"); } });
+  };
+  deal();
+};
+G.sequence = (g, el, i) => {
+  const b = el.querySelector(".gb");
+  const deal = () => { let k = 0;
+    b.innerHTML = `<div class="seq" data-list></div><p class="note">Chạm bước đầu tiên trước:</p><div class="seq">${shuffle(g.steps.map((s, j) => ({ ...s, j }))).map(s => `<button class="seqbtn" data-j="${s.j}"><span style="font-size:24px">${esc(s.pic)}</span> ${esc(s.t)}</button>`).join("")}</div><div class="row"><button class="ghost" data-a="re">Chơi lại</button></div>`;
+    b.onclick = e => { if (e.target.closest("[data-a]")) { deal(); return; } const btn = e.target.closest(".seqbtn[data-j]"); if (!btn || btn.classList.contains("placed")) return;
+      if (+btn.dataset.j === k) { btn.classList.add("placed"); b.querySelector("[data-list]").insertAdjacentHTML("beforeend", `<button class="seqbtn placed" tabindex="-1"><b>${k + 1}.</b> ${esc(g.steps[k].t)}</button>`); btn.remove(); say(g.steps[k].t); if (++k === g.steps.length) win(el, i, "You know the whole journey!"); }
+      else { btn.classList.remove("no"); void btn.offsetWidth; btn.classList.add("no"); } };
+  };
+  deal();
+};
+G.fill = (g, el, i) => {
+  const b = el.querySelector(".gb");
+  const deal = () => {
+    b.innerHTML = `<div class="chips">${shuffle(g.items.map(x => x.a)).map(a => `<span class="chip" data-a="${esc(a)}" data-say="${esc(a)}">${esc(a)}</span>`).join("")}</div>
+      <div style="display:flex;flex-direction:column;gap:10px">${g.items.map((x, j) => `<div class="fillrow"><span>${j + 1}.</span>${esc(x.s).replace("___", `<span class="blank" data-drop data-ans="${esc(x.a)}">&nbsp;</span>`)}</div>`).join("")}</div><div class="row"><button class="ghost" data-re>Chơi lại</button></div>`;
+    let left = g.items.length; b.querySelector("[data-re]").onclick = deal;
+    dragTap(b, ".chip", (chip, bl) => { if (bl.classList.contains("ok")) return;
+      if (chip.dataset.a === bl.dataset.ans) { bl.classList.add("ok"); bl.textContent = chip.dataset.a; chip.classList.add("used"); say(bl.parentElement.textContent.replace(/^\d+\./, "")); if (--left === 0) win(el, i, "Perfect sentences!"); }
+      else { bl.classList.remove("no"); void bl.offsetWidth; bl.classList.add("no"); } });
+  };
+  deal();
+};
+G.truefalse = (g, el, i) => {
+  const b = el.querySelector(".gb"); let k = 0, ok = 0;
+  const show = () => { if (k >= g.items.length) { b.innerHTML = `<p class="score">${ok}/${g.items.length} đúng ⭐</p><button class="ghost" data-again>Chơi lại</button>`; b.querySelector("[data-again]").onclick = () => { k = 0; ok = 0; show(); }; win(el, i, "Great detective work!"); return; }
+    const it = g.items[k];
+    b.innerHTML = `<div class="tf"><span class="note">${k + 1}/${g.items.length}</span><div class="q">${esc(it.s)}</div><div class="two"><button data-v="1">TRUE ✔</button><button class="ghost" data-v="0">FALSE ✘</button></div><p class="fact" data-why hidden></p><button data-next hidden>Tiếp ▶</button></div>`;
+    say(it.s);
+    b.querySelectorAll("[data-v]").forEach(btn => btn.onclick = () => { const right = (btn.dataset.v === "1") === it.a; if (right) ok++;
+      const w = b.querySelector("[data-why]"); w.hidden = false; w.textContent = (right ? "Correct! " : "Not quite. ") + it.why; say((right ? "Correct! " : "Not quite. ") + it.why);
+      b.querySelectorAll("[data-v]").forEach(x => x.disabled = true); const nx = b.querySelector("[data-next]"); nx.hidden = false; nx.onclick = () => { k++; show(); }; });
+  };
+  show();
+};
+G.spell = (g, el, i) => {
+  const b = el.querySelector(".gb");
+  b.innerHTML = `<div class="spell">${g.words.map(id => { const w = W(id); return `<div class="sp"><div class="pic">${pic(w.pic)}</div><div class="f"><small>${esc(w.vi)} · ${w.en.replace(/[A-Za-z]/g, "_ ").trim()}</small><input type="text" id="sp-${kid}-${id}" data-id="${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Viết từ: ${esc(w.vi)}"></div><button class="say" data-say="${id}" aria-label="Nghe">🔊</button></div>`; }).join("")}</div>
+    <div class="row"><button data-check>Kiểm tra</button><button class="ghost" data-hint>Gợi ý 1 chữ</button><span class="score" data-s></span></div>`;
+  b.onclick = e => { const s = e.target.closest("[data-say]"); if (s) { say(W(s.dataset.say).en, true); return; }
+    if (e.target.closest("[data-hint]")) { const inp = [...b.querySelectorAll("input")].find(x => !x.classList.contains("ok")); if (inp) { const w = W(inp.dataset.id).en; let p = 0; while (p < inp.value.length && inp.value[p].toLowerCase() === w[p].toLowerCase()) p++; inp.value = w.slice(0, p + 1); inp.focus(); } return; }
+    if (e.target.closest("[data-check]")) { let n = 0; b.querySelectorAll("input").forEach(inp => { const ok = inp.value.trim().toLowerCase().replace(/\s+/g, " ") === W(inp.dataset.id).en.toLowerCase(); inp.className = inp.value ? (ok ? "ok" : "bad") : ""; if (ok) n++; });
+      b.querySelector("[data-s]").textContent = n === g.words.length ? `${n}/${n} Perfect spelling! ⭐` : `${n}/${g.words.length} đúng. Nghe 🔊 rồi sửa ô đỏ nhé.`; if (n === g.words.length) win(el, i, "Perfect spelling!"); } };
+};
+
+/* ---------- lesson ---------- */
+function checkEnglish() {
+  const r = rec(kid), P = lp(), gs = L.games[kid] || [];
+  const allGames = gs.every((g, i) => P.games[i]), read = P.show.every(Boolean), revs = dueTopics(kid).every(t => r.rev && r.rev[t.date]);
+  if (allGames && read && !P.done) { P.done = true; save(); renderWeek(); }
+  if (allGames && read && revs && !r.tasks.english) { r.tasks.english = true; save(); renderToday(); say("English mission complete!"); }
+}
+function fillShow(line) { const e = lp().exp; return esc(line).replace("{rest}", `<b>${esc(e.rest) || "___"}</b>`).replace("{after}", `<b>${esc(e.after) || "___"}</b>`); }
+function renderLesson() {
+  const box = $("lesson"), r = rec(kid), P = lp(), words = L.words.filter(w => w.level === "both" || w.level === kid), rd = L.reading[kid];
+  const ytq = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
+  const markRe = new RegExp("\\b(" + words.map(w => w.en.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).sort((a, b) => b.length - a.length).join("|") + ")\\b", "gi");
+  box.innerHTML = `
+  <section>
+    ${L.date > TODAY ? `<p class="banner">Đây là bài của ngày ${L.date.split("-").reverse().slice(0, 2).join("/")} — ${KIDS[kid]} học trước cũng được nhé!</p>` : ""}
+    <div class="sh"><h2>1 · Warm up: xem video</h2><span class="k">${esc(L.strand)}</span></div>
+    <div class="bq"><span class="note">Big question hôm nay</span><b>${esc(L.bigQuestion)}</b><span class="note">${esc(L.bigQuestionVi)}</span></div>
+    <p class="note">${esc(L.video.note)}</p>
+    <div class="row">${L.video.searches.map(s => `<a class="btn ${s.label.includes("Amy") ? "ghost" : ""}" href="${ytq(s.q)}" target="_blank" rel="noopener">▶ ${esc(s.label)}</a>`).join("")}</div>
+    <div class="patterns">${L.patterns[kid].map(p => `<p>${esc(p)} <button class="say" data-speak="${esc(p)}">🔊</button></p>`).join("")}</div>
+  </section>
+  <section>
+    <div class="sh"><h2>2 · New words</h2><span class="k">${words.length} từ cho ${KIDS[kid]}</span></div>
+    <p class="note">Chạm vào thẻ để nghe. Đọc to 3 lần${kid === "amy" ? ", chỉ vào hình và làm động tác" : ", đọc cả câu định nghĩa tiếng Anh"}.</p>
+    <div class="cards">${words.map(w => `<button class="card" data-speak="${esc(w.en + ". " + (kid === "andy" ? w.def : w.ex))}"><div class="pic">${pic(w.pic)}</div><div class="en">${esc(w.en)}</div><div class="vi">${esc(w.vi)}</div>${kid === "andy" ? `<div class="def">${esc(w.def)}</div>` : ""}</button>`).join("")}</div>
+  </section>
+  <section>
+    <div class="sh"><h2>3 · Learn: ${esc(rd.title)}</h2><button class="say" data-speak="${esc(rd.paras.join(" "))}">🔊 Nghe cả bài</button></div>
+    <div class="read"><div>${rd.paras.map(p => `<p>${esc(p).replace(markRe, "<mark>$1</mark>")}</p>`).join("")}</div><div class="diagram">${L.reading.diagram || ""}</div></div>
+    <p class="fact">${esc(rd.fact)}</p>
+    <h3>Think like a scientist</h3>
+    <ol class="think">${L.thinking[kid].map(q => `<li>${esc(q)}</li>`).join("")}</ol>
+  </section>
+  <section>
+    <div class="sh"><h2>4 · Games</h2><span class="k">${(L.games[kid] || []).length} trò chơi cho ${KIDS[kid]}</span></div>
+    <p class="note">Mỗi trò xong được 1 ngôi sao. Xong phần ôn bài cũ, hết trò chơi và đọc thuyết trình 3 lần thì nhiệm vụ English tự đánh dấu.</p>
+    <div id="games" style="display:flex;flex-direction:column;gap:14px"></div>
+  </section>
+  <section>
+    <div class="sh"><h2>5 · Make &amp; explore: ${esc(L.make.title)}</h2><span class="k">${esc(L.make.kind)} · ${esc(L.make.time)}</span></div>
+    <div class="make">
+      <div><h3>Chuẩn bị</h3><ul>${L.make.materials.map(m => `<li>${esc(m)}</li>`).join("")}</ul><p class="note" style="margin-top:10px">${esc(L.make.safety)}</p></div>
+      <div><h3>Các bước</h3><ol>${L.make.steps.map(s => `<li><b>${esc(s.en)}</b><span>${esc(s.vi)}</span></li>`).join("")}</ol></div>
+    </div>
+    <p class="extra">${esc(kid === "andy" ? L.make.andyExtra : L.make.amyExtra)}</p>
+    ${L.make.record ? `<div class="rec"><label for="exp-rest">Lúc nghỉ (15 giây)<input type="number" inputmode="numeric" id="exp-rest" value="${esc(P.exp.rest)}"></label><label for="exp-after">Sau khi nhảy (15 giây)<input type="number" inputmode="numeric" id="exp-after" value="${esc(P.exp.after)}"></label><div class="tbox" style="padding:10px"><span class="timer" id="t15">0:15</span><button id="go15">Bấm giờ 15 giây</button></div></div>
+      <p class="note" id="bpm"></p>` : ""}
+    <div class="patterns">${L.make.phrases.map(p => `<p>${esc(p)} <button class="say" data-speak="${esc(p.replace(/___/g, "blank"))}">🔊</button></p>`).join("")}</div>
+    <div class="ticks"><label><input type="checkbox" id="explore" ${P.explore ? "checked" : ""}>Đã làm thí nghiệm / thủ công</label></div>
+  </section>
+  <section>
+    <div class="sh"><h2>6 · Show and tell</h2><span class="k">${KIDS[kid]}</span></div>
+    <p class="note">Đọc to 3 lần. Lần 3 thử nói không nhìn. Ba mẹ quay video lại nhé.</p>
+    <div class="script" id="script">${L.showtell[kid].map(l => `<p>${fillShow(l)}</p>`).join("")}</div>
+    <div class="row"><button class="ghost" id="sayScript">🔊 Nghe mẫu</button><div class="ticks">${[0, 1, 2].map(j => `<label><input type="checkbox" data-show="${j}" ${P.show[j] ? "checked" : ""}>Lần ${j + 1}</label>`).join("")}</div></div>
+    <p class="note"><b>Buổi sau:</b> ${esc(L.next)}</p>
+  </section>`;
+  const gbox = $("games");
+  (L.games[kid] || []).forEach((g, i) => { const el = gameShell(g, i); gbox.appendChild(el); (G[g.type] || (() => {}))(g, el, i); });
+  box.querySelectorAll("[data-speak]").forEach(b => b.addEventListener("click", () => say(b.dataset.speak)));
+  $("sayScript").onclick = () => say($("script").innerText);
+  box.querySelectorAll("[data-show]").forEach(c => c.onchange = () => { lp().show[+c.dataset.show] = c.checked; save(); checkEnglish(); });
+  $("explore").onchange = e => { lp().explore = e.target.checked; save(); };
+  if (L.make.record) {
+    const upd = () => { const e = lp().exp; $("bpm").textContent = e.rest && e.after ? (kid === "andy" ? `Nhịp tim mỗi phút: lúc nghỉ ${e.rest * 4}, sau khi nhảy ${e.after * 4}. ${+e.after > +e.rest ? "Tim đập nhanh hơn sau khi vận động!" : ""}` : (+e.after > +e.rest ? "After jumping: FAST! 🐆" : "")) : ""; $("script").innerHTML = L.showtell[kid].map(l => `<p>${fillShow(l)}</p>`).join(""); };
+    ["rest", "after"].forEach(k => $("exp-" + k).oninput = ev => { lp().exp[k] = ev.target.value; save(); upd(); });
+    upd();
+    let h = null; $("go15").onclick = () => { if (h) return; let s = 15; $("t15").textContent = "0:15"; say("Start counting!");
+      h = setInterval(() => { s--; $("t15").textContent = "0:" + pad(s); if (s <= 0) { clearInterval(h); h = null; say("Stop! How many?"); } }, 1000); };
+  }
+}
+
+/* ---------- Movers ---------- */
+const BOOKS = [
+  { n: 1, url: "https://online.flipbuilder.com/sdtta/fylj/", tests: [4, 26, 48], sp: [70, 74, 78], total: 79, map: "A" },
+  { n: 2, url: "https://online.flipbuilder.com/sdtta/bily/", tests: [5, 25, 45], sp: [65, 68, 71], total: 74, map: "B" },
+  { n: 3, url: "https://online.flipbuilder.com/sdtta/erpy/", tests: [4, 26, 48], sp: [70, 74, 78], total: 80, map: "A" }];
+const OFF = { A: [[0, 3], [4, 6], [8, 11], [12, 15], [16, 21], [0, 2], [3, 3]], B: [[0, 3], [4, 6], [7, 10], [11, 14], [15, 19], [0, 1], [2, 2]] };
+const MDAY = [
+  { t: "Listening Part 1, 2, 3", sk: "L", p: ["Part 1: nghe và nối tên với người trong tranh", "Part 2: nghe và viết tên / số", "Part 3: nghe và nối hình (chọn chữ cái vào ô)"] },
+  { t: "Listening Part 4, 5", sk: "L", p: ["Part 4: nghe và tick đúng hình", "Part 5: nghe, tô màu và viết"] },
+  { t: "Reading & Writing Part 1, 2", sk: "R", p: ["Part 1: đọc định nghĩa, chọn từ có hình viết vào", "Part 2: đọc hội thoại, chọn câu trả lời A/B/C"] },
+  { t: "Reading & Writing Part 3, 4", sk: "R", p: ["Part 3: đọc truyện, chọn từ điền vào chỗ trống + chọn tên truyện", "Part 4: đọc bài khoa học, chọn từ đúng điền vào"] },
+  { t: "Reading & Writing Part 5, 6", sk: "R", p: ["Part 5: đọc truyện, viết 1–3 từ hoàn thành câu", "Part 6: nhìn tranh, viết câu trả lời và câu tả tranh"] },
+  { t: "Speaking Part 1, 2", sk: "S", p: ["Part 1: tìm 4 điểm khác nhau giữa 2 tranh (\"In this picture… but in this picture…\")", "Part 2: kể chuyện theo 4 tranh"] },
+  { t: "Speaking Part 3 (+ Part 4)", sk: "S", p: ["Part 3: tìm hình khác loại và giải thích vì sao", "Part 4 (ngắn): trả lời câu hỏi về bản thân: \"What do you do after school?\""] }];
+function moversNext() { let m = -1; for (const [d, r] of Object.entries(days)) { if (d >= TODAY) continue; const a = r && r.andy; if (a && a.tasks && a.tasks.movers && typeof a.moversStep === "number") m = Math.max(m, a.moversStep); } return m + 1; }
+function moversToday() { const a = days[TODAY] && days[TODAY].andy; return a && a.tasks && a.tasks.movers && typeof a.moversStep === "number" ? a.moversStep : moversNext(); }
+function moversInfo(step) {
+  const s = step % 63, t = Math.floor(s / 7), d = s % 7, bk = BOOKS[Math.floor(t / 3)], ti = t % 3, o = OFF[bk.map][d];
+  const base = d >= 5 ? bk.sp[ti] : bk.tests[ti]; const a = Math.min(base + o[0], bk.total), z = Math.min(base + o[1], bk.total);
+  return { bk, ti: ti + 1, d, day: MDAY[d], a, z, round: Math.floor(step / 63) + 1 };
+}
+function moversShort() { const m = moversInfo(moversToday()); return `Movers ${m.bk.n} · Test ${m.ti} · ${m.day.t}`; }
+function renderMovers() {
+  const box = $("movers"); if (kid !== "andy") { box.innerHTML = ""; return; }
+  const step = moversToday(), m = moversInfo(step), r = rec("andy"), ytq = "https://www.youtube.com/results?search_query=" + encodeURIComponent(`Cambridge Movers ${m.bk.n} Test ${m.ti} Listening`);
+  box.innerHTML = `<section>
+    <div class="sh"><h2>Giải đề Movers</h2><span class="k">Ngày ${m.d + 1}/7 · Movers ${m.bk.n} Test ${m.ti}</span></div>
+    <div class="week" aria-hidden="true">${[0, 1, 2, 3, 4, 5, 6].map(j => `<span class="${j < m.d ? "on" : j === m.d ? "cur" : ""}"></span>`).join("")}</div>
+    <div class="mov"><div style="display:flex;flex-direction:column;gap:8px"><span class="big">${m.day.t}</span><ul>${m.day.p.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+      <div style="text-align:right"><span class="note">Sách Movers ${m.bk.n}</span><div class="pages">tr. ${m.a}${m.z > m.a ? "–" + m.z : ""}</div></div></div>
+    <div class="row"><a class="btn" href="${m.bk.url}#p=${m.a}" target="_blank" rel="noopener">📖 Mở sách Movers ${m.bk.n}</a>${m.day.sk === "L" ? `<a class="btn ghost" href="${ytq}" target="_blank" rel="noopener">🎧 Tìm audio Listening</a>` : ""}</div>
+    <p class="note">${m.day.sk === "L" ? "Sách online không có audio: bấm \"Tìm audio\" để chọn file nghe đúng Test. Andy ghi đáp án vào vở, ba mẹ chấm." : m.day.sk === "S" ? "Ba mẹ đóng vai giám khảo, hỏi bằng tiếng Anh; con trả lời câu đầy đủ." : "Andy làm vào vở hoặc in trang ra, ba mẹ chấm."} Lật sách đến đúng trang nếu link không tự nhảy trang.</p>
+    <div class="rec"><label for="mv-score">Kết quả (vd 8/10)<input type="text" id="mv-score" value="${esc(r.moversScore)}" placeholder="__/__"></label></div>
+    ${m.round > 1 ? `<p class="note">Vòng ôn thứ ${m.round} (đã làm hết 9 đề).</p>` : ""}
+  </section>`;
+  $("mv-score").oninput = e => { rec("andy").moversScore = e.target.value; save(); };
+}
+
+/* ---------- timers ---------- */
+const TM = [{ id: "ioe", label: "IOE (Andy)", min: 20, kids: ["andy"] }, { id: "chinese", label: "Tiếng Trung (Andy + Amy)", min: 30, kids: ["andy", "amy"] }];
+const tstate = {};
+function renderTimers() {
+  $("timers").innerHTML = TM.map(t => { const s = tstate[t.id] || (tstate[t.id] = { left: t.min * 60, h: null }); return `<div class="tbox"><h3>${t.label}</h3><span class="timer" id="tm-${t.id}">${fmt(s.left)}</span><div class="row"><button data-go="${t.id}">${s.h ? "Tạm dừng" : "Bắt đầu"}</button><button class="ghost" data-rs="${t.id}">Đặt lại</button></div></div>`; }).join("");
+}
+const fmt = s => Math.floor(s / 60) + ":" + pad(s % 60);
+$("timers").addEventListener("click", e => {
+  const g = e.target.closest("[data-go]"), rs = e.target.closest("[data-rs]");
+  if (g) { const t = TM.find(x => x.id === g.dataset.go), s = tstate[t.id];
+    if (s.h) { clearInterval(s.h); s.h = null; g.textContent = "Tiếp tục"; return; }
+    g.textContent = "Tạm dừng"; s.h = setInterval(() => { s.left--; const el = $("tm-" + t.id); if (el) el.textContent = fmt(s.left);
+      if (s.left <= 0) { clearInterval(s.h); s.h = null; s.left = t.min * 60; t.kids.forEach(k => rec(k).tasks[t.id] = true); save(); say("Time is up! Great job!"); renderTimers(); renderToday(); } }, 1000); }
+  if (rs) { const t = TM.find(x => x.id === rs.dataset.rs), s = tstate[t.id]; clearInterval(s.h); s.h = null; s.left = t.min * 60; renderTimers(); }
+});
+
+/* ---------- history ---------- */
+function renderHistory() {
+  const ds = Object.keys(days).sort().reverse().slice(0, 21);
+  const cell = (d, k) => { const x = days[d][k]; if (!x) return "—"; const ids = k === "andy" ? ["english", "ioe", "chinese", "movers"] : ["english", "chinese"]; const n = ids.filter(i => x.tasks && x.tasks[i]).length;
+    const sp = [x.spin, ...Object.values(x.spins || {})].filter(Boolean); return `${n}/${ids.length} nhiệm vụ${sp.length ? " · " + sp.map(esc).join(", ") : ""}${x.big ? " · 🎁 " + esc(x.big) : ""}${k === "andy" && x.moversScore ? " · Movers " + esc(x.moversScore) : ""}`; };
+  $("history").innerHTML = ds.length ? ds.map(d => `<tr><td style="white-space:nowrap">${d.split("-").reverse().slice(0, 2).join("/")}</td><td>${cell(d, "andy")}</td><td>${cell(d, "amy")}</td></tr>`).join("") : `<tr><td colspan="3">Chưa có ngày nào. Hôm nay là ngày đầu tiên!</td></tr>`;
+  if (L) {
+    $("clil").innerHTML = `<h3>Bài hôm nay theo CLIL (4C)</h3><ul><li><b>Content:</b> ${esc(L.clil.content)}</li><li><b>Communication:</b> ${esc(L.clil.communication)}</li><li><b>Cognition:</b> ${esc(L.clil.cognition)}</li><li><b>Culture/Community:</b> ${esc(L.clil.culture)}</li></ul>`;
+    const src = INDEX || L, plan = src.plan || [], log = src.log || [];
+    const upcoming = INDEX ? INDEX.lessons.filter(x => x.date >= TODAY).map(x => `${x.date.split("-").reverse().slice(0, 2).join("/")} · ${x.topic}`) : plan;
+    $("planbox").innerHTML = `<h3>Các bài sắp tới</h3><ol>${upcoming.concat(INDEX ? plan : []).slice(0, 10).map(p => `<li>${esc(p)}</li>`).join("")}</ol>
+      <h3>Lịch ôn tập (spaced repetition)</h3><p class="note">Mỗi bài cũ được ôn lại sau 1, 2, 4, 7, 14, 30, 60 ngày. Bé quên (dưới 60% đúng) thì bài đó quay về ôn sau 1 ngày.</p>
+      <p class="note">Đã học: ${log.map(x => esc(x.topic)).join(" · ")}</p>`;
+  }
+}
+
+function renderSyl() {
+  if (!SYL) return; $("s-syl").hidden = false;
+  const has = new Set(INDEX ? INDEX.lessons.map(x => x.date) : []);
+  const done = SYL.days.filter(x => doneBy("andy", x.date) || doneBy("amy", x.date)).length;
+  const cur = SYL.days.find(x => x.date === TODAY);
+  $("sylsum").textContent = `Lộ trình 100 ngày · đã học ${done}/100`;
+  $("sylbar").style.width = done + "%";
+  $("sylnote").textContent = `${ddmm(SYL.days[0].date)} → ${ddmm(SYL.days[99].date)}. Cứ 10 ngày có 1 ngày ôn tập và trình diễn khoa học. ${cur ? "Hôm nay là ngày " + cur.day + "." : ""} Bài đầy đủ được soạn sẵn từng tuần, chủ đề theo lộ trình này.`;
+  $("syltable").querySelector("tbody").innerHTML = SYL.days.map(x => `<tr${x.date === TODAY ? ' style="background:var(--sun-soft)"' : ""}><td style="white-space:nowrap"><b>${x.day}</b> · ${wd(x.date)} ${ddmm(x.date)}${doneBy("andy", x.date) || doneBy("amy", x.date) ? " ✓" : has.has(x.date) ? "" : ""}</td><td><b>${esc(x.topic)}</b><br><span class="note">${esc(x.topicVi)} · ${esc(x.strand)}</span></td><td>${esc(x.activity)}</td><td class="note">${esc(x.materials)}</td></tr>`).join("");
+}
+function renderAll() { if (!L) return; renderWeek(); renderSyl(); renderToday(); renderReview(); renderLesson(); renderMovers(); renderTimers(); renderHistory(); }
+
+/* ---------- week + spaced repetition ---------- */
+let INDEX = null, BANK = [], SYL = null, manualSel = false;
+const dnum = d => { const [y, m, dd] = d.split("-").map(Number); return Date.UTC(y, m - 1, dd) / 864e5; };
+const ddmm = d => d.split("-").reverse().slice(0, 2).join("/");
+const WD = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
+const wd = d => WD[new Date(dnum(d) * 864e5).getUTCDay()];
+const INTV = [1, 2, 4, 7, 14, 30, 60];
+async function loadJSON(u) { const r = await fetch(u, { cache: "no-store" }); if (!r.ok) throw new Error(u); return r.json(); }
+function defaultDate() {
+  const ds = INDEX.lessons.map(x => x.date).sort();
+  const open = ds.filter(d => d >= TODAY || dnum(TODAY) - dnum(d) <= 1).filter(d => !doneBy(kid, d));
+  if (open.length) return open[0];
+  return ds.includes(TODAY) ? TODAY : (ds.filter(d => d <= TODAY).pop() || ds[0]);
+}
+async function loadLesson(date) {
+  try { L = await loadJSON("lessons/" + date + ".json"); }
+  catch (e) { L = await loadJSON("lesson.json"); }
+  const sd = SYL && SYL.days.find(x => x.date === L.date);
+  $("date").textContent = `${sd ? "Ngày " + sd.day + "/100 · " : ""}${L.dayLabel}${L.date === TODAY ? "" : " · hôm nay " + ddmm(TODAY)} · ${L.strand}`;
+  $("topicline").textContent = `${L.topic} — ${L.topicVi}`;
+  renderAll();
+}
+function renderWeek() {
+  const box = $("weektabs"); if (!INDEX) { box.innerHTML = ""; return; }
+  const ls = INDEX.lessons.filter(x => dnum(x.date) >= dnum(TODAY) - 3 && dnum(x.date) <= dnum(TODAY) + 8);
+  box.innerHTML = ls.map(x => `<button class="wt ${doneBy(kid, x.date) ? "done" : ""}" data-d="${x.date}" aria-pressed="${L && L.date === x.date}"><b>${wd(x.date)} ${ddmm(x.date)}</b><span>${esc(x.topic)}</span></button>`).join("");
+  const cur = box.querySelector('[aria-pressed="true"]'); if (cur) cur.scrollIntoView({ block: "nearest", inline: "center" });
+}
+$("weektabs").addEventListener("click", e => { const b = e.target.closest("[data-d]"); if (!b) return; manualSel = true; loadLesson(b.dataset.d); });
+function lessonToBank(j) {
+  const andy = j.words.filter(w => w.level !== "amy").slice(0, 6).map(w => ({ id: w.id, en: w.en, vi: w.vi, pic: w.pic, level: "andy" }));
+  const amy = j.words.filter(w => w.level !== "andy").slice(0, 4).map(w => ({ id: w.id + "-a", en: w.en, vi: w.vi, pic: w.pic, level: "amy" }));
+  const fill = ((j.games.andy || []).find(g => g.type === "fill") || { items: [] }).items.slice(0, 2).map(x => ({ q: "Complete: " + x.s, a: x.a }));
+  return { date: j.date, topic: j.topic, words: andy.concat(amy), recall: fill, amyq: [{ q: "Show me the " + (amy[0] || andy[0]).en + "!", a: (amy[0] || andy[0]).en }] };
+}
+function srState(k, td) {
+  let stage = 0, last = td;
+  for (const d of Object.keys(days).sort()) { if (d >= TODAY) continue; const x = days[d] && days[d][k]; const rv = x && x.rev && x.rev[td]; if (rv) { stage = rv.ok ? stage + 1 : 0; last = d; } }
+  return { stage, last, due: dnum(last) + INTV[Math.min(stage, INTV.length - 1)] };
+}
+function dueTopics(k) {
+  return BANK.filter(t => t.date < TODAY && t.date !== (L && L.date)).map(t => ({ t, s: srState(k, t.date) }))
+    .filter(x => x.s.due <= dnum(TODAY)).sort((a, b) => { const fa = dnum(TODAY) - dnum(a.s.last) <= 7 ? 0 : 1, fb = dnum(TODAY) - dnum(b.s.last) <= 7 ? 0 : 1; return (fa - fb) || (a.s.due - b.s.due) || a.t.date.localeCompare(b.t.date); }).slice(0, 3).map(x => Object.assign({ st: x.s }, x.t));
+}
+function renderReview() {
+  const box = $("review"), list = dueTopics(kid), r = rec(kid); r.rev = r.rev || {};
+  if (!list.length) { box.innerHTML = BANK.length ? `<section><div class="sh"><h2>0 · Review time</h2><span class="k">Ôn bài cũ</span></div><p class="note">Hôm nay chưa có bài cũ nào đến hạn ôn. Giỏi lắm!</p></section>` : ""; return; }
+  box.innerHTML = `<section><div class="sh"><h2>0 · Review time</h2><span class="k">Ôn ${list.length} bài cũ</span></div>
+    <p class="note">Ôn lại bài cũ theo lịch spaced repetition (sau 1, 2, 4, 7, 14, 30 ngày). ${kid === "andy" ? "Nhìn hình chọn đúng từ, rồi trả lời câu hỏi." : "Nghe và chạm đúng hình, rồi trả lời câu hỏi cùng ba mẹ."}</p>
+    <div class="rvgrid">${list.map((t, i) => `<div class="rv ${r.rev[t.date] ? (r.rev[t.date].ok ? "won" : "weak") : ""}" data-i="${i}"></div>`).join("")}</div></section>`;
+  box.querySelectorAll(".rv").forEach(el => reviewCard(el, list[+el.dataset.i]));
+}
+function reviewCard(el, t) {
+  const r = rec(kid), ws = t.words.filter(w => w.level === kid), qs = shuffle(ws).slice(0, kid === "andy" ? 4 : 3), rq = (kid === "andy" ? t.recall : t.amyq) || [];
+  const head = `<div><h3>${esc(t.topic)}</h3><span class="stage">Học ngày ${ddmm(t.date)} · lần ôn thứ ${t.st.stage + 1}</span></div>`;
+  if (r.rev[t.date]) { const v = r.rev[t.date]; el.innerHTML = head + `<p class="score">${v.ok ? "Great memory! ⭐" : "Chưa nhớ lắm — mai ôn lại nhé."} ${v.s}/${v.n}</p><button class="ghost" data-again>Ôn thêm lần nữa</button>`; el.querySelector("[data-again]").onclick = () => { delete r.rev[t.date]; save(); el.className = "rv"; reviewCard(el, t); }; return; }
+  let k = 0, ok = 0, first = true; const n = qs.length + rq.length;
+  const finish = () => { const res = { ok: ok / n >= 0.6, s: ok, n }; r.rev[t.date] = res; save(); el.classList.add(res.ok ? "won" : "weak"); say(res.ok ? "Great memory!" : "Good try! Let's review again tomorrow."); reviewCard(el, t); checkEnglish(); };
+  const step = () => {
+    if (k < qs.length) {
+      const w = qs[k], others = shuffle(ws.filter(x => x.id !== w.id)).slice(0, 2), opts = shuffle([w, ...others]); first = true;
+      if (kid === "andy") { el.innerHTML = head + `<div class="qpic">${pic(w.pic)}</div><div class="opts">${opts.map(o => `<button class="opt" data-o="${esc(o.id)}">${esc(o.en)}</button>`).join("")}</div><span class="note">${k + 1}/${n}</span>`; }
+      else { el.innerHTML = head + `<button class="ghost" data-say>🔊 Nghe lại</button><div class="picks">${opts.map(o => `<button class="pick" data-o="${esc(o.id)}" aria-label="${esc(o.en)}">${pic(o.pic)}</button>`).join("")}</div><span class="note">${k + 1}/${n}</span>`; say("Where is the " + w.en + "?"); el.querySelector("[data-say]").onclick = () => say(w.en); }
+      el.querySelectorAll("[data-o]").forEach(b => b.onclick = () => {
+        if (b.dataset.o === w.id) { if (first) ok++; b.classList.add("right"); say(w.en); k++; setTimeout(step, 800); el.querySelectorAll("[data-o]").forEach(x => x.onclick = null); }
+        else { first = false; b.classList.remove("no"); void b.offsetWidth; b.classList.add("no"); } });
+      return;
+    }
+    const q = rq[k - qs.length]; if (!q) { finish(); return; }
+    el.innerHTML = head + `<div class="recall"><b>${esc(q.q)}</b><button class="ghost" data-show>Xem đáp án</button><p class="a" hidden>${esc(q.a)}</p><div class="row" data-mark hidden><button data-m="1">Nhớ ✓</button><button class="ghost" data-m="0">Chưa nhớ ✗</button></div></div><span class="note">${k + 1}/${n} · con trả lời trước, ba mẹ bấm xem đáp án</span>`;
+    say(q.q);
+    el.querySelector("[data-show]").onclick = () => { el.querySelector(".a").hidden = false; el.querySelector("[data-mark]").hidden = false; el.querySelector("[data-show]").hidden = true; say(q.a); };
+    el.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { if (b.dataset.m === "1") ok++; k++; step(); });
+  };
+  el.innerHTML = head + `<p class="note">${qs.length} từ + ${rq.length} câu hỏi</p><button data-go>▶ Bắt đầu ôn</button>`;
+  el.querySelector("[data-go]").onclick = step;
+}
+
+/* ---------- boot ---------- */
+(async () => {
+  INDEX = await loadJSON("lessons/index.json").catch(() => null);
+  SYL = await loadJSON("syllabus.json").catch(() => null);
+  BANK = await loadJSON("review.json").then(j => j.topics || []).catch(() => []);
+  if (!window.claude) $("status").textContent = SYNC && SYNC.url ? "Đang đồng bộ tiến trình…" : "Tiến trình lưu trên máy này. Muốn xem trên nhiều máy: bật đồng bộ Google Sheet ở trang Góc học của Amy (hoc.ieltshannah.com/amy, nút ⚙️) trên máy này.";
+  sheetSync(Object.keys(stamps));
+  try { if (INDEX) await loadLesson(defaultDate()); else await loadLesson("none"); }
+  catch (e) { $("date").textContent = "Chưa tải được bài học. Thử tải lại trang."; return; }
+  if (INDEX) {
+    const need = INDEX.lessons.filter(x => x.date < TODAY && !BANK.some(b => b.date === x.date));
+    const got = await Promise.all(need.map(x => loadJSON("lessons/" + x.date + ".json").then(lessonToBank).catch(() => null)));
+    if (got.some(Boolean)) { BANK = BANK.concat(got.filter(Boolean)); renderReview(); }
+  }
+})();
+
+(async () => {
+  try {
+    if (!window.claude || !claude.use) return;
+    const d = await claude.use("db"); if (!d) return;
+    db = d; $("status").textContent = "Đang đồng bộ tiến trình…";
+    const to = setTimeout(() => { $("status").textContent = "Chưa kết nối được nơi lưu; tiến trình tạm lưu trên máy này."; }, 10000);
+    db.collection("days").onSnapshot(snap => {
+      if (!snap.metadata.fromCache) clearTimeout(to);
+      const mine = dirty ? JSON.parse(JSON.stringify(days[TODAY] || {})) : null;
+      snap.docs.forEach(doc => { if (doc.exists) days[doc.id] = JSON.parse(JSON.stringify(doc.data())); });
+      if (mine) { days[TODAY] = mine; save(); }
+      else if (!snap.docs.some(x => x.id === TODAY) && days[TODAY]) save();
+      try { localStorage.setItem("aa-days", JSON.stringify(days)); } catch (e) {}
+      if (!snap.metadata.fromCache) $("status").textContent = "Tiến trình được lưu tự động, mở trên máy nào cũng thấy.";
+      if (L) { renderWeek(); renderToday(); if (!document.activeElement || document.activeElement.id !== "mv-score") renderMovers(); renderHistory(); if (!document.querySelector("#review .recall, #review .opts, #review .picks")) renderReview(); }
+    }, err => { clearTimeout(to); $("status").textContent = "Không đồng bộ được; tiến trình tạm lưu trên máy này."; });
+  } catch (e) {}
+})();
+}
+</script>
+</body>
+</html>

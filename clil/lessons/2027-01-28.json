@@ -1,0 +1,620 @@
+{
+  "date": "2027-01-28",
+  "dayLabel": "Thứ Năm · 28/01/2027",
+  "strand": "Little Doctor",
+  "topic": "Road safety",
+  "topicVi": "An toàn giao thông",
+  "session": "1 buổi",
+  "bigQuestion": "How do we stay safe on the road?",
+  "bigQuestionVi": "Làm sao để chúng ta an toàn khi đi trên đường?",
+  "clil": {
+    "content": "An toàn giao thông giúp bảo vệ cơ thể khỏi chấn thương. Đèn giao thông (traffic light): đỏ = dừng lại, vàng = chuẩn bị dừng, xanh = được đi (nhưng vẫn phải nhìn). Ở Việt Nam xe chạy bên phải, nên khi qua đường: dừng ở mép vỉa hè (pavement), nhìn trái – nhìn phải – nhìn trái lần nữa, đi trên vạch kẻ đường (crossing), nắm tay người lớn, đi chứ không chạy. Ngồi xe máy, xe đạp phải đội mũ bảo hiểm (helmet) cài quai; đi ô tô phải thắt dây an toàn (seatbelt), trẻ nhỏ ngồi ghế sau. Người lái xe (driver) bật đèn xi nhan (signal) để báo trước khi rẽ.",
+    "communication": "When the light is red, we stop. / We wear a helmet because it keeps our head safe. / Walking on the pavement is safer than walking on the road.",
+    "cognition": "Phân loại hành động an toàn / nguy hiểm; sắp xếp các bước qua đường; so sánh đi bộ trên vỉa hè và dưới lòng đường; bấm giờ và tính thời gian một vòng đèn; giải thích vì sao mũ bảo hiểm bảo vệ đầu và não (góc 'Little Doctor').",
+    "culture": "Việt Nam có rất nhiều xe máy: luật yêu cầu người ngồi trên xe máy, xe đạp điện đội mũ bảo hiểm cài quai đúng cách – trẻ em nên có mũ vừa cỡ đầu mình. Ở trường có tiết 'An toàn giao thông', các chú cảnh sát giao thông đến hướng dẫn. Nhiều vỉa hè có xe đậu, hàng quán nên càng phải nắm tay người lớn khi đi bộ. Bác sĩ cấp cứu luôn nhắc: đội mũ bảo hiểm đúng cách giúp giảm rất nhiều chấn thương đầu."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What does the red light mean?\" / \"Why do we wear a helmet?\" Lưu ý: video nước ngoài có thể dạy 'look right first' (xe chạy bên trái) – ở Việt Nam ta nhìn TRÁI trước. Với Amy: hát bài đèn giao thông, đứng im khi nghe 'red'.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Road safety",
+        "q": "Dr Binocs road safety for kids"
+      },
+      {
+        "label": "Peekaboo Kidz: Road safety rules",
+        "q": "Peekaboo Kidz road safety rules for kids"
+      },
+      {
+        "label": "Crossing the road: Stop, look, listen",
+        "q": "how to cross the road safely for kids stop look listen"
+      },
+      {
+        "label": "Bài hát đèn giao thông (cho Amy)",
+        "q": "traffic light song for kids red yellow green"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When the light is red, the cars stop.",
+      "We wear a helmet because it keeps our head safe.",
+      "The pavement is safer than the road."
+    ],
+    "amy": [
+      "Red – stop!",
+      "Green – go!",
+      "My helmet!"
+    ]
+  },
+  "words": [
+    {
+      "id": "road",
+      "en": "road",
+      "vi": "đường, lòng đường",
+      "pic": "🛣️",
+      "level": "andy",
+      "ex": "Never play on the road.",
+      "def": "The place where cars, buses and motorbikes go."
+    },
+    {
+      "id": "trafficlight",
+      "en": "traffic light",
+      "vi": "đèn giao thông",
+      "pic": "🚦",
+      "level": "andy",
+      "ex": "The traffic light is red, so we stop.",
+      "def": "Lights that tell cars and people when to stop and go."
+    },
+    {
+      "id": "crossing",
+      "en": "crossing",
+      "vi": "vạch kẻ đường cho người đi bộ",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"10\" width=\"60\" height=\"44\" fill=\"#475569\"/><rect x=\"14\" y=\"14\" width=\"36\" height=\"5\" fill=\"#ffffff\"/><rect x=\"14\" y=\"23\" width=\"36\" height=\"5\" fill=\"#ffffff\"/><rect x=\"14\" y=\"32\" width=\"36\" height=\"5\" fill=\"#ffffff\"/><rect x=\"14\" y=\"41\" width=\"36\" height=\"5\" fill=\"#ffffff\"/></svg>",
+      "level": "andy",
+      "ex": "We walk across the road at the crossing.",
+      "def": "A safe place with white lines where people walk across the road."
+    },
+    {
+      "id": "pavement",
+      "en": "pavement",
+      "vi": "vỉa hè",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"40\" width=\"60\" height=\"22\" fill=\"#475569\"/><rect x=\"2\" y=\"30\" width=\"60\" height=\"10\" fill=\"#d6d3d1\"/><path d=\"M14 30 v10 M28 30 v10 M42 30 v10 M56 30 v10\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"8\" r=\"4\" fill=\"#fcd9b6\"/><path d=\"M24 12 v10 M24 22 l-4 8 M24 22 l4 8 M24 15 l-5 5 M24 15 l5 5\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "Walk on the pavement, not on the road.",
+      "def": "The path at the side of the road for people to walk on."
+    },
+    {
+      "id": "helmet",
+      "en": "helmet",
+      "vi": "mũ bảo hiểm",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M10 40 C10 18 54 18 54 40 Z\" fill=\"#ef4444\"/><rect x=\"8\" y=\"38\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#b91c1c\"/><path d=\"M30 24 C40 22 48 28 50 36 L36 36 Z\" fill=\"#bfdbfe\"/><path d=\"M20 44 Q32 58 44 44\" stroke=\"#111827\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+      "level": "both",
+      "ex": "I wear my helmet on the motorbike.",
+      "def": "A hard hat that keeps your head safe."
+    },
+    {
+      "id": "seatbelt",
+      "en": "seatbelt",
+      "vi": "dây an toàn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"14\" y=\"6\" width=\"36\" height=\"54\" rx=\"8\" fill=\"#64748b\"/><circle cx=\"32\" cy=\"18\" r=\"7\" fill=\"#fcd9b6\"/><rect x=\"22\" y=\"26\" width=\"20\" height=\"22\" rx=\"4\" fill=\"#22c55e\"/><path d=\"M20 24 L44 52\" stroke=\"#f59e0b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M18 46 H46\" stroke=\"#f59e0b\" stroke-width=\"5\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"48\" width=\"8\" height=\"6\" fill=\"#111827\"/></svg>",
+      "level": "andy",
+      "ex": "Put on your seatbelt before the car goes.",
+      "def": "A strong belt in a car that holds you safely in your seat."
+    },
+    {
+      "id": "look",
+      "en": "look",
+      "vi": "nhìn",
+      "pic": "👀",
+      "level": "andy",
+      "ex": "Look left, look right, then look left again.",
+      "def": "Use your eyes to see."
+    },
+    {
+      "id": "careful",
+      "en": "careful",
+      "vi": "cẩn thận",
+      "pic": "⚠️",
+      "level": "andy",
+      "ex": "Be careful when you cross the road.",
+      "def": "Thinking about danger so that nobody gets hurt."
+    },
+    {
+      "id": "driver",
+      "en": "driver",
+      "vi": "người lái xe, tài xế",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"16\" r=\"9\" fill=\"#fcd9b6\"/><path d=\"M23 14 Q32 4 41 14 Z\" fill=\"#78350f\"/><rect x=\"20\" y=\"26\" width=\"24\" height=\"18\" rx=\"5\" fill=\"#2563eb\"/><circle cx=\"32\" cy=\"46\" r=\"13\" fill=\"none\" stroke=\"#111827\" stroke-width=\"4\"/><circle cx=\"32\" cy=\"46\" r=\"3\" fill=\"#111827\"/><path d=\"M19 46 H45\" stroke=\"#111827\" stroke-width=\"3\"/></svg>",
+      "level": "andy",
+      "ex": "The driver stops at the red light.",
+      "def": "A person who drives a car, bus or motorbike."
+    },
+    {
+      "id": "signal",
+      "en": "signal",
+      "vi": "đèn xi nhan, tín hiệu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M16 24 L22 12 H42 L48 24 Z\" fill=\"#93c5fd\"/><rect x=\"8\" y=\"24\" width=\"48\" height=\"22\" rx=\"6\" fill=\"#3b82f6\"/><rect x=\"10\" y=\"30\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#f97316\"/><rect x=\"44\" y=\"30\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#fecaca\"/><rect x=\"12\" y=\"46\" width=\"8\" height=\"8\" fill=\"#111827\"/><rect x=\"44\" y=\"46\" width=\"8\" height=\"8\" fill=\"#111827\"/><path d=\"M6 26 L1 22 M5 34 H0 M6 42 L1 46\" stroke=\"#f97316\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "The driver uses a signal before turning left.",
+      "def": "A light or sign that tells people what you will do next."
+    },
+    {
+      "id": "motorbike",
+      "en": "motorbike",
+      "vi": "xe máy",
+      "pic": "🏍️",
+      "level": "andy",
+      "ex": "Always wear a helmet on a motorbike.",
+      "def": "It has two wheels and an engine. Many people ride them in Vietnam."
+    },
+    {
+      "id": "car",
+      "en": "car",
+      "vi": "xe ô tô",
+      "pic": "🚗",
+      "level": "amy",
+      "ex": "Beep, beep! A car!",
+      "def": "It has four wheels. We ride in it."
+    },
+    {
+      "id": "bus",
+      "en": "bus",
+      "vi": "xe buýt",
+      "pic": "🚌",
+      "level": "amy",
+      "ex": "The bus is big.",
+      "def": "A big vehicle. Lots of people ride in it."
+    },
+    {
+      "id": "red",
+      "en": "red",
+      "vi": "màu đỏ",
+      "pic": "🔴",
+      "level": "amy",
+      "ex": "Red means stop!",
+      "def": "The colour of the stop light."
+    },
+    {
+      "id": "green",
+      "en": "green",
+      "vi": "màu xanh lá",
+      "pic": "🟢",
+      "level": "amy",
+      "ex": "Green means go!",
+      "def": "The colour of the go light."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Safe on the road",
+      "paras": [
+        "Roads are busy with cars, buses and motorbikes, so we must be careful.",
+        "Always walk on the pavement. Cross the road at a crossing and hold a grown-up's hand.",
+        "When the traffic light is red, cars stop. Before you cross, look left, look right and look left again.",
+        "On a motorbike, wear a helmet. In a car, put on your seatbelt. A good driver uses a signal before turning."
+      ],
+      "fact": "Doctor fact: Your skull protects your brain, and a helmet protects your skull. Wearing a helmet makes a bad head injury much less likely."
+    },
+    "amy": {
+      "title": "Stop and go",
+      "paras": [
+        "Red – stop!",
+        "Green – go!",
+        "I hold Mummy's hand.",
+        "I wear my helmet."
+      ],
+      "fact": "Mỗi lần ra đường, cho Amy tự đội mũ bảo hiểm và nói \"My helmet!\"; khi thấy đèn đỏ, hỏi con \"Red – stop or go?\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Traffic light meanings, steps to cross the road, and a road with pavement and crossing\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f8fafc\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">Stay safe on the road</text><rect x=\"45\" y=\"148\" width=\"8\" height=\"12\" fill=\"#374151\"/><rect x=\"30\" y=\"34\" width=\"38\" height=\"114\" rx=\"8\" fill=\"#1f2937\"/><circle cx=\"49\" cy=\"56\" r=\"13\" fill=\"#ef4444\"/><circle cx=\"49\" cy=\"91\" r=\"13\" fill=\"#facc15\"/><circle cx=\"49\" cy=\"126\" r=\"13\" fill=\"#22c55e\"/><text x=\"76\" y=\"60\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">STOP</text><text x=\"76\" y=\"95\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#a16207\">get ready to stop</text><text x=\"76\" y=\"130\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#15803d\">GO – look first!</text><text x=\"200\" y=\"52\" text-anchor=\"start\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0f172a\">Before you cross:</text><text x=\"200\" y=\"70\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">1. Stop on the pavement.</text><text x=\"200\" y=\"86\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">2. Hold a grown-up's hand.</text><text x=\"200\" y=\"102\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">3. Look left, right, left.</text><text x=\"200\" y=\"118\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">4. Walk, don't run!</text><rect x=\"20\" y=\"160\" width=\"230\" height=\"10\" fill=\"#d6d3d1\"/><rect x=\"20\" y=\"170\" width=\"230\" height=\"36\" fill=\"#475569\"/><rect x=\"20\" y=\"206\" width=\"230\" height=\"10\" fill=\"#d6d3d1\"/><rect x=\"120\" y=\"174\" width=\"40\" height=\"4\" fill=\"#ffffff\"/><rect x=\"120\" y=\"182\" width=\"40\" height=\"4\" fill=\"#ffffff\"/><rect x=\"120\" y=\"190\" width=\"40\" height=\"4\" fill=\"#ffffff\"/><rect x=\"120\" y=\"198\" width=\"40\" height=\"4\" fill=\"#ffffff\"/><rect x=\"34\" y=\"178\" width=\"34\" height=\"14\" rx=\"3\" fill=\"#ef4444\"/><circle cx=\"42\" cy=\"193\" r=\"4\" fill=\"#111827\"/><circle cx=\"60\" cy=\"193\" r=\"4\" fill=\"#111827\"/><circle cx=\"140\" cy=\"140\" r=\"5\" fill=\"#fcd9b6\"/><path d=\"M140 145 v8 M140 153 l-4 7 M140 153 l4 7 M140 148 l-5 4 M140 148 l5 4\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"258\" y=\"168\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#44403c\">pavement</text><text x=\"258\" y=\"191\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">road</text><text x=\"258\" y=\"214\" text-anchor=\"start\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#44403c\">pavement</text><text x=\"140\" y=\"227\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#334155\">crossing</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: the light for the cars just turned yellow. What will the cars do next? Is it safe to start walking now?",
+      "Compare: which is safer – walking on the pavement or walking on the road? Why?",
+      "Explain: why must we wear a helmet on a motorbike, even for a short trip? Because …"
+    ],
+    "amy": [
+      "Red light! Stop or go?",
+      "Where is your helmet? Put it on!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "car",
+          "bus",
+          "helmet",
+          "red",
+          "green"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the helmets!",
+        "vi": "Chạm vỡ bong bóng có mũ bảo hiểm",
+        "target": "helmet",
+        "others": [
+          "🚗",
+          "🚌",
+          "🔴",
+          "🟢",
+          "🚲"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "car",
+          "bus",
+          "helmet",
+          "red"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Red or green?",
+        "vi": "Kéo hình vào giỏ MÀU ĐỎ hoặc MÀU XANH",
+        "cats": [
+          {
+            "id": "red",
+            "label": "red",
+            "pic": "🔴"
+          },
+          {
+            "id": "green",
+            "label": "green",
+            "pic": "🟢"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍎",
+            "label": "apple",
+            "cat": "red"
+          },
+          {
+            "pic": "🍓",
+            "label": "strawberry",
+            "cat": "red"
+          },
+          {
+            "pic": "🚒",
+            "label": "fire engine",
+            "cat": "red"
+          },
+          {
+            "pic": "🥦",
+            "label": "broccoli",
+            "cat": "green"
+          },
+          {
+            "pic": "🐸",
+            "label": "frog",
+            "cat": "green"
+          },
+          {
+            "pic": "🌳",
+            "label": "tree",
+            "cat": "green"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Traffic light game",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🔴",
+            "say": "Red light – stop! Freeze!"
+          },
+          {
+            "pic": "🟢",
+            "say": "Green light – walk, walk, walk!"
+          },
+          {
+            "pic": "🟡",
+            "say": "Yellow light – slow, slow …"
+          },
+          {
+            "pic": "⛑️",
+            "say": "Put on your helmet!"
+          },
+          {
+            "pic": "👀",
+            "say": "Look left, look right!"
+          },
+          {
+            "pic": "🤝",
+            "say": "Hold my hand!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "road",
+          "trafficlight",
+          "crossing",
+          "pavement",
+          "helmet",
+          "seatbelt",
+          "look",
+          "careful",
+          "driver",
+          "signal",
+          "motorbike"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Cross the road safely",
+        "vi": "Chạm theo đúng thứ tự các bước qua đường",
+        "steps": [
+          {
+            "pic": "🚶",
+            "t": "Walk to the crossing on the pavement."
+          },
+          {
+            "pic": "✋",
+            "t": "Stop at the edge of the pavement."
+          },
+          {
+            "pic": "🤝",
+            "t": "Hold a grown-up's hand."
+          },
+          {
+            "pic": "🚦",
+            "t": "Wait for the green light for people."
+          },
+          {
+            "pic": "👀",
+            "t": "Look left, look right and look left again."
+          },
+          {
+            "pic": "➡️",
+            "t": "Walk across – don't run!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Walk on the ___ , not on the road.",
+            "a": "pavement"
+          },
+          {
+            "s": "Cross the road at the ___ .",
+            "a": "crossing"
+          },
+          {
+            "s": "Wear a ___ on a motorbike.",
+            "a": "helmet"
+          },
+          {
+            "s": "Put on your ___ in the car.",
+            "a": "seatbelt"
+          },
+          {
+            "s": "___ left, look right, then look left again.",
+            "a": "look"
+          },
+          {
+            "s": "The ___ stops the car at the red light.",
+            "a": "driver"
+          },
+          {
+            "s": "Be ___ when you cross the road.",
+            "a": "careful"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Safety check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "A red light means stop.",
+            "a": true,
+            "why": "When the light is red, cars and people stop."
+          },
+          {
+            "s": "It is OK to play football on the road.",
+            "a": false,
+            "why": "Roads are for cars. Play in a park or a yard."
+          },
+          {
+            "s": "In Vietnam, cars drive on the right, so we look left first.",
+            "a": true,
+            "why": "The nearest cars come from the left."
+          },
+          {
+            "s": "You only need a helmet for long trips.",
+            "a": false,
+            "why": "Wear a helmet on every trip, even a short one."
+          },
+          {
+            "s": "Children should sit in the back seat with a seatbelt.",
+            "a": true,
+            "why": "The back seat is safer for children."
+          },
+          {
+            "s": "A yellow light means go faster.",
+            "a": false,
+            "why": "Yellow means get ready to stop."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Safe or not safe?",
+        "vi": "Hành động này an toàn hay nguy hiểm?",
+        "cats": [
+          {
+            "id": "safe",
+            "label": "safe",
+            "pic": "✅"
+          },
+          {
+            "id": "danger",
+            "label": "not safe",
+            "pic": "❌"
+          }
+        ],
+        "items": [
+          {
+            "pic": "⛑️",
+            "label": "wearing a helmet",
+            "cat": "safe"
+          },
+          {
+            "pic": "🤝",
+            "label": "holding a grown-up's hand",
+            "cat": "safe"
+          },
+          {
+            "pic": "🚶",
+            "label": "walking on the pavement",
+            "cat": "safe"
+          },
+          {
+            "pic": "🚗",
+            "label": "putting on a seatbelt",
+            "cat": "safe"
+          },
+          {
+            "pic": "🏃",
+            "label": "running across the road",
+            "cat": "danger"
+          },
+          {
+            "pic": "⚽",
+            "label": "playing ball on the road",
+            "cat": "danger"
+          },
+          {
+            "pic": "🔴",
+            "label": "crossing at a red light",
+            "cat": "danger"
+          },
+          {
+            "pic": "🏍️",
+            "label": "riding without a helmet",
+            "cat": "danger"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "trafficlight",
+          "crossing",
+          "helmet",
+          "seatbelt",
+          "driver",
+          "motorbike"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "road",
+          "look",
+          "helmet",
+          "careful",
+          "driver",
+          "signal",
+          "pavement",
+          "crossing"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Cardboard traffic light game",
+    "kind": "Làm thủ công",
+    "time": "30 phút",
+    "materials": [
+      "1 hộp giấy dài (hộp kem đánh răng to, hộp bánh hoặc hộp sữa)",
+      "Giấy màu đỏ, vàng, xanh lá (nếu có giấy bóng kính màu thì đèn sáng đẹp hơn)",
+      "Giấy đen hoặc bút lông đen",
+      "1 đèn pin nhỏ (hoặc đèn điện thoại)",
+      "Keo dán, băng keo, kéo",
+      "Đồng hồ hoặc điện thoại để bấm giờ, giấy và bút ghi kết quả"
+    ],
+    "steps": [
+      {
+        "en": "Cover the box with black paper or colour it black.",
+        "vi": "Bọc hộp bằng giấy đen hoặc tô đen."
+      },
+      {
+        "en": "Draw three circles in a line. Ask a grown-up to cut them out.",
+        "vi": "Vẽ 3 hình tròn thẳng hàng, nhờ ba mẹ khoét lỗ."
+      },
+      {
+        "en": "Glue red at the top, yellow in the middle and green at the bottom, from inside the box.",
+        "vi": "Dán màu đỏ ở trên, vàng ở giữa, xanh ở dưới (dán từ bên trong hộp)."
+      },
+      {
+        "en": "Shine the torch inside the box behind one colour to turn on that light.",
+        "vi": "Chiếu đèn pin từ bên trong vào sau từng màu để 'bật đèn'."
+      },
+      {
+        "en": "Play 'red-yellow-green': red – stop, yellow – slow down, green – walk. Then swap jobs.",
+        "vi": "Chơi 'đỏ – vàng – xanh': đỏ đứng im, vàng đi chậm, xanh đi bộ. Rồi đổi vai người điều khiển đèn."
+      }
+    ],
+    "andyExtra": "Andy làm 'kỹ sư điều khiển đèn': chọn thời gian cho mỗi màu (ví dụ đỏ 10 giây, xanh 8 giây, vàng 3 giây), bấm giờ và ghi bảng; tính một vòng đèn mất bao nhiêu giây. Khi đi đường cùng ba mẹ, đếm số giây của đèn đỏ thật ở một ngã tư và so sánh với đèn của con: đèn nào lâu hơn, lâu hơn bao nhiêu giây?",
+    "amyExtra": "Amy: dán giấy màu và nói tên màu \"red, yellow, green\"; đội mũ bảo hiểm, đi bộ quanh nhà theo đèn của anh: đỏ thì đứng im, xanh thì đi.",
+    "phrases": [
+      "When the light is ___ , we stop.",
+      "The red light is on for ___ seconds.",
+      "We wear a helmet because ___ ."
+    ],
+    "safety": "Ba mẹ khoét lỗ bằng dao rọc giấy – trẻ không dùng dao. Chơi trò đèn giao thông trong nhà hoặc trong sân, tuyệt đối không chơi gần lòng đường. Khi quan sát đèn thật ngoài đường, luôn nắm tay người lớn và đứng trên vỉa hè. Không chiếu đèn pin thẳng vào mắt.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about road safety.",
+      "Roads are busy, so we must be careful.",
+      "When the traffic light is red, we stop, and when it is green, we can go.",
+      "Before I cross, I look left, look right and look left again.",
+      "I always walk on the pavement and cross at the crossing.",
+      "I wear a helmet on a motorbike because it keeps my head and brain safe.",
+      "In the car, I put on my seatbelt.",
+      "I made a cardboard traffic light with a torch, and we played 'red-yellow-green'.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about traffic lights.",
+      "Red – stop!",
+      "Green – go!",
+      "I wear my helmet.",
+      "Thank you!"
+    ]
+  },
+  "next": "Bees and pollination (Nature Lab) — thí nghiệm 'thụ phấn' bằng bánh snack phô mai",
+  "plan": [],
+  "log": []
+}

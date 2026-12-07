@@ -1,0 +1,629 @@
+{
+  "date": "2027-02-05",
+  "dayLabel": "Thứ Sáu · 05/02/2027",
+  "strand": "Review & Science Show",
+  "topic": "Review day 6: Science show",
+  "topicVi": "Ngày ôn tập 6: Trình diễn khoa học",
+  "session": "1 buổi",
+  "bigQuestion": "What was your favourite discovery this time?",
+  "bigQuestionVi": "Phát hiện nào con thích nhất trong đợt học vừa rồi?",
+  "clil": {
+    "content": "Ôn lại 9 chủ đề (27/01–04/02). Nature Lab: vòng đời ếch (trứng → nòng nọc → ếch con → ếch); ong và thụ phấn (ong mang phấn hoa từ hoa này sang hoa khác, uống mật hoa làm mật ong); chim (lông vũ giữ ấm và giúp bay, mỏ có hình dạng hợp với thức ăn); chuỗi thức ăn (mặt trời → cây → động vật ăn cỏ → động vật săn mồi); côn trùng (6 chân, 3 phần cơ thể). Little Doctor: an toàn giao thông (đội mũ bảo hiểm, thắt dây an toàn, sang đường ở vạch); bệnh viện (bác sĩ, y tá, bệnh nhân); gọi cấp cứu 115 (bình tĩnh, nói rõ địa chỉ); thuốc chỉ uống khi người lớn đưa.",
+    "communication": "My favourite experiment was … because … / A tadpole has a tail, but a frog has legs. / When there is an emergency, we call 115 and stay calm.",
+    "cognition": "Nhớ lại và chọn thí nghiệm yêu thích, giải thích lý do chọn; trình bày theo thứ tự (dụng cụ – các bước – kết quả); phân loại từ theo chủ đề (Nature Lab / Little Doctor); đúng/sai tổng hợp nhiều chủ đề; so sánh trước và sau (nòng nọc – ếch, hạt phấn – quả).",
+    "culture": "Buổi \"Science Show\" trong gia đình: ông bà, ba mẹ là khán giả, con làm nhà khoa học nhỏ trình bày như ở hội chợ khoa học của trường. Kết nối với đời sống Việt Nam: số 115 gọi cấp cứu, đội mũ bảo hiểm khi đi xe máy, ong ở vườn nhãn, vải cho mật ong."
+  },
+  "video": {
+    "note": "Ngày ôn tập: ba mẹ cho con chọn 1 chủ đề yêu thích, bấm ô tìm kiếm và chọn 1 video 3–6 phút. Lần 2 dừng lại hỏi: \"What can you remember about this?\" / \"What is the same and what is different?\" Với Amy: hát bài vận động và làm động tác theo.",
+    "searches": [
+      {
+        "label": "Ôn lại: Frog life cycle",
+        "q": "frog life cycle for kids Peekaboo Kidz"
+      },
+      {
+        "label": "Ôn lại: Bees and pollination",
+        "q": "SciShow Kids bees pollination"
+      },
+      {
+        "label": "Ôn lại: Food chains",
+        "q": "Crash Course Kids food chains"
+      },
+      {
+        "label": "Bài hát ôn tập (cho Amy)",
+        "q": "five little speckled frogs song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "My favourite experiment was the beak challenge because the chopsticks were the hardest tool.",
+      "A tadpole has a tail, but a frog has legs.",
+      "When there is an emergency, we call 115 and stay calm."
+    ],
+    "amy": [
+      "Ribbit! A frog!",
+      "Buzz! A bee!",
+      "Nee-naw! Ambulance!"
+    ]
+  },
+  "words": [
+    {
+      "id": "tadpole",
+      "en": "tadpole",
+      "vi": "nòng nọc",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"22\" cy=\"32\" rx=\"13\" ry=\"11\" fill=\"#1f2937\"/><path d=\"M33 32 Q46 22 58 34 Q46 40 33 34 Z\" fill=\"#475569\"/><circle cx=\"17\" cy=\"28\" r=\"3\" fill=\"#ffffff\"/><circle cx=\"17\" cy=\"28\" r=\"1.5\" fill=\"#1f2937\"/></svg>",
+      "level": "andy",
+      "def": "A baby frog. It lives in water and has a tail.",
+      "ex": "The tadpole swims with its tail."
+    },
+    {
+      "id": "helmet",
+      "en": "helmet",
+      "vi": "mũ bảo hiểm",
+      "pic": "⛑️",
+      "level": "andy",
+      "def": "A hard hat that keeps your head safe on a bike or motorbike.",
+      "ex": "I always wear a helmet on the motorbike."
+    },
+    {
+      "id": "pollen",
+      "en": "pollen",
+      "vi": "phấn hoa",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"10\" fill=\"#f59e0b\"/><circle cx=\"18\" cy=\"22\" r=\"5\" fill=\"#facc15\"/><circle cx=\"46\" cy=\"20\" r=\"4\" fill=\"#facc15\"/><circle cx=\"48\" cy=\"44\" r=\"5\" fill=\"#facc15\"/><circle cx=\"16\" cy=\"46\" r=\"4\" fill=\"#facc15\"/><circle cx=\"32\" cy=\"12\" r=\"3\" fill=\"#facc15\"/><circle cx=\"32\" cy=\"54\" r=\"3\" fill=\"#facc15\"/></svg>",
+      "level": "andy",
+      "def": "Yellow powder in a flower. Bees carry it from flower to flower.",
+      "ex": "The bee has pollen on its legs."
+    },
+    {
+      "id": "nectar",
+      "en": "nectar",
+      "vi": "mật hoa",
+      "pic": "🌺",
+      "level": "andy",
+      "def": "A sweet juice inside flowers. Bees drink it to make honey.",
+      "ex": "Bees drink nectar from flowers."
+    },
+    {
+      "id": "bee",
+      "en": "bee",
+      "vi": "con ong",
+      "pic": "🐝",
+      "level": "both",
+      "def": "A yellow and black insect. It makes honey and carries pollen.",
+      "ex": "The bee is on the flower."
+    },
+    {
+      "id": "hospital",
+      "en": "hospital",
+      "vi": "bệnh viện",
+      "pic": "🏥",
+      "level": "andy",
+      "def": "A big building where doctors and nurses look after sick people.",
+      "ex": "My grandma went to the hospital for a check-up."
+    },
+    {
+      "id": "beak",
+      "en": "beak",
+      "vi": "mỏ chim",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"24\" cy=\"32\" r=\"16\" fill=\"#60a5fa\"/><path d=\"M38 26 L60 32 L38 38 Z\" fill=\"#f59e0b\"/><circle cx=\"26\" cy=\"27\" r=\"3\" fill=\"#1f2937\"/></svg>",
+      "level": "andy",
+      "def": "The hard mouth of a bird. Birds use it to eat.",
+      "ex": "A bird uses its beak to pick up seeds."
+    },
+    {
+      "id": "feather",
+      "en": "feather",
+      "vi": "lông vũ",
+      "pic": "🪶",
+      "level": "andy",
+      "def": "Birds' bodies are covered with these soft light parts.",
+      "ex": "Feathers keep the bird warm."
+    },
+    {
+      "id": "ambulance",
+      "en": "ambulance",
+      "vi": "xe cứu thương",
+      "pic": "🚑",
+      "level": "both",
+      "def": "A special car that takes sick or hurt people to hospital fast.",
+      "ex": "In Việt Nam, call 115 for an ambulance."
+    },
+    {
+      "id": "predator",
+      "en": "predator",
+      "vi": "động vật săn mồi",
+      "pic": "🦊",
+      "level": "andy",
+      "def": "An animal that hunts and eats other animals.",
+      "ex": "The fox is a predator. It eats rabbits."
+    },
+    {
+      "id": "medicine",
+      "en": "medicine",
+      "vi": "thuốc",
+      "pic": "💊",
+      "level": "andy",
+      "def": "Something a doctor gives you to make you better. Only take it with an adult.",
+      "ex": "Only take medicine from an adult."
+    },
+    {
+      "id": "insect",
+      "en": "insect",
+      "vi": "côn trùng",
+      "pic": "🐜",
+      "level": "andy",
+      "def": "A small animal with six legs and three body parts.",
+      "ex": "An ant is an insect."
+    },
+    {
+      "id": "frog",
+      "en": "frog",
+      "vi": "con ếch",
+      "pic": "🐸",
+      "level": "amy",
+      "def": "A green animal. It jumps and says ribbit.",
+      "ex": "The frog jumps. Ribbit!"
+    },
+    {
+      "id": "nurse",
+      "en": "nurse",
+      "vi": "y tá",
+      "pic": "🧑‍⚕️",
+      "level": "amy",
+      "def": "A person who looks after sick people in a hospital.",
+      "ex": "The nurse is kind."
+    },
+    {
+      "id": "nest",
+      "en": "nest",
+      "vi": "tổ chim",
+      "pic": "🪺",
+      "level": "amy",
+      "def": "A bird's home. It is made of sticks and grass.",
+      "ex": "Three eggs in the nest!"
+    },
+    {
+      "id": "ant",
+      "en": "ant",
+      "vi": "con kiến",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"16\" cy=\"30\" r=\"7\" fill=\"#7c2d12\"/><circle cx=\"30\" cy=\"32\" r=\"6\" fill=\"#7c2d12\"/><ellipse cx=\"46\" cy=\"34\" rx=\"10\" ry=\"8\" fill=\"#7c2d12\"/><path d=\"M26 36 L20 48 M30 38 L30 50 M34 36 L40 48 M26 28 L20 18 M34 28 L40 18 M30 26 L30 16 M12 25 L6 14 M18 24 L22 12\" stroke=\"#1f2937\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "amy",
+      "def": "A very small insect. It has six legs.",
+      "ex": "Look! A little ant!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "What we learnt this time",
+      "paras": [
+        "A tadpole grows legs and becomes a frog. Bees carry pollen and drink nectar. Birds have feathers and a beak.",
+        "In a food chain, a predator eats other animals. An insect has six legs and three body parts.",
+        "On the road, we wear a helmet and use the crossing. Doctors and nurses help patients in a hospital.",
+        "In an emergency, we call 115 for an ambulance. We only take medicine from an adult."
+      ],
+      "fact": "Science fact: A bee visits hundreds of flowers in one trip, and a frog starts life as a tiny egg in the water!"
+    },
+    "amy": {
+      "title": "I remember!",
+      "paras": [
+        "The frog jumps.",
+        "The bee buzzes.",
+        "The bird has a nest.",
+        "The nurse helps me."
+      ],
+      "fact": "Ba mẹ đưa từng hình (ếch, ong, tổ chim, xe cứu thương, kiến, y tá) và hỏi \"What's this?\" – Amy nói và làm động tác của con vật/đồ vật đó."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Map of the nine topics we learnt: Nature Lab and Little Doctor\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fefce8\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">What we learnt this time</text><rect x=\"12\" y=\"34\" width=\"150\" height=\"22\" rx=\"6\" fill=\"#16a34a\"/><text x=\"87\" y=\"49\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">Nature Lab</text><rect x=\"178\" y=\"34\" width=\"150\" height=\"22\" rx=\"6\" fill=\"#dc2626\"/><text x=\"253\" y=\"49\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">Little Doctor</text><rect x=\"12\" y=\"64\" width=\"150\" height=\"28\" rx=\"6\" fill=\"#dcfce7\"/><text x=\"20\" y=\"82\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">🐸 Frog life cycle</text><rect x=\"12\" y=\"98\" width=\"150\" height=\"28\" rx=\"6\" fill=\"#dcfce7\"/><text x=\"20\" y=\"116\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">🐝 Bees and pollination</text><rect x=\"12\" y=\"132\" width=\"150\" height=\"28\" rx=\"6\" fill=\"#dcfce7\"/><text x=\"20\" y=\"150\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">🐦 Feathers and beaks</text><rect x=\"12\" y=\"166\" width=\"150\" height=\"28\" rx=\"6\" fill=\"#dcfce7\"/><text x=\"20\" y=\"184\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">🦊 Food chains</text><rect x=\"12\" y=\"200\" width=\"150\" height=\"24\" rx=\"6\" fill=\"#dcfce7\"/><text x=\"20\" y=\"216\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">🐜 Insects</text><rect x=\"178\" y=\"64\" width=\"150\" height=\"28\" rx=\"6\" fill=\"#fee2e2\"/><text x=\"186\" y=\"82\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">🚦 Road safety</text><rect x=\"178\" y=\"98\" width=\"150\" height=\"28\" rx=\"6\" fill=\"#fee2e2\"/><text x=\"186\" y=\"116\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">🏥 At the hospital</text><rect x=\"178\" y=\"132\" width=\"150\" height=\"28\" rx=\"6\" fill=\"#fee2e2\"/><text x=\"186\" y=\"150\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">🚑 Emergency! Call 115</text><rect x=\"178\" y=\"166\" width=\"150\" height=\"28\" rx=\"6\" fill=\"#fee2e2\"/><text x=\"186\" y=\"184\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">💊 Medicines: safe?</text><rect x=\"178\" y=\"200\" width=\"150\" height=\"24\" rx=\"6\" fill=\"#fef3c7\"/><text x=\"253\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#92400e\">⭐ Science show today!</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which experiment will your family like most in your Science Show? Why?",
+      "Compare: how is a tadpole different from a frog? How is a bee different from a bird?",
+      "Explain: why must we stay calm and say our address when we call 115? Because …"
+    ],
+    "amy": [
+      "Which animal jumps? Show me!",
+      "Who helps sick people – a nurse or a frog?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "frog",
+          "bee",
+          "nest",
+          "ambulance",
+          "nurse",
+          "ant"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the frogs!",
+        "vi": "Chạm vỡ bong bóng có con ếch",
+        "target": "frog",
+        "others": [
+          "🐝",
+          "🪺",
+          "🚑",
+          "🐜",
+          "🐦"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "frog",
+          "bee",
+          "nest",
+          "ambulance"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Animal or doctor helper?",
+        "vi": "Kéo hình vào giỏ CON VẬT hoặc GIÚP NGƯỜI BỆNH",
+        "cats": [
+          {
+            "id": "animal",
+            "label": "animal",
+            "pic": "🐸"
+          },
+          {
+            "id": "help",
+            "label": "helps sick people",
+            "pic": "🏥"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐝",
+            "label": "bee",
+            "cat": "animal"
+          },
+          {
+            "pic": "🐦",
+            "label": "bird",
+            "cat": "animal"
+          },
+          {
+            "pic": "🐜",
+            "label": "ant",
+            "cat": "animal"
+          },
+          {
+            "pic": "🚑",
+            "label": "ambulance",
+            "cat": "help"
+          },
+          {
+            "pic": "🧑‍⚕️",
+            "label": "nurse",
+            "cat": "help"
+          },
+          {
+            "pic": "🩺",
+            "label": "stethoscope",
+            "cat": "help"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🐸",
+            "say": "Jump like a frog! Ribbit!"
+          },
+          {
+            "pic": "🐝",
+            "say": "Fly like a bee! Buzz!"
+          },
+          {
+            "pic": "🐦",
+            "say": "Flap your wings like a bird!"
+          },
+          {
+            "pic": "⛑️",
+            "say": "Put on your helmet!"
+          },
+          {
+            "pic": "🚑",
+            "say": "Nee-naw! Drive the ambulance!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "tadpole",
+          "helmet",
+          "pollen",
+          "nectar",
+          "bee",
+          "hospital",
+          "beak",
+          "feather",
+          "ambulance",
+          "predator",
+          "medicine",
+          "insect"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Frog life cycle",
+        "vi": "Chạm theo đúng thứ tự vòng đời con ếch",
+        "steps": [
+          {
+            "pic": "🫧",
+            "t": "A frog lays frogspawn (eggs) in the pond."
+          },
+          {
+            "pic": "🐟",
+            "t": "A tadpole comes out. It has a tail and gills."
+          },
+          {
+            "pic": "🦵",
+            "t": "The tadpole grows back legs, then front legs."
+          },
+          {
+            "pic": "🐸",
+            "t": "It becomes a froglet with a short tail."
+          },
+          {
+            "pic": "🌿",
+            "t": "It becomes a frog with lungs. It can jump onto land."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "A ___ is a baby frog with a tail.",
+            "a": "tadpole"
+          },
+          {
+            "s": "Bees carry ___ from flower to flower.",
+            "a": "pollen"
+          },
+          {
+            "s": "Bees drink sweet ___ from flowers.",
+            "a": "nectar"
+          },
+          {
+            "s": "A bird eats with its ___ .",
+            "a": "beak"
+          },
+          {
+            "s": "Always wear a ___ on a motorbike.",
+            "a": "helmet"
+          },
+          {
+            "s": "Call 115 for an ___ .",
+            "a": "ambulance"
+          },
+          {
+            "s": "A fox is a ___ . It hunts rabbits.",
+            "a": "predator"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Big review quiz",
+        "vi": "Đúng hay sai? (nhiều chủ đề)",
+        "items": [
+          {
+            "s": "A tadpole breathes with gills in the water.",
+            "a": true,
+            "why": "Later the frog grows lungs and can breathe air."
+          },
+          {
+            "s": "Bees help flowers make fruit.",
+            "a": true,
+            "why": "They carry pollen, so flowers can make seeds and fruit."
+          },
+          {
+            "s": "In Việt Nam, we call 113 for an ambulance.",
+            "a": false,
+            "why": "113 is the police. The ambulance number is 115."
+          },
+          {
+            "s": "It is OK to take medicine on your own if it tastes sweet.",
+            "a": false,
+            "why": "Only take medicine when an adult gives it to you."
+          },
+          {
+            "s": "Feathers help birds fly and keep warm.",
+            "a": true,
+            "why": "Light feathers make wings and trap warm air."
+          },
+          {
+            "s": "A spider is an insect.",
+            "a": false,
+            "why": "A spider has eight legs. Insects have six."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Nature Lab or Little Doctor?",
+        "vi": "Từ này thuộc chủ đề nào?",
+        "cats": [
+          {
+            "id": "nature",
+            "label": "Nature Lab",
+            "pic": "🌿"
+          },
+          {
+            "id": "doctor",
+            "label": "Little Doctor",
+            "pic": "🩺"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🐸",
+            "label": "tadpole",
+            "cat": "nature"
+          },
+          {
+            "pic": "🌼",
+            "label": "pollen",
+            "cat": "nature"
+          },
+          {
+            "pic": "🪶",
+            "label": "feather",
+            "cat": "nature"
+          },
+          {
+            "pic": "🦊",
+            "label": "predator",
+            "cat": "nature"
+          },
+          {
+            "pic": "⛑️",
+            "label": "helmet",
+            "cat": "doctor"
+          },
+          {
+            "pic": "🏥",
+            "label": "hospital",
+            "cat": "doctor"
+          },
+          {
+            "pic": "🚑",
+            "label": "ambulance",
+            "cat": "doctor"
+          },
+          {
+            "pic": "💊",
+            "label": "medicine",
+            "cat": "doctor"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "tadpole",
+          "beak",
+          "pollen",
+          "helmet",
+          "ambulance",
+          "predator"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "bee",
+          "beak",
+          "nectar",
+          "helmet",
+          "insect",
+          "pollen",
+          "feather",
+          "hospital"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Science show: my favourite experiment",
+    "kind": "Thí nghiệm khoa học",
+    "time": "40–50 phút",
+    "materials": [
+      "Đồ dùng của thí nghiệm bé chọn (xem danh sách trong các bước)",
+      "1 tờ giấy A4 làm \"poster\" tên thí nghiệm",
+      "Bút màu",
+      "Ghế xếp làm \"sân khấu\" và khán giả là cả nhà"
+    ],
+    "steps": [
+      {
+        "en": "Choose your favourite experiment from the last 9 days.",
+        "vi": "Chọn 1 thí nghiệm con thích nhất trong 9 ngày qua."
+      },
+      {
+        "en": "Nature Lab options: paper-plate jumping frog, cheese-puff pollination, beak tools challenge, paper-chain food chain, bug hunt and clay insect.",
+        "vi": "Lựa chọn Nature Lab: ếch đĩa giấy nhảy, thụ phấn bằng bánh snack phô mai, thử thách mỏ chim (nhíp, thìa, đũa), chuỗi thức ăn bằng xích giấy, tìm côn trùng và nặn côn trùng."
+      },
+      {
+        "en": "Little Doctor options: cardboard traffic light game, hospital role-play, emergency call 115 practice, safe or not safe medicine sorting.",
+        "vi": "Lựa chọn Little Doctor: đèn giao thông bằng bìa, đóng vai bệnh viện, tập gọi cấp cứu 115, phân loại an toàn/không an toàn với thuốc."
+      },
+      {
+        "en": "Get your things ready and make a poster with the title.",
+        "vi": "Chuẩn bị đồ dùng và vẽ poster ghi tên thí nghiệm."
+      },
+      {
+        "en": "Do the experiment for your family. Explain each step and say what happened.",
+        "vi": "Làm lại thí nghiệm trước cả nhà, giải thích từng bước và nói kết quả."
+      },
+      {
+        "en": "Ask your family 3 quiz questions about the topics.",
+        "vi": "Đố cả nhà 3 câu hỏi về các chủ đề đã học."
+      }
+    ],
+    "andyExtra": "Andy: trước khi diễn, viết dàn ý 3 dòng (I need… / First… then… / I found…). Nếu chọn thử thách mỏ chim: đếm số hạt nhặt được trong 30 giây với mỗi dụng cụ, ghi bảng và tìm dụng cụ tốt nhất. Nếu chọn thí nghiệm khác: ghi lại 1 con số (số bước, số lần, thời gian bằng giây). Sau show, cho khán giả chấm điểm 1–5 sao và tính tổng.",
+    "amyExtra": "Amy: chọn 1 hoạt động đơn giản (ếch giấy nhảy hoặc đèn giao thông đỏ – xanh) và diễn cùng anh; nói 1–2 câu: \"Look! The frog jumps!\" / \"Red – stop! Green – go!\". Cả nhà vỗ tay cổ vũ.",
+    "phrases": [
+      "My favourite experiment was ___ .",
+      "I chose it because ___ .",
+      "First I ___ , then I ___ ."
+    ],
+    "safety": "Ba mẹ ngồi cùng và giúp chuẩn bị. Thí nghiệm nào có vật nhỏ (hạt, bánh snack, nhíp, tăm) phải để xa tầm tay Amy và cất ngay sau khi chơi. Khi đóng vai bệnh viện / thuốc: chỉ dùng kẹo hoặc hình vẽ, KHÔNG dùng thuốc thật. Tìm côn trùng chỉ quan sát, không chạm tay.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about all my favourite topics again, and I did a science show.",
+      "My favourite discovery was how bees carry pollen from flower to flower.",
+      "Bees drink nectar, and the pollen sticks to their legs.",
+      "For my science show, I did the cheese-puff pollination experiment again.",
+      "My fingers were the bee, and the orange powder was like pollen.",
+      "I also remember that a tadpole grows legs and becomes a frog.",
+      "On the road, I always wear a helmet, and in an emergency we call 115 for an ambulance.",
+      "I only take medicine when an adult gives it to me.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about frogs and bees again.",
+      "This is a frog. Ribbit!",
+      "This is a bee. Buzz!",
+      "I like the ambulance. Nee-naw!",
+      "Thank you!"
+    ]
+  },
+  "next": "Doctor tools (Little Doctor) — Dụng cụ của bác sĩ: làm ống nghe bằng phễu và cân đo cả nhà",
+  "plan": [],
+  "log": []
+}

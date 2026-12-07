@@ -1,0 +1,631 @@
+{
+  "date": "2026-12-22",
+  "dayLabel": "Thứ Ba · 22/12/2026",
+  "strand": "Space Explorer",
+  "topic": "Seasons",
+  "topicVi": "Các mùa",
+  "session": "1 buổi",
+  "bigQuestion": "Why do we have seasons?",
+  "bigQuestionVi": "Vì sao chúng ta có các mùa?",
+  "clil": {
+    "content": "Trái Đất quay quanh Mặt Trời (orbit) hết 1 năm. Trục Trái Đất nghiêng khoảng 23,5° (tilt) và luôn nghiêng về cùng một hướng. Khi nửa Trái Đất của mình nghiêng về phía Mặt Trời, nắng chiếu thẳng hơn, mạnh hơn và ngày dài hơn → mùa hè; khi nghiêng ra xa, nắng chiếu xiên, yếu hơn, ngày ngắn → mùa đông. Mùa KHÔNG do Trái Đất gần hay xa Mặt Trời (đầu tháng 1 Trái Đất gần Mặt Trời nhất, nhưng miền Bắc đang mùa đông). Khi Bắc bán cầu (Việt Nam) là mùa hè thì Nam bán cầu (Úc) là mùa đông.",
+    "communication": "When the North tilts towards the Sun, it is summer there. / Summer is warmer than winter because the sunlight is stronger. / The Earth takes one year to orbit the Sun.",
+    "cognition": "Dự đoán vệt sáng đèn pin khi chiếu thẳng và chiếu nghiêng; đo đường kính vệt sáng và ghi bảng; so sánh tháng 7 và tháng 1 ở Hà Nội; giải thích vì sao Úc có mùa đông khi Việt Nam có mùa hè; phân loại đồ dùng mùa hè / mùa đông.",
+    "culture": "Miền Bắc Việt Nam có 4 mùa: mùa xuân có hoa đào, mùa đông có gió mùa lạnh. Miền Nam (Đồng Nai) ấm quanh năm, chỉ có mùa khô và mùa mưa. Tết thường rơi vào cuối đông – đầu xuân. Ở Úc, Giáng sinh lại là mùa hè – nhiều người ra biển ăn mừng!"
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Is the Earth tilted?\" / \"Why is summer hot?\" Với Amy: hát bài các mùa và làm động tác nắng, mưa, lá rơi.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Seasons",
+        "q": "Dr Binocs why do we have seasons"
+      },
+      {
+        "label": "SciShow Kids: Seasons",
+        "q": "SciShow Kids why do we have seasons"
+      },
+      {
+        "label": "Crash Course Kids: Earth's tilt",
+        "q": "Crash Course Kids seasons earth tilt"
+      },
+      {
+        "label": "Bài hát bốn mùa (cho Amy)",
+        "q": "seasons song for kids preschool"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When the North tilts towards the Sun, it is summer there.",
+      "Summer is warmer than winter because the sunlight is stronger.",
+      "The Earth takes one year to orbit the Sun."
+    ],
+    "amy": [
+      "It's hot!",
+      "It's cold!",
+      "Look, a flower!"
+    ]
+  },
+  "words": [
+    {
+      "id": "season",
+      "en": "season",
+      "vi": "mùa",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 32 L32 6 A26 26 0 0 1 58 32 Z\" fill=\"#f9a8d4\"/><path d=\"M32 32 L58 32 A26 26 0 0 1 32 58 Z\" fill=\"#facc15\"/><path d=\"M32 32 L32 58 A26 26 0 0 1 6 32 Z\" fill=\"#f97316\"/><path d=\"M32 32 L6 32 A26 26 0 0 1 32 6 Z\" fill=\"#93c5fd\"/><circle cx=\"32\" cy=\"32\" r=\"3\" fill=\"#1f2937\"/></svg>",
+      "level": "andy",
+      "ex": "Summer is my favourite season.",
+      "def": "A part of the year with its own weather, like summer or winter."
+    },
+    {
+      "id": "spring",
+      "en": "spring",
+      "vi": "mùa xuân",
+      "pic": "🌸",
+      "level": "andy",
+      "ex": "In spring, the trees have new leaves.",
+      "def": "The season after winter. Flowers and leaves start to grow."
+    },
+    {
+      "id": "summer",
+      "en": "summer",
+      "vi": "mùa hè",
+      "pic": "🏖️",
+      "level": "andy",
+      "ex": "We go to the beach in summer.",
+      "def": "The hottest season, with long sunny days."
+    },
+    {
+      "id": "autumn",
+      "en": "autumn",
+      "vi": "mùa thu",
+      "pic": "🍂",
+      "level": "andy",
+      "ex": "In autumn, the leaves turn yellow and fall.",
+      "def": "The season after summer. Leaves fall from some trees."
+    },
+    {
+      "id": "winter",
+      "en": "winter",
+      "vi": "mùa đông",
+      "pic": "⛄",
+      "level": "andy",
+      "ex": "It is cold in Hà Nội in winter.",
+      "def": "The coldest season, with short days."
+    },
+    {
+      "id": "tilt",
+      "en": "tilt",
+      "vi": "độ nghiêng (trục Trái Đất)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"20\" fill=\"#3b82f6\"/><path d=\"M24 22 q6 -4 10 2 q2 6 -4 8 q-6 0 -6 -10 Z M36 38 q6 -2 8 4 q-4 6 -10 2 Z\" fill=\"#22c55e\"/><line x1=\"24\" y1=\"56\" x2=\"40\" y2=\"8\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"32\" y1=\"4\" x2=\"32\" y2=\"16\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/></svg>",
+      "level": "andy",
+      "ex": "The Earth's tilt gives us seasons.",
+      "def": "When something leans to one side. The Earth leans a little."
+    },
+    {
+      "id": "orbit",
+      "en": "orbit",
+      "vi": "quỹ đạo, bay quanh",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"32\" rx=\"28\" ry=\"16\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"32\" cy=\"32\" r=\"9\" fill=\"#facc15\"/><circle cx=\"58\" cy=\"27\" r=\"5\" fill=\"#3b82f6\"/></svg>",
+      "level": "andy",
+      "ex": "One orbit of the Sun takes one year.",
+      "def": "The path that a planet takes around the Sun."
+    },
+    {
+      "id": "warm",
+      "en": "warm",
+      "vi": "ấm",
+      "pic": "🌤️",
+      "level": "andy",
+      "ex": "It is warm in the south of Viet Nam all year.",
+      "def": "A little hot, but nice."
+    },
+    {
+      "id": "year",
+      "en": "year",
+      "vi": "năm",
+      "pic": "📅",
+      "level": "andy",
+      "ex": "There are four seasons in a year.",
+      "def": "12 months. The time the Earth takes to go around the Sun."
+    },
+    {
+      "id": "sunlight",
+      "en": "sunlight",
+      "vi": "ánh nắng",
+      "pic": "🌅",
+      "level": "andy",
+      "ex": "In summer, the sunlight is strong.",
+      "def": "The light from the Sun."
+    },
+    {
+      "id": "cold",
+      "en": "cold",
+      "vi": "lạnh",
+      "pic": "🥶",
+      "level": "both",
+      "ex": "Brr! It's cold in winter.",
+      "def": "Not warm. Like ice or snow."
+    },
+    {
+      "id": "hot",
+      "en": "hot",
+      "vi": "nóng",
+      "pic": "🥵",
+      "level": "amy",
+      "ex": "It's hot today!",
+      "def": "Very warm. Like the sun in summer."
+    },
+    {
+      "id": "rain",
+      "en": "rain",
+      "vi": "mưa",
+      "pic": "🌧️",
+      "level": "amy",
+      "ex": "Rain, rain, go away!",
+      "def": "Water that falls from clouds."
+    },
+    {
+      "id": "leaf",
+      "en": "leaf",
+      "vi": "chiếc lá",
+      "pic": "🍃",
+      "level": "amy",
+      "ex": "The leaf falls down.",
+      "def": "The flat green part of a tree."
+    },
+    {
+      "id": "flower",
+      "en": "flower",
+      "vi": "bông hoa",
+      "pic": "🌼",
+      "level": "amy",
+      "ex": "Look at the yellow flower!",
+      "def": "The pretty, colourful part of a plant."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "🌞",
+      "level": "amy",
+      "ex": "The sun is hot.",
+      "def": "It is in the sky. It is hot and bright."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Why do we have seasons?",
+      "paras": [
+        "Many countries have four seasons in a year: spring, summer, autumn and winter.",
+        "The Earth moves around the Sun. This path is its orbit. One orbit takes one year.",
+        "The Earth has a tilt. When your half of the Earth tilts towards the Sun, the sunlight is stronger and it is summer. When it tilts away, it is cold winter.",
+        "In the south of Viet Nam, it is warm all year. There is a dry season and a rainy season."
+      ],
+      "fact": "Science fact: Seasons do not happen because the Earth is nearer to the Sun. In early January, the Earth is nearest to the Sun – but it is winter in the north!"
+    },
+    "amy": {
+      "title": "Hot and cold",
+      "paras": [
+        "The sun is hot.",
+        "Look at the flower.",
+        "The leaf falls down.",
+        "Brr! It's cold!"
+      ],
+      "fact": "Cho Amy chạm vào cốc nước ấm và cục đá lạnh, ba mẹ hỏi \"Hot or cold?\". Khi ra ngoài, chỉ cho con thấy hoa, lá, mặt trời, mưa và gọi tên bằng tiếng Anh."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"The Earth orbits the Sun with its axis tilted: June is summer in the north, December is winter in the north\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#eff6ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1e3a8a\">Why do we have seasons? The tilt!</text><text x=\"170\" y=\"62\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#475569\">orbit = 1 year</text><ellipse cx=\"170\" cy=\"120\" rx=\"120\" ry=\"40\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><circle cx=\"170\" cy=\"120\" r=\"24\" fill=\"#facc15\"/><path d=\"M170 92 v-6 M170 148 v6 M138 120 h-6 M202 120 h6\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"170\" y=\"180\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b45309\">Sun</text><circle cx=\"50\" cy=\"120\" r=\"16\" fill=\"#3b82f6\"/><path d=\"M42 112 q6 -5 10 1 q1 6 -5 7 q-5 -1 -5 -8 Z\" fill=\"#22c55e\"/><line x1=\"42\" y1=\"139\" x2=\"58\" y2=\"101\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"58\" cy=\"101\" r=\"2.5\" fill=\"#dc2626\"/><circle cx=\"290\" cy=\"120\" r=\"16\" fill=\"#3b82f6\"/><path d=\"M282 112 q6 -5 10 1 q1 6 -5 7 q-5 -1 -5 -8 Z\" fill=\"#22c55e\"/><line x1=\"282\" y1=\"139\" x2=\"298\" y2=\"101\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"298\" cy=\"101\" r=\"2.5\" fill=\"#dc2626\"/><text x=\"50\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">June</text><text x=\"50\" y=\"200\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">North tilts to Sun</text><text x=\"50\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">= summer</text><text x=\"290\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">December</text><text x=\"290\" y=\"200\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">North tilts away</text><text x=\"290\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">= winter</text><text x=\"170\" y=\"224\" text-anchor=\"middle\" font-size=\"9\" font-family=\"sans-serif\" fill=\"#64748b\">red line = axis (red dot = North)</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you shine the torch straight down and then at a slant, which light spot will be brighter? Guess first!",
+      "Compare: which month is warmer in Hà Nội – July or January? Why?",
+      "Explain: why is it winter in Australia when it is summer in Viet Nam? Because …"
+    ],
+    "amy": [
+      "Is the sun hot or cold?",
+      "What colour is the leaf?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "hot",
+          "cold",
+          "rain",
+          "leaf",
+          "flower",
+          "sun"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the flowers!",
+        "vi": "Chạm vỡ bong bóng có bông hoa",
+        "target": "flower",
+        "others": [
+          "🍃",
+          "🌧️",
+          "🌞",
+          "🥶",
+          "⛄"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "sun",
+          "rain",
+          "leaf",
+          "flower"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Hot or cold?",
+        "vi": "Kéo hình vào giỏ NÓNG hoặc LẠNH",
+        "cats": [
+          {
+            "id": "hot",
+            "label": "hot",
+            "pic": "🥵"
+          },
+          {
+            "id": "cold",
+            "label": "cold",
+            "pic": "🥶"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🌞",
+            "label": "sun",
+            "cat": "hot"
+          },
+          {
+            "pic": "🔥",
+            "label": "fire",
+            "cat": "hot"
+          },
+          {
+            "pic": "🍲",
+            "label": "hot soup",
+            "cat": "hot"
+          },
+          {
+            "pic": "🧊",
+            "label": "ice",
+            "cat": "cold"
+          },
+          {
+            "pic": "❄️",
+            "label": "snow",
+            "cat": "cold"
+          },
+          {
+            "pic": "⛄",
+            "label": "snowman",
+            "cat": "cold"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🌞",
+            "say": "Shine like the sun! Arms up!"
+          },
+          {
+            "pic": "🥶",
+            "say": "Brr! It's cold! Shiver, shiver!"
+          },
+          {
+            "pic": "🥵",
+            "say": "It's hot! Fan your face!"
+          },
+          {
+            "pic": "🍃",
+            "say": "Fall down like a leaf!"
+          },
+          {
+            "pic": "🌧️",
+            "say": "Rain, rain! Wiggle your fingers!"
+          },
+          {
+            "pic": "🌼",
+            "say": "Grow like a flower! Up, up, up!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "season",
+          "spring",
+          "summer",
+          "autumn",
+          "winter",
+          "tilt",
+          "orbit",
+          "warm",
+          "cold",
+          "year",
+          "sunlight"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "A year in Hà Nội",
+        "vi": "Chạm theo đúng thứ tự các mùa trong một năm",
+        "steps": [
+          {
+            "pic": "🌸",
+            "t": "March to May: spring – flowers grow."
+          },
+          {
+            "pic": "🏖️",
+            "t": "June to August: summer – long, hot days."
+          },
+          {
+            "pic": "🍂",
+            "t": "September to November: autumn – leaves fall, the air is cooler."
+          },
+          {
+            "pic": "⛄",
+            "t": "December to February: winter – short, cold days."
+          },
+          {
+            "pic": "🔄",
+            "t": "After one orbit of the Sun (one year), spring comes again!"
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Each ___ lasts about three months.",
+            "a": "season"
+          },
+          {
+            "s": "The Earth's ___ around the Sun takes one year.",
+            "a": "orbit"
+          },
+          {
+            "s": "Because of the Earth's ___ , we have seasons.",
+            "a": "tilt"
+          },
+          {
+            "s": "In ___ , the leaves fall from some trees.",
+            "a": "autumn"
+          },
+          {
+            "s": "In ___ , many flowers start to grow.",
+            "a": "spring"
+          },
+          {
+            "s": "___ is the hottest season.",
+            "a": "summer"
+          },
+          {
+            "s": "It is ___ and snowy in winter in some countries.",
+            "a": "cold"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Space Explorer check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "The Earth takes one year to orbit the Sun.",
+            "a": true,
+            "why": "One orbit = 365 days = one year."
+          },
+          {
+            "s": "We have seasons because the Earth is tilted.",
+            "a": true,
+            "why": "The tilt makes the sunlight stronger or weaker in each half of the Earth."
+          },
+          {
+            "s": "It is summer because the Earth is very near the Sun.",
+            "a": false,
+            "why": "It is the tilt. In January the Earth is nearest the Sun, but it is winter in the north."
+          },
+          {
+            "s": "When it is summer in Viet Nam, it is winter in Australia.",
+            "a": true,
+            "why": "Australia is in the other half of the Earth, so it tilts away from the Sun then."
+          },
+          {
+            "s": "Days are longer in winter than in summer.",
+            "a": false,
+            "why": "Summer days are longer. Winter days are shorter."
+          },
+          {
+            "s": "In the south of Viet Nam, there is a dry season and a rainy season.",
+            "a": true,
+            "why": "It is warm all year, so we talk about dry and rainy seasons."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Summer or winter?",
+        "vi": "Đồ vật này dùng vào mùa hè hay mùa đông?",
+        "cats": [
+          {
+            "id": "summer",
+            "label": "summer",
+            "pic": "🏖️"
+          },
+          {
+            "id": "winter",
+            "label": "winter",
+            "pic": "⛄"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🩳",
+            "label": "shorts",
+            "cat": "summer"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "summer"
+          },
+          {
+            "pic": "🏊",
+            "label": "swimming",
+            "cat": "summer"
+          },
+          {
+            "pic": "🕶️",
+            "label": "sunglasses",
+            "cat": "summer"
+          },
+          {
+            "pic": "🧣",
+            "label": "scarf",
+            "cat": "winter"
+          },
+          {
+            "pic": "🧤",
+            "label": "gloves",
+            "cat": "winter"
+          },
+          {
+            "pic": "🧥",
+            "label": "coat",
+            "cat": "winter"
+          },
+          {
+            "pic": "☃️",
+            "label": "building a snowman",
+            "cat": "winter"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter",
+          "tilt",
+          "orbit"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "season",
+          "spring",
+          "summer",
+          "winter",
+          "warm",
+          "cold",
+          "year",
+          "tilt"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Season wheel and tilted orange Earth",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–35 phút",
+    "materials": [
+      "2 đĩa giấy",
+      "1 ghim mũ (ghim xòe 2 chân)",
+      "Bút màu, kéo",
+      "1 quả cam (làm Trái Đất)",
+      "1 que xiên hoặc đũa (làm trục)",
+      "1 đèn pin (làm Mặt Trời)",
+      "Giấy trắng, thước kẻ, bút chì để đo vệt sáng"
+    ],
+    "steps": [
+      {
+        "en": "Draw four parts on a paper plate: spring, summer, autumn and winter. Colour each part.",
+        "vi": "Chia đĩa giấy thành 4 phần: xuân, hạ, thu, đông. Vẽ và tô màu từng phần."
+      },
+      {
+        "en": "Cut a window in the second plate. Join the plates with a split pin and turn the wheel!",
+        "vi": "Khoét một ô cửa ở đĩa thứ hai, ghép 2 đĩa bằng ghim mũ rồi xoay vòng mùa."
+      },
+      {
+        "en": "An adult pushes the skewer through the orange. This is the Earth's axis.",
+        "vi": "Người lớn xiên que qua quả cam – đây là trục Trái Đất."
+      },
+      {
+        "en": "Make the room dark. The torch is the Sun. Tilt the orange and walk it around the torch.",
+        "vi": "Làm tối phòng. Đèn pin là Mặt Trời. Giữ cam nghiêng và đi một vòng quanh đèn."
+      },
+      {
+        "en": "Shine the torch straight down on paper, then at a slant. Draw round both light spots.",
+        "vi": "Chiếu đèn thẳng xuống giấy, rồi chiếu nghiêng. Vẽ viền quanh hai vệt sáng."
+      },
+      {
+        "en": "Compare: the small, bright spot is like summer sunlight. The big, weak spot is like winter.",
+        "vi": "So sánh: vệt nhỏ, sáng giống nắng mùa hè; vệt to, mờ giống nắng mùa đông."
+      }
+    ],
+    "andyExtra": "Andy: đo đường kính (cm) vệt sáng khi chiếu thẳng và khi chiếu nghiêng (cùng khoảng cách 20 cm), ghi vào bảng; vệt nào to hơn và to hơn bao nhiêu cm? Toán: vòng mùa có 4 phần, mỗi mùa 3 tháng → 4 × 3 = ? tháng.",
+    "amyExtra": "Amy: tô màu vòng mùa (hoa, mặt trời, lá, bông tuyết); xoay bánh xe và nói \"hot\" hoặc \"cold\"; bật tắt đèn pin \"Sun on! Sun off!\".",
+    "phrases": [
+      "When I shone the torch straight down, the spot was ___ cm wide.",
+      "The straight spot is ___ than the slanted spot.",
+      "It is summer when our half of the Earth tilts ___ the Sun."
+    ],
+    "safety": "Người lớn xiên que qua quả cam và cầm ghim mũ; Amy không cầm que nhọn hay ghim. Không chiếu đèn pin vào mắt. Phòng tối – dọn đồ chơi dưới sàn để không vấp ngã. Cất ghim mũ ngay sau khi làm.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about seasons.",
+      "There are four seasons: spring, summer, autumn and winter.",
+      "The Earth moves around the Sun, and one orbit takes one year.",
+      "The Earth has a tilt, so the sunlight is stronger in summer.",
+      "I made a season wheel with two paper plates.",
+      "Then I used an orange and a torch to show the Earth's tilt.",
+      "When the torch shone straight down, the spot was smaller and brighter, like summer sunlight.",
+      "In the south of Viet Nam, it is warm all year, with a dry season and a rainy season.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about seasons.",
+      "The sun is hot.",
+      "Brr! Snow is cold.",
+      "Look, a flower and a leaf!",
+      "Thank you!"
+    ]
+  },
+  "next": "Muscles: How do I move? (Little Doctor) — Cơ bắp: làm mô hình cánh tay bằng bìa và dây chun",
+  "plan": [],
+  "log": []
+}

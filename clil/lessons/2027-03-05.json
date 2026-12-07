@@ -1,0 +1,608 @@
+{
+  "date": "2027-03-05",
+  "dayLabel": "Thứ Sáu · 05/03/2027",
+  "strand": "Young Engineer",
+  "topic": "Melting and freezing",
+  "topicVi": "Tan chảy và đông đá",
+  "session": "1 buổi",
+  "bigQuestion": "What makes ice melt faster?",
+  "bigQuestionVi": "Điều gì làm đá tan nhanh hơn?",
+  "clil": {
+    "content": "Nước đổi trạng thái khi nhiệt độ (temperature) thay đổi. Khi lạnh dưới 0°C, nước lỏng (liquid) đông lại thành đá rắn (solid) – gọi là freeze (đông đá). Khi ấm hơn 0°C, đá nhận nhiệt và tan chảy thành nước – melt (tan chảy). Đá tan nhanh hơn ở chỗ ấm (dưới nắng) so với chỗ mát (bóng râm). Rắc muối (salt) lên đá làm đá tan nhanh hơn vì nước muối phải lạnh hơn 0°C mới đông được. Tan chảy và đông đá là thay đổi thuận nghịch: nước ↔ đá.",
+    "communication": "Ice melts faster in the sun than in the shade. / When we put salt on the ice, it melted quickly. / Water freezes when the temperature is below 0°C.",
+    "cognition": "Dự đoán cục đá nào tan trước (muối – nắng – bóng râm); bấm giờ và ghi kết quả bằng phút; so sánh và xếp hạng nhanh nhất – chậm nhất; giải thích vì sao; phân loại chất rắn – chất lỏng.",
+    "culture": "Ở Việt Nam ta gặp đá mỗi ngày: trà đá, nước mía đá, đá bào, kem que. Người bán hàng giữ đá trong thùng xốp và phủ khăn để đá lâu tan. Ở các nước lạnh, người ta rải muối lên đường có băng tuyết để băng tan, xe không bị trượt."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What happens to water in the freezer?\" / \"Why does ice melt faster in the sun?\" Với Amy: hát bài và làm động tác tan chảy như cục đá.",
+    "searches": [
+      {
+        "label": "SciShow Kids: Melting and freezing",
+        "q": "SciShow Kids melting and freezing"
+      },
+      {
+        "label": "Dr. Binocs: States of water",
+        "q": "Dr Binocs states of matter water ice"
+      },
+      {
+        "label": "Why salt melts ice",
+        "q": "why does salt melt ice for kids experiment"
+      },
+      {
+        "label": "Bài hát đá tan (cho Amy)",
+        "q": "I'm a little snowman melting song for kids"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "Ice melts faster in the sun than in the shade.",
+      "When we put salt on the ice, it melted in only ten minutes.",
+      "Water freezes when the temperature is below zero degrees."
+    ],
+    "amy": [
+      "Ice is cold.",
+      "The sun is warm.",
+      "Melt, melt, melt!"
+    ]
+  },
+  "words": [
+    {
+      "id": "melt",
+      "en": "melt",
+      "vi": "tan chảy",
+      "pic": "🫠",
+      "level": "both",
+      "ex": "The ice cream melts in the sun.",
+      "def": "To change from a solid to a liquid when it gets warm."
+    },
+    {
+      "id": "freeze",
+      "en": "freeze",
+      "vi": "đông đá, đóng băng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"14\" y=\"4\" width=\"36\" height=\"56\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"14\" y1=\"24\" x2=\"50\" y2=\"24\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"42\" y=\"10\" width=\"3\" height=\"10\" rx=\"1.5\" fill=\"#475569\"/><rect x=\"42\" y=\"30\" width=\"3\" height=\"14\" rx=\"1.5\" fill=\"#475569\"/><path d=\"M28 9 v12 M22 15 h12 M24 11 l8 8 M32 11 l-8 8\" stroke=\"#0ea5e9\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "ex": "Water freezes in the freezer.",
+      "def": "To change from a liquid to a solid when it gets very cold."
+    },
+    {
+      "id": "ice",
+      "en": "ice",
+      "vi": "đá lạnh",
+      "pic": "🧊",
+      "level": "both",
+      "ex": "I put ice in my juice.",
+      "def": "Frozen water. It is solid and very cold."
+    },
+    {
+      "id": "temperature",
+      "en": "temperature",
+      "vi": "nhiệt độ",
+      "pic": "🌡️",
+      "level": "andy",
+      "ex": "The temperature in the freezer is below zero.",
+      "def": "How hot or cold something is."
+    },
+    {
+      "id": "warm",
+      "en": "warm",
+      "vi": "ấm",
+      "pic": "🌤️",
+      "level": "both",
+      "ex": "The plate in the sun is warm.",
+      "def": "A little hot. Nice and not cold."
+    },
+    {
+      "id": "cold",
+      "en": "cold",
+      "vi": "lạnh",
+      "pic": "🥶",
+      "level": "both",
+      "ex": "The ice is very cold.",
+      "def": "Not warm at all. Brrr!"
+    },
+    {
+      "id": "salt",
+      "en": "salt",
+      "vi": "muối",
+      "pic": "🧂",
+      "level": "andy",
+      "ex": "We put salt on one ice cube.",
+      "def": "White grains we put on food. It makes ice melt faster."
+    },
+    {
+      "id": "liquid",
+      "en": "liquid",
+      "vi": "chất lỏng",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M16 10 L48 10 L44 58 L20 58 Z\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><path d=\"M18 28 L46 28 L44 58 L20 58 Z\" fill=\"#38bdf8\"/><path d=\"M24 36 q4 -3 8 0 t8 0\" stroke=\"#e0f2fe\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "ex": "Melted ice is a liquid.",
+      "def": "Something that can flow and be poured, like water or milk."
+    },
+    {
+      "id": "solid",
+      "en": "solid",
+      "vi": "chất rắn",
+      "pic": "🧱",
+      "level": "andy",
+      "ex": "Ice is a solid, but water is a liquid.",
+      "def": "Something hard that keeps its own shape."
+    },
+    {
+      "id": "time",
+      "en": "time",
+      "vi": "thời gian",
+      "pic": "⏱️",
+      "level": "andy",
+      "ex": "I timed the ice: it took 25 minutes to melt.",
+      "def": "How long something takes, in seconds, minutes or hours."
+    },
+    {
+      "id": "shade",
+      "en": "shade",
+      "vi": "bóng râm",
+      "pic": "🌳",
+      "level": "andy",
+      "ex": "The ice in the shade melted slowly.",
+      "def": "A cool place out of the sun."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "amy",
+      "ex": "Look! The ice is water now.",
+      "def": "We drink it. Ice turns into water."
+    },
+    {
+      "id": "sun",
+      "en": "sun",
+      "vi": "mặt trời",
+      "pic": "☀️",
+      "level": "amy",
+      "ex": "The sun is hot today.",
+      "def": "It is big, hot and bright in the sky."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "The great ice race",
+      "paras": [
+        "Ice is a solid. When it gets warm, it melts and becomes liquid water.",
+        "When water gets very cold, it freezes. The temperature must be below 0°C.",
+        "We put three ice cubes in a race: one in the sun, one in the shade and one with salt.",
+        "The ice with salt and the ice in the sun melted faster. The ice in the shade took the longest time."
+      ],
+      "fact": "Science fact: Water gets a little bigger when it freezes. That is why a full bottle of water can crack in the freezer!"
+    },
+    "amy": {
+      "title": "Ice in the sun",
+      "paras": [
+        "This is ice.",
+        "Ice is cold.",
+        "The sun is warm.",
+        "Look! Water!"
+      ],
+      "fact": "Cho Amy cầm cục đá trong lòng bàn tay vài giây (bọc khăn mỏng nếu con thấy buốt) – hỏi \"Cold?\" rồi xem đá chảy thành nước: \"Melt, melt! Water!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Water freezes into ice below 0 degrees and ice melts into water when it is warmer\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0f9ff\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0c4a6e\">Melting and freezing</text><text x=\"170\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#1d4ed8\">freeze: colder than 0°C</text><path d=\"M108 88 Q170 50 232 88\" stroke=\"#2563eb\" stroke-width=\"3\" fill=\"none\"/><path d=\"M232 88 l-10 -2 l5 -8 Z\" fill=\"#2563eb\"/><path d=\"M42 82 L98 82 L92 150 L48 150 Z\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"2\"/><path d=\"M45 104 L95 104 L92 150 L48 150 Z\" fill=\"#38bdf8\"/><text x=\"70\" y=\"170\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">water (liquid)</text><rect x=\"244\" y=\"96\" width=\"54\" height=\"50\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><path d=\"M252 104 L264 104\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"271\" y=\"170\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#0369a1\">ice (solid)</text><path d=\"M234 150 Q170 186 106 150\" stroke=\"#dc2626\" stroke-width=\"3\" fill=\"none\"/><path d=\"M106 150 l10 0 l-4 8 Z\" fill=\"#dc2626\"/><text x=\"170\" y=\"196\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">melt: warmer than 0°C</text><text x=\"170\" y=\"218\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">Ice race: salt and sun melt ice faster than shade</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which ice cube will melt first – in the sun, in the shade or with salt? Write your guess!",
+      "Compare: which melted faster, the ice in the sun or the ice in the shade? How many minutes faster?",
+      "Explain: why do people in cold countries put salt on icy roads? Because …"
+    ],
+    "amy": [
+      "Ice in the sun. What happens?",
+      "Is ice cold or warm?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "ice",
+          "cold",
+          "warm",
+          "water",
+          "melt",
+          "sun"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the ice!",
+        "vi": "Chạm vỡ bong bóng có cục đá",
+        "target": "ice",
+        "others": [
+          "☀️",
+          "💧",
+          "🧂",
+          "🌳",
+          "🍦"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "ice",
+          "sun",
+          "water",
+          "melt"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Melts in the sun?",
+        "vi": "Kéo hình vào giỏ TAN dưới nắng hoặc KHÔNG TAN",
+        "cats": [
+          {
+            "id": "melt",
+            "label": "melts",
+            "pic": "🫠"
+          },
+          {
+            "id": "stay",
+            "label": "does not melt",
+            "pic": "🪨"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧊",
+            "label": "ice",
+            "cat": "melt"
+          },
+          {
+            "pic": "🍦",
+            "label": "ice cream",
+            "cat": "melt"
+          },
+          {
+            "pic": "🍫",
+            "label": "chocolate",
+            "cat": "melt"
+          },
+          {
+            "pic": "🪨",
+            "label": "rock",
+            "cat": "stay"
+          },
+          {
+            "pic": "🥄",
+            "label": "spoon",
+            "cat": "stay"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy",
+            "cat": "stay"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🧊",
+            "say": "Be an ice cube! Stand tall and still."
+          },
+          {
+            "pic": "☀️",
+            "say": "Here comes the sun! Arms up, big and round."
+          },
+          {
+            "pic": "🫠",
+            "say": "Melt, melt, melt… slowly down to the floor."
+          },
+          {
+            "pic": "💧",
+            "say": "Drip, drip! Wiggle your fingers."
+          },
+          {
+            "pic": "❄️",
+            "say": "Freeze! Don't move!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "melt",
+          "freeze",
+          "ice",
+          "temperature",
+          "warm",
+          "cold",
+          "salt",
+          "liquid",
+          "solid",
+          "time",
+          "shade"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "From water to ice and back",
+        "vi": "Chạm theo đúng thứ tự: nước thành đá rồi tan lại",
+        "steps": [
+          {
+            "pic": "🚰",
+            "t": "Pour water into an ice tray."
+          },
+          {
+            "pic": "❄️",
+            "t": "Put the tray in the freezer."
+          },
+          {
+            "pic": "🕒",
+            "t": "Wait a few hours. The water freezes."
+          },
+          {
+            "pic": "🧊",
+            "t": "Take out the solid ice cubes."
+          },
+          {
+            "pic": "☀️",
+            "t": "Put an ice cube on a plate in the sun."
+          },
+          {
+            "pic": "💧",
+            "t": "The ice melts and becomes liquid water."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "The ice cream will ___ in the sun.",
+            "a": "melt"
+          },
+          {
+            "s": "Water will ___ in the freezer.",
+            "a": "freeze"
+          },
+          {
+            "s": "Ice is a ___ and water is a liquid.",
+            "a": "solid"
+          },
+          {
+            "s": "Melted ice is a ___ .",
+            "a": "liquid"
+          },
+          {
+            "s": "Put ___ on the ice to make it melt faster.",
+            "a": "salt"
+          },
+          {
+            "s": "The ice in the ___ melted slowly.",
+            "a": "shade"
+          },
+          {
+            "s": "A thermometer shows the ___ .",
+            "a": "temperature"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Scientist check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Water freezes at 0°C.",
+            "a": true,
+            "why": "Below 0°C, liquid water turns into solid ice."
+          },
+          {
+            "s": "Salt makes ice melt faster.",
+            "a": true,
+            "why": "Salty water must be colder than 0°C to freeze, so the ice melts."
+          },
+          {
+            "s": "Ice melts faster in the shade than in the sun.",
+            "a": false,
+            "why": "The sun makes the ice warmer, so it melts faster."
+          },
+          {
+            "s": "When ice melts, it becomes a gas.",
+            "a": false,
+            "why": "Melting ice becomes liquid water."
+          },
+          {
+            "s": "Melted ice can freeze again.",
+            "a": true,
+            "why": "Put the water back in the freezer and it becomes ice again."
+          },
+          {
+            "s": "Ice is a liquid.",
+            "a": false,
+            "why": "Ice is a solid. It keeps its shape."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Solid or liquid?",
+        "vi": "Chất rắn hay chất lỏng?",
+        "cats": [
+          {
+            "id": "solid",
+            "label": "solid",
+            "pic": "🧱"
+          },
+          {
+            "id": "liquid",
+            "label": "liquid",
+            "pic": "💧"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🧊",
+            "label": "ice cube",
+            "cat": "solid"
+          },
+          {
+            "pic": "🪨",
+            "label": "rock",
+            "cat": "solid"
+          },
+          {
+            "pic": "🥄",
+            "label": "spoon",
+            "cat": "solid"
+          },
+          {
+            "pic": "🍫",
+            "label": "chocolate bar",
+            "cat": "solid"
+          },
+          {
+            "pic": "🥛",
+            "label": "milk",
+            "cat": "liquid"
+          },
+          {
+            "pic": "🧃",
+            "label": "juice",
+            "cat": "liquid"
+          },
+          {
+            "pic": "🍯",
+            "label": "honey",
+            "cat": "liquid"
+          },
+          {
+            "pic": "💧",
+            "label": "water",
+            "cat": "liquid"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "melt",
+          "freeze",
+          "ice",
+          "temperature",
+          "salt",
+          "shade"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "melt",
+          "ice",
+          "warm",
+          "cold",
+          "salt",
+          "solid",
+          "time",
+          "shade"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Ice-melt race: salt, sun and shade",
+    "kind": "Thí nghiệm khoa học",
+    "time": "30–40 phút (phần lớn là chờ và quan sát)",
+    "materials": [
+      "4 viên đá cùng cỡ (từ cùng một khay đá)",
+      "4 cái đĩa nhỏ giống nhau",
+      "1 thìa muối ăn",
+      "Đồng hồ hoặc đồng hồ bấm giờ trên điện thoại",
+      "Giấy, bút để ghi bảng kết quả",
+      "Khăn lau (nước sẽ chảy ra)",
+      "Mở rộng: 1 viên đá bọc trong khăn hoặc để trong hộp xốp"
+    ],
+    "steps": [
+      {
+        "en": "Put one ice cube on each plate. They must be the same size.",
+        "vi": "Đặt mỗi đĩa một viên đá, các viên phải cùng cỡ."
+      },
+      {
+        "en": "Plate 1: in the sun. Plate 2: in the shade. Plate 3: in the shade with salt on top.",
+        "vi": "Đĩa 1 để ngoài nắng, đĩa 2 trong bóng râm, đĩa 3 trong bóng râm và rắc muối lên trên."
+      },
+      {
+        "en": "Predict: which ice cube will melt first? Which will melt last?",
+        "vi": "Đoán: viên nào tan trước nhất? Viên nào tan sau cùng?"
+      },
+      {
+        "en": "Start the timer. Check the plates every 5 minutes.",
+        "vi": "Bấm giờ, cứ 5 phút ra xem các đĩa một lần."
+      },
+      {
+        "en": "Write the time when each ice cube melts.",
+        "vi": "Ghi lại số phút khi mỗi viên đá tan hết."
+      },
+      {
+        "en": "Extension: wrap ice cube 4 in a towel. Does it melt slower?",
+        "vi": "Mở rộng: bọc viên đá thứ 4 trong khăn – nó có tan chậm hơn không?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 4 cột: \"Đĩa\" – \"Đoán (thứ hạng)\" – \"Số phút tan hết\" – \"Thứ hạng thật\". Bấm giờ, ghi số phút. Tính: viên nhanh nhất tan sớm hơn viên chậm nhất bao nhiêu phút? Vẽ biểu đồ cột đơn giản (mỗi ô = 5 phút).",
+    "amyExtra": "Amy: chạm nhẹ vào đá và nói \"Cold!\"; cứ 5 phút cùng anh đi xem đá và hô \"Melt, melt!\"; chỉ vào nước trên đĩa và nói \"Water!\".",
+    "phrases": [
+      "The ice in the ___ melted first.",
+      "The ice with salt melted in ___ minutes.",
+      "Ice melts faster in the sun than in the ___ ."
+    ],
+    "safety": "Ba mẹ giám sát. Không cho Amy ngậm hay nuốt viên đá (có thể hóc) và không nếm nhiều muối. Muối có thể làm cay mắt – rửa tay sau khi rắc muối. Đặt đĩa ở hiên/ban công nơi an toàn, không leo trèo; lau sàn ướt ngay để không trượt ngã.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about melting and freezing.",
+      "Ice is a solid and water is a liquid.",
+      "When water gets colder than zero degrees, it freezes.",
+      "When ice gets warm, it melts.",
+      "I did an ice-melt race with three ice cubes: sun, shade and salt.",
+      "I timed the race and wrote the minutes in my table.",
+      "The ice with salt and the ice in the sun melted faster than the ice in the shade.",
+      "Salt makes ice melt faster, so people put salt on icy roads.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about ice.",
+      "Ice is cold.",
+      "The sun is warm.",
+      "Melt, melt! Water!",
+      "Thank you!"
+    ]
+  },
+  "next": "Allergies (Little Doctor) — Dị ứng: đọc nhãn thực phẩm tìm chất gây dị ứng",
+  "plan": [],
+  "log": []
+}

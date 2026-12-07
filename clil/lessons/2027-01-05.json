@@ -1,0 +1,626 @@
+{
+  "date": "2027-01-05",
+  "dayLabel": "Thứ Ba · 05/01/2027",
+  "strand": "Little Doctor",
+  "topic": "First aid: Cuts and scrapes",
+  "topicVi": "Sơ cứu vết xước",
+  "session": "1 buổi",
+  "bigQuestion": "What should we do when we get a small cut?",
+  "bigQuestionVi": "Khi bị một vết đứt nhỏ, mình nên làm gì?",
+  "clil": {
+    "content": "Sơ cứu (first aid) là giúp đỡ đầu tiên khi bị thương nhẹ. Với vết đứt/trầy nhỏ: (1) dừng lại và báo người lớn; (2) rửa tay bằng xà phòng; (3) rửa vết thương dưới vòi nước sạch để trôi bụi và vi trùng; nếu chảy máu, ấn nhẹ bằng khăn/gạc sạch vài phút; (4) che bằng băng cá nhân. Tiểu cầu trong máu giúp máu đông lại, tạo vảy (scab) che vết thương; da mới mọc bên dưới rồi vảy tự bong – không được cạy. Vết đứt sâu, chảy máu nhiều, bị vật bẩn/gỉ đâm hoặc bị động vật cắn thì phải đi bác sĩ.",
+    "communication": "First, tell an adult. Then, wash the cut with clean water. Finally, put on a plaster. / When I fell, I got a scrape on my knee. / Don't pick your scab because it is protecting the cut.",
+    "cognition": "Sắp xếp các bước sơ cứu theo đúng thứ tự (First / Then / Finally); phân biệt vết nhỏ tự xử lý cùng người lớn và vết lớn cần đi bác sĩ; giải thích vì sao phải rửa vết thương (rửa trôi vi trùng); phân loại đồ dùng cho/không cho vào hộp sơ cứu; đếm và lập danh sách đồ trong hộp.",
+    "culture": "Trường học và nhà nào cũng nên có hộp sơ cứu với dấu chữ thập. Ở Việt Nam, số gọi cấp cứu là 115. Nhân viên y tế trường, cô y tá, bác sĩ cấp cứu đều học sơ cứu; các bạn hướng đạo sinh, đội viên cũng được tập sơ cứu. Không bôi kem đánh răng, nước mắm hay lá cây lên vết thương – chỉ dùng nước sạch."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"What do you do first when you get a cut?\" / \"Why do we wash the cut with water?\" Với Amy: hát bài \"Boo boo song\" và dán băng cá nhân cho gấu bông.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Scabs and healing",
+        "q": "Dr Binocs how do wounds heal"
+      },
+      {
+        "label": "SciShow Kids: Cuts and scabs",
+        "q": "SciShow Kids scabs how cuts heal"
+      },
+      {
+        "label": "First aid for kids: Cuts",
+        "q": "first aid for kids cuts and scrapes cartoon"
+      },
+      {
+        "label": "Bài hát Boo Boo (cho Amy)",
+        "q": "The Boo Boo Song CoComelon"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "First, tell an adult. Then, clean the cut. Finally, put on a plaster.",
+      "When I fell off my bike, I got a scrape on my knee.",
+      "Don't pick your scab because it helps the skin heal."
+    ],
+    "amy": [
+      "Ouch! My knee!",
+      "Help me, please!",
+      "A plaster. Better!"
+    ]
+  },
+  "words": [
+    {
+      "id": "firstaid",
+      "en": "first aid",
+      "vi": "sơ cứu",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"36\" rx=\"5\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"3\"/><path d=\"M24 18 V12 H40 V18\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/><rect x=\"28\" y=\"26\" width=\"8\" height=\"20\" fill=\"#dc2626\"/><rect x=\"22\" y=\"32\" width=\"20\" height=\"8\" fill=\"#dc2626\"/></svg>",
+      "level": "andy",
+      "def": "The first help we give when someone is hurt, before a doctor comes.",
+      "ex": "We keep a first aid kit in the kitchen."
+    },
+    {
+      "id": "cut",
+      "en": "cut",
+      "vi": "vết đứt",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"18\" width=\"52\" height=\"28\" rx=\"14\" fill=\"#fcd9b6\" stroke=\"#d6a77a\" stroke-width=\"2\"/><path d=\"M20 32 L44 30\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+      "level": "both",
+      "def": "A small opening in your skin made by something sharp.",
+      "ex": "I got a small cut from the paper."
+    },
+    {
+      "id": "scrape",
+      "en": "scrape",
+      "vi": "vết trầy xước",
+      "pic": "<svg viewBox=\"0 0 64 64\"><ellipse cx=\"32\" cy=\"34\" rx=\"26\" ry=\"20\" fill=\"#fcd9b6\" stroke=\"#d6a77a\" stroke-width=\"2\"/><path d=\"M18 30 L42 26 M18 35 L44 31 M20 40 L42 36\" stroke=\"#f87171\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A sore place where you rub skin off, like when you fall on the ground.",
+      "ex": "I fell off my bike and got a scrape on my knee."
+    },
+    {
+      "id": "clean",
+      "en": "clean",
+      "vi": "làm sạch; sạch",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"40\" width=\"52\" height=\"16\" rx=\"8\" fill=\"#fcd9b6\" stroke=\"#d6a77a\" stroke-width=\"2\"/><path d=\"M26 8 h14 v6 h-6 v6\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"4\"/><path d=\"M34 24 v4 M30 30 v4 M38 30 v4 M34 34 v3\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M46 14 l2 -4 l2 4 M52 22 l2 -4 l2 4\" stroke=\"#facc15\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "level": "andy",
+      "def": "Wash away dirt and germs.",
+      "ex": "First, clean the cut with water."
+    },
+    {
+      "id": "bandage",
+      "en": "bandage",
+      "vi": "băng gạc, băng cuộn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"22\" width=\"56\" height=\"20\" rx=\"2\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M12 22 V42 M22 22 V42 M32 22 V42 M42 22 V42 M52 22 V42\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"32\" r=\"0\" fill=\"#f8fafc\"/></svg>",
+      "level": "andy",
+      "def": "A long strip of soft cloth to cover a hurt part of the body.",
+      "ex": "The nurse put a bandage on my arm."
+    },
+    {
+      "id": "plaster",
+      "en": "plaster",
+      "vi": "băng cá nhân",
+      "pic": "🩹",
+      "level": "both",
+      "def": "A small sticky strip to cover a little cut.",
+      "ex": "Put a plaster on the cut to keep germs out."
+    },
+    {
+      "id": "germs",
+      "en": "germs",
+      "vi": "vi trùng",
+      "pic": "🦠",
+      "level": "andy",
+      "def": "Tiny living things that can make you ill. They are too small to see.",
+      "ex": "Clean water washes germs away."
+    },
+    {
+      "id": "adult",
+      "en": "adult",
+      "vi": "người lớn",
+      "pic": "<svg viewBox=\"0 0 64 64\"><circle cx=\"22\" cy=\"14\" r=\"7\" fill=\"#fcd9b6\"/><path d=\"M22 21 V42 M22 42 L16 58 M22 42 L28 58 M12 28 H32\" stroke=\"#7c3aed\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"32\" r=\"5\" fill=\"#fcd9b6\"/><path d=\"M46 37 V48 M46 48 L42 58 M46 48 L50 58 M40 41 H52\" stroke=\"#f97316\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "A grown-up, like your mum, dad or teacher.",
+      "ex": "Always tell an adult when you get hurt."
+    },
+    {
+      "id": "heal",
+      "en": "heal",
+      "vi": "lành lại",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"22\" width=\"22\" height=\"20\" rx=\"10\" fill=\"#fcd9b6\" stroke=\"#d6a77a\" stroke-width=\"2\"/><path d=\"M9 32 h12\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M28 32 h6 M31 28 l4 4 l-4 4\" stroke=\"#16a34a\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"38\" y=\"22\" width=\"22\" height=\"20\" rx=\"10\" fill=\"#fcd9b6\" stroke=\"#d6a77a\" stroke-width=\"2\"/><path d=\"M48 14 l2 4 l4 1 l-3 3 l1 4 l-4 -2 l-4 2 l1 -4 l-3 -3 l4 -1 Z\" fill=\"#facc15\"/></svg>",
+      "level": "andy",
+      "def": "Get better. The skin closes and is healthy again.",
+      "ex": "My scrape healed in one week."
+    },
+    {
+      "id": "scab",
+      "en": "scab",
+      "vi": "vảy (vết thương)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"18\" width=\"52\" height=\"28\" rx=\"14\" fill=\"#fcd9b6\" stroke=\"#d6a77a\" stroke-width=\"2\"/><path d=\"M20 30 Q26 26 34 29 Q42 31 44 34 Q36 37 28 35 Q20 34 20 30 Z\" fill=\"#7f1d1d\"/></svg>",
+      "level": "andy",
+      "def": "A hard, dark cover that grows on a cut while it heals.",
+      "ex": "Don't pick your scab!"
+    },
+    {
+      "id": "soap",
+      "en": "soap",
+      "vi": "xà phòng",
+      "pic": "🧼",
+      "level": "andy",
+      "def": "We wash our hands with it to kill germs.",
+      "ex": "Wash your hands with soap first."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "both",
+      "def": "A clear liquid. We drink it and wash with it.",
+      "ex": "Rinse the cut with clean water."
+    },
+    {
+      "id": "hand",
+      "en": "hand",
+      "vi": "bàn tay",
+      "pic": "✋",
+      "level": "amy",
+      "def": "The part at the end of your arm. You have five fingers.",
+      "ex": "Wash your hands!"
+    },
+    {
+      "id": "help",
+      "en": "help",
+      "vi": "giúp đỡ",
+      "pic": "🤝",
+      "level": "amy",
+      "def": "Do something for someone who needs it.",
+      "ex": "Mum, help me, please!"
+    },
+    {
+      "id": "knee",
+      "en": "knee",
+      "vi": "đầu gối",
+      "pic": "🦵",
+      "level": "amy",
+      "def": "The middle part of your leg. It bends.",
+      "ex": "Ouch! My knee!"
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Ouch! A little cut",
+      "paras": [
+        "Andy fell in the park and got a scrape on his knee. First, he told an adult.",
+        "Mum washed her hands with soap. Then she cleaned the cut with clean water to wash away the germs.",
+        "Finally, she put a plaster on it. That is first aid!",
+        "A few days later, a scab grew on the cut. Andy didn't pick it, and his knee healed."
+      ],
+      "fact": "Doctor fact: When you get a cut, tiny platelets in your blood stick together like a net. They stop the bleeding and make a scab, and new skin grows under it."
+    },
+    "amy": {
+      "title": "Ouch!",
+      "paras": [
+        "Ouch! My knee!",
+        "Mum, help me!",
+        "Water. Clean, clean.",
+        "A plaster. Better!"
+      ],
+      "fact": "Cho Amy rửa tay và \"dán băng\" cho gấu bông, ba mẹ nói \"Wash your hands\", \"Put on a plaster\". Dạy con: bị đau thì chạy đến người lớn và nói \"Help me, please!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"First aid for a small cut in four steps: tell an adult, wash hands, rinse the cut with clean water, cover it with a plaster\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#f0fdf4\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">First aid for a small cut</text><defs><marker id=\"faA\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 Z\" fill=\"#16a34a\"/></marker></defs><rect x=\"12\" y=\"34\" width=\"150\" height=\"72\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"2\"/><rect x=\"178\" y=\"34\" width=\"150\" height=\"72\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"2\"/><rect x=\"12\" y=\"122\" width=\"150\" height=\"72\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"2\"/><rect x=\"178\" y=\"122\" width=\"150\" height=\"72\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"2\"/><line x1=\"164\" y1=\"70\" x2=\"175\" y2=\"70\" stroke=\"#16a34a\" stroke-width=\"2.5\" marker-end=\"url(#faA)\"/><path d=\"M253 108 L253 114 L87 114 L87 119\" stroke=\"#16a34a\" stroke-width=\"2.5\" fill=\"none\" marker-end=\"url(#faA)\"/><line x1=\"164\" y1=\"158\" x2=\"175\" y2=\"158\" stroke=\"#16a34a\" stroke-width=\"2.5\" marker-end=\"url(#faA)\"/><circle cx=\"34\" cy=\"70\" r=\"13\" fill=\"#16a34a\"/><circle cx=\"200\" cy=\"70\" r=\"13\" fill=\"#16a34a\"/><circle cx=\"34\" cy=\"158\" r=\"13\" fill=\"#16a34a\"/><circle cx=\"200\" cy=\"158\" r=\"13\" fill=\"#16a34a\"/><text x=\"34\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">1</text><text x=\"200\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">2</text><text x=\"34\" y=\"163\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">3</text><text x=\"200\" y=\"163\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#ffffff\">4</text><text x=\"54\" y=\"66\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Stop and tell</text><text x=\"54\" y=\"81\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">a grown-up.</text><text x=\"220\" y=\"66\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Wash hands</text><text x=\"220\" y=\"81\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">with soap.</text><text x=\"54\" y=\"154\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Rinse the cut</text><text x=\"54\" y=\"169\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">with clean water.</text><text x=\"220\" y=\"154\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#14532d\">Cover it</text><text x=\"220\" y=\"169\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#14532d\">with a plaster.</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#7f1d1d\">Then a scab grows and the skin heals. Don't pick it!</text><text x=\"170\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#b91c1c\">Big cut or lots of blood? Go to a doctor.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: what will happen to the banana cut tomorrow if we cover it, and if we don't cover it? Guess first!",
+      "Compare: which needs a doctor – a small paper cut or a big deep cut with lots of blood? Why?",
+      "Explain: why should you wash a cut with clean water before you put on a plaster? Because …"
+    ],
+    "amy": [
+      "Ouch! Who can help you?",
+      "Show me: wash your hands!"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "plaster",
+          "water",
+          "hand",
+          "help",
+          "cut",
+          "knee"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the plasters!",
+        "vi": "Chạm vỡ bong bóng có băng cá nhân",
+        "target": "plaster",
+        "others": [
+          "💧",
+          "✋",
+          "🦵",
+          "🧼",
+          "🧸"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "plaster",
+          "water",
+          "hand",
+          "knee"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "First aid box or toy box?",
+        "vi": "Kéo hình vào HỘP SƠ CỨU hoặc HỘP ĐỒ CHƠI",
+        "cats": [
+          {
+            "id": "aid",
+            "label": "first aid box",
+            "pic": "⛑️"
+          },
+          {
+            "id": "toy",
+            "label": "toy box",
+            "pic": "🧸"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🩹",
+            "label": "plaster",
+            "cat": "aid"
+          },
+          {
+            "pic": "🧼",
+            "label": "soap",
+            "cat": "aid"
+          },
+          {
+            "pic": "🧤",
+            "label": "gloves",
+            "cat": "aid"
+          },
+          {
+            "pic": "🚗",
+            "label": "toy car",
+            "cat": "toy"
+          },
+          {
+            "pic": "⚽",
+            "label": "ball",
+            "cat": "toy"
+          },
+          {
+            "pic": "🪀",
+            "label": "yo-yo",
+            "cat": "toy"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🦵",
+            "say": "Touch your knee!"
+          },
+          {
+            "pic": "🧼",
+            "say": "Wash your hands! Rub, rub, rub!"
+          },
+          {
+            "pic": "💧",
+            "say": "Splash the water! Clean, clean!"
+          },
+          {
+            "pic": "🩹",
+            "say": "Put a plaster on teddy!"
+          },
+          {
+            "pic": "🤝",
+            "say": "Say: Help me, please!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "firstaid",
+          "cut",
+          "scrape",
+          "clean",
+          "bandage",
+          "plaster",
+          "germs",
+          "adult",
+          "heal",
+          "scab",
+          "soap",
+          "water"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "First aid for a small cut",
+        "vi": "Chạm theo đúng thứ tự sơ cứu vết đứt nhỏ",
+        "steps": [
+          {
+            "pic": "🗣️",
+            "t": "Stop and tell an adult."
+          },
+          {
+            "pic": "🧼",
+            "t": "The adult washes their hands with soap."
+          },
+          {
+            "pic": "🚰",
+            "t": "Rinse the cut with clean running water."
+          },
+          {
+            "pic": "🧻",
+            "t": "If it bleeds, press gently with a clean cloth."
+          },
+          {
+            "pic": "🩹",
+            "t": "Cover the cut with a plaster."
+          },
+          {
+            "pic": "🟤",
+            "t": "A scab grows. Don't pick it, and the skin heals."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Always tell an ___ when you get hurt.",
+            "a": "adult"
+          },
+          {
+            "s": "Wash your hands with ___ first.",
+            "a": "soap"
+          },
+          {
+            "s": "Rinse the cut with clean ___ .",
+            "a": "water"
+          },
+          {
+            "s": "Water washes the ___ away.",
+            "a": "germs"
+          },
+          {
+            "s": "Put a ___ on the cut.",
+            "a": "plaster"
+          },
+          {
+            "s": "Don't pick your ___ !",
+            "a": "scab"
+          },
+          {
+            "s": "In a week, the scrape will ___ .",
+            "a": "heal"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "First aid check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "The first thing to do is tell an adult.",
+            "a": true,
+            "why": "A grown-up can help you and check if you need a doctor."
+          },
+          {
+            "s": "We clean a cut with clean water.",
+            "a": true,
+            "why": "Clean water washes away dirt and germs."
+          },
+          {
+            "s": "You should pick your scab off.",
+            "a": false,
+            "why": "The scab protects the cut while new skin grows."
+          },
+          {
+            "s": "Toothpaste is good to put on a cut.",
+            "a": false,
+            "why": "Only use clean water and a plaster. Toothpaste can hurt the skin."
+          },
+          {
+            "s": "A plaster helps keep germs out of a cut.",
+            "a": true,
+            "why": "It covers the cut like a little roof."
+          },
+          {
+            "s": "A big, deep cut with lots of blood needs a doctor.",
+            "a": true,
+            "why": "Big cuts may need special care or stitches."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "In the first aid kit or not?",
+        "vi": "Đồ này có trong hộp sơ cứu không?",
+        "cats": [
+          {
+            "id": "kit",
+            "label": "first aid kit",
+            "pic": "⛑️"
+          },
+          {
+            "id": "no",
+            "label": "not in the kit",
+            "pic": "❌"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🩹",
+            "label": "plasters",
+            "cat": "kit"
+          },
+          {
+            "pic": "🧤",
+            "label": "gloves",
+            "cat": "kit"
+          },
+          {
+            "pic": "🌡️",
+            "label": "thermometer",
+            "cat": "kit"
+          },
+          {
+            "pic": "🧻",
+            "label": "clean gauze",
+            "cat": "kit"
+          },
+          {
+            "pic": "🍬",
+            "label": "sweets",
+            "cat": "no"
+          },
+          {
+            "pic": "🎮",
+            "label": "game",
+            "cat": "no"
+          },
+          {
+            "pic": "🖍️",
+            "label": "crayons",
+            "cat": "no"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy bear",
+            "cat": "no"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "firstaid",
+          "scrape",
+          "bandage",
+          "scab",
+          "germs",
+          "heal"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "cut",
+          "clean",
+          "scab",
+          "heal",
+          "soap",
+          "adult",
+          "germs",
+          "plaster"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Mini first aid kit and the banana cut",
+    "kind": "Làm thủ công",
+    "time": "30 phút",
+    "materials": [
+      "1 hộp giấy nhỏ (hộp bánh, hộp giày nhỏ)",
+      "Giấy đỏ hoặc bút đỏ để vẽ dấu chữ thập",
+      "Băng cá nhân, bông gòn, gạc, găng tay (nếu có)",
+      "1 quả chuối",
+      "Nước sạch trong cốc, khăn giấy",
+      "Bút, giấy để làm danh sách đồ"
+    ],
+    "steps": [
+      {
+        "en": "Draw a red cross on the box. Write FIRST AID KIT.",
+        "vi": "Vẽ dấu chữ thập đỏ lên hộp, viết FIRST AID KIT."
+      },
+      {
+        "en": "Put plasters, cotton, gauze and gloves into the kit. Make a list.",
+        "vi": "Cho băng cá nhân, bông gòn, gạc, găng tay vào hộp và lập danh sách."
+      },
+      {
+        "en": "A grown-up makes a small cut in the banana skin. This is the patient!",
+        "vi": "Ba mẹ rạch 1 đường nhỏ trên vỏ chuối – đây là \"bệnh nhân\"!"
+      },
+      {
+        "en": "Be a doctor: tell an adult, wash your hands, then clean the cut with cotton and water.",
+        "vi": "Làm bác sĩ: báo người lớn, rửa tay, lau vết cắt bằng bông và nước sạch."
+      },
+      {
+        "en": "Cover the cut with a plaster. Make a second cut and leave it open.",
+        "vi": "Dán băng lên vết cắt. Rạch thêm 1 vết và để hở."
+      },
+      {
+        "en": "Tomorrow, look at both cuts. Which one looks cleaner?",
+        "vi": "Ngày mai quan sát cả 2 vết – vết nào trông sạch hơn?"
+      }
+    ],
+    "andyExtra": "Andy: đếm và ghi danh sách đồ trong hộp (mấy miếng băng, mấy miếng gạc); đo chiều dài vết cắt trên chuối bằng thước (cm); ngày mai so sánh 2 vết (có băng / không băng) và vẽ lại. Lưu ý: vỏ chuối không tự lành như da – chỉ da người mới tạo vảy và mọc da mới.",
+    "amyExtra": "Amy: dán dấu chữ thập lên hộp, đưa băng cá nhân cho anh khi anh nói \"Plaster, please!\"; rửa tay và dán băng cho gấu bông, nói \"Better!\".",
+    "phrases": [
+      "First, I ___ . Then, I ___ . Finally, I ___ .",
+      "My first aid kit has ___ plasters.",
+      "The covered cut looks ___ than the open cut."
+    ],
+    "safety": "Chỉ ba mẹ dùng dao để rạch vỏ chuối; con không cầm dao. Băng cá nhân và bông gòn để xa tầm tay Amy khi không chơi. Hộp sơ cứu thật của gia đình để nơi người lớn lấy được; không bôi gì lên vết thương ngoài nước sạch nếu chưa hỏi người lớn/bác sĩ.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about first aid for cuts and scrapes.",
+      "First aid is the first help we give when someone gets hurt.",
+      "If you get a small cut, first, tell an adult.",
+      "Then, wash your hands with soap and clean the cut with clean water to wash away the germs.",
+      "Finally, put a plaster on it.",
+      "I made a mini first aid kit with plasters, cotton and gloves.",
+      "I was a doctor for a banana, and I cleaned and covered its cut.",
+      "A scab helps the skin heal, so don't pick it!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about plasters.",
+      "Ouch! My knee!",
+      "I wash my hands.",
+      "A plaster. Better!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Review day 3: Science show (Review & Science Show) — Ôn tập 9 chủ đề vừa học và trình diễn thí nghiệm yêu thích",
+  "plan": [],
+  "log": []
+}

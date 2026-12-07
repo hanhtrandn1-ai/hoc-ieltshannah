@@ -1,0 +1,611 @@
+{
+  "date": "2026-12-19",
+  "dayLabel": "Thứ Bảy · 19/12/2026",
+  "strand": "Little Doctor",
+  "topic": "Nose: The smell detective",
+  "topicVi": "Cái mũi – thám tử ngửi mùi",
+  "session": "1 buổi",
+  "bigQuestion": "How does my nose know smells?",
+  "bigQuestionVi": "Làm sao cái mũi biết được các mùi?",
+  "clil": {
+    "content": "Mùi là những hạt cực nhỏ bay trong không khí. Khi ta hít (sniff), không khí đi vào 2 lỗ mũi; ở trên cao trong mũi có các tế bào cảm nhận mùi, chúng gửi tín hiệu lên não, và não cho ta biết \"đây là mùi cà phê\". Mũi còn giúp thở: lông mũi và nước mũi (mucus) giữ lại bụi và vi trùng; hắt hơi đẩy bụi ra ngoài thật nhanh. Mùi giúp ta an toàn: nhận ra thức ăn hư thối, khói, mùi gas. Mùi và vị làm việc cùng nhau – khi bị nghẹt mũi, thức ăn có vẻ nhạt hơn.",
+    "communication": "I think it is lemon because it smells sour and fresh. / Coffee smells stronger than cinnamon. / When I had a cold, I couldn't smell my food.",
+    "cognition": "Dự đoán và đoán mùi khi bịt mắt; ghi đúng/sai vào bảng và đếm điểm; so sánh mùi nào mạnh hơn/dễ đoán hơn; phân loại mùi dễ chịu – khó chịu, thức ăn tươi – hư; giải thích vì sao bác sĩ khuyên che miệng khi hắt hơi.",
+    "culture": "Bếp Việt đầy mùi thơm: hành phi, sả, quế và hồi trong nồi phở, lá dứa, cà phê buổi sáng của ba; ở chợ có thể đoán sạp hàng bằng mũi (sầu riêng, cá, hoa). Chó nghiệp vụ dùng mũi để tìm người và đồ vật. Mùi gas có thêm chất tạo mùi để mọi người phát hiện rò rỉ."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Where do smells go after they enter your nose?\" / \"Why is mucus useful?\" Với Amy: hát bài các bộ phận trên mặt và chỉ vào mũi.",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Sense of smell",
+        "q": "Dr Binocs sense of smell for kids"
+      },
+      {
+        "label": "SciShow Kids: How do we smell?",
+        "q": "SciShow Kids how do we smell"
+      },
+      {
+        "label": "Peekaboo Kidz: Why do we sneeze?",
+        "q": "Dr Binocs why do we sneeze"
+      },
+      {
+        "label": "Bài hát mắt mũi (cho Amy)",
+        "q": "Head shoulders knees and toes eyes ears mouth and nose Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "I think it is lemon because it smells sour and fresh.",
+      "Coffee smells stronger than cinnamon.",
+      "When I had a cold, I couldn't smell my food."
+    ],
+    "amy": [
+      "Sniff, sniff!",
+      "Mmm, nice!",
+      "Yuck, onion!"
+    ]
+  },
+  "words": [
+    {
+      "id": "nose",
+      "en": "nose",
+      "vi": "cái mũi",
+      "pic": "👃",
+      "level": "both",
+      "def": "The part of your face that you use to smell and breathe.",
+      "ex": "My nose can smell the flowers."
+    },
+    {
+      "id": "smell",
+      "en": "smell",
+      "vi": "ngửi; mùi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M36 14 L50 44 Q50 50 42 50 L34 50\" fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M8 52 q4 -6 0 -12 q-4 -6 0 -12 M18 52 q4 -6 0 -12 q-4 -6 0 -12\" stroke=\"#a855f7\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "both",
+      "def": "What your nose does. Smells come from tiny bits in the air.",
+      "ex": "I can smell the onion!"
+    },
+    {
+      "id": "scent",
+      "en": "scent",
+      "vi": "hương thơm, mùi",
+      "pic": "🌸",
+      "level": "andy",
+      "def": "A smell, often a nice one.",
+      "ex": "The scent of the flower is sweet."
+    },
+    {
+      "id": "nostril",
+      "en": "nostril",
+      "vi": "lỗ mũi",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 6 C22 20 10 36 10 46 C10 56 20 58 32 58 C44 58 54 56 54 46 C54 36 42 20 32 6 Z\" fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"2\"/><ellipse cx=\"23\" cy=\"48\" rx=\"6\" ry=\"4\" fill=\"#7c2d12\"/><ellipse cx=\"41\" cy=\"48\" rx=\"6\" ry=\"4\" fill=\"#7c2d12\"/><path d=\"M14 38 L20 45\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "One of the two holes in your nose.",
+      "ex": "Air goes in through my nostrils."
+    },
+    {
+      "id": "sniff",
+      "en": "sniff",
+      "vi": "hít hít (để ngửi)",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M40 10 L54 42 Q54 48 46 48 L38 48\" fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M6 46 H30 M24 41 L31 46 L24 51 M6 56 H24 M18 51 L25 56 L18 61\" stroke=\"#0ea5e9\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+      "level": "andy",
+      "def": "Breathe in quickly through your nose to smell something.",
+      "ex": "Sniff the jar and guess the smell."
+    },
+    {
+      "id": "breathe",
+      "en": "breathe",
+      "vi": "thở",
+      "pic": "🫁",
+      "level": "andy",
+      "def": "Take air into your body and let it out again.",
+      "ex": "I breathe in through my nose."
+    },
+    {
+      "id": "mucus",
+      "en": "mucus",
+      "vi": "nước mũi, chất nhầy",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 6 C26 20 16 30 16 42 A16 16 0 0 0 48 42 C48 30 38 20 32 6 Z\" fill=\"#a3e635\" stroke=\"#4d7c0f\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"40\" r=\"3\" fill=\"#78716c\"/><circle cx=\"36\" cy=\"46\" r=\"2.5\" fill=\"#78716c\"/><circle cx=\"38\" cy=\"34\" r=\"2\" fill=\"#dc2626\"/></svg>",
+      "level": "andy",
+      "def": "Sticky stuff in your nose. It catches dust and germs.",
+      "ex": "Mucus traps dust, so it does not go into my lungs."
+    },
+    {
+      "id": "sneeze",
+      "en": "sneeze",
+      "vi": "hắt hơi",
+      "pic": "🤧",
+      "level": "andy",
+      "def": "When air shoots out of your nose and mouth very fast. Achoo!",
+      "ex": "Cover your mouth when you sneeze."
+    },
+    {
+      "id": "fresh",
+      "en": "fresh",
+      "vi": "tươi",
+      "pic": "🥬",
+      "level": "andy",
+      "def": "New and good to eat. Not old.",
+      "ex": "Fresh bread smells nice."
+    },
+    {
+      "id": "rotten",
+      "en": "rotten",
+      "vi": "bị thối, hư",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M32 18 C20 10 8 18 10 34 C12 50 22 58 32 54 C42 58 52 50 54 34 C56 18 44 10 32 18 Z\" fill=\"#92400e\"/><circle cx=\"24\" cy=\"34\" r=\"5\" fill=\"#57534e\"/><circle cx=\"40\" cy=\"42\" r=\"4\" fill=\"#3f6212\"/><path d=\"M32 18 V8\" stroke=\"#44403c\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"10\" r=\"2.5\" fill=\"#111827\"/><circle cx=\"57\" cy=\"18\" r=\"2\" fill=\"#111827\"/></svg>",
+      "level": "andy",
+      "def": "Old and bad. Do not eat it!",
+      "ex": "The rotten egg smells terrible."
+    },
+    {
+      "id": "brain",
+      "en": "brain",
+      "vi": "bộ não",
+      "pic": "🧠",
+      "level": "andy",
+      "def": "The part inside your head that thinks and tells you what you smell.",
+      "ex": "My nose sends a message to my brain."
+    },
+    {
+      "id": "flower",
+      "en": "flower",
+      "vi": "bông hoa",
+      "pic": "🌷",
+      "level": "amy",
+      "def": "A pretty part of a plant. Many flowers smell nice.",
+      "ex": "Smell the flower. Mmm!"
+    },
+    {
+      "id": "onion",
+      "en": "onion",
+      "vi": "củ hành",
+      "pic": "🧅",
+      "level": "amy",
+      "def": "A round vegetable with a strong smell.",
+      "ex": "The onion smells strong!"
+    },
+    {
+      "id": "orange",
+      "en": "orange",
+      "vi": "quả cam",
+      "pic": "🍊",
+      "level": "amy",
+      "def": "A round, juicy fruit.",
+      "ex": "The orange smells good."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "The smell detective",
+      "paras": [
+        "Your nose is a smell detective. Smells are tiny bits in the air.",
+        "When you sniff, air goes into your nostrils. Smell sensors at the top of your nose send a message to your brain.",
+        "Your nose helps you breathe, too. Sticky mucus catches dust and germs. Achoo! A sneeze pushes them out.",
+        "Smells keep you safe. Fresh food smells good, but rotten food smells bad."
+      ],
+      "fact": "Doctor fact: Smell and taste work together. When your nose is blocked by a cold, food tastes less strong!"
+    },
+    "amy": {
+      "title": "My nose",
+      "paras": [
+        "This is my nose.",
+        "Sniff, sniff! A flower. Mmm!",
+        "Sniff, sniff! An orange. Mmm!",
+        "Sniff, sniff! An onion. Yuck!"
+      ],
+      "fact": "Cho Amy ngửi thật một bông hoa, vỏ cam và củ hành (cầm xa, phẩy nhẹ). Mỗi lần ba mẹ hỏi \"Nice or yuck?\" để con trả lời và làm mặt theo."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"How we smell: scent in the air, sniff into a nostril, smell sensors, brain\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fdf2f8\"/><text x=\"170\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#831843\">How does my nose know smells?</text><path d=\"M45 105 V135\" stroke=\"#16a34a\" stroke-width=\"3\"/><circle cx=\"45\" cy=\"83\" r=\"8\" fill=\"#f472b6\"/><circle cx=\"45\" cy=\"103\" r=\"8\" fill=\"#f472b6\"/><circle cx=\"35\" cy=\"93\" r=\"8\" fill=\"#f472b6\"/><circle cx=\"55\" cy=\"93\" r=\"8\" fill=\"#f472b6\"/><circle cx=\"45\" cy=\"93\" r=\"6\" fill=\"#facc15\"/><path d=\"M60 70 q4 -5 0 -10 M68 74 q4 -5 0 -10\" stroke=\"#a855f7\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M118 66 L144 114 Q144 122 134 122 L116 122 Z\" fill=\"#fcd9b6\" stroke=\"#c2410c\" stroke-width=\"2\"/><ellipse cx=\"130\" cy=\"118\" rx=\"5\" ry=\"2.5\" fill=\"#7c2d12\"/><rect x=\"192\" y=\"76\" width=\"40\" height=\"44\" rx=\"8\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"2\"/><circle cx=\"202\" cy=\"88\" r=\"3\" fill=\"#be185d\"/><circle cx=\"214\" cy=\"88\" r=\"3\" fill=\"#be185d\"/><circle cx=\"226\" cy=\"88\" r=\"3\" fill=\"#be185d\"/><circle cx=\"208\" cy=\"100\" r=\"3\" fill=\"#be185d\"/><circle cx=\"220\" cy=\"100\" r=\"3\" fill=\"#be185d\"/><circle cx=\"214\" cy=\"111\" r=\"3\" fill=\"#be185d\"/><ellipse cx=\"296\" cy=\"98\" rx=\"28\" ry=\"20\" fill=\"#f9a8d4\" stroke=\"#9d174d\" stroke-width=\"2\"/><path d=\"M280 92 q6 -6 12 0 q6 6 12 0 M282 104 q6 -5 12 0 q6 5 12 0\" stroke=\"#9d174d\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M72 98 H108 M102 93 L109 98 L102 103 M150 98 H184 M178 93 L185 98 L178 103 M238 98 H262 M256 93 L263 98 L256 103\" stroke=\"#334155\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"45\" y=\"158\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#831843\">1. Scent</text><text x=\"45\" y=\"172\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#831843\">in the air</text><text x=\"128\" y=\"158\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#9a3412\">2. Sniff into</text><text x=\"128\" y=\"172\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#9a3412\">a nostril</text><text x=\"212\" y=\"158\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#be185d\">3. Smell</text><text x=\"212\" y=\"172\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#be185d\">sensors</text><text x=\"296\" y=\"158\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6b21a8\">4. Brain:</text><text x=\"296\" y=\"172\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#6b21a8\">\"Coffee!\"</text><line x1=\"20\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"#fbcfe8\" stroke-width=\"2\"/><text x=\"170\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">Sticky mucus and tiny hairs in the nose</text><text x=\"170\" y=\"223\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#334155\">catch dust and germs.</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: which smell will be the easiest to guess with your eyes closed – coffee, lemon, garlic or cinnamon? Guess first!",
+      "Compare: does a dog or a person have a better sense of smell? Why do police use dogs?",
+      "Explain: why should you cover your mouth and nose when you sneeze? Because …"
+    ],
+    "amy": [
+      "Point to your nose!",
+      "Flower or onion? Which smells nice?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "nose",
+          "flower",
+          "onion",
+          "orange",
+          "smell"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the noses!",
+        "vi": "Chạm vỡ bong bóng có cái mũi",
+        "target": "nose",
+        "others": [
+          "👂",
+          "👀",
+          "👄",
+          "🌷",
+          "🍊"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "nose",
+          "flower",
+          "onion",
+          "orange"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Mmm or yuck?",
+        "vi": "Kéo hình vào giỏ THƠM hoặc HÔI",
+        "cats": [
+          {
+            "id": "nice",
+            "label": "smells nice",
+            "pic": "😋"
+          },
+          {
+            "id": "yuck",
+            "label": "smells bad",
+            "pic": "🤢"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🌷",
+            "label": "flower",
+            "cat": "nice"
+          },
+          {
+            "pic": "🍊",
+            "label": "orange",
+            "cat": "nice"
+          },
+          {
+            "pic": "🍞",
+            "label": "bread",
+            "cat": "nice"
+          },
+          {
+            "pic": "🧦",
+            "label": "stinky socks",
+            "cat": "yuck"
+          },
+          {
+            "pic": "🗑️",
+            "label": "rubbish bin",
+            "cat": "yuck"
+          },
+          {
+            "pic": "💩",
+            "label": "poo",
+            "cat": "yuck"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "👃",
+            "say": "Touch your nose!"
+          },
+          {
+            "pic": "🌷",
+            "say": "Sniff, sniff! Smell the flower!"
+          },
+          {
+            "pic": "🧅",
+            "say": "Yuck! Hold your nose!"
+          },
+          {
+            "pic": "🫁",
+            "say": "Breathe in… and breathe out!"
+          },
+          {
+            "pic": "🤧",
+            "say": "Achoo! Sneeze into your elbow!"
+          },
+          {
+            "pic": "👏",
+            "say": "Good job! Clap, clap!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "nose",
+          "smell",
+          "scent",
+          "nostril",
+          "sniff",
+          "breathe",
+          "mucus",
+          "sneeze",
+          "fresh",
+          "rotten",
+          "brain"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "How we smell",
+        "vi": "Chạm theo đúng thứ tự: mũi ngửi mùi thế nào?",
+        "steps": [
+          {
+            "pic": "☕",
+            "t": "Tiny bits of smell float out of the coffee into the air."
+          },
+          {
+            "pic": "👃",
+            "t": "You sniff, and the air goes into your nostrils."
+          },
+          {
+            "pic": "🔬",
+            "t": "Smell sensors at the top of your nose catch the smell."
+          },
+          {
+            "pic": "📨",
+            "t": "The sensors send a message to your brain."
+          },
+          {
+            "pic": "🧠",
+            "t": "Your brain says: \"That's coffee!\""
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "Air goes into my nose through my two ___ .",
+            "a": "nostril"
+          },
+          {
+            "s": "___ the jar and guess the smell.",
+            "a": "sniff"
+          },
+          {
+            "s": "Sticky ___ catches dust and germs.",
+            "a": "mucus"
+          },
+          {
+            "s": "Cover your mouth when you ___ .",
+            "a": "sneeze"
+          },
+          {
+            "s": "The ___ egg smells terrible.",
+            "a": "rotten"
+          },
+          {
+            "s": "My nose sends a message to my ___ .",
+            "a": "brain"
+          },
+          {
+            "s": "The ___ of the flower is sweet.",
+            "a": "scent"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "We smell with our nose and our brain together.",
+            "a": true,
+            "why": "The nose catches the smell, and the brain tells us what it is."
+          },
+          {
+            "s": "Mucus is useless.",
+            "a": false,
+            "why": "Mucus catches dust and germs, so they do not go into our lungs."
+          },
+          {
+            "s": "A smell can tell us that food is rotten.",
+            "a": true,
+            "why": "Rotten food smells bad, so we know not to eat it."
+          },
+          {
+            "s": "When you have a cold, food tastes stronger.",
+            "a": false,
+            "why": "A blocked nose cannot smell well, so food tastes weaker."
+          },
+          {
+            "s": "Dogs can smell much better than people.",
+            "a": true,
+            "why": "Dogs have many more smell sensors in their noses."
+          },
+          {
+            "s": "It is safe to sniff cleaning products to find out what they are.",
+            "a": false,
+            "why": "Some cleaning products are dangerous to breathe. Never sniff them."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Fresh or rotten?",
+        "vi": "Thức ăn này TƯƠI hay HƯ?",
+        "cats": [
+          {
+            "id": "fresh",
+            "label": "fresh",
+            "pic": "🥬"
+          },
+          {
+            "id": "rotten",
+            "label": "rotten",
+            "pic": "🤢"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍎",
+            "label": "shiny red apple",
+            "cat": "fresh"
+          },
+          {
+            "pic": "🍞",
+            "label": "warm new bread",
+            "cat": "fresh"
+          },
+          {
+            "pic": "🥛",
+            "label": "cold milk from today",
+            "cat": "fresh"
+          },
+          {
+            "pic": "🥕",
+            "label": "crunchy carrot",
+            "cat": "fresh"
+          },
+          {
+            "pic": "🥚",
+            "label": "egg that smells terrible",
+            "cat": "rotten"
+          },
+          {
+            "pic": "🍌",
+            "label": "black, mushy banana",
+            "cat": "rotten"
+          },
+          {
+            "pic": "🧀",
+            "label": "cheese with green mould",
+            "cat": "rotten"
+          },
+          {
+            "pic": "🐟",
+            "label": "fish left out for days",
+            "cat": "rotten"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "nose",
+          "nostril",
+          "sniff",
+          "mucus",
+          "sneeze",
+          "brain"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "nose",
+          "smell",
+          "sniff",
+          "sneeze",
+          "fresh",
+          "rotten",
+          "brain",
+          "breathe"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Blindfold smell detective jars",
+    "kind": "Thí nghiệm khoa học",
+    "time": "20–25 phút",
+    "materials": [
+      "5 hũ nhỏ hoặc cốc giấy có nắp (hoặc bọc giấy bạc, chọc vài lỗ)",
+      "Bông gòn",
+      "Một ít cà phê bột, chanh (vỏ hoặc nước cốt), tỏi đập dập, thanh quế",
+      "Hũ thứ 5: vỏ cam hoặc lá dứa/sả (mùi bất ngờ)",
+      "Khăn bịt mắt",
+      "Giấy, bút để ghi điểm"
+    ],
+    "steps": [
+      {
+        "en": "An adult puts each smell on cotton wool in a jar: coffee, lemon, garlic, cinnamon and one surprise.",
+        "vi": "Người lớn cho từng mùi lên bông gòn trong mỗi hũ: cà phê, chanh, tỏi, quế và một mùi bí mật."
+      },
+      {
+        "en": "Put on the blindfold. Do not look!",
+        "vi": "Bịt mắt lại. Không được nhìn trộm!"
+      },
+      {
+        "en": "Hold the jar away from your face and wave the air towards your nose. Sniff gently.",
+        "vi": "Cầm hũ cách xa mặt, lấy tay phẩy nhẹ không khí về phía mũi rồi hít nhẹ."
+      },
+      {
+        "en": "Say your guess: \"I think it is … because it smells …\"",
+        "vi": "Nói câu đoán: \"I think it is … because it smells …\""
+      },
+      {
+        "en": "Take off the blindfold, check the answers and count your points.",
+        "vi": "Tháo khăn, kiểm tra đáp án và đếm điểm."
+      },
+      {
+        "en": "Extra test: hold your nose and try again. Can you still guess?",
+        "vi": "Thử thêm: bịt mũi lại và đoán lần nữa – còn đoán được không?"
+      }
+    ],
+    "andyExtra": "Andy: kẻ bảng 4 cột \"hũ số\" – \"con đoán\" – \"đáp án\" – \"đúng/sai ✓✗\", đếm điểm trên 5. Đổi vai: Andy làm \"bác sĩ\" thử cho ba mẹ, so sánh ai được nhiều điểm hơn và hơn mấy điểm. Xếp các mùi từ mạnh nhất đến nhẹ nhất (1–5).",
+    "amyExtra": "Amy: không cần bịt mắt – con ngửi hũ cam và hũ quế, nói \"Mmm!\" hoặc \"Yuck!\"; chỉ vào mũi khi ba mẹ hỏi \"Where is your nose?\"; đưa hũ cho anh và hô \"Sniff, sniff!\"",
+    "phrases": [
+      "I think it is ___ because it smells ___ .",
+      "The strongest smell was ___ .",
+      "I got ___ out of 5."
+    ],
+    "safety": "Chỉ dùng thực phẩm an toàn – tuyệt đối không dùng hóa chất, nước tẩy, dầu gió đậm đặc hay tiêu/ớt (gây hắt hơi, cay mắt). Phẩy nhẹ mùi về mũi, không hít mạnh sát hũ, không cho vào miệng. Rửa tay sau khi chạm tỏi, chanh (không dụi mắt). Khăn bịt mắt buộc lỏng, ba mẹ ngồi cạnh; dừng nếu bé hắt hơi nhiều hoặc dị ứng.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about the nose.",
+      "My nose is a smell detective.",
+      "When I sniff, air goes into my nostrils.",
+      "Smell sensors in my nose send a message to my brain.",
+      "Sticky mucus catches dust and germs, and a sneeze pushes them out.",
+      "I played a smell game with a blindfold and five jars.",
+      "I smelled coffee, lemon, garlic and cinnamon, and coffee was the easiest to guess.",
+      "Smells keep us safe, because rotten food smells bad.",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about my nose.",
+      "This is my nose.",
+      "The flower smells nice. Mmm!",
+      "The onion smells strong. Yuck!",
+      "Thank you!"
+    ]
+  },
+  "next": "Ngày mai: Day and night (Space Explorer) — Ngày và đêm: dùng đèn pin và quả bóng làm mô hình Trái Đất quay",
+  "plan": [],
+  "log": []
+}

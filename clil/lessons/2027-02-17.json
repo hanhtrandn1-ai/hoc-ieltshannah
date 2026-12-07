@@ -1,0 +1,612 @@
+{
+  "date": "2027-02-17",
+  "dayLabel": "Thứ Tư · 17/02/2027",
+  "strand": "Little Doctor",
+  "topic": "Breakfast power",
+  "topicVi": "Bữa sáng năng lượng",
+  "session": "1 buổi",
+  "bigQuestion": "Why is breakfast important?",
+  "bigQuestionVi": "Vì sao bữa sáng lại quan trọng?",
+  "clil": {
+    "content": "Ban đêm cơ thể vẫn dùng năng lượng để thở, tim đập và lớn lên, nên sáng dậy cơ thể cần \"đổ xăng\" (fuel). Bữa sáng (breakfast) cho năng lượng (energy) để chạy nhảy và cho não tập trung (focus) ở lớp. Bữa sáng tốt có: tinh bột nguyên cám (wholegrain: bánh mì nguyên cám, yến mạch, cơm, xôi đậu) cho năng lượng từ từ; đạm (trứng, sữa, đậu) giúp no lâu; trái cây cho vitamin; nước hoặc sữa. Ngũ cốc nhiều đường (sugary cereal) cho năng lượng lên nhanh rồi tụt nhanh, nên con dễ mệt và đói trước giờ ăn trưa.",
+    "communication": "When I eat a good breakfast, I can focus in class. / Wholegrain bread gives energy for longer than sugary cereal. / I need breakfast because my body needs fuel.",
+    "cognition": "Phân loại món ăn sáng hằng ngày / món thỉnh thoảng; so sánh 2 đường năng lượng trên biểu đồ (ngũ cốc nhiều đường – bữa sáng nguyên cám); đo 200 ml sữa; tự chấm \"đồng hồ năng lượng\" lúc 8–9–10–11 giờ và vẽ biểu đồ; giải thích vì sao gọi bữa sáng là \"xăng\" của cơ thể.",
+    "culture": "Bữa sáng Việt Nam rất phong phú: phở, bánh mì ốp la, xôi đậu, cháo, bún bò. Ở Anh trẻ em hay ăn cháo yến mạch (porridge) hoặc ngũ cốc với sữa; ở Nhật ăn cơm, canh miso và cá. Bác sĩ dinh dưỡng khuyên: ăn sáng trong khoảng 1 giờ sau khi thức dậy và hạn chế đồ ngọt, nước ngọt."
+  },
+  "video": {
+    "note": "Ba mẹ bấm một ô tìm kiếm, chọn 1 video 3–6 phút có hình rõ. Lần 1 xem hết. Lần 2 dừng lại hỏi: \"Why does your body need breakfast in the morning?\" / \"Which breakfast gives energy for longer?\" Với Amy: hát bài ăn sáng, làm động tác đập trứng, rót sữa và xoa bụng \"Yum!\".",
+    "searches": [
+      {
+        "label": "Dr. Binocs: Why breakfast?",
+        "q": "Dr Binocs why is breakfast important"
+      },
+      {
+        "label": "SciShow Kids: Food and energy",
+        "q": "SciShow Kids food gives us energy"
+      },
+      {
+        "label": "Peekaboo Kidz: Healthy eating",
+        "q": "Peekaboo Kidz healthy food for kids"
+      },
+      {
+        "label": "Bài hát bữa sáng (cho Amy)",
+        "q": "what do you want for breakfast song Super Simple Songs"
+      }
+    ]
+  },
+  "patterns": {
+    "andy": [
+      "When I eat a good breakfast, I can focus in class.",
+      "Wholegrain bread gives energy for longer than sugary cereal.",
+      "I need breakfast because my body needs fuel."
+    ],
+    "amy": [
+      "Milk, please!",
+      "I like eggs.",
+      "Yum, yum!"
+    ]
+  },
+  "words": [
+    {
+      "id": "breakfast",
+      "en": "breakfast",
+      "vi": "bữa sáng",
+      "pic": "🍳",
+      "level": "andy",
+      "ex": "I have bread and an egg for breakfast.",
+      "def": "The first meal of the day, in the morning."
+    },
+    {
+      "id": "energy",
+      "en": "energy",
+      "vi": "năng lượng",
+      "pic": "🔋",
+      "level": "andy",
+      "ex": "Food gives my body energy.",
+      "def": "The power your body needs to move, think and grow."
+    },
+    {
+      "id": "cereal",
+      "en": "cereal",
+      "vi": "ngũ cốc ăn sáng",
+      "pic": "🥣",
+      "level": "andy",
+      "ex": "Some cereal has lots of sugar.",
+      "def": "Food made from grains like oats, rice or corn. We often eat it with milk."
+    },
+    {
+      "id": "wholegrain",
+      "en": "wholegrain",
+      "vi": "nguyên cám, ngũ cốc nguyên hạt",
+      "pic": "🌾",
+      "level": "andy",
+      "ex": "Wholegrain bread keeps me full until lunch.",
+      "def": "Made from the whole grain, so it gives energy slowly and keeps you full."
+    },
+    {
+      "id": "fruit",
+      "en": "fruit",
+      "vi": "trái cây",
+      "pic": "🍎",
+      "level": "andy",
+      "ex": "I put fruit on my breakfast plate.",
+      "def": "The sweet part of a plant with seeds, like apples and bananas."
+    },
+    {
+      "id": "milk",
+      "en": "milk",
+      "vi": "sữa",
+      "pic": "🥛",
+      "level": "both",
+      "ex": "I drink a glass of milk.",
+      "def": "A white drink. It helps make bones strong."
+    },
+    {
+      "id": "egg",
+      "en": "egg",
+      "vi": "quả trứng",
+      "pic": "🥚",
+      "level": "both",
+      "ex": "Mum cooks an egg for me.",
+      "def": "Hens lay eggs. Eggs help our body grow."
+    },
+    {
+      "id": "morning",
+      "en": "morning",
+      "vi": "buổi sáng",
+      "pic": "🌅",
+      "level": "andy",
+      "ex": "I eat breakfast every morning.",
+      "def": "The first part of the day, when the sun comes up."
+    },
+    {
+      "id": "focus",
+      "en": "focus",
+      "vi": "tập trung",
+      "pic": "🎯",
+      "level": "andy",
+      "ex": "A good breakfast helps me focus at school.",
+      "def": "To think hard about one thing."
+    },
+    {
+      "id": "fuel",
+      "en": "fuel",
+      "vi": "nhiên liệu, \"xăng\"",
+      "pic": "⛽",
+      "level": "andy",
+      "ex": "Food is fuel for my body.",
+      "def": "Something that gives energy, like petrol for a car or food for your body."
+    },
+    {
+      "id": "water",
+      "en": "water",
+      "vi": "nước",
+      "pic": "💧",
+      "level": "andy",
+      "ex": "I drink water after breakfast.",
+      "def": "A clear drink. Our body needs it every day."
+    },
+    {
+      "id": "bread",
+      "en": "bread",
+      "vi": "bánh mì",
+      "pic": "🍞",
+      "level": "amy",
+      "ex": "I like bread and egg.",
+      "def": "Food made from flour. We eat it in a sandwich."
+    },
+    {
+      "id": "banana",
+      "en": "banana",
+      "vi": "quả chuối",
+      "pic": "🍌",
+      "level": "amy",
+      "ex": "Peel the banana!",
+      "def": "A long yellow fruit. You peel it."
+    },
+    {
+      "id": "bowl",
+      "en": "bowl",
+      "vi": "cái bát, cái tô",
+      "pic": "<svg viewBox=\"0 0 64 64\"><path d=\"M6 28 H58 A26 22 0 0 1 6 28 Z\" fill=\"#60a5fa\"/><ellipse cx=\"32\" cy=\"28\" rx=\"26\" ry=\"5\" fill=\"#bfdbfe\"/><rect x=\"22\" y=\"48\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#2563eb\"/></svg>",
+      "level": "amy",
+      "ex": "My bowl is blue.",
+      "def": "A round dish. We put soup or cereal in it."
+    }
+  ],
+  "reading": {
+    "andy": {
+      "title": "Fuel for the morning",
+      "paras": [
+        "At night, your body still uses energy. In the morning, it needs fuel. That is why we eat breakfast!",
+        "A good breakfast has wholegrain bread or rice, an egg or milk, and some fruit.",
+        "Wholegrain food gives energy slowly, so you feel full and can focus in class.",
+        "Sugary cereal gives energy fast, but soon you feel tired and hungry again."
+      ],
+      "fact": "Doctor fact: Your brain is small, but it uses about one fifth of your body's energy!"
+    },
+    "amy": {
+      "title": "My breakfast",
+      "paras": [
+        "Good morning!",
+        "Bread and egg.",
+        "Milk in my bowl.",
+        "Banana! Yum, yum!"
+      ],
+      "fact": "Cho Amy tự bóc chuối, rót sữa (ly nhỏ, ba mẹ đỡ tay) và nói tên từng món: \"bread\", \"egg\", \"milk\", \"banana\". Khen con khi con nói \"Milk, please!\"."
+    },
+    "diagram": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Graph of energy in the morning: sugary cereal goes up fast then drops; wholegrain breakfast gives steady energy\"><rect width=\"340\" height=\"230\" rx=\"10\" fill=\"#fefce8\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#713f12\">Which breakfast gives energy all morning?</text><path d=\"M60 44 V180 H312\" fill=\"none\" stroke=\"#57534e\" stroke-width=\"2\"/><text x=\"60\" y=\"38\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#57534e\">energy</text><text x=\"80\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#57534e\">7am</text><text x=\"135\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#57534e\">8am</text><text x=\"190\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#57534e\">9am</text><text x=\"245\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#57534e\">10am</text><text x=\"300\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#57534e\">11am</text><text x=\"186\" y=\"214\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#57534e\">time in the morning</text><path d=\"M80 150 C 100 70, 120 60, 135 62 C 160 66, 200 150, 245 160 L300 166\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><path d=\"M80 150 C 100 110, 120 98, 135 96 C 170 94, 220 98, 300 106\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3.5\"/><rect x=\"170\" y=\"32\" width=\"18\" height=\"4\" fill=\"#dc2626\"/><text x=\"194\" y=\"37\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#991b1b\">sugary cereal</text><rect x=\"170\" y=\"48\" width=\"18\" height=\"4\" fill=\"#16a34a\"/><text x=\"194\" y=\"53\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#166534\">wholegrain + egg + fruit</text><text x=\"194\" y=\"66\" text-anchor=\"start\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#166534\">= steady energy</text><text x=\"250\" y=\"150\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#991b1b\">tired, hungry</text><text x=\"250\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#166534\">can focus</text></svg>"
+  },
+  "thinking": {
+    "andy": [
+      "Predict: if you eat only sweets for breakfast, how will you feel at 10 o'clock? Guess first, then look at the graph!",
+      "Compare: which gives energy for longer – wholegrain bread with an egg, or a sugary cereal?",
+      "Explain: why do people say food is fuel for your body? Because …"
+    ],
+    "amy": [
+      "What do you like for breakfast? Point!",
+      "Banana or egg? Which one do you peel?"
+    ]
+  },
+  "games": {
+    "amy": [
+      {
+        "type": "findit",
+        "title": "Listen and tap",
+        "vi": "Nghe và chạm vào đúng hình",
+        "words": [
+          "bread",
+          "egg",
+          "milk",
+          "banana",
+          "bowl"
+        ]
+      },
+      {
+        "type": "bubbles",
+        "title": "Pop the bananas!",
+        "vi": "Chạm vỡ bong bóng có quả chuối",
+        "target": "banana",
+        "others": [
+          "🍞",
+          "🥚",
+          "🥛",
+          "🍎",
+          "🧀"
+        ],
+        "goal": 6
+      },
+      {
+        "type": "memory",
+        "title": "Picture pairs",
+        "vi": "Lật thẻ tìm 2 hình giống nhau",
+        "mode": "picpic",
+        "words": [
+          "bread",
+          "egg",
+          "milk",
+          "banana"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Food or not food?",
+        "vi": "Kéo hình vào giỏ ĂN ĐƯỢC hoặc KHÔNG ĂN ĐƯỢC",
+        "cats": [
+          {
+            "id": "food",
+            "label": "food",
+            "pic": "🍽️"
+          },
+          {
+            "id": "notfood",
+            "label": "not food",
+            "pic": "🚫"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍞",
+            "label": "bread",
+            "cat": "food"
+          },
+          {
+            "pic": "🍌",
+            "label": "banana",
+            "cat": "food"
+          },
+          {
+            "pic": "🥚",
+            "label": "egg",
+            "cat": "food"
+          },
+          {
+            "pic": "🧸",
+            "label": "teddy",
+            "cat": "notfood"
+          },
+          {
+            "pic": "👟",
+            "label": "shoe",
+            "cat": "notfood"
+          },
+          {
+            "pic": "🖍️",
+            "label": "crayon",
+            "cat": "notfood"
+          }
+        ]
+      },
+      {
+        "type": "tpr",
+        "title": "Listen and move",
+        "vi": "Nghe và làm theo (ba mẹ bấm Next)",
+        "items": [
+          {
+            "pic": "🌅",
+            "say": "Good morning! Stretch up high!"
+          },
+          {
+            "pic": "🥚",
+            "say": "Crack the egg! Tap, tap!"
+          },
+          {
+            "pic": "🥛",
+            "say": "Pour the milk! Pour, pour!"
+          },
+          {
+            "pic": "🍌",
+            "say": "Peel the banana!"
+          },
+          {
+            "pic": "🥣",
+            "say": "Stir, stir, stir!"
+          },
+          {
+            "pic": "😋",
+            "say": "Rub your tummy! Yum, yum!"
+          }
+        ]
+      }
+    ],
+    "andy": [
+      {
+        "type": "match",
+        "title": "Word to picture",
+        "vi": "Kéo chữ vào đúng hình",
+        "words": [
+          "breakfast",
+          "energy",
+          "cereal",
+          "wholegrain",
+          "fruit",
+          "milk",
+          "egg",
+          "morning",
+          "focus",
+          "fuel",
+          "water"
+        ]
+      },
+      {
+        "type": "sequence",
+        "title": "Make a power breakfast",
+        "vi": "Chạm theo đúng thứ tự làm bữa sáng năng lượng",
+        "steps": [
+          {
+            "pic": "🧼",
+            "t": "Wash your hands with soap."
+          },
+          {
+            "pic": "🍞",
+            "t": "Put wholegrain bread on your plate."
+          },
+          {
+            "pic": "🍳",
+            "t": "A grown-up cooks an egg for you."
+          },
+          {
+            "pic": "🍌",
+            "t": "Add some fruit, like a banana."
+          },
+          {
+            "pic": "🥛",
+            "t": "Pour a glass of milk or water."
+          },
+          {
+            "pic": "📈",
+            "t": "Eat, then check your energy meter at 9, 10 and 11 o'clock."
+          }
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Complete the sentences",
+        "vi": "Chạm vào chữ rồi chạm vào chỗ trống",
+        "items": [
+          {
+            "s": "___ is the first meal of the day.",
+            "a": "breakfast"
+          },
+          {
+            "s": "Food is ___ for my body, like petrol for a car.",
+            "a": "fuel"
+          },
+          {
+            "s": "___ bread gives energy slowly.",
+            "a": "wholegrain"
+          },
+          {
+            "s": "A good breakfast helps me ___ in class.",
+            "a": "focus"
+          },
+          {
+            "s": "Some ___ has lots of sugar.",
+            "a": "cereal"
+          },
+          {
+            "s": "Food gives my body ___ .",
+            "a": "energy"
+          },
+          {
+            "s": "I eat breakfast every ___ .",
+            "a": "morning"
+          }
+        ]
+      },
+      {
+        "type": "truefalse",
+        "title": "Doctor check",
+        "vi": "Đúng hay sai?",
+        "items": [
+          {
+            "s": "Your body uses energy at night, even when you sleep.",
+            "a": true,
+            "why": "Your heart beats, you breathe and you grow all night."
+          },
+          {
+            "s": "Sugary cereal gives you energy all morning.",
+            "a": false,
+            "why": "It gives energy fast, but it goes down fast too."
+          },
+          {
+            "s": "Wholegrain bread gives energy slowly.",
+            "a": true,
+            "why": "So you feel full for longer."
+          },
+          {
+            "s": "An egg has protein that helps you feel full.",
+            "a": true,
+            "why": "Protein also helps your muscles grow."
+          },
+          {
+            "s": "A fizzy drink is the best breakfast drink.",
+            "a": false,
+            "why": "Fizzy drinks have lots of sugar. Milk or water is better."
+          },
+          {
+            "s": "Breakfast can help you focus at school.",
+            "a": true,
+            "why": "Your brain needs energy to think."
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Every day or sometimes?",
+        "vi": "Món ăn sáng HẰNG NGÀY hay THỈNH THOẢNG?",
+        "cats": [
+          {
+            "id": "everyday",
+            "label": "every day",
+            "pic": "✅"
+          },
+          {
+            "id": "sometimes",
+            "label": "sometimes",
+            "pic": "🍩"
+          }
+        ],
+        "items": [
+          {
+            "pic": "🍞",
+            "label": "wholegrain bread",
+            "cat": "everyday"
+          },
+          {
+            "pic": "🥚",
+            "label": "egg",
+            "cat": "everyday"
+          },
+          {
+            "pic": "🍌",
+            "label": "banana",
+            "cat": "everyday"
+          },
+          {
+            "pic": "🥛",
+            "label": "milk",
+            "cat": "everyday"
+          },
+          {
+            "pic": "🍩",
+            "label": "doughnut",
+            "cat": "sometimes"
+          },
+          {
+            "pic": "🍫",
+            "label": "chocolate",
+            "cat": "sometimes"
+          },
+          {
+            "pic": "🥤",
+            "label": "fizzy drink",
+            "cat": "sometimes"
+          },
+          {
+            "pic": "🍰",
+            "label": "cake",
+            "cat": "sometimes"
+          }
+        ]
+      },
+      {
+        "type": "memory",
+        "title": "Word memory",
+        "vi": "Lật thẻ: ghép hình với chữ",
+        "mode": "picword",
+        "words": [
+          "breakfast",
+          "cereal",
+          "wholegrain",
+          "fuel",
+          "focus",
+          "morning"
+        ]
+      },
+      {
+        "type": "spell",
+        "title": "Spelling",
+        "vi": "Nhìn hình, nghe, gõ đúng từ",
+        "words": [
+          "breakfast",
+          "energy",
+          "cereal",
+          "fruit",
+          "milk",
+          "egg",
+          "fuel",
+          "water"
+        ]
+      }
+    ]
+  },
+  "make": {
+    "title": "Power breakfast plate and energy meter",
+    "kind": "Làm thủ công",
+    "time": "30–40 phút",
+    "materials": [
+      "Bánh mì (nguyên cám nếu có)",
+      "Trứng (ba mẹ chiên/luộc)",
+      "Sữa tươi không đường",
+      "Trái cây: chuối, đu đủ, dưa hấu…",
+      "Đĩa, bát, ly đong có vạch ml",
+      "Dao nhựa cho trẻ (cắt chuối)",
+      "Giấy, bút màu, thước kẻ"
+    ],
+    "steps": [
+      {
+        "en": "Plan your breakfast. Draw a plate: grain, egg or milk, and fruit.",
+        "vi": "Lên thực đơn: vẽ đĩa ăn có tinh bột, trứng/sữa và trái cây."
+      },
+      {
+        "en": "Wash your hands. A grown-up cooks the egg.",
+        "vi": "Rửa tay. Ba mẹ nấu trứng."
+      },
+      {
+        "en": "Cut the banana with a plastic knife and put the fruit on the plate.",
+        "vi": "Cắt chuối bằng dao nhựa, xếp trái cây lên đĩa."
+      },
+      {
+        "en": "Measure 200 ml of milk and pour it into a glass.",
+        "vi": "Đong 200 ml sữa rồi rót vào ly."
+      },
+      {
+        "en": "Eat together. Then draw an energy meter and colour it at 8, 9, 10 and 11 o'clock.",
+        "vi": "Cả nhà cùng ăn. Rồi vẽ \"đồng hồ năng lượng\" và tô mức năng lượng lúc 8, 9, 10, 11 giờ."
+      }
+    ],
+    "andyExtra": "Andy: chấm năng lượng từ 1 đến 5 lúc 8, 9, 10, 11 giờ rồi vẽ biểu đồ đường giống hình trong bài. Đếm: đĩa của con có mấy nhóm thức ăn (tinh bột – đạm – trái cây – sữa/nước)? Đọc nhãn hộp ngũ cốc/sữa: 1 phần có mấy gam đường?",
+    "amyExtra": "Amy: bóc chuối, đặt bánh mì vào đĩa, đếm \"one, two, three\" lát chuối và nói tên món: bread, egg, milk, banana. Tô màu cái bát trong tranh của anh.",
+    "phrases": [
+      "My breakfast has ___ , ___ and ___ .",
+      "At 10 o'clock my energy was ___ out of 5.",
+      "Wholegrain bread gives energy for ___ than sugary cereal."
+    ],
+    "safety": "Ba mẹ nấu trứng trên bếp và cắt đồ cứng bằng dao thật; trẻ chỉ dùng dao nhựa, không lại gần bếp nóng. Rửa tay trước khi ăn. Chú ý dị ứng thực phẩm (trứng, sữa). Amy ăn chuối cắt nhỏ, ngồi yên khi ăn để không bị hóc.",
+    "record": false
+  },
+  "showtell": {
+    "andy": [
+      "Hi everyone! Today I learnt about breakfast power.",
+      "At night, my body still uses energy, so in the morning it needs fuel.",
+      "A good breakfast has wholegrain bread, an egg or milk, and some fruit.",
+      "Wholegrain food gives energy slowly, so I can focus in class.",
+      "Sugary cereal gives energy fast, but then I feel tired and hungry.",
+      "Today I planned and made my own power breakfast with my mum.",
+      "I measured 200 ml of milk and cut a banana.",
+      "I made an energy meter, and at 10 o'clock my energy was still high!",
+      "Thank you for listening!"
+    ],
+    "amy": [
+      "Hi everyone! Today I learnt about breakfast.",
+      "Bread and egg.",
+      "Milk in my bowl.",
+      "I peel the banana. Yum!",
+      "Thank you!"
+    ]
+  },
+  "next": "Sound: Vibrations (Young Engineer) — Âm thanh và rung động: làm đàn cốc nước và đàn dây chun",
+  "plan": [],
+  "log": []
+}
