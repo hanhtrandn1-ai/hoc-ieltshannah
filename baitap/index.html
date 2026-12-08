@@ -1311,6 +1311,71 @@ function rpRecalculateAllRows(studentItems, schema){
   }
 }
 
+function rpOpenCertificatesPdf(studentItems, schema, testTitle, testDate, clsName, filterMode){
+  var list = [];
+  studentItems.forEach(function(item){
+    if(item.absent) return;
+    var tot = rpCalcTotal(item, schema);
+    if(tot === '' || tot === null || isNaN(Number(tot))) return;
+    var pct = (Number(tot) / (schema.maxTotal || 100)) * 100;
+    if(filterMode === 'kha' && pct < 65) return;
+    if(filterMode === 'top' && pct < 90) return;
+    var grd = rpGetGrade(tot, false, schema);
+    list.push({ name: item.name, total: tot, max: schema.maxTotal || 100, grade: grd.text, comment: item.comment || '' });
+  });
+  if(!list.length){
+    toast('Chưa có học viên nào đủ điều kiện xuất giấy khen.');
+    return;
+  }
+  var dateStr = testDate ? fmtD(testDate) : slTodayVN();
+  var pagesHtml = list.map(function(c){
+    var scoreTxt = (schema.key === 'wt1' ? Number(c.total).toFixed(1) : c.total) + '/' + c.max + (schema.key === 'wt1' ? '.0' : '');
+    return '<div class="cert-page"><div class="cert-frame"><div class="cert-inner">' +
+      '<div class="cert-brand">IELTS HANNAH ENGLISH CENTER</div>' +
+      '<div class="cert-title">CERTIFICATE OF ACHIEVEMENT</div>' +
+      '<div class="cert-sub">GIẤY KHEN THÀNH TÍCH KIỂM TRA THÁNG</div>' +
+      '<div class="cert-lead">Proudly presented to</div>' +
+      '<div class="cert-name">' + esc(c.name) + '</div>' +
+      '<div class="cert-desc">For outstanding effort and achievement in <b>' + esc(testTitle) + '</b> · Class: <b>' + esc(clsName) + '</b></div>' +
+      '<div class="cert-badges"><span class="cert-b">Xếp loại: <b>' + esc(c.grade) + '</b></span><span class="cert-b">Điểm: <b>' + esc(scoreTxt) + '</b></span></div>' +
+      (c.comment ? '<div class="cert-cmt">“' + esc(c.comment) + '”</div>' : '') +
+      '<div class="cert-foot"><div><div class="cert-line"></div><div class="cert-lbl">Date: ' + esc(dateStr) + '</div></div>' +
+      '<div class="cert-seal">★ IELTS HANNAH ★</div>' +
+      '<div><div class="cert-sig">Ms. Hannah Tran</div><div class="cert-line"></div><div class="cert-lbl">Director &amp; Head Teacher</div></div></div>' +
+    '</div></div></div>';
+  }).join('');
+
+  var w = window.open('', '_blank');
+  if(!w){ toast('Trình duyệt đang chặn popup. Cô cho phép mở popup để tải PDF Giấy Khen nhé.'); return; }
+  w.document.open();
+  w.document.write('<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Giấy Khen - ' + esc(clsName) + '</title>' +
+    '<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">' +
+    '<style>@page{size:A4 landscape;margin:0}*{box-sizing:border-box}body{margin:0;background:#F1F5F9;font-family:"Be Vietnam Pro",sans-serif;color:#1E293B}' +
+    '.topbar{position:sticky;top:0;z-index:10;background:#0E7C72;color:#fff;padding:10px 18px;display:flex;justify-content:space-between;align-items:center}@media print{.topbar{display:none}body{background:#fff}}' +
+    '.btnp{background:#F59E0B;color:#fff;border:none;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:14px}' +
+    '.cert-page{width:297mm;height:210mm;padding:10mm;margin:10px auto;background:#fff;page-break-after:always;display:flex}@media print{.cert-page{margin:0;box-shadow:none}}' +
+    '.cert-frame{flex:1;border:6px solid #0E7C72;padding:5mm;display:flex;position:relative;background:radial-gradient(circle at top right,#FEF3C7 0%,#FFFFFF 45%,#F0FDFA 100%)}' +
+    '.cert-inner{flex:1;border:2px solid #D97706;padding:12mm 16mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}' +
+    '.cert-brand{font-size:14px;font-weight:800;letter-spacing:3px;color:#0E7C72;margin-bottom:6px}' +
+    '.cert-title{font-family:"Playfair Display",serif;font-size:38px;font-weight:800;color:#92400E;letter-spacing:1.5px;line-height:1.1}' +
+    '.cert-sub{font-size:14px;font-weight:700;color:#0E7C72;letter-spacing:1.5px;margin:4px 0 14px}' +
+    '.cert-lead{font-size:14px;color:#64748B;font-style:italic}' +
+    '.cert-name{font-family:"Playfair Display",serif;font-size:36px;font-weight:800;color:#0F172A;margin:6px 0 10px;border-bottom:2px solid #F59E0B;padding:0 24px 4px}' +
+    '.cert-desc{font-size:15px;color:#334155;margin-bottom:14px;max-width:680px}' +
+    '.cert-badges{display:flex;gap:12px;justify-content:center;margin-bottom:12px}' +
+    '.cert-b{background:#FEF3C7;border:1.5px solid #F59E0B;color:#92400E;padding:6px 16px;border-radius:999px;font-size:15px}' +
+    '.cert-cmt{font-size:13.5px;color:#475569;font-style:italic;max-width:650px;margin-bottom:14px}' +
+    '.cert-foot{width:100%;display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto;padding-top:10px}' +
+    '.cert-line{width:170px;border-top:1.5px solid #94A3B8;margin:4px auto}' +
+    '.cert-lbl{font-size:12.5px;color:#475569;font-weight:600}' +
+    '.cert-sig{font-family:"Playfair Display",serif;font-size:20px;font-weight:700;color:#0E7C72}' +
+    '.cert-seal{width:76px;height:76px;border-radius:50%;border:2.5px dashed #D97706;background:#FFFBEB;color:#B45309;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;text-align:center;padding:6px}' +
+    '</style></head><body>' +
+    '<div class="topbar"><span>🏅 <b>' + list.length + ' Giấy Khen</b> – ' + esc(clsName) + ' (' + esc(testTitle) + ')</span><button class="btnp" onclick="window.print()">📥 In / Lưu dưới dạng PDF</button></div>' +
+    pagesHtml + '<scr' + 'ipt>setTimeout(function(){window.print();},500);</scr' + 'ipt></body></html>');
+  w.document.close();
+}
+
 function tabReports(){
   var cls = allMyClasses();
   if(!T.rpCls || cls.indexOf(T.rpCls) < 0) T.rpCls = cls[0] || '';
@@ -1347,27 +1412,44 @@ function tabReports(){
     $('#tb').innerHTML = head + '<div class="loading"><div><div class="spin"></div>Đang tải dữ liệu kiểm tra tháng…</div></div>';
     bindTop();
     api('t_reports', T.pin, T.rpCls, T.rpTest || '').then(function(r){
-      (T.rpCache = T.rpCache || {})[key] = r;
+      (T.rpCache = T.rpCache || {})[key] = r || { tests:[], rows:[], test:'' };
       if(T.tab === 'rep') tabReports();
     }).catch(function(e){
-      $('#tb').innerHTML = head + '<div class="card err">' + esc(e.message || e) + '</div>';
-      bindTop();
+      (T.rpCache = T.rpCache || {})[key] = { tests:[], rows:[], test:'' };
+      if(T.tab === 'rep') tabReports();
     });
     return;
   }
 
-  var r = hit;
+  var r = hit || { tests:[], rows:[], test:'' };
   var schema = rpSchema(T.rpCls);
+  // Tự tạo sẵn các bài kiểm tra từ Tháng 1 đến Tháng 13 (giữ nguyên dữ liệu bài thi có sẵn từ server)
+  var baseTests = [];
+  var serverTests = (r.tests || []).slice();
+  for(var tm = 1; tm <= 13; tm++){
+    var matchSrv = serverTests.find(function(t){
+      return t.id === ('month_' + tm) || new RegExp('tháng\\s*(thứ\\s*)?' + tm + '(\\b|\\D|$)', 'i').test(t.title || '');
+    });
+    if(matchSrv){
+      baseTests.push(matchSrv);
+    } else {
+      baseTests.push({ id: 'month_' + tm, title: 'Final Test tháng thứ ' + tm, date: '' });
+    }
+  }
+  serverTests.forEach(function(t){
+    if(!baseTests.some(function(bt){ return bt.id === t.id; })) baseTests.push(t);
+  });
+  r.tests = baseTests;
   try{
     var customTests = JSON.parse(localStorage.getItem('rp_custom_tests_' + T.rpCls) || '[]');
     customTests.forEach(function(ct){
       if(!(r.tests||[]).some(function(t){ return t.id === ct.id; })){
-        r.tests = r.tests || [];
-        r.tests.unshift(ct);
+        r.tests.push(ct);
       }
     });
     if(T.rpTest && !(r.tests||[]).some(function(t){ return t.id === T.rpTest; })) T.rpTest = '';
-    if(!r.test && r.tests && r.tests[0]) r.test = r.tests[0].id;
+    if(T.rpTest) r.test = T.rpTest;
+    else if(!r.test && r.tests && r.tests[0]) r.test = r.tests[0].id;
   }catch(e){}
   var seenIds = {}, uniqueRows = [];
   (r.rows || []).forEach(function(row){
@@ -1419,7 +1501,7 @@ function tabReports(){
       };
     }
     var parsed = rpParseSkillsFromText(row.text);
-    var isAbsent = row.total === null || parsed.absent;
+    var isAbsent = !!parsed.absent || (row.total === null && /vắng/i.test(row.text || ''));
     return {
       id: uid,
       name: row.name,
@@ -1441,14 +1523,21 @@ function tabReports(){
   });
 
   var currentTestObj = (r.tests || []).find(function(t){ return t.id === r.test; }) || (r.tests && r.tests[0]);
+  var dateStorageKey = 'rp_date_' + T.rpCls + '_' + (r.test || 'month_1');
+  var savedDate = '';
+  try{ savedDate = localStorage.getItem(dateStorageKey) || ''; }catch(e){}
+  var activeDate = savedDate || (currentTestObj && currentTestObj.date) || '';
+  if(currentTestObj && activeDate) currentTestObj.date = activeDate;
   var testOpts = (r.tests || []).map(function(t){
-    return '<option value="' + esc(t.id) + '"' + (t.id === r.test ? ' selected' : '') + '>' + esc(t.title) + ' (' + fmtD(t.date) + ')</option>';
+    var dStr = (t.id === (currentTestObj && currentTestObj.id) ? activeDate : t.date) || '';
+    return '<option value="' + esc(t.id) + '"' + (t.id === r.test ? ' selected' : '') + '>' + esc(t.title) + (dStr ? ' (' + fmtD(dStr) + ')' : '') + '</option>';
   }).join('');
 
   var actionsHtml = '<div class="card" style="padding:12px;margin-bottom:14px">'+
     '<div class="row between" style="flex-wrap:wrap;gap:8px">'+
       '<div class="row" style="flex-wrap:wrap;gap:8px;align-items:center">'+
-        (r.tests && r.tests.length ? '<label class="small muted">Bài thi:</label><select id="rpw" style="width:auto;font-weight:700">' + testOpts + '</select>' : '<span class="muted small">Chưa có bài thi nào</span>') +
+        '<label class="small muted">Bài thi:</label><select id="rpw" style="width:auto;font-weight:700">' + testOpts + '</select>'+
+        '<label class="small muted">Ngày KT:</label><input type="date" id="rpTestDate" value="' + esc(activeDate) + '" style="width:auto;padding:5px 8px;border:1.5px solid #CBD5E1;border-radius:8px;font-weight:600">'+
         '<button class="btn sm soft" id="rpAddTestBtn">+ Thêm bài kiểm tra</button>'+
       '</div>'+
       '<div class="row" style="flex-wrap:wrap;gap:6px">'+
@@ -1512,6 +1601,18 @@ function tabReports(){
       ? '<span class="chip" style="background:#fee2e2;color:#991b1b;font-weight:700">&lt; 4.5 · Cần cải thiện</span><span class="chip" style="background:#ffedd5;color:#9a3412;font-weight:700">4.5–5.0 · Đạt</span><span class="chip" style="background:#dcfce7;color:#166534;font-weight:700">5.5–6.0 · Khá</span><span class="chip" style="background:#dbeafe;color:#1e40af;font-weight:700">6.5–7.0 · Giỏi</span><span class="chip" style="background:#f3e8ff;color:#6b21a8;font-weight:700">7.5–9.0 · Xuất sắc 🌟</span>'
       : '<span class="chip" style="background:#fee2e2;color:#991b1b;font-weight:700">0–49% · Cần cải thiện</span><span class="chip" style="background:#ffedd5;color:#9a3412;font-weight:700">50–64% · Đạt</span><span class="chip" style="background:#dcfce7;color:#166534;font-weight:700">65–79% · Khá</span><span class="chip" style="background:#dbeafe;color:#1e40af;font-weight:700">80–89% · Giỏi</span><span class="chip" style="background:#f3e8ff;color:#6b21a8;font-weight:700">90–97% · Xuất sắc</span><span class="chip" style="background:#581c87;color:#fff;font-weight:700">98–100% · Giỏi nhất 🏆</span>') +
     '<span class="muted small" style="margin-left:auto">⚠️ Ô vàng: kỹ năng dưới 50%. Bấm <b>💾 Lưu bảng điểm</b> sau khi nhập.</span>'+
+  '</div>'+
+  '<div class="card" style="padding:14px 16px;margin-top:12px;background:linear-gradient(135deg,#FFFBEB,#FEF3C7);border:1.5px solid #F59E0B;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">'+
+    '<div><b style="color:#92400E;font-size:15px">🏅 Xuất PDF Giấy Khen (Certificate) cuối tháng</b>'+
+    '<div class="small" style="color:#78350F;margin-top:2px">Tự động điền tên học viên, lớp, ngày kiểm tra, điểm tổng &amp; xếp loại vào mẫu giấy khen A4 ngang để tải về PDF.</div></div>'+
+    '<div class="row" style="gap:8px;flex-wrap:wrap">'+
+      '<select id="rpCertFilter" style="width:auto;padding:7px 10px;border:1.5px solid #F59E0B;border-radius:10px;background:#fff;font-size:13.5px;font-weight:600">'+
+        '<option value="scored">Tất cả học viên có điểm</option>'+
+        '<option value="kha">Từ Khá trở lên (≥ 65%)</option>'+
+        '<option value="top">Chỉ Xuất sắc &amp; Giỏi nhất (≥ 90%)</option>'+
+      '</select>'+
+      '<button class="btn sm" id="rpCertPdfBtn" style="background:#D97706;color:#fff">📥 Tạo &amp; Tải PDF Giấy Khen</button>'+
+    '</div>'+
   '</div>';
 
   $('#tb').innerHTML = tableHtml;
@@ -1524,11 +1625,28 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
   schema = schema || rpSchema(T.rpCls);
   var colMap = {}; schema.cols.forEach(function(c){ colMap[c.key] = c; });
   if($('#rpw')) $('#rpw').onchange = function(){ T.rpTest = this.value; tabReports(); };
+  if($('#rpTestDate')) $('#rpTestDate').onchange = function(){
+    var dVal = this.value;
+    var dKey = 'rp_date_' + T.rpCls + '_' + (r.test || 'month_1');
+    try{ localStorage.setItem(dKey, dVal); }catch(e){}
+    if(r.tests){
+      var tObj = r.tests.find(function(t){ return t.id === r.test; });
+      if(tObj) tObj.date = dVal;
+    }
+    toast('📅 Đã lưu ngày kiểm tra: ' + (dVal ? fmtD(dVal) : 'trống'));
+  };
   if($('#rpmake')) $('#rpmake').onclick = function(){
     var b = this; b.disabled = true; b.textContent = 'Đang tạo…';
     api('t_makeReports', T.pin, true).then(function(m){
+      b.disabled = false; b.textContent = '🔄 Cập nhật báo cáo';
       toast(m); T.rpCache = {}; T.rpTest = ''; tabReports();
-    }).catch(function(e){ toast(e.message); b.disabled = false; });
+    }).catch(function(e){ toast(e.message || 'Chưa đồng bộ được server'); b.disabled = false; b.textContent = '🔄 Cập nhật báo cáo'; });
+  };
+  if($('#rpCertPdfBtn')) $('#rpCertPdfBtn').onclick = function(){
+    var fMode = ($('#rpCertFilter') && $('#rpCertFilter').value) || 'scored';
+    var curTest = (r.tests || []).find(function(t){ return t.id === r.test; }) || { title:'Kiểm tra tháng', date:'' };
+    var dVal = ($('#rpTestDate') && $('#rpTestDate').value) || curTest.date || '';
+    rpOpenCertificatesPdf(studentItems, schema, curTest.title || 'Kiểm tra tháng', dVal, T.rpCls, fMode);
   };
   if($('#rplinks')) $('#rplinks').onclick = function(){ copyParentLinks(T.rpCls); };
   if($('#rpall')) $('#rpall').onclick = function(){
