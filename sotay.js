@@ -170,10 +170,18 @@
   function injectStyles(){
     if(document.getElementById('sotay-css')) return;
     var css = [
-      '#st-fab{position:fixed;right:16px;bottom:16px;z-index:9990;background:linear-gradient(135deg,#0E7C72,#0B5F58);color:#fff;border:none;border-radius:999px;padding:11px 16px;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 6px 20px rgba(14,124,114,.35);display:flex;align-items:center;gap:8px;transition:.15s}',
-      '#st-fab:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(14,124,114,.45)}',
-      '#st-fab .st-bdg{background:#F59E0B;color:#fff;border-radius:999px;padding:1px 7px;font-size:12px;font-weight:800}',
-      '#st-remind{position:fixed;right:16px;bottom:70px;z-index:9989;max-width:320px;background:#FFFBEB;border:1.5px solid #F59E0B;border-radius:14px;padding:12px 14px;box-shadow:0 8px 24px rgba(0,0,0,.12);font-family:inherit;font-size:13.5px;color:#78350F}',
+      '@keyframes stPulse{0%,100%{box-shadow:0 8px 24px rgba(14,124,114,.35),0 0 0 0 rgba(20,184,166,.45)}50%{box-shadow:0 10px 28px rgba(14,124,114,.45),0 0 0 8px rgba(20,184,166,0)}}',
+      '#st-fab{position:fixed;left:16px;bottom:16px;z-index:9990;background:linear-gradient(135deg,#0D9488 0%,#0E7C72 55%,#115E59 100%);color:#fff;border:1.5px solid rgba(255,255,255,.35);border-radius:18px;padding:9px 15px 9px 10px;font-family:inherit;cursor:pointer;box-shadow:0 10px 26px rgba(14,124,114,.38),inset 0 1px 0 rgba(255,255,255,.28);display:flex;align-items:center;gap:10px;transition:transform .18s ease,box-shadow .18s ease;text-align:left}',
+      '#st-fab.has-due{animation:stPulse 2.6s infinite}',
+      '#st-fab:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 14px 32px rgba(14,124,114,.48),inset 0 1px 0 rgba(255,255,255,.35)}',
+      '#st-fab:active{transform:translateY(-1px) scale(.99)}',
+      '#st-fab .st-ico{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,#FDE68A,#F59E0B);color:#78350F;display:grid;place-items:center;font-size:19px;box-shadow:0 3px 10px rgba(245,158,11,.35);flex:none}',
+      '#st-fab .st-txt{display:flex;flex-direction:column;line-height:1.2}',
+      '#st-fab .st-ttl{font-size:13.5px;font-weight:800;letter-spacing:.15px;display:flex;align-items:center;gap:6px}',
+      '#st-fab .st-sub{font-size:11.5px;font-weight:500;color:#CCFBF1;margin-top:2px}',
+      '#st-fab .st-bdg{background:#F59E0B;color:#fff;border-radius:999px;padding:1px 7px;font-size:11px;font-weight:800;box-shadow:0 2px 6px rgba(0,0,0,.2)}',
+      '#st-remind{position:fixed;left:16px;bottom:82px;z-index:9989;max-width:320px;background:#FFFBEB;border:1.5px solid #F59E0B;border-radius:16px;padding:12px 14px;box-shadow:0 10px 28px rgba(0,0,0,.14);font-family:inherit;font-size:13.5px;color:#78350F}',
+      '@media(max-width:520px){#st-fab{left:12px;bottom:12px;padding:8px 12px 8px 9px;border-radius:16px}#st-fab .st-ico{width:32px;height:32px;font-size:17px}#st-fab .st-ttl{font-size:13px}#st-fab .st-sub{font-size:11px}#st-remind{left:12px;right:12px;bottom:76px;max-width:none}}',
       '#st-modal{position:fixed;inset:0;z-index:9999;background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;padding:12px;font-family:inherit}',
       '#st-box{background:#FFF8F0;width:100%;max-width:740px;max-height:92vh;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.25);display:flex;flex-direction:column;overflow:hidden;color:#1F2A33}',
       '#st-head{background:#0E7C72;color:#fff;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px}',
@@ -223,7 +231,13 @@
       oldFab.onclick = function(){ openModal(); };
       document.body.appendChild(oldFab);
     }
-    oldFab.innerHTML = '📓 Sổ Tay Từ Vựng' + (due.length ? '<span class="st-bdg">' + due.length + '</span>' : '');
+    oldFab.className = due.length ? 'has-due' : '';
+    var subText = due.length ? ('Cần ôn ' + due.length + ' từ hôm nay') : (words.length ? ('Đã lưu ' + words.length + ' từ · Ôn tập') : 'Lưu từ mới & ôn tập');
+    oldFab.innerHTML = '<span class="st-ico">📓</span>' +
+      '<span class="st-txt">' +
+      '<span class="st-ttl">Sổ Tay Từ Vựng' + (due.length ? '<span class="st-bdg">' + due.length + '</span>' : '') + '</span>' +
+      '<span class="st-sub">' + esc(subText) + '</span>' +
+      '</span>';
 
     if(due.length && !state.remindedSession && !state.open && !oldRem){
       state.remindedSession = true;
