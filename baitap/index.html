@@ -4272,14 +4272,14 @@ function renderTeacher(){
   var me=T.data.me||{name:'',role:'admin'};
   var html=header('<div style="text-align:right"><div class="small" style="font-weight:700">'+esc(isAdmin()?'👑 '+me.name:'👩‍🏫 '+me.name)+'</div><button class="link small" id="out">Thoát</button></div>')+
     (!isAdmin()?'<div class="muted small" style="margin:-8px 0 12px">Lớp của cô: <b>'+esc((me.classes||[]).join(', ')||'chưa được giao lớp')+'</b></div>':'')+
-    '<div class="tabs">'+(isAdmin()?'<button data-t="ov" class="'+(T.tab==='ov'?'on':'')+'">🏠 Tổng quan</button>':'')+'<button data-t="hw" class="'+(T.tab==='hw'?'on':'')+'">📚 Bài tập</button><button data-t="lp" class="'+(T.tab==='lp'?'on':'')+'">📘 Lesson Plan</button><button data-t="mini" class="'+(T.tab==='mini'?'on':'')+'">📝 Mini test</button><button data-t="students" class="'+(T.tab==='students'?'on':'')+'">👧 Học viên</button><button data-t="scores" class="'+(T.tab==='scores'?'on':'')+'">📊 Bảng điểm</button><button data-t="rep" class="'+(T.tab==='rep'?'on':'')+'">🏆 Kiểm tra tháng</button>'+
+    '<div class="tabs">'+(isAdmin()?'<button data-t="ov" class="'+(T.tab==='ov'?'on':'')+'">🏠 Tổng quan</button>':'')+'<button data-t="hw" class="'+(T.tab==='hw'?'on':'')+'">📚 Bài tập</button><button data-t="lp" class="'+(T.tab==='lp'?'on':'')+'">📘 Lesson Plan</button><button data-t="nk" class="'+(T.tab==='nk'?'on':'')+'">📔 Nhật Ký Học Tập</button><button data-t="mini" class="'+(T.tab==='mini'?'on':'')+'">📝 Mini test</button><button data-t="students" class="'+(T.tab==='students'?'on':'')+'">👧 Học viên</button><button data-t="scores" class="'+(T.tab==='scores'?'on':'')+'">📊 Bảng điểm</button><button data-t="rep" class="'+(T.tab==='rep'?'on':'')+'">🏆 Kiểm tra tháng</button>'+
     (isAdmin()?'<button data-t="solop" class="'+(T.tab==='solop'?'on':'')+'">📒 Sổ Lớp</button>':'')+
     (isAdmin()?'<button data-t="teachers" class="'+(T.tab==='teachers'?'on':'')+'">👩‍🏫 Giáo viên</button>':'')+
     (isAdmin()?'<button data-t="links" class="'+(T.tab==='links'?'on':'')+'">🔑 Mã lớp & link</button>':'')+'</div>';
   $('#app').innerHTML=html+'<div id="tb"></div>';
   $$('.tabs button').forEach(function(b){ b.onclick=function(){ T.tab=b.dataset.t; renderTeacher(); }; });
   $('#out').onclick=function(){ sstore('hw_pin',null); T.pin=null; BOOT.teacher=false; startStudent(); };
-  if(T.tab==='ov') tabOverview(); else if(T.tab==='rep') tabReports(); else if(T.tab==='hw') tabHomework(); else if(T.tab==='mini') tabMini(); else if(T.tab==='lp') tabLP(); else if(T.tab==='students') tabStudents(); else if(T.tab==='scores') tabScores(); else if(T.tab==='solop'&&isAdmin()) tabSoLop(); else if(T.tab==='teachers') tabTeachers(); else if(isAdmin()) tabLinks(); else tabHomework();
+  if(T.tab==='ov') tabOverview(); else if(T.tab==='rep') tabReports(); else if(T.tab==='hw') tabHomework(); else if(T.tab==='mini') tabMini(); else if(T.tab==='lp') tabLP(); else if(T.tab==='nk') tabNK(); else if(T.tab==='students') tabStudents(); else if(T.tab==='scores') tabScores(); else if(T.tab==='solop'&&isAdmin()) tabSoLop(); else if(T.tab==='teachers') tabTeachers(); else if(isAdmin()) tabLinks(); else tabHomework();
 }
 
 function countStudents(level, classes){ return T.data.students.filter(function(s){ return s.levels.indexOf(level)>=0 && (!classes||!classes.length||classes.indexOf(s.note)>=0); }).length; }
@@ -5627,6 +5627,79 @@ function lpOpen(lv, m, s){
   load();
 }
 
+
+/* =================================================================== */
+/* NHẬT KÝ HỌC TẬP – giáo viên xem & chép nhanh gửi phụ huynh / Zalo   */
+/* =================================================================== */
+var NKX = { data:null, month:{} };
+var NK_LV = ['superkids','happykids','movers','flyers','xaynen','ielts_wt1'];
+function nkLoad(){
+  return NKX.data ? Promise.resolve(NKX.data) : fetch('./nk_data.json?v=1').then(function(r){
+    if(!r.ok) throw new Error('Chưa tải được dữ liệu Nhật Ký Học Tập');
+    return r.json();
+  }).then(function(j){ NKX.data=j; return j; });
+}
+function tabNK(){
+  var lvs = myLevels().filter(function(l){ return NK_LV.indexOf(l.key)>=0; });
+  if(!lvs.length){ $('#tb').innerHTML='<div class="card empty">Chưa có Nhật Ký Học Tập cho lớp của cô.</div>'; return; }
+  if(!lvs.some(function(l){ return l.key===T.nkLevel; })) T.nkLevel = lvs[0].key;
+  var lv = T.nkLevel;
+  var head = '<h2 style="margin:0 0 4px">📔 Nhật Ký Học Tập</h2><p class="muted small" style="margin-top:0">Xem nội dung bài học &amp; dặn dò từng buổi, bấm <b>📋 Chép nhật ký</b> để gửi nhanh lên nhóm Zalo lớp.</p>'+
+    '<div class="filter">'+lvs.map(function(l){ return '<button data-nklv="'+l.key+'" class="'+(lv===l.key?'on':'')+'">'+((LEVEL_STYLE[l.key]||{}).i||'')+' '+esc(l.name)+'</button>'; }).join('')+'</div>';
+  var bindLv = function(){ $$('[data-nklv]').forEach(function(b){ b.onclick=function(){ T.nkLevel=b.dataset.nklv; tabNK(); }; }); };
+  if(!NKX.data){
+    $('#tb').innerHTML = head+'<div class="loading"><div><div class="spin"></div>Đang tải Nhật Ký Học Tập…</div></div>';
+    bindLv();
+    nkLoad().then(function(){ if(T.tab==='nk') tabNK(); }).catch(function(e){ $('#tb').innerHTML=head+'<div class="card empty">'+esc(e.message||e)+'</div>'; bindLv(); });
+    return;
+  }
+  var arr = NKX.data[lv] || [];
+  if(!arr.length){ $('#tb').innerHTML=head+'<div class="card empty">Chưa có nhật ký cho lớp này.</div>'; bindLv(); return; }
+  var mon = NKX.month[lv] || arr[0].m;
+  var mObj = arr.find(function(x){ return +x.m===+mon; }) || arr[0];
+  mon = mObj.m;
+  var keys = Object.keys(mObj.s||{}).sort(function(a,b){ return (+a)-(+b); });
+  var isWT1 = (lv==='ielts_wt1');
+  var monBar = isWT1 ? '' : ('<div class="mtmon"><span class="muted small" style="align-self:center;margin-right:4px">Tháng:</span>'+
+    arr.map(function(x){ return '<button data-nkm="'+x.m+'" class="'+(+x.m===+mon?'on':'')+'">'+x.m+'</button>'; }).join('')+'</div>');
+  var subTitle = '<div class="muted small" style="margin:6px 0 10px"><b>'+esc(mObj.title||('Tháng '+mon))+'</b> · '+keys.length+' buổi</div>';
+  var cards = keys.map(function(s){
+    var lbl = isWT1 ? ('Buổi '+s) : ('Nhật ký '+mon+'.'+s);
+    var sub = isWT1 ? 'IELTS Writing Task 1' : ('Buổi '+s);
+    return '<button class="lpcard'+(+s===9&&!isWT1?' test':'')+'" data-nks="'+esc(s)+'"><b>'+esc(lbl)+'</b><span>'+esc(sub)+'</span></button>';
+  }).join('');
+  $('#tb').innerHTML = head + monBar + subTitle + '<div class="lpgrid">'+cards+'</div>';
+  bindLv();
+  $$('[data-nkm]').forEach(function(b){ b.onclick=function(){ NKX.month[lv]=+b.dataset.nkm; tabNK(); }; });
+  $$('[data-nks]').forEach(function(b){ b.onclick=function(){ nkOpen(lv, mon, b.dataset.nks); }; });
+}
+function nkOpen(lv, mon, s){
+  var arr = (NKX.data && NKX.data[lv]) || [];
+  var mObj = arr.find(function(x){ return +x.m===+mon; }) || arr[0];
+  if(!mObj) return;
+  var txt = (mObj.s && mObj.s[String(s)]) || '';
+  var isWT1 = (lv==='ielts_wt1');
+  var title = (isWT1 ? ('Buổi '+s) : ('Buổi '+mon+'.'+s)) + ' – ' + ((LV[lv]||{}).name||lv);
+  var L = document.createElement('div');
+  L.className = 'mtp';
+  L.style.overflow = 'auto';
+  document.body.appendChild(L);
+  document.body.style.overflow = 'hidden';
+  function close(){ L.remove(); document.body.style.overflow=''; }
+  L.innerHTML = '<div class="wrap" style="max-width:820px">' +
+    '<div class="row between" style="margin:14px 0;flex-wrap:wrap;gap:8px">' +
+    '<h2 style="margin:0">📔 Nhật Ký Học Tập · ' + esc(title) + '</h2>' +
+    '<div class="row"><button class="btn sm" id="nkcp">📋 Chép nhật ký</button><button class="btn plain" id="nkx">✕ Đóng</button></div>' +
+    '</div>' +
+    '<div class="card"><pre style="white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:15px;line-height:1.65;margin:0">' + esc(txt) + '</pre></div>' +
+    '</div>';
+  $('#nkx', L).onclick = close;
+  $('#nkcp', L).onclick = function(){
+    try{
+      navigator.clipboard.writeText(txt).then(function(){ toast('Đã chép Nhật Ký Học Tập ✅'); }).catch(function(){ toast('Không chép được tự động, cô bôi đen chọn Sao chép nhé.'); });
+    }catch(e){ toast('Không chép được tự động.'); }
+  };
+}
 
 /* ===== Tab 📒 Sổ Lớp (chỉ Quản lý / Cô Hannah) ===== */
 var SL = { loaded:false, loading:false, classes:[], students:[], view:'classes', branch:'all', cls:'all', status:'active', q:'', payMonth:'2026-11' };
