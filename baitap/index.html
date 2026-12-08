@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -1365,43 +1364,18 @@ function rpOpenCertificatesPdf(studentItems, schema, testTitle, testDate, clsNam
   var monthMatch = String(testTitle||'').match(/tháng\s*(thứ\s*)?(\d+)/i);
   var classLine = (clsName + (monthMatch ? (' · MONTH ' + monthMatch[2]) : '')).toUpperCase();
 
-  var sealSvg = '<svg viewBox="0 0 100 120" width="76" height="90" xmlns="http://www.w3.org/2000/svg">' +
-    '<polygon points="30,72 20,115 36,105 46,116 50,76" fill="#F59E0B"/>' +
-    '<polygon points="70,72 80,115 64,105 54,116 50,76" fill="#D97706"/>' +
-    '<circle cx="50" cy="46" r="36" fill="#FBBF24" stroke="#B45309" stroke-width="2.5"/>' +
-    '<circle cx="50" cy="46" r="28" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5" stroke-dasharray="3,2"/>' +
-    '<text x="50" y="42" text-anchor="middle" font-size="8.5" font-weight="800" fill="#92400E" font-family="sans-serif">IELTS</text>' +
-    '<text x="50" y="54" text-anchor="middle" font-size="8.5" font-weight="800" fill="#92400E" font-family="sans-serif">HANNAH</text>' +
-    '</svg>';
+  var base = location.href.replace(/[?#].*$/, '').replace(/[^/]*$/, '');
+  var tplMap = { best: 'cert_best.jpg', exc: 'cert_exc.jpg', vg: 'cert_vg.jpg', other: 'cert_vg.jpg' };
 
   var pagesHtml = list.map(function(c){
-    var col = c.tier.color;
-    return '<div class="cert-page" style="--c:' + col + '">' +
-      '<div class="cert-bg">' +
-        '<div class="cert-corner tl"></div><div class="cert-corner br"></div>' +
-        '<div class="cert-gold-tl"></div><div class="cert-gold-br"></div>' +
-        '<div class="cert-inner">' +
-          '<div class="cert-brand">IELTS <span>HANNAH</span><small>Your English Your Success</small></div>' +
-          '<div class="cert-title">CERTIFICATE OF ACHIEVEMENT</div>' +
-          '<div class="cert-ribbon"><span>' + esc(c.tier.label) + '</span></div>' +
-          '<div class="cert-lead">This certificate is proudly presented to:</div>' +
-          '<div class="cert-name">' + esc(c.name) + '</div>' +
-          '<div class="cert-divider"><span></span><i></i><span></span></div>' +
-          '<div class="cert-praise">For achieving the highest academic performance, actively participating in classroom activities and demonstrating an outstanding learning attitude throughout the month. Keep trying and keep shining!</div>' +
-          '<div class="cert-foot">' +
-            '<div class="cert-sig-blk">' +
-              '<div class="cert-hand">Hannah</div>' +
-              '<div class="cert-sig-name">TRAN THI HONG HANH</div>' +
-              '<div class="cert-sig-sub">Head Teacher (Zalo: 0935248855)</div>' +
-            '</div>' +
-            '<div class="cert-seal">' + sealSvg + '</div>' +
-            '<div class="cert-meta-blk">' +
-              '<div class="cert-cls">' + esc(classLine) + '</div>' +
-              '<div class="cert-date">' + esc(dateStr) + '</div>' +
-            '</div>' +
-          '</div>' +
-        '</div>' +
-      '</div>' +
+    var tplUrl = base + (tplMap[c.tier.key] || 'cert_vg.jpg');
+    var nameLen = String(c.name || '').length;
+    var nameFs = nameLen > 26 ? '30px' : (nameLen > 20 ? '36px' : '42px');
+    return '<div class="cert-page">' +
+      '<img class="cert-tpl" src="' + esc(tplUrl) + '" alt="">' +
+      '<div class="cert-name" style="font-size:' + nameFs + '">' + esc(c.name) + '</div>' +
+      (dateStr ? '<div class="cert-date">' + esc(dateStr) + '</div>' : '') +
+      '<div class="cert-cls">' + esc(classLine) + '</div>' +
     '</div>';
   }).join('');
 
@@ -1409,36 +1383,19 @@ function rpOpenCertificatesPdf(studentItems, schema, testTitle, testDate, clsNam
   if(!w){ toast('Trình duyệt đang chặn popup. Cô cho phép mở popup để tải PDF Giấy Khen nhé.'); return; }
   w.document.open();
   w.document.write('<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Giấy Khen - ' + esc(clsName) + '</title>' +
-    '<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">' +
-    '<style>@page{size:A4 landscape;margin:0}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{margin:0;background:#E2E8F0;font-family:"Be Vietnam Pro",sans-serif;color:#1E293B}' +
+    '<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&display=swap" rel="stylesheet">' +
+    '<style>@page{size:A4 landscape;margin:0}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{margin:0;background:#E2E8F0;font-family:"Be Vietnam Pro",sans-serif;color:#061b4d}' +
     '.topbar{position:sticky;top:0;z-index:20;background:#061b4d;color:#fff;padding:10px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px}@media print{.topbar{display:none}body{background:#fff}}' +
     '.btnp{background:#D97706;color:#fff;border:none;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:14px}' +
-    '.cert-page{width:297mm;height:210mm;padding:7mm;margin:10px auto;background:var(--c);page-break-after:always;display:flex;position:relative;overflow:hidden;box-shadow:0 12px 32px rgba(0,0,0,.22)}@media print{.cert-page{margin:0;box-shadow:none}}' +
-    '.cert-bg{flex:1;background:radial-gradient(circle at 25% 25%,#FFFFFF 0%,#FAF7F0 65%,#F3EDE0 100%);border:2.5px solid #D4AF37;position:relative;display:flex;overflow:hidden}' +
-    '.cert-corner{position:absolute;width:130px;height:130px;background:var(--c);z-index:1}' +
-    '.cert-corner.tl{top:-65px;left:-65px;transform:rotate(45deg);box-shadow:0 0 0 6px #D4AF37}' +
-    '.cert-corner.br{bottom:-65px;right:-65px;transform:rotate(45deg);box-shadow:0 0 0 6px #D4AF37}' +
-    '.cert-gold-tl{position:absolute;top:14px;left:14px;right:14px;bottom:14px;border:1.5px solid rgba(212,175,55,.45);pointer-events:none;z-index:1}' +
-    '.cert-inner{position:relative;z-index:2;flex:1;padding:11mm 18mm 9mm;display:flex;flex-direction:column;align-items:center;text-align:center}' +
-    '.cert-brand{font-size:15px;font-weight:800;letter-spacing:1px;color:#B45309;margin-bottom:4px;line-height:1.1}.cert-brand span{color:var(--c)}.cert-brand small{display:block;font-size:8.5px;font-weight:600;color:#64748B;letter-spacing:1.2px}' +
-    '.cert-title{font-family:"Playfair Display",serif;font-size:34px;font-weight:800;color:var(--c);letter-spacing:2px;line-height:1.1;margin:2px 0 10px}' +
-    '.cert-ribbon{background:linear-gradient(90deg,#9A7B2C 0%,#E5C158 50%,#9A7B2C 100%);color:#1E293B;padding:6px 46px;font-family:"Playfair Display",serif;font-style:italic;font-size:21px;font-weight:700;clip-path:polygon(0 0,100% 0,95% 50%,100% 100%,0 100%,5% 50%);margin-bottom:14px;box-shadow:0 3px 8px rgba(0,0,0,.15)}' +
-    '.cert-lead{font-size:13.5px;font-weight:700;color:var(--c);margin-bottom:6px}' +
-    '.cert-name{font-family:"Be Vietnam Pro",sans-serif;font-size:40px;font-weight:800;color:var(--c);line-height:1.15;margin:2px 0 8px;white-space:nowrap}' +
-    '.cert-divider{display:flex;align-items:center;gap:8px;width:68%;margin:0 auto 10px}.cert-divider span{flex:1;height:1.5px;background:var(--c);opacity:.55}.cert-divider i{width:7px;height:7px;border-radius:50%;background:var(--c)}' +
-    '.cert-praise{font-family:"Playfair Display",serif;font-size:13px;color:var(--c);line-height:1.5;max-width:590px;margin-bottom:10px}' +
-    '.cert-foot{width:100%;display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto;padding:0 8px}' +
-    '.cert-sig-blk{text-align:center;min-width:210px}' +
-    '.cert-hand{font-family:"Dancing Script",cursive;font-size:28px;color:var(--c);line-height:1;margin-bottom:2px}' +
-    '.cert-sig-name{font-size:11.5px;font-weight:800;color:#0F172A;letter-spacing:.6px;border-top:1.5px solid #94A3B8;padding-top:3px}' +
-    '.cert-sig-sub{font-size:11px;font-style:italic;color:#334155}' +
-    '.cert-seal{display:flex;align-items:center;justify-content:center}' +
-    '.cert-meta-blk{text-align:right;min-width:210px}' +
-    '.cert-cls{font-size:11.5px;font-weight:800;color:#0F172A;letter-spacing:.5px}' +
-    '.cert-date{font-size:11.5px;font-weight:700;color:var(--c);margin-top:2px;border-top:1.5px solid #94A3B8;padding-top:3px;display:inline-block;min-width:130px;text-align:center}' +
+    '.cert-page{width:297mm;height:210mm;margin:10px auto;position:relative;overflow:hidden;page-break-after:always;background:#fff;box-shadow:0 12px 32px rgba(0,0,0,.22)}@media print{.cert-page{margin:0;box-shadow:none}}' +
+    '.cert-tpl{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block;pointer-events:none;z-index:1}' +
+    '.cert-name{position:absolute;top:41.5%;left:12%;width:76%;height:15.5%;display:flex;align-items:center;justify-content:center;text-align:center;font-family:"Be Vietnam Pro",sans-serif;font-weight:800;color:#061b4d;line-height:1.15;white-space:nowrap;z-index:2}' +
+    '.cert-date{position:absolute;bottom:11.2%;left:64%;width:22.8%;text-align:center;font-size:13px;font-weight:700;color:#061b4d;letter-spacing:.4px;z-index:2}' +
+    '.cert-cls{position:absolute;top:90.3%;left:64%;width:22.8%;text-align:center;font-size:10.5px;font-weight:800;color:#061b4d;letter-spacing:.4px;z-index:2}' +
     '</style></head><body>' +
     '<div class="topbar"><span>🏅 <b>' + list.length + ' Giấy Khen</b> (The Best: xanh đậm · Excellent: đỏ · Very Good: tím) – ' + esc(clsName) + '</span><button class="btnp" onclick="window.print()">📥 In / Lưu dưới dạng PDF</button></div>' +
-    pagesHtml + '<scr' + 'ipt>setTimeout(function(){window.print();},600);</scr' + 'ipt></body></html>');
+    pagesHtml +
+    '<scr' + 'ipt>(function(){var printed=false;function go(){if(printed)return;printed=true;setTimeout(function(){window.print();},250);}var imgs=document.images,left=imgs.length;if(!left){go();return;}for(var i=0;i<imgs.length;i++){if(imgs[i].complete){if(--left===0)go();}else{imgs[i].onload=imgs[i].onerror=function(){if(--left===0)go();};}}setTimeout(go,3000);})();</scr' + 'ipt></body></html>');
   w.document.close();
 }
 
