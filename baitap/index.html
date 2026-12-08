@@ -5578,9 +5578,148 @@ function mtBoard(lv){
 /* LESSON PLAN – giáo viên mở bài và dạy trực tiếp                      */
 /* =================================================================== */
 var LPX = { months:{}, month:{}, data:null };
-var LP_LV = ['superkids','happykids','movers','flyers'];
+var LP_LV = ['superkids','happykids','movers','flyers','xaynen'];
+var XN_TESTS_CACHE = null;
+function xnLoadTests(){
+  return XN_TESTS_CACHE ? Promise.resolve(XN_TESTS_CACHE) : fetch('./xaynen_tests.json?v=1').then(function(r){ if(!r.ok) throw new Error('Chưa tải được dữ liệu bài kiểm tra Xây Nền'); return r.json(); }).then(function(j){ XN_TESTS_CACHE=j; return j; });
+}
+function xnOpenTestPdf(m, mode){
+  var w = window.open('', '_blank');
+  if(!w){ toast('Trình duyệt đang chặn popup. Cô cho phép mở popup để xem/tải PDF nhé.'); return; }
+  w.document.open();
+  w.document.write('<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Đang tải...</title></head><body style="font-family:sans-serif;padding:24px">Đang tải đề kiểm tra Tháng '+m+'...</body></html>');
+  w.document.close();
+  xnLoadTests().then(function(all){
+    var d = all[String(m)];
+    if(!d){ w.document.body.innerHTML = 'Chưa có dữ liệu đề kiểm tra cho Tháng ' + m; return; }
+    var isStu = (mode === 'student');
+    var logoHtml = '<div style="display:flex;align-items:center;gap:8px"><img src="./icon-96.png" style="height:40px;width:40px;border-radius:8px;object-fit:contain" onerror="this.style.display=\'none\'"><div><div style="font-weight:900;font-size:15px;letter-spacing:.4px"><span style="color:#061b4d">IELTS</span> <span style="color:#d97706">HANNAH</span></div><div style="font-size:9px;color:#475569">Your English Your Success</div></div></div>';
+    var baseCss = '@page{size:A4 portrait;margin:10mm 12mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{margin:0;background:#e2e8f0;font-family:"Be Vietnam Pro",Arial,sans-serif;color:#0f172a;font-size:11.5px;line-height:1.38}'+
+      '.topbar{position:sticky;top:0;z-index:20;background:#061b4d;color:#fff;padding:10px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px}@media print{.topbar{display:none}body{background:#fff}}'+
+      '.btnp{background:#d97706;color:#fff;border:none;border-radius:7px;padding:7px 14px;font-weight:700;cursor:pointer;font-size:13px}'+
+      '.sheet{width:210mm;min-height:297mm;margin:10px auto;background:#fff;padding:10mm 12mm;box-shadow:0 8px 24px rgba(0,0,0,.15)}@media print{.sheet{width:auto;min-height:auto;margin:0;padding:0;box-shadow:none}}'+
+      '.pbreak{page-break-after:always}@media print{.pbreak{page-break-after:always}}'+
+      '.hdr{display:flex;justify-content:space-between;align-items:center;border:1.5px solid #061b4d;border-radius:6px;padding:7px 10px;margin-bottom:8px;background:#f8fafc}'+
+      '.hdr-r{text-align:right}.hdr-r h2{margin:0;font-size:14px;color:#061b4d;text-transform:uppercase}.hdr-r div{font-size:10.5px;color:#334155;font-weight:600}'+
+      '.meta{width:100%;border-collapse:collapse;margin-bottom:8px;font-size:11px}.meta td{border:1px solid #cbd5e1;padding:4px 8px}'+
+      '.secbar{display:flex;justify-content:space-between;align-items:center;background:#061b4d;color:#fff;padding:5px 10px;font-weight:800;font-size:12px;border-radius:4px;margin:8px 0 5px}'+
+      '.subnote{font-size:10.5px;color:#475569;font-style:italic;margin:0 0 6px}'+
+      'table.t{width:100%;border-collapse:collapse;margin-bottom:6px;font-size:10.8px}table.t th,table.t td{border:1px solid #cbd5e1;padding:4px 6px;vertical-align:top}table.t th{background:#f1f5f9;color:#061b4d;text-align:left}'+
+      '.wbank{border:1.5px dashed #061b4d;background:#f8fafc;padding:6px 8px;border-radius:5px;text-align:center;font-weight:700;font-size:11px;margin-bottom:6px;letter-spacing:.2px}'+
+      '.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:5px 10px;margin-bottom:8px}.vcard{border:1px solid #cbd5e1;border-radius:4px;padding:5px 7px;font-size:10.8px}'+
+      '.dline{border-bottom:1px dotted #64748b;height:21px;margin-bottom:3px;display:flex;align-items:flex-end;font-size:11px}'+
+      '.wline{border-bottom:1px dotted #94a3b8;height:19px;margin:2px 0 6px}'+
+      '.tip{background:#fef3c7;border:1px solid #f59e0b;border-radius:4px;padding:5px 8px;font-size:10.5px;margin-top:5px}';
+
+    var html = '';
+    if(isStu){
+      // PAGE 1: Header + Part 1 (Listening) + Part 2 (Pronunciation)
+      var p1Lines = d.part1.map(function(_,i){ return '<div class="dline"><b style="min-width:22px">'+(i+1)+'.</b></div>'; }).join('');
+      var p2Rows = '<tr><td><b>A. Sounds &amp; Ending Sounds</b></td><td>Âm đơn &amp; âm cuối</td><td style="text-align:center"><b>5</b></td><td>Đọc đúng nguyên âm, phụ âm (/θ/, /ð/, /v/, /ʃ/…) và KHÔNG nuốt âm cuối (-s, -ed, /t/, /d/, /k/…).</td></tr>'+
+        '<tr><td><b>B. Word &amp; Sentence Stress</b></td><td>Trọng âm từ &amp; câu</td><td style="text-align:center"><b>4</b></td><td>Nhấn đúng trọng âm từ và nhấn vào từ mang nghĩa chính trong câu.</td></tr>'+
+        '<tr><td><b>C. Linking &amp; Intonation</b></td><td>Nối âm &amp; ngữ điệu</td><td style="text-align:center"><b>3</b></td><td>Nối âm tự nhiên (phụ âm cuối + nguyên âm đầu), lên giọng cuối câu hỏi Yes/No, xuống giọng câu kể.</td></tr>'+
+        '<tr><td><b>D. Fluency &amp; Clarity</b></td><td>Trôi chảy &amp; rõ ràng</td><td style="text-align:center"><b>3</b></td><td>Đọc liền mạch, không ngắt từng từ, tốc độ vừa phải, âm lượng rõ ràng, tự tin.</td></tr>'+
+        '<tr style="background:#f1f5f9"><td colspan="2"><b>TOTAL / TỔNG</b></td><td style="text-align:center"><b>15</b></td><td><b>Điểm của em: ______ / 15</b></td></tr>';
+      var page1 = '<div class="sheet pbreak">'+
+        '<div class="hdr">'+logoHtml+'<div class="hdr-r"><h2>END-OF-MONTH TEST – THÁNG '+m+'</h2><div>Xây Nền (Foundation) · Student’s Test Paper</div></div></div>'+
+        '<table class="meta"><tr><td><b>Student Name:</b> …………………………………………</td><td><b>Teacher:</b> Ms. Hannah</td></tr><tr><td><b>Class:</b> Xây Nền – Tháng '+m+'</td><td><b>Test Date:</b> ………/………/2026</td></tr></table>'+
+        '<div class="subnote">Tổng điểm: <b>60 điểm</b> – gồm 4 phần, mỗi phần 15 điểm. Viết rõ ràng bằng bút mực. ('+esc(d.summary)+')</div>'+
+        '<div class="secbar"><span>PART 1 · LISTENING – Nghe chép chính tả</span><span>______ / 15</span></div>'+
+        '<div class="subnote">Listen to the teacher and write down each sentence you hear. You will hear each sentence 3 times.</div>'+
+        p1Lines +
+        '<div class="secbar" style="margin-top:10px"><span>PART 2 · PRONUNCIATION – Phát âm</span><span>______ / 15</span></div>'+
+        '<div class="subnote">Read aloud the 10 sentences from Part 1 to your teacher. The teacher will mark you using the criteria below.</div>'+
+        '<table class="t"><tr><th>Criteria / Tiêu chí</th><th>Tiếng Việt</th><th style="width:42px">Điểm</th><th>Giáo viên sẽ lắng nghe…</th></tr>'+p2Rows+'</table>'+
+        '<div class="tip">💡 <b>Tips:</b> Đọc chậm, rõ; nhớ bật âm cuối (-s, -ed, /t/, /d/); lên giọng ở cuối câu hỏi Yes/No; nối âm giữa phụ âm cuối và nguyên âm đầu.</div>'+
+      '</div>';
+
+      // PAGE 2: Part 3 Exercise 1 + Exercise 2 (1-5)
+      var ex1Cards = d.part3.ex1.map(function(x, i){
+        return '<div class="vcard"><b>'+(i+1)+'.</b> '+esc(x.vi)+' <span style="float:right;color:#475569">…………………………</span></div>';
+      }).join('');
+      var ex2a = d.part3.ex2.slice(0,5).map(function(x, i){
+        return '<div style="margin-bottom:6px"><b>'+(i+1)+'.</b> '+esc(x.prompt)+'<br><span style="color:#475569;font-size:10.3px">→ '+esc(x.vi)+'</span></div>';
+      }).join('');
+      var page2 = '<div class="sheet pbreak">'+
+        '<div class="secbar" style="margin-top:0"><span>PART 3 · VOCABULARY – Từ vựng ('+esc(d.epRange)+')</span><span>______ / 15</span></div>'+
+        '<div style="font-weight:700;margin:4px 0 2px">Exercise 1 – Word Bank Match (5 điểm – 0.5 điểm/câu)</div>'+
+        '<div class="subnote">Read the Vietnamese meanings and write the correct English word/phrase from the box.</div>'+
+        '<div class="wbank">'+d.part3.wordBank.map(esc).join(' &nbsp;•&nbsp; ')+'</div>'+
+        '<div class="vgrid">'+ex1Cards+'</div>'+
+        '<div style="font-weight:700;margin:8px 0 2px">Exercise 2 – Complete the phrases. Use the PAST SIMPLE (5 điểm – 0.5 điểm/câu)</div>'+
+        '<div class="subnote">Chia động từ trong ngoặc ở thì quá khứ đơn và điền tiểu từ/giới từ còn thiếu (nếu có).</div>'+
+        ex2a +
+      '</div>';
+
+      // PAGE 3: Part 3 Exercise 2 (6-10) + Exercise 3 (1-5)
+      var ex2b = d.part3.ex2.slice(5,10).map(function(x, i){
+        return '<div style="margin-bottom:6px"><b>'+(i+6)+'.</b> '+esc(x.prompt)+'<br><span style="color:#475569;font-size:10.3px">→ '+esc(x.vi)+'</span></div>';
+      }).join('');
+      var ex3 = d.part3.ex3.map(function(x, i){
+        return '<div style="margin-bottom:6px"><b>'+(i+1)+'.</b> '+esc(x.vi)+'<div class="wline"></div></div>';
+      }).join('');
+      var page3 = '<div class="sheet pbreak">'+
+        '<div style="font-weight:700;margin:0 0 4px">Exercise 2 (tiếp theo – Câu 6–10)</div>'+
+        ex2b +
+        '<div style="font-weight:700;margin:12px 0 2px">Exercise 3 – Translate into English. Use the PAST SIMPLE (5 điểm – 1 điểm/câu)</div>'+
+        '<div class="subnote">Dịch sang tiếng Anh, dùng các cụm từ đã học ở '+esc(d.epRange)+'.</div>'+
+        ex3 +
+      '</div>';
+
+      // PAGE 4: Part 4 Writing (10 sentences)
+      var p4 = d.part4.map(function(x, i){
+        return '<div style="margin-bottom:5px"><b>'+(i+1)+'.</b> '+esc(x.vi)+'<div class="wline"></div></div>';
+      }).join('');
+      var page4 = '<div class="sheet">'+
+        '<div class="secbar" style="margin-top:0"><span>PART 4 · WRITING – Dịch câu ('+esc(d.ctRange)+')</span><span>______ / 15</span></div>'+
+        '<div class="subnote">Translate the sentences into English. Use the grammar structures you learnt this month. (1.5 điểm/câu)</div>'+
+        p4 +
+      '</div>';
+
+      html = '<div class="topbar"><span>📄 <b>Đề Kiểm Tra Học Viên – Xây Nền Tháng '+m+'</b> (4 trang A4 · 60 điểm)</span><button class="btnp" onclick="window.print()">📥 In / Lưu PDF (4 trang)</button></div>' + page1 + page2 + page3 + page4;
+    } else {
+      // TEACHER ANSWER KEY & RUBRIC
+      var p1Rows = d.part1.map(function(x,i){ return '<tr><td>'+(i+1)+'</td><td><b>'+esc(x.en)+'</b></td><td style="font-size:10px;color:#334155">'+esc(x.ipa)+'</td><td>'+esc(x.source)+'</td></tr>'; }).join('');
+      var p2Focus = d.part1.map(function(x,i){ return '<tr><td>'+(i+1)+'</td><td>'+esc(x.en)+'</td><td>'+esc(x.focus)+'</td></tr>'; }).join('');
+      var ex1Ans = d.part3.ex1.map(function(x,i){ return '<tr><td>'+(i+1)+'</td><td><b>'+esc(x.answer)+'</b></td><td>'+esc(x.vi)+'</td></tr>'; }).join('');
+      var ex2Ans = d.part3.ex2.map(function(x,i){ return '<tr><td>'+(i+1)+'</td><td>'+esc(x.full)+'</td><td><b>'+esc(x.answer)+'</b></td><td>'+esc(x.source)+'</td></tr>'; }).join('');
+      var ex3Ans = d.part3.ex3.map(function(x,i){ return '<tr><td>'+(i+1)+'</td><td><b>'+esc(x.model)+'</b><br><span style="color:#475569">'+esc(x.vi)+'</span></td><td>'+esc(x.keyPhrase)+'</td></tr>'; }).join('');
+      var p4Ans = d.part4.map(function(x,i){ return '<tr><td>'+(i+1)+'</td><td>'+esc(x.vi)+'</td><td><b>'+esc(x.model)+'</b></td><td>'+esc(x.check)+'</td></tr>'; }).join('');
+
+      html = '<div class="topbar"><span>📝 <b>Đáp Án &amp; Rubric Giáo Viên – Xây Nền Tháng '+m+'</b></span><button class="btnp" onclick="window.print()">📥 In / Lưu PDF Giáo Viên</button></div>'+
+        '<div class="sheet">'+
+          '<div class="hdr">'+logoHtml+'<div class="hdr-r"><h2>END-OF-MONTH TEST – THÁNG '+m+'</h2><div>Answer Key &amp; Marking Rubric (Dành cho giáo viên)</div></div></div>'+
+          '<div class="subnote"><b>Nội dung tháng '+m+':</b> '+esc(d.summary)+'</div>'+
+          '<div class="secbar"><span>PART 1 · LISTENING – Script đọc chính tả &amp; Đáp án</span><span>______ / 15</span></div>'+
+          '<div class="subnote">Cách đọc: Mỗi câu đọc 3 lần – (1) tốc độ tự nhiên, (2) chậm, ngắt theo cụm, (3) tốc độ tự nhiên. Thang chấm: 1.5đ/câu; trừ 0.25đ/lỗi chính tả, thiếu/thừa từ, thiếu âm cuối (-s, -ed, ’ll, ’s).</div>'+
+          '<table class="t"><tr><th>#</th><th>Sentence (đáp án)</th><th>IPA</th><th>Source</th></tr>'+p1Rows+'</table>'+
+          '<div class="secbar"><span>PART 2 · PRONUNCIATION – Rubric &amp; Pronunciation Focus</span><span>______ / 15</span></div>'+
+          '<div class="subnote">Chấm theo 4 tiêu chí: A. Sounds &amp; Ending Sounds (5đ) · B. Word &amp; Sentence Stress (4đ) · C. Linking &amp; Intonation (3đ) · D. Fluency &amp; Clarity (3đ).</div>'+
+          '<table class="t"><tr><th>#</th><th>Sentence</th><th>Focus – lỗi thường gặp cần nghe</th></tr>'+p2Focus+'</table>'+
+          '<div class="secbar"><span>PART 3 · VOCABULARY – Đáp án ('+esc(d.epRange)+')</span><span>______ / 15</span></div>'+
+          '<div style="font-weight:700;margin:4px 0">Exercise 1 (5đ – 0.5đ/câu; sai chính tả 0.25đ)</div>'+
+          '<table class="t"><tr><th>#</th><th>Answer</th><th>Nghĩa tiếng Việt</th></tr>'+ex1Ans+'</table>'+
+          '<div style="font-weight:700;margin:6px 0">Exercise 2 (5đ – 0.5đ/câu; đúng 1/2 chỗ trống 0.25đ)</div>'+
+          '<table class="t"><tr><th>#</th><th>Full sentence</th><th>Answer</th><th>Source</th></tr>'+ex2Ans+'</table>'+
+          '<div style="font-weight:700;margin:6px 0">Exercise 3 (5đ – 1đ/câu: 0.5đ động từ Past Simple + 0.5đ cụm từ)</div>'+
+          '<table class="t"><tr><th>#</th><th>Model answer</th><th>Cụm bắt buộc</th></tr>'+ex3Ans+'</table>'+
+          '<div class="secbar"><span>PART 4 · WRITING – Đáp án dịch câu ('+esc(d.ctRange)+')</span><span>______ / 15</span></div>'+
+          '<div class="subnote">Thang chấm (1.5đ/câu): 0.75đ đúng cấu trúc &amp; dạng động từ (to+V / V-ing / N) · 0.5đ đúng cụm từ · 0.25đ chính tả &amp; ngữ pháp. Sai cấu trúc chính tối đa 0.5đ/câu.</div>'+
+          '<table class="t"><tr><th>#</th><th>Câu tiếng Việt</th><th>Model answer</th><th>Structure / check</th></tr>'+p4Ans+'</table>'+
+          '<div class="secbar"><span>QUY ĐỔI ĐIỂM SANG TEST REPORT (TỔNG 60 ĐIỂM)</span><span>60 PTS</span></div>'+
+          '<table class="t"><tr><th>NEED IMPROVEMENT (★)</th><th>PASS (★★)</th><th>GOOD (★★★)</th><th>VERY GOOD (★★★★)</th><th>EXCELLENT (★★★★★)</th><th>THE BEST (★★★★★)</th></tr>'+
+          '<tr style="text-align:center;font-weight:700"><td>0 – 29</td><td>30 – 39</td><td>40 – 46</td><td>47 – 52</td><td>53 – 58</td><td>59 – 60</td></tr></table>'+
+        '</div>';
+    }
+    w.document.open();
+    w.document.write('<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>'+(isStu?'Đề kiểm tra':'Đáp án & Rubric')+' Xây Nền Tháng '+m+'</title>'+
+      '<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800;900&display=swap" rel="stylesheet">'+
+      '<style>'+baseCss+'</style></head><body>'+html+'</body></html>');
+    w.document.close();
+  }).catch(function(e){ w.document.body.innerHTML = 'Lỗi: ' + (e.message || e); });
+}
 function lpLoadStatic(lv){
-  var ready = LPX.data ? Promise.resolve(LPX.data) : fetch('./lp_data.json?v=1').then(function(r){ if(!r.ok) throw new Error('Chưa tải được dữ liệu lesson plan'); return r.json(); }).then(function(j){ LPX.data=j; return j; });
+  var ready = LPX.data ? Promise.resolve(LPX.data) : fetch('./lp_data.json?v=2').then(function(r){ if(!r.ok) throw new Error('Chưa tải được dữ liệu lesson plan'); return r.json(); }).then(function(j){ LPX.data=j; return j; });
   return ready.then(function(j){
     var arr=j[lv]||[];
     LPX.months[lv]={months:arr.map(function(x){ return x.m; })};
@@ -5590,6 +5729,86 @@ function lpLoadStatic(lv){
 function lpBuildHtml(lv, m, s, arr){
   var mObj = (arr||[]).find(function(x){ return +x.m===+m; });
   if(!mObj) return '<div class="card empty">Chưa có lesson plan cho tháng '+m+'.</div>';
+  function linkify(txt){
+    return String(txt||'').split(/(https?:\/\/\S+)/g).map(function(p){
+      if(!/^https?:\/\//.test(p)) return esc(p);
+      var u=p.replace(/[.,;)]+$/,''), tr=p.slice(u.length), low=u.toLowerCase();
+      var lbl=/youtu/.test(low)?'Xem Video YouTube':/canva/.test(low)?'Mở Slide / Flashcards Canva':/shadowingenglish/.test(low)?'Mở Bài Shadowing':/yourhomework/.test(low)?'Luyện tập Yourhomework.net':/chatgpt/.test(low)?'Mở Bài tập ChatGPT':/1drv\.ms|\.pdf/.test(low)?'Mở Tài liệu / Sách PDF':u;
+      return '<a href="'+esc(u)+'">'+esc(lbl)+'</a>'+esc(tr);
+    }).join('');
+  }
+  if(lv === 'xaynen'){
+    var obj = (mObj.s && mObj.s[String(s)]) || null;
+    if(!obj) return '<div class="card empty">Chưa có dữ liệu cho buổi '+m+'.'+s+'.</div>';
+    var isT = (obj.type === 'test_p1' || obj.type === 'test_p2');
+    var h = '<h1>LESSON PLAN '+m+'.'+s+' – XÂY NỀN (FOUNDATION)</h1>'+
+      '<div class="lp-sub">'+esc(mObj.t)+'</div>'+
+      '<table class="lp-info"><tr><td>Teacher</td><td>Ms. Hannah Tran</td><td>Level &amp; Phase</td><td>Xây Nền (A2–B1) · Giai đoạn '+obj.phase+'</td></tr>'+
+      '<tr><td>Duration</td><td>'+(obj.duration||'90 phút')+'</td><td>Class Size</td><td>Trực tiếp · 20–30 học viên (chia 4–5 đội thi đua)</td></tr>'+
+      '<tr><td>Lesson</td><td>Buổi '+m+'.'+s+(isT?' (Kiểm tra cuối tháng)':'')+'</td><td>Coursebooks</td><td>Giáo trình Xây Nền · English Phrases · 99 Structures · LPTD 1</td></tr></table>';
+    if(obj.type === 'test_p1'){
+      h += '<div class="lpnote" style="margin:12px 0">⏳ <b>'+esc(obj.note)+'</b></div>'+
+        '<h2>Nội dung kiểm tra dự kiến (theo Syllabus)</h2>'+
+        '<div class="card"><p>'+esc(obj.summary)+'</p></div>';
+      return h;
+    }
+    if(obj.type === 'test_p2'){
+      h += '<div class="card" style="margin:12px 0;background:#f8fafc;border:1.5px solid #061b4d">'+
+        '<h2 style="margin-top:0">🏆 '+esc(obj.title)+'</h2>'+
+        '<p><b>English Phrases:</b> '+esc(obj.phrases)+'</p>'+
+        '<p><b>99 Grammar Structures:</b> '+esc(obj.grammar)+'</p>'+
+        '<p><b>LPTD 1 (Listening &amp; Pronunciation):</b> '+esc(obj.lptd)+'</p>'+
+        '<div class="row" style="gap:10px;flex-wrap:wrap;margin-top:12px">'+
+          '<button class="btn xn_test_btn" data-xnm="'+m+'" data-xntest="student">📄 Mở Đề Kiểm Tra Học Viên (4 trang A4 – 60đ)</button>'+
+          '<button class="btn plain xn_test_btn" data-xnm="'+m+'" data-xntest="teacher">📝 Mở Đáp Án &amp; Rubric Chấm Điểm Giáo Viên</button>'+
+        '</div></div>'+
+        '<h2>Quy trình tổ chức buổi kiểm tra (90 phút)</h2>'+
+        '<table><tr><th>Stage</th><th>Duration</th><th>Details</th><th>Teacher\'s Language</th></tr>'+
+          '<tr><td class="st">1. Setup &amp; Part 1 Listening</td><td class="du">20’</td><td>Phát đề 4 trang. GV đọc 10 câu LPTD 1 mỗi câu 3 lần (tự nhiên → chậm theo cụm → tự nhiên).</td><td class="tl">“Pens ready! You will hear each sentence 3 times. Listen for chunks and ending sounds!”</td></tr>'+
+          '<tr><td class="st">2. Part 3 &amp; 4 (Written) + Part 2 (1-1)</td><td class="du">60’</td><td>Cả lớp làm Part 3 (Vocab 15đ) &amp; Part 4 (Writing 15đ). GV gọi luân phiên từng bạn lên đọc to 10 câu Part 1 để chấm Part 2 (Pronunciation 15đ) theo Rubric.</td><td class="tl">“Keep working on Parts 3 &amp; 4. When I call your name, come up and read Part 1 clearly!”</td></tr>'+
+          '<tr><td class="st">3. Thu bài &amp; Tổng kết</td><td class="du">10’</td><td>Thu đề kiểm tra, nhắc lỗi phát âm/cấu trúc hay gặp và dặn BTVN tuần tới trên app.</td><td class="tl">“Time’s up! Pencils down. Well done everyone!”</td></tr></table>';
+      return h;
+    }
+    var res = obj.resources || {};
+    var resLines = [];
+    if(res.epPpt) resLines.push('<p><b>PowerPoint English Phrases:</b> <code>'+esc(res.epPpt)+'</code></p>');
+    if(res.epVid) resLines.push('<p><b>Video English Phrases:</b> <code>'+esc(res.epVid)+'</code></p>');
+    if(res.grammarPpts && res.grammarPpts.length) resLines.push('<p><b>PowerPoint 99 Grammar:</b> '+res.grammarPpts.map(function(x){ return '<code>'+esc(x)+'</code>'; }).join(' · ')+'</p>');
+    if(res.epLp) resLines.push('<p><b>Lesson Plan Phrases mẫu:</b> <code>'+esc(res.epLp)+'</code></p>');
+    if(res.grammarLps && res.grammarLps.length) resLines.push('<p><b>Lesson Plan Grammar mẫu:</b> '+res.grammarLps.map(function(x){ return '<code>'+esc(x)+'</code>'; }).join(' · ')+'</p>');
+    if(res.urls && res.urls.length) resLines.push('<p><b>Links trực tuyến:</b> '+res.urls.map(linkify).join(' &nbsp;|&nbsp; ')+'</p>');
+    if(resLines.length) h += '<h2>Tài nguyên · PowerPoint · Video · Links</h2><div class="card" style="padding:10px 14px">'+resLines.join('')+'</div>';
+
+    h += '<h2>Lesson Outcomes <small>(Mục tiêu buổi học)</small></h2><table class="lp-obj">'+
+      (obj.outcomes||[]).map(function(o,idx){ return '<tr><td>Outcome '+(idx+1)+'</td><td>'+esc(o)+'</td></tr>'; }).join('')+'</table>';
+
+    if(obj.mainContent) h += '<p><b>Nội dung Giáo trình Xây Nền:</b> '+esc(obj.mainContent)+'</p>';
+    if(obj.epCards && obj.epCards.length){
+      h += '<h2>Target Chunks – '+esc(obj.epTitle||'')+'</h2><div class="card" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px;padding:10px">'+
+        obj.epCards.map(function(c){ return '<div style="font-size:13px;border:1px solid #e2e8f0;border-radius:6px;padding:5px 8px"><b>'+esc(c.en)+'</b> <span class="muted small">'+esc(c.ipa)+'</span><br><span style="color:#475569">'+esc(c.vi)+'</span></div>'; }).join('')+'</div>';
+    }
+    if(obj.grammarList && obj.grammarList.length){
+      h += '<h2>99 Grammar Structures &amp; Ví dụ</h2><div class="card" style="padding:10px 14px">'+
+        obj.grammarList.map(function(g){ return '<p style="margin:3px 0">• <b>'+esc(g)+'</b></p>'; }).join('')+
+        ((obj.grammarExamples&&obj.grammarExamples.length)?'<div style="margin-top:6px;font-size:13px;color:#334155">'+obj.grammarExamples.map(function(ex){ return '<div>– '+esc(ex.en)+' → <i>'+esc(ex.vi)+'</i></div>'; }).join('')+'</div>':'')+
+        '</div>';
+    }
+    if(obj.lptdTitle) h += '<p><b>LPTD 1 (Listening &amp; Shadowing):</b> '+linkify(obj.lptdTitle)+'</p>';
+
+    h += '<h2>Procedure <small>(90 phút · Lớp 20–30 bạn · More Student Talking Time)</small></h2>'+
+      '<table><tr><th>Stage</th><th>Duration</th><th>Procedure · ICQ · CCQ · Activity (Thi đua lớp 20–30 bạn)</th><th>Teacher\'s Language</th></tr>'+
+      (obj.steps||[]).map(function(st){
+        var minMatch = String(st.time||'').match(/(\d+)/);
+        var durCell = minMatch ? minMatch[1]+'’' : esc(st.time);
+        return '<tr><td class="st">'+esc(st.stage)+'</td><td class="du">'+durCell+'</td><td>'+
+          '<p><b>Mục tiêu:</b> '+esc(st.aim)+'</p>'+
+          '<p><b>Cách đi bài:</b> '+esc(st.procedure)+'</p>'+
+          '<p><b>ICQ:</b> '+esc(st.icq)+' &nbsp;|&nbsp; <b>CCQ:</b> '+esc(st.ccq)+'</p>'+
+          '<p><b>🏆 Activity (20–30 bạn):</b> '+esc(st.activity)+'</p>'+
+        '</td><td class="tl">'+esc(st.teacherLang)+'</td></tr>';
+      }).join('')+'</table>';
+    return h;
+  }
   var raw = (mObj.s && mObj.s[String(s)]) || '';
   var isM = (lv==='movers'), lvName = isM?'MOVERS (A1)':'FLYERS (A2)', age = isM?'8–12 tuổi':'9–14 tuổi';
   var bookName = isM?'Get Ready for Movers (Oxford)':'Get Ready for Flyers 2nd Edition (Oxford)';
@@ -5667,7 +5886,7 @@ function tabLP(){
   if(LP_LV.indexOf(lv)<0){ $('#tb').innerHTML=head+'<div class="card empty"><div class="e">📘</div>Lesson plan lớp '+esc((LV[lv]||{}).name||lv)+' đang được soạn.</div>'; bind(); return; }
   var d=LPX.months[lv];
   if(!d){ $('#tb').innerHTML=head+'<div class="loading"><div><div class="spin"></div>Đang tải…</div></div>'; bind();
-    var p = (lv==='movers'||lv==='flyers') ? lpLoadStatic(lv).then(function(){ return LPX.months[lv]; }) : api('t_lpMonths',T.pin,lv);
+    var p = (lv==='movers'||lv==='flyers'||lv==='xaynen') ? lpLoadStatic(lv).then(function(){ return LPX.months[lv]; }) : api('t_lpMonths',T.pin,lv);
     p.then(function(r){ LPX.months[lv]=r; if(T.tab==='lp'&&T.lpLevel===lv) tabLP(); }).catch(function(e){ $('#tb').innerHTML=head+'<div class="card empty">'+esc(e.message||e)+'</div>'; bind(); });
     return; }
   if(!d.months.length){ $('#tb').innerHTML=head+'<div class="card empty">Chưa có lesson plan cho lớp này.</div>'; bind(); return; }
@@ -5719,6 +5938,7 @@ function lpProcess(box, r){
     var t=td.textContent.trim(), m=t.match(/^(\d{1,2})\s*(?:’|'|′|phút)$/);
     if(m&&+m[1]<=45) td.innerHTML='<button class="lpdur" data-min="'+m[1]+'" title="Bấm giờ '+m[1]+' phút">⏱ '+m[1]+'’</button>';
   });
+  $$('.xn_test_btn',box).forEach(function(b){ b.onclick=function(){ xnOpenTestPdf(+b.dataset.xnm, b.dataset.xntest); }; });
   $$('a',box).forEach(function(a){
     var u=a.getAttribute('href')||'';
     a.removeAttribute('download');
@@ -5753,7 +5973,7 @@ function lpOpen(lv, m, s){
     $('#lpa',L).onclick=function(){ fs=Math.max(12,fs-1); $('.lpdoc',L).style.fontSize=fs+'px'; try{ localStorage.setItem('lpfs',fs); }catch(e){} };
     $('#lpb',L).onclick=function(){ fs=Math.min(24,fs+1); $('.lpdoc',L).style.fontSize=fs+'px'; try{ localStorage.setItem('lpfs',fs); }catch(e){} };
     TM=lpTimerUI($('#lptimer',L));
-    var pLp = (lv==='movers'||lv==='flyers')
+    var pLp = (lv==='movers'||lv==='flyers'||lv==='xaynen')
       ? lpLoadStatic(lv).then(function(arr){ return { html:lpBuildHtml(lv,m,s,arr), imgs:{}, auto:false, who:(T.data&&T.data.me&&T.data.me.name)||'Giáo viên' }; })
       : api('t_lpGet',T.pin,lv,m,s);
     pLp.then(function(r){
