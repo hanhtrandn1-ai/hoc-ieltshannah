@@ -5509,6 +5509,7 @@ function mtScore(t){
   function close(){ L.remove(); document.body.style.overflow=''; }
   var guide=t.scoreOnly ? 'Nhập điểm mini test (thang 10 điểm) cho từng buổi từ 1 đến 8 của mỗi tháng.' : t.pages.filter(function(p){ return p.pts; }).map(function(p){ return 'P'+(p.part+1)+' · '+esc(p.title||(p.t==='qa'?p.q:''))+': '+String(p.pts).replace('.',',')+'đ'; }).join('<br>');
   function load(){
+    LPX.cur={lv:lv,m:m,s:s};
     L.innerHTML='<div class="wrap" style="max-width:980px"><div class="row between" style="margin:14px 0"><h2 style="margin:0">✏️ Chấm điểm – '+esc(t.title)+'</h2><button class="btn plain" id="mtc">✕ Đóng</button></div>'+
       '<div class="loading"><div><div class="spin"></div>Đang tải điểm…</div></div></div>';
     $('#mtc',L).onclick=close;
@@ -5579,6 +5580,7 @@ function mtBoard(lv){
   var L=document.createElement('div'); L.className='mtp'; L.style.overflow='auto'; document.body.appendChild(L); document.body.style.overflow='hidden';
   function close(){ L.remove(); document.body.style.overflow=''; }
   function load(){
+    LPX.cur={lv:lv,m:m,s:s};
     L.innerHTML='<div class="wrap"><div class="loading"><div><div class="spin"></div>Đang tải…</div></div></div>';
     api('t_mtBoard',T.pin,lv,cur).then(draw).catch(function(e){ toast(e.message); close(); });
   }
@@ -5747,9 +5749,10 @@ function xnOpenTestPdf(m, mode){
   }).catch(function(e){ w.document.body.innerHTML = 'Lỗi: ' + (e.message || e); });
 }
 function lpLoadStatic(lv){
-  var ready = LPX.data ? Promise.resolve(LPX.data) : fetch('./lp_data.json?v=6').then(function(r){ if(!r.ok) throw new Error('Chưa tải được dữ liệu lesson plan'); return r.json(); }).then(function(j){ LPX.data=j; return j; });
-  return ready.then(function(j){
-    var arr=j[lv]||[];
+  var p1 = LPX.data ? Promise.resolve(LPX.data) : fetch('./lp_data.json?v=6').then(function(r){ if(!r.ok) throw new Error('Chưa tải được dữ liệu lesson plan'); return r.json(); }).then(function(j){ LPX.data=j; return j; });
+  var p2 = LPX.kidsPages ? Promise.resolve(LPX.kidsPages) : fetch('./lp_kids_pages.json?v=1').then(function(r){ return r.ok ? r.json() : {}; }).then(function(k){ LPX.kidsPages=k||{}; return k; }).catch(function(){ return {}; });
+  return Promise.all([p1, p2]).then(function(res){
+    var j=res[0], arr=j[lv]||[];
     LPX.months[lv]={months:arr.map(function(x){ return x.m; })};
     return arr;
   });
@@ -5876,7 +5879,21 @@ function lpBuildHtml(lv, m, s, arr){
     '<tr><td>Duration</td><td>90 phút</td><td>Class</td><td>Offline – 25 học viên</td></tr>'+
     '<tr><td>Lesson</td><td>Buổi '+m+'.'+s+(isTest?' (Kiểm tra tháng)':'')+'</td><td>Coursebook</td><td><b>'+bookName+'</b> (chỉ xem trực tiếp trên lớp)</td></tr>'+
     '<tr><td>Materials</td><td colspan="3">'+(isK?'OneDrive PPT (Audio + Games)':'Canva PPT, Flashcards')+', Yourhomework.net, '+esc(bookName)+', bảng con + bút lông, chuông, đập ruồi, stickers.</td></tr></table>'+
-    (isK?'':'<div class="lp-pages" style="margin:10px 0"><figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+(isM?'m':'f')+'_'+m+'_1.jpg"><i></i></div><figcaption>'+bookName+' · Tháng '+m+' (Trang 1)</figcaption></figure><figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+(isM?'m':'f')+'_'+m+'_2.jpg"><i></i></div><figcaption>'+bookName+' · Tháng '+m+' (Trang 2)</figcaption></figure></div>')+
+    (function(){
+      if(!isK){
+        return '<div class="lp-pages" style="margin:10px 0"><figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+(isM?'m':'f')+'_'+m+'_1.jpg"><i></i></div><figcaption>'+bookName+' · Tháng '+m+' (Trang 1)</figcaption></figure><figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+(isM?'m':'f')+'_'+m+'_2.jpg"><i></i></div><figcaption>'+bookName+' · Tháng '+m+' (Trang 2)</figcaption></figure></div>';
+      }
+      var kp=LPX.kidsPages||{}, figs='';
+      var mainP=kp[lv]&&kp[lv][m+'.'+s];
+      if(mainP&&mainP.file){
+        figs+='<figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+esc(mainP.file)+'"><i></i></div><figcaption>Bài tập sách giáo trình · Buổi '+m+'.'+s+' (Trang '+mainP.page+')</figcaption></figure>';
+      }
+      var jpMatch=sec.grammar.join(' ').match(/Jolly Phonics[^p]*p\.(\d+)/i);
+      if(jpMatch&&kp.jp1&&kp.jp1[jpMatch[1]]){
+        figs+='<figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+esc(kp.jp1[jpMatch[1]])+'"><i></i></div><figcaption>Jolly Phonics Pupil Book 1 · Trang '+jpMatch[1]+'</figcaption></figure>';
+      }
+      return figs ? '<div class="lp-pages" style="margin:10px 0">'+figs+'</div>' : '';
+    })()+
     '<h2>Lesson Outcomes <small>(Bloom’s Taxonomy · SMART)</small></h2>'+
     '<table class="lp-obj"><tr><td>Speaking (QA)</td><td>Ít nhất 20/25 học viên hỏi – đáp trôi chảy câu <b>'+esc(qaT)+'</b> với phát âm rõ âm cuối trong 1 phút Pair Talk.</td></tr>'+
     '<tr><td>Vocabulary</td><td>Nhận diện, đọc chuẩn và vận dụng được từ vựng chủ đề <b>'+esc(vocT)+'</b> (đạt ≥ 80% qua Flashcards &amp; game).</td></tr>'+
@@ -5982,11 +5999,13 @@ function lpProcess(box, r){
 function lpDocViewer(url, title){
   var V=document.createElement('div'); V.className='lpvid';
   V.addEventListener('contextmenu',function(e){ e.preventDefault(); return false; });
-  V.innerHTML='<div class="lpvidin" style="max-width:1020px"><div class="row between" style="margin-bottom:8px"><b>'+esc(title||'Tài liệu (Chỉ xem)')+'</b><button class="btn plain sm">✕ Đóng</button></div>'+
-    '<div class="lpvwrap" style="position:relative;height:80vh;padding-bottom:0"><iframe src="'+esc(url)+'" sandbox="allow-scripts allow-same-origin allow-forms" allowfullscreen style="width:100%;height:100%;border:0"></iframe><div style="position:absolute;top:0;right:0;width:120px;height:56px;z-index:5" title="Chặn tải về"></div><div style="position:absolute;bottom:0;right:0;width:130px;height:44px;z-index:5" title="Chặn tải về"></div></div></div>';
+  var hasWheel = LPX.cur && window.CLASSROOM_GAMES;
+  V.innerHTML='<div class="lpvidin" style="max-width:1020px"><div class="row between" style="margin-bottom:8px;gap:8px;flex-wrap:wrap"><b>'+esc(title||'Tài liệu (Chỉ xem)')+'</b><div class="row" style="gap:6px">'+(hasWheel?'<button class="btn sm accent" id="lpv_spk">🔊 Mở Loa chuẩn &amp; Vòng xoay</button>':'')+'<button class="btn plain sm" id="lpv_cls">✕ Đóng</button></div></div>'+
+    '<div class="lpvwrap" style="position:relative;height:80vh;padding-bottom:0"><iframe src="'+esc(url)+'" sandbox="allow-scripts allow-same-origin allow-forms" allow="autoplay; fullscreen" allowfullscreen style="width:100%;height:100%;border:0"></iframe><div style="position:absolute;top:0;right:0;width:120px;height:56px;z-index:5" title="Chặn tải về"></div><div style="position:absolute;bottom:0;right:0;width:130px;height:44px;z-index:5" title="Chặn tải về"></div></div></div>';
   document.body.appendChild(V);
   var close=function(){ V.remove(); };
-  $('button',V).onclick=close; V.onclick=function(e){ if(e.target===V) close(); };
+  $('#lpv_cls',V).onclick=close; V.onclick=function(e){ if(e.target===V) close(); };
+  var spk=$('#lpv_spk',V); if(spk) spk.onclick=function(){ window.CLASSROOM_GAMES.openGameForSession(LPX.cur.lv, LPX.cur.m, LPX.cur.s, 'wheel'); };
 }
 function lpVideo(id, title){
   var V=document.createElement('div'); V.className='lpvid';
@@ -6006,6 +6025,7 @@ function lpOpen(lv, m, s){
   function close(){ if(TM) TM.stop(); document.removeEventListener('keydown',key,true); L.remove(); document.body.style.overflow=''; document.body.classList.remove('lp-open'); }
   var TM=null;
   function load(){
+    LPX.cur={lv:lv,m:m,s:s};
     L.innerHTML='<div class="lpbar"><button class="mtx" id="lpx">✕</button><div class="grp"><button id="lpp">‹</button><span>'+(LV[lv]||{}).name+' – Lesson plan '+m+'.'+s+(s===9?' (monthly test)':'')+'</span><button id="lpn">›</button></div>'+
       '<button class="mtbtn" id="lpa">A−</button><button class="mtbtn" id="lpb">A+</button>'+(s!==9?'<button class="mtbtn" id="lpwheel" style="background:#F97316;color:#fff;border-color:#F97316;font-weight:700">🎡 Vòng xoay &amp; Loa</button><button class="mtbtn" id="lpgame" style="background:#E11D48;color:#fff;border-color:#E11D48;font-weight:700">🎮 Game ôn buổi này</button>':'')+'<span style="flex:1"></span><div id="lptimer"></div></div>'+
       '<div class="lpscroll"><div class="lpdoc" style="font-size:'+fs+'px"><div class="loading"><div><div class="spin"></div>Đang mở lesson plan…</div></div></div></div>';
