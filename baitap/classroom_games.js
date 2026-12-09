@@ -29,6 +29,7 @@
   ];
 
   var GAMES = [
+    { id: 'wheel',      cat: 'vocab',   name: 'Vòng xoay & Loa chuẩn',      tag: 'Từ vựng · Q&A · Loa',  icon: '🎡', bg: 'linear-gradient(135deg,#F97316,#EC4899)', desc: 'Vòng xoay may mắn mượt mà (không kẹt) kèm bảng thẻ có Loa phát âm chuẩn!' },
     { id: 'flashdash',  cat: 'vocab',   name: 'Flash Dash! (Hình bay)',     tag: 'Từ vựng · Cars',       icon: '🏎️', bg: 'linear-gradient(135deg,#FF512F,#F09819)', desc: 'Thẻ từ lướt nhanh qua đường đua với 4 tốc độ để cả lớp đọc to & phản xạ!' },
     { id: 'sketch',     cat: 'vocab',   name: 'Sketch & Guess (Vẽ đoán)',   tag: 'Từ vựng · Tangled',    icon: '🎨', bg: 'linear-gradient(135deg,#8E2DE2,#4A00E0)', desc: 'Giáo viên vẽ tay (nhiều màu) hoặc bấm Tự vẽ gợi ý trên sổ tay Tangled.' },
     { id: 'flashlight', cat: 'vocab',   name: 'Minion Flashlight (Đèn pin)',tag: 'Từ vựng · Minions',    icon: '🔦', bg: 'linear-gradient(135deg,#141E30,#243B55)', desc: 'Di chuyển chùm đèn pin trong phòng tối để soi tìm các thẻ từ ẩn.' },
@@ -272,7 +273,8 @@
     bindTeamBar(ov);
     var stage = ov.querySelector('#cg-stage');
 
-    if (gameId === 'flashdash') cleanup = playFlashDash(stage, words, ov);
+    if (gameId === 'wheel') cleanup = playLuckyWheel(stage, sess, words, ov);
+    else if (gameId === 'flashdash') cleanup = playFlashDash(stage, words, ov);
     else if (gameId === 'sketch') cleanup = playSketch(stage, words, ov);
     else if (gameId === 'flashlight') cleanup = playFlashlight(stage, words, ov);
     else if (gameId === 'wallblast') cleanup = playWallBlast(stage, words, ov);
@@ -281,6 +283,99 @@
     else if (gameId === 'relay') cleanup = playSentenceRelay(stage, sess, words, ov);
     else if (gameId === 'soundrace') cleanup = playSoundRace(stage, sess, words, ov);
     else if (gameId === 'soundbox') cleanup = playSoundBox(stage, words, ov);
+  }
+
+  // 0. Lucky Wheel & Audio Cards (Replaces broken PPTX audio + spin wheel)
+  function playLuckyWheel(stage, sess, words, ov) {
+    var items = words.map(function(w) { return { label: w.w, say: w.w, icon: w.e || '🌟', kind: 'Vocab' }; });
+    (sess.qa || []).forEach(function(q) {
+      var clean = String(q).replace(/\s+/g, ' ').trim();
+      if (clean) items.push({ label: clean.split('→')[0].trim(), say: clean.replace('→', ' '), icon: '💬', kind: 'Q&A' });
+    });
+    if (!items.length) items = [{ label: 'hello', say: 'hello', icon: '👋', kind: 'Vocab' }];
+
+    var COLORS = ['#F43F5E','#F59E0B','#10B981','#3B82F6','#8B5CF6','#EC4899','#14B8A6','#F97316','#6366F1','#84CC16'];
+    var angle = 0, spinning = false, raf = null;
+
+    stage.innerHTML =
+      '<div style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:center;width:100%;max-width:1020px">' +
+        '<div style="display:flex;flex-direction:column;align-items:center;gap:12px">' +
+          '<div style="position:relative;width:360px;height:360px;max-width:85vw;max-height:85vw">' +
+            '<div style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);z-index:5;font-size:32px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.5))">🔻</div>' +
+            '<canvas id="lw-cv" width="360" height="360" style="width:100%;height:100%;border-radius:50%;box-shadow:0 14px 40px rgba(0,0,0,.5);border:6px solid #FDE047;background:#fff"></canvas>' +
+          '</div>' +
+          '<div style="display:flex;gap:10px;align-items:center">' +
+            '<button class="cg-btn sun" id="lw-spin" style="font-size:17px;padding:12px 24px">🎡 QUAY NGAY!</button>' +
+            '<button class="cg-btn ok" id="lw-pt">+1 Điểm</button>' +
+          '</div>' +
+          '<div id="lw-res" style="min-height:46px;background:rgba(255,255,255,.12);padding:10px 18px;border-radius:14px;font-weight:800;font-size:18px;text-align:center;max-width:380px">Bấm QUAY NGAY để chọn ngẫu nhiên!</div>' +
+        '</div>' +
+        '<div style="flex:1;min-width:280px;max-width:460px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:14px;max-height:68vh;overflow:auto">' +
+          '<div style="font-weight:800;font-size:15px;margin-bottom:10px;color:#FDE047">🔊 Bảng Thẻ Loa Phát Âm (Nhấp vào loa để nghe)</div>' +
+          '<div style="display:grid;gap:8px">' +
+            items.map(function(it, idx) {
+              return '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff;color:#111827;border-radius:12px;padding:9px 12px">' +
+                '<div style="font-weight:700;font-size:14px"><span style="font-size:18px">' + esc(it.icon) + '</span> ' + esc(it.label) + '</div>' +
+                '<button class="cg-btn" data-lwsay="' + idx + '" style="padding:6px 12px;font-size:13px;background:#4F46E5">🔊 Loa</button>' +
+              '</div>';
+            }).join('') +
+          '</div>' +
+        '</div>' +
+      '</div>';
+
+    var cv = stage.querySelector('#lw-cv'), ctx = cv.getContext('2d'), resEl = stage.querySelector('#lw-res');
+    function drawWheel() {
+      var n = items.length, arc = (Math.PI * 2) / n, cx = 180, cy = 180, r = 172;
+      ctx.clearRect(0, 0, 360, 360);
+      for (var i = 0; i < n; i++) {
+        var a0 = angle + i * arc, a1 = a0 + arc;
+        ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, r, a0, a1); ctx.closePath();
+        ctx.fillStyle = COLORS[i % COLORS.length]; ctx.fill();
+        ctx.lineWidth = 2; ctx.strokeStyle = '#fff'; ctx.stroke();
+        ctx.save(); ctx.translate(cx, cy); ctx.rotate(a0 + arc / 2);
+        ctx.textAlign = 'right'; ctx.fillStyle = '#fff'; ctx.font = 'bold 14px sans-serif';
+        var txt = (items[i].icon || '') + ' ' + items[i].label;
+        if (txt.length > 18) txt = txt.slice(0, 17) + '…';
+        ctx.fillText(txt, r - 14, 5);
+        ctx.restore();
+      }
+      ctx.beginPath(); ctx.arc(cx, cy, 24, 0, Math.PI * 2); ctx.fillStyle = '#1E293B'; ctx.fill();
+      ctx.lineWidth = 3; ctx.strokeStyle = '#FDE047'; ctx.stroke();
+    }
+    drawWheel();
+
+    stage.querySelectorAll('[data-lwsay]').forEach(function(b) {
+      b.onclick = function() { say(items[+b.dataset.lwsay].say, 0.92); };
+    });
+    stage.querySelector('#lw-pt').onclick = function() { awardActive(ov, 1); };
+    stage.querySelector('#lw-spin').onclick = function() {
+      if (spinning) return;
+      spinning = true;
+      var startA = angle;
+      var extra = (5 + Math.random() * 4) * Math.PI * 2 + Math.random() * Math.PI * 2;
+      var dur = 3600, t0 = performance.now();
+      resEl.textContent = '🎡 Đang quay...';
+      function step(now) {
+        var p = Math.min(1, (now - t0) / dur);
+        var ease = 1 - Math.pow(1 - p, 3);
+        angle = startA + extra * ease;
+        drawWheel();
+        if (p < 1) {
+          raf = requestAnimationFrame(step);
+        } else {
+          spinning = false;
+          // Pointer is at top (-PI/2)
+          var n = items.length, arc = (Math.PI * 2) / n;
+          var norm = ((-Math.PI / 2 - angle) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2);
+          var winIdx = Math.floor(norm / arc) % n;
+          var win = items[winIdx];
+          resEl.innerHTML = '🎯 Trúng: <span style="color:#FDE047">' + esc(win.icon + ' ' + win.label) + '</span>';
+          sfx('win'); say(win.say, 0.92);
+        }
+      }
+      raf = requestAnimationFrame(step);
+    };
+    return function() { if (raf) cancelAnimationFrame(raf); };
   }
 
   // 1. Flash Dash! (Cars)
@@ -952,6 +1047,17 @@
       if (window.T) window.T.tab = 'games';
       if (typeof window.renderTeacher === 'function') window.renderTeacher();
       else renderMain(document.getElementById('tb'));
+    },
+    openGameForSession: function(lv, m, s, gameId) {
+      CG.lv = lv || 'superkids';
+      CG.m = +m || 1;
+      CG.s = +s || 1;
+      CG.mode = 'today';
+      CG.customWords = null;
+      loadData().then(function() {
+        injectStyles();
+        launchGame(gameId || 'wheel');
+      });
     }
   };
 })();
