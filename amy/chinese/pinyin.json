@@ -1,0 +1,137 @@
+{
+  "title": "Học Pinyin cùng Amy · Little Fox Chinese",
+  "videoPlaylist": "https://www.youtube.com/@LittleFoxChinese/search?query=The+First+Step+to+Learning+Chinese",
+  "tones": {
+    "title": "Bốn thanh điệu (四声)",
+    "videoId": "gZmbg0sWeqE",
+    "desc": "Nghe 4 thanh điệu của âm ma (mā, má, mǎ, mà). Trong 妈妈 (māma), tiếng thứ hai đọc thanh nhẹ!",
+    "samples": [
+      {"zh":"妈","py":"mā","tone":1,"vi":"mẹ (thanh 1 – ngang cao)","em":"👩"},
+      {"zh":"麻","py":"má","tone":2,"vi":"cây gai / tê (thanh 2 – đi lên)","em":"🌿"},
+      {"zh":"马","py":"mǎ","tone":3,"vi":"con ngựa (thanh 3 – xuống rồi lên)","em":"🐴"},
+      {"zh":"骂","py":"mà","tone":4,"vi":"mắng (thanh 4 – đi xuống mạnh)","em":"😠"}
+    ],
+    "words": [
+      {"zh":"妈妈","py":"māma","vi":"mẹ","em":"👩"},
+      {"zh":"爸爸","py":"bàba","vi":"bố","em":"👨"},
+      {"zh":"小马","py":"xiǎomǎ","vi":"ngựa con","em":"🐴"},
+      {"zh":"爷爷","py":"yéye","vi":"ông nội","em":"👴"}
+    ]
+  },
+  "lessons": [
+    {"n":1,"code":"a · o · e","title":"Bài 1 · Nguyên âm đơn a · o · e","videoId":"gZmbg0sWeqE","items":[
+      {"zh":"啊","py":"ā","vi":"à / a!","em":"😮"},
+      {"zh":"喔","py":"ō","vi":"ồ!","em":"🐓"},
+      {"zh":"鹅","py":"é","vi":"con ngỗng","em":"🦢"},
+      {"zh":"阿爸","py":"ābà","vi":"bố","em":"👨"}
+    ]},
+    {"n":2,"code":"i · u · ü","title":"Bài 2 · Nguyên âm đơn i · u · ü","videoId":"gZmbg0sWeqE","items":[
+      {"zh":"衣","py":"yī","vi":"áo","em":"👕"},
+      {"zh":"乌鸦","py":"wūyā","vi":"con quạ","em":"🐦‍⬛"},
+      {"zh":"鱼","py":"yú","vi":"con cá","em":"🐟"},
+      {"zh":"雨","py":"yǔ","vi":"mưa","em":"🌧️"}
+    ]},
+    {"n":3,"code":"b · p","title":"Bài 3 · Thanh mẫu b · p","videoId":"EReU1BKtAXo","items":[
+      {"zh":"爸爸","py":"bàba","vi":"bố","em":"👨"},
+      {"zh":"笔","py":"bǐ","vi":"cây bút","em":"✏️"},
+      {"zh":"爬","py":"pá","vi":"leo trèo","em":"🧗"},
+      {"zh":"苹果","py":"píngguǒ","vi":"quả táo","em":"🍎"}
+    ]},
+    {"n":4,"code":"m · f","title":"Bài 4 · Thanh mẫu m · f","videoId":"EReU1BKtAXo","items":[
+      {"zh":"妈妈","py":"māma","vi":"mẹ","em":"👩"},
+      {"zh":"猫","py":"māo","vi":"con mèo","em":"🐱"},
+      {"zh":"花","py":"huā","vi":"bông hoa","em":"🌸"},
+      {"zh":"飞机","py":"fēijī","vi":"máy bay","em":"✈️"}
+    ]},
+    {"n":5,"code":"ai · ei · ui","title":"Bài 5 · Vận mẫu kép ai · ei · ui","videoId":"gZmbg0sWeqE","items":[
+      {"zh":"爱","py":"ài","vi":"yêu thương","em":"❤️"},
+      {"zh":"杯子","py":"bēizi","vi":"cái cốc","em":"🥤"},
+      {"zh":"水","py":"shuǐ","vi":"nước","em":"💧"},
+      {"zh":"白","py":"bái","vi":"màu trắng","em":"🤍"}
+    ]},
+    {"n":6,"code":"ao · ou · iu","title":"Bài 6 · Vận mẫu kép ao · ou · iu","videoId":"gZmbg0sWeqE","items":[
+      {"zh":"好","py":"hǎo","vi":"tốt / ngoan","em":"👍"},
+      {"zh":"狗","py":"gǒu","vi":"con chó","em":"🐶"},
+      {"zh":"牛","py":"niú","vi":"con bò","em":"🐮"},
+      {"zh":"球","py":"qiú","vi":"quả bóng","em":"⚽"}
+    ]},
+    {"n":7,"code":"d · t","title":"Bài 7 · Thanh mẫu d · t","videoId":"","items":[
+      {"zh":"大","py":"dà","vi":"to lớn","em":"🐘"},
+      {"zh":"弟弟","py":"dìdi","vi":"em trai","em":"👦"},
+      {"zh":"兔子","py":"tùzi","vi":"con thỏ","em":"🐰"},
+      {"zh":"太阳","py":"tàiyáng","vi":"mặt trời","em":"☀️"}
+    ]},
+    {"n":8,"code":"n · l","title":"Bài 8 · Thanh mẫu n · l","videoId":"","items":[
+      {"zh":"奶奶","py":"nǎinai","vi":"bà nội","em":"👵"},
+      {"zh":"牛奶","py":"niúnǎi","vi":"sữa bò","em":"🥛"},
+      {"zh":"梨","py":"lí","vi":"quả lê","em":"🍐"},
+      {"zh":"蓝","py":"lán","vi":"màu xanh dương","em":"💙"}
+    ]},
+    {"n":9,"code":"g · k · h","title":"Bài 9 · Thanh mẫu g · k · h","videoId":"","items":[
+      {"zh":"哥哥","py":"gēge","vi":"anh trai","em":"🧑"},
+      {"zh":"看","py":"kàn","vi":"nhìn / xem","em":"👀"},
+      {"zh":"喝水","py":"hē shuǐ","vi":"uống nước","em":"🥤"},
+      {"zh":"红","py":"hóng","vi":"màu đỏ","em":"❤️"}
+    ]},
+    {"n":10,"code":"j · q · x","title":"Bài 10 · Thanh mẫu j · q · x","videoId":"","items":[
+      {"zh":"鸡","py":"jī","vi":"con gà","em":"🐔"},
+      {"zh":"七","py":"qī","vi":"số bảy","em":"7️⃣"},
+      {"zh":"西瓜","py":"xīguā","vi":"dưa hấu","em":"🍉"},
+      {"zh":"星星","py":"xīngxing","vi":"ngôi sao","em":"⭐"}
+    ]},
+    {"n":11,"code":"z · c · s","title":"Bài 11 · Thanh mẫu z · c · s","videoId":"","items":[
+      {"zh":"早","py":"zǎo","vi":"buổi sáng","em":"🌅"},
+      {"zh":"草","py":"cǎo","vi":"cỏ xanh","em":"🌱"},
+      {"zh":"三","py":"sān","vi":"số ba","em":"3️⃣"},
+      {"zh":"四","py":"sì","vi":"số bốn","em":"4️⃣"}
+    ]},
+    {"n":12,"code":"zh · ch · sh · r","title":"Bài 12 · Thanh mẫu zh · ch · sh · r","videoId":"","items":[
+      {"zh":"猪","py":"zhū","vi":"con heo","em":"🐷"},
+      {"zh":"吃","py":"chī","vi":"ăn","em":"🍚"},
+      {"zh":"书","py":"shū","vi":"quyển sách","em":"📖"},
+      {"zh":"日","py":"rì","vi":"mặt trời / ngày","em":"☀️"}
+    ]},
+    {"n":13,"code":"y · w","title":"Bài 13 · Thanh mẫu y · w","videoId":"","items":[
+      {"zh":"爷爷","py":"yéye","vi":"ông nội","em":"👴"},
+      {"zh":"鸭子","py":"yāzi","vi":"con vịt","em":"🦆"},
+      {"zh":"我","py":"wǒ","vi":"con / mình","em":"👧"},
+      {"zh":"五","py":"wǔ","vi":"số năm","em":"5️⃣"}
+    ]},
+    {"n":14,"code":"ua · ia · uo · iao","title":"Bài 14 · Vận mẫu ua · ia · uo · iao","videoId":"","items":[
+      {"zh":"花","py":"huā","vi":"bông hoa","em":"🌸"},
+      {"zh":"家","py":"jiā","vi":"nhà / gia đình","em":"🏠"},
+      {"zh":"火","py":"huǒ","vi":"lửa","em":"🔥"},
+      {"zh":"小鸟","py":"xiǎoniǎo","vi":"chim nhỏ","em":"🐦"}
+    ]},
+    {"n":15,"code":"ie · üe · er","title":"Bài 15 · Vận mẫu ie · üe · er","videoId":"","items":[
+      {"zh":"姐姐","py":"jiějie","vi":"chị gái","em":"👧"},
+      {"zh":"月亮","py":"yuèliang","vi":"mặt trăng","em":"🌙"},
+      {"zh":"耳朵","py":"ěrduo","vi":"cái tai","em":"👂"},
+      {"zh":"二","py":"èr","vi":"số hai","em":"2️⃣"}
+    ]},
+    {"n":16,"code":"an · en · in","title":"Bài 16 · Vận mẫu mũi trước an · en · in","videoId":"","items":[
+      {"zh":"山","py":"shān","vi":"ngọn núi","em":"⛰️"},
+      {"zh":"门","py":"mén","vi":"cái cửa","em":"🚪"},
+      {"zh":"心","py":"xīn","vi":"trái tim","em":"💖"},
+      {"zh":"天","py":"tiān","vi":"bầu trời","em":"🌤️"}
+    ]},
+    {"n":17,"code":"un · ün","title":"Bài 17 · Vận mẫu un · ün","videoId":"","items":[
+      {"zh":"春天","py":"chūntiān","vi":"mùa xuân","em":"🌷"},
+      {"zh":"轮船","py":"lúnchuán","vi":"tàu thủy","em":"🚢"},
+      {"zh":"云","py":"yún","vi":"đám mây","em":"☁️"},
+      {"zh":"裙子","py":"qúnzi","vi":"chiếc váy","em":"👗"}
+    ]},
+    {"n":18,"code":"ang · eng · ing · ong","title":"Bài 18 · Vận mẫu mũi sau ang · eng · ing · ong","videoId":"","items":[
+      {"zh":"羊","py":"yáng","vi":"con cừu","em":"🐑"},
+      {"zh":"风","py":"fēng","vi":"gió","em":"🌬️"},
+      {"zh":"眼睛","py":"yǎnjing","vi":"đôi mắt","em":"👀"},
+      {"zh":"红","py":"hóng","vi":"màu đỏ","em":"🟥"}
+    ]},
+    {"n":19,"code":"Ôn bảng phiên âm","title":"Bài 19 · Ôn tổng hợp bảng Pinyin","videoId":"gZmbg0sWeqE","items":[
+      {"zh":"你好","py":"nǐ hǎo","vi":"xin chào","em":"👋"},
+      {"zh":"谢谢","py":"xièxie","vi":"cảm ơn","em":"🙏"},
+      {"zh":"再见","py":"zàijiàn","vi":"tạm biệt","em":"👋"},
+      {"zh":"我爱你","py":"wǒ ài nǐ","vi":"con yêu mẹ","em":"❤️"}
+    ]}
+  ]
+}
