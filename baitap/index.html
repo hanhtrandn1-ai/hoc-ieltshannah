@@ -4441,14 +4441,14 @@ function renderTeacher(){
   var me=T.data.me||{name:'',role:'admin'};
   var html=header('<div style="text-align:right"><div class="small" style="font-weight:700">'+esc(isAdmin()?'👑 '+me.name:'👩‍🏫 '+me.name)+'</div><button class="link small" id="out">Thoát</button></div>')+
     (!isAdmin()?'<div class="muted small" style="margin:-8px 0 12px">Lớp của cô: <b>'+esc((me.classes||[]).join(', ')||'chưa được giao lớp')+'</b></div>':'')+
-    '<div class="tabs">'+(isAdmin()?'<button data-t="ov" class="'+(T.tab==='ov'?'on':'')+'">🏠 Tổng quan</button>':'')+'<button data-t="hw" class="'+(T.tab==='hw'?'on':'')+'">📚 Bài tập</button><button data-t="lp" class="'+(T.tab==='lp'?'on':'')+'">📘 Lesson Plan</button><button data-t="nk" class="'+(T.tab==='nk'?'on':'')+'">📔 Nhật Ký Học Tập</button><button data-t="mini" class="'+(T.tab==='mini'?'on':'')+'">📝 Mini test</button><button data-t="students" class="'+(T.tab==='students'?'on':'')+'">👧 Học viên</button><button data-t="scores" class="'+(T.tab==='scores'?'on':'')+'">📊 Bảng điểm</button><button data-t="rep" class="'+(T.tab==='rep'?'on':'')+'">🏆 Kiểm tra tháng</button>'+
+    '<div class="tabs">'+(isAdmin()?'<button data-t="ov" class="'+(T.tab==='ov'?'on':'')+'">🏠 Tổng quan</button>':'')+'<button data-t="hw" class="'+(T.tab==='hw'?'on':'')+'">📚 Bài tập</button><button data-t="lp" class="'+(T.tab==='lp'?'on':'')+'">📘 Lesson Plan</button><button data-t="games" class="'+(T.tab==='games'?'on':'')+'">🎮 Classroom Games</button><button data-t="nk" class="'+(T.tab==='nk'?'on':'')+'">📔 Nhật Ký Học Tập</button><button data-t="mini" class="'+(T.tab==='mini'?'on':'')+'">📝 Mini test</button><button data-t="students" class="'+(T.tab==='students'?'on':'')+'">👧 Học viên</button><button data-t="scores" class="'+(T.tab==='scores'?'on':'')+'">📊 Bảng điểm</button><button data-t="rep" class="'+(T.tab==='rep'?'on':'')+'">🏆 Kiểm tra tháng</button>'+
     (isAdmin()?'<button data-t="solop" class="'+(T.tab==='solop'?'on':'')+'">📒 Sổ Lớp</button>':'')+
     (isAdmin()?'<button data-t="teachers" class="'+(T.tab==='teachers'?'on':'')+'">👩‍🏫 Giáo viên</button>':'')+
     (isAdmin()?'<button data-t="links" class="'+(T.tab==='links'?'on':'')+'">🔑 Mã lớp & link</button>':'')+'</div>';
   $('#app').innerHTML=html+'<div id="tb"></div>';
   $$('.tabs button').forEach(function(b){ b.onclick=function(){ T.tab=b.dataset.t; renderTeacher(); }; });
   $('#out').onclick=function(){ sstore('hw_pin',null); T.pin=null; BOOT.teacher=false; startStudent(); };
-  if(T.tab==='ov') tabOverview(); else if(T.tab==='rep') tabReports(); else if(T.tab==='hw') tabHomework(); else if(T.tab==='mini') tabMini(); else if(T.tab==='lp') tabLP(); else if(T.tab==='nk') tabNK(); else if(T.tab==='students') tabStudents(); else if(T.tab==='scores') tabScores(); else if(T.tab==='solop'&&isAdmin()) tabSoLop(); else if(T.tab==='teachers') tabTeachers(); else if(isAdmin()) tabLinks(); else tabHomework();
+  if(T.tab==='ov') tabOverview(); else if(T.tab==='rep') tabReports(); else if(T.tab==='hw') tabHomework(); else if(T.tab==='mini') tabMini(); else if(T.tab==='lp') tabLP(); else if(T.tab==='games'&&window.CLASSROOM_GAMES) window.CLASSROOM_GAMES.renderTab($('#tb')); else if(T.tab==='nk') tabNK(); else if(T.tab==='students') tabStudents(); else if(T.tab==='scores') tabScores(); else if(T.tab==='solop'&&isAdmin()) tabSoLop(); else if(T.tab==='teachers') tabTeachers(); else if(isAdmin()) tabLinks(); else tabHomework();
 }
 
 function countStudents(level, classes){ return T.data.students.filter(function(s){ return s.levels.indexOf(level)>=0 && (!classes||!classes.length||classes.indexOf(s.note)>=0); }).length; }
@@ -5747,7 +5747,7 @@ function xnOpenTestPdf(m, mode){
   }).catch(function(e){ w.document.body.innerHTML = 'Lỗi: ' + (e.message || e); });
 }
 function lpLoadStatic(lv){
-  var ready = LPX.data ? Promise.resolve(LPX.data) : fetch('./lp_data.json?v=4').then(function(r){ if(!r.ok) throw new Error('Chưa tải được dữ liệu lesson plan'); return r.json(); }).then(function(j){ LPX.data=j; return j; });
+  var ready = LPX.data ? Promise.resolve(LPX.data) : fetch('./lp_data.json?v=5').then(function(r){ if(!r.ok) throw new Error('Chưa tải được dữ liệu lesson plan'); return r.json(); }).then(function(j){ LPX.data=j; return j; });
   return ready.then(function(j){
     var arr=j[lv]||[];
     LPX.months[lv]={months:arr.map(function(x){ return x.m; })};
@@ -5859,7 +5859,7 @@ function lpBuildHtml(lv, m, s, arr){
     return txt.split(/(https?:\/\/\S+)/g).map(function(p){
       if(!/^https?:\/\//.test(p)) return esc(p);
       var u=p.replace(/[.,;)]+$/,''), tr=p.slice(u.length), low=u.toLowerCase();
-      var lbl=/youtu/.test(low)?'Xem Video YouTube':/canva/.test(low)?'Mở Slide / Flashcards Canva':/yourhomework/.test(low)?'Luyện tập Yourhomework.net':/1drv\.ms|\.pdf/.test(low)?'Mở Tài liệu / Sách PDF':u;
+      var lbl=/youtu/.test(low)?'Xem Video YouTube':/canva/.test(low)?'Mở Slide / Flashcards Canva':/yourhomework/.test(low)?'Luyện tập Yourhomework.net':/1drv\.ms|\.pdf/.test(low)?'Mở Slide / Tài liệu OneDrive (View-only)':u;
       return '<a href="'+esc(u)+'">'+esc(lbl)+'</a>'+esc(tr);
     }).join('');
   }
@@ -5875,7 +5875,7 @@ function lpBuildHtml(lv, m, s, arr){
     '<table class="lp-info"><tr><td>Teacher</td><td>Ms. Hannah Tran</td><td>Age &amp; Level</td><td>'+age+' · '+lvName+'</td></tr>'+
     '<tr><td>Duration</td><td>90 phút</td><td>Class</td><td>Offline – 25 học viên</td></tr>'+
     '<tr><td>Lesson</td><td>Buổi '+m+'.'+s+(isTest?' (Kiểm tra tháng)':'')+'</td><td>Coursebook</td><td><b>'+bookName+'</b> (chỉ xem trực tiếp trên lớp)</td></tr>'+
-    '<tr><td>Materials</td><td colspan="3">Canva PPT, Flashcards, Yourhomework.net, '+esc(bookName)+', bảng con + bút lông, chuông, đập ruồi, stickers.</td></tr></table>'+
+    '<tr><td>Materials</td><td colspan="3">'+(isK?'OneDrive PPT (Audio + Games)':'Canva PPT, Flashcards')+', Yourhomework.net, '+esc(bookName)+', bảng con + bút lông, chuông, đập ruồi, stickers.</td></tr></table>'+
     (isK?'':'<div class="lp-pages" style="margin:10px 0"><figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+(isM?'m':'f')+'_'+m+'_1.jpg"><i></i></div><figcaption>'+bookName+' · Tháng '+m+' (Trang 1)</figcaption></figure><figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+(isM?'m':'f')+'_'+m+'_2.jpg"><i></i></div><figcaption>'+bookName+' · Tháng '+m+' (Trang 2)</figcaption></figure></div>')+
     '<h2>Lesson Outcomes <small>(Bloom’s Taxonomy · SMART)</small></h2>'+
     '<table class="lp-obj"><tr><td>Speaking (QA)</td><td>Ít nhất 20/25 học viên hỏi – đáp trôi chảy câu <b>'+esc(qaT)+'</b> với phát âm rõ âm cuối trong 1 phút Pair Talk.</td></tr>'+
@@ -6005,9 +6005,10 @@ function lpOpen(lv, m, s){
   var TM=null;
   function load(){
     L.innerHTML='<div class="lpbar"><button class="mtx" id="lpx">✕</button><div class="grp"><button id="lpp">‹</button><span>'+(LV[lv]||{}).name+' – Lesson plan '+m+'.'+s+(s===9?' (monthly test)':'')+'</span><button id="lpn">›</button></div>'+
-      '<button class="mtbtn" id="lpa">A−</button><button class="mtbtn" id="lpb">A+</button><span style="flex:1"></span><div id="lptimer"></div></div>'+
+      '<button class="mtbtn" id="lpa">A−</button><button class="mtbtn" id="lpb">A+</button>'+(s!==9?'<button class="mtbtn" id="lpgame" style="background:#E11D48;color:#fff;border-color:#E11D48;font-weight:700">🎮 Game ôn buổi này</button>':'')+'<span style="flex:1"></span><div id="lptimer"></div></div>'+
       '<div class="lpscroll"><div class="lpdoc" style="font-size:'+fs+'px"><div class="loading"><div><div class="spin"></div>Đang mở lesson plan…</div></div></div></div>';
     $('#lpx',L).onclick=close;
+    var lpg=$('#lpgame',L); if(lpg) lpg.onclick=function(){ close(); if(window.CLASSROOM_GAMES) window.CLASSROOM_GAMES.openForSession(lv,m,s); };
     $('#lpp',L).onclick=function(){ if(s>1){ s--; load(); } else if(m>1){ m--; s=9; load(); } };
     $('#lpn',L).onclick=function(){ if(s<9){ s++; load(); } else { m++; s=1; load(); } };
     $('#lpa',L).onclick=function(){ fs=Math.max(12,fs-1); $('.lpdoc',L).style.fontSize=fs+'px'; try{ localStorage.setItem('lpfs',fs); }catch(e){} };
@@ -7550,5 +7551,6 @@ window.SOTAY_ALLOW = function(){
 };
 </script>
 <script src="../sotay.js?v=1"></script>
+<script src="./classroom_games.js?v=1"></script>
 </body>
 </html>
