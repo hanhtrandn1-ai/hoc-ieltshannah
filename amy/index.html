@@ -30,7 +30,7 @@
   <div class="card" id="streak"></div>
 
   <div class="tiles">
-    <a class="tile zh" href="chinese/"><div class="ic han">中</div><div><h2>Super Chinese</h2><div class="todo" id="t-zh">…</div></div></a>
+    <a class="tile zh" href="chinese/"><div class="ic han">中</div><div><h2>Học tiếng Trung cùng Amy</h2><div class="todo" id="t-zh">…</div></div></a>
     <a class="tile ma" href="math/"><div class="ic">123</div><div><h2>Super Math</h2><div class="todo" id="t-ma">…</div></div></a>
     <a class="tile vi" href="viet/"><div class="ic">Aa</div><div><h2>Tiếng Việt: Đánh vần &amp; Luyện đọc</h2><div class="todo" id="t-vi">…</div></div></a>
   </div>
@@ -56,9 +56,9 @@ function render(){
   const revT=A.all("srs:zh-").filter(r=>r.last===t&&r.n>0).length;const due=Math.min(A.srsDue("zh-").length,Math.max(0,3-revT))+Math.min(A.srsDue("zs-").length,2);
   const sNext=ZS.find(d=>!A.isDone(d.key));
   let zh=[];
-  if(zNew)zh.push("✅ Đã học bài truyện mới hôm nay");else if(zNext)zh.push(`Bài truyện: <b>${zNext.n}. ${A.esc(zNext.zh)}</b>`);else zh.push("Bài truyện mới đang được chuẩn bị");
+  if(zNew)zh.push("✅ Đã học truyện mới hôm nay");else if(zNext)zh.push(`Xem truyện &amp; tập kể: <b>${zNext.n}. ${A.esc(zNext.zh)}</b>`);else zh.push("Truyện mới đang được chuẩn bị");
   if(due)zh.push(`Ôn tập: <b>${due} bài</b>`);
-  if(sNext)zh.push(`Luyện nói: <b>Ngày ${sNext.d} – ${A.esc(sNext.vi)}</b>`);
+  if(sNext)zh.push(`Học theo chủ đề: <b>Ngày ${sNext.d} – ${A.esc(sNext.vi)}</b>`);
   document.getElementById("t-zh").innerHTML=zh.join("<br>");
   const mNext=MA.find(d=>!A.isDone(d.key));
   document.getElementById("t-ma").innerHTML=mNext?`${A.all("done:ma-").some(r=>r.d===t)?"✅ Đã học hôm nay · tiếp theo: ":""}<b>Ngày ${mNext.n}/100 – ${A.esc(mNext.title)}</b>`:"🎓 Hoàn thành 100 ngày!";
