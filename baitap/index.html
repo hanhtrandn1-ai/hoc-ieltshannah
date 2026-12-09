@@ -5747,7 +5747,7 @@ function xnOpenTestPdf(m, mode){
   }).catch(function(e){ w.document.body.innerHTML = 'Lỗi: ' + (e.message || e); });
 }
 function lpLoadStatic(lv){
-  var ready = LPX.data ? Promise.resolve(LPX.data) : fetch('./lp_data.json?v=3').then(function(r){ if(!r.ok) throw new Error('Chưa tải được dữ liệu lesson plan'); return r.json(); }).then(function(j){ LPX.data=j; return j; });
+  var ready = LPX.data ? Promise.resolve(LPX.data) : fetch('./lp_data.json?v=4').then(function(r){ if(!r.ok) throw new Error('Chưa tải được dữ liệu lesson plan'); return r.json(); }).then(function(j){ LPX.data=j; return j; });
   return ready.then(function(j){
     var arr=j[lv]||[];
     LPX.months[lv]={months:arr.map(function(x){ return x.m; })};
@@ -5838,19 +5838,21 @@ function lpBuildHtml(lv, m, s, arr){
     return h;
   }
   var raw = (mObj.s && mObj.s[String(s)]) || '';
-  var isM = (lv==='movers'), lvName = isM?'MOVERS (A1)':'FLYERS (A2)', age = isM?'8–12 tuổi':'9–14 tuổi';
-  var bookName = isM?'Get Ready for Movers (Oxford)':'Get Ready for Flyers 2nd Edition (Oxford)';
-  var bookUrl = isM?'https://1drv.ms/b/c/d347eb3929979bcf/IQC060vsqe2hRoE7NewTn0QlAeSnSd5jBKTGJFrlIXsdMkE?e=S8P2e8':'https://1drv.ms/b/c/d347eb3929979bcf/IQC3HOgSTLxtQZgKSztCDBnhAUrFjc-Bzla9JJ-XOiOphB4?e=UZbotk';
+  var isK = (lv==='superkids'||lv==='happykids');
+  var isM = (lv==='movers');
+  var lvName = lv==='superkids'?'SUPER KIDS':lv==='happykids'?'HAPPY KIDS':isM?'MOVERS (A1)':'FLYERS (A2)';
+  var age = lv==='superkids'?'5–7 tuổi':lv==='happykids'?'7–9 tuổi':isM?'8–12 tuổi':'9–14 tuổi';
+  var bookName = lv==='superkids'?'Super Kids (Jolly Phonics 1 & Little Fox)':lv==='happykids'?'Happy Kids (Jolly Phonics 1 & Little Fox)':isM?'Get Ready for Movers (Oxford)':'Get Ready for Flyers 2nd Edition (Oxford)';
   var prayerUrl = 'https://youtu.be/16pp-ghfFeo?si=eDyXjvG0sCuk5TQW';
   var clsEngUrl = isM?'https://canva.link/y87lg':'https://canva.link/xakq4br06l2gd27';
   var lines = String(raw).split(/\n/).map(function(x){ return x.trim(); }).filter(Boolean);
   var sec = {qa:[],vocab:[],grammar:[],skills:[],other:[]}, cur='other';
   lines.forEach(function(ln){
     var low=ln.toLowerCase();
-    if(/^qa:|• qa|qa test/.test(low)) cur='qa';
-    else if(/^vocabulary:|^vocab|vocabulary test/.test(low)) cur='vocab';
-    else if(/^grammar:|grammar test/.test(low)) cur='grammar';
-    else if(/skill|listening|reading|writing|speaking|ôn tập|review|test giấy|bài kiểm tra|mini test/.test(low)) cur='skills';
+    if(/^p1\.|^qa:|• qa|qa test/.test(low)) cur='qa';
+    else if(/^p2\.|^vocabulary:|^vocab|vocabulary test/.test(low)) cur='vocab';
+    else if(/^p3\.|^grammar:|grammar test|^phonics/.test(low)) cur='grammar';
+    else if(/^p4\.|skill|listening|reading|writing|speaking|ôn tập|review|test giấy|bài kiểm tra|mini test/.test(low)) cur='skills';
     sec[cur].push(ln);
   });
   function linkify(txt){
@@ -5873,13 +5875,13 @@ function lpBuildHtml(lv, m, s, arr){
     '<table class="lp-info"><tr><td>Teacher</td><td>Ms. Hannah Tran</td><td>Age &amp; Level</td><td>'+age+' · '+lvName+'</td></tr>'+
     '<tr><td>Duration</td><td>90 phút</td><td>Class</td><td>Offline – 25 học viên</td></tr>'+
     '<tr><td>Lesson</td><td>Buổi '+m+'.'+s+(isTest?' (Kiểm tra tháng)':'')+'</td><td>Coursebook</td><td><b>'+bookName+'</b> (chỉ xem trực tiếp trên lớp)</td></tr>'+
-    '<tr><td>Materials</td><td colspan="3">Canva PPT, Flashcards, Yourhomework.net, Sách '+bookName+', bảng con + bút lông, chuông, đập ruồi, stickers.</td></tr></table>'+
-    '<div class="lp-pages" style="margin:10px 0"><figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+(isM?'m':'f')+'_'+m+'_1.jpg"><i></i></div><figcaption>'+bookName+' · Tháng '+m+' (Trang 1)</figcaption></figure><figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+(isM?'m':'f')+'_'+m+'_2.jpg"><i></i></div><figcaption>'+bookName+' · Tháng '+m+' (Trang 2)</figcaption></figure></div>'+
+    '<tr><td>Materials</td><td colspan="3">Canva PPT, Flashcards, Yourhomework.net, '+esc(bookName)+', bảng con + bút lông, chuông, đập ruồi, stickers.</td></tr></table>'+
+    (isK?'':'<div class="lp-pages" style="margin:10px 0"><figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+(isM?'m':'f')+'_'+m+'_1.jpg"><i></i></div><figcaption>'+bookName+' · Tháng '+m+' (Trang 1)</figcaption></figure><figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+(isM?'m':'f')+'_'+m+'_2.jpg"><i></i></div><figcaption>'+bookName+' · Tháng '+m+' (Trang 2)</figcaption></figure></div>')+
     '<h2>Lesson Outcomes <small>(Bloom’s Taxonomy · SMART)</small></h2>'+
     '<table class="lp-obj"><tr><td>Speaking (QA)</td><td>Ít nhất 20/25 học viên hỏi – đáp trôi chảy câu <b>'+esc(qaT)+'</b> với phát âm rõ âm cuối trong 1 phút Pair Talk.</td></tr>'+
     '<tr><td>Vocabulary</td><td>Nhận diện, đọc chuẩn và vận dụng được từ vựng chủ đề <b>'+esc(vocT)+'</b> (đạt ≥ 80% qua Flashcards &amp; game).</td></tr>'+
-    '<tr><td>Grammar</td><td>Hiểu cấu trúc và hoàn thành bài tập <b>'+esc(grmT)+'</b> đạt ≥ 80% trên bảng con và sách giáo trình.</td></tr>'+
-    '<tr><td>Skills / Exam</td><td>Hoàn thành tốt nội dung <b>'+esc(skT)+'</b> theo chuẩn bài thi Cambridge '+lvName+'.</td></tr></table>';
+    '<tr><td>'+(isK?'Phonics':'Grammar')+'</td><td>'+(isK?'Phát âm chuẩn, ghép vần &amp; đọc tốt <b>'+esc(grmT)+'</b>':'Hiểu cấu trúc và hoàn thành bài tập <b>'+esc(grmT)+'</b> đạt ≥ 80% trên bảng con và sách giáo trình.')+'</td></tr>'+
+    '<tr><td>'+(isK?'Stories':'Skills / Exam')+'</td><td>'+(isK?'Nghe hiểu và tập kể lại truyện <b>'+esc(skT)+'</b>':'Hoàn thành tốt nội dung <b>'+esc(skT)+'</b> theo chuẩn bài thi Cambridge '+lvName+'.')+'</td></tr></table>';
   if(isTest){
     html+='<h2>Procedure <small>(90 phút – Monthly Test)</small></h2><table><tr><th>Stage</th><th>Duration</th><th>Details (Procedure · Activities · Links)</th><th>Teacher\'s Language</th></tr>'+
       '<tr class="sec"><td colspan="4">CLASS OPENING &amp; REVISION</td></tr>'+
@@ -5914,7 +5916,7 @@ function tabLP(){
   if(LP_LV.indexOf(lv)<0){ $('#tb').innerHTML=head+'<div class="card empty"><div class="e">📘</div>Lesson plan lớp '+esc((LV[lv]||{}).name||lv)+' đang được soạn.</div>'; bind(); return; }
   var d=LPX.months[lv];
   if(!d){ $('#tb').innerHTML=head+'<div class="loading"><div><div class="spin"></div>Đang tải…</div></div>'; bind();
-    var p = (lv==='movers'||lv==='flyers'||lv==='xaynen') ? lpLoadStatic(lv).then(function(){ return LPX.months[lv]; }) : api('t_lpMonths',T.pin,lv);
+    var p = (LP_LV.indexOf(lv)>=0) ? lpLoadStatic(lv).then(function(){ return LPX.months[lv]; }) : api('t_lpMonths',T.pin,lv);
     p.then(function(r){ LPX.months[lv]=r; if(T.tab==='lp'&&T.lpLevel===lv) tabLP(); }).catch(function(e){ $('#tb').innerHTML=head+'<div class="card empty">'+esc(e.message||e)+'</div>'; bind(); });
     return; }
   if(!d.months.length){ $('#tb').innerHTML=head+'<div class="card empty">Chưa có lesson plan cho lớp này.</div>'; bind(); return; }
@@ -6011,7 +6013,7 @@ function lpOpen(lv, m, s){
     $('#lpa',L).onclick=function(){ fs=Math.max(12,fs-1); $('.lpdoc',L).style.fontSize=fs+'px'; try{ localStorage.setItem('lpfs',fs); }catch(e){} };
     $('#lpb',L).onclick=function(){ fs=Math.min(24,fs+1); $('.lpdoc',L).style.fontSize=fs+'px'; try{ localStorage.setItem('lpfs',fs); }catch(e){} };
     TM=lpTimerUI($('#lptimer',L));
-    var pLp = (lv==='movers'||lv==='flyers'||lv==='xaynen')
+    var pLp = (LP_LV.indexOf(lv)>=0)
       ? lpLoadStatic(lv).then(function(arr){ return { html:lpBuildHtml(lv,m,s,arr), imgs:{}, auto:false, who:(T.data&&T.data.me&&T.data.me.name)||'Giáo viên' }; })
       : api('t_lpGet',T.pin,lv,m,s);
     pLp.then(function(r){
