@@ -338,6 +338,7 @@ td.part{background:#FFF3D6;color:#8A5B00}
 .lpcard b{font-size:16px}.lpcard span{color:var(--muted);font-size:13px}.lpcard.test{background:#FFF6E2}
 .lpcard:hover{border-color:var(--brand)}
 .lpv{position:fixed;inset:0;z-index:60;background:#F4F6F8;display:flex;flex-direction:column;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+@media print{body.lp-open *{display:none!important}body.lp-open::after{content:"Lesson Plan nội bộ IELTS Hannah – Chỉ xem trực tiếp trên web, không in hoặc tải về.";display:block;padding:48px 20px;font-size:18px;font-weight:700;text-align:center;color:#0E7C72}}
 .lpbar{display:flex;align-items:center;gap:8px;padding:8px 12px;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .lpbar .grp{display:flex;align-items:center;border:1.5px solid #CFDBF7;border-radius:12px;overflow:hidden}
 .lpbar .grp button{border:0;background:#fff;color:#2F5BD3;font-size:18px;padding:7px 12px;cursor:pointer}
@@ -5719,7 +5720,7 @@ function xnOpenTestPdf(m, mode){
   }).catch(function(e){ w.document.body.innerHTML = 'Lỗi: ' + (e.message || e); });
 }
 function lpLoadStatic(lv){
-  var ready = LPX.data ? Promise.resolve(LPX.data) : fetch('./lp_data.json?v=2').then(function(r){ if(!r.ok) throw new Error('Chưa tải được dữ liệu lesson plan'); return r.json(); }).then(function(j){ LPX.data=j; return j; });
+  var ready = LPX.data ? Promise.resolve(LPX.data) : fetch('./lp_data.json?v=3').then(function(r){ if(!r.ok) throw new Error('Chưa tải được dữ liệu lesson plan'); return r.json(); }).then(function(j){ LPX.data=j; return j; });
   return ready.then(function(j){
     var arr=j[lv]||[];
     LPX.months[lv]={months:arr.map(function(x){ return x.m; })};
@@ -5733,7 +5734,7 @@ function lpBuildHtml(lv, m, s, arr){
     return String(txt||'').split(/(https?:\/\/\S+)/g).map(function(p){
       if(!/^https?:\/\//.test(p)) return esc(p);
       var u=p.replace(/[.,;)]+$/,''), tr=p.slice(u.length), low=u.toLowerCase();
-      var lbl=/youtu/.test(low)?'Xem Video YouTube':/canva/.test(low)?'Mở Slide / Flashcards Canva':/shadowingenglish/.test(low)?'Mở Bài Shadowing':/yourhomework/.test(low)?'Luyện tập Yourhomework.net':/chatgpt/.test(low)?'Mở Bài tập ChatGPT':/1drv\.ms|\.pdf/.test(low)?'Mở Tài liệu / Sách PDF':u;
+      var lbl=/youtu/.test(low)?'Xem Video YouTube':/canva/.test(low)?'Mở Slide trình chiếu (View-only)':/shadowingenglish/.test(low)?'Mở Bài Shadowing':/yourhomework/.test(low)?'Luyện tập Yourhomework.net':/chatgpt/.test(low)?'Mở Bài tập ChatGPT':/1drv\.ms|onedrive|drive\.google|\.pdf/.test(low)?'Xem Tài liệu tham khảo (View-only)':u;
       return '<a href="'+esc(u)+'">'+esc(lbl)+'</a>'+esc(tr);
     }).join('');
   }
@@ -5844,7 +5845,7 @@ function lpBuildHtml(lv, m, s, arr){
     '<div class="lp-sub">'+esc(mObj.t)+(isTest?' · MONTHLY TEST':'')+'</div>'+
     '<table class="lp-info"><tr><td>Teacher</td><td>Ms. Hannah Tran</td><td>Age &amp; Level</td><td>'+age+' · '+lvName+'</td></tr>'+
     '<tr><td>Duration</td><td>90 phút</td><td>Class</td><td>Offline – 25 học viên</td></tr>'+
-    '<tr><td>Lesson</td><td>Buổi '+m+'.'+s+(isTest?' (Kiểm tra tháng)':'')+'</td><td>Coursebook</td><td><a href="'+bookUrl+'">'+bookName+'</a></td></tr>'+
+    '<tr><td>Lesson</td><td>Buổi '+m+'.'+s+(isTest?' (Kiểm tra tháng)':'')+'</td><td>Coursebook</td><td><b>'+bookName+'</b> (chỉ xem trực tiếp trên lớp)</td></tr>'+
     '<tr><td>Materials</td><td colspan="3">Canva PPT, Flashcards, Yourhomework.net, Sách '+bookName+', bảng con + bút lông, chuông, đập ruồi, stickers.</td></tr></table>'+
     '<div class="lp-pages" style="margin:10px 0"><figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+(isM?'m':'f')+'_'+m+'_1.jpg"><i></i></div><figcaption>'+bookName+' · Tháng '+m+' (Trang 1)</figcaption></figure><figure class="lpfig"><div class="lpimg"><img alt="" draggable="false" src="./lp_imgs/'+(isM?'m':'f')+'_'+m+'_2.jpg"><i></i></div><figcaption>'+bookName+' · Tháng '+m+' (Trang 2)</figcaption></figure></div>'+
     '<h2>Lesson Outcomes <small>(Bloom’s Taxonomy · SMART)</small></h2>'+
@@ -5867,10 +5868,10 @@ function lpBuildHtml(lv, m, s, arr){
       '<tr><td class="st">Class Opening</td><td class="du">5’</td><td><p><b>Bước 1: Đọc kinh (Prayer)</b> – <a href="'+prayerUrl+'">Video đọc kinh</a></p><p><b>Bước 2: Classroom English</b> – <a href="'+clsEngUrl+'">Slide Classroom Language</a></p></td><td class="tl">“Hello class! Let’s pray and read our classroom English loudly!”</td></tr>'+
       '<tr><td class="st">1. Speaking (QA)</td><td class="du">10’</td><td>'+fmt(sec.qa)+'<p><b>Hoạt động:</b> GV làm mẫu → Đồng thanh → Pair Talk (1 phút) → 3–4 cặp lên bảng thực hành.</p></td><td class="tl">“Listen and repeat after me. Now turn to your partner and practice!”</td></tr>'+
       '<tr class="sec"><td colspan="4">VOCABULARY &amp; GRAMMAR</td></tr>'+
-      '<tr><td class="st">2. Vocabulary</td><td class="du">20’</td><td>'+fmt(sec.vocab)+'<p><b>Hoạt động:</b> Trình chiếu PPT + Flashcards → TPR / Đập ruồi / Bảng con → Sách <a href="'+bookUrl+'">'+bookName+'</a>.</p></td><td class="tl">“Look at the picture! What is it? Show me on your mini-board!”</td></tr>'+
+      '<tr><td class="st">2. Vocabulary</td><td class="du">20’</td><td>'+fmt(sec.vocab)+'<p><b>Hoạt động:</b> Trình chiếu PPT + Flashcards → TPR / Đập ruồi / Bảng con → Sách <b>'+bookName+'</b>.</p></td><td class="tl">“Look at the picture! What is it? Show me on your mini-board!”</td></tr>'+
       '<tr><td class="st">3. Grammar</td><td class="du">25’</td><td>'+fmt(sec.grammar)+'<p><b>Hoạt động:</b> Guided Discovery → Chốt công thức → 3 dạng bài (True/False, Trắc nghiệm, Điền từ) trên bảng con.</p></td><td class="tl">“Look at these examples. What pattern do you notice? Write your answer on the board!”</td></tr>'+
       '<tr class="sec"><td colspan="4">SKILLS PRACTICE &amp; HOMEWORK</td></tr>'+
-      '<tr><td class="st">4. Skills &amp; Book</td><td class="du">20’</td><td>'+fmt(sec.skills.concat(sec.other))+'<p>Thực hành kỹ năng Cambridge '+lvName+' kết hợp sách <a href="'+bookUrl+'">'+bookName+'</a>, sửa bài chi tiết.</p></td><td class="tl">“Open your book and complete the task. Let’s check the answers together!”</td></tr>'+
+      '<tr><td class="st">4. Skills &amp; Book</td><td class="du">20’</td><td>'+fmt(sec.skills.concat(sec.other))+'<p>Thực hành kỹ năng Cambridge '+lvName+' kết hợp sách <b>'+bookName+'</b>, sửa bài chi tiết.</p></td><td class="tl">“Open your book and complete the task. Let’s check the answers together!”</td></tr>'+
       '<tr><td class="st">5. Wrap-up &amp; HW</td><td class="du">10’</td><td><p>Tổng kết điểm thưởng/stickers cuối buổi. Giao bài tập về nhà trên <b>hoc.ieltshannah.com/baitap/</b> và luyện từ vựng trên <b>Yourhomework.net</b>.</p></td><td class="tl">“Well done today! Don’t forget to finish your homework on IELTS Hannah App!”</td></tr></table>';
   }
   return html;
@@ -5942,9 +5943,19 @@ function lpProcess(box, r){
   $$('a',box).forEach(function(a){
     var u=a.getAttribute('href')||'';
     a.removeAttribute('download');
+    var gd=u.match(/drive\.google\.com\/file\/d\/([A-Za-z0-9_-]+)/);
     if(lpYt(u)){ a.classList.add('lpyt'); a.onclick=function(e){ e.preventDefault(); lpVideo(lpYt(u), a.textContent); }; }
+    else if(gd){ a.onclick=function(e){ e.preventDefault(); lpDocViewer('https://drive.google.com/file/d/'+gd[1]+'/preview', a.textContent); }; }
     else { a.target='_blank'; a.rel='noopener noreferrer'; if(/canva/i.test(u)) a.classList.add('lpcv'); if(/yourhomework/i.test(u)) a.classList.add('lpyh'); }
   });
+}
+function lpDocViewer(url, title){
+  var V=document.createElement('div'); V.className='lpvid';
+  V.innerHTML='<div class="lpvidin" style="max-width:960px"><div class="row between" style="margin-bottom:8px"><b>'+esc(title||'Tài liệu (Chỉ xem)')+'</b><button class="btn plain sm">✕ Đóng</button></div>'+
+    '<div class="lpvwrap" style="position:relative;height:78vh;padding-bottom:0"><iframe src="'+esc(url)+'" sandbox="allow-scripts allow-same-origin" style="width:100%;height:100%;border:0"></iframe><div style="position:absolute;top:0;right:0;width:68px;height:56px;z-index:5" title="Không tải về"></div></div></div>';
+  document.body.appendChild(V);
+  var close=function(){ V.remove(); };
+  $('button',V).onclick=close; V.onclick=function(e){ if(e.target===V) close(); };
 }
 function lpVideo(id, title){
   var V=document.createElement('div'); V.className='lpvid';
@@ -5955,13 +5966,13 @@ function lpVideo(id, title){
   $('button',V).onclick=close; V.onclick=function(e){ if(e.target===V) close(); };
 }
 function lpOpen(lv, m, s){
-  var L=document.createElement('div'); L.className='lpv'; document.body.appendChild(L); document.body.style.overflow='hidden';
+  var L=document.createElement('div'); L.className='lpv'; document.body.appendChild(L); document.body.style.overflow='hidden'; document.body.classList.add('lp-open');
   var block=function(e){ e.preventDefault(); return false; };
   ['contextmenu','copy','cut','dragstart','selectstart'].forEach(function(ev){ L.addEventListener(ev,block); });
   var key=function(e){ var k=(e.key||'').toLowerCase(); if((e.ctrlKey||e.metaKey)&&['c','s','p','a','u'].indexOf(k)>=0){ e.preventDefault(); toast('Lesson plan chỉ xem trên web, không sao chép/tải về.'); } };
   document.addEventListener('keydown',key,true);
   var fs=+(localStorage.getItem('lpfs')||16);
-  function close(){ if(TM) TM.stop(); document.removeEventListener('keydown',key,true); L.remove(); document.body.style.overflow=''; }
+  function close(){ if(TM) TM.stop(); document.removeEventListener('keydown',key,true); L.remove(); document.body.style.overflow=''; document.body.classList.remove('lp-open'); }
   var TM=null;
   function load(){
     L.innerHTML='<div class="lpbar"><button class="mtx" id="lpx">✕</button><div class="grp"><button id="lpp">‹</button><span>'+(LV[lv]||{}).name+' – Lesson plan '+m+'.'+s+(s===9?' (monthly test)':'')+'</span><button id="lpn">›</button></div>'+
