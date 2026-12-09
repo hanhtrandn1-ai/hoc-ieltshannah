@@ -751,30 +751,31 @@ function ttsTextsOf(a){
   (a.activities||[]).forEach(function(x){ if(x.type==='say') (x.items||[]).forEach(function(it){ if(it.ask) out.push(it.ask); }); });
   return out;
 }
-function playSrc(src){
+function playSrc(src, rate){
   if(!TTS_AUDIO){ TTS_AUDIO=new Audio(); TTS_AUDIO.setAttribute('playsinline',''); }
   try{ TTS_AUDIO.pause(); }catch(e){}
   TTS_AUDIO.src=src;
+  try{ TTS_AUDIO.playbackRate=(rate&&rate>0.4&&rate<=1.2)?rate:1; }catch(e){}
   var p=TTS_AUDIO.play(); if(p&&p.catch) p.catch(function(){ toast('Chưa phát được âm thanh, con bấm 🔊 lần nữa nhé.'); });
 }
-function speakUrl(text){
+function speakUrl(text, rate){
   var k=ttsKey(text);
-  if(TTS_CACHE[k]){ playSrc(TTS_CACHE[k]); return; }
-  playSrc('https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en-US&q='+encodeURIComponent(String(text).slice(0,190)));
+  if(TTS_CACHE[k]){ playSrc(TTS_CACHE[k], rate); return; }
+  playSrc('https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en-US&q='+encodeURIComponent(String(text).slice(0,190)), rate);
   prefetchTTS([text]);
 }
 function speak(text, rate){
-  if(TTS_CACHE[ttsKey(text)]){ try{ window.speechSynthesis&&speechSynthesis.cancel(); }catch(e){} playSrc(TTS_CACHE[ttsKey(text)]); return; }
+  if(TTS_CACHE[ttsKey(text)]){ try{ window.speechSynthesis&&speechSynthesis.cancel(); }catch(e){} playSrc(TTS_CACHE[ttsKey(text)], rate); return; }
   var ss=window.speechSynthesis;
-  if(!ss || !window.SpeechSynthesisUtterance || TTS_SYS_OK===false || inAppBrowser()){ speakUrl(text); return; }
+  if(!ss || !window.SpeechSynthesisUtterance || TTS_SYS_OK===false || inAppBrowser()){ speakUrl(text, rate); return; }
   try{
     ss.cancel();
     var u=new SpeechSynthesisUtterance(String(text)); u.lang='en-US'; u.rate=rate||0.8; if(VOICE) u.voice=VOICE;
     var started=false; u.onstart=function(){ started=true; TTS_SYS_OK=true; };
-    u.onerror=function(){ if(!started){ TTS_SYS_OK=false; speakUrl(text); } };
+    u.onerror=function(){ if(!started){ TTS_SYS_OK=false; speakUrl(text, rate); } };
     ss.speak(u);
-    if(TTS_SYS_OK!==true) setTimeout(function(){ if(!started && !ss.speaking){ TTS_SYS_OK=false; try{ ss.cancel(); }catch(e){} speakUrl(text); } },1200);
-  }catch(e){ TTS_SYS_OK=false; speakUrl(text); }
+    if(TTS_SYS_OK!==true) setTimeout(function(){ if(!started && !ss.speaking){ TTS_SYS_OK=false; try{ ss.cancel(); }catch(e){} speakUrl(text, rate); } },1200);
+  }catch(e){ TTS_SYS_OK=false; speakUrl(text, rate); }
 }
 function inAppBrowser(){ return /Zalo|FBAN|FBAV|FB_IAB|Messenger|Instagram|Line\//i.test(navigator.userAgent||''); }
 document.addEventListener('click',function(e){ var b=e.target.closest&&e.target.closest('.spk'); if(b) speak(b.getAttribute('data-say')); },true);
@@ -2581,7 +2582,8 @@ function kidsGamePhonics(defaultMon, onDone){
   function launch(){
     var ph=SYLLABUS_PHONICS[mon]||SYLLABUS_PHONICS[1];
     var gates=ph.sounds.map(function(s){ return { txt:s, isSound:true }; }).concat(ph.words.slice(0,5).map(function(w){ return { txt:w, isSound:false }; }));
-    var idx=0, t0=Date.now(), iv=null, listening=false, curStop=null, ended=false;
+    prefetchTTS(gates.map(function(g){ return g.isSound?(PHONICS_SPEAK[g.txt.toLowerCase()]||g.txt):g.txt; }));
+    var idx=0, tries=0, t0=Date.now(), iv=null, listening=false, curStop=null, ended=false;
     var fmt=function(ms){ var s=Math.floor(ms/1000), m=Math.floor(s/60); s=s%60; return (m<10?'0':'')+m+':'+(s<10?'0':'')+s; };
     var ringColors=['#F472B6','#22C55E','#EF4444','#FACC15','#3B82F6','#FB923C','#A855F7','#14B8A6'];
     L.innerHTML='<div class="pfv"><div class="kp-wrap">'+
@@ -2615,25 +2617,26 @@ function kidsGamePhonics(defaultMon, onDone){
       $('#kpring').style.borderColor=ringColors[idx%ringColors.length];
       $('#kpring').textContent=curG?(curG.txt.length<=4?curG.txt:''):'';
     }
-    function passGate(){
+    function passGate(note){
       playChime(true);
       var front=$('#kpgates .front'); if(front) front.classList.add('pass');
       $('#kpring').classList.add('go');
-      $('#kpheard').innerHTML='<span class="okmsg">✔ Chính xác! Qua cửa!</span>';
+      $('#kpheard').innerHTML='<span class="okmsg">'+(note||'✔ Chính xác! Qua cửa!')+'</span>';
       setTimeout(function(){
         $('#kpring').classList.remove('go');
-        idx++;
+        idx++; tries=0;
         if(idx>=gates.length){ win(); } else { drawGates(); }
       }, 380);
     }
     function failGate(heard){
+      tries++;
       playChime(false);
       $('#kpring').classList.add('nope');
       setTimeout(function(){ $('#kpring').classList.remove('nope'); }, 350);
-      $('#kpheard').innerHTML='<span class="err">Máy nghe: “'+esc(heard||'…')+'” · Con đọc lại to rõ nhé!</span>';
+      $('#kpheard').innerHTML='<span class="err">Máy nghe: “'+esc(heard||'…')+'” · Con đọc to, rõ âm cuối nhé!</span>';
     }
-    function matchPhonics(targetGate, heardList){
-      var t=targetGate.txt.toLowerCase();
+    function matchPhonics(targetGate, heardList, peakVal){
+      var t=targetGate.txt.toLowerCase().trim();
       if(targetGate.isSound){
         var acc=PHONICS_ACCEPT[t]||[t];
         return heardList.some(function(h){
@@ -2645,7 +2648,22 @@ function kidsGamePhonics(defaultMon, onDone){
         });
       }
       var res=scoreSpeech([t], heardList);
-      return res && res.credit>=0.5;
+      if(res && res.credit>=0.4) return true;
+      // Short CVC/phonics words (<=5 letters) are often misheard by STT (e.g. rip -> red/rib/lip)
+      if(t.length<=5){
+        var nearOk=heardList.some(function(h){
+          var words=speechWords(h);
+          return words.some(function(w){
+            if(!w) return false;
+            if(lev(t,w)<=1) return true;
+            if(t.length<=4 && w.length>=2 && w.length<=5 && (w[0]===t[0] || w.slice(-2)===t.slice(-2))) return true;
+            return false;
+          });
+        });
+        if(nearOk) return true;
+        if(tries>=1 && (peakVal||0)>=10 && heardList.some(function(h){ return String(h||'').trim().length>0; })) return true;
+      }
+      return false;
     }
     function win(){
       ended=true; clearInterval(iv); if(curStop) curStop();
@@ -2655,7 +2673,14 @@ function kidsGamePhonics(defaultMon, onDone){
       $('#kpstage').appendChild(w);
       $('#kpdone').onclick=function(){ L.innerHTML=''; if(onDone) onDone(sec); };
     }
-    $('#kpspk').onclick=function(){ var g=gates[idx]; if(g) speak(g.isSound?(PHONICS_SPEAK[g.txt.toLowerCase()]||g.txt):g.txt); };
+    var spkTimer=null;
+    $('#kpspk').onclick=function(){
+      var g=gates[idx]; if(!g) return;
+      var txt=g.isSound?(PHONICS_SPEAK[g.txt.toLowerCase()]||g.txt):g.txt;
+      if(spkTimer) clearTimeout(spkTimer);
+      speak(txt, 0.72);
+      spkTimer=setTimeout(function(){ if(!ended) speak(txt, 0.85); }, 1150);
+    };
     $('#kpgo').onclick=function(){
       if(ended) return;
       if(listening && curStop){ curStop(); return; }
@@ -2708,18 +2733,20 @@ function kidsGamePhonics(defaultMon, onDone){
               .then(function(au){ return api('api_scoreSay',{targets:tgts,mime:au.mime,data:au.data}); })
               .then(function(res){
                 $('#kpgo').disabled=false; $('#kpgo').textContent='🎤 Bấm để đọc';
-                if(res && (res.credit>=0.4 || matchPhonics(g, [res.heard||'']))) passGate();
-                else failGate((res&&res.heard)||'');
+                var hText=(res&&res.heard)||'';
+                if(res && (res.credit>=0.4 || matchPhonics(g, [hText], peak))){
+                  passGate(res.credit>=0.4 ? '✔ Chính xác! Qua cửa!' : '✔ Tốt lắm! Chú ý bật rõ âm cuối nhé!');
+                } else failGate(hText);
               }).catch(function(){
                 $('#kpgo').disabled=false; $('#kpgo').textContent='🎤 Bấm để đọc';
-                if(g.isSound && peak>=10) passGate();
-                else $('#kpheard').textContent='Con bấm 🎤 đọc lại nhé!';
+                if(peak>=10) passGate('✔ Nghe rõ rồi! Qua cửa!');
+                else $('#kpheard').textContent='Con bấm 🎤 đọc to hơn nhé!';
               });
           };
           curStop=function(){ if(mr.state!=='inactive') mr.stop(); };
           mr.onstop=finishRec;
           startRecorderSafe(mr);
-          setTimeout(function(){ if(!stopped && mr.state!=='inactive') mr.stop(); }, 2200);
+          setTimeout(function(){ if(!stopped && mr.state!=='inactive') mr.stop(); }, 3600);
         }).catch(function(err){
           listening=false; $('#kpmic').classList.remove('on'); $('#kpgo').textContent='🎤 Bấm để đọc';
           $('#kpheard').innerHTML='<span class="err">'+micErrorMsg(err)+'</span>';
