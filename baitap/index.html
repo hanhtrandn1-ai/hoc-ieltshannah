@@ -2339,6 +2339,9 @@ function renderKidsGamesHub(box){
         '<div class="kg-card g1" style="border-color:#10b981"><span class="tag">🐛 Giun Săn Mồi</span><h3>Vocabulary Worm Hunt</h3>'+
           '<div class="meta">Điều khiển chú giun săn '+cards.length+' từ vựng buổi học thật nhanh!'+(gs.g4Sec!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g4Sec.toFixed(1)+' giây</span>':'')+'</div>'+
           '<button class="btn" id="kg4" style="background:#10b981;border-color:#059669">'+(gs.g4Sec!=null?'Chơi lại Giun Săn Mồi':'Bắt đầu Giun Săn Mồi →')+'</button></div>'+
+        '<div class="kg-card g1" style="border-color:#6366f1"><span class="tag">📷 Roblox 3D</span><h3>Viewfinder Scavenger Hunt</h3>'+
+          '<div class="meta">Khám phá nhà &amp; vườn 3D, ngắm chụp đúng mục tiêu!'+(gs.g5Sec!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g5Sec.toFixed(1)+' giây</span>':'')+'</div>'+
+          '<button class="btn" id="kg5" style="background:#6366f1;border-color:#4f46e5">'+(gs.g5Sec!=null?'Chơi lại Roblox 3D':'Bắt đầu Roblox 3D →')+'</button></div>'+
       '</div>'+sumHtml+'</div>';
     function openKidsGameOverlay(file, wordList, topicLbl, onDoneCb){
       var ov=document.createElement('div');
@@ -2382,6 +2385,12 @@ function renderKidsGamesHub(box){
     $('#kg4').onclick=function(){
       openKidsGameOverlay('./games/worm-hunt.html', cards.map(function(c){ return {w:c.w, e:c.e}; }), 'Giun Săn Mồi', function(res){
         var st=getKidsGameState(); st.g4Sec=Math.max(1, Number(res.sec||30)); saveKidsGameState(st);
+        renderKidsGamesHub(box);
+      });
+    };
+    $('#kg5').onclick=function(){
+      openKidsGameOverlay('./games/roblox-viewfinder.html', cards.map(function(c){ return {w:c.w, e:c.e}; }), 'Roblox Viewfinder 3D', function(res){
+        var st=getKidsGameState(); st.g5Sec=Math.max(1, Number(res.sec||30)); saveKidsGameState(st);
         renderKidsGamesHub(box);
       });
     };
@@ -3132,6 +3141,7 @@ function smfBuildSidebar(activeId, todo, done){
         '<button type="button" class="smf-btn'+(SMF_VIEW==='g2'?' on':'')+'" data-smf="g2">🧩 Nối từ</button>'+
         '<button type="button" class="smf-btn'+(SMF_VIEW==='g3'?' on':'')+'" data-smf="g3">🌉 Xây cầu</button>'+
         ((st.level==='movers'||st.level==='flyers')?'<button type="button" class="smf-btn'+(SMF_VIEW==='g4'?' on':'')+'" data-smf="g4">⚔️ Đại Chiến Từ Vựng</button>':'')+
+        '<button type="button" class="smf-btn'+(SMF_VIEW==='g5'?' on':'')+'" data-smf="g5">📷 Roblox Viewfinder 3D</button>'+
       '</div>'+
       '<button type="button" class="smf-btn'+(SMF_VIEW==='work'?' on':'')+'" data-smf="work">✏️ Làm bài</button>'+
     '</div>' : '';
@@ -3204,6 +3214,15 @@ function renderSmfWorkspace(){
     ifr.addEventListener('load', function(){
       var wList=(parsed.vocab||[]).map(function(v){ return {w:String(v.en||v.w||v||'').trim(), vi:v.vi||'', e:v.e||''}; }).filter(function(x){ return x.w && x.w!=='[object Object]'; });
       if(wList.length>=2){ try{ ifr.contentWindow.postMessage({ type:'LOAD_HANNAH_TOPIC', topicName:a.title, words:wList }, '*'); }catch(e){} }
+    });
+    return;
+  }
+  if(SMF_VIEW==='g5'){
+    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:78vh"><iframe id="smf-g5-ifr" src="./games/roblox-viewfinder.html?v=1" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
+    var ifr5=$('#smf-g5-ifr',main);
+    ifr5.addEventListener('load', function(){
+      var wList=(parsed.vocab||[]).map(function(v){ return {w:String(v.en||v.w||v||'').trim(), vi:v.vi||'', e:v.e||''}; }).filter(function(x){ return x.w && x.w!=='[object Object]'; });
+      if(wList.length>=2){ try{ ifr5.contentWindow.postMessage({ type:'LOAD_HANNAH_TOPIC', topicName:a.title, words:wList }, '*'); }catch(e){} }
     });
     return;
   }

@@ -35,7 +35,8 @@
     { id: 'puzzle',     file: './games/sticker-puzzle.html',      name: 'Sticker Puzzle',               tag: 'Game 5 · Jigsaw Pastel',    icon: '🧩', bg: 'linear-gradient(135deg,#11998E,#38EF7D)', desc: 'Sổ tay giấy caro washi-tape, mảnh ghép jigsaw khóa khớp 8/12/16 miếng tự bóc mỗi 1.5s, 6 phòng trong nhà!' },
     { id: 'kidexplorer',file: './games/kid-explorer.html',        name: 'Kid Explorer (4 Bối cảnh)',    tag: 'Game 6 · Bé 4–7 tuổi',      icon: '🗺️', bg: 'linear-gradient(135deg,#0EA5E9,#2563EB)', desc: '4 bối cảnh Biển/Nông trại/Vườn cây/Phố xá, 1–2 người chơi, loa đọc + nhạc nền tự giảm âm lượng & Power-ups!' },
     { id: 'herozombies',file: './games/hero-vs-zombies.html',     name: 'Hero vs. Cute Zombies',        tag: 'Game 7 · Đại Chiến Từ Vựng', icon: '⚔️', bg: 'linear-gradient(135deg,#F97316,#DC2626)', desc: '4 làn phòng thủ, 4 dũng sĩ, Zombie kéo cuộn giấy từ vựng & Hỏi-Đáp mẫu câu, 1–2 người chơi!' },
-    { id: 'wormhunt',   file: './games/worm-hunt.html',           name: 'Vocabulary Worm Hunt',         tag: 'Game 8 · Giun Săn Mồi',     icon: '🐛', bg: 'linear-gradient(135deg,#10B981,#059669)', desc: '6 skin Giun dễ thương, 4 bối cảnh, tự chia 10/20 lượt ăn đạt 10 điểm, bảng xếp hạng Top 10!' }
+    { id: 'wormhunt',   file: './games/worm-hunt.html',           name: 'Vocabulary Worm Hunt',         tag: 'Game 8 · Giun Săn Mồi',     icon: '🐛', bg: 'linear-gradient(135deg,#10B981,#059669)', desc: '6 skin Giun dễ thương, 4 bối cảnh, tự chia 10/20 lượt ăn đạt 10 điểm, bảng xếp hạng Top 10!' },
+    { id: 'robloxvf',   file: './games/roblox-viewfinder.html',   name: 'Roblox Viewfinder Hunt 3D',    tag: 'Game 9 · 3D Scavenger',     icon: '📷', bg: 'linear-gradient(135deg,#2563EB,#7C3AED)', desc: '6 nhân vật Roblox, khám phá nhà & vườn 3D, ngắm chụp đúng mục tiêu, mất 3 tim reset từ đầu!' }
   ];
 
   var AC = null;
