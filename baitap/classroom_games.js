@@ -34,7 +34,8 @@
     { id: 'wallblast',  file: './games/minion-wall-blast.html',   name: 'Minion Wall Blast',            tag: 'Game 4 · Fart Blaster',     icon: '🧱', bg: 'linear-gradient(135deg,#CB356B,#BD3F32)', desc: 'Tường gạch GRU LAB, chế độ Fart Blaster & Butt Mode, đục lỗ răng cưa S/M/L, khói xanh & âm thanh vui nhộn!' },
     { id: 'puzzle',     file: './games/sticker-puzzle.html',      name: 'Sticker Puzzle',               tag: 'Game 5 · Jigsaw Pastel',    icon: '🧩', bg: 'linear-gradient(135deg,#11998E,#38EF7D)', desc: 'Sổ tay giấy caro washi-tape, mảnh ghép jigsaw khóa khớp 8/12/16 miếng tự bóc mỗi 1.5s, 6 phòng trong nhà!' },
     { id: 'kidexplorer',file: './games/kid-explorer.html',        name: 'Kid Explorer (4 Bối cảnh)',    tag: 'Game 6 · Bé 4–7 tuổi',      icon: '🗺️', bg: 'linear-gradient(135deg,#0EA5E9,#2563EB)', desc: '4 bối cảnh Biển/Nông trại/Vườn cây/Phố xá, 1–2 người chơi, loa đọc + nhạc nền tự giảm âm lượng & Power-ups!' },
-    { id: 'herozombies',file: './games/hero-vs-zombies.html',     name: 'Hero vs. Cute Zombies',        tag: 'Game 7 · Đại Chiến Từ Vựng', icon: '⚔️', bg: 'linear-gradient(135deg,#F97316,#DC2626)', desc: '4 làn phòng thủ, 4 dũng sĩ, Zombie kéo cuộn giấy từ vựng & Hỏi-Đáp mẫu câu, 1–2 người chơi!' }
+    { id: 'herozombies',file: './games/hero-vs-zombies.html',     name: 'Hero vs. Cute Zombies',        tag: 'Game 7 · Đại Chiến Từ Vựng', icon: '⚔️', bg: 'linear-gradient(135deg,#F97316,#DC2626)', desc: '4 làn phòng thủ, 4 dũng sĩ, Zombie kéo cuộn giấy từ vựng & Hỏi-Đáp mẫu câu, 1–2 người chơi!' },
+    { id: 'wormhunt',   file: './games/worm-hunt.html',           name: 'Vocabulary Worm Hunt',         tag: 'Game 8 · Giun Săn Mồi',     icon: '🐛', bg: 'linear-gradient(135deg,#10B981,#059669)', desc: '6 skin Giun dễ thương, 4 bối cảnh, tự chia 10/20 lượt ăn đạt 10 điểm, bảng xếp hạng Top 10!' }
   ];
 
   var AC = null;
