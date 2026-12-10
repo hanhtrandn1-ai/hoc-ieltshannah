@@ -376,23 +376,31 @@ function buildT2(slot){
 }
 function transPoolBefore(slot){
   const cur=BY_SLOT[slot].idx; const out=[];
-  for(const s of SCHED){ if(s.idx>=cur) break; const d=DAYS[s.id]; if(!d) continue;
+  for(const s of SCHED){ if(s.idx>cur) break; const d=DAYS[s.id]; if(!d) continue;
     const gap=cur-s.idx;
-    const add=(it,src)=>{ if(it.k==="trans") out.push({it,gap,src:s.id}) };
-    (d.t3&&d.t3.items||[]).forEach(it=>add(it));
-    (d.t3&&d.t3.pool||[]).forEach(it=>add(it));
-    (d.t1&&d.t1.items||[]).forEach(it=>add(it));
+    const add=(it)=>{ if(it&&it.k==="trans"&&it.q) out.push({it,gap,src:s.id}) };
+    (d.t3&&d.t3.items||[]).forEach(add);
+    (d.t3&&d.t3.pool||[]).forEach(add);
+    (d.tL&&d.tL.trans||[]).forEach(add);
+    if(gap>0) (d.t1&&d.t1.items||[]).forEach(add);
   }
   return out;
 }
 function buildT1Auto(slot){
-  const cur=BY_SLOT[slot].idx; const rng=seedRng(slot+"t1");
+  const cur=BY_SLOT[slot].idx; const rng=seedRng(slot+"t1_sr2");
   const due=[1,3,7,14,30];
   const errWords=new Set(ERRS.filter(e=>e.w).map(e=>e.w));
   const errTags={}; ERRS.filter(e=>e.k==="trans"||e.k==="order").forEach(e=>{errTags[e.tag]=(errTags[e.tag]||0)+1});
+  const recentQs=new Set();
+  for(const s of SCHED){
+    if(s.idx<cur && cur-s.idx<=3){
+      const prev=(PROG[s.id]&&PROG[s.id].t1&&PROG[s.id].t1.main&&PROG[s.id].t1.main.items)||[];
+      prev.forEach(it=>{ if(it&&it.k==="trans"&&it.q) recentQs.add(it.q); });
+    }
+  }
   let words=[]; const seen=new Set();
   const prevWords=[]; const dueWords=[];
-  for(const s of SCHED){ if(s.idx>=cur) break; for(const v of vocabOf(s.id)){ if(seen.has(v.h)) continue; seen.add(v.h); prevWords.push(v); if(due.includes(cur-s.idx)) dueWords.push(v) } }
+  for(const s of SCHED){ if(s.idx>cur) break; for(const v of vocabOf(s.id)){ if(seen.has(v.h)) continue; seen.add(v.h); prevWords.push(v); if(due.includes(cur-s.idx)||s.idx===cur) dueWords.push(v) } }
   const pri=shuffle(prevWords.filter(v=>errWords.has(v.h)),rng);
   words=pri.concat(shuffle(dueWords.filter(v=>!pri.includes(v)),rng));
   words=words.concat(shuffle(prevWords.filter(v=>!words.includes(v)),rng)).slice(0,10);
@@ -404,9 +412,25 @@ function buildT1Auto(slot){
     words.filter(w=>!mw.includes(w)).slice(0,5).forEach(w=>items.push(typeOf(w)));
   }
   const tp=transPoolBefore(slot);
-  const scored=tp.map(x=>({x,s:(errTags[x.it.tag]||0)*3+(due.includes(x.gap)?2:0)+rng()}));
-  scored.sort((a,b)=>b.s-a.s);
-  const used=new Set(); for(const {x} of scored){ if(items.filter(i=>i.k==="trans").length>=10) break; if(used.has(x.it.q)) continue; used.add(x.it.q); items.push(x.it) }
+  const uniqMap=new Map();
+  tp.forEach(x=>{
+    const prev=uniqMap.get(x.it.q);
+    if(!prev || x.gap<prev.gap) uniqMap.set(x.it.q, x);
+  });
+  const pool=[...uniqMap.values()];
+  const freshNow=shuffle(pool.filter(x=>x.gap<=1 && !recentQs.has(x.it.q)), rng);
+  const dueOld=pool.filter(x=>x.gap>=2 && !recentQs.has(x.it.q)).map(x=>({
+    x, s:(errTags[x.it.tag]||0)*3 + (due.includes(x.gap)?4:0) + rng()
+  })).sort((a,b)=>b.s-a.s).map(z=>z.x);
+  const fallback=shuffle(pool.filter(x=>recentQs.has(x.it.q)), rng);
+  const pickList=freshNow.slice(0,3).concat(dueOld.slice(0,5)).concat(freshNow.slice(3)).concat(dueOld.slice(5)).concat(fallback);
+  const used=new Set();
+  for(const x of pickList){
+    if(items.filter(i=>i.k==="trans").length>=10) break;
+    if(used.has(x.it.q)) continue;
+    used.add(x.it.q);
+    items.push(x.it);
+  }
   return items;
 }
 function makeupItems(slot,t,mainItems,res){
@@ -710,7 +734,11 @@ function startMakeup(slot,t){
 }
 function mainItemsFor(slot,t){
   const d=DAYS[slot]; const st=tstate(slot,t);
-  if(t==="t1"){ if(d.t1&&d.t1.items) return d.t1.items; if(st.main&&st.main.items) return st.main.items; const its=buildT1Auto(slot); st.main=st.main||{res:[]}; st.main.items=its; save(slot); return its }
+  if(t==="t1"){
+    if(st.main&&st.main.items&&(st.main.done||st.main.srVersion===2)) return st.main.items;
+    const its=buildT1Auto(slot);
+    st.main=st.main||{res:[]}; st.main.items=its; st.main.srVersion=2; save(slot); return its;
+  }
   if(t==="t2") return buildT2(slot).test;
   if(t==="t3") return d.t3.items;
   if(t==="tL") return (d.tL.dict||[]).concat(d.tL.trans||[]);
@@ -1138,4 +1166,5 @@ boot();
 })();
 </script>
 
+<script src="../sotay.js?v=2"></script>
 </body></html>
