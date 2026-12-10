@@ -2,13 +2,13 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
 <title>Roblox Scavenger Quest: Viewfinder Hunt</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <style>
-  *{box-sizing:border-box;margin:0;padding:0;user-select:none}
-  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#0f172a;color:#fff;height:100vh;overflow:hidden;position:relative}
-  #gl-wrap{position:fixed;inset:0;z-index:0}
+  *{box-sizing:border-box;margin:0;padding:0;user-select:none;-webkit-user-select:none}
+  html,body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#0f172a;color:#fff;height:100dvh;width:100vw;overflow:hidden;position:relative;touch-action:none;overscroll-behavior:none}
+  #gl-wrap{position:fixed;inset:0;z-index:0;touch-action:none}
 
   /* Center Viewfinder Reticle */
   .vf-wrap{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:150px;height:110px;pointer-events:none;z-index:8;transition:transform .12s}
@@ -40,8 +40,15 @@
   .botbar{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:10;display:flex;gap:10px;align-items:center}
   .hot-slot{background:rgba(15,23,42,.9);border:3px solid #facc15;border-radius:14px;padding:8px 16px;font-size:14px;font-weight:900;color:#fde047;display:flex;align-items:center;gap:7px;cursor:pointer}
   .snap-btn{border:0;background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;padding:11px 22px;border-radius:999px;font-size:15px;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(22,163,74,.45)}
-  .joy-pad{position:fixed;left:16px;bottom:16px;z-index:10;display:grid;grid-template-columns:repeat(3,40px);gap:4px}
-  .j-btn{width:40px;height:40px;border-radius:10px;border:1.5px solid rgba(255,255,255,.3);background:rgba(15,23,42,.75);color:#fff;font-size:16px;font-weight:900;cursor:pointer}
+  .joy-pad{position:fixed;left:14px;bottom:14px;z-index:10;display:grid;grid-template-columns:repeat(3,42px);gap:4px;opacity:.65}
+  .j-btn{width:42px;height:42px;border-radius:10px;border:1.5px solid rgba(255,255,255,.35);background:rgba(15,23,42,.78);color:#fff;font-size:16px;font-weight:900;cursor:pointer;touch-action:none}
+  @media(max-width:768px){
+    .hud-left{top:8px;left:8px;gap:4px}.h-pill{padding:4px 9px;font-size:11.5px;border-radius:10px}
+    .mission-bar{top:46px;padding:6px 12px;max-width:92vw}.m-txt{font-size:13px}.m-btn{padding:4px 9px;font-size:11px}
+    .hud-right{top:8px;right:8px}.lb-box{display:none}
+    .vf-wrap{width:110px;height:82px}.hot-slot{display:none}.snap-btn{padding:10px 16px;font-size:13.5px}
+    .botbar{bottom:16px;right:12px;left:auto;transform:none}
+  }
 
   /* Modals */
   .modal-ov{position:fixed;inset:0;z-index:40;background:rgba(15,23,42,.86);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:16px}
@@ -238,11 +245,12 @@
   // Three.js 3D Scene
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0x87ceeb);
-  const camera = new THREE.PerspectiveCamera(68, window.innerWidth / window.innerHeight, 0.1, 120);
+  const camera = new THREE.PerspectiveCamera(window.innerWidth < 768 ? 88 : 68, window.innerWidth / window.innerHeight, 0.1, 120);
   const renderer = new THREE.WebGLRenderer({ antialias: true });
   renderer.setSize(window.innerWidth, window.innerHeight);
   document.getElementById('gl-wrap').appendChild(renderer.domElement);
   window.addEventListener('resize', () => {
+    camera.fov = window.innerWidth < 768 ? 88 : 68;
     camera.aspect = window.innerWidth / window.innerHeight;
     camera.updateProjectionMatrix();
     renderer.setSize(window.innerWidth, window.innerHeight);
@@ -471,7 +479,8 @@
     avatarGrp.rotation.y = -state.yaw + Math.PI / 2;
 
     if (state.thirdPerson) {
-      camera.position.set(state.px - Math.cos(state.yaw) * 3.4, 2.7, state.pz - Math.sin(state.yaw) * 3.4);
+      const camDist = window.innerWidth < 768 ? 4.8 : 3.4;
+      camera.position.set(state.px - Math.cos(state.yaw) * camDist, 3.0, state.pz - Math.sin(state.yaw) * camDist);
       camera.lookAt(state.px + Math.cos(state.yaw) * 4, 1.5 + state.pitch * 3, state.pz + Math.sin(state.yaw) * 4);
     } else {
       camera.position.set(state.px, state.py, state.pz);

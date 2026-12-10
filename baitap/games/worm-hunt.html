@@ -2,12 +2,12 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
 <title>Vocabulary Worm Hunt · Giun Săn Mồi</title>
 <style>
-  *{box-sizing:border-box;margin:0;padding:0;user-select:none}
-  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#0f172a;color:#0f172a;height:100vh;overflow:hidden;position:relative}
-  #arena-cv{position:fixed;inset:0;width:100vw;height:100vh;display:block;cursor:crosshair}
+  *{box-sizing:border-box;margin:0;padding:0;user-select:none;-webkit-user-select:none}
+  html,body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#0f172a;color:#0f172a;height:100dvh;width:100vw;overflow:hidden;position:relative;touch-action:none;overscroll-behavior:none}
+  #arena-cv{position:fixed;inset:0;width:100vw;height:100dvh;display:block;cursor:crosshair;touch-action:none}
 
   /* Top-Left Status */
   .hud-left{position:fixed;top:12px;left:14px;z-index:10;display:flex;flex-direction:column;gap:6px}
@@ -30,8 +30,14 @@
   /* Toast & Boost */
   .hint-toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);z-index:12;background:#ef4444;color:#fff;padding:8px 20px;border-radius:999px;font-size:15px;font-weight:900;box-shadow:0 6px 18px rgba(0,0,0,.3);opacity:0;transition:opacity .2s;pointer-events:none}
   .hint-toast.show{opacity:1}
-  .boost-btn{position:fixed;right:20px;bottom:20px;z-index:12;border:3px solid #fff;background:linear-gradient(135deg,#f97316,#ea580c);color:#fff;padding:14px 20px;border-radius:999px;font-size:15px;font-weight:900;cursor:pointer;box-shadow:0 8px 24px rgba(234,88,12,.45)}
-  .boost-btn.on{transform:scale(1.08);box-shadow:0 0 24px #facc15}
+  .boost-btn{position:fixed;right:16px;bottom:16px;z-index:12;border:2.5px solid #fff;background:linear-gradient(135deg,#f97316,#ea580c);color:#fff;padding:11px 16px;border-radius:999px;font-size:14px;font-weight:900;cursor:pointer;box-shadow:0 8px 24px rgba(234,88,12,.45);opacity:.85}
+  .boost-btn.on{transform:scale(1.08);box-shadow:0 0 24px #facc15;opacity:1}
+  @media(max-width:768px){
+    .hud-left{top:8px;left:8px;gap:4px}.h-card{padding:4px 9px;font-size:11.5px;border-radius:10px}
+    .target-card{top:8px;padding:5px 12px;gap:8px;border-radius:14px}.t-pic{font-size:26px}.t-word{font-size:16px}.t-spk{width:28px;height:28px;font-size:13px}
+    .hud-right{top:8px;right:8px;gap:4px}.lb-box{display:none}.mini-btn{padding:4px 8px;font-size:11px}
+    .boost-btn{padding:9px 14px;font-size:12.5px;right:10px;bottom:12px}
+  }
 
   /* Modals */
   .modal-ov{position:fixed;inset:0;z-index:40;background:rgba(15,23,42,.8);backdrop-filter:blur(7px);display:flex;align-items:center;justify-content:center;padding:16px}
@@ -469,14 +475,17 @@
     // Render Arena
     const th = THEMES[state.theme] || THEMES.fruits;
     const W = cv.width, H = cv.height;
+    const camScale = W < 768 ? 0.58 : 1;
     ctx.fillStyle = th.bg;
     ctx.fillRect(0, 0, W, H);
 
-    const camX = state.worm.x - W / 2 + (state.shake > 0 ? (Math.random() - 0.5) * 14 : 0);
-    const camY = state.worm.y - H / 2 + (state.shake > 0 ? (Math.random() - 0.5) * 14 : 0);
+    const shakeX = state.shake > 0 ? (Math.random() - 0.5) * 14 : 0;
+    const shakeY = state.shake > 0 ? (Math.random() - 0.5) * 14 : 0;
 
     ctx.save();
-    ctx.translate(-camX, -camY);
+    ctx.translate(W / 2 + shakeX, H / 2 + shakeY);
+    ctx.scale(camScale, camScale);
+    ctx.translate(-state.worm.x, -state.worm.y);
 
     // Subtle polka-dot / lawn pattern
     ctx.fillStyle = th.dot;

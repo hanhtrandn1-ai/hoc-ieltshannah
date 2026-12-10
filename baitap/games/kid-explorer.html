@@ -2,11 +2,11 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
 <title>Kid Explorer · Vocabulary Adventure</title>
 <style>
-  *{box-sizing:border-box;margin:0;padding:0;user-select:none}
-  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:linear-gradient(135deg,#fef3c7,#dbeafe);color:#1e293b;height:100vh;overflow:hidden;display:flex;flex-direction:column}
+  *{box-sizing:border-box;margin:0;padding:0;user-select:none;-webkit-user-select:none}
+  html,body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:linear-gradient(135deg,#fef3c7,#dbeafe);color:#1e293b;height:100dvh;width:100vw;overflow:hidden;touch-action:none;overscroll-behavior:none;display:flex;flex-direction:column}
   .topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:8px 16px;background:rgba(255,251,235,.94);border-bottom:3px solid #f59e0b;box-shadow:0 4px 12px rgba(0,0,0,.08);z-index:20}
   .top-l,.top-r{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
   .t-btn{border:2px solid #cbd5e1;background:#fff;color:#1e293b;padding:6px 13px;border-radius:999px;font-size:13px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:.15s}
@@ -80,8 +80,11 @@
   .cta-go{background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;border:0;border-radius:16px;padding:13px;font-size:17px;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(22,163,74,.35)}
   .hidden{display:none !important}
   @media(max-width:900px){
-    .main-grid{grid-template-columns:1fr;grid-template-rows:auto 1fr auto}
-    .opts{display:grid;grid-template-columns:1fr 1fr}
+    .main-grid{grid-template-columns:1fr;grid-template-rows:auto 1fr auto;padding:6px 8px;gap:6px}
+    .panel{padding:8px;border-radius:14px;gap:6px}.opts{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+    .opt-pill{padding:6px 8px;font-size:13px}.spk-big{padding:8px;font-size:13.5px}
+    .cr-art{font-size:42px}.float-tag{font-size:12px;padding:3px 8px}.avatar{width:64px;right:8px;bottom:48px}
+    .dock{padding:4px 8px;gap:4px}.pw-btn{padding:4px 8px;font-size:11px}
   }
 </style>
 </head>
