@@ -249,7 +249,7 @@
   }
 
   const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  // 10 câu/lượt: câu chẵn = HÌNH → đáp án CHỮ (5 câu); câu lẻ = CHỮ → đáp án HÌNH (5 câu)
+  // 10 câu/lượt: 5 câu đầu = NGHE LOA → chọn HÌNH đúng; 5 câu sau = NHÌN HÌNH → chọn CHỮ đúng
   function buildWaves() {
     const waves = [];
     const lesson = state.picPool.filter(x => x.w);
@@ -259,8 +259,9 @@
     const picPoolAll = pictured.concat(shuf(extra)); // đủ hình để làm 3 đáp án nhiễu
     let tq = shuf(pictured.length ? pictured : lesson);
     while (tq.length < state.totalQ) tq = tq.concat(shuf(pictured.length ? pictured : lesson));
+    const half = Math.ceil(state.totalQ / 2);
     for (let i = 0; i < state.totalQ; i++) {
-      const isQa = state.qmode === 'qa' || (state.qmode === 'mix' && i % 2 === 1 && state.qaPool.length);
+      const isQa = state.qmode === 'qa' || (state.qmode === 'mix' && i >= half && state.qaPool.length);
       if (isQa && state.qaPool.length) {
         const item = state.qaPool[i % state.qaPool.length];
         const opts = shuf([item.a, ...item.d]);
@@ -268,20 +269,20 @@
         continue;
       }
       const item = tq[i];
-      const wantW2P = i % 2 === 1 && item.e;
-      if (wantW2P) {
+      const wantListen2Pic = i < half && item.e;
+      if (wantListen2Pic) {
         const dist = picPoolAll.filter(x => x.e !== item.e && x.w.toLowerCase() !== item.w.toLowerCase());
         const lessonDist = shuf(dist.filter(x => lesson.includes(x)));
         const pick = lessonDist.concat(shuf(dist.filter(x => !lesson.includes(x)))).slice(0, 3);
         const opts = shuf([item, ...pick]);
         const optE = {}; opts.forEach(o => { optE[o.w] = o.e; });
-        waves.push({ kind: 'w2p', prompt: item.w, ans: item.w, opts: opts.map(o => o.w), optE, icon: '' });
+        waves.push({ kind: 'listen2pic', prompt: 'Nghe loa và chọn HÌNH đúng!', ans: item.w, opts: opts.map(o => o.w), optE, icon: '' });
       } else {
         const dist = shuf(lesson.filter(x => x.w.toLowerCase() !== item.w.toLowerCase() && (!item.e || x.e !== item.e))).slice(0, 3).map(x => x.w);
         const fill = shuf(PIC_DECK.map(x => x.w).filter(w => w !== item.w && !dist.includes(w)));
         while (dist.length < 3) dist.push(fill[dist.length]);
         const opts = shuf([item.w, ...dist]);
-        waves.push({ kind: item.e ? 'pic' : 'listen', prompt: item.e ? 'Nhìn hình – chọn TỪ đúng!' : 'Nghe và chọn từ đúng!', ans: item.w, opts, optE: {}, icon: item.e });
+        waves.push({ kind: item.e ? 'pic' : 'listen', prompt: item.e ? 'Nhìn hình – chọn CHỮ đúng!' : 'Nghe và chọn từ đúng!', ans: item.w, opts, optE: {}, icon: item.e });
       }
     }
     state.waves = waves;
@@ -311,8 +312,12 @@
     if (w.kind === 'pic') {
       picEl.classList.remove('hidden');
       picEl.innerHTML = emoImg(w.icon, 70);
-      txtEl.innerHTML = '<span class="q-sub">🖼️ NHÌN HÌNH</span>Chọn TỪ đúng với hình!';
+      txtEl.innerHTML = '<span class="q-sub">🖼️ NHÌN HÌNH (Phần 2/2)</span>Chọn CHỮ viết đúng với hình!';
       spkBtn.classList.add('hidden');
+    } else if (w.kind === 'listen2pic') {
+      picEl.classList.add('hidden');
+      txtEl.innerHTML = '<span class="q-sub">🔊 NGHE LOA (Phần 1/2)</span>Nghe từ và chọn HÌNH đúng!';
+      speak(w.ans);
     } else if (w.kind === 'w2p') {
       picEl.classList.add('hidden');
       txtEl.innerHTML = '<span class="q-sub">🔤 ĐỌC TỪ – CHỌN HÌNH ĐÚNG</span><span class="q-word"></span>';
@@ -333,9 +338,9 @@
     state.zombies = w.opts.map((opt, lane) => {
       const el = document.createElement('div');
       el.className = 'zombie-unit';
-      el.style.top = `calc(${lane * 25 + 12.5}% - ${w.kind === 'w2p' ? 32 : 26}px)`;
+      const isPic = w.kind === 'listen2pic' || w.kind === 'w2p';
+      el.style.top = `calc(${lane * 25 + 12.5}% - ${isPic ? 32 : 26}px)`;
       el.style.left = '86%';
-      const isPic = w.kind === 'w2p';
       el.innerHTML = `<span class="z-sprite">${emoImg(ZOMBIES[lane], 56)}</span><div class="z-scroll${isPic ? ' pic' : ''}"><span class="z-let">${LETTERS[lane]}</span><span class="z-opt"></span></div>`;
       if (isPic) el.querySelector('.z-opt').innerHTML = emoImg(w.optE[opt], 52);
       else el.querySelector('.z-opt').textContent = opt;
