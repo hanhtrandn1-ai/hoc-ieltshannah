@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Voice Ring Runner · AR Pronunciation</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;user-select:none}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#0f172a;color:#fff;height:100vh;overflow:hidden;position:relative}
+  #cam-vid{position:fixed;inset:0;width:100vw;height:100vh;object-fit:cover;transform:scaleX(-1);z-index:0}
+  .cam-fallback{position:fixed;inset:0;background:radial-gradient(circle at 50% 25%,#38bdf8 0%,#1e3a8a 55%,#0f172a 100%);z-index:0}
+  #track-cv{position:fixed;inset:0;width:100vw;height:100vh;z-index:2}
+
+  /* Top HUD Bar */
+  .hud{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:12px 18px}
+  .mic-badge{width:50px;height:50px;border-radius:50%;background:#2563eb;border:3px solid #93c5fd;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 4px 16px rgba(37,99,235,.45);transition:transform .12s,box-shadow .12s}
+  .mic-badge.active{box-shadow:0 0 0 8px rgba(34,211,238,.45),0 0 24px #22d3ee;transform:scale(1.08);background:#0ea5e9}
+  .hud-mid{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .timer-pill{background:#bae6fd;color:#0f172a;padding:7px 16px;border-radius:999px;font-size:17px;font-weight:900;font-variant-numeric:tabular-nums;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+  .score-pill{background:rgba(15,23,42,.8);border:2px solid #facc15;color:#fde047;padding:7px 16px;border-radius:999px;font-size:15px;font-weight:900}
+  .hud-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .h-btn{border:0;background:rgba(15,23,42,.82);color:#fff;border:1.5px solid rgba(255,255,255,.28);padding:8px 13px;border-radius:999px;font-size:13px;font-weight:800;cursor:pointer;backdrop-filter:blur(6px)}
+  .h-btn.on{background:#10b981;border-color:#6ee7b7}
+
+  .heard-toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:10;background:rgba(15,23,42,.82);border:1.5px solid rgba(148,163,184,.4);color:#e2e8f0;padding:7px 18px;border-radius:999px;font-size:14px;font-weight:700;backdrop-filter:blur(6px)}
+
+  /* Modals */
+  .modal-ov{position:fixed;inset:0;z-index:30;background:rgba(15,23,42,.82);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:16px}
+  .card{background:#fff;color:#0f172a;border-radius:24px;max-width:520px;width:100%;padding:24px;display:flex;flex-direction:column;gap:12px;box-shadow:0 24px 60px rgba(0,0,0,.5);max-height:90vh;overflow:auto}
+  .chip-row{display:flex;flex-wrap:wrap;gap:7px}
+  .chip{border:2px solid #cbd5e1;background:#f8fafc;color:#0f172a;padding:6px 12px;border-radius:11px;font-size:13px;font-weight:800;cursor:pointer}
+  .chip.on{background:#2563eb;color:#fff;border-color:#1d4ed8}
+  .cta{background:linear-gradient(135deg,#10b981,#059669);color:#fff;border:0;border-radius:16px;padding:13px;font-size:17px;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(16,185,129,.35)}
+  .hidden{display:none !important}
+</style>
+</head>
+<body>
+<div class="cam-fallback" id="cam-fb"></div>
+<video id="cam-vid" autoplay playsinline muted></video>
+<canvas id="track-cv"></canvas>
+
+<header class="hud">
+  <div style="display:flex;align-items:center;gap:10px">
+    <div class="mic-badge" id="mic-badge" title="Microphone status">🎙️</div>
+  </div>
+  <div class="hud-mid">
+    <div class="timer-pill" id="timer-pill">00:00</div>
+    <div class="score-pill" id="score-pill">⭐ 0 / 10 | Word 1 / 10</div>
+  </div>
+  <div class="hud-right">
+    <button class="h-btn" id="btn-listen">🔊 Listen</button>
+    <button class="h-btn" id="btn-music">🎵 Music</button>
+    <button class="h-btn" id="btn-setup">⚙️ Lesson Setup</button>
+  </div>
+</header>
+
+<div class="heard-toast" id="heard-toast">🎙️ Nói to và rõ âm/từ trên cổng gỗ nhé!</div>
+
+<!-- Lesson Setup Modal -->
+<div class="modal-ov" id="setup-modal">
+  <div class="card">
+    <h2 style="font-size:22px;font-weight:900;color:#1d4ed8;text-align:center">🎙️ Voice Ring Runner (AR)</h2>
+    <p style="font-size:13.5px;color:#475569;text-align:center">Đọc to âm hoặc từ tiếng Anh trên cổng gỗ để đưa chiếc vòng xuyên qua vạch đích!</p>
+    <div>
+      <div style="font-weight:800;font-size:13px;margin-bottom:6px">Chọn bộ bài học:</div>
+      <div class="chip-row" id="preset-row">
+        <button class="chip on" data-pr="colors">🎨 Colors (Stroop)</button>
+        <button class="chip" data-pr="phonics">🔤 Phonics (a–j)</button>
+        <button class="chip" data-pr="animals">🐾 Animals</button>
+        <button class="chip" data-pr="fruits">🍎 Fruits</button>
+      </div>
+    </div>
+    <div>
+      <div style="font-weight:800;font-size:13px;margin-bottom:4px">10 mục luyện đọc (cách nhau bằng dấu phẩy):</div>
+      <textarea id="deck-inp" rows="2" style="width:100%;padding:8px 10px;border-radius:12px;border:2px solid #cbd5e1;font-size:13.5px;font-weight:700"></textarea>
+    </div>
+    <div>
+      <div style="font-weight:800;font-size:13px;margin-bottom:5px">Tốc độ cổng:</div>
+      <div class="chip-row" id="spd-row">
+        <button class="chip on" data-sp="0.11">🐢 Slow</button>
+        <button class="chip" data-sp="0.17">🚶 Normal</button>
+        <button class="chip" data-sp="0.24">🏃 Fast</button>
+      </div>
+    </div>
+    <button class="cta" id="btn-start">▶ Bắt đầu chạy &amp; Bật Micro</button>
+  </div>
+</div>
+
+<!-- Win Modal -->
+<div class="modal-ov hidden" id="win-modal">
+  <div class="card" style="text-align:center">
+    <div style="font-size:52px">🏁🎉</div>
+    <h2 style="font-size:28px;font-weight:900;color:#059669">You Win!</h2>
+    <p id="win-stats" style="font-size:16px;font-weight:700;color:#334155"></p>
+    <div style="display:flex;gap:10px">
+      <button class="cta" id="btn-again" style="flex:1">🔄 Play Again</button>
+      <button class="chip" id="btn-chg" style="padding:12px 16px">⚙️ Change Lesson</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+
+  const PRESETS = {
+    colors:  { name: 'Colors - Stroop', stroop: true, items: ['Red','Blue','Green','Yellow','Purple','Orange','Pink','Brown','Black','White'] },
+    phonics: { name: 'Phonics (a–j)', stroop: false, items: ['a','b','c','d','e','f','g','h','i','j'] },
+    animals: { name: 'Animals', stroop: false, items: ['dog','cat','bird','duck','frog','lion','tiger','bear','rabbit','fish'] },
+    fruits:  { name: 'Fruits', stroop: false, items: ['apple','banana','orange','grape','mango','peach','pear','lemon','melon','cherry'] }
+  };
+
+  const COLOR_HEX = { red:'#ef4444', blue:'#3b82f6', green:'#22c55e', yellow:'#eab308', purple:'#a855f7', orange:'#f97316', pink:'#ec4899', brown:'#92400e', black:'#1e293b', white:'#f8fafc' };
+
+  const PHONETIC_MAP = {
+    a:['a','ah','uh','ay','hey','at','an','add','apple'], b:['b','be','bee','buh','bat','ball'],
+    c:['c','see','sea','kuh','cat','car'], d:['d','dee','duh','dog','dad'],
+    e:['e','eh','egg','elephant'], f:['f','ef','eff','fish','fan'],
+    g:['g','gee','guh','go','goat'], h:['h','aitch','huh','hat','hot'],
+    i:['i','eye','ih','in','it','igloo'], j:['j','jay','juh','jam','jet'],
+    k:['k','kay','kuh','kite','key'], l:['l','el','ell','lion','leg'],
+    m:['m','em','mmm','mom','man'], n:['n','en','no','net','nut'],
+    o:['o','oh','ow','on','ox'], p:['p','pee','puh','pen','pig'],
+    q:['q','cue','queue','queen'], r:['r','are','ar','red','run'],
+    s:['s','es','sss','sun','sit'], t:['t','tee','tuh','top','ten'],
+    u:['u','you','uh','up','umbrella'], v:['v','vee','van','vet'],
+    w:['w','double','wuh','web','win'], x:['x','ex','box','fox'],
+    y:['y','why','yuh','yes','yak'], z:['z','zee','zed','zoo','zip'],
+    sh:['sh','shh','she','shoe','ship'], ch:['ch','cheese','chair','chat'], th:['th','the','this','that']
+  };
+
+  function levenshtein(a, b) {
+    const m = a.length, n = b.length;
+    const dp = Array.from({ length: m + 1 }, (_, i) => [i]);
+    for (let j = 0; j <= n; j++) dp[0][j] = j;
+    for (let i = 1; i <= m; i++) {
+      for (let j = 1; j <= n; j++) {
+        dp[i][j] = Math.min(dp[i-1][j]+1, dp[i][j-1]+1, dp[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
+      }
+    }
+    return dp[m][n];
+  }
+  function simScore(a, b) {
+    if (!a || !b) return 0;
+    return 1 - levenshtein(a, b) / Math.max(a.length, b.length);
+  }
+
+  const state = {
+    stroop: true,
+    items: PRESETS.colors.items.slice(),
+    cards: [],
+    idx: 0,
+    score: 0,
+    speed: 0.11, // gate progress per sec (0..1)
+    gateZ: 0,    // 0 (horizon) -> 1 (ring)
+    ringColor: '#f9a8d4',
+    ringPass: false,
+    ringShake: 0,
+    running: false,
+    music: false,
+    startTime: 0,
+    elapsed: 0,
+    confetti: []
+  };
+
+  // Build 10-card round
+  function buildCards() {
+    const list = [];
+    for (let i = 0; i < 10; i++) {
+      const raw = String(state.items[i % state.items.length]).trim();
+      const clean = raw.replace(/^\/|\/$/g, '').toLowerCase();
+      const type = (raw.startsWith('/') || clean.length <= 2) ? 'sound' : 'word';
+      let ink = '#0f172a';
+      if (state.stroop) {
+        const keys = Object.keys(COLOR_HEX).filter(c => c !== clean);
+        ink = COLOR_HEX[keys[Math.floor(Math.random() * keys.length)]] || '#ef4444';
+      }
+      list.push({ text: raw, clean, type, ink });
+    }
+    state.cards = list;
+  }
+
+  // Camera & Mic VAD
+  let AC = null, analyser = null, musicTimer = null, mStep = 0;
+  function startCameraAndVad() {
+    if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+      navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user' }, audio: false })
+        .then(stream => { document.getElementById('cam-vid').srcObject = stream; })
+        .catch(() => { document.getElementById('cam-vid').classList.add('hidden'); });
+      navigator.mediaDevices.getUserMedia({ audio: true })
+        .then(stream => {
+          AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+          const src = AC.createMediaStreamSource(stream);
+          analyser = AC.createAnalyser(); analyser.fftSize = 256;
+          src.connect(analyser);
+        }).catch(() => {});
+    }
+  }
+
+  function chime(ok) {
+    try {
+      AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+      if (AC.state === 'suspended') AC.resume();
+      const t = AC.currentTime, o = AC.createOscillator(), g = AC.createGain();
+      o.connect(g); g.connect(AC.destination);
+      o.type = ok ? 'triangle' : 'sine';
+      o.frequency.setValueAtTime(ok ? 587 : 240, t);
+      o.frequency.exponentialRampToValueAtTime(ok ? 1174 : 160, t + 0.18);
+      g.gain.setValueAtTime(0.16, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.2);
+      o.start(t); o.stop(t + 0.21);
+    } catch (e) {}
+  }
+
+  function toggleMusic() {
+    state.music = !state.music;
+    document.getElementById('btn-music').classList.toggle('on', state.music);
+    if (musicTimer) { clearInterval(musicTimer); musicTimer = null; }
+    if (state.music) {
+      const notes = [523.25, 659.25, 783.99, 1046.5, 783.99, 659.25];
+      musicTimer = setInterval(() => {
+        try {
+          AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+          if (AC.state === 'suspended') AC.resume();
+          const t = AC.currentTime, o = AC.createOscillator(), g = AC.createGain();
+          o.type = 'sine'; o.frequency.value = notes[mStep++ % notes.length];
+          g.gain.setValueAtTime(0.04, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.35);
+          o.connect(g); g.connect(AC.destination);
+          o.start(t); o.stop(t + 0.36);
+        } catch (e) {}
+      }, 450);
+    }
+  }
+
+  function speakHint(txt) {
+    try {
+      if (window.speechSynthesis) {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(txt);
+        u.lang = 'en-US'; u.rate = 0.88;
+        window.speechSynthesis.speak(u);
+      }
+    } catch (e) {}
+  }
+
+  // Dual-mode SpeechRecognition
+  let recog = null;
+  function startRecognition() {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR) {
+      document.getElementById('heard-toast').textContent = '⚠️ Trình duyệt chưa hỗ trợ SpeechRecognition (dùng Chrome/Edge)!';
+      return;
+    }
+    if (recog) { try { recog.stop(); } catch (e) {} }
+    recog = new SR();
+    recog.continuous = true;
+    recog.interimResults = true;
+    recog.lang = 'en-US';
+    recog.onresult = ev => {
+      if (!state.running || state.ringPass) return;
+      let txt = '';
+      for (let i = ev.resultIndex; i < ev.results.length; i++) {
+        txt += ' ' + ev.results[i][0].transcript;
+      }
+      const norm = txt.toLowerCase().replace(/[^a-z\s]/g, ' ').trim();
+      if (!norm) return;
+      document.getElementById('heard-toast').textContent = '🎙️ Nghe được: "' + norm + '"';
+      gradeSpeech(norm);
+    };
+    recog.onend = () => { if (state.running) { try { recog.start(); } catch (e) {} } };
+    try { recog.start(); } catch (e) {}
+  }
+
+  function gradeSpeech(spoken) {
+    const card = state.cards[state.idx];
+    if (!card || state.ringPass) return;
+    const words = spoken.split(/\s+/).filter(Boolean);
+    let matched = false;
+
+    if (card.type === 'sound') {
+      const equiv = PHONETIC_MAP[card.clean] || [card.clean];
+      matched = words.some(w => equiv.includes(w) || (card.clean.length === 1 && w.startsWith(card.clean) && w.length <= 4));
+    } else {
+      matched = words.some(w => w === card.clean || simScore(w, card.clean) >= 0.8) || spoken.includes(card.clean);
+    }
+
+    if (matched) {
+      state.ringPass = true;
+      state.score++;
+      state.ringColor = COLOR_HEX[card.clean] || '#10b981';
+      chime(true);
+      updateHud();
+      setTimeout(() => advanceGate(), 520);
+    } else if (state.stroop) {
+      const wrongColor = words.find(w => COLOR_HEX[w] && w !== card.clean);
+      if (wrongColor) {
+        state.ringColor = COLOR_HEX[wrongColor];
+        state.ringShake = 0.4;
+      }
+    }
+  }
+
+  function updateHud() {
+    document.getElementById('score-pill').textContent = `⭐ ${state.score} / 10 | Word ${Math.min(state.idx + 1, 10)} / 10`;
+  }
+
+  function advanceGate() {
+    state.idx++;
+    if (state.idx >= 10) {
+      state.running = false;
+      if (recog) { try { recog.stop(); } catch (e) {} }
+      for (let i = 0; i < 65; i++) {
+        state.confetti.push({
+          x: Math.random() * cv.width, y: -20 - Math.random() * 120,
+          vx: (Math.random() - 0.5) * 180, vy: 120 + Math.random() * 200,
+          c: ['#ef4444','#facc15','#22c55e','#3b82f6','#ec4899'][i % 5],
+          r: 5 + Math.random() * 7
+        });
+      }
+      const sec = Math.round(state.elapsed);
+      const mm = String(Math.floor(sec / 60)).padStart(2, '0');
+      const ss = String(sec % 60).padStart(2, '0');
+      document.getElementById('win-stats').textContent = `Điểm: ${state.score} / 10 · Thời gian: ${mm}:${ss}`;
+      document.getElementById('win-modal').classList.remove('hidden');
+      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'voice-ring-runner', sec: state.elapsed, score: state.score, total: 10 }, '*'); } catch (e) {}
+    } else {
+      state.gateZ = 0;
+      state.ringPass = false;
+      state.ringColor = '#f9a8d4';
+      updateHud();
+    }
+  }
+
+  // 3D Perspective Canvas Rendering
+  const cv = document.getElementById('track-cv');
+  const ctx = cv.getContext('2d');
+  function resize() { cv.width = window.innerWidth; cv.height = window.innerHeight; }
+  window.addEventListener('resize', resize);
+  resize();
+
+  let lastT = performance.now();
+  function draw(now) {
+    const dt = Math.min(0.05, (now - lastT) / 1000);
+    lastT = now;
+
+    // Mic VAD pulse
+    if (analyser) {
+      const arr = new Uint8Array(analyser.frequencyBinCount);
+      analyser.getByteFrequencyData(arr);
+      const avg = arr.reduce((a, b) => a + b, 0) / arr.length;
+      document.getElementById('mic-badge').classList.toggle('active', avg > 18);
+    }
+
+    if (state.running) {
+      state.elapsed = (now - state.startTime) / 1000;
+      const s = Math.floor(state.elapsed);
+      document.getElementById('timer-pill').textContent = `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
+
+      if (!state.ringPass) {
+        state.gateZ += state.speed * dt;
+        if (state.gateZ >= 1.02) {
+          chime(false);
+          advanceGate();
+        }
+      } else {
+        state.gateZ = Math.min(1.15, state.gateZ + dt * 1.4);
+      }
+      if (state.ringShake > 0) state.ringShake = Math.max(0, state.ringShake - dt);
+    }
+
+    const W = cv.width, H = cv.height;
+    ctx.clearRect(0, 0, W, H);
+
+    // 3D Perspective Road (bottom-left -> center-right horizon)
+    const hx = W * 0.62, hy = H * 0.34;
+    const bx1 = W * 0.05, bx2 = W * 0.56, by = H;
+    ctx.fillStyle = 'rgba(44,62,80,0.88)';
+    ctx.beginPath(); ctx.moveTo(hx - 24, hy); ctx.lineTo(hx + 24, hy); ctx.lineTo(bx2, by); ctx.lineTo(bx1, by); ctx.closePath(); ctx.fill();
+
+    // Red-and-white racing curbs
+    for (let i = 0; i < 12; i++) {
+      const t0 = i / 12, t1 = (i + 1) / 12;
+      ctx.strokeStyle = i % 2 === 0 ? '#ef4444' : '#ffffff';
+      ctx.lineWidth = 4 + t1 * 8;
+      ctx.beginPath();
+      ctx.moveTo(hx - 24 + (bx1 - (hx - 24)) * t0, hy + (by - hy) * t0);
+      ctx.lineTo(hx - 24 + (bx1 - (hx - 24)) * t1, hy + (by - hy) * t1);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(hx + 24 + (bx2 - (hx + 24)) * t0, hy + (by - hy) * t0);
+      ctx.lineTo(hx + 24 + (bx2 - (hx + 24)) * t1, hy + (by - hy) * t1);
+      ctx.stroke();
+    }
+
+    // Incoming Wooden Gate
+    const card = state.cards[state.idx];
+    if (card && (state.running || state.idx < 10)) {
+      const p = Math.pow(Math.max(0.05, Math.min(1.15, state.gateZ)), 1.55);
+      const gx = (hx) + ((bx1 + bx2) / 2 - hx) * p;
+      const gy = hy + (H * 0.84 - hy) * p;
+      const gw = 54 + 280 * p, gh = 72 + 240 * p;
+      const holeR = 14 + 54 * p;
+
+      ctx.save();
+      ctx.translate(gx, gy);
+      // Oak wooden plank board with circular cutout hole
+      ctx.fillStyle = '#d97706';
+      ctx.strokeStyle = '#78350f';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.roundRect(-gw / 2, -gh, gw, gh, 12 * p);
+      ctx.moveTo(holeR, -gh * 0.36);
+      ctx.arc(0, -gh * 0.36, holeR, 0, Math.PI * 2, true);
+      ctx.fill('evenodd');
+      ctx.stroke();
+
+      // Metallic rim on hole
+      ctx.strokeStyle = '#cbd5e1';
+      ctx.lineWidth = Math.max(2, 5 * p);
+      ctx.beginPath(); ctx.arc(0, -gh * 0.36, holeR, 0, Math.PI * 2); ctx.stroke();
+
+      // Prompt Text above hole
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(-gw * 0.42, -gh * 0.92, gw * 0.84, gh * 0.32);
+      ctx.fillStyle = card.ink;
+      ctx.font = `900 ${Math.round(14 + 34 * p)}px "Segoe UI",sans-serif`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(card.text, 0, -gh * 0.76);
+      ctx.restore();
+    }
+
+    // 3D Player Torus Ring (lower-left foreground)
+    const rx = (bx1 + bx2) / 2 + (state.ringShake > 0 ? Math.sin(now * 0.06) * 14 : 0);
+    const ry = H * 0.83 - (state.ringPass ? 36 : 0);
+    ctx.save();
+    ctx.shadowColor = state.ringPass ? '#10b981' : 'rgba(0,0,0,0.45)';
+    ctx.shadowBlur = 18;
+    ctx.strokeStyle = state.ringColor;
+    ctx.lineWidth = 22;
+    ctx.beginPath(); ctx.ellipse(rx, ry, 54, 28, 0, 0, Math.PI * 2); ctx.stroke();
+    ctx.strokeStyle = 'rgba(255,255,255,0.5)';
+    ctx.lineWidth = 4;
+    ctx.beginPath(); ctx.ellipse(rx, ry - 4, 52, 24, 0, Math.PI, Math.PI * 2); ctx.stroke();
+    ctx.restore();
+
+    // Confetti
+    for (let i = state.confetti.length - 1; i >= 0; i--) {
+      const cf = state.confetti[i];
+      cf.x += cf.vx * dt; cf.y += cf.vy * dt;
+      ctx.fillStyle = cf.c;
+      ctx.fillRect(cf.x, cf.y, cf.r, cf.r * 0.6);
+      if (cf.y > H + 20) state.confetti.splice(i, 1);
+    }
+
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+
+  function startRound() {
+    const raw = document.getElementById('deck-inp').value.split(/[,;\n]+/).map(s => s.trim()).filter(Boolean);
+    if (raw.length) state.items = raw;
+    buildCards();
+    state.idx = 0; state.score = 0; state.gateZ = 0; state.ringPass = false; state.ringColor = '#f9a8d4'; state.confetti = [];
+    state.startTime = performance.now(); state.elapsed = 0; state.running = true;
+    document.getElementById('setup-modal').classList.add('hidden');
+    document.getElementById('win-modal').classList.add('hidden');
+    updateHud();
+    startCameraAndVad();
+    startRecognition();
+  }
+
+  document.getElementById('deck-inp').value = PRESETS.colors.items.join(', ');
+  document.querySelectorAll('[data-pr]').forEach(b => b.onclick = () => {
+    document.querySelectorAll('[data-pr]').forEach(x => x.classList.toggle('on', x === b));
+    const pr = PRESETS[b.dataset.pr];
+    state.stroop = pr.stroop;
+    document.getElementById('deck-inp').value = pr.items.join(', ');
+  });
+  document.querySelectorAll('[data-sp]').forEach(b => b.onclick = () => {
+    state.speed = +b.dataset.sp;
+    document.querySelectorAll('[data-sp]').forEach(x => x.classList.toggle('on', x === b));
+  });
+
+  document.getElementById('btn-start').onclick = startRound;
+  document.getElementById('btn-again').onclick = startRound;
+  document.getElementById('btn-chg').onclick = () => { document.getElementById('win-modal').classList.add('hidden'); document.getElementById('setup-modal').classList.remove('hidden'); };
+  document.getElementById('btn-setup').onclick = () => { state.running = false; document.getElementById('setup-modal').classList.remove('hidden'); };
+  document.getElementById('btn-music').onclick = toggleMusic;
+  document.getElementById('btn-listen').onclick = () => { const c = state.cards[state.idx]; if (c) speakHint(c.clean); };
+
+  window.addEventListener('message', ev => {
+    if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
+    const list = (ev.data.words || []).map(w => String(w.w || w)).filter(Boolean);
+    if (!list.length) return;
+    state.stroop = false;
+    state.items = list;
+    document.getElementById('deck-inp').value = list.join(', ');
+    startRound();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Hero vs. Cute Zombies: Vocabulary Defense</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;user-select:none}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#1e1b4b;color:#1e293b;height:100vh;overflow:hidden;display:flex;flex-direction:column}
+
+  /* Top Sky & Question Banner (~24% height) */
+  .sky{height:24vh;min-height:140px;background:linear-gradient(180deg,#1e1b4b 0%,#312e81 65%,#4338ca 100%);position:relative;display:flex;align-items:center;justify-content:center;padding:10px 18px;border-bottom:4px solid #15803d}
+  .moon{position:absolute;top:14px;left:24px;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fef9c3,#fde047);box-shadow:0 0 24px rgba(253,224,71,.55)}
+  .q-banner{background:#fffbeb;border:4px solid #d97706;border-radius:20px;padding:10px 22px;display:flex;align-items:center;gap:16px;max-width:660px;width:90%;box-shadow:0 10px 28px rgba(0,0,0,.35);z-index:2}
+  .q-pic{width:84px;height:84px;background:#fff;border:3px solid #cbd5e1;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:54px;flex-shrink:0}
+  .q-text{font-size:clamp(18px,2.2vw,24px);font-weight:900;color:#0f172a;flex:1}
+  .q-spk{border:0;background:linear-gradient(135deg,#0ea5e9,#2563eb);color:#fff;padding:10px 16px;border-radius:14px;font-size:14px;font-weight:800;cursor:pointer;flex-shrink:0;box-shadow:0 4px 12px rgba(37,99,235,.35)}
+  .hud-right{position:absolute;right:16px;top:12px;display:flex;flex-direction:column;gap:6px;align-items:flex-end;z-index:3}
+  .hud-pill{background:rgba(15,23,42,.82);color:#fff;border:1.5px solid rgba(255,255,255,.25);padding:4px 12px;border-radius:999px;font-size:13px;font-weight:800}
+
+  /* 4-Lane Grass Battlefield (~76% height) */
+  .field{flex:1;position:relative;display:grid;grid-template-rows:repeat(4,1fr);background:#16a34a;overflow:hidden}
+  .lane{position:relative;border-bottom:3px dashed rgba(255,255,255,.25);display:flex;align-items:center}
+  .lane:nth-child(odd){background:#22c55e}
+  .lane:nth-child(even){background:#16a34a}
+  .fence-post{position:absolute;left:96px;width:44px;height:78%;background:#92400e;border:3px solid #451a03;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fef3c7;font-size:20px;font-weight:900;cursor:pointer;z-index:4;box-shadow:3px 4px 0 rgba(0,0,0,.25)}
+  .fence-post:hover{background:#b45309;transform:scale(1.06)}
+
+  .hero{position:absolute;left:18px;width:72px;height:72px;display:flex;align-items:center;justify-content:center;font-size:52px;z-index:6;transition:top .22s cubic-bezier(.34,1.56,.64,1);filter:drop-shadow(0 6px 10px rgba(0,0,0,.35));pointer-events:none}
+  .proj{position:absolute;font-size:28px;z-index:7;pointer-events:none;transition:left .26s linear}
+
+  .zombie-unit{position:absolute;display:flex;align-items:center;gap:8px;cursor:pointer;z-index:5;transition:transform .15s}
+  .zombie-unit:hover{transform:scale(1.04)}
+  .zombie-unit.hit{animation:popOut .35s forwards}
+  .zombie-unit.boing{animation:shake .35s}
+  @keyframes popOut{0%{transform:scale(1);opacity:1}100%{transform:scale(1.4) rotate(12deg);opacity:0}}
+  @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(10px)}75%{transform:translateX(-10px)}}
+  .z-sprite{font-size:48px;line-height:1;filter:drop-shadow(0 4px 8px rgba(0,0,0,.3))}
+  .z-scroll{background:#fef3c7;border:3px solid #92400e;border-radius:12px;padding:7px 14px;font-size:15.5px;font-weight:900;color:#0f172a;box-shadow:0 4px 12px rgba(0,0,0,.25);display:inline-flex;align-items:center;gap:7px;max-width:260px}
+  .z-let{background:#ea580c;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0}
+
+  /* Modals */
+  .modal-ov{position:fixed;inset:0;z-index:50;background:rgba(15,23,42,.82);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:16px}
+  .setup-card{position:relative;background:#fffbeb;border:4px solid #f97316;border-radius:26px;max-width:580px;width:100%;padding:24px;display:flex;flex-direction:column;gap:12px;max-height:90vh;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+  .ribbon{align-self:center;background:linear-gradient(135deg,#f97316,#ea580c);color:#fff;padding:6px 22px;border-radius:999px;font-size:16px;font-weight:900;box-shadow:0 4px 12px rgba(234,88,12,.35)}
+  .hero-pick{display:flex;align-items:center;justify-content:space-between;background:#fef3c7;border:2px solid #f59e0b;border-radius:16px;padding:10px 14px}
+  .row-wrap{display:flex;flex-wrap:wrap;gap:7px}
+  .chip{border:2px solid #cbd5e1;background:#fff;padding:6px 12px;border-radius:11px;font-size:12.5px;font-weight:800;cursor:pointer}
+  .chip.on{background:#f97316;color:#fff;border-color:#c2410c}
+  .btn-go{background:linear-gradient(135deg,#f97316,#ea580c);color:#fff;border:0;border-radius:16px;padding:13px;font-size:17px;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(234,88,12,.35)}
+  .cd-ov{position:fixed;inset:0;z-index:60;background:rgba(15,23,42,.7);display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:900;color:#fde047;text-shadow:0 8px 24px rgba(0,0,0,.6)}
+  .hidden{display:none !important}
+</style>
+</head>
+<body>
+<header class="sky">
+  <div class="moon"></div>
+  <div class="q-banner">
+    <div class="q-pic" id="q-pic">🍎</div>
+    <div class="q-text" id="q-text">Nghe và chọn đáp án đúng!</div>
+    <button class="q-spk" id="btn-spk">🔊 Nghe</button>
+  </div>
+  <div class="hud-right">
+    <div class="hud-pill" id="hud-score">⭐ Điểm: 0 / 10</div>
+    <div class="hud-pill" id="hud-q">Câu 1 / 10</div>
+    <div class="hud-pill" id="hud-hp">❤️❤️❤️</div>
+  </div>
+</header>
+
+<main class="field" id="field">
+  <div class="lane" data-l="0"><div class="fence-post" data-f="0">A</div></div>
+  <div class="lane" data-l="1"><div class="fence-post" data-f="1">B</div></div>
+  <div class="lane" data-l="2"><div class="fence-post" data-f="2">C</div></div>
+  <div class="lane" data-l="3"><div class="fence-post" data-f="3">D</div></div>
+  <div class="hero" id="hero">🧙‍♀️</div>
+</main>
+
+<!-- Start Setup Modal -->
+<div class="modal-ov" id="setup-modal">
+  <div class="setup-card">
+    <div class="ribbon">⭐ Đại Chiến Từ Vựng ⭐</div>
+    <div class="hero-pick">
+      <div style="display:flex;align-items:center;gap:12px">
+        <span id="h-ico" style="font-size:44px">❄️</span>
+        <div><b id="h-name" style="font-size:16px">Ice Princess</b><div style="font-size:12px;color:#64748b">Bắn tia băng bảo vệ khu vườn</div></div>
+      </div>
+      <button class="chip" id="btn-swap-hero">🔄 Đổi dũng sĩ</button>
+    </div>
+    <div>
+      <div style="font-weight:800;font-size:13px;margin-bottom:5px">Chế độ câu hỏi:</div>
+      <div class="row-wrap" id="qmode-picks">
+        <button class="chip on" data-qm="pic">🖼️ Nhìn hình chọn từ</button>
+        <button class="chip" data-qm="qa">💬 Hỏi &amp; Đáp mẫu câu</button>
+        <button class="chip" data-qm="mix">🔀 Kết hợp linh động</button>
+      </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between">
+      <div>
+        <div style="font-weight:800;font-size:13px;margin-bottom:5px">Người chơi:</div>
+        <div class="row-wrap" id="pm-picks">
+          <button class="chip on" data-pm="1">👤 1 Người (10đ)</button>
+          <button class="chip" data-pm="2">👥 2 Người luân phiên</button>
+        </div>
+      </div>
+      <div>
+        <div style="font-weight:800;font-size:13px;margin-bottom:5px">Tốc độ Zombie:</div>
+        <div class="row-wrap" id="spd-picks">
+          <button class="chip on" data-sp="4.2">🐢 Chậm</button>
+          <button class="chip" data-sp="6.8">🚶 Vừa</button>
+          <button class="chip" data-sp="10">🏃 Nhanh</button>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;gap:8px;justify-content:space-between">
+      <button class="chip" id="btn-custom">✏️ Nhập bài học</button>
+      <button class="btn-go" id="btn-start" style="flex:1">🎮 Bắt đầu</button>
+    </div>
+    <textarea id="custom-box" class="hidden" rows="3" style="width:100%;padding:8px;border-radius:10px;border:2px solid #cbd5e1;font-size:13px" placeholder="Nhập danh sách từ cách nhau bằng dấu phẩy (vd: apple, elephant, banana...)"></textarea>
+  </div>
+</div>
+
+<div class="cd-ov hidden" id="cd-ov">3</div>
+
+<div class="modal-ov hidden" id="end-modal">
+  <div class="setup-card" style="text-align:center">
+    <div style="font-size:56px">🏆🛡️</div>
+    <h2 style="font-size:26px;font-weight:900;color:#ea580c">Chiến Thắng Rực Rỡ!</h2>
+    <p id="end-msg" style="font-size:16px;font-weight:700"></p>
+    <button class="btn-go" id="btn-replay">🔄 Chơi lại</button>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+
+  const HEROES = [
+    { name: 'Ice Princess', icon: '❄️', shot: '❄️' },
+    { name: 'Space Ranger', icon: '👩‍🚀', shot: '⚡' },
+    { name: 'Forest Archer', icon: '🧝', shot: '🏹' },
+    { name: 'Fairy Knight', icon: '🧚', shot: '✨' }
+  ];
+  const ZOMBIES = ['🧟‍♀️', '🏴‍☠️', '🧟', '👷‍♂️'];
+  const LETTERS = ['A', 'B', 'C', 'D'];
+
+  const EMOJI = {
+    apple:'🍎',elephant:'🐘',banana:'🍌',tiger:'🐯',bicycle:'🚲',sunflower:'🌻',penguin:'🐧',umbrella:'☂️',rabbit:'🐰',rainbow:'🌈',
+    cockroach:'🪳',ladybug:'🐞',cicada:'🦗',caterpillar:'🐛',dragonfly:'🪲',mosquito:'🦟',snail:'🐌',fly:'🪰',beetle:'🪲',ant:'🐜',bee:'🐝',butterfly:'🦋',spider:'🕷️',worm:'🪱',
+    dog:'🐶',cat:'🐱',bird:'🐦',duck:'🦆',frog:'🐸',lion:'🦁',bear:'🐻',monkey:'🐵',cow:'🐮',pig:'🐷',sheep:'🐑',horse:'🐴',car:'🚗',bus:'🚌',train:'🚆',boat:'⛵'
+  };
+
+  const PIC_DECK = [
+    { w: 'apple', e: '🍎' }, { w: 'elephant', e: '🐘' }, { w: 'banana', e: '🍌' }, { w: 'tiger', e: '🐯' },
+    { w: 'bicycle', e: '🚲' }, { w: 'sunflower', e: '🌻' }, { w: 'penguin', e: '🐧' }, { w: 'umbrella', e: '☂️' },
+    { w: 'rabbit', e: '🐰' }, { w: 'rainbow', e: '🌈' }
+  ];
+
+  const QA_DECK = [
+    { q: 'What color is a banana?', a: "It's yellow.", d: ["It's blue.", "It's purple.", "It's black."] },
+    { q: 'How many legs does a spider have?', a: 'Eight legs.', d: ['Two legs.', 'Four legs.', 'One leg.'] },
+    { q: 'What do you say in the morning?', a: 'Good morning!', d: ['Good night!', 'Goodbye!', 'Thank you!'] },
+    { q: 'Which animal can fly?', a: 'A bird.', d: ['A fish.', 'A cow.', 'A turtle.'] },
+    { q: 'What do you use when it rains?', a: 'An umbrella.', d: ['A pencil.', 'A pillow.', 'A spoon.'] },
+    { q: 'Where do fish live?', a: 'In the water.', d: ['In a tree.', 'In a bed.', 'On the moon.'] },
+    { q: 'What is the opposite of hot?', a: 'Cold.', d: ['Big.', 'Fast.', 'Happy.'] },
+    { q: 'How many days are in a week?', a: 'Seven days.', d: ['Three days.', 'Ten days.', 'Two days.'] },
+    { q: 'What fruit is red and sweet?', a: 'A strawberry.', d: ['A carrot.', 'An onion.', 'A potato.'] },
+    { q: 'What do you say when someone helps you?', a: 'Thank you!', d: ['Sorry!', 'Good night!', 'Hello!'] }
+  ];
+
+  const state = {
+    heroIdx: 0,
+    qmode: 'pic', // 'pic' | 'qa' | 'mix'
+    players: 1,
+    turn: 0,
+    scores: [0, 0],
+    speed: 4.2, // % width per second
+    hp: 3,
+    qIdx: 0,
+    totalQ: 10,
+    picPool: PIC_DECK.slice(),
+    qaPool: QA_DECK.slice(),
+    waves: [],
+    zombies: [],
+    locked: false,
+    running: false
+  };
+
+  let AC = null;
+  function sfx(ok) {
+    try {
+      AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+      if (AC.state === 'suspended') AC.resume();
+      const t = AC.currentTime, o = AC.createOscillator(), g = AC.createGain();
+      o.connect(g); g.connect(AC.destination);
+      o.type = ok ? 'triangle' : 'sine';
+      o.frequency.setValueAtTime(ok ? 523 : 280, t);
+      o.frequency.exponentialRampToValueAtTime(ok ? 1046 : 190, t + 0.18);
+      g.gain.setValueAtTime(0.18, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.2);
+      o.start(t); o.stop(t + 0.21);
+    } catch (e) {}
+  }
+
+  function speak(txt) {
+    if (!txt) return;
+    try {
+      if (window.speechSynthesis) {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(txt);
+        u.lang = 'en-US'; u.rate = 0.88;
+        window.speechSynthesis.speak(u);
+      }
+    } catch (e) {}
+  }
+
+  function buildWaves() {
+    const waves = [];
+    for (let i = 0; i < state.totalQ; i++) {
+      const isQa = state.qmode === 'qa' || (state.qmode === 'mix' && i % 2 === 1);
+      if (isQa && state.qaPool.length) {
+        const item = state.qaPool[i % state.qaPool.length];
+        const opts = [item.a, ...item.d].sort(() => Math.random() - 0.5);
+        waves.push({ kind: 'qa', prompt: item.q, ans: item.a, opts, icon: '💬' });
+      } else {
+        const item = state.picPool[i % state.picPool.length];
+        const dist = state.picPool.filter(x => x.w !== item.w).sort(() => Math.random() - 0.5).slice(0, 3).map(x => x.w);
+        while (dist.length < 3) dist.push(['star', 'moon', 'sun'][dist.length]);
+        const opts = [item.w, ...dist].sort(() => Math.random() - 0.5);
+        waves.push({ kind: 'pic', prompt: 'Nghe và chọn từ đúng với hình!', ans: item.w, opts, icon: item.e || EMOJI[item.w.toLowerCase()] || '🖼️' });
+      }
+    }
+    state.waves = waves;
+  }
+
+  function moveHero(lane) {
+    const h = document.getElementById('hero');
+    h.style.top = `calc(${lane * 25 + 12.5}% - 36px)`;
+  }
+
+  function updateHud() {
+    document.getElementById('hud-score').textContent = state.players === 1
+      ? `⭐ Điểm: ${state.scores[0]} / ${state.totalQ}`
+      : `P1: ${state.scores[0]} | P2: ${state.scores[1]} (Lượt P${state.turn + 1})`;
+    document.getElementById('hud-q').textContent = `Câu ${Math.min(state.qIdx + 1, state.totalQ)} / ${state.totalQ}`;
+    document.getElementById('hud-hp').textContent = '❤️'.repeat(Math.max(0, state.hp)) || '💔';
+  }
+
+  function spawnWave() {
+    document.querySelectorAll('.zombie-unit').forEach(el => el.remove());
+    state.locked = false;
+    const w = state.waves[state.qIdx];
+    const picEl = document.getElementById('q-pic');
+    const txtEl = document.getElementById('q-text');
+    if (w.kind === 'pic') {
+      picEl.classList.remove('hidden');
+      picEl.textContent = w.icon;
+      txtEl.textContent = 'Nghe & chọn từ đúng với hình!';
+      speak(w.ans);
+    } else {
+      picEl.classList.add('hidden');
+      txtEl.textContent = w.prompt;
+      speak(w.prompt);
+    }
+    updateHud();
+
+    const field = document.getElementById('field');
+    state.zombies = w.opts.map((opt, lane) => {
+      const el = document.createElement('div');
+      el.className = 'zombie-unit';
+      el.style.top = `calc(${lane * 25 + 12.5}% - 26px)`;
+      el.style.left = '86%';
+      el.innerHTML = `<span class="z-sprite">${ZOMBIES[lane]}</span><div class="z-scroll"><span class="z-let">${LETTERS[lane]}</span><span>${opt}</span></div>`;
+      el.onclick = () => fireAt(lane);
+      field.appendChild(el);
+      return { lane, opt, x: 86, el };
+    });
+  }
+
+  function fireAt(lane) {
+    if (!state.running || state.locked) return;
+    moveHero(lane);
+    const z = state.zombies[lane];
+    const w = state.waves[state.qIdx];
+    if (!z || !w) return;
+
+    const proj = document.createElement('div');
+    proj.className = 'proj';
+    proj.textContent = HEROES[state.heroIdx].shot;
+    proj.style.top = `calc(${lane * 25 + 12.5}% - 16px)`;
+    proj.style.left = '88px';
+    document.getElementById('field').appendChild(proj);
+    requestAnimationFrame(() => { proj.style.left = z.x + '%'; });
+
+    setTimeout(() => {
+      proj.remove();
+      if (z.opt === w.ans) {
+        state.locked = true;
+        sfx(true);
+        z.el.classList.add('hit');
+        state.scores[state.turn]++;
+        speak(w.ans);
+        updateHud();
+        setTimeout(() => nextWave(), 850);
+      } else {
+        sfx(false);
+        z.el.classList.add('boing');
+        setTimeout(() => z.el.classList.remove('boing'), 380);
+      }
+    }, 260);
+  }
+
+  function nextWave() {
+    if (state.players === 2) state.turn = 1 - state.turn;
+    state.qIdx++;
+    if (state.qIdx >= state.totalQ || state.hp <= 0) {
+      state.running = false;
+      document.getElementById('end-msg').textContent = state.players === 1
+        ? `Dũng sĩ đạt ${state.scores[0]} / ${state.totalQ} điểm!`
+        : `P1: ${state.scores[0]} điểm · P2: ${state.scores[1]} điểm!`;
+      document.getElementById('end-modal').classList.remove('hidden');
+      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'hero-vs-zombies', score: state.scores[0], total: state.totalQ }, '*'); } catch (e) {}
+    } else {
+      spawnWave();
+    }
+  }
+
+  let lastT = performance.now();
+  function loop(now) {
+    const dt = Math.min(0.05, (now - lastT) / 1000);
+    lastT = now;
+    if (state.running && !state.locked) {
+      for (const z of state.zombies) {
+        z.x -= state.speed * dt;
+        z.el.style.left = z.x + '%';
+        if (z.x <= 12) {
+          state.locked = true;
+          state.hp--;
+          sfx(false);
+          updateHud();
+          setTimeout(() => nextWave(), 650);
+          break;
+        }
+      }
+    }
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+
+  function startMatch() {
+    const raw = document.getElementById('custom-box').value.split(/[,;\n]+/).map(s => s.trim()).filter(Boolean);
+    if (raw.length >= 4) {
+      state.picPool = raw.map(w => ({ w, e: EMOJI[w.toLowerCase()] || '🖼️' }));
+    }
+    state.totalQ = state.players === 2 ? 10 : Math.min(10, Math.max(4, state.picPool.length));
+    state.qIdx = 0; state.turn = 0; state.scores = [0, 0]; state.hp = 3;
+    document.getElementById('hero').textContent = HEROES[state.heroIdx].icon;
+    moveHero(1);
+    buildWaves();
+    document.getElementById('setup-modal').classList.add('hidden');
+    document.getElementById('end-modal').classList.add('hidden');
+
+    const cd = document.getElementById('cd-ov');
+    cd.classList.remove('hidden');
+    let n = 3; cd.textContent = n;
+    const iv = setInterval(() => {
+      n--;
+      if (n <= 0) {
+        clearInterval(iv);
+        cd.classList.add('hidden');
+        state.running = true;
+        spawnWave();
+      } else { cd.textContent = n; }
+    }, 650);
+  }
+
+  document.getElementById('btn-swap-hero').onclick = () => {
+    state.heroIdx = (state.heroIdx + 1) % HEROES.length;
+    document.getElementById('h-ico').textContent = HEROES[state.heroIdx].icon;
+    document.getElementById('h-name').textContent = HEROES[state.heroIdx].name;
+  };
+  document.querySelectorAll('[data-qm]').forEach(b => b.onclick = () => {
+    state.qmode = b.dataset.qm;
+    document.querySelectorAll('[data-qm]').forEach(x => x.classList.toggle('on', x === b));
+  });
+  document.querySelectorAll('[data-pm]').forEach(b => b.onclick = () => {
+    state.players = +b.dataset.pm;
+    document.querySelectorAll('[data-pm]').forEach(x => x.classList.toggle('on', x === b));
+  });
+  document.querySelectorAll('[data-sp]').forEach(b => b.onclick = () => {
+    state.speed = +b.dataset.sp;
+    document.querySelectorAll('[data-sp]').forEach(x => x.classList.toggle('on', x === b));
+  });
+  document.getElementById('btn-custom').onclick = () => document.getElementById('custom-box').classList.toggle('hidden');
+  document.getElementById('btn-start').onclick = startMatch;
+  document.getElementById('btn-replay').onclick = startMatch;
+  document.getElementById('btn-spk').onclick = () => {
+    const w = state.waves[state.qIdx];
+    if (w) speak(w.kind === 'pic' ? w.ans : w.prompt);
+  };
+  document.querySelectorAll('.fence-post').forEach(p => p.onclick = () => fireAt(+p.dataset.f));
+
+  window.addEventListener('keydown', ev => {
+    if (ev.target && /INPUT|TEXTAREA/.test(ev.target.tagName)) return;
+    const map = { KeyA: 0, Digit1: 0, KeyB: 1, Digit2: 1, KeyC: 2, Digit3: 2, KeyD: 3, Digit4: 3 };
+    if (ev.code in map) fireAt(map[ev.code]);
+  });
+
+  window.addEventListener('message', ev => {
+    if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
+    const list = (ev.data.words || []).map(w => ({
+      w: String(w.w || w),
+      e: (w.e && w.e !== '🌟') ? w.e : (EMOJI[String(w.w || w).toLowerCase()] || '🖼️')
+    }));
+    if (list.length >= 2) {
+      state.picPool = list;
+      state.qmode = 'pic';
+      startMatch();
+    }
+  });
+})();
+</script>
+</body>
+</html>

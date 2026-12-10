@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Kid Explorer · Vocabulary Adventure</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;user-select:none}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:linear-gradient(135deg,#fef3c7,#dbeafe);color:#1e293b;height:100vh;overflow:hidden;display:flex;flex-direction:column}
+  .topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:8px 16px;background:rgba(255,251,235,.94);border-bottom:3px solid #f59e0b;box-shadow:0 4px 12px rgba(0,0,0,.08);z-index:20}
+  .top-l,.top-r{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .t-btn{border:2px solid #cbd5e1;background:#fff;color:#1e293b;padding:6px 13px;border-radius:999px;font-size:13px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:.15s}
+  .t-btn:hover{transform:translateY(-1px)}
+  .t-btn.on{background:#2563eb;color:#fff;border-color:#1d4ed8}
+  .t-badge{background:#f59e0b;color:#fff;padding:6px 14px;border-radius:999px;font-size:13.5px;font-weight:900}
+
+  .main-grid{flex:1;min-height:0;display:grid;grid-template-columns:24% 1fr 14%;gap:12px;padding:12px 16px}
+  .panel{background:#fffbeb;border:3px solid #eab308;border-radius:22px;padding:14px;box-shadow:0 10px 24px rgba(0,0,0,.1);display:flex;flex-direction:column;gap:10px;min-height:0}
+
+  /* Left Control Card */
+  .q-badge{align-self:flex-start;background:#fef08a;color:#92400e;border:2px solid #f59e0b;padding:4px 12px;border-radius:999px;font-size:12.5px;font-weight:900}
+  .spk-big{border:0;border-radius:20px;padding:14px 12px;background:linear-gradient(135deg,#0ea5e9,#2563eb);color:#fff;font-size:16px;font-weight:900;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;box-shadow:0 8px 20px rgba(37,99,235,.35);animation:pulseBtn 2s infinite}
+  @keyframes pulseBtn{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+  .hint-box{display:flex;align-items:center;justify-content:space-between;background:#fff;border:1.5px dashed #cbd5e1;border-radius:12px;padding:6px 10px;font-size:12.5px;font-weight:700}
+  .opts{flex:1;display:flex;flex-direction:column;gap:8px;justify-content:center}
+  .opt-pill{border:2px solid #cbd5e1;background:#fff;border-radius:14px;padding:10px 12px;font-size:16px;font-weight:800;color:#0f172a;cursor:pointer;display:flex;align-items:center;gap:10px;transition:.15s;text-align:left}
+  .opt-pill:hover{border-color:#3b82f6;background:#eff6ff;transform:translateX(3px)}
+  .opt-pill.dead{opacity:.25;pointer-events:none}
+  .opt-pill.good{background:#dcfce7;border-color:#22c55e;color:#166534}
+  .opt-pill.bad{background:#fee2e2;border-color:#ef4444;animation:shake .35s}
+  .opt-let{width:28px;height:28px;border-radius:50%;background:#f59e0b;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;flex-shrink:0}
+  .tip-box{background:#fef3c7;border-radius:12px;padding:8px 10px;font-size:12px;font-weight:700;color:#92400e;text-align:center}
+
+  /* Center Dynamic Stage */
+  .stage-wrap{position:relative;border-radius:24px;border:4px solid #f59e0b;overflow:hidden;box-shadow:0 14px 36px rgba(0,0,0,.18);background:#38bdf8}
+  .scenery{position:absolute;inset:0;pointer-events:none;transition:background .4s}
+  .theme-ocean{background:linear-gradient(180deg,#bae6fd 0%,#38bdf8 30%,#0284c7 100%)}
+  .theme-farm{background:linear-gradient(180deg,#bae6fd 0%,#e0f2fe 45%,#4ade80 46%,#16a34a 100%)}
+  .theme-orchard{background:linear-gradient(180deg,#fef9c3 0%,#fde68a 42%,#86efac 43%,#22c55e 100%)}
+  .theme-town{background:linear-gradient(180deg,#bae6fd 0%,#e0f2fe 48%,#86efac 49%,#475569 62%,#334155 100%)}
+
+  .creatures-layer{position:absolute;inset:0;z-index:3}
+  .creature{position:absolute;display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .2s,opacity .25s}
+  .creature:hover{transform:scale(1.08)}
+  .creature.dead{opacity:0;pointer-events:none;transform:scale(.4)}
+  .creature.shake{animation:shake .35s}
+  @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+  .float-tag{background:#fff;border:2.5px solid #0f172a;border-radius:999px;padding:4px 12px;font-size:15px;font-weight:900;color:#0f172a;box-shadow:0 4px 10px rgba(0,0,0,.2);display:inline-flex;align-items:center;gap:6px;margin-bottom:4px;white-space:nowrap}
+  .float-tag .b{background:#f59e0b;color:#fff;width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+  .cr-art{font-size:66px;line-height:1;filter:drop-shadow(0 6px 12px rgba(0,0,0,.22))}
+
+  /* Chibi Explorer Avatar */
+  .avatar{position:absolute;right:16px;bottom:14px;z-index:5;width:96px;text-align:center;pointer-events:none;transition:transform .25s}
+  .avatar.cheer{animation:jump .45s ease 2}
+  @keyframes jump{0%,100%{transform:translateY(0)}50%{transform:translateY(-22px)}}
+  .avatar-bubble{background:#fff;border:2px solid #0f172a;border-radius:12px;padding:3px 8px;font-size:11.5px;font-weight:800;margin-bottom:3px;display:inline-block}
+
+  /* Power-ups Dock */
+  .dock{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);z-index:10;display:flex;gap:8px;background:rgba(255,255,255,.92);padding:6px 12px;border-radius:999px;border:2px solid #f59e0b;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+  .pw-btn{border:0;background:#fef3c7;color:#92400e;padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+  .pw-btn:disabled{opacity:.4;cursor:not-allowed}
+
+  /* Right Status Sidebar */
+  .stat-card{background:#fff;border:2px solid #cbd5e1;border-radius:16px;padding:10px;text-align:center}
+  .stat-lbl{font-size:12px;font-weight:800;color:#64748b;text-transform:uppercase}
+  .stat-val{font-size:26px;font-weight:900;color:#0f172a;margin-top:2px}
+  .prog-bar{height:10px;background:#e2e8f0;border-radius:999px;overflow:hidden;margin-top:6px}
+  .prog-fill{height:100%;background:linear-gradient(90deg,#22c55e,#10b981);width:10%;transition:width .3s}
+  .p2-split{display:grid;gap:6px;margin-top:4px}
+  .p-box{border-radius:10px;padding:6px;font-size:12.5px;font-weight:800;border:2px solid transparent}
+  .p1-box{background:#dbeafe;color:#1e40af}.p2-box{background:#ffedd5;color:#9a3412}
+  .p-box.active{border-color:#0f172a;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+
+  /* Modals */
+  .modal-ov{position:fixed;inset:0;z-index:50;background:rgba(15,23,42,.75);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:16px}
+  .setup-card{background:#fffbeb;border:4px solid #f59e0b;border-radius:26px;max-width:560px;width:100%;padding:24px;display:flex;flex-direction:column;gap:14px;max-height:90vh;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+  .setup-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .chip-btn{border:2px solid #cbd5e1;background:#fff;padding:7px 13px;border-radius:12px;font-size:13px;font-weight:800;cursor:pointer}
+  .chip-btn.on{background:#f59e0b;color:#fff;border-color:#d97706}
+  .cta-go{background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;border:0;border-radius:16px;padding:13px;font-size:17px;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(22,163,74,.35)}
+  .hidden{display:none !important}
+  @media(max-width:900px){
+    .main-grid{grid-template-columns:1fr;grid-template-rows:auto 1fr auto}
+    .opts{display:grid;grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="top-l">
+    <button class="t-btn" id="btn-setup">⚙️ Chọn Bài Học / Cài Đặt</button>
+    <span class="t-badge" id="tb-topic">🌊 Ocean Animals</span>
+  </div>
+  <div class="top-r">
+    <button class="t-btn" id="btn-bgm">🎵 Nhạc nền</button>
+    <button class="t-btn on" id="btn-voice">🔊 Giọng đọc</button>
+    <span class="t-btn" id="tb-mode">👤 1 Người chơi</span>
+    <button class="t-btn" id="btn-fs">⛶ Toàn màn hình</button>
+  </div>
+</header>
+
+<main class="main-grid">
+  <!-- Left Control Card (24%) -->
+  <section class="panel">
+    <span class="q-badge" id="q-badge">CÂU 1 / 10</span>
+    <button class="spk-big" id="btn-listen">
+      <span style="font-size:30px">🔊</span>
+      <span>Nghe từ vựng</span>
+    </button>
+    <div class="hint-box">
+      <span>Gợi ý hình: <b id="pic-hint" style="font-size:22px">🙈</b></span>
+      <button class="t-btn" id="btn-tog-hint" style="padding:3px 9px;font-size:11.5px">Hiện gợi ý</button>
+    </div>
+    <div class="opts" id="opts-box"></div>
+    <div class="tip-box">Mẹo nhỏ: Bấm vào loa để nghe lại từ nhé!</div>
+  </section>
+
+  <!-- Center Dynamic Stage (62%) -->
+  <section class="stage-wrap">
+    <div class="scenery theme-ocean" id="scenery">
+      <svg id="scenery-svg" viewBox="0 0 800 500" preserveAspectRatio="none" style="width:100%;height:100%"></svg>
+    </div>
+    <div class="creatures-layer" id="creatures"></div>
+    <div class="avatar" id="avatar">
+      <div class="avatar-bubble" id="av-msg">Cố lên nhé! 🌟</div>
+      <div style="font-size:58px;line-height:1" id="av-icon">🧒</div>
+    </div>
+    <div class="dock">
+      <button class="pw-btn" id="pw-slow">🐢 Đọc chậm (<span id="c-slow">3</span>)</button>
+      <button class="pw-btn" id="pw-50">🧲 Bỏ 2 đáp án sai (<span id="c-50">2</span>)</button>
+      <button class="pw-btn" id="pw-time">⏱️ +5 giây (<span id="c-time">2</span>)</button>
+    </div>
+  </section>
+
+  <!-- Right Status Sidebar (14%) -->
+  <aside class="panel" style="justify-content:space-between">
+    <div class="stat-card" id="score-card">
+      <div class="stat-lbl">⭐ Điểm</div>
+      <div class="stat-val" id="score-val">0 / 10</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-lbl">Tiến độ</div>
+      <div class="stat-val" id="prog-txt" style="font-size:20px">1 / 10</div>
+      <div class="prog-bar"><div class="prog-fill" id="prog-fill"></div></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-lbl">⏱️ Giây</div>
+      <div class="stat-val" id="timer-val">15s</div>
+    </div>
+  </aside>
+</main>
+
+<!-- Setup Modal -->
+<div class="modal-ov" id="setup-modal">
+  <div class="setup-card">
+    <h2 style="font-size:22px;font-weight:900;color:#b45309;text-align:center">🌟 Kid Explorer · Cài Đặt Bài Học</h2>
+    <div>
+      <div style="font-weight:800;font-size:13px;margin-bottom:6px">1. Chọn chủ đề có sẵn hoặc nhập từ vựng:</div>
+      <div class="setup-row" id="deck-picks">
+        <button class="chip-btn on" data-deck="ocean">🌊 Ocean Animals</button>
+        <button class="chip-btn" data-deck="farm">🐮 Farm Animals</button>
+        <button class="chip-btn" data-deck="fruits">🍎 Fruits &amp; Food</button>
+        <button class="chip-btn" data-deck="vehicles">🚗 Vehicles</button>
+      </div>
+    </div>
+    <div>
+      <div style="font-weight:800;font-size:13px;margin-bottom:4px">Danh sách 10 từ vựng (cách nhau bằng dấu phẩy):</div>
+      <textarea id="custom-words" style="width:100%;padding:8px 10px;border-radius:12px;border:2px solid #cbd5e1;font-size:13.5px;font-weight:700" rows="2"></textarea>
+    </div>
+    <div>
+      <div style="font-weight:800;font-size:13px;margin-bottom:6px">2. Bối cảnh sân chơi:</div>
+      <div class="setup-row" id="theme-picks">
+        <button class="chip-btn on" data-th="ocean">🌊 Biển</button>
+        <button class="chip-btn" data-th="farm">🌾 Nông trại</button>
+        <button class="chip-btn" data-th="orchard">🌳 Vườn cây</button>
+        <button class="chip-btn" data-th="town">🛣️ Phố xá</button>
+      </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between">
+      <div>
+        <div style="font-weight:800;font-size:13px;margin-bottom:6px">3. Chế độ chơi:</div>
+        <div class="setup-row" id="pmode-picks">
+          <button class="chip-btn on" data-pm="1">👤 1 Người (10 điểm)</button>
+          <button class="chip-btn" data-pm="2">👥 2 Người luân phiên</button>
+        </div>
+      </div>
+      <div>
+        <div style="font-weight:800;font-size:13px;margin-bottom:6px">4. Thời gian mỗi câu:</div>
+        <div class="setup-row" id="time-picks">
+          <button class="chip-btn" data-tm="10">10s</button>
+          <button class="chip-btn on" data-tm="15">15s</button>
+          <button class="chip-btn" data-tm="20">20s</button>
+          <button class="chip-btn" data-tm="0">Tắt</button>
+        </div>
+      </div>
+    </div>
+    <button class="cta-go" id="btn-go">🎮 Bắt đầu chơi ngay!</button>
+  </div>
+</div>
+
+<!-- End Summary Modal -->
+<div class="modal-ov hidden" id="end-modal">
+  <div class="setup-card" style="text-align:center">
+    <div style="font-size:54px">🏆🎉</div>
+    <h2 id="end-title" style="font-size:26px;font-weight:900;color:#15803d">Hoàn thành xuất sắc!</h2>
+    <p id="end-desc" style="font-size:16px;font-weight:700"></p>
+    <button class="cta-go" id="btn-again">🔄 Chơi lại</button>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+
+  const DECKS = {
+    ocean:    { name: '🌊 Ocean Animals', theme: 'ocean', words: ['whale','dolphin','octopus','turtle','shark','crab','starfish','jellyfish','seahorse','clownfish'] },
+    farm:     { name: '🐮 Farm Animals', theme: 'farm', words: ['cow','pig','sheep','chicken','horse','duck','goat','rabbit','dog','cat'] },
+    fruits:   { name: '🍎 Fruits & Food', theme: 'orchard', words: ['apple','banana','orange','strawberry','watermelon','grape','pineapple','mango','peach','pear'] },
+    vehicles: { name: '🚗 Vehicles', theme: 'town', words: ['car','bus','train','airplane','bicycle','fire truck','police car','boat','helicopter','truck'] }
+  };
+
+  const EMOJI = {
+    whale:'🐳',dolphin:'🐬',octopus:'🐙',turtle:'🐢',shark:'🦈',crab:'🦀',starfish:'⭐',jellyfish:'🪼',seahorse:'🐴',clownfish:'🐠',
+    cow:'🐮',pig:'🐷',sheep:'🐑',chicken:'🐔',horse:'🐴',duck:'🦆',goat:'🐐',rabbit:'🐰',dog:'🐶',cat:'🐱',
+    apple:'🍎',banana:'🍌',orange:'🍊',strawberry:'🍓',watermelon:'🍉',grape:'🍇',pineapple:'🍍',mango:'🥭',peach:'🍑',pear:'🍐',
+    car:'🚗',bus:'🚌',train:'🚆',airplane:'✈️',bicycle:'🚲','fire truck':'🚒','police car':'🚓',boat:'⛵',helicopter:'🚁',truck:'🚚',
+    cockroach:'🪳',ladybug:'🐞',cicada:'🦗',caterpillar:'🐛',dragonfly:'🪲',mosquito:'🦟',snail:'🐌',fly:'🪰',beetle:'🪲',ant:'🐜',bee:'🐝',bumblebee:'🐝',butterfly:'🦋',spider:'🕷️',worm:'🪱'
+  };
+
+  function getEmoji(w, given) {
+    if (given && given !== '🌟') return given;
+    const k = String(w || '').toLowerCase().trim();
+    return EMOJI[k] || '🌟';
+  }
+
+  const state = {
+    topicName: DECKS.ocean.name,
+    theme: 'ocean',
+    words: DECKS.ocean.words.map(w => ({ w, e: getEmoji(w) })),
+    players: 1,
+    turn: 0,
+    scores: [0, 0],
+    qIdx: 0,
+    totalQ: 10,
+    timeLimit: 15,
+    timeLeft: 15,
+    bgm: false,
+    voice: true,
+    showHint: false,
+    pow: { slow: 3, fifty: 2, time: 2 },
+    queue: [],
+    choices: [],
+    target: null,
+    locked: false
+  };
+
+  let AC = null, bgmGain = null, bgmTimer = null, noteStep = 0;
+  function ensureAC() {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    if (AC.state === 'suspended') AC.resume();
+    if (!bgmGain) {
+      bgmGain = AC.createGain();
+      bgmGain.gain.value = 0.22;
+      bgmGain.connect(AC.destination);
+    }
+  }
+  function duckMusic(active) {
+    if (!bgmGain || !AC) return;
+    bgmGain.gain.setTargetAtTime(active ? 0.035 : 0.22, AC.currentTime, 0.06);
+  }
+  function toggleBgm(force) {
+    state.bgm = typeof force === 'boolean' ? force : !state.bgm;
+    document.getElementById('btn-bgm').classList.toggle('on', state.bgm);
+    if (bgmTimer) { clearInterval(bgmTimer); bgmTimer = null; }
+    if (state.bgm) {
+      const notes = [523.25, 659.25, 783.99, 659.25, 880, 783.99, 659.25, 523.25];
+      bgmTimer = setInterval(() => {
+        try {
+          ensureAC();
+          const t = AC.currentTime, o = AC.createOscillator(), g = AC.createGain();
+          o.type = 'sine'; o.frequency.value = notes[noteStep++ % notes.length];
+          g.gain.setValueAtTime(0.14, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.32);
+          o.connect(g); g.connect(bgmGain);
+          o.start(t); o.stop(t + 0.34);
+        } catch (e) {}
+      }, 420);
+    }
+  }
+  function sfx(ok) {
+    try {
+      ensureAC();
+      const t = AC.currentTime, o = AC.createOscillator(), g = AC.createGain();
+      o.connect(g); g.connect(AC.destination);
+      if (ok) {
+        o.type = 'triangle'; o.frequency.setValueAtTime(523, t); o.frequency.exponentialRampToValueAtTime(1046, t + 0.2);
+      } else {
+        o.type = 'sine'; o.frequency.setValueAtTime(320, t); o.frequency.exponentialRampToValueAtTime(210, t + 0.16);
+      }
+      g.gain.setValueAtTime(0.18, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.22);
+      o.start(t); o.stop(t + 0.23);
+    } catch (e) {}
+  }
+  function speak(word, rate = 0.88) {
+    if (!state.voice || !word) return;
+    try {
+      if (window.speechSynthesis) {
+        window.speechSynthesis.cancel();
+        duckMusic(true);
+        const u = new SpeechSynthesisUtterance(word);
+        u.lang = 'en-US'; u.rate = rate;
+        u.onend = () => duckMusic(false);
+        u.onerror = () => duckMusic(false);
+        window.speechSynthesis.speak(u);
+        setTimeout(() => duckMusic(false), 1800);
+      }
+    } catch (e) { duckMusic(false); }
+  }
+
+  function renderScenery() {
+    const sc = document.getElementById('scenery');
+    sc.className = 'scenery theme-' + state.theme;
+    const svg = document.getElementById('scenery-svg');
+    if (state.theme === 'ocean') {
+      svg.innerHTML = `<path d="M0 430 Q180 390 360 430 T800 420 L800 500 L0 500 Z" fill="#0369a1" opacity=".45"/><circle cx="120" cy="440" r="34" fill="#fb7185" opacity=".6"/><circle cx="670" cy="450" r="42" fill="#f472b6" opacity=".5"/>`;
+    } else if (state.theme === 'farm') {
+      svg.innerHTML = `<rect x="520" y="135" width="120" height="95" fill="#dc2626" stroke="#7f1d1d" stroke-width="4"/><polygon points="510,138 580,90 650,138" fill="#991b1b"/><rect x="560" y="180" width="40" height="50" fill="#fef3c7"/>`;
+    } else if (state.theme === 'orchard') {
+      svg.innerHTML = `<circle cx="130" cy="140" r="65" fill="#16a34a" opacity=".8"/><rect x="118" y="190" width="24" height="75" fill="#78350f"/><rect x="260" y="370" width="220" height="70" rx="12" fill="#ef4444" opacity=".65"/>`;
+    } else {
+      svg.innerHTML = `<rect x="0" y="310" width="800" height="190" fill="#334155"/><line x1="0" y1="405" x2="800" y2="405" stroke="#facc15" stroke-width="6" stroke-dasharray="30 24"/>`;
+    }
+  }
+
+  const LETTERS = ['A', 'B', 'C', 'D'];
+  let movEntities = [];
+  let timerId = null;
+
+  function renderScoreboard() {
+    const sc = document.getElementById('score-card');
+    if (state.players === 1) {
+      sc.innerHTML = `<div class="stat-lbl">⭐ Điểm</div><div class="stat-val">${state.scores[0]} / ${state.totalQ}</div>`;
+    } else {
+      sc.innerHTML = `<div class="stat-lbl">⭐ Điểm 2 Người</div><div class="p2-split">
+        <div class="p-box p1-box ${state.turn === 0 ? 'active' : ''}">P1 (Xanh): ${state.scores[0]}/10</div>
+        <div class="p-box p2-box ${state.turn === 1 ? 'active' : ''}">P2 (Cam): ${state.scores[1]}/10</div>
+      </div>`;
+    }
+    document.getElementById('prog-txt').textContent = `${state.qIdx + 1} / ${state.totalQ}`;
+    document.getElementById('prog-fill').style.width = `${((state.qIdx + 1) / state.totalQ) * 100}%`;
+    document.getElementById('q-badge').textContent = `CÂU ${state.qIdx + 1} / ${state.totalQ}` + (state.players === 2 ? ` · Lượt P${state.turn + 1}` : '');
+  }
+
+  function startRound() {
+    if (timerId) clearInterval(timerId);
+    state.locked = false;
+    state.target = state.queue[state.qIdx];
+    const pool = state.words.filter(x => x.w !== state.target.w);
+    const dist = pool.sort(() => Math.random() - 0.5).slice(0, 3);
+    state.choices = [state.target, ...dist].sort(() => Math.random() - 0.5);
+
+    document.getElementById('pic-hint').textContent = state.showHint ? state.target.e : '🙈';
+    document.getElementById('av-msg').textContent = 'Nghe và chọn nhé! 🌟';
+
+    // Left 4 option pills
+    document.getElementById('opts-box').innerHTML = state.choices.map((c, i) => `
+      <button class="opt-pill" data-idx="${i}">
+        <span class="opt-let">${LETTERS[i]}</span>
+        <span>${c.w}</span>
+      </button>`).join('');
+    document.querySelectorAll('.opt-pill').forEach(b => b.onclick = () => pickAnswer(+b.dataset.idx));
+
+    // Center 4 moving creatures
+    const box = document.getElementById('creatures');
+    box.innerHTML = '';
+    movEntities = state.choices.map((c, i) => {
+      const el = document.createElement('div');
+      el.className = 'creature';
+      el.innerHTML = `<div class="float-tag"><span class="b">${LETTERS[i]}</span><span>${c.w}</span></div><div class="cr-art">${c.e}</div>`;
+      el.onclick = () => pickAnswer(i);
+      box.appendChild(el);
+      return {
+        el,
+        x: 10 + (i % 2) * 38 + Math.random() * 14,
+        y: 12 + Math.floor(i / 2) * 34 + Math.random() * 10,
+        vx: (Math.random() > 0.5 ? 1 : -1) * (8 + Math.random() * 6),
+        vy: (Math.random() > 0.5 ? 1 : -1) * (4 + Math.random() * 4)
+      };
+    });
+
+    renderScoreboard();
+    state.timeLeft = state.timeLimit;
+    document.getElementById('timer-val').textContent = state.timeLimit ? state.timeLeft + 's' : '∞';
+    if (state.timeLimit > 0) {
+      timerId = setInterval(() => {
+        if (state.locked) return;
+        state.timeLeft--;
+        document.getElementById('timer-val').textContent = Math.max(0, state.timeLeft) + 's';
+        if (state.timeLeft <= 0) {
+          clearInterval(timerId);
+          nextQuestion();
+        }
+      }, 1000);
+    }
+    speak(state.target.w, 0.88);
+  }
+
+  function pickAnswer(idx) {
+    if (state.locked) return;
+    const chosen = state.choices[idx];
+    const optEl = document.querySelector(`.opt-pill[data-idx="${idx}"]`);
+    const crEl = movEntities[idx] && movEntities[idx].el;
+    if (chosen.w === state.target.w) {
+      state.locked = true;
+      sfx(true);
+      state.scores[state.turn]++;
+      if (optEl) optEl.classList.add('good');
+      document.getElementById('avatar').classList.add('cheer');
+      document.getElementById('av-msg').textContent = 'Tuyệt vời! +1 ⭐';
+      renderScoreboard();
+      setTimeout(() => {
+        document.getElementById('avatar').classList.remove('cheer');
+        nextQuestion();
+      }, 950);
+    } else {
+      sfx(false);
+      if (optEl) optEl.classList.add('bad');
+      if (crEl) crEl.classList.add('shake');
+      document.getElementById('av-msg').textContent = 'Thử lại nha bé! 💪';
+      setTimeout(() => {
+        if (optEl) optEl.classList.remove('bad');
+        if (crEl) crEl.classList.remove('shake');
+      }, 420);
+    }
+  }
+
+  function nextQuestion() {
+    if (state.players === 2) state.turn = 1 - state.turn;
+    state.qIdx++;
+    if (state.qIdx >= state.totalQ) {
+      if (timerId) clearInterval(timerId);
+      const msg = state.players === 1
+        ? `Bé đạt ${state.scores[0]} / ${state.totalQ} điểm!`
+        : `P1 (Xanh): ${state.scores[0]} điểm · P2 (Cam): ${state.scores[1]} điểm!`;
+      document.getElementById('end-desc').textContent = msg;
+      document.getElementById('end-modal').classList.remove('hidden');
+      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'kid-explorer', score: state.scores[0], total: state.totalQ }, '*'); } catch (e) {}
+    } else {
+      startRound();
+    }
+  }
+
+  function beginGame() {
+    const raw = document.getElementById('custom-words').value.split(/[,;\n]+/).map(s => s.trim()).filter(Boolean);
+    if (raw.length >= 4) {
+      state.words = raw.map(w => ({ w, e: getEmoji(w) }));
+    }
+    state.totalQ = state.players === 2 ? 20 : Math.min(10, Math.max(4, state.words.length));
+    state.queue = [];
+    while (state.queue.length < state.totalQ) {
+      state.queue.push(...state.words.slice().sort(() => Math.random() - 0.5));
+    }
+    state.queue = state.queue.slice(0, state.totalQ);
+    state.qIdx = 0; state.turn = 0; state.scores = [0, 0];
+    state.pow = { slow: 3, fifty: 2, time: 2 };
+    document.getElementById('c-slow').textContent = 3;
+    document.getElementById('c-50').textContent = 2;
+    document.getElementById('c-time').textContent = 2;
+    document.getElementById('tb-topic').textContent = state.topicName;
+    document.getElementById('tb-mode').textContent = state.players === 1 ? '👤 1 Người chơi' : '👥 2 Người chơi';
+    document.getElementById('setup-modal').classList.add('hidden');
+    document.getElementById('end-modal').classList.add('hidden');
+    renderScenery();
+    startRound();
+  }
+
+  // Animation loop for moving creatures
+  let lastT = performance.now();
+  function loop(now) {
+    const dt = Math.min(0.05, (now - lastT) / 1000);
+    lastT = now;
+    for (const m of movEntities) {
+      m.x += m.vx * dt;
+      m.y += m.vy * dt;
+      if (m.x < 4 || m.x > 74) m.vx *= -1;
+      if (m.y < 6 || m.y > 62) m.vy *= -1;
+      m.el.style.left = m.x + '%';
+      m.el.style.top = m.y + '%';
+    }
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+
+  // Setup modal handlers
+  document.getElementById('custom-words').value = DECKS.ocean.words.join(', ');
+  document.querySelectorAll('[data-deck]').forEach(b => b.onclick = () => {
+    document.querySelectorAll('[data-deck]').forEach(x => x.classList.toggle('on', x === b));
+    const dk = DECKS[b.dataset.deck];
+    state.topicName = dk.name; state.theme = dk.theme;
+    document.getElementById('custom-words').value = dk.words.join(', ');
+    document.querySelectorAll('[data-th]').forEach(x => x.classList.toggle('on', x.dataset.th === dk.theme));
+  });
+  document.querySelectorAll('[data-th]').forEach(b => b.onclick = () => {
+    state.theme = b.dataset.th;
+    document.querySelectorAll('[data-th]').forEach(x => x.classList.toggle('on', x === b));
+  });
+  document.querySelectorAll('[data-pm]').forEach(b => b.onclick = () => {
+    state.players = +b.dataset.pm;
+    document.querySelectorAll('[data-pm]').forEach(x => x.classList.toggle('on', x === b));
+  });
+  document.querySelectorAll('[data-tm]').forEach(b => b.onclick = () => {
+    state.timeLimit = +b.dataset.tm;
+    document.querySelectorAll('[data-tm]').forEach(x => x.classList.toggle('on', x === b));
+  });
+
+  document.getElementById('btn-go').onclick = beginGame;
+  document.getElementById('btn-again').onclick = beginGame;
+  document.getElementById('btn-setup').onclick = () => document.getElementById('setup-modal').classList.remove('hidden');
+  document.getElementById('btn-listen').onclick = () => speak(state.target && state.target.w, 0.88);
+  document.getElementById('btn-bgm').onclick = () => toggleBgm();
+  document.getElementById('btn-voice').onclick = function() {
+    state.voice = !state.voice; this.classList.toggle('on', state.voice);
+  };
+  document.getElementById('btn-fs').onclick = () => {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+    else document.exitFullscreen().catch(() => {});
+  };
+  document.getElementById('btn-tog-hint').onclick = function() {
+    state.showHint = !state.showHint;
+    this.textContent = state.showHint ? 'Ẩn gợi ý' : 'Hiện gợi ý';
+    document.getElementById('pic-hint').textContent = state.showHint && state.target ? state.target.e : '🙈';
+  };
+
+  // Power-ups
+  document.getElementById('pw-slow').onclick = function() {
+    if (state.pow.slow <= 0 || !state.target) return;
+    state.pow.slow--; document.getElementById('c-slow').textContent = state.pow.slow;
+    if (state.pow.slow <= 0) this.disabled = true;
+    speak(state.target.w, 0.65);
+  };
+  document.getElementById('pw-50').onclick = function() {
+    if (state.pow.fifty <= 0 || state.locked) return;
+    state.pow.fifty--; document.getElementById('c-50').textContent = state.pow.fifty;
+    if (state.pow.fifty <= 0) this.disabled = true;
+    let removed = 0;
+    state.choices.forEach((c, i) => {
+      if (c.w !== state.target.w && removed < 2) {
+        removed++;
+        const op = document.querySelector(`.opt-pill[data-idx="${i}"]`);
+        if (op) op.classList.add('dead');
+        if (movEntities[i]) movEntities[i].el.classList.add('dead');
+      }
+    });
+  };
+  document.getElementById('pw-time').onclick = function() {
+    if (state.pow.time <= 0 || state.timeLimit <= 0) return;
+    state.pow.time--; document.getElementById('c-time').textContent = state.pow.time;
+    if (state.pow.time <= 0) this.disabled = true;
+    state.timeLeft += 5;
+    document.getElementById('timer-val').textContent = state.timeLeft + 's';
+  };
+
+  window.addEventListener('message', ev => {
+    if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
+    const list = (ev.data.words || []).map(w => ({ w: String(w.w || w), e: getEmoji(w.w || w, w.e) }));
+    if (list.length < 4) return;
+    state.topicName = ev.data.topicName || 'Bài học hôm nay';
+    state.words = list;
+    document.getElementById('custom-words').value = list.map(x => x.w).join(', ');
+    beginGame();
+  });
+})();
+</script>
+</body>
+</html>
