@@ -1105,9 +1105,12 @@ function copyParentLinks(cls){
 
 /* ---------- Tab 🏠 Tổng quan ---------- */
 function tabOverview(){
-  var head='<h2 style="margin-top:0">Tổng quan</h2>';
+  if(T.ovSub==='solop' && isAdmin()){ tabSoLop(); return; }
+  var head='<div class="row between" style="flex-wrap:wrap;gap:8px;margin-bottom:10px"><h2 style="margin:0">🏠 Tổng quan &amp; Sổ Lớp</h2>'+
+    (isAdmin()?'<div class="row" style="gap:6px"><button class="btn sm" id="ovGoOv">📊 Tình hình các lớp</button><button class="btn sm soft" id="ovGoSl">📒 Mở Sổ Lớp</button></div>':'')+'</div>';
   if(!T.ov){
     $('#tb').innerHTML=head+'<div class="loading"><div><div class="spin"></div>Đang tổng hợp các lớp…</div></div>';
+    if($('#ovGoSl')) $('#ovGoSl').onclick=function(){ T.ovSub='solop'; tabSoLop(); };
     api('t_overview',T.pin).then(function(d){ T.ov=d; if(T.tab==='ov') tabOverview(); }).catch(function(e){ $('#tb').innerHTML=head+'<div class="card err">'+esc(e.message||e)+'</div>'; });
     return;
   }
@@ -1123,6 +1126,7 @@ function tabOverview(){
     }).join('')+
     '<div class="row" style="margin-top:6px"><button class="btn sm plain" id="ovrf">↻ Tính lại</button><span class="muted small">Cần chú ý = nộp bài dưới 60%, thiếu từ 2 bài trong 2 tuần, hoặc 7 ngày không học (có từ 2 dấu hiệu, hoặc nộp dưới 40%).</span></div>';
   $('#tb').innerHTML=html;
+  if($('#ovGoSl')) $('#ovGoSl').onclick=function(){ T.ovSub='solop'; tabSoLop(); };
   $('#ovrf').onclick=function(){ T.ov=null; tabOverview(); };
   $$('[data-ovc]').forEach(function(b){ b.onclick=function(){ T.level=b.dataset.lv; T.stCls=b.dataset.ovc; T.stF='all'; T.tab='students'; renderTeacher(); }; });
   $$('.ovp[data-pf]').forEach(function(r){ r.onclick=function(){ openProfile(r.dataset.pf); }; });
@@ -1799,30 +1803,40 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
     };
   });
 
+  var rpAutoTimer = null;
+  function rpSaveNow(silent){
+    var toSave = {};
+    studentItems.forEach(function(item){
+      var tot = rpCalcTotal(item, schema);
+      var total = (tot !== '' && !item.absent) ? tot : null;
+      toSave[item.id] = {
+        spk: item.spk, lis: item.lis, rea: item.rea, wri: item.wri,
+        total: total, absent: item.absent, customCmt: item.customCmt, comment: item.comment
+      };
+    });
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(toSave));
+      var btn = $('#rpSaveScoresBtn');
+      if(btn){ btn.textContent = '✅ Đã tự lưu'; setTimeout(function(){ if(btn) btn.textContent = '💾 Lưu bảng điểm'; }, 1500); }
+      if(!silent) toast('💾 Đã lưu bảng điểm bài kiểm tra tháng thành công!');
+    } catch(e){
+      if(!silent) toast('Lỗi lưu điểm: ' + (e.message || e));
+    }
+  }
+  function rpScheduleAutoSave(){
+    clearTimeout(rpAutoTimer);
+    var btn = $('#rpSaveScoresBtn');
+    if(btn) btn.textContent = '⏳ Đang tự lưu…';
+    rpAutoTimer = setTimeout(function(){ rpSaveNow(true); }, 2000);
+  }
+  if($('#rpScoreTable')){
+    $('#rpScoreTable').addEventListener('input', rpScheduleAutoSave);
+    $('#rpScoreTable').addEventListener('click', function(ev){
+      if(ev.target && ev.target.closest && ev.target.closest('.rp_toggle_absent,.rp_reset_cmt')) rpScheduleAutoSave();
+    });
+  }
   if($('#rpSaveScoresBtn')){
-    $('#rpSaveScoresBtn').onclick = function(){
-      var toSave = {};
-      studentItems.forEach(function(item){
-        var tot = rpCalcTotal(item, schema);
-        var total = (tot !== '' && !item.absent) ? tot : null;
-        toSave[item.id] = {
-          spk: item.spk,
-          lis: item.lis,
-          rea: item.rea,
-          wri: item.wri,
-          total: total,
-          absent: item.absent,
-          customCmt: item.customCmt,
-          comment: item.comment
-        };
-      });
-      try {
-        localStorage.setItem(storageKey, JSON.stringify(toSave));
-        toast('💾 Đã lưu bảng điểm bài kiểm tra tháng thành công!');
-      } catch(e){
-        toast('Lỗi lưu điểm: ' + (e.message || e));
-      }
-    };
+    $('#rpSaveScoresBtn').onclick = function(){ clearTimeout(rpAutoTimer); rpSaveNow(false); };
   }
 
   if($('#rpCopyTableBtn')){
@@ -2814,6 +2828,29 @@ function kidsGamePhonics(defaultMon, onDone){
   launch();
 }
 
+function buildMonthlyHwBanner(assignments){
+  var arr = assignments || [];
+  if(!arr.length) return '';
+  var maxM = 0, maxS = 0;
+  arr.forEach(function(a){
+    var m = String(a.title||'').match(/\b(\d{1,2})\.(\d)\b/);
+    if(m){
+      var mn = +m[1], sn = +m[2];
+      if(mn > maxM || (mn === maxM && sn > maxS)){ maxM = mn; maxS = sn; }
+    }
+  });
+  var monthItems = maxM ? arr.filter(function(a){ return new RegExp('\\b'+maxM+'\\.\\d\\b').test(String(a.title||'')); }) : arr.slice(0, 8);
+  var doneCount = monthItems.filter(hwDone).length;
+  var need = Math.max(0, 5 - doneCount);
+  var warnLate = (maxS >= 6 && doneCount < 5);
+  var bg = warnLate ? '#FEF2F2' : (doneCount >= 5 ? '#ECFDF5' : '#FFFBEB');
+  var bd = warnLate ? '#EF4444' : (doneCount >= 5 ? '#10B981' : '#F59E0B');
+  return '<div class="card" style="background:'+bg+';border:2px solid '+bd+';margin-bottom:12px">'+
+    '<div class="row between" style="flex-wrap:wrap;gap:6px"><b>📅 '+(maxM?'Tháng thứ '+maxM:'Tháng hiện tại')+' · Đã nộp: '+doneCount+'/'+monthItems.length+' bài</b>'+
+    '<span class="chip '+(doneCount>=5?'ok':'bad')+'">'+(need?('Còn thiếu '+need+' bài để đạt 5/8'):'✅ Đạt chuẩn 5/8 bài')+'</span></div>'+
+    (warnLate?'<div style="margin-top:6px;color:#B91C1C;font-weight:800;font-size:13.5px">⚠️ Cảnh báo: Đã đến buổi .'+maxS+' nhưng con mới làm được '+doneCount+' bài — hãy cố gắng hơn nhé!</div>':'')+
+    '<div class="small muted" style="margin-top:5px">📌 Quy ước chung: Mỗi tháng phải hoàn thành ít nhất <b>5/8 bài tập</b>. Nếu dưới 5/8 phải làm bù và hứa chuyên cần hơn để tiếp tục lớp.</div></div>';
+}
 function renderHome(){
   var h=S.home, st=h.student, lv={name: st.group || (st.levels||[st.level]).map(function(k){ return (LV[k]||{name:k}).name; }).join(', ')};
   var todo=h.assignments.filter(function(a){ return !hwDone(a); });
@@ -2839,7 +2876,7 @@ function renderHome(){
   var hasWT1 = isWT1Student();
   var todoBody = '';
   if(S.tab==='todo'){
-    todoBody = '<div id="fcmini"></div>'+
+    todoBody = buildMonthlyHwBanner(h.assignments) + '<div id="fcmini"></div>'+
       (hasWT1 ? '<div class="card" style="background:linear-gradient(135deg,#F5F3FF,#EDE9FE);border:1.5px solid #C4B5FD"><div class="row between" style="flex-wrap:wrap;gap:8px"><div><b style="color:#5B21B6">✍️ Lớp IELTS Writing Task 1</b><div class="muted small">Làm các buổi cô vừa giao bên dưới. Có thể bấm <b>Làm lại</b> ở mục <b>Đã nộp</b> để tăng hạng!</div></div><button class="btn sm" style="background:#6D28D9;color:#fff" id="wt1lbStu">🏆 Bảng xếp hạng</button></div></div>' : '')+
       (kids ? '<div class="kg-head hw"><div class="ic">📚</div><div><b>Xem ai học giỏi hơn nào?</b><small>Hoàn thành bài tập về nhà bên dưới để nhận điểm cao từ cô Hannah!</small></div></div>' : '')+
       (list.length ? list.map(hwCard).join('') : '<div class="card empty"><div class="e">🎉</div>Không còn bài nào cần làm.</div>');
@@ -3189,7 +3226,7 @@ function renderSmfWorkspace(){
   $$('[data-smf]', $('#app')).forEach(function(b){ b.onclick=function(){ SMF_VIEW=b.dataset.smf; renderSmfWorkspace(); }; });
   var main=$('#smfMain');
   if(SMF_VIEW==='knowledge'){
-    main.innerHTML='<div class="card"><h2 style="margin-top:0">'+esc(a.title)+'</h2>'+
+    main.innerHTML=buildMonthlyHwBanner((S.home&&S.home.assignments)||[])+'<div class="card"><h2 style="margin-top:0">'+esc(a.title)+'</h2>'+
       (a.description?'<div class="rich">'+rich(a.description).replace(/\n/g,'<br>')+'</div>':'<p class="muted">Chưa có tóm tắt kiến thức cho buổi này.</p>')+
       '<div class="row" style="margin-top:14px"><button class="btn" id="smfGoG1">🎮 Vào ôn tập (Bắn bong bóng) →</button><button class="btn soft" id="smfGoWork">✏️ Sang làm bài →</button></div></div>';
     $('#smfGoG1',main).onclick=function(){ SMF_VIEW='g1'; renderSmfWorkspace(); };
@@ -3197,7 +3234,7 @@ function renderSmfWorkspace(){
     return;
   }
   if(SMF_VIEW==='g0'){
-    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:78vh"><iframe id="smf-g0-ifr" src="./games/worm-hunt.html?v=2" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
+    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:85vh"><iframe id="smf-g0-ifr" src="./games/worm-hunt.html?v=3" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
     var ifr0=$('#smf-g0-ifr',main);
     ifr0.addEventListener('load', function(){
       var wList=(parsed.vocab||[]).map(function(v){ return {w:String(v.en||v.w||v||'').trim(), vi:v.vi||'', e:v.e||''}; }).filter(function(x){ return x.w && x.w!=='[object Object]'; });
@@ -3209,7 +3246,7 @@ function renderSmfWorkspace(){
   if(SMF_VIEW==='g2'){ mountSmfMatchGame(parsed.vocab, main); return; }
   if(SMF_VIEW==='g3'){ mountSmfBridgeGame(parsed.sentences, main); return; }
   if(SMF_VIEW==='g4'){
-    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:78vh"><iframe id="smf-g4-ifr" src="./games/hero-vs-zombies.html?v=2" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
+    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:85vh"><iframe id="smf-g4-ifr" src="./games/hero-vs-zombies.html?v=3" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
     var ifr=$('#smf-g4-ifr',main);
     ifr.addEventListener('load', function(){
       var wList=(parsed.vocab||[]).map(function(v){ return {w:String(v.en||v.w||v||'').trim(), vi:v.vi||'', e:v.e||''}; }).filter(function(x){ return x.w && x.w!=='[object Object]'; });
@@ -3218,7 +3255,7 @@ function renderSmfWorkspace(){
     return;
   }
   if(SMF_VIEW==='g5'){
-    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:78vh"><iframe id="smf-g5-ifr" src="./games/roblox-viewfinder.html?v=1" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
+    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:85vh"><iframe id="smf-g5-ifr" src="./games/roblox-viewfinder.html?v=2" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
     var ifr5=$('#smf-g5-ifr',main);
     ifr5.addEventListener('load', function(){
       var wList=(parsed.vocab||[]).map(function(v){ return {w:String(v.en||v.w||v||'').trim(), vi:v.vi||'', e:v.e||''}; }).filter(function(x){ return x.w && x.w!=='[object Object]'; });
@@ -4521,19 +4558,27 @@ function renderTeacher(){
   if(window.SOTAY) window.SOTAY.refresh();
   var lvs=myLevels();
   if((T.tab==='students'||T.tab==='scores') && T.level==='all') T.level=(lvs[0]||BOOT.levels[0]).key;
-  if((T.tab==='teachers'||T.tab==='ov'||T.tab==='links'||T.tab==='solop') && !isAdmin()) T.tab='hw';
+  if(!isAdmin() && ['lp','games','mini','rep','students'].indexOf(T.tab)<0) T.tab='lp';
   if(T.tab==='wt1'){ T.tab='hw'; T.level='ielts_wt1'; }
   var me=T.data.me||{name:'',role:'admin'};
   var html=header('<div style="text-align:right"><div class="small" style="font-weight:700">'+esc(isAdmin()?'👑 '+me.name:'👩‍🏫 '+me.name)+'</div><button class="link small" id="out">Thoát</button></div>')+
     (!isAdmin()?'<div class="muted small" style="margin:-8px 0 12px">Lớp của cô: <b>'+esc((me.classes||[]).join(', ')||'chưa được giao lớp')+'</b></div>':'')+
-    '<div class="tabs">'+(isAdmin()?'<button data-t="ov" class="'+(T.tab==='ov'?'on':'')+'">🏠 Tổng quan</button>':'')+'<button data-t="hw" class="'+(T.tab==='hw'?'on':'')+'">📚 Bài tập</button><button data-t="lp" class="'+(T.tab==='lp'?'on':'')+'">📘 Lesson Plan</button><button data-t="games" class="'+(T.tab==='games'?'on':'')+'">🎮 Classroom Games</button><button data-t="nk" class="'+(T.tab==='nk'?'on':'')+'">📔 Nhật Ký Học Tập</button><button data-t="mini" class="'+(T.tab==='mini'?'on':'')+'">📝 Mini test</button><button data-t="students" class="'+(T.tab==='students'?'on':'')+'">👧 Học viên</button><button data-t="scores" class="'+(T.tab==='scores'?'on':'')+'">📊 Bảng điểm</button><button data-t="rep" class="'+(T.tab==='rep'?'on':'')+'">🏆 Kiểm tra tháng</button>'+
-    (isAdmin()?'<button data-t="solop" class="'+(T.tab==='solop'?'on':'')+'">📒 Sổ Lớp</button>':'')+
-    (isAdmin()?'<button data-t="teachers" class="'+(T.tab==='teachers'?'on':'')+'">👩‍🏫 Giáo viên</button>':'')+
-    (isAdmin()?'<button data-t="links" class="'+(T.tab==='links'?'on':'')+'">🔑 Mã lớp & link</button>':'')+'</div>';
+    '<div class="tabs">'+
+      (isAdmin()?'<button data-t="ov" class="'+(T.tab==='ov'?'on':'')+'">🏠 Tổng quan &amp; Sổ Lớp</button>':'')+
+      '<button data-t="lp" class="'+(T.tab==='lp'?'on':'')+'">📘 Lesson Plan</button>'+
+      '<button data-t="games" class="'+(T.tab==='games'?'on':'')+'">🎮 Classroom Games</button>'+
+      '<button data-t="mini" class="'+(T.tab==='mini'?'on':'')+'">📝 Mini test</button>'+
+      '<button data-t="rep" class="'+(T.tab==='rep'?'on':'')+'">🏆 Kiểm tra tháng</button>'+
+      '<button data-t="students" class="'+(T.tab==='students'?'on':'')+'">✏️ Sửa bài tập về nhà</button>'+
+      (isAdmin()?'<button data-t="teachers" class="'+(T.tab==='teachers'?'on':'')+'">👩‍🏫 Giáo viên</button>':'')+
+      (isAdmin()?'<button data-t="links" class="'+(T.tab==='links'?'on':'')+'">🔑 Mã lớp &amp; link</button>':'')+
+      (isAdmin()?'<button data-t="nk" class="'+(T.tab==='nk'?'on':'')+'">📔 Nhật Ký Học Tập</button>':'')+
+      (isAdmin()?'<button data-t="hw" class="'+(T.tab==='hw'?'on':'')+'">📚 Bài tập</button>':'')+
+    '</div>';
   $('#app').innerHTML=html+'<div id="tb"></div>';
-  $$('.tabs button').forEach(function(b){ b.onclick=function(){ T.tab=b.dataset.t; renderTeacher(); }; });
+  $$('.tabs button').forEach(function(b){ b.onclick=function(){ T.ovSub=''; T.tab=b.dataset.t; renderTeacher(); }; });
   $('#out').onclick=function(){ sstore('hw_pin',null); T.pin=null; BOOT.teacher=false; startStudent(); };
-  if(T.tab==='ov') tabOverview(); else if(T.tab==='rep') tabReports(); else if(T.tab==='hw') tabHomework(); else if(T.tab==='mini') tabMini(); else if(T.tab==='lp') tabLP(); else if(T.tab==='games'&&window.CLASSROOM_GAMES) window.CLASSROOM_GAMES.renderTab($('#tb')); else if(T.tab==='nk') tabNK(); else if(T.tab==='students') tabStudents(); else if(T.tab==='scores') tabScores(); else if(T.tab==='solop'&&isAdmin()) tabSoLop(); else if(T.tab==='teachers') tabTeachers(); else if(isAdmin()) tabLinks(); else tabHomework();
+  if(T.tab==='ov'&&isAdmin()) tabOverview(); else if(T.tab==='rep') tabReports(); else if(T.tab==='hw'&&isAdmin()) tabHomework(); else if(T.tab==='mini') tabMini(); else if(T.tab==='lp') tabLP(); else if(T.tab==='games'&&window.CLASSROOM_GAMES) window.CLASSROOM_GAMES.renderTab($('#tb')); else if(T.tab==='nk'&&isAdmin()) tabNK(); else if(T.tab==='students') tabStudents(); else if(T.tab==='teachers'&&isAdmin()) tabTeachers(); else if(T.tab==='links'&&isAdmin()) tabLinks(); else tabLP();
 }
 
 function countStudents(level, classes){ return T.data.students.filter(function(s){ return s.levels.indexOf(level)>=0 && (!classes||!classes.length||classes.indexOf(s.note)>=0); }).length; }
@@ -5183,7 +5228,7 @@ function tabStudents(){
   var lv=T.level, cls=classesOf(lv);
   if(!T.stCls || cls.indexOf(T.stCls)<0) T.stCls=cls[0]||'';
   T.stQ=T.stQ||''; T.stF=T.stF||'all';
-  var head='<h2 style="margin-top:0">Hồ sơ học viên</h2>'+levelFilter(false)+
+  var head='<h2 style="margin-top:0">✏️ Sửa bài tập về nhà &amp; Xếp hạng BTVN</h2>'+levelFilter(false)+
     (cls.length?'<div class="filter" id="stcls">'+cls.map(function(c){ return '<button data-c="'+esc(c)+'" class="'+(c===T.stCls?'on':'')+'">'+esc(c)+'</button>'; }).join('')+'</div>':'');
   if(!cls.length){
     $('#tb').innerHTML=head+'<div class="card empty">Cấp độ này chưa có lớp nào.</div>'+stAddForm(lv);
@@ -5210,6 +5255,10 @@ function tabStudents(){
     if((T.stF==='all'||T.stF==='fire') && !s.active) return false;
     return !q || plainVi(s.name).indexOf(q)>=0;
   });
+  list.sort(function(a,b){
+    var sa=a.stats||{}, sb=b.stats||{};
+    return (sb.rate||0)-(sa.rate||0) || (sb.avg||0)-(sa.avg||0);
+  });
   if(T.stF==='fire') list.sort(function(a,b){ var fa=a.fc||{}, fb=b.fc||{}; return (fb.streak||0)-(fa.streak||0) || (fb.learned||0)-(fa.learned||0); });
   var avgRate=function(arr){ var n=0,t=0; arr.forEach(function(s){ if(s.stats&&s.stats.rate!==null){ n++; t+=s.stats.rate; } }); return n?Math.round(t/n):null; };
   var cr=avgRate(act);
@@ -5219,7 +5268,7 @@ function tabStudents(){
     '<div class="card"><div class="row" style="margin-bottom:6px"><input type="search" id="stq" placeholder="🔎 Tìm tên học viên…" value="'+esc(T.stQ)+'" style="flex:1;min-width:160px">'+
     '<select id="stf" style="width:auto"><option value="all"'+(T.stF==='all'?' selected':'')+'>Đang học</option><option value="weak"'+(T.stF==='weak'?' selected':'')+'>Nộp bài dưới 60%</option><option value="fire"'+(T.stF==='fire'?' selected':'')+'>🔥 Xếp theo chuỗi ngày học</option>'+(isAdmin()?'<option value="off"'+(T.stF==='off'?' selected':'')+'>Đã nghỉ / bảo lưu</option>':'')+'</select>'+
     '<button class="btn sm plain" id="strf" title="Tính lại">↻</button></div>'+
-    (list.length?list.map(stRow).join(''):'<div class="muted" style="padding:10px 4px">Không có học viên phù hợp.</div>')+
+    (list.length?list.map(function(s, idx){ return stRow(s, idx+1); }).join(''):'<div class="muted" style="padding:10px 4px">Không có học viên phù hợp.</div>')+
     '<p class="muted small" style="margin:10px 0 0">Bấm vào tên để mở hồ sơ. Tỉ lệ nộp bài tính các bài đã giao từ 1 ngày trước. Điểm TB: trung bình điểm các bài đã làm (thang 10).</p></div>'+
     stAddForm(lv);
   bindTop();
@@ -5232,11 +5281,13 @@ function tabStudents(){
 }
 function plainVi(s){ return String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase().trim(); }
 function rateChip(r){ return r===null||r===undefined?'<span class="chip">Chưa có bài</span>':'<span class="chip '+(r>=80?'ok':r>=60?'sun':'bad')+'">📚 Nộp '+r+'%</span>'; }
-function stRow(s){
+function stRow(s, rank){
   var x=s.stats||{};
-  return '<div class="st-row" data-pf="'+esc(s.id)+'"><div class="n">'+esc(s.name)+
+  var rk = rank ? '<span class="chip" style="min-width:28px;justify-content:center;font-weight:800">'+(rank<=3?['🥇','🥈','🥉'][rank-1]:'#'+rank)+'</span> ' : '';
+  return '<div class="st-row" data-pf="'+esc(s.id)+'"><div class="n">'+rk+esc(s.name)+
     '<div class="muted small">'+(s.active?'':'<b style="color:var(--bad)">'+esc(s.status||'Đã nghỉ')+'</b> · ')+(x.last?'Làm bài gần nhất '+fmtDay(x.last):(s.active?'Chưa làm bài nào':''))+'</div></div>'+
-    '<div class="chips" style="justify-content:flex-end">'+(s.active?rateChip(x.rate)+(x.avg!==null&&x.avg!==undefined?'<span class="chip brand">⭐ '+fmtScore(x.avg)+'</span>':'')+(x.mtCount?'<span class="chip">📝 MT '+fmtScore(x.mtAvg)+'/10</span>':'')+(s.fc&&s.fc.streak?'<span class="chip sun">🔥 '+s.fc.streak+'</span>':'')+(s.fc&&s.fc.learned?'<span class="chip">🃏 '+s.fc.learned+' từ</span>':''):'')+'</div><span class="muted">›</span></div>';
+    '<div class="chips" style="justify-content:flex-end">'+(s.active?rateChip(x.rate)+(x.avg!==null&&x.avg!==undefined?'<span class="chip brand">⭐ '+fmtScore(x.avg)+'</span>':'')+(x.mtCount?'<span class="chip">📝 MT '+fmtScore(x.mtAvg)+'/10</span>':''):'')+
+    '<button type="button" class="btn sm soft" data-pf="'+esc(s.id)+'">✏️ Sửa bài tập</button></div></div>';
 }
 function stAddForm(lv){
   if(!isAdmin()) return '<p class="muted small">Danh sách học viên được đồng bộ tự động từ Sổ Lớp mỗi tối. Cần thêm hoặc chuyển lớp, cô báo cô Hannah nhé.</p>';
@@ -5270,13 +5321,13 @@ function renderProfile(p){
     '<div class="card pfhead"><div class="pfav">'+esc((s.name.split(' ').pop()||'?').charAt(0))+'</div><div style="flex:1;min-width:0">'+
       '<h2 style="margin:0">'+esc(s.name)+'</h2><div class="chips" style="margin-top:6px"><span class="chip brand">'+esc(s.note||'')+'</span><span class="chip '+stCls+'">'+esc(i.status||'')+'</span>'+
       (i.start?'<span class="chip">📅 Vào học '+fmtD(i.start)+'</span>':'')+(i.leftAt?'<span class="chip bad">Nghỉ '+fmtD(i.leftAt)+'</span>':'')+'</div></div></div>'+
-    '<div class="card"><h3>👪 Thông tin</h3><div class="pfinfo">'+
+    (p.admin?'<div class="card"><h3>👪 Thông tin</h3><div class="pfinfo">'+
       '<div><span>Phụ huynh</span><b>'+esc(i.parent||'—')+'</b></div>'+
-      (p.admin?'<div><span>SĐT phụ huynh</span><b>'+(i.phone?'<a href="tel:'+esc(i.phone)+'">'+esc(i.phone)+'</a> · <a target="_blank" href="https:\/\/zalo.me/'+esc(i.phone.replace(/\D/g,''))+'">Zalo</a>':'—')+'</b></div>':'')+
-      (p.admin&&i.studentPhone?'<div><span>SĐT học viên</span><b>'+esc(i.studentPhone)+'</b></div>':'')+
-      (p.admin?'<div><span>Mã đăng nhập</span><b class="pfcode">'+esc(s.code||'—')+'</b></div>':'')+'</div>'+
-      (p.admin?'<div class="row" style="margin-top:10px"><button class="btn sm soft" id="pfph">👪 Link phụ huynh</button><button class="btn sm soft" id="pfmsg">📋 Tin Zalo gửi mã cho phụ huynh</button><button class="btn sm plain" id="pfcard">🖨 In thẻ</button><button class="btn sm plain" id="pfreset">🔄 Đổi mã</button></div>':'')+
-      (i.syncedAt?'<p class="muted small" style="margin:8px 0 0">Thông tin phụ huynh chép từ Sổ Lớp lúc '+fmtTime(i.syncedAt)+'. Muốn sửa, cô sửa trong Sổ Lớp.</p>':'<p class="muted small" style="margin:8px 0 0">Thông tin phụ huynh sẽ tự chép từ Sổ Lớp sau lần đồng bộ tối nay.</p>')+'</div>'+
+      '<div><span>SĐT phụ huynh</span><b>'+(i.phone?'<a href="tel:'+esc(i.phone)+'">'+esc(i.phone)+'</a> · <a target="_blank" href="https:\/\/zalo.me/'+esc(i.phone.replace(/\D/g,''))+'">Zalo</a>':'—')+'</b></div>'+
+      (i.studentPhone?'<div><span>SĐT học viên</span><b>'+esc(i.studentPhone)+'</b></div>':'')+
+      '<div><span>Mã đăng nhập</span><b class="pfcode">'+esc(s.code||'—')+'</b></div></div>'+
+      '<div class="row" style="margin-top:10px"><button class="btn sm soft" id="pfph">👪 Link phụ huynh</button><button class="btn sm soft" id="pfmsg">📋 Tin Zalo gửi mã cho phụ huynh</button><button class="btn sm plain" id="pfcard">🖨 In thẻ</button><button class="btn sm plain" id="pfreset">🔄 Đổi mã</button></div>'+
+      (i.syncedAt?'<p class="muted small" style="margin:8px 0 0">Thông tin phụ huynh chép từ Sổ Lớp lúc '+fmtTime(i.syncedAt)+'. Muốn sửa, cô sửa trong Sổ Lớp.</p>':'<p class="muted small" style="margin:8px 0 0">Thông tin phụ huynh sẽ tự chép từ Sổ Lớp sau lần đồng bộ tối nay.</p>')+'</div>':'')+
     '<div class="stsum">'+box(x.rate===null||x.rate===undefined?'–':x.rate+'%','nộp bài ('+(x.done||0)+'/'+(x.assigned||0)+')',x.rate!==null&&x.rate<60?'bad':'')+box(x.avg===null||x.avg===undefined?'–':fmtScore(x.avg),'điểm TB bài tập')+box(x.mtCount?fmtScore(x.mtAvg):'–','mini test TB ('+(x.mtCount||0)+' bài)')+'</div>'+
     (function(f){ f=f||{streak:0,best:0,learned:0,seen:0,days:[],badges:0};
       return '<div class="card"><h3>🔥 Học mỗi ngày (thẻ từ + bài tập)</h3><div class="pfinfo"><div><span>Chuỗi hiện tại</span><b>🔥 '+f.streak+' ngày</b></div><div><span>Kỷ lục</span><b>'+f.best+' ngày</b></div><div><span>Từ đã thuộc / đã gặp</span><b>'+f.learned+' / '+f.seen+'</b></div><div><span>Huy hiệu</span><b>🎖️ '+f.badges+'</b></div></div>'+
@@ -5632,9 +5683,8 @@ function mtScore(t){
         $('.tot',tr).textContent=(isNaN(a)&&isNaN(b))?'':fmtScore((isNaN(a)?0:a)+(isNaN(b)?0:b)); }); }
       sum(); $$('.mtsheet input',L).forEach(function(x){ x.oninput=sum; });
     }
-    $('#mtc',L).onclick=close; $('#mtc2',L).onclick=close;
-    $('#mtcl',L).onchange=function(){ cur=this.value; MT.lastCls=cur; load(); };
-    $('#mtsv',L).onclick=function(){
+    var mtAutoTimer = null;
+    function mtCollectRows(){
       var bad=false, rows=$$('tr[data-id]',L).map(function(tr){
         if(single){
           var raw=$('.tot10',tr).value;
@@ -5648,9 +5698,29 @@ function mtScore(t){
         [a,b].forEach(function(v){ var n=parseFloat(String(v).replace(',','.')); if(v!==''&&(isNaN(n)||n<0||n>5)) bad=true; });
         return { studentId:tr.dataset.id, studentName:tr.dataset.nm, p1:a, p2:b, comment:$('.cm',tr).value.trim() };
       });
-      if(bad){ toast(single ? 'Điểm tổng từ 0 đến 10 thôi cô nhé.' : 'Điểm mỗi phần từ 0 đến 5 thôi cô nhé.'); return; }
+      return { bad:bad, rows:rows };
+    }
+    function mtAutoSave(){
+      var res = mtCollectRows();
+      if(res.bad) return;
+      var btn = $('#mtsv',L);
+      if(btn) btn.textContent = '⏳ Đang tự lưu…';
+      api('t_mtSave',T.pin,t.id,cur,$('#mtdt',L).value,res.rows).then(function(){
+        MT.lastCls=cur; delete MT.cache[t.level];
+        if(btn){ btn.textContent='✅ Đã tự lưu'; setTimeout(function(){ if(btn && !btn.disabled) btn.textContent='💾 Lưu điểm'; }, 1500); }
+      }).catch(function(){ if(btn) btn.textContent='💾 Lưu điểm'; });
+    }
+    function mtScheduleAuto(){ clearTimeout(mtAutoTimer); mtAutoTimer=setTimeout(mtAutoSave, 2000); }
+    $$('.mtsheet input',L).forEach(function(x){ x.addEventListener('input', mtScheduleAuto); });
+    $('#mtdt',L).addEventListener('change', mtScheduleAuto);
+    $('#mtc',L).onclick=function(){ clearTimeout(mtAutoTimer); close(); }; $('#mtc2',L).onclick=function(){ clearTimeout(mtAutoTimer); close(); };
+    $('#mtcl',L).onchange=function(){ clearTimeout(mtAutoTimer); cur=this.value; MT.lastCls=cur; load(); };
+    $('#mtsv',L).onclick=function(){
+      clearTimeout(mtAutoTimer);
+      var res = mtCollectRows();
+      if(res.bad){ toast(single ? 'Điểm tổng từ 0 đến 10 thôi cô nhé.' : 'Điểm mỗi phần từ 0 đến 5 thôi cô nhé.'); return; }
       var btn=this; btn.disabled=true; btn.textContent='Đang lưu…';
-      api('t_mtSave',T.pin,t.id,cur,$('#mtdt',L).value,rows).then(function(n){ toast('Đã lưu điểm '+n+' bạn ✅'); MT.lastCls=cur; delete MT.cache[t.level]; close(); if(T.tab==='mini') tabMini(); })
+      api('t_mtSave',T.pin,t.id,cur,$('#mtdt',L).value,res.rows).then(function(n){ toast('Đã lưu điểm '+n+' bạn ✅'); MT.lastCls=cur; delete MT.cache[t.level]; close(); if(T.tab==='mini') tabMini(); })
         .catch(function(e){ btn.disabled=false; btn.textContent='💾 Lưu điểm'; toast(e.message); });
     };
   }
@@ -5675,12 +5745,15 @@ function mtBoard(lv){
     var ids=[]; for(var s=1;s<=8;s++) ids.push('mt-'+pre+'-'+mon+'-'+s);
     var map={}; rows.forEach(function(r){ map[r.testId+'|'+r.studentId]=r; });
     var months=[]; for(var m=1;m<=13;m++) months.push(m);
-    L.innerHTML='<div class="wrap" style="max-width:1100px"><div class="row between" style="margin:14px 0"><h2 style="margin:0">📊 Bảng điểm mini test – '+esc((LV[lv]||{}).name)+'</h2><button class="btn plain" id="bc">✕ Đóng</button></div>'+
-      '<div class="card row" style="flex-wrap:wrap;gap:10px"><label>Lớp <select id="bcl">'+cls.map(function(c){ return '<option'+(c===cur?' selected':'')+'>'+esc(c)+'</option>'; }).join('')+'</select></label>'+
-      '<label>Tháng <select id="bmo">'+months.map(function(m){ return '<option'+(m===mon?' selected':'')+'>'+m+'</option>'; }).join('')+'</select></label></div>'+
+    L.innerHTML='<div class="wrap" style="max-width:1100px"><div class="row between" style="margin:14px 0"><h2 style="margin:0">📊 Bảng thống kê mini test theo tháng – '+esc((LV[lv]||{}).name)+'</h2><button class="btn plain" id="bc">✕ Đóng</button></div>'+
+      '<div class="card row" style="flex-wrap:wrap;gap:10px;align-items:center"><label>Lớp <select id="bcl">'+cls.map(function(c){ return '<option'+(c===cur?' selected':'')+'>'+esc(c)+'</option>'; }).join('')+'</select></label>'+
+      '<label>Tháng <select id="bmo">'+months.map(function(m){ return '<option'+(m===mon?' selected':'')+'>'+m+'</option>'; }).join('')+'</select></label>'+
+      '<span class="small muted" style="margin-left:auto">🟢 9–10đ: Thưởng 1 sticker · 🔴 Dưới 7đ: Cần ôn lại</span></div>'+
       '<div class="card" style="overflow-x:auto"><table class="mtsheet"><tr><th>Học viên</th>'+ids.map(function(id,k){ return '<th>'+mon+'.'+(k+1)+'</th>'; }).join('')+'<th>TB</th></tr>'+
       st.map(function(s){ var sum=0,n=0; return '<tr><td>'+esc(s.name)+'</td>'+ids.map(function(id){ var r=map[id+'|'+s.id]; if(!r||r.total==null) return '<td class="muted">–</td>'; sum+=r.total; n++;
-        var c=r.total>=8?'var(--ok)':r.total>=5?'#8a5a00':'var(--bad)'; return '<td style="font-weight:700;color:'+c+'" title="'+esc((r.date||'')+(r.comment?' · '+r.comment:''))+'">'+fmtScore(r.total)+'</td>'; }).join('')+
+        var bg = r.total>=9 ? '#dcfce7' : r.total<7 ? '#fee2e2' : 'transparent';
+        var c = r.total>=9 ? '#166534' : r.total<7 ? '#991b1b' : '#0f172a';
+        return '<td style="font-weight:800;background:'+bg+';color:'+c+'" title="'+esc((r.date||'')+(r.comment?' · '+r.comment:''))+'">'+fmtScore(r.total)+'</td>'; }).join('')+
         '<td class="tot">'+(n?fmtScore(Math.round(sum/n*10)/10):'')+'</td></tr>'; }).join('')+'</table></div></div>';
     $('#bc',L).onclick=close;
     $('#bcl',L).onchange=function(){ cur=this.value; MT.lastCls=cur; load(); };
