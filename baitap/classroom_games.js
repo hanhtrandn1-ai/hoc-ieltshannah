@@ -148,11 +148,60 @@
     return srWords.length ? srWords.slice(0, 18) : base;
   }
 
-  function openGameIframe(gameId, useLessonWords) {
+  function buildCumulativeSR(lv, m, s) {
+    if (CG.customWords && CG.customWords.length) return CG.customWords;
+    var flat = [];
+    getMonths(lv).forEach(function(mObj) {
+      for (var ss = 1; ss <= 8; ss++) {
+        if (+mObj.m < +m || (+mObj.m === +m && ss <= +s)) {
+          flat.push({ m: +mObj.m, s: ss, data: (mObj.s && mObj.s[String(ss)]) || {} });
+        }
+      }
+    });
+    if (!flat.length) return [];
+    var curIdx = flat.length - 1;
+    var byWord = {};
+    flat.forEach(function(item, idx) {
+      var gap = curIdx - idx;
+      (item.data.words || []).forEach(function(w) {
+        var key = String(w.w || '').trim().toLowerCase();
+        if (!key) return;
+        // Keep most recent occurrence (smallest gap)
+        byWord[key] = { w: w.w, vi: w.vi || '', e: w.e || '🌟', from: 'B' + item.m + '.' + item.s, gap: gap };
+      });
+    });
+    var pool = Object.keys(byWord).map(function(k) { return byWord[k]; });
+    if (pool.length <= 25) {
+      // Shuffle lightly while keeping today's words near front
+      return pool.sort(function(a, b) {
+        return (a.gap === 0 ? -1 : 0) - (b.gap === 0 ? -1 : 0) || (Math.random() - 0.5);
+      });
+    }
+    var intervals = [0, 1, 3, 7, 14, 21, 30];
+    pool.forEach(function(item) {
+      var minD = 99;
+      intervals.forEach(function(iv) {
+        var d = Math.abs(item.gap - iv);
+        if (d < minD) minD = d;
+      });
+      var baseScore = item.gap === 0 ? 100 : (minD === 0 ? 75 : Math.max(10, 60 - minD * 6));
+      item._score = baseScore + Math.random() * 28;
+    });
+    pool.sort(function(a, b) { return b._score - a._score; });
+    var target = Math.min(30, Math.max(20, Math.round(pool.length * 0.45)));
+    if (target > 28) target = 28;
+    return pool.slice(0, target).map(function(x) {
+      return { w: x.w, vi: x.vi, e: x.e, from: x.from };
+    });
+  }
+
+  function openGameIframe(gameId, sourceMode) {
     var g = GAMES.find(function(x) { return x.id === gameId; }) || GAMES[0];
-    var words = buildWordList(CG.lv, CG.m, CG.s, CG.mode);
     var lvName = (LEVELS.find(function(l) { return l.key === CG.lv; }) || {}).name || CG.lv;
-    var topicLabel = lvName + ' · B' + CG.m + '.' + CG.s + (CG.mode === 'sr' ? ' (Spaced Rep)' : '');
+    var todayWords = buildWordList(CG.lv, CG.m, CG.s, 'today');
+    var cumulWords = buildCumulativeSR(CG.lv, CG.m, CG.s);
+    var todayLabel = lvName + ' · B' + CG.m + '.' + CG.s;
+    var cumulLabel = lvName + ' · Từ đầu → B' + CG.m + '.' + CG.s + ' (' + cumulWords.length + ' từ SR)';
 
     var ov = document.createElement('div');
     ov.className = 'cg-ov';
@@ -163,28 +212,29 @@
           '<b>' + esc(g.name) + '</b>' +
         '</div>' +
         '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
-          '<button class="cg-btn ok" id="cg-inject">📥 Nạp từ ' + esc(topicLabel) + ' (' + words.length + ' từ)</button>' +
-          '<button class="cg-btn sun" id="cg-sample">✨ Dùng bộ mẫu của Game</button>' +
+          '<button class="cg-btn ok" id="cg-inject">📥 Từ buổi này (' + todayWords.length + ' từ)</button>' +
+          '<button class="cg-btn sun" id="cg-cumul">🧠 Từ đầu đến buổi này (' + cumulWords.length + ' từ SR)</button>' +
           '<button class="cg-btn warn" id="cg-close">✕ Đóng Game</button>' +
         '</div>' +
       '</div>' +
-      '<iframe id="cg-ifr" src="' + g.file + '?v=1" style="flex:1;width:100%;border:0;background:#0f172a" allow="autoplay; fullscreen"></iframe>';
+      '<iframe id="cg-ifr" src="' + g.file + '?v=3" style="flex:1;width:100%;border:0;background:#0f172a" allow="autoplay; fullscreen"></iframe>';
 
     document.body.appendChild(ov);
     var ifr = ov.querySelector('#cg-ifr');
-    function sendTopic() {
+    function sendTopic(mode) {
+      var list = mode === 'cumul' ? buildCumulativeSR(CG.lv, CG.m, CG.s) : todayWords;
+      var lbl = mode === 'cumul' ? (lvName + ' · Từ đầu → B' + CG.m + '.' + CG.s) : todayLabel;
       try {
-        ifr.contentWindow.postMessage({ type: 'LOAD_HANNAH_TOPIC', topicName: topicLabel, words: words }, '*');
+        ifr.contentWindow.postMessage({ type: 'LOAD_HANNAH_TOPIC', topicName: lbl, words: list }, '*');
       } catch (e) {}
     }
-    if (useLessonWords) {
-      ifr.addEventListener('load', function onLd() {
-        ifr.removeEventListener('load', onLd);
-        setTimeout(sendTopic, 120);
-      });
-    }
-    ov.querySelector('#cg-inject').onclick = sendTopic;
-    ov.querySelector('#cg-sample').onclick = function() { ifr.src = g.file + '?v=' + Date.now(); };
+    var initMode = sourceMode === 'cumul' ? 'cumul' : 'today';
+    ifr.addEventListener('load', function onLd() {
+      ifr.removeEventListener('load', onLd);
+      setTimeout(function() { sendTopic(initMode); }, 140);
+    });
+    ov.querySelector('#cg-inject').onclick = function() { sendTopic('today'); };
+    ov.querySelector('#cg-cumul').onclick = function() { sendTopic('cumul'); };
     ov.querySelector('#cg-close').onclick = function() { ov.remove(); };
   }
 
@@ -288,7 +338,7 @@
     host.innerHTML = '<div id="cg-root">' +
       '<div class="cg-hero">' +
         '<div class="row between" style="flex-wrap:wrap;gap:10px">' +
-          '<div><h2 style="margin:0">🎮 Classroom Games (5 Game Chuẩn Mẫu)</h2><div class="muted small">Chọn chơi ngay bằng bộ đề mẫu của Game hoặc nạp tự động từ vựng buổi học đang dạy!</div></div>' +
+          '<div><h2 style="margin:0">🎮 Classroom Games (5 Game Chuẩn Mẫu)</h2><div class="muted small">Chọn chơi theo từ vựng của buổi học hôm nay hoặc ôn tập 20–30 từ từ đầu đến buổi này theo Spaced Repetition!</div></div>' +
           '<div class="cg-mode">' +
             '<button data-cgm="today" class="' + (CG.mode === 'today' ? 'on' : '') + '">⚡ Ôn bài hôm nay</button>' +
             '<button data-cgm="sr" class="' + (CG.mode === 'sr' ? 'on' : '') + '">🧠 Ôn Spaced Repetition</button>' +
@@ -328,8 +378,8 @@
             '<div class="cg-card-bd">' +
               '<div class="muted small">' + esc(g.desc) + '</div>' +
               '<div class="cg-play-row">' +
-                '<button class="cg-play" data-cgplay="' + g.id + '" data-les="1">▶ Từ buổi này</button>' +
-                '<button class="cg-play alt" data-cgplay="' + g.id + '" data-les="0">✨ Bộ mẫu</button>' +
+                '<button class="cg-play" data-cgplay="' + g.id + '" data-les="today">▶ Từ buổi này</button>' +
+                '<button class="cg-play alt" data-cgplay="' + g.id + '" data-les="cumul">🧠 Từ đầu đến buổi này</button>' +
               '</div>' +
             '</div>' +
           '</div>';
@@ -343,7 +393,7 @@
     host.querySelector('#cg-ses').onchange = function() { CG.s = +this.value; CG.customWords = null; renderMain(host); };
     host.querySelectorAll('[data-cgsay]').forEach(function(c) { c.onclick = function() { say(c.dataset.cgsay); }; });
     host.querySelectorAll('[data-cgplay]').forEach(function(b) {
-      b.onclick = function() { openGameIframe(b.dataset.cgplay, b.dataset.les === '1'); };
+      b.onclick = function() { openGameIframe(b.dataset.cgplay, b.dataset.les); };
     });
     host.querySelector('#cg-wheel').onclick = openWheelOverlay;
     host.querySelector('#cg-editw').onclick = function() {
