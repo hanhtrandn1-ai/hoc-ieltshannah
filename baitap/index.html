@@ -2358,23 +2358,25 @@ function renderKidsGamesHub(box){
           '<button class="btn" id="kg5" style="background:#6366f1;border-color:#4f46e5">'+(gs.g5Sec!=null?'Chơi lại Roblox 3D':'Bắt đầu Roblox 3D →')+'</button></div>'+
       '</div>'+sumHtml+'</div>';
     function openKidsGameOverlay(file, wordList, topicLbl, onDoneCb){
+      var prevOv=document.body.style.overflow, prevTa=document.body.style.touchAction;
+      document.body.style.overflow='hidden'; document.body.style.touchAction='none';
       var ov=document.createElement('div');
-      ov.style.cssText='position:fixed;inset:0;z-index:9999;background:#0f172a;display:flex;flex-direction:column';
-      ov.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 14px;background:#1e293b;color:#fff"><b>🎮 '+esc(topicLbl)+'</b><button class="btn sm" id="kg-ov-x" style="background:#ef4444;color:#fff;border:0">✕ Thoát</button></div><iframe src="'+file+'?v=1" style="flex:1;width:100%;border:0" allow="camera; microphone; autoplay; fullscreen"></iframe>';
+      ov.style.cssText='position:fixed;inset:0;width:100vw;height:100dvh;z-index:9999;background:#0f172a;display:flex;flex-direction:column;overflow:hidden;touch-action:none;overscroll-behavior:none';
+      ov.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;padding:6px 12px;background:#1e293b;color:#fff;flex-shrink:0"><b style="font-size:14px">🎮 '+esc(topicLbl)+'</b><button class="btn sm" id="kg-ov-x" style="background:#ef4444;color:#fff;border:0">✕ Thoát</button></div><iframe src="'+file+'?v=3" style="flex:1;width:100%;height:100%;border:0;touch-action:none" allow="camera; microphone; autoplay; fullscreen"></iframe>';
       document.body.appendChild(ov);
       var ifr=ov.querySelector('iframe');
+      function closeOv(){ window.removeEventListener('message', onMsg); document.body.style.overflow=prevOv; document.body.style.touchAction=prevTa; if(ov.parentNode) ov.remove(); }
       function onMsg(ev){
         if(ev.data && ev.data.type==='HANNAH_GAME_DONE'){
-          window.removeEventListener('message', onMsg);
           if(onDoneCb) onDoneCb(ev.data);
-          setTimeout(function(){ if(ov.parentNode) ov.remove(); }, 1200);
+          setTimeout(closeOv, 1200);
         }
       }
       window.addEventListener('message', onMsg);
       ifr.addEventListener('load', function(){
         try{ ifr.contentWindow.postMessage({ type:'LOAD_HANNAH_TOPIC', topicName:topicLbl, words:wordList }, '*'); }catch(e){}
       });
-      ov.querySelector('#kg-ov-x').onclick=function(){ window.removeEventListener('message', onMsg); ov.remove(); };
+      ov.querySelector('#kg-ov-x').onclick=closeOv;
     }
     $('#kg1').onclick=function(){ kidsGameVocab(cards, scene, function(sec){
       var st=getKidsGameState(); st.g1Sec=sec; saveKidsGameState(st);
@@ -3233,36 +3235,34 @@ function renderSmfWorkspace(){
     $('#smfGoWork',main).onclick=function(){ SMF_VIEW='work'; renderSmfWorkspace(); };
     return;
   }
-  if(SMF_VIEW==='g0'){
-    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:85vh"><iframe id="smf-g0-ifr" src="./games/worm-hunt.html?v=3" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
-    var ifr0=$('#smf-g0-ifr',main);
-    ifr0.addEventListener('load', function(){
+  function launchSmfGameModal(file, title){
+    var prevOv=document.body.style.overflow, prevTa=document.body.style.touchAction;
+    document.body.style.overflow='hidden'; document.body.style.touchAction='none';
+    var ov=document.createElement('div');
+    ov.style.cssText='position:fixed;inset:0;width:100vw;height:100dvh;z-index:9999;background:#0f172a;display:flex;flex-direction:column;overflow:hidden;touch-action:none;overscroll-behavior:none';
+    ov.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;padding:6px 12px;background:#1e293b;color:#fff;flex-shrink:0"><b style="font-size:14px">'+esc(title)+'</b><button class="btn sm" id="smf-ov-x" style="background:#ef4444;color:#fff;border:0">✕ Thoát</button></div><iframe src="'+file+'?v=4" style="flex:1;width:100%;height:100%;border:0;touch-action:none" allow="autoplay; fullscreen"></iframe>';
+    document.body.appendChild(ov);
+    var ifr=ov.querySelector('iframe');
+    ifr.addEventListener('load', function(){
       var wList=(parsed.vocab||[]).map(function(v){ return {w:String(v.en||v.w||v||'').trim(), vi:v.vi||'', e:v.e||''}; }).filter(function(x){ return x.w && x.w!=='[object Object]'; });
-      if(wList.length>=2){ try{ ifr0.contentWindow.postMessage({ type:'LOAD_HANNAH_TOPIC', topicName:a.title, words:wList }, '*'); }catch(e){} }
+      if(wList.length>=2){ try{ ifr.contentWindow.postMessage({ type:'LOAD_HANNAH_TOPIC', topicName:a.title, words:wList }, '*'); }catch(e){} }
     });
+    ov.querySelector('#smf-ov-x').onclick=function(){ document.body.style.overflow=prevOv; document.body.style.touchAction=prevTa; ov.remove(); };
+  }
+  if(SMF_VIEW==='g0'||SMF_VIEW==='g4'||SMF_VIEW==='g5'){
+    var gmMeta={
+      g0:{ f:'./games/worm-hunt.html', t:'🐛 Giun Săn Mồi · '+a.title, d:'Điều khiển chú giun săn đúng từ vựng của buổi học!' },
+      g4:{ f:'./games/hero-vs-zombies.html', t:'⚔️ Đại Chiến Từ Vựng · '+a.title, d:'Bảo vệ khu vườn bằng cách chọn đúng từ vựng!' },
+      g5:{ f:'./games/roblox-viewfinder.html', t:'📷 Roblox Viewfinder 3D · '+a.title, d:'Khám phá bản đồ 3D và chụp ảnh đúng mục tiêu!' }
+    }[SMF_VIEW];
+    main.innerHTML='<div class="card" style="text-align:center;padding:24px"><h3 style="margin-top:0">'+esc(gmMeta.t)+'</h3><p class="muted">'+esc(gmMeta.d)+'</p><button class="btn lg" id="smf-open-fs">🎮 Mở Cửa Sổ Chơi Toàn Màn Hình →</button></div>';
+    $('#smf-open-fs',main).onclick=function(){ launchSmfGameModal(gmMeta.f, gmMeta.t); };
+    launchSmfGameModal(gmMeta.f, gmMeta.t);
     return;
   }
   if(SMF_VIEW==='g1'){ mountSmfBubbleGame(parsed.vocab, main); return; }
   if(SMF_VIEW==='g2'){ mountSmfMatchGame(parsed.vocab, main); return; }
   if(SMF_VIEW==='g3'){ mountSmfBridgeGame(parsed.sentences, main); return; }
-  if(SMF_VIEW==='g4'){
-    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:85vh"><iframe id="smf-g4-ifr" src="./games/hero-vs-zombies.html?v=3" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
-    var ifr=$('#smf-g4-ifr',main);
-    ifr.addEventListener('load', function(){
-      var wList=(parsed.vocab||[]).map(function(v){ return {w:String(v.en||v.w||v||'').trim(), vi:v.vi||'', e:v.e||''}; }).filter(function(x){ return x.w && x.w!=='[object Object]'; });
-      if(wList.length>=2){ try{ ifr.contentWindow.postMessage({ type:'LOAD_HANNAH_TOPIC', topicName:a.title, words:wList }, '*'); }catch(e){} }
-    });
-    return;
-  }
-  if(SMF_VIEW==='g5'){
-    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:85vh"><iframe id="smf-g5-ifr" src="./games/roblox-viewfinder.html?v=2" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
-    var ifr5=$('#smf-g5-ifr',main);
-    ifr5.addEventListener('load', function(){
-      var wList=(parsed.vocab||[]).map(function(v){ return {w:String(v.en||v.w||v||'').trim(), vi:v.vi||'', e:v.e||''}; }).filter(function(x){ return x.w && x.w!=='[object Object]'; });
-      if(wList.length>=2){ try{ ifr5.contentWindow.postMessage({ type:'LOAD_HANNAH_TOPIC', topicName:a.title, words:wList }, '*'); }catch(e){} }
-    });
-    return;
-  }
   // 1.3 Làm bài: giữ giao diện làm bài cũ, phần 1 chỉ ghi âm câu trả lời
   var wHtml='<h2 style="margin-top:0">'+esc(a.title)+'</h2>'+
     '<div class="chips" style="margin:6px 0 12px">'+(a.dueDate?'<span class="chip">⏰ Hạn '+fmtDue(a.dueDate)+'</span>':'')+
