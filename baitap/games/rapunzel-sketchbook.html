@@ -3,507 +3,747 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Rapunzel's Sketchbook — Classroom Vocabulary Game</title>
+<title>Rapunzel's Sketchbook</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;font-family:'Segoe UI',system-ui,sans-serif;background:#131129;color:#fff;overflow:hidden;user-select:none}
-.sky{
-  position:fixed;inset:0;z-index:0;overflow:hidden;
-  background:radial-gradient(ellipse at bottom,#2e1f5e 0%,#161336 55%,#0b0a1f 100%);
-}
-.lantern{
-  position:absolute;bottom:-60px;width:22px;height:30px;border-radius:6px 6px 4px 4px;
-  background:radial-gradient(circle at 50% 60%,#fef08a,#f97316 80%);
-  box-shadow:0 0 18px 4px rgba(251,191,36,.65);opacity:.85;
-  animation:floatUp linear infinite;pointer-events:none;
-}
-@keyframes floatUp{0%{transform:translateY(0) translateX(0);opacity:0}15%{opacity:.85}85%{opacity:.8}100%{transform:translateY(-115vh) translateX(24px);opacity:0}}
+  *{box-sizing:border-box;margin:0;padding:0;user-select:none}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:linear-gradient(180deg,#171e46 0%,#282c64 68%,#181d40 100%);color:#fff;height:100vh;overflow:hidden;display:flex;flex-direction:column;position:relative}
+  #sky-cv{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:0}
+  .castle{position:fixed;right:0;bottom:0;width:300px;height:240px;pointer-events:none;z-index:1;opacity:.38}
 
-.app{position:relative;z-index:2;width:100vw;height:100vh;display:flex;flex-direction:column;justify-content:space-between;padding:10px 16px}
-.topbar{
-  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;
-  background:rgba(22,19,54,.82);border:1.5px solid rgba(253,224,71,.35);border-radius:16px;padding:8px 14px;
-  backdrop-filter:blur(6px);
-}
-.grp{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.pill{
-  border:1px solid rgba(253,224,71,.35);background:rgba(255,255,255,.1);color:#fef3c7;
-  padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:700;cursor:pointer;transition:.15s;
-}
-.pill:hover{background:rgba(255,255,255,.2)}
-.pill.on{background:#f59e0b;color:#1e1b4b;border-color:#fde047}
-.badge{background:#4c1d95;border:1px solid #c4b5fd;padding:5px 12px;border-radius:999px;font-weight:800;font-size:13px}
+  /* Top Navigation Bar */
+  .topbar{position:relative;z-index:10;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 18px}
+  .top-left,.top-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .g-pill{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;backdrop-filter:blur(8px);transition:.15s;display:inline-flex;align-items:center;gap:6px}
+  .g-pill:hover{background:rgba(255,255,255,.24)}
+  .g-pill.on{background:rgba(245,158,11,.28);border-color:#fbbf24;color:#fef3c7}
+  .g-badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:800}
 
-.scorebar{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:6px}
-.tchip{
-  display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);padding:4px 11px;
-  border-radius:12px;font-size:13px;font-weight:800;border:2px solid transparent;cursor:pointer;
-}
-.tchip.on{border-color:#fde047;background:rgba(250,204,21,.22)}
+  /* Main 16:9 Sketchbook Frame */
+  .stage{position:relative;z-index:5;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:6px 24px}
+  .book-wrap{position:relative;width:min(88vw,calc((100vh - 165px) * 16 / 9));aspect-ratio:16/9;max-width:960px}
+  .book{position:relative;width:100%;height:100%;background:radial-gradient(circle at center,#fbf8ef 55%,#f3ebd3 100%);border:2px solid #eab308;border-radius:24px;box-shadow:0 24px 65px rgba(0,0,0,.55),0 0 36px rgba(250,204,21,.22);overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .corner-star{position:absolute;width:18px;height:18px;color:#eab308;font-size:16px;line-height:1;pointer-events:none;z-index:6}
+  .cs-tl{top:10px;left:12px}.cs-tr{top:10px;right:12px}.cs-bl{bottom:10px;left:12px}.cs-br{bottom:10px;right:12px}
 
-.center-wrap{
-  flex:1;display:flex;align-items:center;justify-content:center;position:relative;min-height:0;padding:8px 0;
-}
-.sketch-stage{
-  position:relative;display:flex;align-items:center;justify-content:center;
-  width:min(700px,86vw);height:min(410px,56vh);
-}
-.princess{
-  position:absolute;left:-105px;bottom:-10px;width:135px;z-index:5;pointer-events:none;
-  filter:drop-shadow(0 8px 18px rgba(0,0,0,.5));
-}
-@media(max-width:860px){.princess{display:none}}
-.chameleon{
-  position:absolute;right:-16px;top:-22px;width:76px;z-index:6;pointer-events:none;
-  filter:drop-shadow(0 4px 8px rgba(0,0,0,.4));
-}
-.book{
-  width:100%;height:100%;background:#fffdf5;border:5px solid #e5c158;border-radius:22px;
-  box-shadow:0 20px 60px rgba(0,0,0,.55), inset 0 0 36px rgba(245,158,11,.12);
-  position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;
-}
-.corner-star{position:absolute;color:#d97706;font-size:18px;opacity:.7}
-.corner-star.tl{top:8px;left:12px} .corner-star.tr{top:8px;right:12px}
-.corner-star.bl{bottom:8px;left:12px} .corner-star.br{bottom:8px;right:12px}
-#sketch-svg{width:88%;height:74%;max-height:280px}
-.reveal-bar{
-  min-height:54px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:6px;
-}
-.word-pill{
-  background:linear-gradient(135deg,#7c3aed,#db2777);color:#fff;padding:7px 20px;border-radius:999px;
-  font-size:26px;font-weight:900;letter-spacing:1px;box-shadow:0 4px 14px rgba(124,58,237,.4);
-}
-.controls{
-  display:flex;flex-direction:column;align-items:center;gap:6px;
-}
-.btn{
-  border:0;border-radius:12px;padding:9px 16px;font-weight:800;font-size:14px;cursor:pointer;
-  transition:.15s;display:inline-flex;align-items:center;gap:6px;
-}
-.btn:hover{transform:translateY(-2px)}
-.btn-p{background:#8b5cf6;color:#fff} .btn-g{background:#10b981;color:#fff}
-.btn-y{background:#f59e0b;color:#1e1b4b} .btn-r{background:#ef4444;color:#fff}
-.btn-s{background:rgba(255,255,255,.15);color:#fff}
-.hints{font-size:12px;color:#cbd5e1;opacity:.85}
+  #sketch-cv{position:absolute;inset:0;width:100%;height:100%;z-index:2}
+  .color-layer{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 24px;opacity:0;pointer-events:none;transition:opacity .45s ease}
+  .color-layer.show{opacity:1;pointer-events:auto}
+  .color-art{width:54%;height:62%;display:flex;align-items:center;justify-content:center}
+  .color-art svg{width:100%;height:100%;max-height:290px;filter:drop-shadow(0 6px 14px rgba(15,23,42,.12))}
+  .word-row{margin-top:8px;display:flex;align-items:center;gap:12px}
+  .word-txt{font-size:clamp(28px,4vw,42px);font-weight:900;color:#0f172a;letter-spacing:.4px}
+  .spk-btn{width:40px;height:40px;border-radius:50%;border:0;background:#2563eb;color:#fff;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(37,99,235,.4)}
 
-.modal-bg{position:fixed;inset:0;z-index:50;background:rgba(11,10,31,.82);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:16px}
-.modal{background:#fff;color:#0f172a;border-radius:22px;max-width:720px;width:100%;max-height:88vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.6)}
-.modal-hd{padding:14px 20px;background:#faf5ff;border-bottom:1px solid #e9d5ff;display:flex;justify-content:space-between;align-items:center}
-.modal-bd{padding:18px 20px;overflow:auto;display:flex;flex-direction:column;gap:12px}
-.inp{padding:8px 11px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:14px;width:100%}
-.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  /* Rapunzel (Bottom-Left) & Pascal (Top-Right) */
+  .rapunzel{position:absolute;left:-46px;bottom:-18px;width:clamp(115px,15vw,168px);z-index:8;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45))}
+  .pascal{position:absolute;right:-24px;top:-26px;width:clamp(74px,9vw,104px);z-index:8;pointer-events:none;filter:drop-shadow(0 6px 14px rgba(0,0,0,.4))}
+
+  /* Bottom Control Bar */
+  .botbar{position:relative;z-index:10;display:flex;flex-direction:column;align-items:center;gap:6px;padding:6px 16px 12px}
+  .ctrl-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .c-pill{border:0;border-radius:999px;padding:10px 20px;font-size:14px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;box-shadow:0 6px 18px rgba(0,0,0,.28);transition:.15s}
+  .c-pill:active{transform:scale(.97)}
+  .c-frost{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px)}
+  .c-blue{background:#2563eb;color:#fff}
+  .c-gold{background:#f59e0b;color:#fff}
+  .hint-cap{font-size:12px;color:#fde68a;opacity:.85;text-align:center}
+
+  /* Start Modal & Deck Editor */
+  .modal-ov{position:fixed;inset:0;z-index:50;background:rgba(15,20,48,.82);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:16px}
+  .start-card{position:relative;background:#fcf8ee;color:#1e293b;border-radius:24px;max-width:540px;width:100%;padding:28px 28px 24px;text-align:center;box-shadow:0 24px 70px rgba(0,0,0,.6);border:3px solid #eab308;outline:4px solid #fcf8ee;outline-offset:-10px}
+  .start-card .sc-star{position:absolute;color:#eab308;font-size:14px}
+  .tangled-logo{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:26px;font-weight:900;color:#d97706;margin-bottom:2px}
+  .studio-lbl{font-size:11px;font-weight:800;letter-spacing:1.6px;color:#7c3aed;margin-bottom:10px}
+  .mint-pill{display:inline-block;background:#d1fae5;color:#065f46;padding:5px 14px;border-radius:999px;font-size:13px;font-weight:800;margin-bottom:10px}
+  .start-title{font-size:29px;font-weight:900;color:#0f172a;margin-bottom:8px}
+  .start-sub{font-size:14px;color:#475569;line-height:1.5;margin-bottom:20px}
+  .start-actions{display:flex;flex-wrap:wrap;gap:9px;justify-content:center}
+  .btn-amber{background:#f59e0b;color:#fff;border:0;border-radius:999px;padding:11px 24px;font-size:15px;font-weight:900;cursor:pointer;box-shadow:0 6px 18px rgba(245,158,11,.4)}
+  .btn-cream{background:#f1ead8;color:#334155;border:1px solid #d6c8a6;border-radius:999px;padding:10px 15px;font-size:13px;font-weight:700;cursor:pointer}
+
+  .edit-card{background:#fcf8ee;color:#0f172a;border:2px solid #eab308;border-radius:20px;max-width:580px;width:100%;max-height:86vh;display:flex;flex-direction:column;padding:20px;gap:12px}
+  .edit-list{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px}
+  .edit-row{display:grid;grid-template-columns:1fr 62px 1.2fr auto;gap:8px;align-items:center;background:#f1ead8;padding:8px;border-radius:10px}
+  .edit-inp{background:#fff;border:1px solid #cbd5e1;color:#0f172a;padding:7px 10px;border-radius:8px;font-size:13px;width:100%}
+  .hidden{display:none !important}
+  @media(max-width:700px){.rapunzel{left:-16px;width:85px}.pascal{right:-10px;width:62px}}
 </style>
 </head>
 <body>
-<div class="sky" id="sky"></div>
+<canvas id="sky-cv"></canvas>
+<svg class="castle" viewBox="0 0 260 220" fill="#0d112b">
+  <path d="M20 220 L20 140 L45 140 L45 100 L60 70 L75 100 L75 140 L105 140 L105 85 L125 38 L145 85 L145 140 L180 140 L180 110 L195 82 L210 110 L210 140 L240 140 L240 220 Z"/>
+</svg>
 
-<div class="app">
-  <div>
-    <div class="topbar">
-      <div class="grp">
-        <button class="pill" id="btn-home">🏠 Home</button>
-        <span class="badge" id="hud-topic">Musical Instruments</span>
-        <span class="badge" id="hud-prog" style="background:#be185d">1 / 12</span>
-      </div>
-      <div class="grp" id="hud-speeds">
-        <button class="pill" data-spd="1.8">Slow</button>
-        <button class="pill on" data-spd="1.0">Normal</button>
-        <button class="pill" data-spd="0.55">Fast</button>
-        <button class="pill" data-spd="0.28">Turbo</button>
-      </div>
-      <div class="grp">
-        <button class="pill on" id="hud-music">🎵 Music</button>
-        <button class="pill" id="hud-teams">👥 Teams</button>
-        <button class="pill" id="hud-topics">📚 Topics</button>
-        <button class="pill" id="hud-fs">⛶ Fullscreen</button>
-      </div>
-    </div>
-    <div class="scorebar" id="scorebar"></div>
+<header class="topbar">
+  <div class="top-left">
+    <button class="g-pill" id="btn-home">🏠 Home</button>
+    <span class="g-badge" id="tb-topic">Musical instruments</span>
+    <span class="g-badge" id="tb-count">1 / 12</span>
   </div>
+  <div class="top-right">
+    <button class="g-pill" id="btn-speed">Speed: Normal</button>
+    <button class="g-pill on" id="btn-fx">Effects: on</button>
+    <button class="g-pill" id="btn-music">🎵 Music</button>
+    <button class="g-pill" id="btn-deck">🎨 Bộ thẻ</button>
+    <button class="g-pill" id="btn-fs">⛶ Fullscreen</button>
+  </div>
+</header>
 
-  <div class="center-wrap">
-    <div class="sketch-stage">
-      <!-- Rapunzel-inspired Princess -->
-      <svg class="princess" viewBox="0 0 140 200">
-        <path d="M52,48 Q16,78 24,148 Q30,178 46,192 L62,190 Q46,144 58,86 Z" fill="#facc15" stroke="#ca8a04" stroke-width="2.5"/>
-        <path d="M52,90 L38,186 L92,186 L78,90 Z" fill="#a855f7" stroke="#6b21a8" stroke-width="2.5"/>
-        <circle cx="65" cy="54" r="22" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
-        <circle cx="66" cy="56" r="17" fill="#fed7aa"/>
-        <circle cx="60" cy="54" r="2.5" fill="#1e293b"/><circle cx="72" cy="54" r="2.5" fill="#1e293b"/>
-        <path d="M61,62 Q66,66 71,62" fill="none" stroke="#be123c" stroke-width="2" stroke-linecap="round"/>
-        <line x1="78" y1="102" x2="132" y2="76" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>
-        <circle cx="133" cy="75" r="7" fill="#fde047" opacity=".9"/>
-      </svg>
-
-      <!-- Cute Green Chameleon -->
-      <svg class="chameleon" viewBox="0 0 90 70">
-        <path d="M22,48 Q10,48 12,36 Q16,28 24,36" fill="none" stroke="#16a34a" stroke-width="6" stroke-linecap="round"/>
-        <ellipse cx="46" cy="40" rx="22" ry="14" fill="#22c55e" stroke="#15803d" stroke-width="2.5"/>
-        <circle cx="66" cy="34" r="11" fill="#4ade80" stroke="#15803d" stroke-width="2.5"/>
-        <circle cx="70" cy="32" r="4.5" fill="#fff"/><circle cx="71" cy="32" r="2" fill="#111"/>
-      </svg>
-
-      <div class="book">
-        <span class="corner-star tl">✦</span><span class="corner-star tr">✦</span>
-        <span class="corner-star bl">✦</span><span class="corner-star br">✦</span>
-        <svg id="sketch-svg" viewBox="0 0 240 160"></svg>
-        <div class="reveal-bar" id="reveal-bar">
-          <span style="color:#64748b;font-weight:700">✨ Watch the strokes &amp; guess the word!</span>
+<main class="stage">
+  <div class="book-wrap">
+    <div class="book" id="book">
+      <span class="corner-star cs-tl">✦</span><span class="corner-star cs-tr">✦</span>
+      <span class="corner-star cs-bl">✦</span><span class="corner-star cs-br">✦</span>
+      <canvas id="sketch-cv"></canvas>
+      <div class="color-layer" id="color-layer">
+        <div class="color-art" id="color-art"></div>
+        <div class="word-row">
+          <span class="word-txt" id="word-txt">flute</span>
+          <button class="spk-btn" id="btn-spk" title="Pronounce">🔊</button>
         </div>
       </div>
     </div>
-  </div>
 
-  <div class="controls">
-    <div class="grp">
-      <button class="btn btn-s" id="c-pause">⏸ Pause</button>
-      <button class="btn btn-p" id="c-redraw">🔄 Redraw</button>
-      <button class="btn btn-y" id="c-reveal">👁️ Reveal Answer</button>
-      <button class="btn btn-g" id="c-next">Next Word ▶</button>
+    <!-- Rapunzel (Bottom-Left) -->
+    <svg class="rapunzel" viewBox="0 0 180 210">
+      <!-- Swirling golden braid -->
+      <path d="M52 72 Q25 110 38 150 Q52 188 18 194 Q55 204 82 184 Q102 170 76 146" fill="none" stroke="#facc15" stroke-width="18" stroke-linecap="round"/>
+      <path d="M52 72 Q25 110 38 150 Q52 188 18 194 Q55 204 82 184" fill="none" stroke="#eab308" stroke-width="4" stroke-dasharray="6 8" stroke-linecap="round"/>
+      <!-- Flowers in hair -->
+      <circle cx="32" cy="134" r="5" fill="#f472b6"/><circle cx="42" cy="164" r="5" fill="#fde047"/><circle cx="64" cy="186" r="5" fill="#f9a8d4"/>
+      <!-- Purple dress -->
+      <path d="M60 112 L94 112 L106 184 L48 184 Z" fill="#9333ea" stroke="#581c87" stroke-width="3"/>
+      <path d="M62 84 L92 84 L94 114 L60 114 Z" fill="#c084fc" stroke="#581c87" stroke-width="3"/>
+      <!-- Puffed sleeves & raised arm -->
+      <circle cx="56" cy="90" r="10" fill="#f472b6" stroke="#581c87" stroke-width="2.5"/>
+      <circle cx="98" cy="90" r="10" fill="#f472b6" stroke="#581c87" stroke-width="2.5"/>
+      <path d="M104 86 Q128 74 140 58" stroke="#fed7aa" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <circle cx="142" cy="56" r="4" fill="#fde047"/>
+      <!-- Head & Hair -->
+      <circle cx="77" cy="58" r="21" fill="#fed7aa" stroke="#7c2d12" stroke-width="2.5"/>
+      <path d="M54 56 Q56 32 77 32 Q98 32 100 56 Q88 42 77 44 Q64 42 54 56 Z" fill="#facc15" stroke="#ca8a04" stroke-width="2.5"/>
+      <circle cx="70" cy="58" r="3" fill="#16a34a"/><circle cx="84" cy="58" r="3" fill="#16a34a"/>
+      <path d="M72 68 Q77 72 82 68" stroke="#be185d" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </svg>
+
+    <!-- Pascal (Top-Right) -->
+    <svg class="pascal" viewBox="0 0 120 110">
+      <path d="M72 78 Q96 86 98 66 Q98 54 88 58" fill="none" stroke="#22c55e" stroke-width="8" stroke-linecap="round"/>
+      <ellipse cx="56" cy="64" rx="26" ry="18" fill="#4ade80" stroke="#15803d" stroke-width="3"/>
+      <circle cx="38" cy="48" r="16" fill="#4ade80" stroke="#15803d" stroke-width="3"/>
+      <circle cx="30" cy="44" r="7" fill="#fff" stroke="#15803d" stroke-width="2.5"/>
+      <circle cx="44" cy="44" r="7" fill="#fff" stroke="#15803d" stroke-width="2.5"/>
+      <circle cx="29" cy="45" r="3.2" fill="#0f172a"/><circle cx="43" cy="45" r="3.2" fill="#0f172a"/>
+      <path d="M26 55 Q36 60 46 55" stroke="#15803d" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M40 80 L36 90 M66 80 L70 90" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+  </div>
+</main>
+
+<footer class="botbar">
+  <div class="ctrl-row">
+    <button class="c-pill c-frost" id="btn-pause">⏸ Pause</button>
+    <button class="c-pill c-frost" id="btn-redraw">🔄 Redraw</button>
+    <button class="c-pill c-blue" id="btn-reveal">✨ Reveal Answer</button>
+    <button class="c-pill c-gold" id="btn-next">Next Word ▶</button>
+  </div>
+  <div class="hint-cap">Phím tắt: Space (tạm dừng / tiếp tục) • Enter (hiện đáp án) • → (từ tiếp theo)</div>
+</footer>
+
+<!-- Start Overlay Modal -->
+<div class="modal-ov" id="start-modal">
+  <div class="start-card">
+    <span class="sc-star" style="top:16px;left:18px">✦</span>
+    <span class="sc-star" style="top:16px;right:18px">✦</span>
+    <span class="sc-star" style="bottom:16px;left:18px">✦</span>
+    <span class="sc-star" style="bottom:16px;right:18px">✦</span>
+    <div class="tangled-logo">🏮 Tangled</div>
+    <div class="studio-lbl">CORONA LANTERN STUDIO • 16:9</div>
+    <div class="mint-pill" id="start-deck-pill">🎵 Musical instruments • 12 cards</div>
+    <h1 class="start-title">Rapunzel's Sketchbook</h1>
+    <p class="start-sub">Watch the golden line sketch each mystery picture, then guess the English word before revealing the full color illustration!</p>
+    <div class="start-actions">
+      <button class="btn-amber" id="btn-start">▶ Start Game</button>
+      <button class="btn-cream" id="btn-smusic">🎵 Play music</button>
+      <button class="btn-cream" id="btn-sdeck">Bộ thẻ: 12 thẻ (16:9)</button>
+      <button class="btn-cream" id="btn-stune">🎶 Đổi nhạc</button>
     </div>
-    <div class="hints">Space: Pause/Resume · R: Redraw · Enter: Reveal · →: Next Word</div>
   </div>
 </div>
 
-<div id="modal-root"></div>
+<!-- Deck Editor Modal -->
+<div class="modal-ov hidden" id="edit-modal">
+  <div class="edit-card">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <b style="font-size:17px">🎨 Quản lý Bộ thẻ</b>
+      <button class="btn-cream" id="edit-close">✕ Đóng</button>
+    </div>
+    <div style="display:flex;gap:8px;align-items:center">
+      <span style="font-size:13px;font-weight:700">Chủ đề:</span>
+      <input class="edit-inp" id="edit-topic" value="Musical instruments">
+    </div>
+    <div class="edit-list" id="edit-list"></div>
+    <div style="display:flex;gap:8px;justify-content:space-between;padding-top:6px;border-top:1px solid #d6c8a6">
+      <button class="btn-cream" id="edit-add">+ Thêm thẻ</button>
+      <button class="btn-amber" style="padding:8px 18px;font-size:13.5px" id="edit-save">💾 Lưu &amp; Vẽ ngay</button>
+    </div>
+  </div>
+</div>
 
 <script>
-(function(){
-'use strict';
-const STORAGE_KEY = 'hannah_rapunzel_sketch_v1';
+(() => {
+  'use strict';
 
-// Spawn floating glowing lanterns
-const sky = document.getElementById('sky');
-for (let i = 0; i < 18; i++) {
-  const l = document.createElement('div');
-  l.className = 'lantern';
-  l.style.left = (Math.random() * 96) + '%';
-  l.style.animationDuration = (11 + Math.random() * 11) + 's';
-  l.style.animationDelay = (-Math.random() * 14) + 's';
-  l.style.transform = 'scale(' + (0.65 + Math.random() * 0.7) + ')';
-  sky.appendChild(l);
-}
-
-// 12 Musical Instruments with multi-part recognizable SVG strokes + color fills
-const INSTRUMENTS = [
-  { word: 'FLUTE', meaning: 'ống sáo', strokes: ['M30,80 L210,80','M30,72 L210,72 L210,88 L30,88 Z','M58,76 A4,4 0 1,0 58,84','M88,76 A4,4 0 1,0 88,84','M116,76 A4,4 0 1,0 116,84','M144,76 A4,4 0 1,0 144,84','M172,76 A4,4 0 1,0 172,84'], fill: '<rect x="30" y="72" width="180" height="16" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="3"/><circle cx="62" cy="80" r="4" fill="#334155"/><circle cx="92" cy="80" r="4" fill="#334155"/><circle cx="120" cy="80" r="4" fill="#334155"/><circle cx="148" cy="80" r="4" fill="#334155"/><circle cx="176" cy="80" r="4" fill="#334155"/>' },
-  { word: 'MARACAS', meaning: 'lục lạc', strokes: ['M70,40 A24,28 0 1,0 105,65 Z','M100,62 L130,115','M140,40 A24,28 0 1,0 175,65 Z','M170,62 L200,115'], fill: '<ellipse cx="84" cy="48" rx="22" ry="26" transform="rotate(-25 84 48)" fill="#f43f5e" stroke="#881337" stroke-width="3"/><line x1="98" y1="70" x2="126" y2="122" stroke="#f59e0b" stroke-width="8" stroke-linecap="round"/><ellipse cx="154" cy="48" rx="22" ry="26" transform="rotate(-25 154 48)" fill="#3b82f6" stroke="#1e3a8a" stroke-width="3"/><line x1="168" y1="70" x2="196" y2="122" stroke="#f59e0b" stroke-width="8" stroke-linecap="round"/>' },
-  { word: 'DRUM', meaning: 'cái trống', strokes: ['M60,55 A60,20 0 1,0 180,55 A60,20 0 1,0 60,55','M60,55 L60,115 A60,20 0 0,0 180,115 L180,55','M60,68 L90,118 L120,68 L150,118 L180,68','M45,25 L95,55','M195,25 L145,55'], fill: '<path d="M60,55 L60,115 A60,20 0 0,0 180,115 L180,55 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="3"/><ellipse cx="120" cy="55" rx="60" ry="20" fill="#fef3c7" stroke="#92400e" stroke-width="3"/><path d="M60,68 L90,118 L120,68 L150,118 L180,68" fill="none" stroke="#facc15" stroke-width="3"/><line x1="45" y1="25" x2="95" y2="55" stroke="#78350f" stroke-width="5" stroke-linecap="round"/><line x1="195" y1="25" x2="145" y2="55" stroke="#78350f" stroke-width="5" stroke-linecap="round"/>' },
-  { word: 'GUITAR', meaning: 'đàn ghi-ta', strokes: ['M120,18 L120,75','M110,18 L130,18 L128,34 L112,34 Z','M120,75 C90,75 88,100 100,112 C84,126 90,148 120,148 C150,148 156,126 140,112 C152,100 150,75 120,75 Z','M108,104 A12,12 0 1,0 132,104 A12,12 0 1,0 108,104'], fill: '<path d="M120,75 C90,75 88,100 100,112 C84,126 90,148 120,148 C150,148 156,126 140,112 C152,100 150,75 120,75 Z" fill="#d97706" stroke="#78350f" stroke-width="3"/><rect x="115" y="18" width="10" height="62" fill="#92400e"/><circle cx="120" cy="106" r="12" fill="#451a03" stroke="#fde68a" stroke-width="2.5"/><rect x="108" y="128" width="24" height="6" rx="2" fill="#451a03"/>' },
-  { word: 'PIANO', meaning: 'đàn dương cầm', strokes: ['M45,35 L195,35 L195,125 L45,125 Z','M45,80 L195,80','M70,80 L70,125','M95,80 L95,125','M120,80 L120,125','M145,80 L145,125','M170,80 L170,125','M64,80 L64,108 L76,108 L76,80','M114,80 L114,108 L126,108 L126,80','M164,80 L164,108 L176,108 L176,80'], fill: '<rect x="45" y="35" width="150" height="90" rx="6" fill="#1e293b" stroke="#0f172a" stroke-width="3"/><rect x="50" y="80" width="140" height="42" fill="#fff"/><path d="M75,80 L75,122 M100,80 L100,122 M125,80 L125,122 M150,80 L150,122 M175,80 L175,122" stroke="#cbd5e1" stroke-width="2"/><rect x="68" y="80" width="12" height="26" fill="#111827"/><rect x="118" y="80" width="12" height="26" fill="#111827"/><rect x="168" y="80" width="12" height="26" fill="#111827"/>' },
-  { word: 'VIOLIN', meaning: 'đàn vĩ cầm', strokes: ['M120,20 L120,76','M120,76 C96,76 96,100 105,110 C92,122 96,144 120,144 C144,144 148,122 135,110 C144,100 144,76 120,76 Z','M158,30 L175,140'], fill: '<path d="M120,76 C96,76 96,100 105,110 C92,122 96,144 120,144 C144,144 148,122 135,110 C144,100 144,76 120,76 Z" fill="#b45309" stroke="#78350f" stroke-width="3"/><rect x="116" y="20" width="8" height="60" fill="#451a03"/><line x1="158" y1="30" x2="175" y2="140" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>' },
-  { word: 'TRUMPET', meaning: 'kèn đồng', strokes: ['M40,80 L155,80 L195,50 L195,110 L155,80','M85,80 L85,105 L135,105 L135,80','M98,66 L98,80','M110,66 L110,80','M122,66 L122,80'], fill: '<path d="M40,76 L155,76 L195,48 L195,112 L155,84 L40,84 Z" fill="#facc15" stroke="#a16207" stroke-width="3"/><rect x="86" y="84" width="48" height="20" rx="6" fill="none" stroke="#ca8a04" stroke-width="6"/><rect x="96" y="64" width="6" height="14" fill="#eab308"/><rect x="108" y="64" width="6" height="14" fill="#eab308"/><rect x="120" y="64" width="6" height="14" fill="#eab308"/>' },
-  { word: 'SAXOPHONE', meaning: 'kèn saxophone', strokes: ['M75,30 L95,30 L115,120 C120,142 155,142 162,115 L178,90 L146,90','M102,55 L112,55','M106,72 L116,72','M110,89 L120,89'], fill: '<path d="M74,30 L96,30 L118,116 C122,136 148,136 154,114 L158,92 L178,86 L166,124 C156,150 112,150 104,120 L88,42 L74,36 Z" fill="#facc15" stroke="#a16207" stroke-width="3"/>' },
-  { word: 'XYLOPHONE', meaning: 'đàn phiến gỗ', strokes: ['M40,45 L62,45 L62,125 L40,125 Z','M68,50 L90,50 L90,120 L68,120 Z','M96,55 L118,55 L118,115 L96,115 Z','M124,60 L146,60 L146,110 L124,110 Z','M152,65 L174,65 L174,105 L152,105 Z','M180,70 L202,70 L202,100 L180,100 Z'], fill: '<rect x="40" y="45" width="22" height="80" rx="4" fill="#ef4444"/><rect x="68" y="50" width="22" height="70" rx="4" fill="#f97316"/><rect x="96" y="55" width="22" height="60" rx="4" fill="#facc15"/><rect x="124" y="60" width="22" height="50" rx="4" fill="#22c55e"/><rect x="152" y="65" width="22" height="40" rx="4" fill="#3b82f6"/><rect x="180" y="70" width="22" height="30" rx="4" fill="#8b5cf6"/>' },
-  { word: 'HARP', meaning: 'đàn hạc', strokes: ['M70,135 L170,135','M75,135 L75,28','M75,28 C120,24 140,56 170,54 C168,90 165,120 165,135','M95,32 L95,135','M115,36 L115,135','M135,44 L135,135','M155,52 L155,135'], fill: '<path d="M70,135 L170,135 L165,54 C135,54 115,24 75,28 Z" fill="none" stroke="#eab308" stroke-width="8" stroke-linejoin="round"/><line x1="95" y1="32" x2="95" y2="132" stroke="#94a3b8" stroke-width="2"/><line x1="115" y1="36" x2="115" y2="132" stroke="#94a3b8" stroke-width="2"/><line x1="135" y1="44" x2="135" y2="132" stroke="#94a3b8" stroke-width="2"/><line x1="155" y1="52" x2="155" y2="132" stroke="#94a3b8" stroke-width="2"/>' },
-  { word: 'TAMBOURINE', meaning: 'trống lục lạc', strokes: ['M120,30 A50,50 0 1,0 120,130 A50,50 0 1,0 120,30','M120,42 A38,38 0 1,0 120,118 A38,38 0 1,0 120,42','M120,24 A6,6 0 1,0 120,36','M168,74 A6,6 0 1,0 168,86','M72,74 A6,6 0 1,0 72,86','M120,124 A6,6 0 1,0 120,136'], fill: '<circle cx="120" cy="80" r="48" fill="#fef3c7" stroke="#d97706" stroke-width="10"/><circle cx="120" cy="30" r="6" fill="#cbd5e1" stroke="#475569" stroke-width="2"/><circle cx="170" cy="80" r="6" fill="#cbd5e1" stroke="#475569" stroke-width="2"/><circle cx="70" cy="80" r="6" fill="#cbd5e1" stroke="#475569" stroke-width="2"/><circle cx="120" cy="130" r="6" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>' },
-  { word: 'CELLO', meaning: 'đàn trung hồ cầm', strokes: ['M120,16 L120,66','M120,66 C88,66 86,96 98,108 C80,124 88,148 120,148 C152,148 160,124 142,108 C154,96 152,66 120,66 Z','M120,148 L120,158','M165,28 L182,142'], fill: '<path d="M120,66 C88,66 86,96 98,108 C80,124 88,148 120,148 C152,148 160,124 142,108 C154,96 152,66 120,66 Z" fill="#9a3412" stroke="#431407" stroke-width="3"/><rect x="116" y="16" width="8" height="54" fill="#451a03"/><line x1="120" y1="148" x2="120" y2="158" stroke="#475569" stroke-width="4"/><line x1="165" y1="28" x2="182" y2="142" stroke="#78350f" stroke-width="4"/>' }
-];
-
-// Procedural stroke generator for any custom word
-function proceduralCard(word, meaning, img) {
-  const up = String(word || '').toUpperCase().trim();
-  const found = INSTRUMENTS.find(x => x.word === up);
-  if (found) return { ...found, meaning: meaning || found.meaning, img: img || '' };
-  const seed = up.split('').reduce((a,c) => a + c.charCodeAt(0), 0);
-  const cx = 120, cy = 78;
-  const shapes = [
-    ['M60,40 L180,40 L180,120 L60,120 Z', 'M80,60 L160,60', 'M80,85 L160,85', 'M95,105 A25,15 0 0,0 145,105'],
-    ['M120,25 A50,50 0 1,0 120,125 A50,50 0 1,0 120,25', 'M95,62 A6,6 0 1,0 95,74', 'M145,62 A6,6 0 1,0 145,74', 'M95,95 Q120,115 145,95'],
-    ['M120,25 L175,125 L65,125 Z', 'M120,52 L145,105 L95,105 Z', 'M90,125 L90,142', 'M150,125 L150,142']
+  // 12 Musical Instruments with real SVG contour paths (640x360) + flat-shaded full-color SVG
+  const INSTRUMENTS = [
+    {
+      word: 'saxophone',
+      paths: [
+        'M 250 56 L 288 64 L 280 232 Q 278 292 332 292 Q 380 292 384 236 L 406 198 L 352 192 L 354 228 Q 352 260 328 260 Q 308 260 308 232 L 314 78',
+        'M 380 194 A 28 10 0 1 1 380 193.9'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><path d="M78 22 L106 28 L100 132 Q98 172 136 172 Q168 172 172 132 L188 106 L146 102 L148 128 Q146 150 132 150 Q118 150 118 130 L122 36" fill="#facc15" stroke="#1e293b" stroke-width="5" stroke-linejoin="round"/><ellipse cx="167" cy="104" rx="22" ry="8" fill="#fde047" stroke="#1e293b" stroke-width="4"/><circle cx="105" cy="70" r="5" fill="#fff" stroke="#1e293b" stroke-width="2.5"/><circle cx="104" cy="92" r="5" fill="#fff" stroke="#1e293b" stroke-width="2.5"/><circle cx="103" cy="114" r="5" fill="#fff" stroke="#1e293b" stroke-width="2.5"/></svg>`
+    },
+    {
+      word: 'flute',
+      paths: [
+        'M 150 226 L 460 114 L 468 134 L 158 246 Z',
+        'M 230 204 A 6 6 0 1 1 229.9 204 M 266 191 A 6 6 0 1 1 265.9 191 M 302 178 A 6 6 0 1 1 301.9 178 M 338 165 A 6 6 0 1 1 337.9 165',
+        'M 464 124 Q 486 142 478 164 M 478 164 L 468 206 M 478 164 L 488 208'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><polygon points="28,136 196,62 204,78 36,152" fill="#fbbf24" stroke="#1e293b" stroke-width="4.5" stroke-linejoin="round"/><circle cx="72" cy="126" r="4.5" fill="#1e293b"/><circle cx="94" cy="116" r="4.5" fill="#1e293b"/><circle cx="116" cy="106" r="4.5" fill="#1e293b"/><circle cx="138" cy="96" r="4.5" fill="#1e293b"/><circle cx="198" cy="84" r="8" fill="#ef4444" stroke="#1e293b" stroke-width="3"/><path d="M198 92 L190 132 M198 92 L206 132" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/></svg>`
+    },
+    {
+      word: 'maracas',
+      paths: [
+        'M 218 88 A 42 52 -20 1 1 217 89 M 248 184 L 278 268 L 296 260 L 266 176',
+        'M 392 88 A 42 52 20 1 1 391 89 M 362 184 L 332 268 L 314 260 L 344 176'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><g transform="rotate(-20 82 88)"><rect x="74" y="114" width="16" height="58" rx="6" fill="#d97706" stroke="#1e293b" stroke-width="4"/><ellipse cx="82" cy="76" rx="32" ry="42" fill="#ef4444" stroke="#1e293b" stroke-width="4.5"/><path d="M52 72 Q82 86 112 72" stroke="#facc15" stroke-width="8" fill="none"/><path d="M56 92 Q82 104 108 92" stroke="#4ade80" stroke-width="7" fill="none"/></g><g transform="rotate(20 158 88)"><rect x="150" y="114" width="16" height="58" rx="6" fill="#d97706" stroke="#1e293b" stroke-width="4"/><ellipse cx="158" cy="76" rx="32" ry="42" fill="#facc15" stroke="#1e293b" stroke-width="4.5"/><path d="M128 72 Q158 86 188 72" stroke="#ef4444" stroke-width="8" fill="none"/><path d="M132 92 Q158 104 184 92" stroke="#38bdf8" stroke-width="7" fill="none"/></g></svg>`
+    },
+    {
+      word: 'drum',
+      paths: [
+        'M 216 128 A 104 34 0 1 1 424 128 A 104 34 0 1 1 216 128',
+        'M 216 128 L 216 244 A 104 34 0 0 0 424 244 L 424 128',
+        'M 216 144 L 250 226 L 285 154 L 320 232 L 355 154 L 390 226 L 424 144',
+        'M 224 72 L 340 132 M 416 72 L 300 132'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><ellipse cx="120" cy="142" rx="72" ry="24" fill="#ef4444" stroke="#1e293b" stroke-width="4.5"/><rect x="48" y="80" width="144" height="62" fill="#22c55e" stroke="#1e293b" stroke-width="4.5"/><polyline points="48,92 78,134 108,92 138,134 168,92 192,130" fill="none" stroke="#facc15" stroke-width="6" stroke-linejoin="round"/><ellipse cx="120" cy="80" rx="72" ry="24" fill="#fef3c7" stroke="#ef4444" stroke-width="8"/><line x1="56" y1="36" x2="136" y2="82" stroke="#b45309" stroke-width="6" stroke-linecap="round"/><line x1="184" y1="36" x2="104" y2="82" stroke="#b45309" stroke-width="6" stroke-linecap="round"/></svg>`
+    },
+    {
+      word: 'piano',
+      paths: [
+        'M 190 92 L 450 92 L 450 264 L 190 264 Z',
+        'M 190 176 L 450 176 M 242 176 L 242 264 M 294 176 L 294 264 M 346 176 L 346 264 M 398 176 L 398 264',
+        'M 228 176 L 228 228 L 254 228 L 254 176 M 280 176 L 280 228 L 306 228 L 306 176 M 332 176 L 332 228 L 358 228 L 358 176'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><rect x="30" y="34" width="180" height="132" rx="10" fill="#1e293b" stroke="#0f172a" stroke-width="4"/><rect x="42" y="96" width="156" height="60" fill="#fff" stroke="#0f172a" stroke-width="3"/><line x1="68" y1="96" x2="68" y2="156" stroke="#94a3b8" stroke-width="2"/><line x1="94" y1="96" x2="94" y2="156" stroke="#94a3b8" stroke-width="2"/><line x1="120" y1="96" x2="120" y2="156" stroke="#94a3b8" stroke-width="2"/><line x1="146" y1="96" x2="146" y2="156" stroke="#94a3b8" stroke-width="2"/><line x1="172" y1="96" x2="172" y2="156" stroke="#94a3b8" stroke-width="2"/><rect x="60" y="96" width="16" height="36" fill="#0f172a"/><rect x="86" y="96" width="16" height="36" fill="#0f172a"/><rect x="138" y="96" width="16" height="36" fill="#0f172a"/><rect x="164" y="96" width="16" height="36" fill="#0f172a"/></svg>`
+    },
+    {
+      word: 'guitar',
+      paths: [
+        'M 278 138 Q 222 142 222 184 Q 222 212 246 222 Q 212 238 216 280 Q 220 318 320 318 Q 420 318 424 280 Q 428 238 394 222 Q 418 212 418 184 Q 418 142 362 138 Z',
+        'M 304 138 L 304 46 L 336 46 L 336 138',
+        'M 320 198 A 26 26 0 1 1 319.9 198'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><path d="M98 74 Q64 78 64 104 Q64 120 80 128 Q54 140 58 164 Q62 186 120 186 Q178 186 182 164 Q186 140 160 128 Q176 120 176 104 Q176 78 142 74 Z" fill="#ea580c" stroke="#1e293b" stroke-width="4.5"/><rect x="108" y="18" width="24" height="62" fill="#78350f" stroke="#1e293b" stroke-width="4"/><circle cx="120" cy="116" r="18" fill="#451a03" stroke="#fde047" stroke-width="3"/><rect x="104" y="152" width="32" height="10" rx="3" fill="#1e293b"/></svg>`
+    },
+    {
+      word: 'violin',
+      paths: [
+        'M 294 126 Q 248 130 250 168 Q 268 186 254 206 Q 238 228 248 268 Q 260 296 320 296 Q 380 296 392 268 Q 402 228 386 206 Q 372 186 390 168 Q 392 130 346 126 Z',
+        'M 310 126 L 310 52 L 330 52 L 330 126',
+        'M 284 188 Q 274 204 284 220 M 356 188 Q 366 204 356 220'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><path d="M102 68 Q72 72 74 98 Q88 110 76 124 Q64 140 72 166 Q82 184 120 184 Q158 184 168 166 Q176 140 164 124 Q152 110 166 98 Q168 72 138 68 Z" fill="#b45309" stroke="#1e293b" stroke-width="4.5"/><rect x="112" y="20" width="16" height="54" fill="#451a03" stroke="#1e293b" stroke-width="3.5"/><path d="M96 112 Q88 124 96 136 M144 112 Q152 124 144 136" stroke="#1e293b" stroke-width="3.5" fill="none"/><polygon points="110,174 130,174 124,148 116,148" fill="#1e293b"/></svg>`
+    },
+    {
+      word: 'trumpet',
+      paths: [
+        'M 164 168 L 380 168 L 468 124 L 468 232 L 380 188 L 164 188 Z',
+        'M 250 188 Q 250 226 300 226 L 340 226 Q 368 226 368 188',
+        'M 282 138 L 282 168 M 306 138 L 306 168 M 330 138 L 330 168'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><polygon points="34,94 144,94 198,66 198,136 144,108 34,108" fill="#facc15" stroke="#1e293b" stroke-width="4.5" stroke-linejoin="round"/><path d="M78 108 Q78 134 112 134 L132 134 Q150 134 150 108" fill="none" stroke="#eab308" stroke-width="8"/><path d="M78 108 Q78 134 112 134 L132 134 Q150 134 150 108" fill="none" stroke="#1e293b" stroke-width="3"/><rect x="98" y="72" width="8" height="22" fill="#fde047" stroke="#1e293b" stroke-width="3"/><rect x="114" y="72" width="8" height="22" fill="#fde047" stroke="#1e293b" stroke-width="3"/><rect x="130" y="72" width="8" height="22" fill="#fde047" stroke="#1e293b" stroke-width="3"/></svg>`
+    },
+    {
+      word: 'harp',
+      paths: [
+        'M 226 280 L 226 74 Q 280 54 334 94 Q 374 124 416 102 L 368 280 Z',
+        'M 254 96 L 254 274 M 282 96 L 282 274 M 310 104 L 310 274 M 338 118 L 338 274 M 366 122 L 366 274'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><path d="M62 172 L62 34 Q102 20 138 48 Q166 70 192 54 L158 172 Z" fill="none" stroke="#d97706" stroke-width="12" stroke-linejoin="round"/><path d="M62 172 L62 34 Q102 20 138 48 Q166 70 192 54 L158 172 Z" fill="none" stroke="#1e293b" stroke-width="4" stroke-linejoin="round"/><line x1="82" y1="44" x2="82" y2="168" stroke="#94a3b8" stroke-width="2.5"/><line x1="100" y1="44" x2="100" y2="168" stroke="#94a3b8" stroke-width="2.5"/><line x1="118" y1="52" x2="118" y2="168" stroke="#94a3b8" stroke-width="2.5"/><line x1="136" y1="62" x2="136" y2="168" stroke="#94a3b8" stroke-width="2.5"/><line x1="154" y1="68" x2="154" y2="168" stroke="#94a3b8" stroke-width="2.5"/></svg>`
+    },
+    {
+      word: 'xylophone',
+      paths: [
+        'M 164 132 L 476 164 L 476 236 L 164 268 Z',
+        'M 182 114 L 210 114 L 210 278 L 182 278 Z M 228 122 L 256 122 L 256 270 L 228 270 Z M 274 130 L 302 130 L 302 262 L 274 262 Z M 320 138 L 348 138 L 348 254 L 320 254 Z M 366 146 L 394 146 L 394 246 L 366 246 Z M 412 154 L 440 154 L 440 238 L 412 238 Z'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><rect x="26" y="42" width="22" height="118" rx="6" fill="#ef4444" stroke="#1e293b" stroke-width="3.5"/><rect x="56" y="48" width="22" height="106" rx="6" fill="#f97316" stroke="#1e293b" stroke-width="3.5"/><rect x="86" y="54" width="22" height="94" rx="6" fill="#facc15" stroke="#1e293b" stroke-width="3.5"/><rect x="116" y="60" width="22" height="82" rx="6" fill="#22c55e" stroke="#1e293b" stroke-width="3.5"/><rect x="146" y="66" width="22" height="70" rx="6" fill="#3b82f6" stroke="#1e293b" stroke-width="3.5"/><rect x="176" y="72" width="22" height="58" rx="6" fill="#a855f7" stroke="#1e293b" stroke-width="3.5"/></svg>`
+    },
+    {
+      word: 'tambourine',
+      paths: [
+        'M 320 74 A 110 110 0 1 1 319.9 74',
+        'M 320 96 A 88 88 0 1 1 319.9 96',
+        'M 244 102 A 12 12 0 1 1 243.9 102 M 396 102 A 12 12 0 1 1 395.9 102 M 214 184 A 12 12 0 1 1 213.9 184 M 426 184 A 12 12 0 1 1 425.9 184'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><circle cx="120" cy="100" r="70" fill="#d97706" stroke="#1e293b" stroke-width="5"/><circle cx="120" cy="100" r="54" fill="#fef3c7" stroke="#1e293b" stroke-width="4"/><circle cx="62" cy="64" r="10" fill="#cbd5e1" stroke="#1e293b" stroke-width="3"/><circle cx="178" cy="64" r="10" fill="#cbd5e1" stroke="#1e293b" stroke-width="3"/><circle cx="52" cy="112" r="10" fill="#cbd5e1" stroke="#1e293b" stroke-width="3"/><circle cx="188" cy="112" r="10" fill="#cbd5e1" stroke="#1e293b" stroke-width="3"/><circle cx="120" cy="30" r="10" fill="#cbd5e1" stroke="#1e293b" stroke-width="3"/></svg>`
+    },
+    {
+      word: 'accordion',
+      paths: [
+        'M 184 96 L 244 96 L 244 264 L 184 264 Z',
+        'M 396 96 L 456 96 L 456 264 L 396 264 Z',
+        'M 244 104 L 274 90 L 304 104 L 334 90 L 364 104 L 396 90 M 244 256 L 274 270 L 304 256 L 334 270 L 364 256 L 396 270',
+        'M 274 90 L 274 270 M 304 104 L 304 256 M 334 90 L 334 270 M 364 104 L 364 256'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><rect x="34" y="40" width="38" height="120" rx="6" fill="#ef4444" stroke="#1e293b" stroke-width="4"/><rect x="168" y="40" width="38" height="120" rx="6" fill="#ef4444" stroke="#1e293b" stroke-width="4"/><polygon points="72,46 92,38 112,46 132,38 152,46 168,38 168,162 152,154 132,162 112,154 92,162 72,154" fill="#f8fafc" stroke="#1e293b" stroke-width="3.5"/><line x1="92" y1="38" x2="92" y2="162" stroke="#1e293b" stroke-width="3"/><line x1="112" y1="46" x2="112" y2="154" stroke="#1e293b" stroke-width="3"/><line x1="132" y1="38" x2="132" y2="162" stroke="#1e293b" stroke-width="3"/><line x1="152" y1="46" x2="152" y2="154" stroke="#1e293b" stroke-width="3"/></svg>`
+    }
   ];
-  const st = shapes[seed % shapes.length];
-  const emojis = [[/DOG/i,'🐶'],[/CAT/i,'🐱'],[/SUN/i,'☀️'],[/APPLE/i,'🍎'],[/CAR/i,'🚗'],[/BUS/i,'🚌'],[/FISH/i,'🐟'],[/BIRD/i,'🐦'],[/FLOWER/i,'🌸'],[/STAR/i,'⭐'],[/BOOK/i,'📖'],[/HOUSE/i,'🏠']];
-  let em = '';
-  for (const [re, ico] of emojis) if (re.test(up)) { em = ico; break; }
-  const fill = em
-    ? '<text x="120" y="102" text-anchor="middle" font-size="88">' + em + '</text>'
-    : '<rect x="55" y="34" width="130" height="92" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/><text x="120" y="92" text-anchor="middle" font-size="40" font-weight="900" fill="#5b21b6">' + esc(up.slice(0,3)) + '</text>';
-  return { word: up, meaning: meaning || '', img: img || '', strokes: st, fill };
-}
 
-let state = {
-  topics: [{ id: 'instruments', name: 'Musical Instruments', cards: INSTRUMENTS }],
-  activeTopicId: 'instruments',
-  speed: 1.0,
-  music: false,
-  idx: 0,
-  paused: false,
-  revealed: false,
-  teams: [{ name: 'Team 1', color: '#ef4444', score: 0 }, { name: 'Team 2', color: '#3b82f6', score: 0 }],
-  pointsStep: 10,
-  turn: 0,
-  modalOpen: false
-};
+  // Contour + Color SVG for lesson words (insects, animals, etc.) so Rapunzel sketches real outlines!
+  const EXTRA_ART = {
+    cockroach: {
+      paths: [
+        'M 320 96 Q 272 104 272 184 Q 272 268 320 278 Q 368 268 368 184 Q 368 104 320 96 Z',
+        'M 294 96 Q 260 52 224 44 M 346 96 Q 380 52 416 44',
+        'M 274 140 L 222 126 M 272 182 L 214 184 M 276 226 L 224 252',
+        'M 366 140 L 418 126 M 368 182 L 426 184 M 364 226 L 416 252'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><text x="120" y="138" text-anchor="middle" font-size="116">🪳</text></svg>`
+    },
+    ladybug: {
+      paths: [
+        'M 320 88 A 74 78 0 1 1 319.9 88',
+        'M 320 118 L 320 244 M 274 116 Q 320 128 366 116',
+        'M 284 156 A 12 12 0 1 1 283.9 156 M 356 156 A 12 12 0 1 1 355.9 156 M 292 206 A 10 10 0 1 1 291.9 206 M 348 206 A 10 10 0 1 1 347.9 206'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><text x="120" y="138" text-anchor="middle" font-size="116">🐞</text></svg>`
+    },
+    caterpillar: {
+      paths: [
+        'M 180 206 A 32 32 0 1 1 179.9 206 M 242 192 A 30 30 0 1 1 241.9 192 M 302 184 A 30 30 0 1 1 301.9 184 M 362 192 A 30 30 0 1 1 361.9 192 M 422 206 A 28 28 0 1 1 421.9 206',
+        'M 164 150 Q 150 122 138 118 M 192 146 Q 198 118 210 116'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><text x="120" y="138" text-anchor="middle" font-size="116">🐛</text></svg>`
+    },
+    dragonfly: {
+      paths: [
+        'M 320 92 L 320 280 M 320 82 A 16 14 0 1 1 319.9 82',
+        'M 314 134 Q 210 94 188 124 Q 210 156 314 146 M 326 134 Q 430 94 452 124 Q 430 156 326 146',
+        'M 314 156 Q 216 164 204 190 Q 228 208 314 170 M 326 156 Q 424 164 436 190 Q 412 208 326 170'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><text x="120" y="138" text-anchor="middle" font-size="116">🪲</text></svg>`
+    },
+    snail: {
+      paths: [
+        'M 210 238 Q 270 246 370 242 Q 424 238 432 202 Q 418 192 406 206',
+        'M 294 238 A 66 66 0 1 1 364 176 Q 364 136 322 136 Q 290 136 290 168 Q 290 192 314 192',
+        'M 418 196 L 434 164 M 404 196 L 408 164'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><text x="120" y="138" text-anchor="middle" font-size="116">🐌</text></svg>`
+    },
+    mosquito: {
+      paths: [
+        'M 240 168 L 360 168 M 360 168 L 418 160 M 298 168 Q 250 100 220 120 Q 248 158 298 168',
+        'M 290 168 L 250 238 M 320 168 L 320 246 M 348 168 L 392 238'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><text x="120" y="138" text-anchor="middle" font-size="116">🦟</text></svg>`
+    },
+    cicada: {
+      paths: [
+        'M 320 96 Q 276 112 276 190 Q 276 258 320 274 Q 364 258 364 190 Q 364 112 320 96 Z',
+        'M 284 146 Q 230 196 254 258 Q 282 246 296 196 M 356 146 Q 410 196 386 258 Q 358 246 344 196'
+      ],
+      svg: `<svg viewBox="0 0 240 200"><text x="120" y="138" text-anchor="middle" font-size="116">🦗</text></svg>`
+    }
+  };
 
-try {
-  const s = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
-  if (s && s.topics && s.topics.length) {
-    state.topics = s.topics;
-    state.activeTopicId = s.activeTopicId || s.topics[0].id;
-    if (s.teams && s.teams.length >= 2) state.teams = s.teams.map(t => ({ ...t, score: 0 }));
-    if (s.pointsStep) state.pointsStep = s.pointsStep;
+  function makeFallbackCard(word, emoji) {
+    const key = String(word || '').toLowerCase().trim();
+    const found = INSTRUMENTS.find(x => x.word === key);
+    if (found) return found;
+    if (EXTRA_ART[key]) return { word, paths: EXTRA_ART[key].paths, svg: EXTRA_ART[key].svg };
+    const em = (emoji && emoji !== '🌟') ? emoji : '✨';
+    // Procedural geometric contour paths (star + frame + waves) so custom words draw cleanly
+    const paths = [
+      'M 320 76 L 348 138 L 416 146 L 366 192 L 378 260 L 320 226 L 262 260 L 274 192 L 224 146 L 292 138 Z',
+      'M 210 180 A 110 110 0 1 1 209.9 180'
+    ];
+    const svg = `<svg viewBox="0 0 240 200"><circle cx="120" cy="100" r="76" fill="#fef3c7" stroke="#f59e0b" stroke-width="5"/><text x="120" y="132" text-anchor="middle" font-size="104">${em}</text></svg>`;
+    return { word, paths, svg };
   }
-} catch (e) {}
 
-function savePersist() {
-  try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ topics: state.topics, activeTopicId: state.activeTopicId, teams: state.teams, pointsStep: state.pointsStep })); } catch (e) {}
-}
+  function esc(s) { return String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
-function activeTopic() { return state.topics.find(t => t.id === state.activeTopicId) || state.topics[0]; }
-function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
-function speak(w) { try { if (window.speechSynthesis) { window.speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(w); u.lang = 'en-US'; u.rate = 0.92; window.speechSynthesis.speak(u); } } catch (e) {} }
+  const SPEEDS = [
+    { name: 'Normal', dur: 4.8 },
+    { name: 'Fast', dur: 2.6 },
+    { name: 'Slow', dur: 7.5 }
+  ];
+  const TUNES = [
+    [523.25, 659.25, 783.99, 1046.5, 783.99, 659.25],
+    [440, 523.25, 659.25, 880, 659.25, 523.25],
+    [392, 493.88, 587.33, 783.99, 587.33, 493.88]
+  ];
 
-let AC = null, musicTimer = null;
-function chime(freq) {
-  try {
+  const state = {
+    topic: 'Musical instruments',
+    cards: INSTRUMENTS.slice(),
+    idx: 0,
+    speedIdx: 0,
+    effects: true,
+    music: false,
+    tuneIdx: 0,
+    paused: false,
+    revealed: false,
+    progress: 0, // 0..1
+    sparkBursts: [],
+    trailDust: []
+  };
+
+  let AC = null, musicTimer = null, tuneStep = 0;
+  function ensureAC() {
     AC = AC || new (window.AudioContext || window.webkitAudioContext)();
     if (AC.state === 'suspended') AC.resume();
-    const o = AC.createOscillator(), g = AC.createGain(), now = AC.currentTime;
-    o.type = 'sine'; o.frequency.value = freq; o.connect(g); g.connect(AC.destination);
-    g.gain.setValueAtTime(0.08, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
-    o.start(now); o.stop(now + 0.3);
-  } catch (e) {}
-}
-function toggleMusic() {
-  state.music = !state.music;
-  document.getElementById('hud-music').classList.toggle('on', state.music);
-  if (musicTimer) { clearInterval(musicTimer); musicTimer = null; }
-  if (state.music) {
-    const notes = [523, 659, 784, 659, 587, 698, 880, 784];
-    let ni = 0;
-    musicTimer = setInterval(() => { chime(notes[ni++ % notes.length]); }, 650);
   }
-}
+  function harpChime() {
+    if (!state.effects) return;
+    try {
+      ensureAC();
+      const notes = [523.25, 659.25, 783.99, 1046.5];
+      notes.forEach((f, i) => {
+        const t = AC.currentTime + i * 0.06, o = AC.createOscillator(), g = AC.createGain();
+        o.type = 'sine'; o.frequency.value = f;
+        g.gain.setValueAtTime(0.11, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.35);
+        o.connect(g); g.connect(AC.destination);
+        o.start(t); o.stop(t + 0.36);
+      });
+    } catch (e) {}
+  }
+  function toggleMusic(force) {
+    state.music = typeof force === 'boolean' ? force : !state.music;
+    document.getElementById('btn-music').classList.toggle('on', state.music);
+    document.getElementById('btn-smusic').textContent = state.music ? '🔇 Mute music' : '🎵 Play music';
+    if (musicTimer) { clearInterval(musicTimer); musicTimer = null; }
+    if (state.music) {
+      musicTimer = setInterval(() => {
+        try {
+          ensureAC();
+          const arr = TUNES[state.tuneIdx];
+          const f = arr[tuneStep++ % arr.length], t = AC.currentTime;
+          const o = AC.createOscillator(), g = AC.createGain();
+          o.type = 'sine'; o.frequency.value = f;
+          g.gain.setValueAtTime(0.05, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.45);
+          o.connect(g); g.connect(AC.destination);
+          o.start(t); o.stop(t + 0.46);
+        } catch (e) {}
+      }, 520);
+    }
+  }
 
-let rafId = null;
-function startSketch() {
-  if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
-  const topic = activeTopic();
-  const card = topic.cards[state.idx % topic.cards.length];
-  if (!card) return;
-  state.paused = false; state.revealed = false;
-  document.getElementById('c-pause').textContent = '⏸ Pause';
-  document.getElementById('hud-topic').textContent = topic.name;
-  document.getElementById('hud-prog').textContent = (state.idx + 1) + ' / ' + topic.cards.length;
-  document.getElementById('reveal-bar').innerHTML = '<span style="color:#64748b;font-weight:700">✨ Watch the strokes &amp; guess the word!</span>';
+  function speak(word) {
+    if (!word) return;
+    try {
+      if (window.speechSynthesis) {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(word);
+        u.lang = 'en-US'; u.rate = 0.92;
+        window.speechSynthesis.speak(u);
+      }
+    } catch (e) {}
+  }
 
-  const svg = document.getElementById('sketch-svg');
-  const strokes = card.strokes || proceduralCard(card.word).strokes;
-  svg.innerHTML = strokes.map((d, i) => '<path id="skp_' + i + '" d="' + d + '" fill="none" stroke="#4c1d95" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>').join('') +
-    '<circle id="sk-spark" r="6" fill="#facc15" stroke="#f97316" stroke-width="2" opacity="0"/>';
+  // Sky lanterns background
+  const skyCv = document.getElementById('sky-cv');
+  const sCtx = skyCv.getContext('2d');
+  const lanterns = Array.from({ length: 42 }, () => ({
+    x: Math.random(), y: Math.random(),
+    s: 0.4 + Math.random() * 0.9,
+    vy: 0.012 + Math.random() * 0.022,
+    sway: Math.random() * Math.PI * 2
+  }));
 
-  const paths = strokes.map((_, i) => document.getElementById('skp_' + i));
-  const lens = paths.map(p => p.getTotalLength());
-  paths.forEach((p, i) => { p.style.strokeDasharray = lens[i]; p.style.strokeDashoffset = lens[i]; });
+  // Sketchbook progressive path sampler
+  const skCv = document.getElementById('sketch-cv');
+  const kCtx = skCv.getContext('2d');
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const measSvg = document.createElementNS(svgNS, 'svg');
+  measSvg.style.position = 'fixed'; measSvg.style.left = '-9999px';
+  document.body.appendChild(measSvg);
 
-  const spark = document.getElementById('sk-spark');
-  let cur = 0, progress = 0, lastT = performance.now();
+  let sampledStrokes = []; // array of arrays of {x,y} in 640x360 space
+  let totalPoints = 0;
 
-  function tick(now) {
-    const dt = (now - lastT) / 1000; lastT = now;
-    if (!state.paused && !state.revealed && cur < paths.length) {
-      const dur = Math.max(0.15, (lens[cur] / 220) * state.speed);
-      progress += dt / dur;
-      if (progress >= 1) {
-        paths[cur].style.strokeDashoffset = 0;
-        cur++; progress = 0;
-      } else {
-        paths[cur].style.strokeDashoffset = lens[cur] * (1 - progress);
-        const pt = paths[cur].getPointAtLength(lens[cur] * progress);
-        spark.setAttribute('cx', pt.x); spark.setAttribute('cy', pt.y); spark.setAttribute('opacity', '1');
+  function compilePaths(paths) {
+    measSvg.innerHTML = '';
+    sampledStrokes = [];
+    totalPoints = 0;
+    for (const d of paths) {
+      const p = document.createElementNS(svgNS, 'path');
+      p.setAttribute('d', d);
+      measSvg.appendChild(p);
+      const len = p.getTotalLength();
+      const steps = Math.max(24, Math.round(len / 3));
+      const pts = [];
+      for (let i = 0; i <= steps; i++) {
+        const pt = p.getPointAtLength((i / steps) * len);
+        pts.push({ x: pt.x, y: pt.y });
+      }
+      sampledStrokes.push(pts);
+      totalPoints += pts.length;
+    }
+  }
+
+  function resizeSketch() {
+    const r = document.getElementById('book').getBoundingClientRect();
+    skCv.width = Math.max(320, Math.round(r.width));
+    skCv.height = Math.max(180, Math.round(r.height));
+    skyCv.width = window.innerWidth;
+    skyCv.height = window.innerHeight;
+  }
+  window.addEventListener('resize', resizeSketch);
+
+  function loadCard() {
+    const card = state.cards[state.idx] || INSTRUMENTS[0];
+    state.revealed = false;
+    state.paused = false;
+    state.progress = 0;
+    state.trailDust = [];
+    document.getElementById('btn-pause').textContent = '⏸ Pause';
+    document.getElementById('color-layer').classList.remove('show');
+    document.getElementById('color-art').innerHTML = card.svg;
+    document.getElementById('word-txt').textContent = card.word;
+    document.getElementById('tb-topic').textContent = state.topic;
+    document.getElementById('tb-count').textContent = `${state.idx + 1} / ${state.cards.length}`;
+    compilePaths(card.paths);
+    resizeSketch();
+  }
+
+  function revealAnswer() {
+    const card = state.cards[state.idx];
+    if (!card) return;
+    state.progress = 1;
+    state.revealed = true;
+    document.getElementById('color-layer').classList.add('show');
+    if (state.effects) {
+      for (let i = 0; i < 36; i++) {
+        const a = Math.random() * Math.PI * 2, sp = 60 + Math.random() * 190;
+        state.sparkBursts.push({
+          x: skCv.width / 2, y: skCv.height / 2,
+          vx: Math.cos(a) * sp, vy: Math.sin(a) * sp,
+          life: 1, r: 2 + Math.random() * 4
+        });
       }
     }
-    if (cur >= paths.length || state.revealed) {
-      spark.setAttribute('opacity', '0');
-      rafId = null;
-      return;
+    harpChime();
+    speak(card.word);
+  }
+
+  let lastTs = performance.now();
+  function tick(now) {
+    const dt = Math.min(0.05, (now - lastTs) / 1000);
+    lastTs = now;
+
+    // 1. Sky lanterns
+    const sw = skyCv.width, sh = skyCv.height;
+    sCtx.clearRect(0, 0, sw, sh);
+    for (const L of lanterns) {
+      L.y -= L.vy * dt;
+      L.sway += dt * 1.4;
+      if (L.y < -0.08) { L.y = 1.08; L.x = Math.random(); }
+      const lx = L.x * sw + Math.sin(L.sway) * 14;
+      const ly = L.y * sh;
+      const rw = 11 * L.s, rh = 15 * L.s;
+      const g = sCtx.createRadialGradient(lx, ly, 1, lx, ly, rw * 2.4);
+      g.addColorStop(0, 'rgba(253,224,71,0.55)');
+      g.addColorStop(1, 'rgba(251,146,60,0)');
+      sCtx.fillStyle = g;
+      sCtx.beginPath(); sCtx.arc(lx, ly, rw * 2.4, 0, Math.PI * 2); sCtx.fill();
+      sCtx.fillStyle = '#fb923c';
+      sCtx.beginPath(); sCtx.roundRect(lx - rw / 2, ly - rh / 2, rw, rh, 3); sCtx.fill();
+      sCtx.fillStyle = '#fef08a';
+      sCtx.fillRect(lx - rw * 0.25, ly + rh * 0.1, rw * 0.5, rh * 0.35);
     }
-    rafId = requestAnimationFrame(tick);
+
+    // 2. Sketchbook progressive drawing
+    if (!state.paused && !state.revealed && state.progress < 1) {
+      state.progress = Math.min(1, state.progress + dt / SPEEDS[state.speedIdx].dur);
+    }
+
+    const kw = skCv.width, kh = skCv.height;
+    const sx = kw / 640, sy = kh / 360;
+    kCtx.clearRect(0, 0, kw, kh);
+
+    if (!state.revealed) {
+      let remaining = Math.floor(state.progress * totalPoints);
+      let tip = null;
+
+      kCtx.save();
+      kCtx.strokeStyle = '#1f2430';
+      kCtx.lineWidth = Math.max(2.5, 2.8 * sx);
+      kCtx.lineCap = 'round';
+      kCtx.lineJoin = 'round';
+
+      for (const pts of sampledStrokes) {
+        if (remaining <= 0) break;
+        const take = Math.min(pts.length, remaining);
+        remaining -= take;
+        if (take > 1) {
+          kCtx.beginPath();
+          kCtx.moveTo(pts[0].x * sx, pts[0].y * sy);
+          for (let i = 1; i < take; i++) kCtx.lineTo(pts[i].x * sx, pts[i].y * sy);
+          kCtx.stroke();
+        }
+        tip = { x: pts[take - 1].x * sx, y: pts[take - 1].y * sy };
+      }
+      kCtx.restore();
+
+      // Glowing Golden Drawing Tip (Magic Nib)
+      if (tip && state.progress < 0.995) {
+        const nibG = kCtx.createRadialGradient(tip.x, tip.y, 2, tip.x, tip.y, 24);
+        nibG.addColorStop(0, '#facc15');
+        nibG.addColorStop(0.45, 'rgba(251,191,36,0.55)');
+        nibG.addColorStop(1, 'rgba(251,191,36,0)');
+        kCtx.fillStyle = nibG;
+        kCtx.beginPath(); kCtx.arc(tip.x, tip.y, 24, 0, Math.PI * 2); kCtx.fill();
+        kCtx.fillStyle = '#fffbeb';
+        kCtx.beginPath(); kCtx.arc(tip.x, tip.y, 4, 0, Math.PI * 2); kCtx.fill();
+
+        if (state.effects && Math.random() < 0.55) {
+          state.trailDust.push({
+            x: tip.x + (Math.random() - 0.5) * 8,
+            y: tip.y + (Math.random() - 0.5) * 8,
+            vy: -15 - Math.random() * 25,
+            life: 1, r: 1.5 + Math.random() * 2.5
+          });
+        }
+      }
+    }
+
+    // Golden sparkle dust & reveal bursts
+    for (let i = state.trailDust.length - 1; i >= 0; i--) {
+      const p = state.trailDust[i];
+      p.y += p.vy * dt; p.life -= dt * 1.8;
+      if (p.life <= 0) { state.trailDust.splice(i, 1); continue; }
+      kCtx.fillStyle = `rgba(250,204,21,${p.life})`;
+      kCtx.beginPath(); kCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2); kCtx.fill();
+    }
+    for (let i = state.sparkBursts.length - 1; i >= 0; i--) {
+      const p = state.sparkBursts[i];
+      p.x += p.vx * dt; p.y += p.vy * dt; p.life -= dt * 1.4;
+      if (p.life <= 0) { state.sparkBursts.splice(i, 1); continue; }
+      kCtx.fillStyle = `rgba(245,158,11,${p.life})`;
+      kCtx.beginPath(); kCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2); kCtx.fill();
+    }
+
+    requestAnimationFrame(tick);
   }
-  rafId = requestAnimationFrame(tick);
-  renderScorebar();
-}
 
-function revealAnswer() {
-  if (state.revealed) return;
-  state.revealed = true;
-  if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
-  const topic = activeTopic();
-  const card = topic.cards[state.idx % topic.cards.length];
-  const svg = document.getElementById('sketch-svg');
-  if (card.img) {
-    svg.innerHTML = '<image href="' + esc(card.img) + '" x="20" y="5" width="200" height="150" preserveAspectRatio="xMidYMid meet"/>';
-  } else {
-    svg.innerHTML = card.fill || proceduralCard(card.word).fill;
-  }
-  chime(880); speak(card.word);
-  document.getElementById('reveal-bar').innerHTML =
-    '<span class="word-pill">' + esc(card.word) + '</span>' +
-    (card.meaning ? '<span style="color:#475569;font-weight:700">(' + esc(card.meaning) + ')</span>' : '') +
-    '<button class="btn btn-p" id="rv-spk" style="padding:7px 12px">🔊</button>' +
-    state.teams.map((t, i) => '<button class="btn" data-aw="' + i + '" style="background:' + t.color + ';color:#fff;padding:7px 12px">+' + state.pointsStep + ' ' + esc(t.name) + '</button>').join('');
-  document.getElementById('rv-spk').onclick = () => speak(card.word);
-  document.querySelectorAll('[data-aw]').forEach(b => b.onclick = () => {
-    const i = +b.dataset.aw; state.teams[i].score += state.pointsStep; state.turn = (i + 1) % state.teams.length;
-    chime(1046); renderScorebar();
-  });
-}
+  document.getElementById('btn-start').onclick = () => {
+    document.getElementById('start-modal').classList.add('hidden');
+    loadCard();
+  };
+  document.getElementById('btn-home').onclick = () => {
+    state.paused = true;
+    document.getElementById('start-modal').classList.remove('hidden');
+  };
+  document.getElementById('btn-smusic').onclick = () => toggleMusic();
+  document.getElementById('btn-music').onclick = () => toggleMusic();
+  document.getElementById('btn-stune').onclick = () => {
+    state.tuneIdx = (state.tuneIdx + 1) % TUNES.length;
+    if (!state.music) toggleMusic(true);
+  };
+  document.getElementById('btn-speed').onclick = function() {
+    state.speedIdx = (state.speedIdx + 1) % SPEEDS.length;
+    this.textContent = `Speed: ${SPEEDS[state.speedIdx].name}`;
+  };
+  document.getElementById('btn-fx').onclick = function() {
+    state.effects = !state.effects;
+    this.classList.toggle('on', state.effects);
+    this.textContent = `Effects: ${state.effects ? 'on' : 'off'}`;
+  };
+  document.getElementById('btn-fs').onclick = () => {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+    else document.exitFullscreen().catch(() => {});
+  };
+  document.getElementById('btn-pause').onclick = function() {
+    state.paused = !state.paused;
+    this.textContent = state.paused ? '▶ Resume' : '⏸ Pause';
+  };
+  document.getElementById('btn-redraw').onclick = loadCard;
+  document.getElementById('btn-reveal').onclick = revealAnswer;
+  document.getElementById('btn-spk').onclick = () => speak((state.cards[state.idx] || {}).word);
+  document.getElementById('btn-next').onclick = () => { state.idx = (state.idx + 1) % state.cards.length; loadCard(); };
 
-function renderScorebar() {
-  document.getElementById('scorebar').innerHTML = state.teams.map((t, i) =>
-    '<div class="tchip' + (state.turn === i ? ' on' : '') + '" data-ti="' + i + '"><span style="width:10px;height:10px;border-radius:50%;background:' + t.color + '"></span>' + esc(t.name) + ': <b style="color:#fde047">' + t.score + '</b></div>'
-  ).join('');
-  document.querySelectorAll('[data-ti]').forEach(el => el.onclick = () => { state.turn = +el.dataset.ti; renderScorebar(); });
-}
-
-function nextWord() {
-  const topic = activeTopic();
-  if (state.idx + 1 >= topic.cards.length) {
-    showStandingsModal();
-    state.idx = 0;
-  } else {
-    state.idx++;
-  }
-  startSketch();
-}
-
-function showStartModal() {
-  state.modalOpen = true;
-  const topic = activeTopic(), root = document.getElementById('modal-root');
-  root.innerHTML = '<div class="modal-bg"><div class="modal" style="max-width:520px;text-align:center">' +
-    '<div class="modal-bd" style="padding:28px">' +
-      '<h1 style="color:#6d28d9;font-size:32px">🎨 Rapunzel\'s Sketchbook</h1>' +
-      '<p style="color:#475569">' + esc(topic.name) + ' · <b>' + topic.cards.length + '</b> cards</p>' +
-      '<p style="color:#64748b;font-size:14px">Watch the glowing brush draw line by line, guess the word before full reveal, and earn points for your team!</p>' +
-      '<div class="row" style="justify-content:center;margin:10px 0">' +
-        '<button class="btn btn-p" id="sm-topics">📚 Topics &amp; Words</button>' +
-        '<button class="btn btn-s" style="background:#e2e8f0;color:#0f172a" id="sm-teams">👥 Teams &amp; Score</button>' +
-      '</div>' +
-      '<button class="btn btn-g" id="sm-go" style="justify-content:center;font-size:18px;padding:13px 28px">✨ Start Game</button>' +
-    '</div>' +
-  '</div></div>';
-  document.getElementById('sm-go').onclick = () => { state.modalOpen = false; root.innerHTML = ''; startSketch(); };
-  document.getElementById('sm-topics').onclick = () => { root.innerHTML = ''; openTopicsModal(); };
-  document.getElementById('sm-teams').onclick = () => { root.innerHTML = ''; openTeamsModal(); };
-}
-
-function showStandingsModal() {
-  state.modalOpen = true;
-  const ranked = state.teams.slice().sort((a,b) => b.score - a.score);
-  const root = document.getElementById('modal-root');
-  root.innerHTML = '<div class="modal-bg"><div class="modal" style="max-width:460px">' +
-    '<div class="modal-hd"><b>🏆 Final Standings</b><button class="btn btn-r" id="fs-cls" style="padding:5px 10px">Close</button></div>' +
-    '<div class="modal-bd">' +
-      ranked.map((t,i) => '<div class="row" style="justify-content:space-between;background:#f8fafc;padding:10px 14px;border-radius:12px"><b>' + (i===0?'🥇 ':i===1?'🥈 ':'🏅 ') + esc(t.name) + '</b><b>' + t.score + ' pts</b></div>').join('') +
-    '</div></div></div>';
-  document.getElementById('fs-cls').onclick = () => { state.modalOpen = false; root.innerHTML = ''; };
-}
-
-function openTopicsModal() {
-  state.modalOpen = true;
-  const root = document.getElementById('modal-root');
-  function draw() {
-    const topic = activeTopic();
-    root.innerHTML = '<div class="modal-bg"><div class="modal">' +
-      '<div class="modal-hd"><b>📚 Topics &amp; Words Manager</b><button class="btn btn-r" id="tm-x" style="padding:5px 12px">✕ Close</button></div>' +
-      '<div class="modal-bd">' +
-        '<div class="row">' +
-          '<select id="tp-sel" class="inp" style="flex:1">' + state.topics.map(t => '<option value="' + esc(t.id) + '"' + (t.id === topic.id ? ' selected' : '') + '>' + esc(t.name) + ' (' + t.cards.length + ')</option>').join('') + '</select>' +
-          '<button class="btn btn-p" id="tp-new">+ New Topic</button>' +
-          (topic.id !== 'instruments' ? '<button class="btn btn-r" id="tp-del">Delete</button>' : '') +
-        '</div>' +
-        '<div class="row"><button class="btn btn-y" id="tp-shuf">🔀 Shuffle</button><button class="btn btn-g" id="tp-bulk">📥 Bulk Add Words</button></div>' +
-        '<div class="row"><input id="tp-w" class="inp" placeholder="Word" style="flex:1"><input id="tp-m" class="inp" placeholder="Meaning (optional)" style="flex:1"><button class="btn btn-p" id="tp-add">+ Add</button></div>' +
-        '<div style="display:grid;gap:6px">' +
-          topic.cards.map((c,i) => '<div class="row" style="justify-content:space-between;background:#f8fafc;padding:6px 10px;border-radius:10px"><span><b>' + esc(c.word) + '</b>' + (c.meaning?' ('+esc(c.meaning)+')':'') + '</span><button class="btn btn-r" data-dw="' + i + '" style="padding:4px 9px;font-size:12px">Delete</button></div>').join('') +
-        '</div>' +
-      '</div></div></div>';
-    document.getElementById('tm-x').onclick = () => { state.modalOpen = false; root.innerHTML = ''; startSketch(); };
-    document.getElementById('tp-sel').onchange = e => { state.activeTopicId = e.target.value; state.idx = 0; savePersist(); draw(); };
-    document.getElementById('tp-new').onclick = () => {
-      const n = prompt('New Topic Name:'); if (!n || !n.trim()) return;
-      const id = 'tp_' + Date.now();
-      state.topics.push({ id, name: n.trim(), cards: [proceduralCard('APPLE', 'táo')] });
-      state.activeTopicId = id; state.idx = 0; savePersist(); draw();
-    };
-    const dBtn = document.getElementById('tp-del');
-    if (dBtn) dBtn.onclick = () => { state.topics = state.topics.filter(t => t.id !== topic.id); state.activeTopicId = state.topics[0].id; state.idx = 0; savePersist(); draw(); };
-    document.getElementById('tp-shuf').onclick = () => { topic.cards.sort(() => Math.random() - 0.5); state.idx = 0; savePersist(); draw(); };
-    document.getElementById('tp-bulk').onclick = () => {
-      const raw = prompt('Paste words (one per line, or word | meaning):'); if (!raw) return;
-      const list = raw.split(/\n+/).map(l => l.trim()).filter(Boolean).map(l => { const p = l.split('|'); return proceduralCard(p[0], p[1] || ''); });
-      if (list.length) { topic.cards = list; state.idx = 0; savePersist(); draw(); }
-    };
-    document.getElementById('tp-add').onclick = () => {
-      const w = document.getElementById('tp-w').value.trim(); if (!w) return;
-      topic.cards.push(proceduralCard(w, document.getElementById('tp-m').value.trim()));
-      savePersist(); draw();
-    };
-    root.querySelectorAll('[data-dw]').forEach(b => b.onclick = () => {
-      if (topic.cards.length > 1) { topic.cards.splice(+b.dataset.dw, 1); state.idx = 0; savePersist(); draw(); }
+  // Deck Editor Modal
+  const editModal = document.getElementById('edit-modal');
+  function openDeckEditor() {
+    document.getElementById('edit-topic').value = state.topic;
+    document.getElementById('edit-list').innerHTML = state.cards.map((c, i) => `
+      <div class="edit-row">
+        <input class="edit-inp" data-ew="${i}" value="${esc(c.word)}" placeholder="Word">
+        <input class="edit-inp" data-ee="${i}" value="${esc(c.emoji || '')}" placeholder="🎨">
+        <input class="edit-inp" data-ei="${i}" value="${esc(c.img || '')}" placeholder="Image URL (optional)">
+        <button class="btn-cream" data-ed="${i}" style="color:#dc2626">🗑️</button>
+      </div>`).join('');
+    document.querySelectorAll('[data-ed]').forEach(b => b.onclick = () => {
+      if (state.cards.length > 1) { state.cards.splice(+b.dataset.ed, 1); openDeckEditor(); }
     });
+    editModal.classList.remove('hidden');
   }
-  draw();
-}
+  document.getElementById('btn-deck').onclick = openDeckEditor;
+  document.getElementById('btn-sdeck').onclick = openDeckEditor;
+  document.getElementById('edit-close').onclick = () => editModal.classList.add('hidden');
+  document.getElementById('edit-add').onclick = () => { state.cards.push(makeFallbackCard('star', '⭐')); openDeckEditor(); };
+  document.getElementById('edit-save').onclick = () => {
+    state.topic = document.getElementById('edit-topic').value.trim() || 'Custom';
+    const next = [];
+    document.querySelectorAll('[data-ew]').forEach((inp, i) => {
+      const w = inp.value.trim();
+      const em = document.querySelector(`[data-ee="${i}"]`).value.trim();
+      const url = document.querySelector(`[data-ei="${i}"]`).value.trim();
+      if (w) {
+        const card = makeFallbackCard(w, em);
+        if (url) card.svg = `<img src="${esc(url)}" style="max-width:100%;max-height:240px;object-fit:contain;border-radius:12px">`;
+        card.emoji = em; card.img = url;
+        next.push(card);
+      }
+    });
+    if (next.length) { state.cards = next; state.idx = 0; }
+    editModal.classList.add('hidden');
+    document.getElementById('start-modal').classList.add('hidden');
+    loadCard();
+  };
 
-function openTeamsModal() {
-  state.modalOpen = true;
-  const root = document.getElementById('modal-root');
-  const COLORS = ['#ef4444','#3b82f6','#f59e0b','#10b981','#8b5cf6','#ec4899'];
-  function draw() {
-    root.innerHTML = '<div class="modal-bg"><div class="modal" style="max-width:520px">' +
-      '<div class="modal-hd"><b>👥 Teams &amp; Score</b><button class="btn btn-r" id="tx-x" style="padding:5px 12px">✕ Close</button></div>' +
-      '<div class="modal-bd">' +
-        '<div class="row"><label>Teams: <select id="tx-n" class="inp" style="width:80px">' + [2,3,4,5,6].map(n => '<option value="' + n + '"' + (state.teams.length===n?' selected':'') + '>' + n + '</option>').join('') + '</select></label><label>Points: <input id="tx-p" type="number" class="inp" style="width:80px" value="' + state.pointsStep + '"></label><button class="btn btn-y" id="tx-rst">Reset 0</button></div>' +
-        state.teams.map((t,i) => '<div class="row"><input data-tn="' + i + '" class="inp" style="flex:1" value="' + esc(t.name) + '"><input data-tc="' + i + '" type="color" value="' + t.color + '"></div>').join('') +
-      '</div></div></div>';
-    document.getElementById('tx-x').onclick = () => { state.pointsStep = Math.max(1, +document.getElementById('tx-p').value || 10); savePersist(); state.modalOpen = false; root.innerHTML = ''; renderScorebar(); };
-    document.getElementById('tx-n').onchange = e => { const n = +e.target.value; while (state.teams.length < n) state.teams.push({ name: 'Team ' + (state.teams.length+1), color: COLORS[state.teams.length%COLORS.length], score: 0 }); state.teams.length = n; savePersist(); draw(); };
-    document.getElementById('tx-rst').onclick = () => { state.teams.forEach(t => t.score = 0); draw(); };
-    root.querySelectorAll('[data-tn]').forEach(inp => inp.oninput = () => { state.teams[+inp.dataset.tn].name = inp.value; savePersist(); });
-    root.querySelectorAll('[data-tc]').forEach(inp => inp.oninput = () => { state.teams[+inp.dataset.tc].color = inp.value; savePersist(); });
-  }
-  draw();
-}
+  window.addEventListener('keydown', ev => {
+    if (ev.target && /INPUT|TEXTAREA|SELECT/.test(ev.target.tagName)) return;
+    if (!document.getElementById('start-modal').classList.contains('hidden')) return;
+    if (!editModal.classList.contains('hidden')) return;
+    if (ev.code === 'Space') { ev.preventDefault(); document.getElementById('btn-pause').click(); }
+    else if (ev.key === 'Enter') { ev.preventDefault(); revealAnswer(); }
+    else if (ev.key === 'ArrowRight') { state.idx = (state.idx + 1) % state.cards.length; loadCard(); }
+  });
 
-document.getElementById('btn-home').onclick = showStartModal;
-document.getElementById('hud-music').onclick = toggleMusic;
-document.getElementById('hud-teams').onclick = openTeamsModal;
-document.getElementById('hud-topics').onclick = openTopicsModal;
-document.getElementById('hud-fs').onclick = () => { if (!document.fullscreenElement) document.documentElement.requestFullscreen?.(); else document.exitFullscreen?.(); };
-document.querySelectorAll('#hud-speeds .pill').forEach(b => b.onclick = () => {
-  state.speed = +b.dataset.spd;
-  document.querySelectorAll('#hud-speeds .pill').forEach(x => x.classList.toggle('on', x === b));
-});
-document.getElementById('c-pause').onclick = () => { state.paused = !state.paused; document.getElementById('c-pause').textContent = state.paused ? '▶ Resume' : '⏸ Pause'; };
-document.getElementById('c-redraw').onclick = startSketch;
-document.getElementById('c-reveal').onclick = revealAnswer;
-document.getElementById('c-next').onclick = nextWord;
+  window.addEventListener('message', ev => {
+    if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
+    const list = (ev.data.words || []).map(w => makeFallbackCard(String(w.w || w), w.e || ''));
+    if (!list.length) return;
+    state.topic = ev.data.topicName || 'Lesson Review';
+    state.cards = list;
+    state.idx = 0;
+    document.getElementById('start-deck-pill').textContent = `🎨 ${state.topic} • ${list.length} cards`;
+    document.getElementById('start-modal').classList.add('hidden');
+    loadCard();
+  });
 
-window.addEventListener('keydown', e => {
-  if (state.modalOpen) return;
-  const tag = (document.activeElement && document.activeElement.tagName) || '';
-  if (/INPUT|TEXTAREA|SELECT/.test(tag)) return;
-  if (e.code === 'Space') { e.preventDefault(); document.getElementById('c-pause').click(); }
-  else if (e.key.toLowerCase() === 'r') startSketch();
-  else if (e.key === 'Enter') revealAnswer();
-  else if (e.key === 'ArrowRight') nextWord();
-});
-
-window.addEventListener('message', ev => {
-  if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
-  const cards = (ev.data.words || []).map(w => proceduralCard(w.w || w, w.vi || ''));
-  if (!cards.length) return;
-  const id = 'hannah_session';
-  state.topics = state.topics.filter(t => t.id !== id);
-  state.topics.unshift({ id, name: ev.data.topicName || 'Lesson Review', cards });
-  state.activeTopicId = id; state.idx = 0; state.modalOpen = false;
-  document.getElementById('modal-root').innerHTML = '';
-  startSketch();
-});
-
-showStartModal();
+  resizeSketch();
+  loadCard();
+  requestAnimationFrame(tick);
 })();
 </script>
 </body>

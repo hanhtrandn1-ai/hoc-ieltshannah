@@ -268,19 +268,32 @@ const DEFAULT_DECK = {
   ]
 };
 
-function autoCardArt(word) {
+function autoCardArt(word, hintEmoji) {
   const up = String(word || '').toUpperCase().trim();
   if (SVG_LIB[up]) return SVG_LIB[up];
+  if (hintEmoji && hintEmoji !== '🌟' && hintEmoji !== '✨') {
+    return '<svg viewBox="0 0 120 90"><text x="60" y="64" text-anchor="middle" font-size="64">' + hintEmoji + '</text></svg>';
+  }
   const emojis = [
-    [/DOG|PUPPY/i,'🐶'],[/CAT|KITTEN/i,'🐱'],[/BIRD/i,'🐦'],[/FISH/i,'🐟'],[/DUCK/i,'🦆'],[/FROG/i,'🐸'],[/LION/i,'🦁'],[/TIGER/i,'🐯'],[/BEAR/i,'🐻'],[/RABBIT/i,'🐰'],[/MONKEY/i,'🐵'],[/ELEPHANT/i,'🐘'],
-    [/APPLE/i,'🍎'],[/BANANA/i,'🍌'],[/ORANGE/i,'🟠'],[/RED/i,'🔴'],[/BLUE/i,'🔵'],[/GREEN/i,'🟢'],[/YELLOW/i,'🟡'],[/SUN/i,'☀️'],[/MOON/i,'🌙'],[/STAR/i,'⭐'],[/BOOK/i,'📖'],[/PEN/i,'🖊️'],[/HOUSE|HOME/i,'🏠'],[/SCHOOL/i,'🏫'],[/BALL/i,'⚽'],[/CAKE/i,'🍰'],[/PIZZA/i,'🍕'],[/BIKE/i,'🚲'],[/CAR/i,'🚗'],[/BUS/i,'🚌'],[/TRAIN/i,'🚆'],[/PLANE/i,'✈️'],[/BOAT/i,'⛵']
+    [/COCKROACH/i,'🪳'],[/LADYBUG/i,'🐞'],[/CICADA|CRICKET|GRASSHOPPER|MANTIS/i,'🦗'],[/CATERPILLAR|WORM/i,'🐛'],[/DRAGONFLY|BEETLE/i,'🪲'],[/MOSQUITO/i,'🦟'],[/SNAIL/i,'🐌'],[/BUTTERFLY/i,'🦋'],[/BEE/i,'🐝'],[/ANT/i,'🐜'],[/SPIDER/i,'🕷️'],[/FLY/i,'🪰'],
+    [/DOG|PUPPY/i,'🐶'],[/CAT|KITTEN/i,'🐱'],[/BIRD|PARROT|OWL|EAGLE/i,'🐦'],[/FISH|SHARK|CLOWNFISH/i,'🐟'],[/WHALE/i,'🐳'],[/DOLPHIN/i,'🐬'],[/OCTOPUS/i,'🐙'],[/TURTLE/i,'🐢'],[/CRAB/i,'🦀'],[/DUCK/i,'🦆'],[/FROG/i,'🐸'],[/LION/i,'🦁'],[/TIGER/i,'🐯'],[/BEAR/i,'🐻'],[/RABBIT|BUNNY/i,'🐰'],[/MONKEY/i,'🐵'],[/ELEPHANT/i,'🐘'],[/PIG/i,'🐷'],[/COW/i,'🐮'],[/HORSE/i,'🐴'],[/SHEEP/i,'🐑'],[/CHICKEN|HEN/i,'🐔'],[/SNAKE/i,'🐍'],[/MOUSE/i,'🐭'],[/FOX/i,'🦊'],[/PANDA/i,'🐼'],[/ZEBRA/i,'🦓'],[/GIRAFFE/i,'🦒'],[/HIPPO/i,'🦛'],[/KANGAROO/i,'🦘'],[/PENGUIN/i,'🐧'],[/CROCODILE/i,'🐊'],
+    [/APPLE/i,'🍎'],[/BANANA/i,'🍌'],[/ORANGE/i,'🍊'],[/GRAPE/i,'🍇'],[/STRAWBERRY/i,'🍓'],[/WATERMELON/i,'🍉'],[/PINEAPPLE/i,'🍍'],[/MANGO/i,'🥭'],[/CARROT/i,'🥕'],[/TOMATO/i,'🍅'],[/POTATO/i,'🥔'],[/BREAD/i,'🍞'],[/RICE/i,'🍚'],[/NOODLE/i,'🍜'],[/EGG/i,'🥚'],[/CHEESE/i,'🧀'],[/MILK/i,'🥛'],[/WATER/i,'💧'],[/JUICE/i,'🧃'],[/TEA/i,'🍵'],[/COFFEE/i,'☕'],[/ICE\s*CREAM/i,'🍦'],[/COOKIE/i,'🍪'],[/CANDY/i,'🍬'],[/BURGER|HAMBURGER/i,'🍔'],[/CHICKEN/i,'🍗'],
+    [/RED/i,'🔴'],[/BLUE/i,'🔵'],[/GREEN/i,'🟢'],[/YELLOW/i,'🟡'],[/PINK/i,'🩷'],[/PURPLE/i,'🟣'],[/BLACK/i,'⚫'],[/WHITE/i,'⚪'],[/BROWN/i,'🟤'],
+    [/SUN|SUNNY/i,'☀️'],[/RAIN|RAINY/i,'🌧️'],[/CLOUD|CLOUDY/i,'☁️'],[/SNOW|SNOWY/i,'❄️'],[/WIND|WINDY/i,'💨'],[/STORM/i,'⛈️'],[/RAINBOW/i,'🌈'],[/MOON/i,'🌙'],[/STAR/i,'⭐'],[/FLOWER/i,'🌸'],[/TREE/i,'🌳'],[/LEAF/i,'🍃'],
+    [/BOOK/i,'📖'],[/PEN/i,'🖊️'],[/PENCIL/i,'✏️'],[/RULER/i,'📏'],[/ERASER/i,'🧽'],[/BAG|BACKPACK/i,'🎒'],[/CHAIR/i,'🪑'],[/DESK|TABLE/i,'🪑'],[/CLOCK/i,'⏰'],[/COMPUTER|LAPTOP/i,'💻'],[/PHONE/i,'📱'],[/TV|TELEVISION/i,'📺'],
+    [/HOUSE|HOME/i,'🏠'],[/BEDROOM|BED/i,'🛏️'],[/BATHROOM|BATH/i,'🛁'],[/KITCHEN/i,'🍳'],[/LIVING\s*ROOM/i,'🛋️'],[/DOOR/i,'🚪'],[/WINDOW/i,'🪟'],[/GARDEN/i,'🌷'],[/SCHOOL/i,'🏫'],[/HOSPITAL/i,'🏥'],[/PARK/i,'🏞️'],[/BEACH/i,'🏖️'],[/ZOO/i,'🦁'],
+    [/BALL|SOCCER|FOOTBALL/i,'⚽'],[/BASKETBALL/i,'🏀'],[/TENNIS/i,'🎾'],[/SWIM/i,'🏊'],[/RUN/i,'🏃'],[/JUMP/i,'🤸'],[/SING/i,'🎤'],[/DANCE/i,'💃'],[/READ/i,'📖'],[/WRITE/i,'✍️'],[/SLEEP/i,'😴'],[/EAT/i,'🍽️'],[/DRINK/i,'🥤'],
+    [/HAT|CAP/i,'🧢'],[/SHIRT|T-SHIRT/i,'👕'],[/DRESS/i,'👗'],[/SHOE|SHOES/i,'👟'],[/SOCK|SOCKS/i,'🧦'],[/GLASSES/i,'👓'],[/COAT|JACKET/i,'🧥'],
+    [/EYE/i,'👁️'],[/EAR/i,'👂'],[/NOSE/i,'👃'],[/MOUTH/i,'👄'],[/HAND/i,'✋'],[/FOOT|FEET/i,'🦶'],[/HEART/i,'❤️'],
+    [/CAKE/i,'🍰'],[/PIZZA/i,'🍕'],[/BIKE|BICYCLE/i,'🚲'],[/CAR/i,'🚗'],[/BUS/i,'🚌'],[/TRAIN/i,'🚆'],[/PLANE|AIRPLANE/i,'✈️'],[/BOAT|SHIP/i,'⛵'],[/TRUCK/i,'🚚'],[/TAXI/i,'🚕'],[/MOTORBIKE/i,'🏍️'],[/HELICOPTER/i,'🚁'],[/TRACTOR/i,'🚜'],[/AMBULANCE/i,'🚑'],
+    [/HAPPY/i,'😊'],[/SAD/i,'😢'],[/ANGRY/i,'😠'],[/TIRED/i,'😫'],[/HUNGRY/i,'😋'],[/HOT/i,'🥵'],[/COLD/i,'🥶']
   ];
   for (const [re, em] of emojis) {
     if (re.test(up)) return '<svg viewBox="0 0 120 90"><text x="60" y="64" text-anchor="middle" font-size="62">' + em + '</text></svg>';
   }
   const palette = ['#ef4444','#3b82f6','#10b981','#f59e0b','#8b5cf6','#ec4899'];
   const col = palette[up.length % palette.length];
-  return '<svg viewBox="0 0 120 90"><rect x="14" y="10" width="92" height="70" rx="16" fill="' + col + '" opacity=".16" stroke="' + col + '" stroke-width="3"/><text x="60" y="60" text-anchor="middle" font-size="42" font-weight="900" fill="' + col + '">' + (up.slice(0,2) || '★') + '</text></svg>';
+  return '<svg viewBox="0 0 120 90"><rect x="18" y="10" width="84" height="70" rx="16" fill="' + col + '" opacity=".14" stroke="' + col + '" stroke-width="3"/><circle cx="60" cy="45" r="22" fill="' + col + '" opacity=".25"/><text x="60" y="57" text-anchor="middle" font-size="40">🖼️</text></svg>';
 }
 
 let state = {
@@ -702,7 +715,7 @@ window.addEventListener('message', ev => {
     word: String(w.w || w).toUpperCase(),
     meaning: w.vi || '',
     img: '',
-    svg: autoCardArt(w.w || w)
+    svg: autoCardArt(w.w || w, w.e)
   }));
   if (!cards.length) return;
   const id = 'hannah_session';
