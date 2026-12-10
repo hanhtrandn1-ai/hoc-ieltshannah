@@ -3187,10 +3187,10 @@ function renderSmfWorkspace(){
     return;
   }
   if(SMF_VIEW==='g0'){
-    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:78vh"><iframe id="smf-g0-ifr" src="./games/worm-hunt.html?v=1" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
+    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:78vh"><iframe id="smf-g0-ifr" src="./games/worm-hunt.html?v=2" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
     var ifr0=$('#smf-g0-ifr',main);
     ifr0.addEventListener('load', function(){
-      var wList=(parsed.vocab||[]).map(function(v){ return {w:v.w||v, e:v.e||''}; });
+      var wList=(parsed.vocab||[]).map(function(v){ return {w:String(v.en||v.w||v||'').trim(), vi:v.vi||'', e:v.e||''}; }).filter(function(x){ return x.w && x.w!=='[object Object]'; });
       if(wList.length>=2){ try{ ifr0.contentWindow.postMessage({ type:'LOAD_HANNAH_TOPIC', topicName:a.title, words:wList }, '*'); }catch(e){} }
     });
     return;
@@ -3199,10 +3199,10 @@ function renderSmfWorkspace(){
   if(SMF_VIEW==='g2'){ mountSmfMatchGame(parsed.vocab, main); return; }
   if(SMF_VIEW==='g3'){ mountSmfBridgeGame(parsed.sentences, main); return; }
   if(SMF_VIEW==='g4'){
-    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:78vh"><iframe id="smf-g4-ifr" src="./games/hero-vs-zombies.html?v=1" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
+    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:78vh"><iframe id="smf-g4-ifr" src="./games/hero-vs-zombies.html?v=2" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
     var ifr=$('#smf-g4-ifr',main);
     ifr.addEventListener('load', function(){
-      var wList=(parsed.vocab||[]).map(function(v){ return {w:v.w||v, e:v.e||''}; });
+      var wList=(parsed.vocab||[]).map(function(v){ return {w:String(v.en||v.w||v||'').trim(), vi:v.vi||'', e:v.e||''}; }).filter(function(x){ return x.w && x.w!=='[object Object]'; });
       if(wList.length>=2){ try{ ifr.contentWindow.postMessage({ type:'LOAD_HANNAH_TOPIC', topicName:a.title, words:wList }, '*'); }catch(e){} }
     });
     return;
