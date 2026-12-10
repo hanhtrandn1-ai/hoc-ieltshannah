@@ -17,9 +17,30 @@
     return String(w || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/\s+/g, ' ').replace(/^[\s,.;:!?–-]+|[\s,.;:!?–-]+$/g, '').trim();
   }
   function isBad(e) { return !e || BAD.indexOf(e) >= 0 || /^[\x00-\x7f]+$/.test(e); }
+  function parseTimeToken(s) {
+    var m = s.match(/\b(\d{1,2})\s*:\s*(\d{2})\b/);
+    if (m) {
+      var h = parseInt(m[1], 10) % 12 || 12, mn = Math.min(59, Math.max(0, parseInt(m[2], 10)));
+      return 'CLK:' + h + ':' + (mn < 10 ? '0' : '') + mn;
+    }
+    m = s.match(/\b(\d{1,2})\s*o'?clock\b/);
+    if (m) return 'CLK:' + (parseInt(m[1], 10) % 12 || 12) + ':00';
+    m = s.match(/\bhalf\s+past\s+(\d{1,2})\b/);
+    if (m) return 'CLK:' + (parseInt(m[1], 10) % 12 || 12) + ':30';
+    m = s.match(/\bquarter\s+past\s+(\d{1,2})\b/);
+    if (m) return 'CLK:' + (parseInt(m[1], 10) % 12 || 12) + ':15';
+    m = s.match(/\bquarter\s+to\s+(\d{1,2})\b/);
+    if (m) return 'CLK:' + (((parseInt(m[1], 10) + 11) % 12) || 12) + ':45';
+    return '';
+  }
+  var DAY_MAP = { sunday:'SUN', monday:'MON', tuesday:'TUE', wednesday:'WED', thursday:'THU', friday:'FRI', saturday:'SAT' };
   function lookupEn(w) {
     var s = norm(w);
     if (!s) return '';
+    var tm = parseTimeToken(s);
+    if (tm) return tm;
+    if (s === 'desk') return 'SVG:desk';
+    if (DAY_MAP[s]) return 'SVG:day:' + DAY_MAP[s];
     if (D[s]) return D[s];
     var s2 = s.replace(/^(a|an|the|some|my|your)\s+/, '');
     if (D[s2]) return D[s2];
@@ -61,8 +82,38 @@
     }
     return out.join('-');
   }
+  function svgUri(svg) {
+    return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+  }
+  function clockSvg(h, m) {
+    var hAng = (((h % 12) + m / 60) * 30 - 90) * Math.PI / 180;
+    var mAng = (m * 6 - 90) * Math.PI / 180;
+    var hx = (50 + Math.cos(hAng) * 20).toFixed(1), hy = (50 + Math.sin(hAng) * 20).toFixed(1);
+    var mx = (50 + Math.cos(mAng) * 31).toFixed(1), my = (50 + Math.sin(mAng) * 31).toFixed(1);
+    var ticks = '';
+    for (var i = 0; i < 12; i++) {
+      var a = (i * 30 - 90) * Math.PI / 180;
+      var r1 = i % 3 === 0 ? 35 : 37, r2 = 41;
+      ticks += '<line x1="' + (50 + Math.cos(a) * r1).toFixed(1) + '" y1="' + (50 + Math.sin(a) * r1).toFixed(1) + '" x2="' + (50 + Math.cos(a) * r2).toFixed(1) + '" y2="' + (50 + Math.sin(a) * r2).toFixed(1) + '" stroke="#475569" stroke-width="' + (i % 3 === 0 ? 2.6 : 1.5) + '" stroke-linecap="round"/>';
+    }
+    return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#3B82F6" stroke="#1E3A8A" stroke-width="3"/><circle cx="50" cy="50" r="40" fill="#FFFFFF"/>' + ticks + '<text x="50" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="9" fill="#1E293B">12</text><text x="81" y="53" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="9" fill="#1E293B">3</text><text x="50" y="85" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="9" fill="#1E293B">6</text><text x="19" y="53" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="9" fill="#1E293B">9</text><line x1="50" y1="50" x2="' + hx + '" y2="' + hy + '" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/><line x1="50" y1="50" x2="' + mx + '" y2="' + my + '" stroke="#EF4444" stroke-width="3.4" stroke-linecap="round"/><circle cx="50" cy="50" r="4.2" fill="#F59E0B" stroke="#1E293B" stroke-width="1.5"/></svg>');
+  }
+  function deskSvg() {
+    return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="16" y="42" width="68" height="8" rx="3" fill="#D97706" stroke="#78350F" stroke-width="2.5"/><rect x="18" y="50" width="8" height="36" rx="2" fill="#B45309" stroke="#78350F" stroke-width="2"/><rect x="74" y="50" width="8" height="36" rx="2" fill="#B45309" stroke="#78350F" stroke-width="2"/><rect x="52" y="50" width="24" height="22" rx="2" fill="#F59E0B" stroke="#78350F" stroke-width="2"/><line x1="52" y1="61" x2="76" y2="61" stroke="#78350F" stroke-width="1.8"/><circle cx="64" cy="55.5" r="2" fill="#78350F"/><circle cx="64" cy="66.5" r="2" fill="#78350F"/><rect x="24" y="34" width="22" height="8" rx="1.5" fill="#3B82F6" stroke="#1E3A8A" stroke-width="1.8"/><rect x="26" y="29" width="18" height="5" rx="1.5" fill="#EF4444" stroke="#991B1B" stroke-width="1.5"/><rect x="64" y="28" width="10" height="14" rx="2" fill="#10B981" stroke="#065F46" stroke-width="1.8"/><line x1="67" y1="20" x2="68" y2="28" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/><line x1="71" y1="21" x2="70" y2="28" stroke="#EC4899" stroke-width="2.5" stroke-linecap="round"/></svg>');
+  }
+  function daySvg(code) {
+    var cols = { SUN:'#EF4444', MON:'#3B82F6', TUE:'#8B5CF6', WED:'#10B981', THU:'#F59E0B', FRI:'#EC4899', SAT:'#06B6D4' };
+    var c = cols[code] || '#3B82F6';
+    return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="14" y="18" width="72" height="68" rx="12" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/><path d="M14 30 Q14 18 26 18 L74 18 Q86 18 86 30 L86 42 L14 42 Z" fill="' + c + '" stroke="#1E293B" stroke-width="3"/><rect x="28" y="10" width="8" height="16" rx="4" fill="#94A3B8" stroke="#1E293B" stroke-width="2"/><rect x="64" y="10" width="8" height="16" rx="4" fill="#94A3B8" stroke="#1E293B" stroke-width="2"/><text x="50" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="23" fill="#1E293B">' + code + '</text></svg>');
+  }
   function url(e) {
     if (!e) return '';
+    if (e.indexOf('CLK:') === 0) {
+      var ps = e.slice(4).split(':');
+      return clockSvg(parseInt(ps[0], 10) || 12, parseInt(ps[1], 10) || 0);
+    }
+    if (e === 'SVG:desk') return deskSvg();
+    if (e.indexOf('SVG:day:') === 0) return daySvg(e.slice(8));
     var p = F[cp(e)];
     return p ? CDN + p.split('/').map(encodeURIComponent).join('/') : '';
   }
