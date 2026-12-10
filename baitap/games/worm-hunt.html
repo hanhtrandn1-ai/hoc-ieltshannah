@@ -51,7 +51,7 @@
 <canvas id="arena-cv"></canvas>
 
 <div class="hud-left">
-  <div class="h-card" id="hud-hp">❤️❤️❤️</div>
+  <div class="h-card" id="hud-hp">❤️ ×10</div>
   <div class="h-card" id="hud-score">⭐ Điểm: 0.0 / 10</div>
   <div class="h-card" id="hud-prog">Đã ăn: 0 / 10</div>
 </div>
@@ -148,7 +148,8 @@
     dog:'🐶',cat:'🐱',bird:'🐦',frog:'🐸',lion:'🦁',tiger:'🐯',bear:'🐻',monkey:'🐵',elephant:'🐘',
     cockroach:'🪳',ladybug:'🐞',cicada:'🦗',caterpillar:'🐛',dragonfly:'🪲',mosquito:'🦟',snail:'🐌',fly:'🪰',beetle:'🪲',ant:'🐜',bee:'🐝',butterfly:'🦋',spider:'🕷️',worm:'🪱',grasshopper:'🦗','roly poly bug':'🪲','roly-poly':'🪲',
     sun:'☀️',car:'🚗',bus:'🚌',train:'🚆',star:'⭐',book:'📖',cake:'🍰',fish:'🐟',hot:'🥵',present:'🎁',gift:'🎁',band:'🎵',music:'🎵',song:'🎵',film:'🎬',movie:'🎬',
-    bank:'🏦',cinema:'🎬',hospital:'🏥',library:'📚',supermarket:'🛒',park:'🏞️',cafe:'☕','bus station':'🚌',market:'🏪',square:'🏛️','sports centre':'🏟️','swimming pool':'🏊',map:'🗺️',road:'🛣️',town:'🏘️',city:'🏙️',village:'🏡',kitchen:'🍳',bedroom:'🛏️',bathroom:'🛁','living room':'🛋️',garden:'🌷',stairs:'🪜',balcony:'🪴',house:'🏠',home:'🏡',school:'🏫',shop:'🛍️',store:'🏪',zoo:'🦁',beach:'🏖️',farm:'🌾',forest:'🌲',mountain:'⛰️',river:'🏞️',lake:'🏞️',bridge:'🌉',swim:'🏊',cook:'🍳',read:'📖',write:'✍️',sing:'🎤',dance:'💃',run:'🏃',jump:'🤸',sleep:'😴',eat:'🍽️',drink:'🥤',draw:'🎨',play:'⚽'
+    bank:'🏦',cinema:'🎬',hospital:'🏥',library:'📚',supermarket:'🛒',park:'🏞️',cafe:'☕','bus station':'🚌',market:'🏪',square:'🏛️','sports centre':'🏟️','swimming pool':'🏊',map:'🗺️',road:'🛣️',town:'🏘️',city:'🏙️',village:'🏡',kitchen:'🍳',bedroom:'🛏️',bathroom:'🛁','living room':'🛋️',garden:'🌷',stairs:'🪜',balcony:'🪴',house:'🏠',home:'🏡',school:'🏫',shop:'🛍️',store:'🏪',zoo:'🦁',beach:'🏖️',farm:'🌾',forest:'🌲',mountain:'⛰️',river:'🏞️',lake:'🏞️',bridge:'🌉',swim:'🏊',cook:'🍳',read:'📖',write:'✍️',sing:'🎤',dance:'💃',run:'🏃',jump:'🤸',sleep:'😴',eat:'🍽️',drink:'🥤',draw:'🎨',play:'⚽',
+    bag:'🎒',pen:'🖊️',pencil:'✏️',ruler:'📏',eraser:'🧽',chair:'🪑',table:'🪑',desk:'🪑',bed:'🛏️',door:'🚪',window:'🪟',clock:'⏰',computer:'💻',phone:'📱',tv:'📺',ball:'⚽',kite:'🪁',bike:'🚲',bicycle:'🚲',plane:'✈️',airplane:'✈️',boat:'⛵',ship:'🚢',hat:'🧢',shirt:'👕',dress:'👗',shoe:'👟',shoes:'👟',sock:'🧦',socks:'🧦',glasses:'👓',coat:'🧥',eye:'👁️',ear:'👂',nose:'👃',mouth:'👄',hand:'✋',foot:'🦶',rain:'🌧️',cloud:'☁️',snow:'❄️',wind:'💨',rainbow:'🌈',flower:'🌸',tree:'🌳',moon:'🌙',happy:'😊',sad:'😢',angry:'😠',hot:'🥵',cold:'🥶',big:'🐘',small:'🐭',fast:'⚡',slow:'🐢'
   };
   const EMOJI_KEYS = Object.keys(EMOJI).sort((a, b) => b.length - a.length);
   function getEmoji(w, given) {
@@ -174,7 +175,7 @@
     targetCount: 10,
     ptsPerEat: 1.0,
     score: 0,
-    hp: 3,
+    hp: 10,
     showLabels: true,
     bgm: false,
     sfx: true,
@@ -186,6 +187,7 @@
     foods: [],
     sparks: [],
     shake: 0,
+    wrongCooldown: 0,
     confetti: []
   };
 
@@ -261,19 +263,43 @@
     renderLb();
   }
 
+  function placeFar(minFoodDist, minWormDist) {
+    let best = { x: 140 + Math.random() * (ARENA_W - 280), y: 140 + Math.random() * (ARENA_H - 280) };
+    for (let attempt = 0; attempt < 45; attempt++) {
+      const cx = 120 + Math.random() * (ARENA_W - 240);
+      const cy = 120 + Math.random() * (ARENA_H - 240);
+      if (Math.hypot(cx - state.worm.x, cy - state.worm.y) < minWormDist) continue;
+      let ok = true;
+      for (const f of state.foods) {
+        if (Math.hypot(cx - f.x, cy - f.y) < minFoodDist) { ok = false; break; }
+      }
+      if (ok) return { x: cx, y: cy };
+      best = { x: cx, y: cy };
+    }
+    return best;
+  }
+
+  function ensureTargetCopies(target) {
+    const have = state.foods.filter(f => f.w === target.w).length;
+    for (let i = have; i < 3; i++) {
+      const pt = placeFar(145, 260);
+      state.foods.push({ w: target.w, e: target.e, x: pt.x, y: pt.y });
+    }
+  }
+
   function spawnFoods() {
     state.foods = [];
     const target = state.queue[state.qIdx];
-    // 4 copies of current target
-    for (let i = 0; i < 4; i++) {
-      state.foods.push({ w: target.w, e: target.e, x: 120 + Math.random() * (ARENA_W - 240), y: 120 + Math.random() * (ARENA_H - 240) });
+    for (let i = 0; i < 3; i++) {
+      const pt = placeFar(150, 260);
+      state.foods.push({ w: target.w, e: target.e, x: pt.x, y: pt.y });
     }
-    // 18 distractor items
     const others = state.words.filter(x => x.w !== target.w);
     const pool = others.length ? others : state.words;
-    for (let i = 0; i < 18; i++) {
+    for (let i = 0; i < 15; i++) {
       const it = pool[i % pool.length];
-      state.foods.push({ w: it.w, e: it.e, x: 100 + Math.random() * (ARENA_W - 200), y: 100 + Math.random() * (ARENA_H - 200) });
+      const pt = placeFar(145, 250);
+      state.foods.push({ w: it.w, e: it.e, x: pt.x, y: pt.y });
     }
   }
 
@@ -282,7 +308,7 @@
     if (!t) return;
     document.getElementById('t-pic').textContent = t.e;
     document.getElementById('t-word').textContent = t.w;
-    document.getElementById('hud-hp').textContent = '❤️'.repeat(Math.max(0, state.hp)) || '💔';
+    document.getElementById('hud-hp').textContent = '❤️ ×' + Math.max(0, state.hp);
     document.getElementById('hud-score').textContent = `⭐ Điểm: ${state.score.toFixed(1)} / 10`;
     document.getElementById('hud-prog').textContent = `Đã ăn: ${state.qIdx} / ${state.targetCount}`;
     speak(t.w);
@@ -300,7 +326,7 @@
       state.queue.push(...state.words.slice().sort(() => Math.random() - 0.5));
     }
     state.queue = state.queue.slice(0, state.targetCount);
-    state.qIdx = 0; state.score = 0; state.hp = 3; state.confetti = [];
+    state.qIdx = 0; state.score = 0; state.hp = 10; state.confetti = [];
     state.worm = { x: ARENA_W / 2, y: ARENA_H / 2, angle: 0, targetAngle: 0, segs: [], len: 14 };
     for (let i = 0; i < 14; i++) state.worm.segs.push({ x: ARENA_W / 2 - i * 14, y: ARENA_H / 2 });
     state.startTime = performance.now();
@@ -379,28 +405,33 @@
       while (diff < -Math.PI) diff += Math.PI * 2;
       state.worm.angle += diff * 0.14;
 
-      const spd = state.boost ? 340 : 210;
+      const spd = state.boost ? 245 : 145;
       state.worm.x = Math.max(40, Math.min(ARENA_W - 40, state.worm.x + Math.cos(state.worm.angle) * spd * dt));
       state.worm.y = Math.max(40, Math.min(ARENA_H - 40, state.worm.y + Math.sin(state.worm.angle) * spd * dt));
 
       state.worm.segs.unshift({ x: state.worm.x, y: state.worm.y });
       if (state.worm.segs.length > state.worm.len * 3) state.worm.segs.pop();
 
-      // Food magnet & eat check
+      if (state.wrongCooldown > 0) state.wrongCooldown = Math.max(0, state.wrongCooldown - dt);
+
+      // Eat check only on direct head touch (no magnet auto-pull, keep other items in place)
       const target = state.queue[state.qIdx];
       for (let i = state.foods.length - 1; i >= 0; i--) {
         const f = state.foods[i];
-        const dx = state.worm.x - f.x, dy = state.worm.y - f.y;
-        const dist = Math.hypot(dx, dy);
-        if (dist < 85 && dist > 1) {
-          f.x += (dx / dist) * 180 * dt;
-          f.y += (dy / dist) * 180 * dt;
-        }
+        const dist = Math.hypot(state.worm.x - f.x, state.worm.y - f.y);
         if (dist < 32) {
           if (f.w === target.w) {
             playSfx(true);
             state.worm.len += 3;
             state.score = Math.min(10, state.score + state.ptsPerEat);
+            state.foods.splice(i, 1);
+            // Replace eaten slot with a distractor far away so arena stays balanced without shuffling existing items
+            const others = state.words.filter(x => x.w !== target.w);
+            if (others.length) {
+              const rep = others[Math.floor(Math.random() * others.length)];
+              const pt = placeFar(145, 260);
+              state.foods.push({ w: rep.w, e: rep.e, x: pt.x, y: pt.y });
+            }
             state.qIdx++;
             for (let k = 0; k < 14; k++) {
               const a = Math.random() * Math.PI * 2;
@@ -412,21 +443,22 @@
               finishGame(true);
               break;
             } else {
-              spawnFoods();
+              ensureTargetCopies(state.queue[state.qIdx]);
               updatePrompt();
               break;
             }
-          } else {
+          } else if (state.wrongCooldown <= 0) {
             playSfx(false);
             state.hp--;
+            state.wrongCooldown = 1.2;
             state.shake = 0.35;
-            f.x = 100 + Math.random() * (ARENA_W - 200);
-            f.y = 100 + Math.random() * (ARENA_H - 200);
+            const pt = placeFar(145, 260);
+            f.x = pt.x; f.y = pt.y;
             const ht = document.getElementById('hint-toast');
             ht.textContent = `Oops! Find: ${target.w}`;
             ht.classList.add('show');
             setTimeout(() => ht.classList.remove('show'), 1200);
-            document.getElementById('hud-hp').textContent = '❤️'.repeat(Math.max(0, state.hp)) || '💔';
+            document.getElementById('hud-hp').textContent = '❤️ ×' + Math.max(0, state.hp);
             if (state.hp <= 0) { finishGame(false); break; }
           }
         }
@@ -478,7 +510,7 @@
       ctx.fillStyle = skin.colors[cIdx];
       ctx.strokeStyle = '#0f172a';
       ctx.lineWidth = 2.5;
-      ctx.beginPath(); ctx.arc(sg.x, sg.y, i === 0 ? 22 : 18, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.arc(sg.x, sg.y, i === 0 ? 16 : 13, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
     }
 
     // Googly eyes + Orange directional arrow in front of head

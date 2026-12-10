@@ -69,7 +69,7 @@
 
 <div class="hud-left">
   <div class="h-pill"><span id="hud-av">🧢</span> <b id="hud-name">Học viên</b></div>
-  <div class="h-pill" id="hud-hp">❤️❤️❤️</div>
+  <div class="h-pill" id="hud-hp">❤️ ×10</div>
   <div class="h-pill" id="hud-score">⭐ 0 / 10</div>
 </div>
 
@@ -171,7 +171,7 @@
     srMode: 'cur',
     thirdPerson: false,
     bgm: false,
-    hp: 3,
+    hp: 10,
     score: 0,
     mIdx: 0,
     missions: [],
@@ -267,13 +267,17 @@
   addBox(0, 2.2, -6.9, 14, 4.4, 0.3, 0xfde68a); // Back wall
   addBox(-6.9, 2.2, 0, 0.3, 4.4, 14, 0xfde68a); // Left wall
   addBox(0, 2.2, 6.9, 14, 4.4, 0.3, 0xfde68a);  // Front wall
-  // Table (for cat under) & Chair (for ball on)
-  addBox(0.5, 0.9, -1.5, 2.0, 0.15, 1.4, 0x92400e); // Table top
-  addBox(-2.0, 0.65, 2.0, 1.0, 0.15, 1.0, 0xb45309); // Chair seat
-  // Pond & Tree in Backyard
-  addBox(15.0, -0.02, 0.5, 4.2, 0.08, 4.2, 0x38bdf8); // Pond
-  addBox(12.5, 1.4, 4.5, 0.7, 2.8, 0.7, 0x78350f);   // Tree trunk
-  addBox(12.5, 3.2, 4.5, 2.4, 2.0, 2.4, 0x16a34a);   // Tree leaves
+  // Table (with legs) & Chair (with backrest)
+  addBox(0.5, 0.9, -1.5, 2.0, 0.14, 1.4, 0x92400e);
+  addBox(-0.35, 0.45, -2.05, 0.14, 0.9, 0.14, 0x78350f); addBox(1.35, 0.45, -2.05, 0.14, 0.9, 0.14, 0x78350f);
+  addBox(-0.35, 0.45, -0.95, 0.14, 0.9, 0.14, 0x78350f); addBox(1.35, 0.45, -0.95, 0.14, 0.9, 0.14, 0x78350f);
+  addBox(-2.0, 0.65, 2.0, 1.0, 0.14, 1.0, 0xb45309);
+  addBox(-2.0, 1.25, 2.42, 1.0, 1.1, 0.14, 0x92400e);
+  // Pond & Layered Tree in Backyard
+  addBox(15.0, -0.02, 0.5, 4.4, 0.08, 4.4, 0x38bdf8);
+  addBox(12.5, 1.4, 4.5, 0.65, 2.8, 0.65, 0x78350f);
+  addBox(12.5, 3.1, 4.5, 2.5, 1.8, 2.5, 0x16a34a);
+  addBox(12.5, 4.3, 4.5, 1.6, 1.1, 1.6, 0x22c55e);
 
   // Player Avatar Mesh (visible in 3rd-Person)
   const avatarGrp = new THREE.Group();
@@ -355,7 +359,7 @@
 
   function updateMissionHud() {
     const m = state.missions[state.mIdx];
-    document.getElementById('hud-hp').textContent = '❤️'.repeat(Math.max(0, state.hp)) || '💔';
+    document.getElementById('hud-hp').textContent = '❤️ ×' + Math.max(0, state.hp);
     document.getElementById('hud-score').textContent = `⭐ ${state.score} / 10`;
     if (m) {
       document.getElementById('m-txt').textContent = `Mission ${state.mIdx + 1}/10: ${m.prompt}`;
@@ -364,7 +368,7 @@
   }
 
   function startSession(customWords) {
-    state.hp = 3; state.score = 0; state.mIdx = 0;
+    state.hp = 10; state.score = 0; state.mIdx = 0;
     state.px = 0; state.py = 1.65; state.pz = 6.0; state.yaw = -Math.PI / 2; state.pitch = -0.04;
     buildPlayerAvatar();
     rebuildTargets(customWords);
@@ -406,11 +410,11 @@
       if (state.hp <= 0) {
         state.running = false;
         document.getElementById('end-ico').textContent = '💥💔';
-        document.getElementById('end-title').textContent = 'GAME OVER — Hết 3 mạng!';
-        document.getElementById('end-msg').textContent = 'Chụp nhầm 3 lần! Hệ thống sẽ đưa bạn về lại Mission 1 (0/10 điểm).';
+        document.getElementById('end-title').textContent = 'GAME OVER — Hết 10 mạng!';
+        document.getElementById('end-msg').textContent = 'Chụp nhầm 10 lần! Hệ thống sẽ đưa bạn về lại Mission 1 (0/10 điểm).';
         document.getElementById('end-modal').classList.remove('hidden');
       } else {
-        document.getElementById('hud-hp').textContent = '❤️'.repeat(state.hp);
+        document.getElementById('hud-hp').textContent = '❤️ ×' + state.hp;
       }
     }
   }
