@@ -108,7 +108,7 @@
   function loadData() {
     if (CG_DATA) return Promise.resolve(CG_DATA);
     if (CG_LOADING) return CG_LOADING;
-    CG_LOADING = fetch('./games_data.json?v=2')
+    CG_LOADING = fetch('./games_data.json?v=3')
       .then(function(r) { if (!r.ok) throw new Error('Không tải được games_data.json'); return r.json(); })
       .then(function(d) { CG_DATA = d; return d; });
     return CG_LOADING;
@@ -219,7 +219,7 @@
           '<button class="cg-btn warn" id="cg-close">✕ Đóng Game</button>' +
         '</div>' +
       '</div>' +
-      '<iframe id="cg-ifr" src="' + g.file + '?v=3" style="flex:1;width:100%;border:0;background:#0f172a" allow="autoplay; fullscreen"></iframe>';
+      '<iframe id="cg-ifr" src="' + g.file + '?v=4" style="flex:1;width:100%;border:0;background:#0f172a" allow="autoplay; fullscreen"></iframe>';
 
     document.body.appendChild(ov);
     var ifr = ov.querySelector('#cg-ifr');
