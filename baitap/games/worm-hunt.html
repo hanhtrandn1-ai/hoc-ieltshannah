@@ -147,11 +147,15 @@
     cow:'🐮',pig:'🐷',sheep:'🐑',chicken:'🐔',duck:'🦆',horse:'🐴',rabbit:'🐰',goat:'🐐',
     dog:'🐶',cat:'🐱',bird:'🐦',frog:'🐸',lion:'🦁',tiger:'🐯',bear:'🐻',monkey:'🐵',elephant:'🐘',
     cockroach:'🪳',ladybug:'🐞',cicada:'🦗',caterpillar:'🐛',dragonfly:'🪲',mosquito:'🦟',snail:'🐌',fly:'🪰',beetle:'🪲',ant:'🐜',bee:'🐝',butterfly:'🦋',spider:'🕷️',worm:'🪱',
-    sun:'☀️',car:'🚗',bus:'🚌',train:'🚆',star:'⭐',book:'📖',cake:'🍰',fish:'🐟',hot:'🥵',ant:'🐜'
+    sun:'☀️',car:'🚗',bus:'🚌',train:'🚆',star:'⭐',book:'📖',cake:'🍰',fish:'🐟',hot:'🥵',
+    bank:'🏦',cinema:'🎬',hospital:'🏥',library:'📚',supermarket:'🛒',park:'🏞️',cafe:'☕','bus station':'🚌',market:'🏪',square:'🏛️','sports centre':'🏟️','swimming pool':'🏊',map:'🗺️',road:'🛣️',town:'🏘️',city:'🏙️',village:'🏡',kitchen:'🍳',bedroom:'🛏️',bathroom:'🛁','living room':'🛋️',garden:'🌷',stairs:'🪜',balcony:'🪴',house:'🏠',home:'🏡',school:'🏫',shop:'🛍️',store:'🏪',zoo:'🦁',beach:'🏖️',farm:'🌾',forest:'🌲',mountain:'⛰️',river:'🏞️',lake:'🏞️',bridge:'🌉'
   };
   function getEmoji(w, given) {
     if (given && given !== '🌟') return given;
-    return EMOJI[String(w || '').toLowerCase().trim()] || '🌟';
+    const low = String(w || '').toLowerCase().trim();
+    if (EMOJI[low]) return EMOJI[low];
+    for (const k of Object.keys(EMOJI)) { if (low.includes(k)) return EMOJI[k]; }
+    return '🖼️';
   }
 
   const ARENA_W = 1800, ARENA_H = 1200;
@@ -541,7 +545,10 @@
 
   window.addEventListener('message', ev => {
     if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
-    const list = (ev.data.words || []).map(w => ({ w: String(w.w || w), e: getEmoji(w.w || w, w.e) }));
+    const list = (ev.data.words || []).map(w => {
+      const txt = typeof w === 'string' ? w : (w.w || w.en || '');
+      return { w: String(txt).trim(), e: getEmoji(txt, w.e) };
+    }).filter(x => x.w && x.w !== '[object Object]');
     if (!list.length) return;
     state.theme = 'custom';
     state.words = list;

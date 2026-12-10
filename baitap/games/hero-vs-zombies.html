@@ -407,10 +407,13 @@
 
   window.addEventListener('message', ev => {
     if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
-    const list = (ev.data.words || []).map(w => ({
-      w: String(w.w || w),
-      e: (w.e && w.e !== '🌟') ? w.e : (EMOJI[String(w.w || w).toLowerCase()] || '🖼️')
-    }));
+    const list = (ev.data.words || []).map(w => {
+      const txt = typeof w === 'string' ? w : (w.w || w.en || '');
+      return {
+        w: String(txt).trim(),
+        e: (w.e && w.e !== '🌟') ? w.e : (EMOJI[String(txt).toLowerCase()] || '🖼️')
+      };
+    }).filter(x => x.w && x.w !== '[object Object]');
     if (list.length >= 2) {
       state.picPool = list;
       state.qmode = 'pic';
