@@ -2321,24 +2321,59 @@ function renderKidsGamesHub(box){
     } else if(g1Done||g2Done){
       sumHtml='<div class="kg-sum"><b>✨ Con đã xong '+(g1Done?'Trò 1 ('+gs.g1Sec.toFixed(1)+'s)':'Trò 2 ('+gs.g2Sec.toFixed(1)+'s)')+'!</b> Chơi nốt trò còn lại để xem tổng thời gian & xếp hạng trong lớp nhé!</div>';
     }
-    box.innerHTML='<div class="kg-sec"><div class="kg-head"><div class="ic">🎮</div><div><b>Xem ai chơi game giỏi hơn nào?</b><small>Hoàn thành cả 2 trò chơi càng nhanh để leo hạng đầu lớp nhé!</small></div></div>'+
+    var isSk = ((S.student&&S.student.level)||'').toLowerCase().indexOf('super')>=0;
+    var g3Title = isSk ? '🗺️ Trò 3 · Thám Tử Nhí' : '⚔️ Trò 3 · Đại Chiến Từ Vựng';
+    var g3Sub = isSk ? 'Kid Explorer (4 bối cảnh)' : 'Hero vs. Cute Zombies';
+    var g3File = isSk ? './games/kid-explorer.html' : './games/hero-vs-zombies.html';
+    box.innerHTML='<div class="kg-sec"><div class="kg-head"><div class="ic">🎮</div><div><b>Xem ai chơi game giỏi hơn nào?</b><small>Hoàn thành các trò chơi càng nhanh để leo hạng đầu lớp nhé!</small></div></div>'+
       '<div class="kg-grid">'+
         '<div class="kg-card g1"><span class="tag">🕵️ Trò 1 · Từ vựng</span><h3>Thám Tử Siêu Tốc: Ai Tìm Nhanh Nhất?</h3>'+
           '<div class="meta">Bối cảnh: <b>'+esc(scene.name)+'</b> · '+Math.min(6,cards.length)+' từ vựng'+(g1Done?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g1Sec.toFixed(1)+' giây</span>':'')+'</div>'+
           '<button class="btn" id="kg1">'+(g1Done?'Chơi lại Trò 1':'Bắt đầu Trò 1 →')+'</button></div>'+
-        '<div class="kg-card g2"><span class="tag">🎤 Trò 2 · Phát âm Phonics</span><h3>Đường Đua Phát Âm: Ai Đọc Chuẩn Nhất?</h3>'+
-          '<div class="meta">Tháng '+mon+' ('+ph.sounds.join(', ')+') · Đọc đúng âm & từ để mở cửa về đích!'+(g2Done?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g2Sec.toFixed(1)+' giây</span>':'')+'</div>'+
+        '<div class="kg-card g2"><span class="tag">🎙️ Trò 2 · Phát âm AR</span><h3>Voice Ring Runner: Đọc Chuẩn Về Đích!</h3>'+
+          '<div class="meta">Tháng '+mon+' ('+ph.sounds.join(', ')+') · Đọc to âm & từ qua micro để mở cổng gỗ!'+(g2Done?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g2Sec.toFixed(1)+' giây</span>':'')+'</div>'+
           '<button class="btn accent" id="kg2">'+(g2Done?'Chơi lại Trò 2':'Bắt đầu Trò 2 →')+'</button></div>'+
+        '<div class="kg-card g1" style="border-color:#0ea5e9"><span class="tag">'+g3Title+'</span><h3>'+g3Sub+'</h3>'+
+          '<div class="meta">Ôn tập '+cards.length+' từ vựng buổi học hôm nay theo phong cách mới!'+(gs.g3Score!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g3Score+' điểm</span>':'')+'</div>'+
+          '<button class="btn" id="kg3">'+(gs.g3Score!=null?'Chơi lại Trò 3':'Bắt đầu Trò 3 →')+'</button></div>'+
       '</div>'+sumHtml+'</div>';
+    function openKidsGameOverlay(file, wordList, topicLbl, onDoneCb){
+      var ov=document.createElement('div');
+      ov.style.cssText='position:fixed;inset:0;z-index:9999;background:#0f172a;display:flex;flex-direction:column';
+      ov.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 14px;background:#1e293b;color:#fff"><b>🎮 '+esc(topicLbl)+'</b><button class="btn sm" id="kg-ov-x" style="background:#ef4444;color:#fff;border:0">✕ Thoát</button></div><iframe src="'+file+'?v=1" style="flex:1;width:100%;border:0" allow="camera; microphone; autoplay; fullscreen"></iframe>';
+      document.body.appendChild(ov);
+      var ifr=ov.querySelector('iframe');
+      function onMsg(ev){
+        if(ev.data && ev.data.type==='HANNAH_GAME_DONE'){
+          window.removeEventListener('message', onMsg);
+          if(onDoneCb) onDoneCb(ev.data);
+          setTimeout(function(){ if(ov.parentNode) ov.remove(); }, 1200);
+        }
+      }
+      window.addEventListener('message', onMsg);
+      ifr.addEventListener('load', function(){
+        try{ ifr.contentWindow.postMessage({ type:'LOAD_HANNAH_TOPIC', topicName:topicLbl, words:wordList }, '*'); }catch(e){}
+      });
+      ov.querySelector('#kg-ov-x').onclick=function(){ window.removeEventListener('message', onMsg); ov.remove(); };
+    }
     $('#kg1').onclick=function(){ kidsGameVocab(cards, scene, function(sec){
       var st=getKidsGameState(); st.g1Sec=sec; saveKidsGameState(st);
       try{ api('api_fcSave', S.student.id, cards.slice(0,6).map(function(c){ return {w:c.w, ok:true}; }), 6); }catch(e){}
       renderKidsGamesHub(box);
     }); };
-    $('#kg2').onclick=function(){ kidsGamePhonics(mon, function(sec){
-      var st=getKidsGameState(); st.g2Sec=sec; saveKidsGameState(st);
-      renderKidsGamesHub(box);
-    }); };
+    $('#kg2').onclick=function(){
+      var phWords = ph.sounds.concat(cards.slice(0,6).map(function(c){ return c.w; })).slice(0,10).map(function(x){ return {w:x}; });
+      openKidsGameOverlay('./games/voice-ring-runner.html', phWords, 'Phát âm Tháng '+mon, function(res){
+        var st=getKidsGameState(); st.g2Sec=Math.max(1, Number(res.sec||30)); saveKidsGameState(st);
+        renderKidsGamesHub(box);
+      });
+    };
+    $('#kg3').onclick=function(){
+      openKidsGameOverlay(g3File, cards.map(function(c){ return {w:c.w, e:c.e}; }), g3Sub, function(res){
+        var st=getKidsGameState(); st.g3Score=res.score||0; saveKidsGameState(st);
+        renderKidsGamesHub(box);
+      });
+    };
   }).catch(function(){ box.innerHTML=''; });
 }
 
@@ -3084,6 +3119,7 @@ function smfBuildSidebar(activeId, todo, done){
         '<button type="button" class="smf-btn'+(SMF_VIEW==='g1'?' on':'')+'" data-smf="g1">🫧 Bắn bong bóng</button>'+
         '<button type="button" class="smf-btn'+(SMF_VIEW==='g2'?' on':'')+'" data-smf="g2">🧩 Nối từ</button>'+
         '<button type="button" class="smf-btn'+(SMF_VIEW==='g3'?' on':'')+'" data-smf="g3">🌉 Xây cầu</button>'+
+        ((st.level==='movers'||st.level==='flyers')?'<button type="button" class="smf-btn'+(SMF_VIEW==='g4'?' on':'')+'" data-smf="g4">⚔️ Đại Chiến Từ Vựng</button>':'')+
       '</div>'+
       '<button type="button" class="smf-btn'+(SMF_VIEW==='work'?' on':'')+'" data-smf="work">✏️ Làm bài</button>'+
     '</div>' : '';
@@ -3141,6 +3177,15 @@ function renderSmfWorkspace(){
   if(SMF_VIEW==='g1'){ mountSmfBubbleGame(parsed.vocab, main); return; }
   if(SMF_VIEW==='g2'){ mountSmfMatchGame(parsed.vocab, main); return; }
   if(SMF_VIEW==='g3'){ mountSmfBridgeGame(parsed.sentences, main); return; }
+  if(SMF_VIEW==='g4'){
+    main.innerHTML='<div class="card" style="padding:0;overflow:hidden;height:78vh"><iframe id="smf-g4-ifr" src="./games/hero-vs-zombies.html?v=1" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen"></iframe></div>';
+    var ifr=$('#smf-g4-ifr',main);
+    ifr.addEventListener('load', function(){
+      var wList=(parsed.vocab||[]).map(function(v){ return {w:v.w||v, e:v.e||''}; });
+      if(wList.length>=2){ try{ ifr.contentWindow.postMessage({ type:'LOAD_HANNAH_TOPIC', topicName:a.title, words:wList }, '*'); }catch(e){} }
+    });
+    return;
+  }
   // 1.3 Làm bài: giữ giao diện làm bài cũ, phần 1 chỉ ghi âm câu trả lời
   var wHtml='<h2 style="margin-top:0">'+esc(a.title)+'</h2>'+
     '<div class="chips" style="margin:6px 0 12px">'+(a.dueDate?'<span class="chip">⏰ Hạn '+fmtDue(a.dueDate)+'</span>':'')+
