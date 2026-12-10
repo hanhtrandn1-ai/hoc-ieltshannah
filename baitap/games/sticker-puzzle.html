@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Sticker Puzzle — Classroom Vocabulary Game</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{
+  height:100%;font-family:'Segoe UI',system-ui,sans-serif;color:#1e293b;overflow:hidden;user-select:none;
+  background-color:#faf7f0;
+  background-image:linear-gradient(to right,rgba(214,203,184,.35) 1px,transparent 1px),
+                   linear-gradient(to bottom,rgba(214,203,184,.35) 1px,transparent 1px);
+  background-size:24px 24px;
+}
+.app{width:100vw;height:100vh;display:flex;flex-direction:column;justify-content:space-between;padding:10px 16px}
+.topbar{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;
+  background:rgba(255,255,255,.92);border:1.5px solid #e7e0d2;border-radius:16px;padding:8px 14px;
+  box-shadow:0 4px 14px rgba(0,0,0,.05);
+}
+.grp{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.brand{background:#fff;border:1.5px solid #e2e8f0;font-weight:900;padding:5px 13px;border-radius:999px;font-size:14px}
+.cat-pill{background:#bbf7d0;color:#14532d;padding:5px 12px;border-radius:999px;font-weight:800;font-size:13px}
+.pill{
+  border:1px solid #cbd5e1;background:#fff;color:#334155;
+  padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:700;cursor:pointer;transition:.15s;
+}
+.pill.on{background:#3b82f6;color:#fff;border-color:#2563eb}
+.pill.piece-on{background:#f87171;color:#fff;border-color:#ef4444}
+
+.center{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:10px 0}
+.scrap-card{
+  position:relative;width:min(680px,92vw);background:#fff;border-radius:22px;padding:18px 18px 12px;
+  box-shadow:0 18px 45px rgba(15,23,42,.12);border:1px solid #e2e8f0;
+}
+.washi{
+  position:absolute;top:-12px;width:96px;height:26px;z-index:10;opacity:.88;
+  box-shadow:0 2px 6px rgba(0,0,0,.1);pointer-events:none;
+}
+.washi.left{left:18px;background:#bbf7d0;transform:rotate(-16deg)}
+.washi.right{right:18px;background:#fbcfe8;transform:rotate(16deg)}
+
+.board-wrap{
+  position:relative;width:100%;height:min(350px,49vh);border-radius:14px;overflow:hidden;
+  background:#f8fafc;border:2px solid #e2e8f0;
+}
+.room-art{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.room-art svg,.room-art img{width:100%;height:100%;object-fit:contain}
+.jigsaw-svg{position:absolute;inset:0;width:100%;height:100%;z-index:4}
+.jigsaw-piece{
+  cursor:pointer;transition:transform .42s cubic-bezier(.4,0,.2,1), opacity .38s ease;
+  transform-box:fill-box;transform-origin:top right;
+}
+.jigsaw-piece:hover{filter:brightness(1.04)}
+.jigsaw-piece.peeled{
+  opacity:0;transform:translate(16px,-22px) rotate(-18deg) scale(.68);pointer-events:none;
+}
+
+.card-footer{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:10px;margin-top:8px;
+  border-top:1px dashed #cbd5e1;
+}
+.word-hint{font-size:20px;font-weight:900;letter-spacing:3px;color:#94a3b8}
+.word-revealed{
+  background:#fef3c7;color:#92400e;border:2px solid #facc15;border-radius:999px;padding:6px 18px;
+  font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 4px 12px rgba(250,204,21,.3);
+}
+.bot-bar{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.btn{border:0;border-radius:999px;padding:10px 18px;font-weight:800;font-size:14px;cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{transform:translateY(-2px)}
+.btn-c{background:#fff;color:#334155;border:1.5px solid #cbd5e1}
+.btn-y{background:#facc15;color:#111827}
+.btn-r{background:#f87171;color:#fff}
+.btn-g{background:#22c55e;color:#fff}
+
+.modal-bg{position:fixed;inset:0;z-index:50;background:rgba(15,23,42,.65);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:16px}
+.modal{background:#fff;color:#0f172a;border-radius:22px;max-width:680px;width:100%;max-height:88vh;display:flex;flex-direction:column;overflow:hidden}
+.modal-hd{padding:14px 20px;background:#faf7f0;border-bottom:1px solid #e7e0d2;display:flex;justify-content:space-between;align-items:center}
+.modal-bd{padding:18px 20px;overflow:auto;display:flex;flex-direction:column;gap:10px}
+.inp{padding:8px 11px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:14px;width:100%}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="topbar">
+    <div class="grp">
+      <span class="brand">🧩 Sticker Puzzle</span>
+      <span class="cat-pill" id="hud-cat">Rooms in the House</span>
+      <span class="pill" id="hud-cnt">1/6</span>
+    </div>
+    <div class="grp">
+      <span style="font-size:12px;color:#64748b;font-weight:700">Pieces:</span>
+      <button class="pill" data-pc="4,2">8</button>
+      <button class="pill piece-on" data-pc="4,3">12</button>
+      <button class="pill" data-pc="4,4">16</button>
+      <button class="pill on" id="t-spd" style="margin-left:4px">⏱️ 1.5s</button>
+    </div>
+    <div class="grp">
+      <button class="pill on" id="t-voice">🔊 Voice ON</button>
+      <button class="pill on" id="t-sfx">🔊 SFX ON</button>
+      <button class="pill" id="t-edit">✏️ Edit</button>
+    </div>
+  </div>
+
+  <div class="center">
+    <div class="scrap-card">
+      <div class="washi left"></div>
+      <div class="washi right"></div>
+      <div class="board-wrap">
+        <div class="room-art" id="room-art"></div>
+        <svg class="jigsaw-svg" id="jigsaw-svg" viewBox="0 0 400 300" preserveAspectRatio="none"></svg>
+      </div>
+      <div class="card-footer">
+        <div style="font-weight:800;font-size:13.5px" id="ft-stat">🟢 Peeling 1.5s</div>
+        <div id="ft-word"><span class="word-hint">? ? ?</span></div>
+        <div style="font-weight:800;font-size:13.5px;color:#64748b" id="ft-left">12 / 12 left</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bot-bar">
+    <button class="btn btn-c" id="b-prev">◀ Prev</button>
+    <button class="btn btn-y" id="b-pause">⏸ Pause</button>
+    <button class="btn btn-r" id="b-show">👁️ Show Word</button>
+    <button class="btn btn-c" id="b-rep">🔄 Replay</button>
+    <button class="btn btn-g" id="b-next">Next Picture ▶</button>
+  </div>
+</div>
+
+<div id="modal-root"></div>
+
+<script>
+(function(){
+'use strict';
+const ROOMS = [
+  { word: 'living room', svg: '<svg viewBox="0 0 400 300"><rect width="400" height="220" fill="#fef3c7"/><rect y="220" width="400" height="80" fill="#d97706" opacity=".35"/><rect x="40" y="36" width="90" height="80" fill="#bae6fd" stroke="#78350f" stroke-width="4"/><line x1="85" y1="36" x2="85" y2="116" stroke="#78350f" stroke-width="3"/><line x1="40" y1="76" x2="130" y2="76" stroke="#78350f" stroke-width="3"/><rect x="170" y="55" width="95" height="60" rx="6" fill="#1e293b" stroke="#3b82f6" stroke-width="4"/><rect x="120" y="155" width="160" height="65" rx="14" fill="#f97316" stroke="#9a3412" stroke-width="3"/><rect x="135" y="140" width="130" height="28" rx="8" fill="#fb923c"/><rect x="310" y="65" width="46" height="155" fill="#92400e"/><rect x="316" y="75" width="34" height="22" fill="#ef4444"/><rect x="316" y="110" width="34" height="22" fill="#3b82f6"/><circle cx="60" cy="190" r="18" fill="#22c55e"/></svg>' },
+  { word: 'dining room', svg: '<svg viewBox="0 0 400 300"><rect width="400" height="220" fill="#e0f2fe"/><rect y="220" width="400" height="80" fill="#b45309" opacity=".35"/><line x1="200" y1="0" x2="200" y2="42" stroke="#475569" stroke-width="4"/><path d="M165,42 L235,42 L220,66 L180,66 Z" fill="#facc15" stroke="#a16207" stroke-width="3"/><rect x="115" y="148" width="170" height="16" rx="5" fill="#92400e"/><line x1="135" y1="164" x2="135" y2="232" stroke="#78350f" stroke-width="8"/><line x1="265" y1="164" x2="265" y2="232" stroke="#78350f" stroke-width="8"/><rect x="82" y="132" width="28" height="98" rx="4" fill="#ef4444"/><rect x="290" y="132" width="28" height="98" rx="4" fill="#ef4444"/><circle cx="200" cy="142" r="10" fill="#22c55e"/></svg>' },
+  { word: 'bedroom', svg: '<svg viewBox="0 0 400 300"><rect width="400" height="220" fill="#f3e8ff"/><rect y="220" width="400" height="80" fill="#a855f7" opacity=".2"/><rect x="46" y="42" width="84" height="72" fill="#1e293b" stroke="#fff" stroke-width="4"/><circle cx="96" cy="70" r="14" fill="#fde047"/><rect x="90" y="145" width="220" height="75" rx="10" fill="#3b82f6" stroke="#1e3a8a" stroke-width="3"/><rect x="105" y="128" width="60" height="24" rx="8" fill="#fff"/><rect x="150" y="155" width="150" height="55" rx="8" fill="#93c5fd"/><rect x="328" y="160" width="38" height="60" fill="#92400e"/><polygon points="347,124 330,154 364,154" fill="#facc15"/></svg>' },
+  { word: 'kitchen', svg: '<svg viewBox="0 0 400 300"><rect width="400" height="220" fill="#ecfdf5"/><rect y="220" width="400" height="80" fill="#cbd5e1"/><rect x="28" y="60" width="82" height="160" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="3"/><line x1="28" y1="125" x2="110" y2="125" stroke="#64748b" stroke-width="3"/><rect x="128" y="140" width="240" height="80" fill="#fb923c" stroke="#9a3412" stroke-width="3"/><rect x="165" y="156" width="66" height="48" fill="#1e293b" stroke="#cbd5e1" stroke-width="3"/><rect x="260" y="124" width="60" height="16" fill="#94a3b8"/><rect x="145" y="46" width="190" height="52" fill="#fde68a" stroke="#b45309" stroke-width="3"/></svg>' },
+  { word: 'bathroom', svg: '<svg viewBox="0 0 400 300"><rect width="400" height="220" fill="#e0f2fe"/><rect y="220" width="400" height="80" fill="#7dd3fc"/><ellipse cx="120" cy="86" rx="38" ry="48" fill="#bae6fd" stroke="#fff" stroke-width="5"/><rect x="92" y="152" width="56" height="68" fill="#fff" stroke="#94a3b8" stroke-width="3"/><path d="M180,158 L350,158 L336,216 L194,216 Z" fill="#fff" stroke="#38bdf8" stroke-width="4"/><circle cx="225" cy="144" r="14" fill="#f8fafc"/><circle cx="255" cy="140" r="16" fill="#f8fafc"/><circle cx="285" cy="145" r="13" fill="#f8fafc"/></svg>' },
+  { word: 'garden', svg: '<svg viewBox="0 0 400 300"><rect width="400" height="190" fill="#bae6fd"/><rect y="190" width="400" height="110" fill="#4ade80"/><circle cx="330" cy="54" r="28" fill="#fde047"/><rect x="74" y="120" width="22" height="80" fill="#78350f"/><circle cx="85" cy="100" r="44" fill="#16a34a"/><circle cx="190" cy="228" r="12" fill="#ef4444"/><circle cx="240" cy="240" r="12" fill="#facc15"/><circle cx="290" cy="222" r="12" fill="#ec4899"/><path d="M150,210 L350,210" stroke="#92400e" stroke-width="4" stroke-dasharray="10 10"/></svg>' }
+];
+
+const PASTEL = ['#fef08a','#bae6fd','#bbf7d0','#fbcfe8'];
+const SPEEDS = [1000, 1500, 2500];
+let state = {
+  catName: 'Rooms in the House',
+  cards: ROOMS.map(r => ({ ...r, img: '' })),
+  idx: 0,
+  cols: 4, rows: 3,
+  spdIdx: 1, // 1.5s default
+  paused: false,
+  revealed: false,
+  voice: true,
+  sfx: true,
+  timer: null
+};
+
+let AC = null;
+function peelSfx() {
+  if (!state.sfx) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    if (AC.state === 'suspended') AC.resume();
+    const len = AC.sampleRate * 0.11, buf = AC.createBuffer(1, len, AC.sampleRate), data = buf.getChannelData(0);
+    for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / len);
+    const src = AC.createBufferSource(); src.buffer = buf;
+    const flt = AC.createBiquadFilter(); flt.type = 'bandpass'; flt.frequency.value = 1800;
+    const g = AC.createGain(); g.gain.value = 0.22;
+    src.connect(flt); flt.connect(g); g.connect(AC.destination);
+    src.start();
+  } catch (e) {}
+}
+function speak(w) {
+  if (!state.voice) return;
+  try { if (window.speechSynthesis) { window.speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(w); u.lang = 'en-US'; u.rate = 0.92; window.speechSynthesis.speak(u); } } catch (e) {}
+}
+function esc(s) { return String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+function buildJigsawPath(c, r, cols, rows, W, H, hTabs, vTabs) {
+  const pw = W / cols, ph = H / rows, x0 = c * pw, y0 = r * ph;
+  const tW = pw * 0.22, tH = ph * 0.22;
+  let d = `M ${x0} ${y0} `;
+  // Top edge
+  if (r === 0) d += `L ${x0+pw} ${y0} `;
+  else {
+    const dir = vTabs[r-1][c];
+    d += `L ${x0+pw*0.35} ${y0} C ${x0+pw*0.35} ${y0-dir*tH}, ${x0+pw*0.65} ${y0-dir*tH}, ${x0+pw*0.65} ${y0} L ${x0+pw} ${y0} `;
+  }
+  // Right edge
+  if (c === cols - 1) d += `L ${x0+pw} ${y0+ph} `;
+  else {
+    const dir = hTabs[r][c];
+    d += `L ${x0+pw} ${y0+ph*0.35} C ${x0+pw+dir*tW} ${y0+ph*0.35}, ${x0+pw+dir*tW} ${y0+ph*0.65}, ${x0+pw} ${y0+ph*0.65} L ${x0+pw} ${y0+ph} `;
+  }
+  // Bottom edge
+  if (r === rows - 1) d += `L ${x0} ${y0+ph} `;
+  else {
+    const dir = vTabs[r][c];
+    d += `L ${x0+pw*0.65} ${y0+ph} C ${x0+pw*0.65} ${y0+ph-dir*tH}, ${x0+pw*0.35} ${y0+ph-dir*tH}, ${x0+pw*0.35} ${y0+ph} L ${x0} ${y0+ph} `;
+  }
+  // Left edge
+  if (c === 0) d += `Z`;
+  else {
+    const dir = hTabs[r][c-1];
+    d += `L ${x0} ${y0+ph*0.65} C ${x0+dir*tW} ${y0+ph*0.65}, ${x0+dir*tW} ${y0+ph*0.35}, ${x0} ${y0+ph*0.35} Z`;
+  }
+  return d;
+}
+
+function updateFooter() {
+  const total = state.cols * state.rows;
+  const rem = document.querySelectorAll('.jigsaw-piece:not(.peeled)').length;
+  document.getElementById('ft-left').textContent = rem + ' / ' + total + ' left';
+  const st = document.getElementById('ft-stat');
+  if (state.revealed) st.textContent = '🔴 Revealed';
+  else if (state.paused) st.textContent = '⏸️ Paused';
+  else st.textContent = '🟢 Peeling ' + (SPEEDS[state.spdIdx] / 1000) + 's';
+}
+
+function stopTimer() { if (state.timer) { clearInterval(state.timer); state.timer = null; } }
+function startTimer() {
+  stopTimer();
+  if (state.paused || state.revealed) return;
+  state.timer = setInterval(() => {
+    const rem = [...document.querySelectorAll('.jigsaw-piece:not(.peeled)')];
+    if (!rem.length) { revealWord(); return; }
+    const pick = rem[Math.floor(Math.random() * rem.length)];
+    pick.classList.add('peeled');
+    peelSfx();
+    updateFooter();
+  }, SPEEDS[state.spdIdx]);
+}
+
+function revealWord() {
+  stopTimer();
+  state.revealed = true;
+  document.querySelectorAll('.jigsaw-piece').forEach((p, i) => setTimeout(() => p.classList.add('peeled'), i * 25));
+  const card = state.cards[state.idx % state.cards.length];
+  document.getElementById('ft-word').innerHTML = '<button class="word-revealed" id="say-w">✨ ' + esc(card.word) + ' ✨</button>';
+  document.getElementById('say-w').onclick = () => speak(card.word);
+  speak(card.word);
+  updateFooter();
+}
+
+function loadPuzzle() {
+  stopTimer();
+  state.revealed = false; state.paused = false;
+  document.getElementById('b-pause').textContent = '⏸ Pause';
+  const card = state.cards[state.idx % state.cards.length];
+  document.getElementById('hud-cat').textContent = state.catName;
+  document.getElementById('hud-cnt').textContent = (state.idx + 1) + '/' + state.cards.length;
+  document.getElementById('ft-word').innerHTML = '<span class="word-hint">? ? ?</span>';
+
+  document.getElementById('room-art').innerHTML = card.img
+    ? '<img src="' + esc(card.img) + '" alt="">'
+    : (card.svg || '<svg viewBox="0 0 400 300"><text x="200" y="185" text-anchor="middle" font-size="130">' + (card.emoji || '🧩') + '</text></svg>');
+
+  const cols = state.cols, rows = state.rows, W = 400, H = 300;
+  const hTabs = Array.from({ length: rows }, () => Array.from({ length: cols - 1 }, () => Math.random() > 0.5 ? 1 : -1));
+  const vTabs = Array.from({ length: rows - 1 }, () => Array.from({ length: cols }, () => Math.random() > 0.5 ? 1 : -1));
+  let paths = '';
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      const col = PASTEL[(r * cols + c) % PASTEL.length];
+      const d = buildJigsawPath(c, r, cols, rows, W, H, hTabs, vTabs);
+      paths += `<path class="jigsaw-piece" d="${d}" fill="${col}" stroke="rgba(255,255,255,0.9)" stroke-width="2.2"/>`;
+    }
+  }
+  const svg = document.getElementById('jigsaw-svg');
+  svg.innerHTML = paths;
+  svg.querySelectorAll('.jigsaw-piece').forEach(p => p.onclick = () => {
+    p.classList.add('peeled'); peelSfx(); updateFooter();
+  });
+  updateFooter();
+  startTimer();
+}
+
+document.querySelectorAll('[data-pc]').forEach(b => b.onclick = () => {
+  const [c, r] = b.dataset.pc.split(',').map(Number);
+  state.cols = c; state.rows = r;
+  document.querySelectorAll('[data-pc]').forEach(x => x.classList.toggle('piece-on', x === b));
+  loadPuzzle();
+});
+document.getElementById('t-spd').onclick = function() {
+  state.spdIdx = (state.spdIdx + 1) % SPEEDS.length;
+  this.textContent = '⏱️ ' + (SPEEDS[state.spdIdx] / 1000) + 's';
+  updateFooter(); startTimer();
+};
+document.getElementById('t-voice').onclick = function() { state.voice = !state.voice; this.classList.toggle('on', state.voice); this.textContent = state.voice ? '🔊 Voice ON' : '🔇 Voice OFF'; };
+document.getElementById('t-sfx').onclick = function() { state.sfx = !state.sfx; this.classList.toggle('on', state.sfx); this.textContent = state.sfx ? '🔊 SFX ON' : '🔇 SFX OFF'; };
+
+document.getElementById('b-pause').onclick = function() {
+  if (state.revealed) return;
+  state.paused = !state.paused;
+  this.textContent = state.paused ? '▶ Resume' : '⏸ Pause';
+  updateFooter();
+  if (state.paused) stopTimer(); else startTimer();
+};
+document.getElementById('b-show').onclick = revealWord;
+document.getElementById('b-rep').onclick = loadPuzzle;
+document.getElementById('b-prev').onclick = () => { state.idx = (state.idx - 1 + state.cards.length) % state.cards.length; loadPuzzle(); };
+document.getElementById('b-next').onclick = () => { state.idx = (state.idx + 1) % state.cards.length; loadPuzzle(); };
+
+document.getElementById('t-edit').onclick = () => {
+  stopTimer();
+  const root = document.getElementById('modal-root');
+  function draw() {
+    root.innerHTML = '<div class="modal-bg"><div class="modal">' +
+      '<div class="modal-hd"><b>✏️ Edit Puzzle Cards</b><button class="btn btn-r" id="ed-x" style="padding:5px 12px">✕ Close</button></div>' +
+      '<div class="modal-bd">' +
+        '<div class="row"><input id="ed-w" class="inp" placeholder="Word" style="flex:1"><input id="ed-e" class="inp" placeholder="Emoji (e.g. 🛋️)" style="width:90px"><input id="ed-u" class="inp" placeholder="Image URL (optional)" style="flex:1"><button class="btn btn-g" id="ed-add">+ Add</button></div>' +
+        '<div style="display:grid;gap:6px">' + state.cards.map((c,i) => '<div class="row" style="justify-content:space-between;background:#f8fafc;padding:6px 10px;border-radius:10px"><b>' + esc(c.word) + '</b><button class="btn btn-r" data-dc="' + i + '" style="padding:4px 9px;font-size:12px">Delete</button></div>').join('') + '</div>' +
+      '</div></div></div>';
+    document.getElementById('ed-x').onclick = () => { root.innerHTML = ''; loadPuzzle(); };
+    document.getElementById('ed-add').onclick = () => {
+      const w = document.getElementById('ed-w').value.trim(); if (!w) return;
+      state.cards.push({ word: w, emoji: document.getElementById('ed-e').value.trim() || '🧩', img: document.getElementById('ed-u').value.trim() });
+      draw();
+    };
+    root.querySelectorAll('[data-dc]').forEach(b => b.onclick = () => { if (state.cards.length > 1) { state.cards.splice(+b.dataset.dc, 1); state.idx = 0; draw(); } });
+  }
+  draw();
+};
+
+window.addEventListener('message', ev => {
+  if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
+  const list = (ev.data.words || []).map(w => ({ word: String(w.w || w), emoji: w.e || '🧩', img: '' }));
+  if (!list.length) return;
+  state.catName = ev.data.topicName || 'Lesson Review';
+  state.cards = list; state.idx = 0; loadPuzzle();
+});
+
+loadPuzzle();
+})();
+</script>
+</body>
+</html>

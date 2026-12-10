@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Minion Wall Blast — Classroom Vocabulary Game</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;font-family:'Segoe UI',system-ui,sans-serif;background:#0d112b;color:#fff;overflow:hidden;user-select:none}
+.app{width:100vw;height:100vh;display:flex;flex-direction:column;justify-content:space-between;padding:10px 16px}
+.topbar{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;
+  background:rgba(255,255,255,.07);border:1.5px solid rgba(250,204,21,.35);border-radius:16px;padding:8px 14px;
+}
+.grp{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.brand{background:#facc15;color:#0d112b;font-weight:900;padding:5px 13px;border-radius:999px;font-size:14px}
+.cat-pill{background:#1e3a8a;color:#bfdbfe;padding:5px 12px;border-radius:999px;font-weight:800;font-size:13px}
+.pill{
+  border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.1);color:#fff;
+  padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:700;cursor:pointer;transition:.15s;
+}
+.pill.on{background:#84cc16;color:#0d112b;border-color:#bef264}
+.pill.hole-on{background:#facc15;color:#0d112b;border-color:#fde047}
+
+.center{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:10px 0}
+.card-frame{
+  width:min(700px,92vw);border:5px solid #facc15;border-radius:22px;overflow:hidden;
+  background:#1e293b;box-shadow:0 22px 55px rgba(0,0,0,.6);display:flex;flex-direction:column;
+}
+.wall-wrap{
+  position:relative;width:100%;height:min(360px,50vh);background:radial-gradient(circle,#ffffff 0%,#e2e8f0 100%);
+  overflow:hidden;cursor:crosshair;
+}
+.art-bg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:20px}
+.art-bg svg,.art-bg img{max-width:80%;max-height:82%;object-fit:contain}
+#wall-cv,#fx-cv{position:absolute;inset:0;width:100%;height:100%}
+#fx-cv{pointer-events:none}
+
+.minion-actor{
+  position:absolute;width:82px;height:96px;pointer-events:none;z-index:8;
+  transition:left .22s ease-out, top .22s ease-out, transform .2s;
+  filter:drop-shadow(0 6px 12px rgba(0,0,0,.45));
+}
+.minion-actor.shake{animation:buttShake .28s ease-in-out 2}
+@keyframes buttShake{0%,100%{transform:translate(-50%,-50%) scaleX(-1) rotate(0)}50%{transform:translate(-50%,-50%) scaleX(-1) rotate(14deg)}}
+
+.card-footer{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;
+  background:#0f172a;border-top:3px solid #facc15;
+}
+.word-hint{font-size:20px;font-weight:900;letter-spacing:3px;color:#94a3b8}
+.word-revealed{
+  background:#facc15;color:#0d112b;border:0;border-radius:999px;padding:6px 18px;
+  font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 4px 14px rgba(250,204,21,.4);
+}
+.bot-bar{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.btn{border:0;border-radius:999px;padding:10px 18px;font-weight:800;font-size:14px;cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{transform:translateY(-2px)}
+.btn-d{background:#1e293b;color:#fff;border:1px solid #334155}
+.btn-b{background:#3b82f6;color:#fff} .btn-r{background:#f43f5e;color:#fff} .btn-g{background:#22c55e;color:#fff}
+
+.modal-bg{position:fixed;inset:0;z-index:50;background:rgba(13,17,43,.84);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:16px}
+.modal{background:#fff;color:#0f172a;border-radius:22px;max-width:680px;width:100%;max-height:88vh;display:flex;flex-direction:column;overflow:hidden}
+.modal-hd{padding:14px 20px;background:#fefce8;border-bottom:1px solid #fde047;display:flex;justify-content:space-between;align-items:center}
+.modal-bd{padding:18px 20px;overflow:auto;display:flex;flex-direction:column;gap:10px}
+.inp{padding:8px 11px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:14px;width:100%}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="topbar">
+    <div class="grp">
+      <span class="brand">🧱 Minion Wall Blast</span>
+      <span class="cat-pill" id="hud-cat">Animals</span>
+      <span class="pill" id="hud-cnt">1/15</span>
+    </div>
+    <div class="grp">
+      <span style="font-size:12px;color:#94a3b8;font-weight:700">Mode:</span>
+      <button class="pill on" id="m-blaster">💨 Fart Blaster</button>
+      <button class="pill" id="m-butt">🍑 Butt Mode</button>
+      <span style="font-size:12px;color:#94a3b8;font-weight:700;margin-left:4px">Hole:</span>
+      <button class="pill" data-hs="36">S</button>
+      <button class="pill hole-on" data-hs="58">M</button>
+      <button class="pill" data-hs="86">L</button>
+    </div>
+    <div class="grp">
+      <button class="pill on" id="t-voice">🔊 Voice ON</button>
+      <button class="pill on" id="t-sfx">💨 Fart SFX ON</button>
+      <button class="pill" id="t-edit">✏️ Edit</button>
+    </div>
+  </div>
+
+  <div class="center">
+    <div class="card-frame">
+      <div class="wall-wrap" id="wall-wrap">
+        <div class="art-bg" id="art-bg"></div>
+        <canvas id="wall-cv"></canvas>
+        <canvas id="fx-cv"></canvas>
+        <!-- Interactive Minion -->
+        <svg class="minion-actor" id="minion" style="left:86%;top:72%;transform:translate(-50%,-50%)" viewBox="0 0 100 115">
+          <rect x="22" y="12" width="56" height="84" rx="28" fill="#facc15" stroke="#ca8a04" stroke-width="3"/>
+          <rect x="22" y="30" width="56" height="11" fill="#1e293b"/>
+          <circle cx="40" cy="35" r="12" fill="#cbd5e1" stroke="#475569" stroke-width="2.5"/><circle cx="40" cy="35" r="7" fill="#fff"/><circle cx="40" cy="35" r="3" fill="#111"/>
+          <circle cx="62" cy="35" r="12" fill="#cbd5e1" stroke="#475569" stroke-width="2.5"/><circle cx="62" cy="35" r="7" fill="#fff"/><circle cx="62" cy="35" r="3" fill="#111"/>
+          <path d="M40,54 Q50,62 60,54" fill="none" stroke="#1e293b" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M22,68 L78,68 L78,86 Q78,100 50,100 Q22,100 22,86 Z" fill="#2563eb"/>
+          <!-- Fart Blaster Gun -->
+          <g id="gun-g">
+            <rect x="-2" y="54" width="26" height="12" rx="4" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+            <polygon points="-2,52 -12,48 -12,70 -2,66" fill="#0284c7"/>
+          </g>
+        </svg>
+      </div>
+      <div class="card-footer">
+        <div style="font-weight:800;font-size:14px;color:#a3e635" id="ft-blasts">💨 0 blasts</div>
+        <div id="ft-word"><span class="word-hint">? ? ?</span></div>
+        <div style="font-size:13px;font-weight:800;color:#cbd5e1" id="ft-mode">💨 Fart Blaster</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bot-bar">
+    <button class="btn btn-d" id="b-prev">◀ Prev</button>
+    <button class="btn btn-b" id="b-rand">🎯 Random Blast</button>
+    <button class="btn btn-r" id="b-reveal">👁️ Reveal Word</button>
+    <button class="btn btn-d" id="b-rebuild">🔄 Rebuild</button>
+    <button class="btn btn-g" id="b-next">Next Picture ▶</button>
+  </div>
+</div>
+
+<div id="modal-root"></div>
+
+<script>
+(function(){
+'use strict';
+const ANIMALS = [
+  { word: 'bird', emoji: '🐦' }, { word: 'duck', emoji: '🦆' }, { word: 'dog', emoji: '🐶' },
+  { word: 'cat', emoji: '🐱' }, { word: 'lion', emoji: '🦁' }, { word: 'elephant', emoji: '🐘' },
+  { word: 'monkey', emoji: '🐵' }, { word: 'tiger', emoji: '🐯' }, { word: 'rabbit', emoji: '🐰' },
+  { word: 'frog', emoji: '🐸' }, { word: 'pig', emoji: '🐷' }, { word: 'cow', emoji: '🐮' },
+  { word: 'horse', emoji: '🐴' }, { word: 'sheep', emoji: '🐑' }, { word: 'bear', emoji: '🐻' }
+];
+
+let state = {
+  catName: 'Animals',
+  cards: ANIMALS.map(a => ({ ...a, img: '' })),
+  idx: 0,
+  mode: 'blaster', // 'blaster' | 'butt'
+  holeR: 58,
+  voice: true,
+  sfx: true,
+  blasts: 0,
+  revealed: false
+};
+
+const wrap = document.getElementById('wall-wrap');
+const wallCv = document.getElementById('wall-cv');
+const fxCv = document.getElementById('fx-cv');
+const wCtx = wallCv.getContext('2d');
+const fxCtx = fxCv.getContext('2d');
+const minion = document.getElementById('minion');
+
+let AC = null;
+function playFartSfx() {
+  if (!state.sfx) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    if (AC.state === 'suspended') AC.resume();
+    const now = AC.currentTime;
+    const o = AC.createOscillator(), g = AC.createGain();
+    o.type = 'sawtooth';
+    o.frequency.setValueAtTime(145, now);
+    o.frequency.exponentialRampToValueAtTime(52, now + 0.28);
+    g.gain.setValueAtTime(0.24, now);
+    g.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+    o.connect(g); g.connect(AC.destination);
+    o.start(now); o.stop(now + 0.3);
+  } catch (e) {}
+}
+
+function speak(w) {
+  if (!state.voice) return;
+  try {
+    if (window.speechSynthesis) {
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(w);
+      u.lang = 'en-US'; u.rate = 0.92;
+      window.speechSynthesis.speak(u);
+    }
+  } catch (e) {}
+}
+
+function esc(s) { return String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+function drawBrickWall() {
+  const W = wallCv.width = fxCv.width = wrap.clientWidth;
+  const H = wallCv.height = fxCv.height = wrap.clientHeight;
+  wCtx.globalCompositeOperation = 'source-over';
+  wCtx.fillStyle = '#f8fafc';
+  wCtx.fillRect(0, 0, W, H);
+
+  const bw = 64, bh = 32, gap = 3;
+  for (let row = 0; row * bh < H + bh; row++) {
+    const off = (row % 2) * (bw / 2);
+    for (let col = -1; col * bw < W + bw; col++) {
+      const x = col * bw + off, y = row * bh;
+      wCtx.fillStyle = ((row + col) % 3 === 0) ? '#ea580c' : ((row + col) % 3 === 1) ? '#dc2626' : '#f97316';
+      wCtx.fillRect(x + gap/2, y + gap/2, bw - gap, bh - gap);
+    }
+  }
+
+  // Stick two warning signs onto the brick wall
+  function drawSign(x, y, rot, title, sub, bg) {
+    wCtx.save(); wCtx.translate(x, y); wCtx.rotate(rot);
+    wCtx.fillStyle = bg; wCtx.strokeStyle = '#111827'; wCtx.lineWidth = 3;
+    wCtx.beginPath(); wCtx.roundRect(0, 0, 148, 48, 8); wCtx.fill(); wCtx.stroke();
+    wCtx.fillStyle = '#111827'; wCtx.font = '900 13px sans-serif'; wCtx.fillText(title, 10, 21);
+    wCtx.font = '700 11px sans-serif'; wCtx.fillText(sub, 10, 38);
+    wCtx.restore();
+  }
+  drawSign(16, 14, -0.05, 'GRU LAB WALL', 'TOP SECRET ☢️', '#facc15');
+  drawSign(W - 166, 16, 0.05, 'NO FARTS!', 'Keep Clear 💨', '#fca5a5');
+}
+
+let particles = [];
+function spawnGas(x, y, r) {
+  for (let i = 0; i < 16; i++) {
+    const a = Math.random() * Math.PI * 2, sp = 1.5 + Math.random() * 3.5;
+    particles.push({ x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, r: 10 + Math.random() * (r * 0.4), life: 1, col: i % 2 ? '#a3e635' : '#fde047' });
+  }
+}
+function animFx() {
+  fxCtx.clearRect(0, 0, fxCv.width, fxCv.height);
+  particles = particles.filter(p => p.life > 0);
+  for (const p of particles) {
+    p.x += p.vx; p.y += p.vy; p.r += 0.6; p.life -= 0.035;
+    fxCtx.globalAlpha = Math.max(0, p.life);
+    fxCtx.fillStyle = p.col;
+    fxCtx.beginPath(); fxCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2); fxCtx.fill();
+  }
+  fxCtx.globalAlpha = 1;
+  requestAnimationFrame(animFx);
+}
+animFx();
+
+function blastAt(x, y) {
+  if (state.revealed) return;
+  state.blasts++;
+  document.getElementById('ft-blasts').textContent = '💨 ' + state.blasts + ' blasts';
+  playFartSfx();
+
+  // Move Minion
+  if (state.mode === 'butt') {
+    minion.style.left = x + 'px'; minion.style.top = y + 'px';
+    minion.classList.remove('shake'); void minion.offsetWidth; minion.classList.add('shake');
+  } else {
+    minion.style.left = Math.min(wallCv.width - 45, x + 75) + 'px';
+    minion.style.top = Math.min(wallCv.height - 45, y + 20) + 'px';
+  }
+
+  // Jagged comic hole via destination-out
+  const pts = [], spikes = 14;
+  for (let i = 0; i < spikes; i++) {
+    const a = (i / spikes) * Math.PI * 2;
+    const rad = state.holeR * (0.72 + Math.random() * 0.45);
+    pts.push([x + Math.cos(a) * rad, y + Math.sin(a) * rad]);
+  }
+  wCtx.save();
+  wCtx.globalCompositeOperation = 'destination-out';
+  wCtx.beginPath();
+  pts.forEach((p, i) => i === 0 ? wCtx.moveTo(p[0], p[1]) : wCtx.lineTo(p[0], p[1]));
+  wCtx.closePath(); wCtx.fill();
+
+  // Crisp jagged comic border
+  wCtx.globalCompositeOperation = 'source-over';
+  wCtx.strokeStyle = '#111827'; wCtx.lineWidth = 4; wCtx.stroke();
+  wCtx.strokeStyle = '#fff'; wCtx.lineWidth = 1.5; wCtx.stroke();
+  wCtx.restore();
+
+  spawnGas(x, y, state.holeR);
+}
+
+wrap.addEventListener('pointermove', e => {
+  if (state.revealed || state.mode !== 'blaster') return;
+  const r = wrap.getBoundingClientRect();
+  const x = Math.min(r.width - 40, Math.max(40, e.clientX - r.left + 55));
+  const y = Math.min(r.height - 40, Math.max(40, e.clientY - r.top + 10));
+  minion.style.left = x + 'px'; minion.style.top = y + 'px';
+});
+wrap.addEventListener('click', e => {
+  const r = wrap.getBoundingClientRect();
+  blastAt(e.clientX - r.left, e.clientY - r.top);
+});
+
+function loadCard(rebuild) {
+  const card = state.cards[state.idx % state.cards.length];
+  if (!card) return;
+  document.getElementById('hud-cat').textContent = state.catName;
+  document.getElementById('hud-cnt').textContent = (state.idx + 1) + '/' + state.cards.length;
+  document.getElementById('art-bg').innerHTML = card.img
+    ? '<img src="' + esc(card.img) + '" alt="">'
+    : '<svg viewBox="0 0 160 130"><text x="80" y="96" text-anchor="middle" font-size="96">' + (card.emoji || '🌟') + '</text></svg>';
+
+  if (rebuild) {
+    state.blasts = 0; state.revealed = false;
+    document.getElementById('ft-blasts').textContent = '💨 0 blasts';
+    document.getElementById('ft-word').innerHTML = '<span class="word-hint">? ? ?</span>';
+    minion.style.left = '86%'; minion.style.top = '72%';
+    drawBrickWall();
+  }
+}
+
+document.getElementById('m-blaster').onclick = () => {
+  state.mode = 'blaster';
+  document.getElementById('m-blaster').classList.add('on');
+  document.getElementById('m-butt').classList.remove('on');
+  document.getElementById('gun-g').style.display = 'block';
+  document.getElementById('ft-mode').textContent = '💨 Fart Blaster';
+};
+document.getElementById('m-butt').onclick = () => {
+  state.mode = 'butt';
+  document.getElementById('m-butt').classList.add('on');
+  document.getElementById('m-blaster').classList.remove('on');
+  document.getElementById('gun-g').style.display = 'none';
+  document.getElementById('ft-mode').textContent = '🍑 Butt Mode';
+};
+document.querySelectorAll('[data-hs]').forEach(b => b.onclick = () => {
+  state.holeR = +b.dataset.hs;
+  document.querySelectorAll('[data-hs]').forEach(x => x.classList.toggle('hole-on', x === b));
+});
+document.getElementById('t-voice').onclick = function() { state.voice = !state.voice; this.classList.toggle('on', state.voice); this.textContent = state.voice ? '🔊 Voice ON' : '🔇 Voice OFF'; };
+document.getElementById('t-sfx').onclick = function() { state.sfx = !state.sfx; this.classList.toggle('on', state.sfx); this.textContent = state.sfx ? '💨 Fart SFX ON' : '🔇 SFX OFF'; };
+
+document.getElementById('b-rand').onclick = () => {
+  blastAt(60 + Math.random() * (wallCv.width - 120), 60 + Math.random() * (wallCv.height - 120));
+};
+document.getElementById('b-reveal').onclick = () => {
+  state.revealed = true;
+  wCtx.clearRect(0, 0, wallCv.width, wallCv.height);
+  spawnGas(wallCv.width / 2, wallCv.height / 2, 120);
+  playFartSfx();
+  minion.style.left = '90%'; minion.style.top = '78%';
+  const card = state.cards[state.idx % state.cards.length];
+  document.getElementById('ft-word').innerHTML = '<button class="word-revealed" id="say-w">🔊 ' + esc(card.word) + ' 🔊</button>';
+  document.getElementById('say-w').onclick = () => speak(card.word);
+  speak(card.word);
+};
+document.getElementById('b-rebuild').onclick = () => loadCard(true);
+document.getElementById('b-prev').onclick = () => { state.idx = (state.idx - 1 + state.cards.length) % state.cards.length; loadCard(true); };
+document.getElementById('b-next').onclick = () => { state.idx = (state.idx + 1) % state.cards.length; loadCard(true); };
+
+document.getElementById('t-edit').onclick = () => {
+  const root = document.getElementById('modal-root');
+  function draw() {
+    root.innerHTML = '<div class="modal-bg"><div class="modal">' +
+      '<div class="modal-hd"><b>✏️ Edit Vocabulary Set</b><button class="btn btn-r" id="ed-x" style="padding:5px 12px">✕ Close</button></div>' +
+      '<div class="modal-bd">' +
+        '<div class="row"><input id="ed-w" class="inp" placeholder="Word (e.g. giraffe)" style="flex:1"><input id="ed-e" class="inp" placeholder="Emoji (e.g. 🦒)" style="width:90px"><input id="ed-u" class="inp" placeholder="Image URL (optional)" style="flex:1"><button class="btn btn-g" id="ed-add">+ Add</button></div>' +
+        '<div style="display:grid;gap:6px">' + state.cards.map((c,i) => '<div class="row" style="justify-content:space-between;background:#f8fafc;padding:6px 10px;border-radius:10px"><span>' + esc(c.emoji||'🌟') + ' <b>' + esc(c.word) + '</b></span><button class="btn btn-r" data-dc="' + i + '" style="padding:4px 9px;font-size:12px">Delete</button></div>').join('') + '</div>' +
+      '</div></div></div>';
+    document.getElementById('ed-x').onclick = () => { root.innerHTML = ''; loadCard(true); };
+    document.getElementById('ed-add').onclick = () => {
+      const w = document.getElementById('ed-w').value.trim(); if (!w) return;
+      state.cards.push({ word: w, emoji: document.getElementById('ed-e').value.trim() || '🌟', img: document.getElementById('ed-u').value.trim() });
+      draw();
+    };
+    root.querySelectorAll('[data-dc]').forEach(b => b.onclick = () => { if (state.cards.length > 1) { state.cards.splice(+b.dataset.dc, 1); state.idx = 0; draw(); } });
+  }
+  draw();
+};
+
+window.addEventListener('resize', () => { if (!state.revealed) drawBrickWall(); });
+window.addEventListener('message', ev => {
+  if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
+  const list = (ev.data.words || []).map(w => ({ word: String(w.w || w), emoji: w.e || '🌟', img: '' }));
+  if (!list.length) return;
+  state.catName = ev.data.topicName || 'Lesson Review';
+  state.cards = list; state.idx = 0; loadCard(true);
+});
+
+loadCard(true);
+})();
+</script>
+</body>
+</html>

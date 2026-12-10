@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Minion Flashlight Hidden Picture</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;font-family:'Segoe UI',system-ui,sans-serif;background:#090d1f;color:#fff;overflow:hidden;user-select:none}
+.stars{position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse at center,#172554 0%,#090d1f 75%)}
+.star{position:absolute;background:#fde047;border-radius:50%;animation:twinkle 2.4s infinite alternate}
+@keyframes twinkle{from{opacity:.25}to{opacity:.95}}
+
+.app{position:relative;z-index:2;width:100vw;height:100vh;display:flex;flex-direction:column;justify-content:space-between;padding:10px 16px}
+.topbar{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;
+  background:rgba(15,23,42,.86);border:1.5px solid rgba(250,204,21,.4);border-radius:16px;padding:8px 14px;
+}
+.grp{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.brand{background:#facc15;color:#111827;font-weight:900;padding:5px 13px;border-radius:999px;font-size:14px}
+.pill{
+  border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;
+  padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:700;cursor:pointer;
+}
+.pill.on{background:#facc15;color:#111827;border-color:#fde047}
+
+.scorebar{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:6px}
+.tchip{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);padding:4px 11px;border-radius:12px;font-size:13px;font-weight:800;border:2px solid transparent;cursor:pointer}
+.tchip.on{border-color:#facc15;background:rgba(250,204,21,.22)}
+
+.main-area{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:18px;min-height:0;padding:8px 0;
+}
+.dark-box{
+  position:relative;width:min(680px,72vw);height:min(400px,56vh);
+  background:#fff;border:5px solid #facc15;border-radius:22px;overflow:hidden;
+  box-shadow:0 20px 55px rgba(0,0,0,.65);cursor:crosshair;touch-action:none;
+}
+.art-layer{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle,#f0f9ff 0%,#dbeafe 100%);transition:transform .25s;
+}
+.art-layer.zoomed{transform:scale(1.38)}
+.art-layer svg,.art-layer img{width:76%;height:76%;object-fit:contain}
+.spot-overlay{
+  position:absolute;inset:0;pointer-events:none;transition:opacity .3s;
+}
+.top-left-btn{
+  position:absolute;top:10px;left:10px;z-index:8;background:rgba(15,23,42,.82);color:#fff;
+  border:1px solid #facc15;border-radius:10px;padding:5px 10px;font-size:12px;font-weight:700;cursor:pointer;
+}
+.door-badge{
+  position:absolute;top:10px;right:10px;z-index:8;background:#facc15;color:#111827;
+  border-radius:10px;padding:5px 11px;font-size:12px;font-weight:900;
+}
+.caption-bot{
+  position:absolute;bottom:8px;left:50%;transform:translateX(-50%);z-index:8;
+  background:rgba(15,23,42,.82);color:#fde047;padding:5px 14px;border-radius:999px;font-size:13px;font-weight:700;
+}
+.side-panel{display:flex;flex-direction:column;align-items:center;gap:10px}
+.minion-char{width:130px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.55));transition:transform .25s}
+@media(max-width:780px){.minion-char{display:none}}
+
+.btn{border:0;border-radius:12px;padding:9px 16px;font-weight:800;font-size:14px;cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{transform:translateY(-2px)}
+.btn-y{background:#facc15;color:#111827} .btn-b{background:#3b82f6;color:#fff}
+.btn-g{background:#10b981;color:#fff} .btn-r{background:#ef4444;color:#fff} .btn-s{background:rgba(255,255,255,.15);color:#fff}
+
+.answer-bar{min-height:40px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+.word-pill{background:#facc15;color:#111827;font-size:24px;font-weight:900;padding:5px 18px;border-radius:999px;border:2px solid #fff}
+
+.modal-bg{position:fixed;inset:0;z-index:50;background:rgba(9,13,31,.82);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:16px}
+.modal{background:#fff;color:#0f172a;border-radius:22px;max-width:720px;width:100%;max-height:88vh;display:flex;flex-direction:column;overflow:hidden}
+.modal-hd{padding:14px 20px;background:#fefce8;border-bottom:1px solid #fde047;display:flex;justify-content:space-between;align-items:center}
+.modal-bd{padding:18px 20px;overflow:auto;display:flex;flex-direction:column;gap:12px}
+.inp{padding:8px 11px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:14px;width:100%}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+
+<div class="app">
+  <div>
+    <div class="topbar">
+      <div class="grp">
+        <span class="brand">🔦 Minion Flashlight</span>
+        <span class="pill on" id="hud-topic">Ocean animals</span>
+        <span class="pill" id="hud-door">DOOR 1 / 10</span>
+      </div>
+      <div class="grp" id="beam-sizes">
+        <span style="font-size:12px;color:#94a3b8;font-weight:700">Beam:</span>
+        <button class="pill" data-bm="75">S</button>
+        <button class="pill on" data-bm="120">M</button>
+        <button class="pill" data-bm="175">L</button>
+      </div>
+      <div class="grp">
+        <button class="pill on" id="hud-sfx">🔊 SFX</button>
+        <button class="pill" id="hud-teams">👥 Teams</button>
+        <button class="pill" id="hud-topics">📚 Topics</button>
+      </div>
+    </div>
+    <div class="scorebar" id="scorebar"></div>
+  </div>
+
+  <div class="main-area">
+    <div class="dark-box" id="dark-box">
+      <div class="art-layer" id="art-layer"></div>
+      <div class="spot-overlay" id="spot-overlay"></div>
+      <button class="top-left-btn" id="btn-zoom">🔍 Zoom</button>
+      <div class="door-badge" id="box-door">DOOR 1 / 10</div>
+      <div class="caption-bot" id="box-cap">Look carefully - what can you see?</div>
+    </div>
+
+    <div class="side-panel">
+      <!-- Friendly Minion holding flashlight -->
+      <svg class="minion-char" id="minion-char" viewBox="0 0 140 160">
+        <rect x="35" y="20" width="70" height="105" rx="35" fill="#facc15" stroke="#ca8a04" stroke-width="3"/>
+        <rect x="35" y="42" width="70" height="14" fill="#1e293b"/>
+        <circle cx="57" cy="49" r="15" fill="#cbd5e1" stroke="#475569" stroke-width="3"/><circle cx="57" cy="49" r="9" fill="#fff"/><circle cx="55" cy="49" r="4" fill="#111"/>
+        <circle cx="84" cy="49" r="15" fill="#cbd5e1" stroke="#475569" stroke-width="3"/><circle cx="84" cy="49" r="9" fill="#fff"/><circle cx="82" cy="49" r="4" fill="#111"/>
+        <path d="M56,74 Q70,84 84,74" fill="none" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+        <path d="M35,88 L105,88 L105,112 Q105,130 70,130 Q35,130 35,112 Z" fill="#2563eb"/>
+        <!-- Flashlight in hand -->
+        <rect x="6" y="78" width="28" height="12" rx="4" fill="#334155" stroke="#0f172a" stroke-width="2"/>
+        <polygon points="6,78 -14,68 -14,100 6,90" fill="rgba(253,224,71,0.45)"/>
+      </svg>
+      <button class="btn btn-b" id="b-speak" style="width:130px;justify-content:center">🔊 Speak</button>
+      <button class="btn btn-y" id="b-answer" style="width:130px;justify-content:center">👁️ Answer</button>
+      <button class="btn btn-s" id="b-reset" style="width:130px;justify-content:center">🔄 Reset</button>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;align-items:center;gap:6px">
+    <div class="answer-bar" id="answer-bar"></div>
+    <div class="grp">
+      <button class="btn btn-s" id="b-prev">◀ Prev</button>
+      <button class="btn btn-b" id="b-rand">🎯 Random Spot</button>
+      <button class="btn btn-g" id="b-next">Next ▶</button>
+    </div>
+  </div>
+</div>
+
+<div id="modal-root"></div>
+
+<script>
+(function(){
+'use strict';
+const STORAGE_KEY = 'hannah_minion_flashlight_v1';
+
+// Twinkling stars
+const stars = document.getElementById('stars');
+for (let i = 0; i < 45; i++) {
+  const s = document.createElement('div');
+  s.className = 'star';
+  const sz = (1.5 + Math.random() * 2.5) + 'px';
+  s.style.width = sz; s.style.height = sz;
+  s.style.left = (Math.random() * 100) + '%';
+  s.style.top = (Math.random() * 100) + '%';
+  s.style.animationDelay = (Math.random() * 2.5) + 's';
+  stars.appendChild(s);
+}
+
+const OCEAN = [
+  { word: 'WHALE', meaning: 'cá voi', svg: '<svg viewBox="0 0 160 120"><path d="M22,72 Q22,30 78,30 Q122,30 130,68 Q138,54 150,48 Q144,68 134,76 Q148,84 146,96 Q130,86 122,78 Q106,96 64,96 Q22,96 22,72 Z" fill="#3b82f6" stroke="#1e3a8a" stroke-width="3"/><circle cx="48" cy="58" r="5" fill="#111"/><path d="M36,82 Q60,94 98,84" fill="none" stroke="#bae6fd" stroke-width="6" stroke-linecap="round"/></svg>' },
+  { word: 'DOLPHIN', meaning: 'cá heo', svg: '<svg viewBox="0 0 160 120"><path d="M24,78 Q42,32 90,34 L98,18 L108,38 Q132,48 140,68 L152,62 L144,78 L152,92 L136,82 Q112,72 86,78 Q56,88 32,88 L16,84 Z" fill="#38bdf8" stroke="#0369a1" stroke-width="3"/><circle cx="44" cy="68" r="4" fill="#111"/></svg>' },
+  { word: 'SHARK', meaning: 'cá mập', svg: '<svg viewBox="0 0 160 120"><path d="M18,68 Q56,38 92,42 L102,16 L116,44 Q138,52 148,46 L140,68 L148,90 Q134,80 116,82 Q64,92 18,68 Z" fill="#64748b" stroke="#1e293b" stroke-width="3"/><circle cx="42" cy="60" r="4" fill="#111"/><path d="M34,72 L46,74 L42,68 Z" fill="#fff"/></svg>' },
+  { word: 'OCTOPUS', meaning: 'bạch tuộc', svg: '<svg viewBox="0 0 160 120"><circle cx="80" cy="44" r="28" fill="#ec4899" stroke="#831843" stroke-width="3"/><circle cx="70" cy="42" r="5" fill="#fff"/><circle cx="70" cy="42" r="2.5" fill="#111"/><circle cx="90" cy="42" r="5" fill="#fff"/><circle cx="90" cy="42" r="2.5" fill="#111"/><path d="M56,66 Q40,94 26,96 M68,68 Q60,98 52,104 M80,70 Q80,102 80,108 M92,68 Q100,98 108,104 M104,66 Q120,94 134,96" fill="none" stroke="#ec4899" stroke-width="9" stroke-linecap="round"/></svg>' },
+  { word: 'TURTLE', meaning: 'rùa biển', svg: '<svg viewBox="0 0 160 120"><ellipse cx="82" cy="62" rx="36" ry="26" fill="#16a34a" stroke="#14532d" stroke-width="3"/><circle cx="126" cy="56" r="13" fill="#4ade80" stroke="#14532d" stroke-width="2.5"/><circle cx="130" cy="53" r="3" fill="#111"/><ellipse cx="62" cy="88" rx="14" ry="8" fill="#4ade80"/><ellipse cx="102" cy="88" rx="14" ry="8" fill="#4ade80"/><path d="M62,48 L102,48 M82,36 L82,88" stroke="#fef08a" stroke-width="2.5"/></svg>' },
+  { word: 'CRAB', meaning: 'con cua', svg: '<svg viewBox="0 0 160 120"><ellipse cx="80" cy="68" rx="34" ry="22" fill="#ef4444" stroke="#7f1d1d" stroke-width="3"/><circle cx="68" cy="44" r="6" fill="#fff" stroke="#ef4444" stroke-width="2"/><circle cx="68" cy="44" r="2.5" fill="#111"/><circle cx="92" cy="44" r="6" fill="#fff" stroke="#ef4444" stroke-width="2"/><circle cx="92" cy="44" r="2.5" fill="#111"/><path d="M46,56 Q28,36 42,24 Q52,36 44,44 M114,56 Q132,36 118,24 Q108,36 116,44" fill="none" stroke="#ef4444" stroke-width="8" stroke-linecap="round"/><path d="M46,74 L24,84 M48,82 L28,96 M114,74 L136,84 M112,82 L132,96" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/></svg>' },
+  { word: 'STARFISH', meaning: 'sao biển', svg: '<svg viewBox="0 0 160 120"><polygon points="80,14 96,46 132,50 104,74 112,108 80,90 48,108 56,74 28,50 64,46" fill="#f97316" stroke="#9a3412" stroke-width="3" stroke-linejoin="round"/><circle cx="72" cy="58" r="3.5" fill="#111"/><circle cx="88" cy="58" r="3.5" fill="#111"/><path d="M74,68 Q80,74 86,68" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round"/></svg>' },
+  { word: 'SEAHORSE', meaning: 'cá ngựa', svg: '<svg viewBox="0 0 160 120"><path d="M84,22 Q104,22 104,40 Q104,54 88,62 Q98,74 86,90 Q74,104 92,108 Q106,108 102,96" fill="none" stroke="#f59e0b" stroke-width="18" stroke-linecap="round"/><line x1="102" y1="32" x2="120" y2="34" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/><circle cx="92" cy="32" r="3.5" fill="#111"/></svg>' },
+  { word: 'JELLYFISH', meaning: 'con sứa', svg: '<svg viewBox="0 0 160 120"><path d="M42,58 A38,34 0 0,1 118,58 Z" fill="#a855f7" stroke="#581c87" stroke-width="3"/><path d="M54,58 Q48,84 56,104 M70,58 Q74,86 68,108 M90,58 Q86,86 92,108 M106,58 Q112,84 104,104" fill="none" stroke="#c084fc" stroke-width="5" stroke-linecap="round"/></svg>' },
+  { word: 'STINGRAY', meaning: 'cá đuối', svg: '<svg viewBox="0 0 160 120"><path d="M80,20 L134,58 L98,84 L80,82 L62,84 L26,58 Z" fill="#0ea5e9" stroke="#0c4a6e" stroke-width="3"/><path d="M80,82 Q82,104 98,112" fill="none" stroke="#0369a1" stroke-width="5" stroke-linecap="round"/><circle cx="70" cy="48" r="3.5" fill="#111"/><circle cx="90" cy="48" r="3.5" fill="#111"/></svg>' }
+];
+
+function makeArt(word, img) {
+  const up = String(word || '').toUpperCase().trim();
+  const f = OCEAN.find(x => x.word === up);
+  if (img) return '<img src="' + esc(img) + '" alt="">';
+  if (f) return f.svg;
+  const emojis = [[/DOG/i,'🐶'],[/CAT/i,'🐱'],[/SUN/i,'☀️'],[/APPLE/i,'🍎'],[/CAR/i,'🚗'],[/BUS/i,'🚌'],[/FISH/i,'🐟'],[/BIRD/i,'🐦'],[/STAR/i,'⭐'],[/BOOK/i,'📖'],[/HOUSE/i,'🏠']];
+  for (const [re, em] of emojis) if (re.test(up)) return '<svg viewBox="0 0 160 120"><text x="80" y="84" text-anchor="middle" font-size="78">' + em + '</text></svg>';
+  return '<svg viewBox="0 0 160 120"><rect x="25" y="18" width="110" height="84" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/><text x="80" y="72" text-anchor="middle" font-size="34" font-weight="900" fill="#1e3a8a">' + esc(up.slice(0,4)) + '</text></svg>';
+}
+
+let state = {
+  topics: [{ id: 'ocean', name: 'Ocean animals', cards: OCEAN }],
+  activeTopicId: 'ocean',
+  idx: 0,
+  beam: 120,
+  zoom: false,
+  revealed: false,
+  sfx: true,
+  spotX: 50, spotY: 50,
+  teams: [{ name: 'Team 1', color: '#ef4444', score: 0 }, { name: 'Team 2', color: '#3b82f6', score: 0 }],
+  pointsStep: 10,
+  turn: 0,
+  modalOpen: false
+};
+
+try {
+  const s = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+  if (s && s.topics && s.topics.length) {
+    state.topics = s.topics; state.activeTopicId = s.activeTopicId || s.topics[0].id;
+    if (s.teams && s.teams.length >= 2) state.teams = s.teams.map(t => ({ ...t, score: 0 }));
+    if (s.pointsStep) state.pointsStep = s.pointsStep;
+  }
+} catch (e) {}
+function savePersist() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ topics: state.topics, activeTopicId: state.activeTopicId, teams: state.teams, pointsStep: state.pointsStep })); } catch (e) {} }
+function activeTopic() { return state.topics.find(t => t.id === state.activeTopicId) || state.topics[0]; }
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function speak(w) { try { if (window.speechSynthesis) { window.speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(w); u.lang = 'en-US'; u.rate = 0.92; window.speechSynthesis.speak(u); } } catch (e) {} }
+
+let AC = null;
+function playSfx(type) {
+  if (!state.sfx) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    if (AC.state === 'suspended') AC.resume();
+    const o = AC.createOscillator(), g = AC.createGain(), now = AC.currentTime;
+    o.connect(g); g.connect(AC.destination);
+    o.type = 'sine';
+    o.frequency.setValueAtTime(type === 'win' ? 660 : 420, now);
+    o.frequency.exponentialRampToValueAtTime(type === 'win' ? 990 : 580, now + 0.14);
+    g.gain.setValueAtTime(0.14, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
+    o.start(now); o.stop(now + 0.16);
+  } catch (e) {}
+}
+
+function updateSpotlight() {
+  const ov = document.getElementById('spot-overlay');
+  if (state.revealed) { ov.style.opacity = '0'; return; }
+  ov.style.opacity = '1';
+  ov.style.background = 'radial-gradient(circle ' + state.beam + 'px at ' + state.spotX + '% ' + state.spotY + '%, transparent 0%, rgba(2,6,23,0.98) 100%)';
+}
+
+function renderCard() {
+  const topic = activeTopic();
+  const card = topic.cards[state.idx % topic.cards.length];
+  if (!card) return;
+  document.getElementById('hud-topic').textContent = topic.name;
+  document.getElementById('hud-door').textContent = 'DOOR ' + (state.idx + 1) + ' / ' + topic.cards.length;
+  document.getElementById('box-door').textContent = 'DOOR ' + (state.idx + 1) + ' / ' + topic.cards.length;
+  document.getElementById('art-layer').innerHTML = makeArt(card.word, card.img);
+  document.getElementById('art-layer').classList.toggle('zoomed', state.zoom);
+  document.getElementById('box-cap').style.display = state.revealed ? 'none' : 'block';
+  updateSpotlight();
+  renderScorebar();
+
+  const bar = document.getElementById('answer-bar');
+  if (state.revealed) {
+    bar.innerHTML = '<span class="word-pill">' + esc(card.word) + '</span>' +
+      (card.meaning ? '<span style="color:#cbd5e1;font-weight:700">(' + esc(card.meaning) + ')</span>' : '') +
+      state.teams.map((t, i) => '<button class="btn" data-aw="' + i + '" style="background:' + t.color + ';color:#fff;padding:6px 12px">+' + state.pointsStep + ' ' + esc(t.name) + '</button>').join('');
+    bar.querySelectorAll('[data-aw]').forEach(b => b.onclick = () => {
+      const i = +b.dataset.aw; state.teams[i].score += state.pointsStep; state.turn = (i + 1) % state.teams.length;
+      playSfx('win'); renderScorebar();
+    });
+  } else {
+    bar.innerHTML = '';
+  }
+}
+
+function renderScorebar() {
+  document.getElementById('scorebar').innerHTML = state.teams.map((t, i) =>
+    '<div class="tchip' + (state.turn === i ? ' on' : '') + '" data-ti="' + i + '"><span style="width:10px;height:10px;border-radius:50%;background:' + t.color + '"></span>' + esc(t.name) + ': <b style="color:#fde047">' + t.score + '</b></div>'
+  ).join('');
+  document.querySelectorAll('[data-ti]').forEach(el => el.onclick = () => { state.turn = +el.dataset.ti; renderScorebar(); });
+}
+
+function randomSpot() {
+  state.revealed = false;
+  state.spotX = 20 + Math.random() * 60;
+  state.spotY = 20 + Math.random() * 60;
+  playSfx('spot');
+  renderCard();
+}
+
+const box = document.getElementById('dark-box');
+box.addEventListener('pointermove', e => {
+  if (state.revealed) return;
+  const r = box.getBoundingClientRect();
+  state.spotX = Math.max(0, Math.min(100, ((e.clientX - r.left) / r.width) * 100));
+  state.spotY = Math.max(0, Math.min(100, ((e.clientY - r.top) / r.height) * 100));
+  updateSpotlight();
+});
+
+function showStartModal() {
+  state.modalOpen = true;
+  const topic = activeTopic(), root = document.getElementById('modal-root');
+  root.innerHTML = '<div class="modal-bg"><div class="modal" style="max-width:500px;text-align:center"><div class="modal-bd" style="padding:28px">' +
+    '<h1 style="color:#b45309;font-size:28px">🔦 Minion Flashlight</h1>' +
+    '<p style="color:#475569">' + esc(topic.name) + ' · <b>' + topic.cards.length + '</b> words</p>' +
+    '<p style="color:#64748b;font-size:14px">Move the flashlight around the dark scene to peek at hidden clues and guess the word before clicking Answer!</p>' +
+    '<div class="row" style="justify-content:center;margin:8px 0"><button class="btn btn-b" id="st-tp">📚 Topics &amp; Words</button><button class="btn btn-s" style="background:#e2e8f0;color:#0f172a" id="st-tm">👥 Teams &amp; Score</button></div>' +
+    '<button class="btn btn-y" id="st-go" style="justify-content:center;font-size:18px;padding:12px 28px">🔦 Start Game</button>' +
+  '</div></div></div>';
+  document.getElementById('st-go').onclick = () => { state.modalOpen = false; root.innerHTML = ''; renderCard(); };
+  document.getElementById('st-tp').onclick = () => { root.innerHTML = ''; openTopicsModal(); };
+  document.getElementById('st-tm').onclick = () => { root.innerHTML = ''; openTeamsModal(); };
+}
+
+function openTopicsModal() {
+  state.modalOpen = true;
+  const root = document.getElementById('modal-root');
+  function draw() {
+    const topic = activeTopic();
+    root.innerHTML = '<div class="modal-bg"><div class="modal">' +
+      '<div class="modal-hd"><b>📚 Topics &amp; Words</b><button class="btn btn-r" id="tp-x" style="padding:5px 12px">✕ Close</button></div>' +
+      '<div class="modal-bd">' +
+        '<div class="row"><select id="tp-s" class="inp" style="flex:1">' + state.topics.map(t => '<option value="' + esc(t.id) + '"' + (t.id===topic.id?' selected':'') + '>' + esc(t.name) + ' (' + t.cards.length + ')</option>').join('') + '</select><button class="btn btn-b" id="tp-new">+ New Topic</button>' + (topic.id!=='ocean'?'<button class="btn btn-r" id="tp-del">Delete</button>':'') + '</div>' +
+        '<div class="row"><button class="btn btn-y" id="tp-shuf">🔀 Shuffle</button><button class="btn btn-g" id="tp-bulk">📥 Bulk Import</button></div>' +
+        '<div class="row"><input id="tp-w" class="inp" placeholder="Word" style="flex:1"><input id="tp-m" class="inp" placeholder="Meaning" style="flex:1"><input id="tp-u" class="inp" placeholder="Image URL (optional)" style="flex:1"><button class="btn btn-b" id="tp-add">+ Add</button></div>' +
+        '<div style="display:grid;gap:6px">' + topic.cards.map((c,i) => '<div class="row" style="justify-content:space-between;background:#f8fafc;padding:6px 10px;border-radius:10px"><span><b>' + esc(c.word) + '</b></span><button class="btn btn-r" data-dw="' + i + '" style="padding:4px 9px;font-size:12px">Delete</button></div>').join('') + '</div>' +
+      '</div></div></div>';
+    document.getElementById('tp-x').onclick = () => { state.modalOpen = false; root.innerHTML = ''; renderCard(); };
+    document.getElementById('tp-s').onchange = e => { state.activeTopicId = e.target.value; state.idx = 0; state.revealed = false; savePersist(); draw(); };
+    document.getElementById('tp-new').onclick = () => { const n = prompt('Topic Name:'); if (!n||!n.trim()) return; const id = 'tp_' + Date.now(); state.topics.push({ id, name: n.trim(), cards: [{ word: 'STAR', meaning: 'ngôi sao' }] }); state.activeTopicId = id; state.idx = 0; savePersist(); draw(); };
+    const db = document.getElementById('tp-del'); if (db) db.onclick = () => { state.topics = state.topics.filter(t => t.id !== topic.id); state.activeTopicId = state.topics[0].id; state.idx = 0; savePersist(); draw(); };
+    document.getElementById('tp-shuf').onclick = () => { topic.cards.sort(() => Math.random() - 0.5); state.idx = 0; savePersist(); draw(); };
+    document.getElementById('tp-bulk').onclick = () => {
+      const raw = prompt('Paste words (one per line, or word | meaning):'); if (!raw) return;
+      const list = raw.split(/\n+/).map(l => l.trim()).filter(Boolean).map(l => { const p = l.split('|'); return { word: p[0].trim().toUpperCase(), meaning: (p[1]||'').trim() }; });
+      if (list.length) { topic.cards = list; state.idx = 0; savePersist(); draw(); }
+    };
+    document.getElementById('tp-add').onclick = () => {
+      const w = document.getElementById('tp-w').value.trim().toUpperCase(); if (!w) return;
+      topic.cards.push({ word: w, meaning: document.getElementById('tp-m').value.trim(), img: document.getElementById('tp-u').value.trim() });
+      savePersist(); draw();
+    };
+    root.querySelectorAll('[data-dw]').forEach(b => b.onclick = () => { if (topic.cards.length > 1) { topic.cards.splice(+b.dataset.dw, 1); state.idx = 0; savePersist(); draw(); } });
+  }
+  draw();
+}
+
+function openTeamsModal() {
+  state.modalOpen = true;
+  const root = document.getElementById('modal-root');
+  const COLORS = ['#ef4444','#3b82f6','#f59e0b','#10b981','#8b5cf6','#ec4899'];
+  function draw() {
+    root.innerHTML = '<div class="modal-bg"><div class="modal" style="max-width:500px"><div class="modal-hd"><b>👥 Teams &amp; Score</b><button class="btn btn-r" id="tm-x" style="padding:5px 12px">✕ Close</button></div><div class="modal-bd">' +
+      '<div class="row"><label>Teams: <select id="tm-n" class="inp" style="width:80px">' + [2,3,4,5,6].map(n => '<option value="' + n + '"' + (state.teams.length===n?' selected':'') + '>' + n + '</option>').join('') + '</select></label><label>Points: <input id="tm-p" type="number" class="inp" style="width:80px" value="' + state.pointsStep + '"></label><button class="btn btn-y" id="tm-rst">Reset 0</button></div>' +
+      state.teams.map((t,i) => '<div class="row"><input data-tn="' + i + '" class="inp" style="flex:1" value="' + esc(t.name) + '"><input data-tc="' + i + '" type="color" value="' + t.color + '"></div>').join('') +
+    '</div></div></div>';
+    document.getElementById('tm-x').onclick = () => { state.pointsStep = Math.max(1, +document.getElementById('tm-p').value || 10); savePersist(); state.modalOpen = false; root.innerHTML = ''; renderScorebar(); };
+    document.getElementById('tm-n').onchange = e => { const n = +e.target.value; while (state.teams.length < n) state.teams.push({ name: 'Team ' + (state.teams.length+1), color: COLORS[state.teams.length%COLORS.length], score: 0 }); state.teams.length = n; savePersist(); draw(); };
+    document.getElementById('tm-rst').onclick = () => { state.teams.forEach(t => t.score = 0); draw(); };
+    root.querySelectorAll('[data-tn]').forEach(inp => inp.oninput = () => { state.teams[+inp.dataset.tn].name = inp.value; savePersist(); });
+    root.querySelectorAll('[data-tc]').forEach(inp => inp.oninput = () => { state.teams[+inp.dataset.tc].color = inp.value; savePersist(); });
+  }
+  draw();
+}
+
+document.querySelectorAll('#beam-sizes .pill').forEach(b => b.onclick = () => {
+  state.beam = +b.dataset.bm;
+  document.querySelectorAll('#beam-sizes .pill').forEach(x => x.classList.toggle('on', x === b));
+  updateSpotlight();
+});
+document.getElementById('hud-sfx').onclick = () => { state.sfx = !state.sfx; document.getElementById('hud-sfx').classList.toggle('on', state.sfx); };
+document.getElementById('hud-teams').onclick = openTeamsModal;
+document.getElementById('hud-topics').onclick = openTopicsModal;
+document.getElementById('btn-zoom').onclick = () => { state.zoom = !state.zoom; renderCard(); };
+document.getElementById('b-speak').onclick = () => { const c = activeTopic().cards[state.idx % activeTopic().cards.length]; if (c) speak(c.word); };
+document.getElementById('b-answer').onclick = () => { state.revealed = true; playSfx('win'); speak(activeTopic().cards[state.idx % activeTopic().cards.length].word); renderCard(); };
+document.getElementById('b-reset').onclick = () => { state.revealed = false; renderCard(); };
+document.getElementById('b-rand').onclick = randomSpot;
+document.getElementById('b-prev').onclick = () => { const len = activeTopic().cards.length; state.idx = (state.idx - 1 + len) % len; state.revealed = false; renderCard(); };
+document.getElementById('b-next').onclick = () => { const len = activeTopic().cards.length; state.idx = (state.idx + 1) % len; state.revealed = false; renderCard(); };
+
+window.addEventListener('keydown', e => {
+  if (state.modalOpen) return;
+  const tag = (document.activeElement && document.activeElement.tagName) || '';
+  if (/INPUT|TEXTAREA|SELECT/.test(tag)) return;
+  if (e.code === 'Space') { e.preventDefault(); randomSpot(); }
+  else if (e.key === 'Enter') document.getElementById('b-answer').click();
+  else if (e.key.toLowerCase() === 'r') document.getElementById('b-reset').click();
+  else if (e.key === 'ArrowLeft') document.getElementById('b-prev').click();
+  else if (e.key === 'ArrowRight') document.getElementById('b-next').click();
+});
+
+window.addEventListener('message', ev => {
+  if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
+  const cards = (ev.data.words || []).map(w => ({ word: String(w.w || w).toUpperCase(), meaning: w.vi || '' }));
+  if (!cards.length) return;
+  const id = 'hannah_session';
+  state.topics = state.topics.filter(t => t.id !== id);
+  state.topics.unshift({ id, name: ev.data.topicName || 'Lesson Review', cards });
+  state.activeTopicId = id; state.idx = 0; state.revealed = false; state.modalOpen = false;
+  document.getElementById('modal-root').innerHTML = '';
+  renderCard();
+});
+
+showStartModal();
+})();
+</script>
+</body>
+</html>
