@@ -224,13 +224,19 @@
     cow:'🐮',pig:'🐷',sheep:'🐑',chicken:'🐔',horse:'🐴',duck:'🦆',goat:'🐐',rabbit:'🐰',dog:'🐶',cat:'🐱',
     apple:'🍎',banana:'🍌',orange:'🍊',strawberry:'🍓',watermelon:'🍉',grape:'🍇',pineapple:'🍍',mango:'🥭',peach:'🍑',pear:'🍐',
     car:'🚗',bus:'🚌',train:'🚆',airplane:'✈️',bicycle:'🚲','fire truck':'🚒','police car':'🚓',boat:'⛵',helicopter:'🚁',truck:'🚚',
-    cockroach:'🪳',ladybug:'🐞',cicada:'🦗',caterpillar:'🐛',dragonfly:'🪲',mosquito:'🦟',snail:'🐌',fly:'🪰',beetle:'🪲',ant:'🐜',bee:'🐝',bumblebee:'🐝',butterfly:'🦋',spider:'🕷️',worm:'🪱'
+    cockroach:'🪳',ladybug:'🐞',cicada:'🦗',caterpillar:'🐛',dragonfly:'🪲',mosquito:'🦟',snail:'🐌',fly:'🪰',beetle:'🪲',ant:'🐜',bee:'🐝',bumblebee:'🐝',butterfly:'🦋',spider:'🕷️',worm:'🪱',grasshopper:'🦗','roly poly bug':'🪲','roly-poly':'🪲',
+    present:'🎁',gift:'🎁',band:'🎵',music:'🎵',bank:'🏦',cinema:'🎬',hospital:'🏥',library:'📚',supermarket:'🛒',park:'🏞️',cafe:'☕',market:'🏪',school:'🏫',house:'🏠',home:'🏡',book:'📖',star:'⭐',sun:'☀️',moon:'🌙'
   };
-
+  const EMOJI_KEYS = Object.keys(EMOJI).sort((a, b) => b.length - a.length);
   function getEmoji(w, given) {
-    if (given && given !== '🌟') return given;
+    if (given && given !== '🌟' && given !== '🖼️') return given;
     const k = String(w || '').toLowerCase().trim();
-    return EMOJI[k] || '🌟';
+    if (EMOJI[k]) return EMOJI[k];
+    for (const key of EMOJI_KEYS) {
+      const re = new RegExp('(?:^|[^a-z])' + key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?:$|[^a-z])', 'i');
+      if (re.test(k)) return EMOJI[key];
+    }
+    return '🖼️';
   }
 
   const state = {

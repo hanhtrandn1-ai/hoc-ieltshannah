@@ -145,9 +145,20 @@
 
   const EMOJI = {
     apple:'🍎',elephant:'🐘',banana:'🍌',tiger:'🐯',bicycle:'🚲',sunflower:'🌻',penguin:'🐧',umbrella:'☂️',rabbit:'🐰',rainbow:'🌈',
-    cockroach:'🪳',ladybug:'🐞',cicada:'🦗',caterpillar:'🐛',dragonfly:'🪲',mosquito:'🦟',snail:'🐌',fly:'🪰',beetle:'🪲',ant:'🐜',bee:'🐝',butterfly:'🦋',spider:'🕷️',worm:'🪱',
-    dog:'🐶',cat:'🐱',bird:'🐦',duck:'🦆',frog:'🐸',lion:'🦁',bear:'🐻',monkey:'🐵',cow:'🐮',pig:'🐷',sheep:'🐑',horse:'🐴',car:'🚗',bus:'🚌',train:'🚆',boat:'⛵'
+    cockroach:'🪳',ladybug:'🐞',cicada:'🦗',caterpillar:'🐛',dragonfly:'🪲',mosquito:'🦟',snail:'🐌',fly:'🪰',beetle:'🪲',ant:'🐜',bee:'🐝',butterfly:'🦋',spider:'🕷️',worm:'🪱',grasshopper:'🦗','roly poly bug':'🪲','roly-poly':'🪲',
+    dog:'🐶',cat:'🐱',bird:'🐦',duck:'🦆',frog:'🐸',lion:'🦁',bear:'🐻',monkey:'🐵',cow:'🐮',pig:'🐷',sheep:'🐑',horse:'🐴',car:'🚗',bus:'🚌',train:'🚆',boat:'⛵',present:'🎁',gift:'🎁',band:'🎵',music:'🎵',bank:'🏦',cinema:'🎬',hospital:'🏥',library:'📚',supermarket:'🛒',park:'🏞️',cafe:'☕',market:'🏪',school:'🏫',house:'🏠',home:'🏡',book:'📖',star:'⭐',sun:'☀️',moon:'🌙'
   };
+  const EMOJI_KEYS = Object.keys(EMOJI).sort((a, b) => b.length - a.length);
+  function getEmoji(w, given) {
+    if (given && given !== '🌟' && given !== '🖼️') return given;
+    const low = String(w || '').toLowerCase().trim();
+    if (EMOJI[low]) return EMOJI[low];
+    for (const k of EMOJI_KEYS) {
+      const re = new RegExp('(?:^|[^a-z])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?:$|[^a-z])', 'i');
+      if (re.test(low)) return EMOJI[k];
+    }
+    return '🖼️';
+  }
 
   const PIC_DECK = [
     { w: 'apple', e: '🍎' }, { w: 'elephant', e: '🐘' }, { w: 'banana', e: '🍌' }, { w: 'tiger', e: '🐯' },
@@ -411,7 +422,7 @@
       const txt = typeof w === 'string' ? w : (w.w || w.en || '');
       return {
         w: String(txt).trim(),
-        e: (w.e && w.e !== '🌟') ? w.e : (EMOJI[String(txt).toLowerCase()] || '🖼️')
+        e: getEmoji(txt, w.e)
       };
     }).filter(x => x.w && x.w !== '[object Object]');
     if (list.length >= 2) {

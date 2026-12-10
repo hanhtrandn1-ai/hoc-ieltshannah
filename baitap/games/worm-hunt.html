@@ -146,15 +146,19 @@
     shark:'🦈',whale:'🐳',dolphin:'🐬',octopus:'🐙',turtle:'🐢',crab:'🦀',jellyfish:'🪼',seahorse:'🐴',clownfish:'🐠',starfish:'⭐',
     cow:'🐮',pig:'🐷',sheep:'🐑',chicken:'🐔',duck:'🦆',horse:'🐴',rabbit:'🐰',goat:'🐐',
     dog:'🐶',cat:'🐱',bird:'🐦',frog:'🐸',lion:'🦁',tiger:'🐯',bear:'🐻',monkey:'🐵',elephant:'🐘',
-    cockroach:'🪳',ladybug:'🐞',cicada:'🦗',caterpillar:'🐛',dragonfly:'🪲',mosquito:'🦟',snail:'🐌',fly:'🪰',beetle:'🪲',ant:'🐜',bee:'🐝',butterfly:'🦋',spider:'🕷️',worm:'🪱',
-    sun:'☀️',car:'🚗',bus:'🚌',train:'🚆',star:'⭐',book:'📖',cake:'🍰',fish:'🐟',hot:'🥵',
-    bank:'🏦',cinema:'🎬',hospital:'🏥',library:'📚',supermarket:'🛒',park:'🏞️',cafe:'☕','bus station':'🚌',market:'🏪',square:'🏛️','sports centre':'🏟️','swimming pool':'🏊',map:'🗺️',road:'🛣️',town:'🏘️',city:'🏙️',village:'🏡',kitchen:'🍳',bedroom:'🛏️',bathroom:'🛁','living room':'🛋️',garden:'🌷',stairs:'🪜',balcony:'🪴',house:'🏠',home:'🏡',school:'🏫',shop:'🛍️',store:'🏪',zoo:'🦁',beach:'🏖️',farm:'🌾',forest:'🌲',mountain:'⛰️',river:'🏞️',lake:'🏞️',bridge:'🌉'
+    cockroach:'🪳',ladybug:'🐞',cicada:'🦗',caterpillar:'🐛',dragonfly:'🪲',mosquito:'🦟',snail:'🐌',fly:'🪰',beetle:'🪲',ant:'🐜',bee:'🐝',butterfly:'🦋',spider:'🕷️',worm:'🪱',grasshopper:'🦗','roly poly bug':'🪲','roly-poly':'🪲',
+    sun:'☀️',car:'🚗',bus:'🚌',train:'🚆',star:'⭐',book:'📖',cake:'🍰',fish:'🐟',hot:'🥵',present:'🎁',gift:'🎁',band:'🎵',music:'🎵',song:'🎵',film:'🎬',movie:'🎬',
+    bank:'🏦',cinema:'🎬',hospital:'🏥',library:'📚',supermarket:'🛒',park:'🏞️',cafe:'☕','bus station':'🚌',market:'🏪',square:'🏛️','sports centre':'🏟️','swimming pool':'🏊',map:'🗺️',road:'🛣️',town:'🏘️',city:'🏙️',village:'🏡',kitchen:'🍳',bedroom:'🛏️',bathroom:'🛁','living room':'🛋️',garden:'🌷',stairs:'🪜',balcony:'🪴',house:'🏠',home:'🏡',school:'🏫',shop:'🛍️',store:'🏪',zoo:'🦁',beach:'🏖️',farm:'🌾',forest:'🌲',mountain:'⛰️',river:'🏞️',lake:'🏞️',bridge:'🌉',swim:'🏊',cook:'🍳',read:'📖',write:'✍️',sing:'🎤',dance:'💃',run:'🏃',jump:'🤸',sleep:'😴',eat:'🍽️',drink:'🥤',draw:'🎨',play:'⚽'
   };
+  const EMOJI_KEYS = Object.keys(EMOJI).sort((a, b) => b.length - a.length);
   function getEmoji(w, given) {
-    if (given && given !== '🌟') return given;
+    if (given && given !== '🌟' && given !== '🖼️') return given;
     const low = String(w || '').toLowerCase().trim();
     if (EMOJI[low]) return EMOJI[low];
-    for (const k of Object.keys(EMOJI)) { if (low.includes(k)) return EMOJI[k]; }
+    for (const k of EMOJI_KEYS) {
+      const re = new RegExp('(?:^|[^a-z])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?:$|[^a-z])', 'i');
+      if (re.test(low)) return EMOJI[k];
+    }
     return '🖼️';
   }
 
