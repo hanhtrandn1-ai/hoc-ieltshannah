@@ -65,7 +65,7 @@
       <div style="font-weight:800;font-size:13px;margin-bottom:6px">Chọn bộ bài học:</div>
       <div class="chip-row" id="preset-row">
         <button class="chip on" data-pr="colors">🎨 Colors (Stroop)</button>
-        <button class="chip" data-pr="phonics">🔤 Phonics (a–j)</button>
+        <button class="chip" data-pr="phonics">🔤 Blending (hot, ant, sun...)</button>
         <button class="chip" data-pr="animals">🐾 Animals</button>
         <button class="chip" data-pr="fruits">🍎 Fruits</button>
       </div>
@@ -105,7 +105,7 @@
 
   const PRESETS = {
     colors:  { name: 'Colors - Stroop', stroop: true, items: ['Red','Blue','Green','Yellow','Purple','Orange','Pink','Brown','Black','White'] },
-    phonics: { name: 'Phonics (a–j)', stroop: false, items: ['a','b','c','d','e','f','g','h','i','j'] },
+    phonics: { name: 'Blending Words', stroop: false, items: ['hot','ant','sun','cat','dog','pig','cup','bed','hat','fox'] },
     animals: { name: 'Animals', stroop: false, items: ['dog','cat','bird','duck','frog','lion','tiger','bear','rabbit','fish'] },
     fruits:  { name: 'Fruits', stroop: false, items: ['apple','banana','orange','grape','mango','peach','pear','lemon','melon','cherry'] }
   };
@@ -163,13 +163,18 @@
     confetti: []
   };
 
-  // Build 10-card round
+  // Build 10-card round (blending & vocabulary words only, never single letters)
   function buildCards() {
+    const BLEND_FALLBACK = ['hot','ant','sun','cat','dog','pig','cup','bed','hat','fox'];
+    const filtered = state.items
+      .map(x => String(x || '').replace(/^\/|\/$/g, '').trim())
+      .filter(x => x.length >= 2);
+    const pool = filtered.length ? filtered : BLEND_FALLBACK;
     const list = [];
     for (let i = 0; i < 10; i++) {
-      const raw = String(state.items[i % state.items.length]).trim();
-      const clean = raw.replace(/^\/|\/$/g, '').toLowerCase();
-      const type = (raw.startsWith('/') || clean.length <= 2) ? 'sound' : 'word';
+      const raw = pool[i % pool.length];
+      const clean = raw.toLowerCase();
+      const type = 'word';
       let ink = '#0f172a';
       if (state.stroop) {
         const keys = Object.keys(COLOR_HEX).filter(c => c !== clean);
@@ -232,11 +237,14 @@
   }
 
   function speakHint(txt) {
+    if (!txt) return;
+    const cleanWord = String(txt).replace(/[^a-zA-Z\s-]/g, '').trim();
+    if (!cleanWord) return;
     try {
       if (window.speechSynthesis) {
         window.speechSynthesis.cancel();
-        const u = new SpeechSynthesisUtterance(txt);
-        u.lang = 'en-US'; u.rate = 0.88;
+        const u = new SpeechSynthesisUtterance(cleanWord);
+        u.lang = 'en-US'; u.rate = 0.85; u.pitch = 1.0;
         window.speechSynthesis.speak(u);
       }
     } catch (e) {}

@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Vocabulary Worm Hunt · Giun Săn Mồi</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;user-select:none}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#0f172a;color:#0f172a;height:100vh;overflow:hidden;position:relative}
+  #arena-cv{position:fixed;inset:0;width:100vw;height:100vh;display:block;cursor:crosshair}
+
+  /* Top-Left Status */
+  .hud-left{position:fixed;top:12px;left:14px;z-index:10;display:flex;flex-direction:column;gap:6px}
+  .h-card{background:rgba(255,255,255,.92);border:2.5px solid #f59e0b;border-radius:14px;padding:6px 13px;font-size:14px;font-weight:900;box-shadow:0 4px 14px rgba(0,0,0,.18);display:flex;align-items:center;gap:8px;backdrop-filter:blur(6px)}
+
+  /* Top-Center Target Prompt Card */
+  .target-card{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:12;background:rgba(255,251,235,.96);border:3px solid #eab308;border-radius:20px;padding:8px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 10px 28px rgba(0,0,0,.25);cursor:pointer}
+  .t-pic{font-size:38px;line-height:1}
+  .t-word{font-size:24px;font-weight:900;color:#0f172a}
+  .t-spk{width:36px;height:36px;border-radius:50%;border:0;background:#2563eb;color:#fff;font-size:17px;cursor:pointer}
+
+  /* Top-Right Timer & Leaderboard */
+  .hud-right{position:fixed;top:12px;right:14px;z-index:10;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+  .top-btns{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+  .mini-btn{border:2px solid #cbd5e1;background:rgba(255,255,255,.92);color:#0f172a;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800;cursor:pointer}
+  .mini-btn.on{background:#2563eb;color:#fff;border-color:#1d4ed8}
+  .lb-box{background:rgba(15,23,42,.82);color:#fff;border:1.5px solid rgba(255,255,255,.22);border-radius:14px;padding:8px 11px;width:195px;font-size:11.5px;backdrop-filter:blur(6px)}
+  .lb-row{display:flex;justify-content:space-between;padding:2px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+
+  /* Toast & Boost */
+  .hint-toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);z-index:12;background:#ef4444;color:#fff;padding:8px 20px;border-radius:999px;font-size:15px;font-weight:900;box-shadow:0 6px 18px rgba(0,0,0,.3);opacity:0;transition:opacity .2s;pointer-events:none}
+  .hint-toast.show{opacity:1}
+  .boost-btn{position:fixed;right:20px;bottom:20px;z-index:12;border:3px solid #fff;background:linear-gradient(135deg,#f97316,#ea580c);color:#fff;padding:14px 20px;border-radius:999px;font-size:15px;font-weight:900;cursor:pointer;box-shadow:0 8px 24px rgba(234,88,12,.45)}
+  .boost-btn.on{transform:scale(1.08);box-shadow:0 0 24px #facc15}
+
+  /* Modals */
+  .modal-ov{position:fixed;inset:0;z-index:40;background:rgba(15,23,42,.8);backdrop-filter:blur(7px);display:flex;align-items:center;justify-content:center;padding:16px}
+  .card{background:#fffbeb;border:4px solid #f59e0b;border-radius:26px;max-width:600px;width:100%;padding:22px;display:flex;flex-direction:column;gap:12px;max-height:90vh;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+  .skin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .skin-btn{border:2.5px solid #cbd5e1;background:#fff;border-radius:14px;padding:8px;font-size:12.5px;font-weight:800;cursor:pointer;display:flex;align-items:center;gap:7px}
+  .skin-btn.on{border-color:#f59e0b;background:#fef3c7}
+  .skin-dot{width:24px;height:24px;border-radius:50%;flex-shrink:0;border:2px solid #0f172a}
+  .chip-row{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{border:2px solid #cbd5e1;background:#fff;padding:6px 11px;border-radius:10px;font-size:12.5px;font-weight:800;cursor:pointer}
+  .chip.on{background:#2563eb;color:#fff;border-color:#1d4ed8}
+  .cta{background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;border:0;border-radius:16px;padding:13px;font-size:17px;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(22,163,74,.35)}
+  .hidden{display:none !important}
+</style>
+</head>
+<body>
+<canvas id="arena-cv"></canvas>
+
+<div class="hud-left">
+  <div class="h-card" id="hud-hp">❤️❤️❤️</div>
+  <div class="h-card" id="hud-score">⭐ Điểm: 0.0 / 10</div>
+  <div class="h-card" id="hud-prog">Đã ăn: 0 / 10</div>
+</div>
+
+<div class="target-card" id="target-card" title="Bấm để nghe lại từ">
+  <span class="t-pic" id="t-pic">🍎</span>
+  <span class="t-word" id="t-word">apple</span>
+  <button class="t-spk" id="t-spk">🔊</button>
+</div>
+
+<div class="hud-right">
+  <div class="h-card" id="hud-time">⏱️ 00:00.0</div>
+  <div class="top-btns">
+    <button class="mini-btn" id="btn-bgm">🎵 Nhạc</button>
+    <button class="mini-btn on" id="btn-sfx">🔊 SFX</button>
+    <button class="mini-btn on" id="btn-lbl">🏷️ Chữ</button>
+    <button class="mini-btn" id="btn-setup">⚙️ Bài học</button>
+  </div>
+  <div class="lb-box">
+    <div style="font-weight:900;color:#fde047;margin-bottom:4px">🏆 Top 10 Nhanh Nhất</div>
+    <div id="lb-list"></div>
+  </div>
+</div>
+
+<div class="hint-toast" id="hint-toast">Oops! Find: apple</div>
+<button class="boost-btn" id="boost-btn">⚡ Tăng tốc (Space)</button>
+
+<!-- Setup Modal -->
+<div class="modal-ov" id="setup-modal">
+  <div class="card">
+    <h2 style="font-size:22px;font-weight:900;color:#b45309;text-align:center">🐛 Vocabulary Worm Hunt · Giun Săn Mồi</h2>
+    <div style="display:flex;gap:10px;align-items:center">
+      <b style="font-size:13px">Tên học sinh:</b>
+      <input id="player-name" value="Học viên" style="flex:1;padding:7px 11px;border-radius:10px;border:2px solid #cbd5e1;font-size:13.5px;font-weight:700">
+    </div>
+    <div>
+      <div style="font-weight:800;font-size:13px;margin-bottom:5px">Chọn skin chú Giun:</div>
+      <div class="skin-grid" id="skin-grid"></div>
+    </div>
+    <div>
+      <div style="font-weight:800;font-size:13px;margin-bottom:5px">Chọn chủ đề &amp; Bối cảnh:</div>
+      <div class="chip-row" id="theme-row">
+        <button class="chip on" data-th="fruits">🍓 Fruits &amp; Garden</button>
+        <button class="chip" data-th="ocean">🐳 Ocean Animals</button>
+        <button class="chip" data-th="farm">🐮 Farm Animals</button>
+        <button class="chip" data-th="custom">🎨 Custom Classroom</button>
+      </div>
+    </div>
+    <div>
+      <div style="font-weight:800;font-size:13px;margin-bottom:4px">Danh sách từ (≤10 từ → ăn 10 lần; &gt;10 từ → ăn 20 lần):</div>
+      <textarea id="words-inp" rows="2" style="width:100%;padding:8px 10px;border-radius:10px;border:2px solid #cbd5e1;font-size:13px;font-weight:700"></textarea>
+    </div>
+    <button class="cta" id="btn-start">🎮 Bắt đầu săn mồi!</button>
+  </div>
+</div>
+
+<!-- End Modal -->
+<div class="modal-ov hidden" id="end-modal">
+  <div class="card" style="text-align:center">
+    <div style="font-size:54px" id="end-ico">🏆🎉</div>
+    <h2 id="end-title" style="font-size:26px;font-weight:900;color:#15803d">Hoàn thành 10 / 10 điểm!</h2>
+    <p id="end-msg" style="font-size:16px;font-weight:700"></p>
+    <div style="display:flex;gap:10px">
+      <button class="cta" id="btn-again" style="flex:1">🔄 Chơi lại</button>
+      <button class="chip" id="btn-chg" style="padding:12px 16px">⚙️ Đổi bài học</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+
+  const SKINS = [
+    { id: 'panda',   name: 'Panda Stripe',   colors: ['#1e293b','#ffffff'], preview: 'linear-gradient(90deg,#1e293b 50%,#fff 50%)' },
+    { id: 'cloud',   name: 'Fluffy Cloud',   colors: ['#ffffff','#e0f2fe'], preview: '#ffffff' },
+    { id: 'honey',   name: 'Golden Honey',   colors: ['#facc15','#f59e0b'], preview: '#facc15' },
+    { id: 'candy',   name: 'Candy Cane',     colors: ['#ef4444','#ffffff','#3b82f6'], preview: 'linear-gradient(90deg,#ef4444,#fff,#3b82f6)' },
+    { id: 'dragon',  name: 'Crimson Dragon', colors: ['#dc2626','#f59e0b'], preview: 'linear-gradient(90deg,#dc2626,#f59e0b)' },
+    { id: 'rainbow', name: 'Rainbow Mint',   colors: ['#f472b6','#fde047','#4ade80','#38bdf8','#c084fc'], preview: 'linear-gradient(90deg,#f472b6,#4ade80,#38bdf8)' }
+  ];
+
+  const THEMES = {
+    fruits: { bg: '#dcfce7', dot: '#bbf7d0', words: ['apple','banana','orange','strawberry','watermelon','grape','pineapple','cherry','kiwi','mango','pear','peach'] },
+    ocean:  { bg: '#0e416b', dot: '#155e95', words: ['shark','whale','dolphin','octopus','turtle','crab','jellyfish','seahorse','clownfish','starfish'] },
+    farm:   { bg: '#bef264', dot: '#a3e635', words: ['cow','pig','sheep','chicken','duck','horse','rabbit','goat'] },
+    custom: { bg: '#e0f2fe', dot: '#bae6fd', words: ['apple','dog','sun','car','star','book','cake','fish'] }
+  };
+
+  const EMOJI = {
+    apple:'🍎',banana:'🍌',orange:'🍊',strawberry:'🍓',watermelon:'🍉',grape:'🍇',pineapple:'🍍',cherry:'🍒',kiwi:'🥝',mango:'🥭',pear:'🍐',peach:'🍑',
+    shark:'🦈',whale:'🐳',dolphin:'🐬',octopus:'🐙',turtle:'🐢',crab:'🦀',jellyfish:'🪼',seahorse:'🐴',clownfish:'🐠',starfish:'⭐',
+    cow:'🐮',pig:'🐷',sheep:'🐑',chicken:'🐔',duck:'🦆',horse:'🐴',rabbit:'🐰',goat:'🐐',
+    dog:'🐶',cat:'🐱',bird:'🐦',frog:'🐸',lion:'🦁',tiger:'🐯',bear:'🐻',monkey:'🐵',elephant:'🐘',
+    cockroach:'🪳',ladybug:'🐞',cicada:'🦗',caterpillar:'🐛',dragonfly:'🪲',mosquito:'🦟',snail:'🐌',fly:'🪰',beetle:'🪲',ant:'🐜',bee:'🐝',butterfly:'🦋',spider:'🕷️',worm:'🪱',
+    sun:'☀️',car:'🚗',bus:'🚌',train:'🚆',star:'⭐',book:'📖',cake:'🍰',fish:'🐟',hot:'🥵',ant:'🐜'
+  };
+  function getEmoji(w, given) {
+    if (given && given !== '🌟') return given;
+    return EMOJI[String(w || '').toLowerCase().trim()] || '🌟';
+  }
+
+  const ARENA_W = 1800, ARENA_H = 1200;
+  const LB_KEY = 'worm_hunt_lb_v1';
+
+  const state = {
+    skinIdx: 0,
+    theme: 'fruits',
+    words: THEMES.fruits.words.map(w => ({ w, e: getEmoji(w) })),
+    queue: [],
+    qIdx: 0,
+    targetCount: 10,
+    ptsPerEat: 1.0,
+    score: 0,
+    hp: 3,
+    showLabels: true,
+    bgm: false,
+    sfx: true,
+    running: false,
+    startTime: 0,
+    elapsed: 0,
+    boost: false,
+    worm: { x: 900, y: 600, angle: 0, targetAngle: 0, segs: [], len: 14 },
+    foods: [],
+    sparks: [],
+    shake: 0,
+    confetti: []
+  };
+
+  let AC = null, bgmGain = null, bgmTimer = null, nStep = 0;
+  function ensureAC() {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    if (AC.state === 'suspended') AC.resume();
+    if (!bgmGain) { bgmGain = AC.createGain(); bgmGain.gain.value = 0.2; bgmGain.connect(AC.destination); }
+  }
+  function duck(on) {
+    if (!bgmGain || !AC) return;
+    bgmGain.gain.setTargetAtTime(on ? 0.03 : 0.2, AC.currentTime, 0.05);
+  }
+  function toggleBgm() {
+    state.bgm = !state.bgm;
+    document.getElementById('btn-bgm').classList.toggle('on', state.bgm);
+    if (bgmTimer) { clearInterval(bgmTimer); bgmTimer = null; }
+    if (state.bgm) {
+      const notes = [523.25, 659.25, 783.99, 1046.5, 783.99, 659.25];
+      bgmTimer = setInterval(() => {
+        try {
+          ensureAC();
+          const t = AC.currentTime, o = AC.createOscillator(), g = AC.createGain();
+          o.type = 'sine'; o.frequency.value = notes[nStep++ % notes.length];
+          g.gain.setValueAtTime(0.12, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.3);
+          o.connect(g); g.connect(bgmGain); o.start(t); o.stop(t + 0.31);
+        } catch (e) {}
+      }, 380);
+    }
+  }
+  function playSfx(ok) {
+    if (!state.sfx) return;
+    try {
+      ensureAC();
+      const t = AC.currentTime, o = AC.createOscillator(), g = AC.createGain();
+      o.connect(g); g.connect(AC.destination);
+      o.type = ok ? 'triangle' : 'sawtooth';
+      o.frequency.setValueAtTime(ok ? 540 : 190, t);
+      o.frequency.exponentialRampToValueAtTime(ok ? 1080 : 110, t + 0.16);
+      g.gain.setValueAtTime(0.16, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.18);
+      o.start(t); o.stop(t + 0.19);
+    } catch (e) {}
+  }
+  function speak(w) {
+    if (!w) return;
+    try {
+      if (window.speechSynthesis) {
+        window.speechSynthesis.cancel();
+        duck(true);
+        const u = new SpeechSynthesisUtterance(w);
+        u.lang = 'en-US'; u.rate = 0.9;
+        u.onend = () => duck(false);
+        u.onerror = () => duck(false);
+        window.speechSynthesis.speak(u);
+        setTimeout(() => duck(false), 1600);
+      }
+    } catch (e) { duck(false); }
+  }
+
+  function renderLb() {
+    let arr = [];
+    try { arr = JSON.parse(localStorage.getItem(LB_KEY) || '[]'); } catch (e) {}
+    document.getElementById('lb-list').innerHTML = arr.length
+      ? arr.slice(0, 10).map((r, i) => `<div class="lb-row"><span>${i + 1}. ${r.name}</span><b>${r.sec.toFixed(1)}s</b></div>`).join('')
+      : '<div style="opacity:.7">Chưa có kỷ lục</div>';
+  }
+  function saveLb(name, sec) {
+    let arr = [];
+    try { arr = JSON.parse(localStorage.getItem(LB_KEY) || '[]'); } catch (e) {}
+    arr.push({ name: name || 'Học viên', sec });
+    arr.sort((a, b) => a.sec - b.sec);
+    try { localStorage.setItem(LB_KEY, JSON.stringify(arr.slice(0, 10))); } catch (e) {}
+    renderLb();
+  }
+
+  function spawnFoods() {
+    state.foods = [];
+    const target = state.queue[state.qIdx];
+    // 4 copies of current target
+    for (let i = 0; i < 4; i++) {
+      state.foods.push({ w: target.w, e: target.e, x: 120 + Math.random() * (ARENA_W - 240), y: 120 + Math.random() * (ARENA_H - 240) });
+    }
+    // 18 distractor items
+    const others = state.words.filter(x => x.w !== target.w);
+    const pool = others.length ? others : state.words;
+    for (let i = 0; i < 18; i++) {
+      const it = pool[i % pool.length];
+      state.foods.push({ w: it.w, e: it.e, x: 100 + Math.random() * (ARENA_W - 200), y: 100 + Math.random() * (ARENA_H - 200) });
+    }
+  }
+
+  function updatePrompt() {
+    const t = state.queue[state.qIdx];
+    if (!t) return;
+    document.getElementById('t-pic').textContent = t.e;
+    document.getElementById('t-word').textContent = t.w;
+    document.getElementById('hud-hp').textContent = '❤️'.repeat(Math.max(0, state.hp)) || '💔';
+    document.getElementById('hud-score').textContent = `⭐ Điểm: ${state.score.toFixed(1)} / 10`;
+    document.getElementById('hud-prog').textContent = `Đã ăn: ${state.qIdx} / ${state.targetCount}`;
+    speak(t.w);
+  }
+
+  function beginGame() {
+    const raw = document.getElementById('words-inp').value.split(/[,;\n]+/).map(s => s.trim()).filter(Boolean);
+    if (raw.length >= 2) {
+      state.words = raw.map(w => ({ w, e: getEmoji(w) }));
+    }
+    state.targetCount = state.words.length <= 10 ? 10 : 20;
+    state.ptsPerEat = 10 / state.targetCount;
+    state.queue = [];
+    while (state.queue.length < state.targetCount) {
+      state.queue.push(...state.words.slice().sort(() => Math.random() - 0.5));
+    }
+    state.queue = state.queue.slice(0, state.targetCount);
+    state.qIdx = 0; state.score = 0; state.hp = 3; state.confetti = [];
+    state.worm = { x: ARENA_W / 2, y: ARENA_H / 2, angle: 0, targetAngle: 0, segs: [], len: 14 };
+    for (let i = 0; i < 14; i++) state.worm.segs.push({ x: ARENA_W / 2 - i * 14, y: ARENA_H / 2 });
+    state.startTime = performance.now();
+    state.running = true;
+    document.getElementById('setup-modal').classList.add('hidden');
+    document.getElementById('end-modal').classList.add('hidden');
+    spawnFoods();
+    updatePrompt();
+  }
+
+  function finishGame(won) {
+    state.running = false;
+    const sec = state.elapsed;
+    if (won) {
+      saveLb(document.getElementById('player-name').value.trim(), sec);
+      document.getElementById('end-ico').textContent = '🏆🎉';
+      document.getElementById('end-title').textContent = 'Hoàn thành 10 / 10 điểm!';
+      document.getElementById('end-msg').textContent = `Thời gian hoàn thành: ${sec.toFixed(1)} giây!`;
+      for (let i = 0; i < 60; i++) {
+        state.confetti.push({ x: Math.random() * cv.width, y: -20, vx: (Math.random() - 0.5) * 160, vy: 120 + Math.random() * 180, c: ['#ef4444','#facc15','#22c55e','#3b82f6'][i % 4] });
+      }
+      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'worm-hunt', sec, score: 10, total: 10 }, '*'); } catch (e) {}
+    } else {
+      document.getElementById('end-ico').textContent = '💪🐛';
+      document.getElementById('end-title').textContent = 'Hết tim rồi! Try Again!';
+      document.getElementById('end-msg').textContent = `Con đã đạt ${state.score.toFixed(1)} / 10 điểm. Chơi lại để đạt 10/10 nhé!`;
+    }
+    document.getElementById('end-modal').classList.remove('hidden');
+  }
+
+  const cv = document.getElementById('arena-cv');
+  const ctx = cv.getContext('2d');
+  function resize() { cv.width = window.innerWidth; cv.height = window.innerHeight; }
+  window.addEventListener('resize', resize); resize();
+
+  cv.addEventListener('pointermove', ev => {
+    const dx = ev.clientX - cv.width / 2;
+    const dy = ev.clientY - cv.height / 2;
+    state.worm.targetAngle = Math.atan2(dy, dx);
+  });
+  cv.addEventListener('pointerdown', () => { state.boost = true; document.getElementById('boost-btn').classList.add('on'); });
+  window.addEventListener('pointerup', () => { state.boost = false; document.getElementById('boost-btn').classList.remove('on'); });
+
+  const keys = {};
+  window.addEventListener('keydown', ev => {
+    if (ev.target && /INPUT|TEXTAREA/.test(ev.target.tagName)) return;
+    keys[ev.code] = true;
+    if (ev.code === 'Space') { state.boost = true; document.getElementById('boost-btn').classList.add('on'); }
+  });
+  window.addEventListener('keyup', ev => {
+    keys[ev.code] = false;
+    if (ev.code === 'Space') { state.boost = false; document.getElementById('boost-btn').classList.remove('on'); }
+  });
+
+  let lastT = performance.now();
+  function loop(now) {
+    const dt = Math.min(0.05, (now - lastT) / 1000);
+    lastT = now;
+
+    if (state.running) {
+      state.elapsed = (now - state.startTime) / 1000;
+      const m = String(Math.floor(state.elapsed / 60)).padStart(2, '0');
+      const s = (state.elapsed % 60).toFixed(1).padStart(4, '0');
+      document.getElementById('hud-time').textContent = `⏱️ ${m}:${s}`;
+
+      // Arrow/WASD steering
+      let kx = 0, ky = 0;
+      if (keys.ArrowLeft || keys.KeyA) kx -= 1;
+      if (keys.ArrowRight || keys.KeyD) kx += 1;
+      if (keys.ArrowUp || keys.KeyW) ky -= 1;
+      if (keys.ArrowDown || keys.KeyS) ky += 1;
+      if (kx || ky) state.worm.targetAngle = Math.atan2(ky, kx);
+
+      let diff = state.worm.targetAngle - state.worm.angle;
+      while (diff > Math.PI) diff -= Math.PI * 2;
+      while (diff < -Math.PI) diff += Math.PI * 2;
+      state.worm.angle += diff * 0.14;
+
+      const spd = state.boost ? 340 : 210;
+      state.worm.x = Math.max(40, Math.min(ARENA_W - 40, state.worm.x + Math.cos(state.worm.angle) * spd * dt));
+      state.worm.y = Math.max(40, Math.min(ARENA_H - 40, state.worm.y + Math.sin(state.worm.angle) * spd * dt));
+
+      state.worm.segs.unshift({ x: state.worm.x, y: state.worm.y });
+      if (state.worm.segs.length > state.worm.len * 3) state.worm.segs.pop();
+
+      // Food magnet & eat check
+      const target = state.queue[state.qIdx];
+      for (let i = state.foods.length - 1; i >= 0; i--) {
+        const f = state.foods[i];
+        const dx = state.worm.x - f.x, dy = state.worm.y - f.y;
+        const dist = Math.hypot(dx, dy);
+        if (dist < 85 && dist > 1) {
+          f.x += (dx / dist) * 180 * dt;
+          f.y += (dy / dist) * 180 * dt;
+        }
+        if (dist < 32) {
+          if (f.w === target.w) {
+            playSfx(true);
+            state.worm.len += 3;
+            state.score = Math.min(10, state.score + state.ptsPerEat);
+            state.qIdx++;
+            for (let k = 0; k < 14; k++) {
+              const a = Math.random() * Math.PI * 2;
+              state.sparks.push({ x: f.x, y: f.y, vx: Math.cos(a) * 120, vy: Math.sin(a) * 120, life: 1 });
+            }
+            if (state.qIdx >= state.targetCount) {
+              document.getElementById('hud-score').textContent = '⭐ Điểm: 10.0 / 10';
+              document.getElementById('hud-prog').textContent = `Đã ăn: ${state.targetCount} / ${state.targetCount}`;
+              finishGame(true);
+              break;
+            } else {
+              spawnFoods();
+              updatePrompt();
+              break;
+            }
+          } else {
+            playSfx(false);
+            state.hp--;
+            state.shake = 0.35;
+            f.x = 100 + Math.random() * (ARENA_W - 200);
+            f.y = 100 + Math.random() * (ARENA_H - 200);
+            const ht = document.getElementById('hint-toast');
+            ht.textContent = `Oops! Find: ${target.w}`;
+            ht.classList.add('show');
+            setTimeout(() => ht.classList.remove('show'), 1200);
+            document.getElementById('hud-hp').textContent = '❤️'.repeat(Math.max(0, state.hp)) || '💔';
+            if (state.hp <= 0) { finishGame(false); break; }
+          }
+        }
+      }
+      if (state.shake > 0) state.shake = Math.max(0, state.shake - dt);
+    }
+
+    // Render Arena
+    const th = THEMES[state.theme] || THEMES.fruits;
+    const W = cv.width, H = cv.height;
+    ctx.fillStyle = th.bg;
+    ctx.fillRect(0, 0, W, H);
+
+    const camX = state.worm.x - W / 2 + (state.shake > 0 ? (Math.random() - 0.5) * 14 : 0);
+    const camY = state.worm.y - H / 2 + (state.shake > 0 ? (Math.random() - 0.5) * 14 : 0);
+
+    ctx.save();
+    ctx.translate(-camX, -camY);
+
+    // Subtle polka-dot / lawn pattern
+    ctx.fillStyle = th.dot;
+    for (let gx = 60; gx < ARENA_W; gx += 120) {
+      for (let gy = 60; gy < ARENA_H; gy += 120) {
+        ctx.beginPath(); ctx.arc(gx, gy, 10, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+    ctx.strokeStyle = '#f59e0b'; ctx.lineWidth = 10;
+    ctx.strokeRect(20, 20, ARENA_W - 40, ARENA_H - 40);
+
+    // Foods
+    for (const f of state.foods) {
+      ctx.fillStyle = 'rgba(255,255,255,0.82)';
+      ctx.beginPath(); ctx.arc(f.x, f.y, 26, 0, Math.PI * 2); ctx.fill();
+      ctx.font = '34px "Segoe UI Emoji",sans-serif';
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(f.e, f.x, f.y);
+      if (state.showLabels) {
+        ctx.fillStyle = 'rgba(15,23,42,0.82)';
+        ctx.font = 'bold 13px sans-serif';
+        ctx.fillText(f.w, f.x, f.y + 34);
+      }
+    }
+
+    // Worm segments
+    const skin = SKINS[state.skinIdx];
+    for (let i = state.worm.segs.length - 1; i >= 0; i -= 2) {
+      const sg = state.worm.segs[i];
+      const cIdx = Math.floor(i / 4) % skin.colors.length;
+      ctx.fillStyle = skin.colors[cIdx];
+      ctx.strokeStyle = '#0f172a';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.arc(sg.x, sg.y, i === 0 ? 22 : 18, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+    }
+
+    // Googly eyes + Orange directional arrow in front of head
+    const hx = state.worm.x, hy = state.worm.y, ang = state.worm.angle;
+    const ex1 = hx + Math.cos(ang - 0.5) * 11, ey1 = hy + Math.sin(ang - 0.5) * 11;
+    const ex2 = hx + Math.cos(ang + 0.5) * 11, ey2 = hy + Math.sin(ang + 0.5) * 11;
+    for (const [ex, ey] of [[ex1, ey1], [ex2, ey2]]) {
+      ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(ex, ey, 6.5, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#0f172a'; ctx.beginPath(); ctx.arc(ex + Math.cos(ang) * 2.5, ey + Math.sin(ang) * 2.5, 3, 0, Math.PI * 2); ctx.fill();
+    }
+    const ax = hx + Math.cos(ang) * 44, ay = hy + Math.sin(ang) * 44;
+    ctx.save(); ctx.translate(ax, ay); ctx.rotate(ang);
+    ctx.fillStyle = '#f97316';
+    ctx.beginPath(); ctx.moveTo(12, 0); ctx.lineTo(-6, -8); ctx.lineTo(-6, 8); ctx.closePath(); ctx.fill();
+    ctx.restore();
+
+    // Sparks
+    for (let i = state.sparks.length - 1; i >= 0; i--) {
+      const sp = state.sparks[i];
+      sp.x += sp.vx * dt; sp.y += sp.vy * dt; sp.life -= dt * 2.2;
+      if (sp.life <= 0) { state.sparks.splice(i, 1); continue; }
+      ctx.fillStyle = `rgba(250,204,21,${sp.life})`;
+      ctx.beginPath(); ctx.arc(sp.x, sp.y, 4, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.restore();
+
+    // Confetti
+    for (let i = state.confetti.length - 1; i >= 0; i--) {
+      const cf = state.confetti[i];
+      cf.x += cf.vx * dt; cf.y += cf.vy * dt;
+      ctx.fillStyle = cf.c; ctx.fillRect(cf.x, cf.y, 8, 5);
+      if (cf.y > H + 20) state.confetti.splice(i, 1);
+    }
+
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+
+  // Build Skin Gallery
+  document.getElementById('skin-grid').innerHTML = SKINS.map((sk, i) => `
+    <button class="skin-btn ${i === 0 ? 'on' : ''}" data-sk="${i}">
+      <span class="skin-dot" style="background:${sk.preview}"></span>
+      <span>${sk.name}</span>
+    </button>`).join('');
+  document.querySelectorAll('[data-sk]').forEach(b => b.onclick = () => {
+    state.skinIdx = +b.dataset.sk;
+    document.querySelectorAll('[data-sk]').forEach(x => x.classList.toggle('on', x === b));
+  });
+
+  document.getElementById('words-inp').value = THEMES.fruits.words.join(', ');
+  document.querySelectorAll('[data-th]').forEach(b => b.onclick = () => {
+    state.theme = b.dataset.th;
+    document.querySelectorAll('[data-th]').forEach(x => x.classList.toggle('on', x === b));
+    document.getElementById('words-inp').value = THEMES[state.theme].words.join(', ');
+  });
+
+  document.getElementById('btn-start').onclick = beginGame;
+  document.getElementById('btn-again').onclick = beginGame;
+  document.getElementById('btn-chg').onclick = () => { document.getElementById('end-modal').classList.add('hidden'); document.getElementById('setup-modal').classList.remove('hidden'); };
+  document.getElementById('btn-setup').onclick = () => { state.running = false; document.getElementById('setup-modal').classList.remove('hidden'); };
+  document.getElementById('target-card').onclick = () => { const t = state.queue[state.qIdx]; if (t) speak(t.w); };
+  document.getElementById('btn-bgm').onclick = toggleBgm;
+  document.getElementById('btn-sfx').onclick = function() { state.sfx = !state.sfx; this.classList.toggle('on', state.sfx); };
+  document.getElementById('btn-lbl').onclick = function() { state.showLabels = !state.showLabels; this.classList.toggle('on', state.showLabels); };
+  document.getElementById('boost-btn').onpointerdown = () => state.boost = true;
+
+  renderLb();
+
+  window.addEventListener('message', ev => {
+    if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
+    const list = (ev.data.words || []).map(w => ({ w: String(w.w || w), e: getEmoji(w.w || w, w.e) }));
+    if (!list.length) return;
+    state.theme = 'custom';
+    state.words = list;
+    document.getElementById('words-inp').value = list.map(x => x.w).join(', ');
+    beginGame();
+  });
+})();
+</script>
+</body>
+</html>
