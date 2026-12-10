@@ -67,7 +67,7 @@
       if('speechSynthesis' in window){
         window.speechSynthesis.cancel();
         var u = new SpeechSynthesisUtterance(String(text));
-        u.lang = 'en-US';
+        u.lang = /[\u3400-\u9fff]/.test(String(text)) ? 'zh-CN' : 'en-US';
         u.rate = rate || 0.95;
         window.speechSynthesis.speak(u);
       }
@@ -93,10 +93,17 @@
 
   /* ===== Auto Lookup (Hỗ trợ cả nhập Tiếng Anh & Tiếng Việt) ===== */
   function fetchJson(url){
-    return fetch(url).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); });
+    var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function(){ try{ ctrl.abort(); }catch(e){} }, 4500) : null;
+    return fetch(url, ctrl ? { signal: ctrl.signal } : undefined)
+      .then(function(r){ if(timer) clearTimeout(timer); if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+      .catch(function(err){ if(timer) clearTimeout(timer); throw err; });
   }
   function isVietnameseText(s){
     return /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i.test(String(s||''));
+  }
+  function isChineseText(s){
+    return /[\u3400-\u9fff]/.test(String(s||''));
   }
   function translateText(text, sl, tl){
     return fetchJson('https://translate.googleapis.com/translate_a/single?client=gtx&sl=' + sl + '&tl=' + tl + '&dt=t&q=' + encodeURIComponent(text))
@@ -143,25 +150,28 @@
     var text = String(rawInput || '').trim();
     var res = { word: text.toLowerCase(), ipa: '', vi: '', example: '' };
     var p;
-    if(isVietnameseText(text)){
+    if(isChineseText(text)){
+      res.word = text;
+      p = translateText(text, 'zh-CN', 'vi').then(function(vi){ if(vi) res.vi = vi; }).catch(function(){});
+    } else if(isVietnameseText(text)){
       res.vi = text;
       p = translateText(text, 'vi', 'en').then(function(en){
         if(en && !isVietnameseText(en)){
           res.word = en.toLowerCase().replace(/[.!?]+$/,'').trim();
         }
         return lookupDictEn(res.word, res);
-      });
+      }).catch(function(){});
     } else {
       res.word = text.toLowerCase();
       p = Promise.all([
         lookupDictEn(res.word, res),
-        translateText(res.word, 'en', 'vi').then(function(vi){ if(vi) res.vi = vi; })
+        translateText(res.word, 'en', 'vi').then(function(vi){ if(vi) res.vi = vi; }).catch(function(){})
       ]);
     }
-    return p.then(function(){
-      if(!res.ipa) res.ipa = '/' + res.word + '/';
+    return p.catch(function(){}).then(function(){
+      if(!res.ipa) res.ipa = isChineseText(res.word) ? '(Tiếng Trung)' : '/' + res.word + '/';
       if(!res.vi) res.vi = '(chưa tra được nghĩa)';
-      if(!res.example) res.example = 'I learned the phrase "' + res.word + '" today.';
+      if(!res.example) res.example = isChineseText(res.word) ? '我今天学了「' + res.word + '」。' : 'I learned the phrase "' + res.word + '" today.';
       return res;
     });
   }
@@ -314,25 +324,34 @@
   /* ===== TAB 1: THÊM TỪ MỚI ===== */
   function renderAddTab(body){
     var words = loadWords();
-    var dateWords = words.filter(function(w){ return w.date === state.selectedDate; });
+    var dateWords = words.filter(function(w){ return w.date === state.selectedDate; }).slice().reverse();
+    var recentWords = words.slice(-8).reverse();
+    function renderWordRow(w, showDate){
+      return '<div class="st-chk-row"><div><b>' + esc(w.word) + '</b> <span style="color:#64748B;font-size:13px">' + esc(w.ipa) + '</span> — <span>' + esc(w.vi) + '</span>' +
+        (showDate ? ' <span style="font-size:11.5px;color:#0E7C72;background:#E6F7F5;padding:1px 6px;border-radius:6px">' + fmtDateVi(w.date) + '</span>' : '') +
+        '<div style="font-size:12.5px;color:#64748B;font-style:italic">' + esc(w.example) + '</div></div>' +
+        '<div style="display:flex;gap:6px;flex-shrink:0">' +
+        '<button class="st-btn soft" data-stspeak="' + esc(w.word) + '" style="padding:5px 9px;font-size:12.5px" title="Nghe phát âm">🔊</button>' +
+        '<button class="st-btn soft" data-stdel="' + esc(w.id) + '" style="padding:5px 9px;font-size:12.5px;color:#DC2626" title="Xoá từ này">🗑️</button>' +
+        '</div></div>';
+    }
     body.innerHTML = '<div class="st-card">' +
-      '<div style="font-weight:700;margin-bottom:6px">Gõ từ tiếng Anh hoặc tiếng Việt (mỗi dòng 1 từ hoặc cách nhau bằng dấu phẩy):</div>' +
-      '<textarea id="st-words-in" class="st-inp" rows="3" placeholder="Ví dụ: apple, banana hoặc chứng kiến, doanh số"></textarea>' +
+      '<div style="font-weight:700;margin-bottom:6px">Gõ từ tiếng Anh, tiếng Trung hoặc tiếng Việt (mỗi dòng 1 từ hoặc cách nhau bằng dấu phẩy):</div>' +
+      '<textarea id="st-words-in" class="st-inp" rows="3" placeholder="Ví dụ: apple, banana hoặc 经验, 坚持 hoặc chứng kiến"></textarea>' +
       '<div style="display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap">' +
       '<label style="font-size:13.5px;font-weight:700">Ngày học: <input type="date" id="st-date-in" class="st-inp" style="width:auto;display:inline-block" value="' + esc(state.selectedDate) + '"></label>' +
       '<button class="st-btn" id="st-save-btn">💾 Lưu và tra nghĩa</button>' +
-      '</div><div id="st-add-msg" style="margin-top:8px;font-size:13.5px;color:#0E7C72"></div></div>' +
+      '</div><div id="st-add-msg" style="margin-top:8px;font-size:13.5px;color:#0E7C72">' + (state.lastAddMsg ? esc(state.lastAddMsg) : '') + '</div></div>' +
       '<div class="st-card"><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px">' +
       '<b>📚 Từ đã lưu ngày ' + fmtDateVi(state.selectedDate) + ' (' + dateWords.length + ' từ)</b>' +
       (dateWords.length ? '<button class="st-btn accent" id="st-go-quiz-day">🎯 Làm 3 bài tập cho ngày này</button>' : '') +
       '</div>' +
-      (dateWords.length ? dateWords.map(function(w){
-        return '<div class="st-chk-row"><div><b>' + esc(w.word) + '</b> <span style="color:#64748B;font-size:13px">' + esc(w.ipa) + '</span> — <span>' + esc(w.vi) + '</span>' +
-          '<div style="font-size:12.5px;color:#64748B;font-style:italic">' + esc(w.example) + '</div></div>' +
-          '<button class="st-btn soft" data-stspeak="' + esc(w.word) + '" style="padding:5px 9px;font-size:12.5px">🔊</button></div>';
-      }).join('') : '<div style="color:#64748B;font-size:13.5px">Chưa có từ nào trong ngày này.</div>') +
-      '</div>';
+      (dateWords.length ? dateWords.map(function(w){ return renderWordRow(w, false); }).join('') : '<div style="color:#64748B;font-size:13.5px">Chưa có từ nào trong ngày này.</div>') +
+      '</div>' +
+      (recentWords.length ? '<div class="st-card"><div style="font-weight:700;margin-bottom:8px">🕒 Danh sách từ vừa nhập gần đây (' + recentWords.length + ' từ)</div>' +
+      recentWords.map(function(w){ return renderWordRow(w, true); }).join('') + '</div>' : '');
 
+    state.lastAddMsg = '';
     document.getElementById('st-date-in').onchange = function(){
       state.selectedDate = this.value || todayStr();
       renderAddTab(body);
@@ -348,12 +367,23 @@
     for(var i=0;i<spBtns.length;i++){
       spBtns[i].onclick = function(){ speak(this.getAttribute('data-stspeak')); };
     }
+    var delBtns = body.querySelectorAll('[data-stdel]');
+    for(var k=0;k<delBtns.length;k++){
+      delBtns[k].onclick = function(){
+        var delId = this.getAttribute('data-stdel');
+        var list = loadWords().filter(function(w){ return w.id !== delId; });
+        saveWords(list);
+        initFlashcardQueue();
+        renderAddTab(body);
+        renderFab();
+      };
+    }
     document.getElementById('st-save-btn').onclick = function(){
       var raw = document.getElementById('st-words-in').value;
-      var items = raw.split(/[\n,;]+/).map(function(s){ return s.trim().toLowerCase(); }).filter(Boolean);
+      var items = raw.split(/[\n,;]+/).map(function(s){ return s.trim(); }).filter(Boolean);
       var uniq = [], seen = {};
-      items.forEach(function(w){ if(!seen[w]){ seen[w]=1; uniq.push(w); } });
-      if(!uniq.length){ alert('Bạn hãy nhập ít nhất 1 từ tiếng Anh nhé.'); return; }
+      items.forEach(function(w){ var key = w.toLowerCase(); if(!seen[key]){ seen[key]=1; uniq.push(w); } });
+      if(!uniq.length){ alert('Bạn hãy nhập ít nhất 1 từ vựng nhé.'); return; }
       var btn = this; btn.disabled = true; btn.textContent = '⏳ Đang tra nghĩa & lưu…';
       var msg = document.getElementById('st-add-msg');
       msg.textContent = 'Đang tra IPA, nghĩa tiếng Việt và ví dụ cho ' + uniq.length + ' từ…';
@@ -378,9 +408,14 @@
           else list.push(entry);
         });
         saveWords(list);
+        state.lastAddMsg = '✅ Đã lưu và tra nghĩa ' + results.length + ' từ mới!';
         initFlashcardQueue();
         renderAddTab(body);
         renderFab();
+      }).catch(function(){
+        btn.disabled = false;
+        btn.textContent = '💾 Lưu và tra nghĩa';
+        msg.textContent = '⚠️ Có lỗi kết nối khi tra từ, vui lòng thử lại.';
       });
     };
   }
