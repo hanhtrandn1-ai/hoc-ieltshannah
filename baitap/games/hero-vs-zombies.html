@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
+<script src="../hannah-voice.js?v=1"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
 <title>Hero vs. Cute Zombies: Vocabulary Defense</title>
+<script src="../word-pics.js?v=1"></script>
 <style>
   *{box-sizing:border-box;margin:0;padding:0;user-select:none;-webkit-user-select:none}
   html,body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#1e1b4b;color:#1e293b;height:100dvh;width:100vw;overflow:hidden;touch-action:none;overscroll-behavior:none;display:flex;flex-direction:column}
@@ -38,6 +40,12 @@
   .z-sprite{font-size:48px;line-height:1;filter:drop-shadow(0 4px 8px rgba(0,0,0,.3))}
   .z-scroll{background:#fef3c7;border:3px solid #92400e;border-radius:12px;padding:7px 14px;font-size:15.5px;font-weight:900;color:#0f172a;box-shadow:0 4px 12px rgba(0,0,0,.25);display:inline-flex;align-items:center;gap:7px;max-width:260px}
   .z-let{background:#ea580c;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0}
+  .z-scroll.pic{padding:4px 10px 4px 7px}
+  .z-scroll .hp-img,.z-scroll .hp-emo{width:52px !important;height:52px !important;font-size:42px !important}
+  .z-sprite .hp-img{width:56px !important;height:56px !important}
+  .q-pic .hp-img,.q-pic .hp-emo{width:70px !important;height:70px !important;font-size:56px !important}
+  .q-word{font-size:clamp(24px,3.4vw,36px);font-weight:900;color:#1d4ed8;letter-spacing:.5px}
+  .q-sub{display:block;font-size:12.5px;font-weight:800;color:#b45309;letter-spacing:.3px;margin-bottom:2px}
 
   /* Modals */
   .modal-ov{position:fixed;inset:0;z-index:50;background:rgba(15,23,42,.82);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:16px}
@@ -51,10 +59,14 @@
   .cd-ov{position:fixed;inset:0;z-index:60;background:rgba(15,23,42,.7);display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:900;color:#fde047;text-shadow:0 8px 24px rgba(0,0,0,.6)}
   .hidden{display:none !important}
   @media(max-width:768px){
-    .sky{height:15vh;min-height:92px;padding:6px 10px}.q-banner{padding:6px 10px;gap:8px}.q-pic{width:52px;height:52px;font-size:32px}
-    .q-text{font-size:14px}.q-spk{padding:6px 10px;font-size:12px}.hud-right{top:6px;right:8px;gap:3px}.hud-pill{padding:2px 8px;font-size:11px}
+    .sky{height:auto;min-height:118px;padding:34px 8px 8px}.q-banner{padding:6px 10px;gap:8px}.q-pic{width:52px;height:52px;font-size:32px}
+    .q-text{font-size:14px}.q-spk{padding:6px 10px;font-size:12px}.hud-right{top:6px;right:8px;left:8px;gap:4px;flex-direction:row;justify-content:flex-end}.hud-pill{padding:2px 8px;font-size:11px}.moon{width:26px;height:26px;top:6px;left:10px}.q-banner{width:100%}
     .fence-post{left:56px;width:30px;font-size:14px}.hero{left:6px;width:48px;height:48px;font-size:34px}
     .z-sprite{font-size:32px}.z-scroll{padding:4px 9px;font-size:12.5px;max-width:170px}.z-let{width:19px;height:19px;font-size:11px}
+    .z-scroll .hp-img,.z-scroll .hp-emo{width:40px !important;height:40px !important;font-size:32px !important}
+    .z-sprite .hp-img{width:38px !important;height:38px !important}
+    .q-pic .hp-img,.q-pic .hp-emo{width:44px !important;height:44px !important;font-size:36px !important}
+    .q-word{font-size:22px}.q-sub{font-size:10.5px}
   }
 </style>
 </head>
@@ -146,7 +158,12 @@
     { name: 'Forest Archer', icon: '🧝', shot: '🏹' },
     { name: 'Fairy Knight', icon: '🧚', shot: '✨' }
   ];
-  const ZOMBIES = ['🧟‍♀️', '🏴‍☠️', '🧟', '👷‍♂️'];
+  const ZOMBIES = ['🧟‍♀️', '👾', '🧟', '👻'];
+  const HP = window.HPICS;
+  function emoImg(e, sz) {
+    const u = HP && HP.url(e);
+    return u ? `<img class="hp-img" src="${u}" alt="" draggable="false" data-e="${e}" style="width:${sz}px;height:${sz}px;object-fit:contain" onerror="HPICS._fail(this)">` : e;
+  }
   const LETTERS = ['A', 'B', 'C', 'D'];
 
   const EMOJI = {
@@ -155,7 +172,8 @@
     dog:'🐶',cat:'🐱',bird:'🐦',duck:'🦆',frog:'🐸',lion:'🦁',bear:'🐻',monkey:'🐵',cow:'🐮',pig:'🐷',sheep:'🐑',horse:'🐴',car:'🚗',bus:'🚌',train:'🚆',boat:'⛵',present:'🎁',gift:'🎁',band:'🎵',music:'🎵',bank:'🏦',cinema:'🎬',hospital:'🏥',library:'📚',supermarket:'🛒',park:'🏞️',cafe:'☕',market:'🏪',school:'🏫',house:'🏠',home:'🏡',book:'📖',star:'⭐',sun:'☀️',moon:'🌙'
   };
   const EMOJI_KEYS = Object.keys(EMOJI).sort((a, b) => b.length - a.length);
-  function getEmoji(w, given) {
+  function getEmoji(w, given, vi) {
+    if (HP) return HP.emoji(w, vi, given) || '';
     if (given && given !== '🌟' && given !== '🖼️') return given;
     const low = String(w || '').toLowerCase().trim();
     if (EMOJI[low]) return EMOJI[low];
@@ -230,20 +248,40 @@
     } catch (e) {}
   }
 
+  const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  // 10 câu/lượt: câu chẵn = HÌNH → đáp án CHỮ (5 câu); câu lẻ = CHỮ → đáp án HÌNH (5 câu)
   function buildWaves() {
     const waves = [];
+    const lesson = state.picPool.filter(x => x.w);
+    const pictured = []; const seenE = {};
+    shuf(lesson).forEach(x => { if (x.e && !seenE[x.e]) { seenE[x.e] = 1; pictured.push(x); } });
+    const extra = PIC_DECK.filter(x => !seenE[x.e] && !lesson.some(l => l.w.toLowerCase() === x.w));
+    const picPoolAll = pictured.concat(shuf(extra)); // đủ hình để làm 3 đáp án nhiễu
+    let tq = shuf(pictured.length ? pictured : lesson);
+    while (tq.length < state.totalQ) tq = tq.concat(shuf(pictured.length ? pictured : lesson));
     for (let i = 0; i < state.totalQ; i++) {
-      const isQa = state.qmode === 'qa' || (state.qmode === 'mix' && i % 2 === 1);
+      const isQa = state.qmode === 'qa' || (state.qmode === 'mix' && i % 2 === 1 && state.qaPool.length);
       if (isQa && state.qaPool.length) {
         const item = state.qaPool[i % state.qaPool.length];
-        const opts = [item.a, ...item.d].sort(() => Math.random() - 0.5);
-        waves.push({ kind: 'qa', prompt: item.q, ans: item.a, opts, icon: '💬' });
+        const opts = shuf([item.a, ...item.d]);
+        waves.push({ kind: 'qa', prompt: item.q, ans: item.a, opts, optE: {}, icon: '💬' });
+        continue;
+      }
+      const item = tq[i];
+      const wantW2P = i % 2 === 1 && item.e;
+      if (wantW2P) {
+        const dist = picPoolAll.filter(x => x.e !== item.e && x.w.toLowerCase() !== item.w.toLowerCase());
+        const lessonDist = shuf(dist.filter(x => lesson.includes(x)));
+        const pick = lessonDist.concat(shuf(dist.filter(x => !lesson.includes(x)))).slice(0, 3);
+        const opts = shuf([item, ...pick]);
+        const optE = {}; opts.forEach(o => { optE[o.w] = o.e; });
+        waves.push({ kind: 'w2p', prompt: item.w, ans: item.w, opts: opts.map(o => o.w), optE, icon: '' });
       } else {
-        const item = state.picPool[i % state.picPool.length];
-        const dist = state.picPool.filter(x => x.w !== item.w).sort(() => Math.random() - 0.5).slice(0, 3).map(x => x.w);
-        while (dist.length < 3) dist.push(['star', 'moon', 'sun'][dist.length]);
-        const opts = [item.w, ...dist].sort(() => Math.random() - 0.5);
-        waves.push({ kind: 'pic', prompt: 'Nghe và chọn từ đúng với hình!', ans: item.w, opts, icon: item.e || EMOJI[item.w.toLowerCase()] || '🖼️' });
+        const dist = shuf(lesson.filter(x => x.w.toLowerCase() !== item.w.toLowerCase() && (!item.e || x.e !== item.e))).slice(0, 3).map(x => x.w);
+        const fill = shuf(PIC_DECK.map(x => x.w).filter(w => w !== item.w && !dist.includes(w)));
+        while (dist.length < 3) dist.push(fill[dist.length]);
+        const opts = shuf([item.w, ...dist]);
+        waves.push({ kind: item.e ? 'pic' : 'listen', prompt: item.e ? 'Nhìn hình – chọn TỪ đúng!' : 'Nghe và chọn từ đúng!', ans: item.w, opts, optE: {}, icon: item.e });
       }
     }
     state.waves = waves;
@@ -268,10 +306,21 @@
     const w = state.waves[state.qIdx];
     const picEl = document.getElementById('q-pic');
     const txtEl = document.getElementById('q-text');
+    const spkBtn = document.getElementById('btn-spk');
+    spkBtn.classList.remove('hidden');
     if (w.kind === 'pic') {
       picEl.classList.remove('hidden');
-      picEl.textContent = w.icon;
-      txtEl.textContent = 'Nghe & chọn từ đúng với hình!';
+      picEl.innerHTML = emoImg(w.icon, 70);
+      txtEl.innerHTML = '<span class="q-sub">🖼️ NHÌN HÌNH</span>Chọn TỪ đúng với hình!';
+      spkBtn.classList.add('hidden');
+    } else if (w.kind === 'w2p') {
+      picEl.classList.add('hidden');
+      txtEl.innerHTML = '<span class="q-sub">🔤 ĐỌC TỪ – CHỌN HÌNH ĐÚNG</span><span class="q-word"></span>';
+      txtEl.querySelector('.q-word').textContent = w.prompt;
+      speak(w.ans);
+    } else if (w.kind === 'listen') {
+      picEl.classList.add('hidden');
+      txtEl.textContent = w.prompt;
       speak(w.ans);
     } else {
       picEl.classList.add('hidden');
@@ -284,12 +333,18 @@
     state.zombies = w.opts.map((opt, lane) => {
       const el = document.createElement('div');
       el.className = 'zombie-unit';
-      el.style.top = `calc(${lane * 25 + 12.5}% - 26px)`;
+      el.style.top = `calc(${lane * 25 + 12.5}% - ${w.kind === 'w2p' ? 32 : 26}px)`;
       el.style.left = '86%';
-      el.innerHTML = `<span class="z-sprite">${ZOMBIES[lane]}</span><div class="z-scroll"><span class="z-let">${LETTERS[lane]}</span><span>${opt}</span></div>`;
+      const isPic = w.kind === 'w2p';
+      el.innerHTML = `<span class="z-sprite">${emoImg(ZOMBIES[lane], 56)}</span><div class="z-scroll${isPic ? ' pic' : ''}"><span class="z-let">${LETTERS[lane]}</span><span class="z-opt"></span></div>`;
+      if (isPic) el.querySelector('.z-opt').innerHTML = emoImg(w.optE[opt], 52);
+      else el.querySelector('.z-opt').textContent = opt;
       el.onclick = () => fireAt(lane);
       field.appendChild(el);
-      return { lane, opt, x: 86, el };
+      const fw = field.clientWidth || window.innerWidth;
+      const sx = Math.max(40, Math.min(86, (fw - el.offsetWidth - 6) / fw * 100));
+      el.style.left = sx + '%';
+      return { lane, opt, x: sx, el };
     });
   }
 
@@ -366,9 +421,9 @@
   function startMatch() {
     const raw = document.getElementById('custom-box').value.split(/[,;\n]+/).map(s => s.trim()).filter(Boolean);
     if (raw.length >= 4) {
-      state.picPool = raw.map(w => ({ w, e: EMOJI[w.toLowerCase()] || '🖼️' }));
+      state.picPool = raw.map(w => ({ w, e: getEmoji(w) }));
     }
-    state.totalQ = state.players === 2 ? 10 : Math.min(10, Math.max(4, state.picPool.length));
+    state.totalQ = 10;
     state.qIdx = 0; state.turn = 0; state.scores = [0, 0]; state.hp = 10;
     document.getElementById('hero').textContent = HEROES[state.heroIdx].icon;
     moveHero(1);
@@ -412,7 +467,7 @@
   document.getElementById('btn-replay').onclick = startMatch;
   document.getElementById('btn-spk').onclick = () => {
     const w = state.waves[state.qIdx];
-    if (w) speak(w.kind === 'pic' ? w.ans : w.prompt);
+    if (w) speak(w.kind === 'qa' ? w.prompt : w.ans);
   };
   document.querySelectorAll('.fence-post').forEach(p => p.onclick = () => fireAt(+p.dataset.f));
 
@@ -428,7 +483,7 @@
       const txt = typeof w === 'string' ? w : (w.w || w.en || '');
       return {
         w: String(txt).trim(),
-        e: getEmoji(txt, w.e)
+        e: getEmoji(txt, w.e, w.vi)
       };
     }).filter(x => x.w && x.w !== '[object Object]');
     if (list.length >= 2) {

@@ -1,544 +1,596 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
+<script src="../hannah-voice.js?v=1"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
-<title>Roblox Scavenger Quest: Viewfinder Hunt</title>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<title>Đảo Kho Báu · Treasure Island Hunt</title>
+<script src="../word-pics.js?v=1"></script>
 <style>
-  *{box-sizing:border-box;margin:0;padding:0;user-select:none;-webkit-user-select:none}
-  html,body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#0f172a;color:#fff;height:100dvh;width:100vw;overflow:hidden;position:relative;touch-action:none;overscroll-behavior:none}
-  #gl-wrap{position:fixed;inset:0;z-index:0;touch-action:none}
-
-  /* Center Viewfinder Reticle */
-  .vf-wrap{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:150px;height:110px;pointer-events:none;z-index:8;transition:transform .12s}
-  .vf-wrap.aimed{transform:translate(-50%,-50%) scale(1.08)}
-  .vf-c{position:absolute;width:24px;height:24px;border:4px solid #fff;box-shadow:0 0 8px rgba(0,0,0,.6)}
-  .vf-wrap.aimed .vf-c{border-color:#22c55e;box-shadow:0 0 12px #22c55e}
-  .vf-tl{top:0;left:0;border-right:0;border-bottom:0}
-  .vf-tr{top:0;right:0;border-left:0;border-bottom:0}
-  .vf-bl{bottom:0;left:0;border-right:0;border-top:0}
-  .vf-br{bottom:0;right:0;border-left:0;border-top:0}
-  .vf-dot{position:absolute;left:50%;top:50%;width:6px;height:6px;border-radius:50%;background:#ef4444;transform:translate(-50%,-50%)}
-  .vf-lbl{position:absolute;bottom:-24px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,.82);padding:2px 10px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap;color:#fde047}
-
-  /* Red Flash Vignette */
-  .flash-red{position:fixed;inset:0;background:radial-gradient(circle,transparent 40%,rgba(239,68,68,.75) 100%);pointer-events:none;z-index:15;opacity:0;transition:opacity .15s}
-  .flash-red.on{opacity:1}
+  *{box-sizing:border-box;margin:0;padding:0;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+  html,body{font-family:'Segoe UI',system-ui,-apple-system,'Nunito',sans-serif;height:100dvh;width:100vw;overflow:hidden;touch-action:manipulation;overscroll-behavior:none;background:var(--sea2,#0b6fb8)}
+  #stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%,var(--sea1,#1e9be0),var(--sea2,#0b6fb8) 75%)}
+  #scene{position:relative;flex-shrink:0}
+  #scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .wave{animation:wave 3.2s ease-in-out infinite}
+  .wave:nth-child(2n){animation-delay:-1.4s}
+  .wave:nth-child(3n){animation-delay:-2.2s}
+  @keyframes wave{0%,100%{transform:translateX(0);opacity:.75}50%{transform:translateX(10px);opacity:.35}}
+  .deco,.obj,.hero,.chest{position:absolute;transform:translate(-50%,-50%)}
+  .deco{pointer-events:none;filter:drop-shadow(0 6px 4px rgba(0,0,0,.22)) saturate(.85);opacity:.92}
+  .deco.sea{animation:bob 3.6s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,-58%)}}
+  .obj{border:0;background:radial-gradient(circle,rgba(255,255,255,.95) 0 48%,rgba(255,250,205,.55) 62%,rgba(255,255,255,0) 72%);box-shadow:0 0 0 3px rgba(253,224,71,.9),0 0 16px rgba(253,224,71,.65);cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;border-radius:50%;transition:transform .15s;animation:idle 2.8s ease-in-out infinite}
+  .obj:before{content:'';position:absolute;left:12%;right:12%;bottom:-4%;height:18%;border-radius:50%;background:rgba(0,0,0,.2);filter:blur(2px)}
+  .obj img,.obj .hp-emo{position:relative;filter:drop-shadow(0 4px 4px rgba(0,0,0,.25))}
+  .obj:hover{transform:translate(-50%,-50%) scale(1.12)}
+  .obj:active{transform:translate(-50%,-50%) scale(.92)}
+  .obj.bad{animation:shake .4s}
+  .obj.good:after{content:'✓';position:absolute;top:-12%;right:-6%;width:44%;height:44%;border-radius:50%;background:#22c55e;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:clamp(12px,1.6vw,20px);border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+  .obj.hint{animation:hint .6s ease-in-out 4}
+  @keyframes idle{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,-56%)}}
+  @keyframes shake{0%,100%{transform:translate(-50%,-50%)}25%{transform:translate(-62%,-50%) rotate(-8deg)}75%{transform:translate(-38%,-50%) rotate(8deg)}}
+  @keyframes hint{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.35);filter:drop-shadow(0 0 14px #fde047)}}
+  .hero{z-index:6;transition:left .7s cubic-bezier(.45,.05,.3,1.2),top .7s cubic-bezier(.45,.05,.3,1.2);pointer-events:none;filter:drop-shadow(0 6px 5px rgba(0,0,0,.3))}
+  .hero .tag{position:absolute;left:50%;top:-30%;transform:translateX(-50%);background:#fff;color:#0f172a;font-size:11px;font-weight:900;padding:1px 7px;border-radius:999px;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+  .chest{z-index:4;pointer-events:none}
+  .coin-fly{position:fixed;z-index:30;pointer-events:none;transition:left .7s ease-in,top .7s ease-in,transform .7s;font-size:30px}
+  .spark{position:absolute;z-index:7;pointer-events:none;font-size:22px;animation:sp .8s forwards}
+  @keyframes sp{to{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
 
   /* HUD */
-  .hud-left{position:fixed;top:12px;left:14px;z-index:10;display:flex;flex-direction:column;gap:6px}
-  .h-pill{background:rgba(15,23,42,.85);border:2px solid rgba(255,255,255,.22);border-radius:14px;padding:6px 13px;font-size:13.5px;font-weight:800;display:flex;align-items:center;gap:8px;backdrop-filter:blur(6px)}
-  .mission-bar{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:12;background:rgba(15,23,42,.92);border:3px solid #facc15;border-radius:18px;padding:9px 18px;display:flex;align-items:center;gap:12px;max-width:560px;box-shadow:0 10px 28px rgba(0,0,0,.4)}
-  .m-txt{font-size:16px;font-weight:900;color:#fef08a}
-  .m-btn{border:0;background:#2563eb;color:#fff;padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:800;cursor:pointer;flex-shrink:0}
-  .hud-right{position:fixed;top:12px;right:14px;z-index:10;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
-  .lb-box{background:rgba(15,23,42,.86);border:1.5px solid rgba(255,255,255,.2);border-radius:14px;padding:8px 11px;width:205px;font-size:11.5px;backdrop-filter:blur(6px)}
-  .lb-row{display:flex;justify-content:space-between;padding:2px 0;border-bottom:1px solid rgba(255,255,255,.1)}
-
-  /* Bottom Hotbar & Controls */
-  .botbar{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:10;display:flex;gap:10px;align-items:center}
-  .hot-slot{background:rgba(15,23,42,.9);border:3px solid #facc15;border-radius:14px;padding:8px 16px;font-size:14px;font-weight:900;color:#fde047;display:flex;align-items:center;gap:7px;cursor:pointer}
-  .snap-btn{border:0;background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;padding:11px 22px;border-radius:999px;font-size:15px;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(22,163,74,.45)}
-  .joy-pad{position:fixed;left:14px;bottom:14px;z-index:10;display:grid;grid-template-columns:repeat(3,42px);gap:4px;opacity:.65}
-  .j-btn{width:42px;height:42px;border-radius:10px;border:1.5px solid rgba(255,255,255,.35);background:rgba(15,23,42,.78);color:#fff;font-size:16px;font-weight:900;cursor:pointer;touch-action:none}
-  @media(max-width:768px){
-    .hud-left{top:8px;left:8px;gap:4px}.h-pill{padding:4px 9px;font-size:11.5px;border-radius:10px}
-    .mission-bar{top:46px;padding:6px 12px;max-width:92vw}.m-txt{font-size:13px}.m-btn{padding:4px 9px;font-size:11px}
-    .hud-right{top:8px;right:8px}.lb-box{display:none}
-    .vf-wrap{width:110px;height:82px}.hot-slot{display:none}.snap-btn{padding:10px 16px;font-size:13.5px}
-    .botbar{bottom:16px;right:12px;left:auto;transform:none}
+  .hud{position:fixed;top:10px;left:10px;right:10px;z-index:20;display:flex;justify-content:space-between;align-items:flex-start;gap:8px;pointer-events:none}
+  .hud .grp{display:flex;gap:6px;flex-wrap:wrap;pointer-events:auto}
+  .pill{background:rgba(255,255,255,.94);color:#0f172a;border:3px solid #f59e0b;border-radius:999px;padding:5px 12px;font-size:15px;font-weight:900;box-shadow:0 4px 12px rgba(0,0,0,.2);display:flex;align-items:center;gap:6px}
+  .pill.score{border-color:#22c55e}
+  .pill.score.pulse{animation:pulse .5s}
+  @keyframes pulse{50%{transform:scale(1.25);background:#dcfce7}}
+  .pbtn{border:0;background:#fff;border-radius:999px;padding:6px 11px;font-size:13px;font-weight:900;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+  .mission{position:fixed;left:50%;transform:translateX(-50%);top:10px;z-index:21;background:linear-gradient(180deg,#fff7d6,#ffe9a8);border:4px solid #b45309;border-radius:20px;padding:7px 10px 7px 14px;display:flex;align-items:center;gap:10px;box-shadow:0 10px 24px rgba(0,0,0,.3);max-width:min(94vw,560px)}
+  .mission .lbl{font-size:12px;font-weight:900;color:#92400e;line-height:1.1;white-space:nowrap}
+  .mission .word{font-size:26px;font-weight:900;color:#1e3a8a;line-height:1.1}
+  .mission .map{font-size:30px}
+  .mbtn{border:0;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer;flex-shrink:0;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+  .mbtn.spk{background:#2563eb;color:#fff}
+  .mbtn.hnt{background:#facc15}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:25;background:#ef4444;color:#fff;padding:9px 18px;border-radius:999px;font-weight:900;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
+  .toast.ok{background:#16a34a}
+  .toast.show{opacity:1}
+  @media (max-width:820px){
+    .mission{top:auto;bottom:10px}
+    .toast{bottom:auto;top:58px}
+    .pill{font-size:13px;padding:4px 9px;border-width:2px}
+    .mission .word{font-size:22px}
+    .hud .lb{display:none}
   }
 
   /* Modals */
-  .modal-ov{position:fixed;inset:0;z-index:40;background:rgba(15,23,42,.86);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:16px}
-  .card{background:#f8fafc;color:#0f172a;border:4px solid #3b82f6;border-radius:24px;max-width:660px;width:100%;padding:22px;display:flex;flex-direction:column;gap:12px;max-height:92vh;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.55)}
-  .char-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-  .char-btn{border:2.5px solid #cbd5e1;background:#fff;border-radius:14px;padding:9px;cursor:pointer;display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;text-align:left}
-  .char-btn.on{border-color:#2563eb;background:#eff6ff}
-  .chip-row{display:flex;flex-wrap:wrap;gap:6px}
-  .chip{border:2px solid #cbd5e1;background:#fff;padding:6px 11px;border-radius:10px;font-size:12.5px;font-weight:800;cursor:pointer}
-  .chip.on{background:#2563eb;color:#fff;border-color:#1d4ed8}
-  .cta{background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;border:0;border-radius:16px;padding:13px;font-size:17px;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(37,99,235,.35)}
+  .ov{position:fixed;inset:0;z-index:40;background:rgba(8,47,73,.72);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:16px}
+  .card{background:linear-gradient(180deg,#fffbeb,#fef3c7);border:5px solid #b45309;border-radius:28px;max-width:520px;width:100%;padding:22px 20px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.45);max-height:92vh;overflow:auto}
+  .card h1{font-size:26px;color:#92400e;margin:4px 0 2px}
+  .card .sub{font-size:14px;font-weight:700;color:#78350f;margin-bottom:12px}
+  .card .theme{display:inline-block;background:#0ea5e9;color:#fff;font-weight:900;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:12px}
+  .avs{display:flex;justify-content:center;gap:8px;margin:10px 0 14px;flex-wrap:wrap}
+  .av{width:64px;height:64px;border-radius:18px;border:3px solid #fcd34d;background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+  .av.on{border-color:#16a34a;background:#dcfce7;transform:scale(1.08)}
+  .cta{border:0;background:linear-gradient(135deg,#f59e0b,#ea580c);color:#fff;border-radius:18px;padding:14px 26px;font-size:19px;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(234,88,12,.4);width:100%}
+  .cta.alt{background:linear-gradient(135deg,#22c55e,#16a34a)}
+  .name{width:100%;padding:9px 12px;border-radius:12px;border:2px solid #fcd34d;font-size:15px;font-weight:800;margin-bottom:4px;text-align:center}
+  .how{display:flex;gap:8px;justify-content:center;margin:6px 0 14px;font-size:13px;font-weight:800;color:#78350f;flex-wrap:wrap}
+  .how span{background:#fff;border-radius:12px;padding:6px 10px;border:2px dashed #fcd34d}
+  .lbrow{display:flex;justify-content:space-between;font-size:13px;font-weight:800;padding:3px 6px;border-bottom:1px dashed #fcd34d}
   .hidden{display:none !important}
 </style>
 </head>
 <body>
-<div id="gl-wrap"></div>
-<div class="flash-red" id="flash-red"></div>
+<div id="stage"><div id="scene"></div></div>
 
-<div class="vf-wrap" id="vf-wrap">
-  <div class="vf-c vf-tl"></div><div class="vf-c vf-tr"></div>
-  <div class="vf-c vf-bl"></div><div class="vf-c vf-br"></div>
-  <div class="vf-dot"></div>
-  <div class="vf-lbl" id="vf-lbl">Aim &amp; Snap!</div>
-</div>
-
-<div class="hud-left">
-  <div class="h-pill"><span id="hud-av">🧢</span> <b id="hud-name">Học viên</b></div>
-  <div class="h-pill" id="hud-hp">❤️ ×10</div>
-  <div class="h-pill" id="hud-score">⭐ 0 / 10</div>
-</div>
-
-<div class="mission-bar">
-  <span class="m-txt" id="m-txt">Mission 1/10: Find the red sofa</span>
-  <button class="m-btn" id="btn-listen">🔊 Listen</button>
-</div>
-
-<div class="hud-right">
-  <div class="h-pill" id="hud-time">⏱️ 00:00.0</div>
-  <div style="display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end">
-    <button class="m-btn" id="btn-cam" style="background:#7c3aed">📷 1st/3rd</button>
-    <button class="m-btn" id="btn-bgm" style="background:#0f172a;border:1px solid #475569">🎵 Nhạc</button>
-    <button class="m-btn" id="btn-curr" style="background:#0f172a;border:1px solid #475569">⚙️ Bài học</button>
+<div class="hud">
+  <div class="grp">
+    <div class="pill" id="hud-hp">❤️ 10</div>
+    <div class="pill score" id="hud-score">⭐ 0 / 10</div>
   </div>
-  <div class="lb-box">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
-      <b style="color:#fde047">🏆 Bảng Xếp Hạng Lớp</b>
-      <button id="btn-clrlb" style="border:0;background:transparent;color:#94a3b8;font-size:10px;cursor:pointer">Xoá</button>
-    </div>
-    <div id="lb-list"></div>
+  <div class="grp">
+    <div class="pill" id="hud-time">⏱️ 0.0s</div>
+    <button class="pbtn" id="btn-snd">🔊</button>
   </div>
 </div>
 
-<div class="joy-pad">
-  <div></div><button class="j-btn" data-mv="f">▲</button><div></div>
-  <button class="j-btn" data-mv="l">◀</button><button class="j-btn" data-mv="b">▼</button><button class="j-btn" data-mv="r">▶</button>
+<div class="mission hidden" id="mission">
+  <div class="map">🗺️</div>
+  <div><div class="lbl" id="m-lbl">NHIỆM VỤ 1/10 · TÌM VÀ CHẠM:</div><div class="word" id="m-word">clock</div></div>
+  <button class="mbtn spk" id="btn-spk" title="Nghe lại">🔊</button>
+  <button class="mbtn hnt" id="btn-hint" title="Gợi ý">💡</button>
 </div>
+<div class="toast" id="toast"></div>
 
-<div class="botbar">
-  <div class="hot-slot">[1] 📷 Viewfinder</div>
-  <button class="snap-btn" id="btn-snap">📷 Snap Photo (Space)</button>
-</div>
-
-<!-- Start Setup Modal -->
-<div class="modal-ov" id="start-modal">
+<div class="ov" id="start-ov">
   <div class="card">
-    <h2 style="font-size:22px;font-weight:900;color:#1d4ed8;text-align:center">📷 Roblox Scavenger Quest: Viewfinder Hunt</h2>
-    <div style="display:flex;gap:10px;align-items:center">
-      <b style="font-size:13px">Tên học sinh:</b>
-      <input id="st-name" value="Minh Khôi" style="flex:1;padding:7px 11px;border-radius:10px;border:2px solid #cbd5e1;font-size:13.5px;font-weight:700">
-    </div>
-    <div>
-      <div style="font-weight:800;font-size:13px;margin-bottom:5px">Chọn 1 trong 6 nhân vật Roblox:</div>
-      <div class="char-grid" id="char-grid"></div>
-    </div>
-    <div style="background:#eff6ff;border:2px solid #93c5fd;border-radius:14px;padding:10px">
-      <div style="font-weight:800;font-size:13px;margin-bottom:5px">⚙️ Chế độ Bài học &amp; Spaced Repetition:</div>
-      <div class="chip-row" id="sr-row">
-        <button class="chip on" data-sr="cur">📘 Bài học hôm nay (100%)</button>
-        <button class="chip" data-sr="mix">🧠 Spaced Repetition (60% mới · 30% gần · 10% cũ)</button>
-      </div>
-      <div style="margin-top:8px;font-size:12px;color:#475569">Di chuyển: <b>WASD / Mũi tên</b> · Kéo chuột để xoay góc nhìn · <b>Space / Click</b> để chụp ảnh mục tiêu! (Mất 3 tim sẽ chơi lại từ đầu)</div>
-    </div>
-    <button class="cta" id="btn-start">🎮 Vào Bản Đồ Săn Từ Vựng!</button>
+    <div style="font-size:54px;line-height:1" id="st-ico">🏝️</div>
+    <h1>Đảo Kho Báu</h1>
+    <div class="theme" id="st-theme">Bối cảnh: Đảo Hải Tặc</div>
+    <div class="sub">Nghe từ – tìm <b>HÌNH</b> đúng trên đảo và <b>chạm</b> vào để nhặt kho báu! 10 nhiệm vụ = 10 điểm.</div>
+    <input class="name" id="st-name" value="Học viên" maxlength="24" aria-label="Tên">
+    <div class="avs" id="avs"></div>
+    <div class="how"><span>👂 Nghe từ</span><span>👀 Tìm hình</span><span>👆 Chạm</span><span>💰 Nhận vàng</span></div>
+    <button class="cta" id="btn-start">🏴‍☠️ Bắt đầu săn kho báu!</button>
   </div>
 </div>
 
-<!-- Game Over / Victory Modal -->
-<div class="modal-ov hidden" id="end-modal">
-  <div class="card" style="text-align:center">
-    <div style="font-size:54px" id="end-ico">🏆📷</div>
-    <h2 id="end-title" style="font-size:26px;font-weight:900;color:#15803d">Hoàn thành 10/10 nhiệm vụ!</h2>
-    <p id="end-msg" style="font-size:15.5px;font-weight:700"></p>
-    <button class="cta" id="btn-again">🔄 Chơi lại</button>
+<div class="ov hidden" id="end-ov">
+  <div class="card">
+    <div style="font-size:60px;line-height:1" id="end-ico">💰</div>
+    <h1 id="end-title">Tìm được kho báu!</h1>
+    <div class="sub" id="end-msg"></div>
+    <div id="end-lb" style="text-align:left;margin:8px 0 14px"></div>
+    <button class="cta alt" id="btn-again">🔄 Chơi lại (đảo mới)</button>
   </div>
 </div>
 
 <script>
 (() => {
   'use strict';
+  const HP = window.HPICS;
+  const $ = id => document.getElementById(id);
+  const LB_KEY = 'treasure_island_lb_v1';
 
-  const CHARS = [
-    { id: 'skater', name: 'Skater Boy', icon: '🧢', head: 0xfde68a, torso: 0x1e293b, legs: 0x2563eb },
-    { id: 'cheer',  name: 'Cheerleader Girl', icon: '🎀', head: 0xfed7aa, torso: 0xec4899, legs: 0xf9a8d4 },
-    { id: 'builder',name: 'Builder Guy', icon: '👷', head: 0xfde047, torso: 0x475569, legs: 0x1d4ed8 },
-    { id: 'pirate', name: 'Pirate Captain', icon: '🏴‍☠️', head: 0xfed7aa, torso: 0x991b1b, legs: 0x451a03 },
-    { id: 'pizza',  name: 'Pizza Chef', icon: '🍕', head: 0xfacc15, torso: 0xef4444, legs: 0x1e293b },
-    { id: 'noob',   name: 'Classic Noob', icon: '🟨', head: 0xfacc15, torso: 0x2563eb, legs: 0x22c55e }
+  /* ---------- Bối cảnh theo nội dung bài học ---------- */
+  const THEMES = {
+    pirate: { name: 'Đảo Hải Tặc', ico: '🏴‍☠️', sea1: '#22a7e8', sea2: '#0a63a8', shallow: '#5fd3f3', sand: '#f6d58b', sandDark: '#e3b866', grass: '#5cc04a', grass2: '#3e9e34',
+      land: ['🌴', '🌴', '🌴', '🌋', '🪨', '🌿', '🦀', '🐚', '🗿', '🌺'], sea: ['⛵', '🦈', '🐬', '🪸'], chest: '💰', mark: '❌' },
+    home: { name: 'Đảo Ngôi Nhà Xinh', ico: '🏡', sea1: '#38bdf8', sea2: '#0369a1', shallow: '#7dd3fc', sand: '#fde68a', sandDark: '#fbbf24', grass: '#86efac', grass2: '#4ade80',
+      land: ['🏡', '🌳', '🌷', '🌻', '🌳', '🌲', '🌼', '🏠', '🪵', '🍄'], sea: ['⛵', '🛶', '🛟', '⛵'], chest: '🎁', mark: '🏁' },
+    jungle: { name: 'Đảo Rừng Xanh', ico: '🦜', sea1: '#14b8a6', sea2: '#0f766e', shallow: '#5eead4', sand: '#fcd9a0', sandDark: '#e9b872', grass: '#4caf50', grass2: '#2e7d32',
+      land: ['🌴', '🌳', '🌺', '🪨', '🌿', '🍄', '🌴', '🪵', '🌵', '🌳'], sea: ['🛶', '⛵', '🪷', '🛟'], chest: '💎', mark: '❌' },
+    ocean: { name: 'Rạn San Hô Kỳ Diệu', ico: '🐠', sea1: '#06b6d4', sea2: '#155e75', shallow: '#67e8f9', sand: '#fde7b0', sandDark: '#f4c77a', grass: '#f9a8d4', grass2: '#f472b6',
+      land: ['🪸', '🐚', '🌴', '🪸', '🪨', '🐚', '🌿', '🌴', '🪸', '🪵'], sea: ['⛵', '🛶', '🛟', '⛵'], chest: '🦪', mark: '❌' },
+    candy: { name: 'Đảo Kẹo Ngọt', ico: '🍭', sea1: '#c084fc', sea2: '#7e22ce', shallow: '#e9d5ff', sand: '#fbcfe8', sandDark: '#f9a8d4', grass: '#fef08a', grass2: '#fde047',
+      land: ['🍭', '🧁', '🍩', '🍬', '🍪', '🍰', '🍦', '🍫', '🍓', '🍒'], sea: ['🧃', '🍉', '⛵', '🦄'], chest: '🎂', mark: '🎀' },
+    town: { name: 'Đảo Thành Phố', ico: '🏙️', sea1: '#60a5fa', sea2: '#1e40af', shallow: '#93c5fd', sand: '#e5e7eb', sandDark: '#cbd5e1', grass: '#a3e635', grass2: '#65a30d',
+      land: ['🏢', '🏫', '🏰', '🌳', '🚦', '🏪', '🌲', '🏥', '⛲', '🚌'], sea: ['🚢', '⛴️', '⛵', '🚤'], chest: '🏆', mark: '🚩' },
+    snow: { name: 'Đảo Băng Tuyết', ico: '⛄', sea1: '#7dd3fc', sea2: '#1d4ed8', shallow: '#bae6fd', sand: '#e0f2fe', sandDark: '#bfdbfe', grass: '#ffffff', grass2: '#e2e8f0',
+      land: ['⛄', '🌲', '❄️', '🌲', '🏔️', '🧊', '🌲', '☃️', '🏔️', '🌨️'], sea: ['🧊', '⛵', '🧊', '🛶'], chest: '🎁', mark: '❄️' },
+    school: { name: 'Đảo Trường Học', ico: '🏫', sea1: '#38bdf8', sea2: '#0c4a6e', shallow: '#7dd3fc', sand: '#fde68a', sandDark: '#facc15', grass: '#bef264', grass2: '#84cc16',
+      land: ['🏫', '📚', '✏️', '🌳', '🎒', '📐', '🌻', '🖍️', '🌳', '⚽'], sea: ['⛵', '📄', '🦆', '🛶'], chest: '🏆', mark: '🚩' },
+    space: { name: 'Hành Tinh Bí Ẩn', ico: '🪐', sea1: '#4c1d95', sea2: '#0f0a2e', shallow: '#7c3aed', sand: '#a78bfa', sandDark: '#8b5cf6', grass: '#c4b5fd', grass2: '#a78bfa',
+      land: ['👽', '🛸', '🌑', '🪨', '⭐', '🌟', '🛰️', '🪐', '👾', '🌙'], sea: ['🚀', '☄️', '🌟', '🪐'], chest: '💎', mark: '⭐' }
+  };
+  const THEME_RULES = [
+    ['home', /home|house|room|kitchen|bed|sofa|lamp|clock|toothbrush|laptop|chair|table|helmet|plant|comic|furniture|bathroom|garden|flat|apartment/],
+    ['ocean', /shark|dolphin|whale|octopus|crab|seahorse|jellyfish|seal|turtle|starfish|ocean|sea|beach/],
+    ['jungle', /lion|tiger|monkey|elephant|giraffe|zebra|kangaroo|snake|parrot|jungle|animal|zoo|hippo|crocodile|bear|insect|butterfly|spider|frog/],
+    ['candy', /cake|cookie|pizza|ice cream|candy|chocolate|apple|banana|fruit|food|juice|bread|milk|egg|rice|soup|sandwich|breakfast|lunch|dinner|grape|lemon/],
+    ['town', /town|city|bank|cinema|hospital|library|supermarket|museum|post office|station|park|street|road|bus|car|train|plane|bike|transport/],
+    ['snow', /snow|winter|cold|weather|rain|wind|cloud|sunny|storm|ice|coat|scarf|gloves|jacket|clothes|sweater/],
+    ['school', /school|pencil|ruler|book|eraser|crayon|teacher|class|desk|bag|subject|maths|science/],
+    ['space', /space|planet|rocket|star|moon|astronaut|alien/]
   ];
 
-  // Built-in 3D House & Garden Missions covering all 5 linguistic categories
-  const BASE_MISSIONS = [
-    { id: 'red_sofa',     cat: 'Object',      prompt: 'Find the red sofa',              label: 'red sofa',      x: -3.5, y: 0.7, z: -2.5, col: 0xef4444, w: 2.6, h: 1.0, d: 1.3 },
-    { id: 'watering_can', cat: 'Object',      prompt: 'Find the watering can',          label: 'watering can',  x: 10.5, y: 0.5, z: 3.5,  col: 0x38bdf8, w: 0.8, h: 0.8, d: 0.8 },
-    { id: 'police',       cat: 'People',      prompt: 'Find the police officer',        label: 'police officer',x: 4.5,  y: 1.1, z: -4.0, col: 0x1d4ed8, w: 0.9, h: 2.1, d: 0.7 },
-    { id: 'doctor',       cat: 'People',      prompt: 'Find the doctor',                label: 'doctor',        x: -5.0, y: 1.1, z: 3.5,  col: 0xf8fafc, w: 0.9, h: 2.1, d: 0.7 },
-    { id: 'brown_dog',    cat: 'Animal',      prompt: 'Find the brown dog',             label: 'brown dog',     x: 11.5, y: 0.6, z: -4.5, col: 0x92400e, w: 1.1, h: 0.9, d: 1.3 },
-    { id: 'frog_pond',    cat: 'Animal',      prompt: 'Find the frog near the pond',    label: 'frog',          x: 14.5, y: 0.4, z: 1.5,  col: 0x22c55e, w: 0.7, h: 0.6, d: 0.7 },
-    { id: 'cat_under',    cat: 'Preposition', prompt: 'Find the cat UNDER the table',   label: 'cat under table',x: 0.5, y: 0.35,z: -1.5, col: 0xf97316, w: 0.8, h: 0.6, d: 0.8 },
-    { id: 'ball_on',      cat: 'Preposition', prompt: 'Find the ball ON the chair',     label: 'ball on chair', x: -2.0, y: 1.15,z: 2.0,  col: 0xfacc15, w: 0.65,h: 0.65,d: 0.65 },
-    { id: 'swimming',     cat: 'Verb',        prompt: 'Find someone SWIMMING',          label: 'swimming',      x: 15.5, y: 0.35,z: -0.5, col: 0x06b6d4, w: 1.1, h: 0.7, d: 1.4 },
-    { id: 'cooking',      cat: 'Verb',        prompt: 'Find someone COOKING',           label: 'cooking',       x: -4.8, y: 1.1, z: -5.2, col: 0xf43f5e, w: 0.9, h: 2.1, d: 0.8 }
-  ];
+  /* ---------- Từ vựng ---------- */
+  const DEMO = ['clock', 'comic', 'plant', 'bat', 'laptop', 'toothbrush', 'helmet', 'map of the world', 'lamp', 'sofa'];
+  const FILLERS = ['apple', 'ball', 'kite', 'car', 'book', 'hat', 'drum', 'robot', 'umbrella', 'guitar', 'banana', 'train', 'teddy bear', 'pizza', 'sock', 'bike'];
+  const AVATARS = ['🧒', '🦜', '🐵', '🐱', '🐶', '🦊'];
 
-  const LB_KEY = 'roblox_vf_lb_v1';
-  const state = {
-    charIdx: 0,
-    srMode: 'cur',
-    thirdPerson: false,
-    bgm: false,
-    hp: 10,
-    score: 0,
-    mIdx: 0,
-    missions: [],
-    startTime: 0,
-    elapsed: 0,
-    running: false,
-    yaw: -Math.PI / 2,
-    pitch: -0.05,
-    px: 0, py: 1.65, pz: 6.5,
-    aimedId: null
+  const st = {
+    topic: 'Đảo Kho Báu', words: [], themeKey: 'pirate', avatar: 0, name: 'Học viên',
+    objs: [], missions: [], mIdx: 0, score: 0, hp: 10, running: false, t0: 0, elapsed: 0, lock: false,
+    seed: 1, sound: true, layout: null, heroAt: null
   };
 
-  let AC = null, bgmGain = null, bgmTimer = null, step = 0;
-  function ensureAC() {
-    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
-    if (AC.state === 'suspended') AC.resume();
-    if (!bgmGain) { bgmGain = AC.createGain(); bgmGain.gain.value = 0.16; bgmGain.connect(AC.destination); }
+  function mulberry(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function hashStr(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+  const shuf = (a, r = Math.random) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  function pic(e, sz) {
+    const u = HP && HP.url(e);
+    return u ? `<img src="${u}" alt="" draggable="false" data-e="${e}" style="width:${sz}px;height:${sz}px;object-fit:contain;display:block" onerror="HPICS._fail(this)">`
+      : `<span class="hp-emo" style="font-size:${Math.round(sz * .82)}px;line-height:1;display:block;width:${sz}px;height:${sz}px;text-align:center">${e}</span>`;
   }
-  function duck(on) { if (bgmGain && AC) bgmGain.gain.setTargetAtTime(on ? 0.03 : 0.16, AC.currentTime, 0.05); }
-  function toggleBgm() {
-    state.bgm = !state.bgm;
-    document.getElementById('btn-bgm').style.background = state.bgm ? '#2563eb' : '#0f172a';
-    if (bgmTimer) { clearInterval(bgmTimer); bgmTimer = null; }
-    if (state.bgm) {
-      const bass = [110, 110, 130.81, 146.83, 110, 98];
-      bgmTimer = setInterval(() => {
-        try {
-          ensureAC();
-          const t = AC.currentTime, o = AC.createOscillator(), g = AC.createGain();
-          o.type = 'triangle'; o.frequency.value = bass[step++ % bass.length];
-          g.gain.setValueAtTime(0.18, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.34);
-          o.connect(g); g.connect(bgmGain); o.start(t); o.stop(t + 0.35);
-        } catch (e) {}
-      }, 420);
+
+  function setWords(list, topic) {
+    const seen = {}, out = [];
+    (list || []).forEach(x => {
+      const w = String(typeof x === 'string' ? x : (x.w || x.en || '')).trim();
+      if (!w || w === '[object Object]') return;
+      const e = HP ? HP.emoji(w, x.vi, x.e) : (x.e || '');
+      if (!e || seen[e]) return;   // chỉ dùng từ có HÌNH, không trùng hình
+      seen[e] = 1; out.push({ w, e });
+    });
+    st.words = out.length >= 3 ? out : DEMO.map(w => ({ w, e: HP ? HP.emoji(w) : '' })).filter(x => x.e);
+    st.topic = topic || st.topic;
+    const txt = (st.topic + ' ' + st.words.map(x => x.w).join(' ')).toLowerCase();
+    st.themeKey = 'pirate';
+    for (const [k, re] of THEME_RULES) { if (re.test(txt)) { st.themeKey = k; break; } }
+    st.seed = hashStr(txt);
+    const th = THEMES[st.themeKey];
+    $('st-theme').textContent = 'Bối cảnh: ' + th.name;
+    $('st-ico').innerHTML = pic(th.ico, 64);
+  }
+
+  /* ---------- Vẽ hòn đảo (SVG) ---------- */
+  function blobPts(cx, cy, rx, ry, n, rnd, amp) {
+    const pts = [];
+    for (let i = 0; i < n; i++) {
+      const a = i / n * Math.PI * 2, k = 1 + (rnd() - .5) * amp;
+      pts.push([cx + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k]);
     }
+    return pts;
   }
-  function sfx(kind) {
-    try {
-      ensureAC();
-      const t = AC.currentTime, o = AC.createOscillator(), g = AC.createGain();
-      o.connect(g); g.connect(AC.destination);
-      if (kind === 'ok') {
-        o.type = 'triangle'; o.frequency.setValueAtTime(523, t); o.frequency.exponentialRampToValueAtTime(1046, t + 0.22);
-      } else {
-        o.type = 'sawtooth'; o.frequency.setValueAtTime(140, t); o.frequency.exponentialRampToValueAtTime(65, t + 0.25);
-      }
-      g.gain.setValueAtTime(0.2, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.26);
-      o.start(t); o.stop(t + 0.27);
-    } catch (e) {}
-  }
-  function speak(txt) {
-    try {
-      if (window.speechSynthesis) {
-        window.speechSynthesis.cancel(); duck(true);
-        const u = new SpeechSynthesisUtterance(txt);
-        u.lang = 'en-US'; u.rate = 0.92;
-        u.onend = () => duck(false); u.onerror = () => duck(false);
-        window.speechSynthesis.speak(u);
-        setTimeout(() => duck(false), 2000);
-      }
-    } catch (e) { duck(false); }
-  }
-
-  // Three.js 3D Scene
-  const scene = new THREE.Scene();
-  scene.background = new THREE.Color(0x87ceeb);
-  const camera = new THREE.PerspectiveCamera(window.innerWidth < 768 ? 88 : 68, window.innerWidth / window.innerHeight, 0.1, 120);
-  const renderer = new THREE.WebGLRenderer({ antialias: true });
-  renderer.setSize(window.innerWidth, window.innerHeight);
-  document.getElementById('gl-wrap').appendChild(renderer.domElement);
-  window.addEventListener('resize', () => {
-    camera.fov = window.innerWidth < 768 ? 88 : 68;
-    camera.aspect = window.innerWidth / window.innerHeight;
-    camera.updateProjectionMatrix();
-    renderer.setSize(window.innerWidth, window.innerHeight);
-  });
-
-  scene.add(new THREE.AmbientLight(0xffffff, 0.72));
-  const sun = new THREE.DirectionalLight(0xfffbeb, 0.7);
-  sun.position.set(12, 20, 10);
-  scene.add(sun);
-
-  function addBox(x, y, z, w, h, d, col) {
-    const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshLambertMaterial({ color: col }));
-    m.position.set(x, y, z);
-    scene.add(m);
-    return m;
-  }
-
-  // House Floor & Backyard Lawn
-  addBox(0, -0.1, 0, 14, 0.2, 14, 0xfef3c7); // House wooden floor
-  addBox(13, -0.12, 0, 16, 0.2, 16, 0x4ade80); // Backyard green grass
-  // House Walls
-  addBox(0, 2.2, -6.9, 14, 4.4, 0.3, 0xfde68a); // Back wall
-  addBox(-6.9, 2.2, 0, 0.3, 4.4, 14, 0xfde68a); // Left wall
-  addBox(0, 2.2, 6.9, 14, 4.4, 0.3, 0xfde68a);  // Front wall
-  // Table (with legs) & Chair (with backrest)
-  addBox(0.5, 0.9, -1.5, 2.0, 0.14, 1.4, 0x92400e);
-  addBox(-0.35, 0.45, -2.05, 0.14, 0.9, 0.14, 0x78350f); addBox(1.35, 0.45, -2.05, 0.14, 0.9, 0.14, 0x78350f);
-  addBox(-0.35, 0.45, -0.95, 0.14, 0.9, 0.14, 0x78350f); addBox(1.35, 0.45, -0.95, 0.14, 0.9, 0.14, 0x78350f);
-  addBox(-2.0, 0.65, 2.0, 1.0, 0.14, 1.0, 0xb45309);
-  addBox(-2.0, 1.25, 2.42, 1.0, 1.1, 0.14, 0x92400e);
-  // Pond & Layered Tree in Backyard
-  addBox(15.0, -0.02, 0.5, 4.4, 0.08, 4.4, 0x38bdf8);
-  addBox(12.5, 1.4, 4.5, 0.65, 2.8, 0.65, 0x78350f);
-  addBox(12.5, 3.1, 4.5, 2.5, 1.8, 2.5, 0x16a34a);
-  addBox(12.5, 4.3, 4.5, 1.6, 1.1, 1.6, 0x22c55e);
-
-  // Player Avatar Mesh (visible in 3rd-Person)
-  const avatarGrp = new THREE.Group();
-  let avHead, avTorso, avLegs;
-  function buildPlayerAvatar() {
-    avatarGrp.clear();
-    const ch = CHARS[state.charIdx];
-    avHead = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.6, 0.6), new THREE.MeshLambertMaterial({ color: ch.head }));
-    avHead.position.y = 1.65;
-    avTorso = new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.8, 0.45), new THREE.MeshLambertMaterial({ color: ch.torso }));
-    avTorso.position.y = 0.95;
-    avLegs = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.6, 0.4), new THREE.MeshLambertMaterial({ color: ch.legs }));
-    avLegs.position.y = 0.3;
-    avatarGrp.add(avHead, avTorso, avLegs);
-    scene.add(avatarGrp);
-  }
-  buildPlayerAvatar();
-
-  let targetMeshes = [];
-  function makeLabelSprite(text) {
-    const c = document.createElement('canvas'); c.width = 256; c.height = 64;
-    const g = c.getContext('2d');
-    g.fillStyle = 'rgba(15,23,42,0.85)'; g.fillRect(4, 8, 248, 48);
-    g.strokeStyle = '#facc15'; g.lineWidth = 4; g.strokeRect(4, 8, 248, 48);
-    g.fillStyle = '#fff'; g.font = 'bold 26px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.fillText(text.slice(0, 18), 128, 32);
-    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c) }));
-    sp.scale.set(2.2, 0.55, 1);
-    return sp;
-  }
-
-  function rebuildTargets(customWords) {
-    targetMeshes.forEach(m => scene.remove(m.group));
-    targetMeshes = [];
-
-    if (customWords && customWords.length) {
-      const spots = [[-3.5, -2.5], [4.5, -4.0], [-5.0, 3.5], [10.5, 3.5], [11.5, -4.5], [14.5, 1.5], [0.5, -1.5], [-2.0, 2.0], [15.5, -0.5], [-4.8, -5.2]];
-      const cols = [0xef4444, 0x3b82f6, 0x22c55e, 0xf59e0b, 0xa855f7, 0xec4899, 0x06b6d4, 0xf97316, 0x84cc16, 0x6366f1];
-      const list = customWords.slice(0, 10);
-      while (list.length < 10) list.push(customWords[list.length % customWords.length]);
-      state.missions = list.map((w, i) => {
-        const sp = spots[i % spots.length];
-        return { id: 'cw_' + i, prompt: 'Find: ' + w, label: w, x: sp[0], y: 0.9, z: sp[1], col: cols[i % cols.length], w: 1.2, h: 1.2, d: 1.2 };
-      });
-    } else {
-      state.missions = BASE_MISSIONS.slice().sort(() => Math.random() - 0.5);
+  function scalePts(pts, cx, cy, s) { return pts.map(([x, y]) => [cx + (x - cx) * s, cy + (y - cy) * s]); }
+  function smooth(pts) {
+    const n = pts.length; let d = `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+    for (let i = 0; i < n; i++) {
+      const p0 = pts[(i - 1 + n) % n], p1 = pts[i], p2 = pts[(i + 1) % n], p3 = pts[(i + 2) % n];
+      const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6], c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
+      d += `C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;
     }
+    return d + 'Z';
+  }
+  function inside(pts, x, y) {
+    let c = false;
+    for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+      const [xi, yi] = pts[i], [xj, yj] = pts[j];
+      if (((yi > y) !== (yj > y)) && (x < (xj - xi) * (y - yi) / (yj - yi) + xi)) c = !c;
+    }
+    return c;
+  }
 
-    state.missions.forEach(m => {
-      const grp = new THREE.Group();
-      const box = new THREE.Mesh(new THREE.BoxGeometry(m.w, m.h, m.d), new THREE.MeshLambertMaterial({ color: m.col }));
-      grp.add(box);
-      const lbl = makeLabelSprite(m.label);
-      lbl.position.y = m.h / 2 + 0.55;
-      grp.add(lbl);
-      grp.position.set(m.x, m.y, m.z);
-      grp.userData = { targetId: m.id, label: m.label };
-      box.userData = { targetId: m.id, label: m.label };
-      scene.add(grp);
-      targetMeshes.push({ id: m.id, group: grp, box });
+  function buildLayout(W, H) {
+    const rnd = mulberry(st.seed + (W > H ? 7 : 3));
+    const port = H > W;
+    // main island + islet (với cây cầu)
+    const main = port ? { cx: W * .5, cy: H * .41, rx: W * .4, ry: H * .27 } : { cx: W * .42, cy: H * .53, rx: W * .33, ry: H * .35 };
+    const isl = port ? { cx: W * .64, cy: H * .855, rx: W * .21, ry: H * .055 } : { cx: W * .85, cy: H * .38, rx: W * .11, ry: H * .17 };
+    const mp = blobPts(main.cx, main.cy, main.rx, main.ry, 14, rnd, .28);
+    const ip = blobPts(isl.cx, isl.cy, isl.rx, isl.ry, 9, rnd, .22);
+    const grassMain = scalePts(mp, main.cx, main.cy, .88), grassIsl = scalePts(ip, isl.cx, isl.cy, .82);
+    const base = Math.min(W, H);
+    let objSz = Math.round(Math.max(54, Math.min(96, base * (port ? .15 : .105))));
+    // vị trí đặt đồ vật (trong phần cỏ, cách nhau đủ xa) – thu nhỏ dần cho tới khi đủ chỗ cho MỌI đồ vật
+    let spots = [];
+    const N = st.objs.length || Math.min(12, Math.max(8, st.words.length + 2));
+    let pad = objSz * .55;
+    const tryPlace = (poly, n, arr, md) => {
+      for (let t = 0; t < 4000 && arr.length < n; t++) {
+        const x = pad + rnd() * (W - 2 * pad), y = pad + rnd() * (H - 2 * pad);
+        if (!inside(poly, x, y)) continue;
+        if (y < 64) continue;
+        if (port && y > H - 90) continue;
+        if (arr.some(p => Math.hypot(p.x - x, p.y - y) < md)) continue;
+        arr.push({ x, y });
+      }
+      return arr;
+    };
+    for (let k = 0; k < 8; k++) {
+      spots = [];
+      pad = objSz * .55;
+      tryPlace(grassMain, N - 1, spots, objSz * (k < 4 ? 1.25 : 1.12));
+      if (spots.length >= N - 1) break;
+      objSz = Math.round(objSz * .92);
+    }
+    // islet holds the treasure chest + 1 object
+    const chest = { x: isl.cx, y: isl.cy };
+    const islSpots = [];
+    for (let t = 0; t < 400 && !islSpots.length; t++) {
+      const x = isl.cx + (rnd() - .5) * isl.rx * 1.2, y = isl.cy + (rnd() - .5) * isl.ry * 1.2;
+      if (inside(grassIsl, x, y) && Math.hypot(x - chest.x, y - chest.y) > objSz * 1.1) islSpots.push({ x, y });
+    }
+    spots.push(...islSpots);
+    // decorations on land (not on spots) + on sea
+    const decos = [];
+    const th = THEMES[st.themeKey];
+    const landDeco = [];
+    for (let t = 0; t < 2000 && landDeco.length < 9; t++) {
+      const x = rnd() * W, y = rnd() * H;
+      if (!inside(grassMain, x, y)) continue;
+      if (spots.some(p => Math.hypot(p.x - x, p.y - y) < objSz * 1.05)) continue;
+      if (landDeco.some(p => Math.hypot(p.x - x, p.y - y) < objSz * .9)) continue;
+      landDeco.push({ x, y });
+    }
+    const objE = {}; st.objs.concat(st.words).forEach(o => objE[o.e] = 1);
+    const landSet = th.land.filter(e => !objE[e]), seaSet = th.sea.filter(e => !objE[e]);
+    if (landSet.length) landDeco.forEach((p, i) => decos.push({ x: p.x, y: p.y, e: landSet[i % landSet.length], s: objSz * (i % 3 === 0 ? 1.05 : .72), sea: false }));
+    const seaDeco = [];
+    const sandMain = scalePts(mp, main.cx, main.cy, 1.16), sandIsl = scalePts(ip, isl.cx, isl.cy, 1.25);
+    for (let t = 0; t < 2000 && seaDeco.length < 4; t++) {
+      const x = 40 + rnd() * (W - 80), y = 90 + rnd() * (H - 180);
+      if (inside(sandMain, x, y) || inside(sandIsl, x, y)) continue;
+      if (seaDeco.some(p => Math.hypot(p.x - x, p.y - y) < objSz * 2)) continue;
+      seaDeco.push({ x, y });
+    }
+    if (seaSet.length) seaDeco.forEach((p, i) => decos.push({ x: p.x, y: p.y, e: seaSet[i % seaSet.length], s: objSz * .85, sea: true }));
+    // dock: điểm xuất phát của nhân vật (mép cát gần nhất về phía trái/dưới)
+    let dock = mp.reduce((a, p) => p[0] < a[0] ? p : a, mp[0]);
+    dock = { x: dock[0], y: dock[1] };
+    // bridge from main island to islet
+    const near = mp.reduce((a, p) => Math.hypot(p[0] - isl.cx, p[1] - isl.cy) < Math.hypot(a[0] - isl.cx, a[1] - isl.cy) ? p : a, mp[0]);
+    const nearI = ip.reduce((a, p) => Math.hypot(p[0] - near[0], p[1] - near[1]) < Math.hypot(a[0] - near[0], a[1] - near[1]) ? p : a, ip[0]);
+    // coin trail through spots (nearest neighbour from dock)
+    const order = [], left = spots.slice();
+    let cur = dock;
+    while (left.length) { left.sort((a, b) => Math.hypot(a.x - cur.x, a.y - cur.y) - Math.hypot(b.x - cur.x, b.y - cur.y)); cur = left.shift(); order.push(cur); }
+    return { W, H, port, main, isl, mp, ip, grassMain, grassIsl, spots, decos, chest, dock, bridge: [near, nearI], trail: [dock, ...order, chest], objSz, rnd };
+  }
+
+  function drawScene() {
+    const vw = window.innerWidth, vh = window.innerHeight;
+    const port = vh > vw;
+    const ar = port ? 9 / 16 : 16 / 9;
+    let W = vw, H = vw / ar;
+    if (H > vh) { H = vh; W = vh * ar; }
+    // fill a bit more on wide phones
+    W = Math.round(W); H = Math.round(H);
+    const L = st.layout = buildLayout(W, H);
+    const th = THEMES[st.themeKey];
+    document.documentElement.style.setProperty('--sea1', th.sea1);
+    document.documentElement.style.setProperty('--sea2', th.sea2);
+    const sc = $('scene');
+    sc.style.width = W + 'px'; sc.style.height = H + 'px';
+    const r = L.rnd;
+    let waves = '';
+    for (let i = 0; i < 26; i++) {
+      const x = r() * W, y = r() * H, w = 18 + r() * 26;
+      waves += `<path class="wave" d="M${x},${y} q${w / 2},-8 ${w},0 q${w / 2},8 ${w},0" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="3" stroke-linecap="round"/>`;
+    }
+    const sh = (pts, cx, cy, s) => smooth(scalePts(pts, cx, cy, s));
+    const m = L.main, i = L.isl;
+    const [b1, b2] = L.bridge;
+    const bl = Math.hypot(b2[0] - b1[0], b2[1] - b1[1]), ang = Math.atan2(b2[1] - b1[1], b2[0] - b1[0]) * 180 / Math.PI;
+    let planks = '';
+    const np = Math.max(4, Math.round(bl / 18));
+    for (let k = 0; k <= np; k++) planks += `<rect x="${(k / np) * bl - 6}" y="-14" width="12" height="28" rx="3" fill="#a0642b" stroke="#6b3e17" stroke-width="2"/>`;
+    const trail = L.trail.map(p => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ');
+    const dockAng = 180;
+    sc.innerHTML = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
+      <defs>
+        <radialGradient id="gG" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="${th.grass}"/><stop offset="1" stop-color="${th.grass2}"/></radialGradient>
+        <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+      </defs>
+      <g>${waves}</g>
+      <path d="${sh(L.mp, m.cx, m.cy, 1.28)}" fill="${th.shallow}" opacity=".55" filter="url(#soft)"/>
+      <path d="${sh(L.ip, i.cx, i.cy, 1.4)}" fill="${th.shallow}" opacity=".55" filter="url(#soft)"/>
+      <path d="${sh(L.mp, m.cx, m.cy, 1.16)}" fill="${th.sandDark}"/>
+      <path d="${sh(L.mp, m.cx, m.cy, 1.12)}" fill="${th.sand}"/>
+      <path d="${sh(L.ip, i.cx, i.cy, 1.25)}" fill="${th.sandDark}"/>
+      <path d="${sh(L.ip, i.cx, i.cy, 1.2)}" fill="${th.sand}"/>
+      <g transform="translate(${b1[0]},${b1[1]}) rotate(${ang})"><rect x="0" y="-16" width="${bl}" height="4" fill="#6b3e17"/><rect x="0" y="12" width="${bl}" height="4" fill="#6b3e17"/>${planks}</g>
+      <path d="${smooth(L.grassMain)}" fill="url(#gG)" stroke="rgba(0,0,0,.08)" stroke-width="6"/>
+      <path d="${smooth(L.grassIsl)}" fill="url(#gG)" stroke="rgba(0,0,0,.08)" stroke-width="6"/>
+      <polyline points="${trail}" fill="none" stroke="#fde047" stroke-width="${Math.max(5, L.objSz * .09)}" stroke-dasharray="0 ${Math.max(16, L.objSz * .32)}" stroke-linecap="round" opacity=".95"/>
+      <g transform="translate(${L.dock.x},${L.dock.y}) rotate(${dockAng})">
+        <rect x="-6" y="-22" width="${L.objSz * 1.1}" height="44" rx="5" fill="#b07339" stroke="#6b3e17" stroke-width="3"/>
+        <line x1="${L.objSz * .3}" y1="-22" x2="${L.objSz * .3}" y2="22" stroke="#6b3e17" stroke-width="3"/>
+        <line x1="${L.objSz * .7}" y1="-22" x2="${L.objSz * .7}" y2="22" stroke="#6b3e17" stroke-width="3"/>
+      </g>
+    </svg>`;
+    // decorations
+    L.decos.forEach(d => {
+      const el = document.createElement('div');
+      el.className = 'deco' + (d.sea ? ' sea' : '');
+      el.style.left = d.x + 'px'; el.style.top = d.y + 'px';
+      el.innerHTML = pic(d.e, Math.round(d.s));
+      sc.appendChild(el);
+    });
+    // treasure chest / X mark on the islet
+    const ch = document.createElement('div');
+    ch.className = 'chest'; ch.id = 'chest';
+    ch.style.left = L.chest.x + 'px'; ch.style.top = L.chest.y + 'px';
+    ch.innerHTML = pic(th.mark, Math.round(L.objSz * .9));
+    sc.appendChild(ch);
+    placeObjects();
+    // hero
+    const hero = document.createElement('div');
+    hero.className = 'hero'; hero.id = 'hero';
+    const hp = st.heroAt || L.dock;
+    hero.style.left = hp.x + 'px'; hero.style.top = hp.y + 'px';
+    hero.innerHTML = `<span class="tag"></span>${pic(AVATARS[st.avatar], Math.round(L.objSz * .85))}`;
+    hero.querySelector('.tag').textContent = st.name;
+    sc.appendChild(hero);
+  }
+
+  function placeObjects() {
+    const L = st.layout, sc = $('scene');
+    sc.querySelectorAll('.obj').forEach(e => e.remove());
+    st.objs.forEach((o, k) => {
+      o.el = null;
+      const p = L.spots[k];
+      if (!p) return;
+      o.x = p.x; o.y = p.y;
+      const b = document.createElement('button');
+      b.className = 'obj' + (o.found ? ' good' : '');
+      b.style.left = p.x + 'px'; b.style.top = p.y + 'px';
+      b.style.width = b.style.height = L.objSz + 'px';
+      b.style.animationDelay = (-(k * .37)) + 's';
+      b.setAttribute('aria-label', o.w);
+      b.innerHTML = pic(o.e, Math.round(L.objSz * .86));
+      b.onclick = () => tapObj(o, b);
+      o.el = b;
+      sc.appendChild(b);
     });
   }
 
-  function renderLb() {
-    let arr = [];
-    try { arr = JSON.parse(localStorage.getItem(LB_KEY) || '[]'); } catch (e) {}
-    document.getElementById('lb-list').innerHTML = arr.length
-      ? arr.slice(0, 8).map((r, i) => `<div class="lb-row"><span>${i + 1}. ${r.name}</span><b>${r.sec.toFixed(1)}s</b></div>`).join('')
-      : '<div style="opacity:.7">Chưa có kỷ lục</div>';
+  /* ---------- Âm thanh ---------- */
+  let AC = null;
+  function tone(ok) {
+    if (!st.sound) return;
+    try {
+      AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+      if (AC.state === 'suspended') AC.resume();
+      const notes = ok ? [659, 784, 1047] : [220, 175];
+      notes.forEach((f, i) => {
+        const o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime + i * .09;
+        o.type = ok ? 'triangle' : 'sine'; o.frequency.value = f;
+        o.connect(g); g.connect(AC.destination);
+        g.gain.setValueAtTime(.16, t); g.gain.exponentialRampToValueAtTime(.001, t + .2);
+        o.start(t); o.stop(t + .21);
+      });
+    } catch (e) {}
   }
-  function saveLb(name, sec) {
-    let arr = [];
-    try { arr = JSON.parse(localStorage.getItem(LB_KEY) || '[]'); } catch (e) {}
-    arr.push({ name: name || 'Học viên', sec });
-    arr.sort((a, b) => a.sec - b.sec);
-    try { localStorage.setItem(LB_KEY, JSON.stringify(arr.slice(0, 10))); } catch (e) {}
-    renderLb();
+  function speak(txt) {
+    if (!st.sound || !txt) return;
+    try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(txt); u.lang = 'en-US'; u.rate = .85; speechSynthesis.speak(u); } catch (e) {}
+  }
+  function toast(msg, ok) {
+    const t = $('toast'); t.textContent = msg; t.classList.toggle('ok', !!ok); t.classList.add('show');
+    clearTimeout(toast.tm); toast.tm = setTimeout(() => t.classList.remove('show'), 1300);
   }
 
-  function updateMissionHud() {
-    const m = state.missions[state.mIdx];
-    document.getElementById('hud-hp').textContent = '❤️ ×' + Math.max(0, state.hp);
-    document.getElementById('hud-score').textContent = `⭐ ${state.score} / 10`;
-    if (m) {
-      document.getElementById('m-txt').textContent = `Mission ${state.mIdx + 1}/10: ${m.prompt}`;
-      speak(m.prompt);
+  /* ---------- Luật chơi ---------- */
+  function hud() {
+    $('hud-hp').textContent = '❤️ ' + Math.max(0, st.hp);
+    $('hud-score').textContent = `⭐ ${st.score} / ${st.missions.length}`;
+  }
+  function showMission() {
+    const m = st.missions[st.mIdx];
+    if (!m) return;
+    $('m-lbl').textContent = `🔎 TÌM & CHẠM · ${st.mIdx + 1}/${st.missions.length}`;
+    $('m-word').textContent = m.w;
+    hud();
+    setTimeout(() => speak(m.w), 200);
+  }
+  function startGame() {
+    st.name = ($('st-name').value || 'Học viên').trim();
+    // objects on the map: all lesson words (with pictures) + filler pictures to fill empty spots
+    const lesson = shuf(st.words).slice(0, 11);
+    const used = {}; lesson.forEach(x => used[x.e] = 1);
+    const fill = [];
+    for (const w of shuf(FILLERS)) {
+      if (lesson.length + fill.length >= Math.max(9, Math.min(12, lesson.length + 3))) break;
+      const e = HP ? HP.emoji(w) : '';
+      if (e && !used[e]) { used[e] = 1; fill.push({ w, e, filler: true }); }
+    }
+    st.objs = shuf(lesson.concat(fill)).map(o => ({ ...o, found: false }));
+    let ms = shuf(lesson);
+    while (ms.length < 10) ms = ms.concat(shuf(lesson));
+    st.missions = ms.slice(0, 10);
+    st.mIdx = 0; st.score = 0; st.hp = 10; st.heroAt = null; st.lock = false;
+    st.seed = (st.seed * 1103515245 + 12345) >>> 0;   // mỗi lần chơi: hòn đảo mới
+    drawScene();
+    // an toàn: chỉ giao nhiệm vụ cho đồ vật đã thực sự đặt lên đảo
+    const okW = st.objs.filter(o => o.el && !o.filler);
+    if (okW.length && okW.length < lesson.length) {
+      let m2 = shuf(okW); while (m2.length < 10) m2 = m2.concat(shuf(okW));
+      st.missions = m2.slice(0, 10);
+    }
+    $('start-ov').classList.add('hidden'); $('end-ov').classList.add('hidden');
+    $('mission').classList.remove('hidden');
+    st.t0 = performance.now(); st.running = true;
+    showMission();
+  }
+  function sparkle(x, y) {
+    const sc = $('scene');
+    for (let i = 0; i < 8; i++) {
+      const s = document.createElement('div'); s.className = 'spark'; s.textContent = i % 2 ? '✨' : '🪙';
+      s.style.left = x + 'px'; s.style.top = y + 'px';
+      const a = i / 8 * Math.PI * 2; s.style.setProperty('--dx', Math.cos(a) * 60 + 'px'); s.style.setProperty('--dy', Math.sin(a) * 60 + 'px');
+      sc.appendChild(s); setTimeout(() => s.remove(), 850);
     }
   }
-
-  function startSession(customWords) {
-    state.hp = 10; state.score = 0; state.mIdx = 0;
-    state.px = 0; state.py = 1.65; state.pz = 6.0; state.yaw = -Math.PI / 2; state.pitch = -0.04;
-    buildPlayerAvatar();
-    rebuildTargets(customWords);
-    document.getElementById('hud-av').textContent = CHARS[state.charIdx].icon;
-    document.getElementById('hud-name').textContent = document.getElementById('st-name').value.trim() || 'Học viên';
-    document.getElementById('start-modal').classList.add('hidden');
-    document.getElementById('end-modal').classList.add('hidden');
-    state.startTime = performance.now();
-    state.running = true;
-    updateMissionHud();
+  function coinToScore(fromEl) {
+    const r = fromEl.getBoundingClientRect(), t = $('hud-score').getBoundingClientRect();
+    const c = document.createElement('div'); c.className = 'coin-fly'; c.textContent = '🪙';
+    c.style.left = (r.left + r.width / 2 - 15) + 'px'; c.style.top = (r.top + r.height / 2 - 15) + 'px';
+    document.body.appendChild(c);
+    requestAnimationFrame(() => requestAnimationFrame(() => { c.style.left = (t.left + 10) + 'px'; c.style.top = (t.top) + 'px'; c.style.transform = 'scale(.6)'; }));
+    setTimeout(() => c.remove(), 750);
   }
-
-  const raycaster = new THREE.Raycaster();
-  function snapPhoto() {
-    if (!state.running) return;
-    const cur = state.missions[state.mIdx];
-    if (!cur) return;
-    if (state.aimedId === cur.id) {
-      sfx('ok');
-      state.score++;
-      state.mIdx++;
-      if (state.mIdx >= 10) {
-        state.running = false;
-        saveLb(document.getElementById('st-name').value.trim(), state.elapsed);
-        document.getElementById('end-ico').textContent = '🏆📷';
-        document.getElementById('end-title').textContent = 'Hoàn thành 10/10 nhiệm vụ!';
-        document.getElementById('end-msg').textContent = `Thời gian: ${state.elapsed.toFixed(1)} giây!`;
-        document.getElementById('end-modal').classList.remove('hidden');
-        try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'roblox-viewfinder', sec: state.elapsed, score: 10, total: 10 }, '*'); } catch (e) {}
-      } else {
-        updateMissionHud();
-      }
+  function tapObj(o, el) {
+    if (!st.running || st.lock) return;
+    const m = st.missions[st.mIdx];
+    if (o.w === m.w) {
+      st.lock = true;
+      st.score++;                      // ✅ tính điểm ngay khi chạm đúng
+      tone(true); speak(o.w);
+      o.found = true; el.classList.add('good');
+      st.heroAt = { x: o.x, y: o.y + st.layout.objSz * .5 };
+      const hero = $('hero'); hero.style.left = st.heroAt.x + 'px'; hero.style.top = st.heroAt.y + 'px';
+      sparkle(o.x, o.y); coinToScore(el);
+      hud();
+      const sp = $('hud-score'); sp.classList.remove('pulse'); void sp.offsetWidth; sp.classList.add('pulse');
+      toast('🎉 Đúng rồi! +1 điểm', true);
+      setTimeout(() => {
+        st.mIdx++;
+        st.lock = false;
+        if (st.mIdx >= st.missions.length) finish(true); else showMission();
+      }, 900);
     } else {
-      sfx('bad');
-      state.hp--;
-      const fl = document.getElementById('flash-red');
-      fl.classList.add('on');
-      setTimeout(() => fl.classList.remove('on'), 220);
-      if (state.hp <= 0) {
-        state.running = false;
-        document.getElementById('end-ico').textContent = '💥💔';
-        document.getElementById('end-title').textContent = 'GAME OVER — Hết 10 mạng!';
-        document.getElementById('end-msg').textContent = 'Chụp nhầm 10 lần! Hệ thống sẽ đưa bạn về lại Mission 1 (0/10 điểm).';
-        document.getElementById('end-modal').classList.remove('hidden');
-      } else {
-        document.getElementById('hud-hp').textContent = '❤️ ×' + state.hp;
-      }
+      st.hp--; tone(false);
+      el.classList.remove('bad'); void el.offsetWidth; el.classList.add('bad');
+      toast('Oops! Đó là “' + o.w + '” – tìm “' + m.w + '” nhé!');
+      speak(o.w);
+      hud();
+      if (st.hp <= 0) finish(false);
+    }
+  }
+  function hint() {
+    if (!st.running) return;
+    const m = st.missions[st.mIdx];
+    const o = st.objs.find(x => x.w === m.w);
+    speak(m.w);
+    if (o && o.el) { o.el.classList.remove('hint'); void o.el.offsetWidth; o.el.classList.add('hint'); setTimeout(() => o.el && o.el.classList.remove('hint'), 2500); }
+  }
+  function finish(won) {
+    st.running = false;
+    $('mission').classList.add('hidden');
+    const sec = Math.round(st.elapsed * 10) / 10;
+    const th = THEMES[st.themeKey];
+    if (won) {
+      const hero = $('hero'), L = st.layout;
+      hero.style.left = L.chest.x + 'px'; hero.style.top = (L.chest.y + L.objSz * .5) + 'px';
+      $('chest').innerHTML = pic(th.chest, Math.round(L.objSz * 1.2));
+      sparkle(L.chest.x, L.chest.y);
+      let arr = []; try { arr = JSON.parse(localStorage.getItem(LB_KEY) || '[]'); } catch (e) {}
+      arr.push({ n: st.name, s: sec }); arr.sort((a, b) => a.s - b.s); arr = arr.slice(0, 5);
+      try { localStorage.setItem(LB_KEY, JSON.stringify(arr)); } catch (e) {}
+      $('end-ico').innerHTML = pic(th.chest, 72);
+      $('end-title').textContent = 'Tìm được kho báu! ' + st.score + ' / ' + st.missions.length + ' điểm';
+      $('end-msg').textContent = `Giỏi quá ${st.name}! Con hoàn thành trong ${sec} giây.`;
+      $('end-lb').innerHTML = '<b style="font-size:14px;color:#92400e">🏆 Nhanh nhất trên máy này</b>' + arr.map((r, i) => `<div class="lbrow"><span>${['🥇', '🥈', '🥉', '4.', '5.'][i]} ${r.n.replace(/</g, '')}</span><span>${r.s}s</span></div>`).join('');
+      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'treasure-island', sec, score: st.score, total: st.missions.length }, '*'); } catch (e) {}
+      setTimeout(() => $('end-ov').classList.remove('hidden'), 1100);
+    } else {
+      $('end-ico').textContent = '💪';
+      $('end-title').textContent = 'Hết tim rồi! Thử lại nhé!';
+      $('end-msg').textContent = `Con đã tìm đúng ${st.score} / ${st.missions.length}. Chơi lại để lấy kho báu nhé!`;
+      $('end-lb').innerHTML = '';
+      $('end-ov').classList.remove('hidden');
     }
   }
 
-  const keys = {};
-  let dragging = false, lx = 0, ly = 0;
-  renderer.domElement.addEventListener('pointerdown', ev => { dragging = true; lx = ev.clientX; ly = ev.clientY; });
-  window.addEventListener('pointerup', () => { dragging = false; });
-  window.addEventListener('pointermove', ev => {
-    if (!dragging) return;
-    state.yaw -= (ev.clientX - lx) * 0.005;
-    state.pitch = Math.max(-0.6, Math.min(0.6, state.pitch - (ev.clientY - ly) * 0.004));
-    lx = ev.clientX; ly = ev.clientY;
-  });
-  window.addEventListener('keydown', ev => {
-    if (ev.target && /INPUT|TEXTAREA/.test(ev.target.tagName)) return;
-    keys[ev.code] = true;
-    if (ev.code === 'Space') { ev.preventDefault(); snapPhoto(); }
-  });
-  window.addEventListener('keyup', ev => { keys[ev.code] = false; });
-
-  let mvJoy = null;
-  document.querySelectorAll('[data-mv]').forEach(b => {
-    b.onpointerdown = () => mvJoy = b.dataset.mv;
-    b.onpointerup = () => mvJoy = null;
-  });
-
-  let lastT = performance.now();
-  function animate(now) {
-    const dt = Math.min(0.05, (now - lastT) / 1000);
-    lastT = now;
-
-    if (state.running) {
-      state.elapsed = (now - state.startTime) / 1000;
-      const m = String(Math.floor(state.elapsed / 60)).padStart(2, '0');
-      const s = (state.elapsed % 60).toFixed(1).padStart(4, '0');
-      document.getElementById('hud-time').textContent = `⏱️ ${m}:${s}`;
-
-      let fw = 0, rt = 0;
-      if (keys.KeyW || keys.ArrowUp || mvJoy === 'f') fw += 1;
-      if (keys.KeyS || keys.ArrowDown || mvJoy === 'b') fw -= 1;
-      if (keys.KeyD || keys.ArrowRight || mvJoy === 'r') rt += 1;
-      if (keys.KeyA || keys.ArrowLeft || mvJoy === 'l') rt -= 1;
-
-      const spd = 6.2;
-      const dx = (Math.cos(state.yaw) * fw - Math.sin(state.yaw) * rt) * spd * dt;
-      const dz = (Math.sin(state.yaw) * fw + Math.cos(state.yaw) * rt) * spd * dt;
-      state.px = Math.max(-6.2, Math.min(19.5, state.px + dx));
-      state.pz = Math.max(-6.2, Math.min(6.2, state.pz + dz));
+  function loop(now) {
+    if (st.running) {
+      st.elapsed = (now - st.t0) / 1000;
+      $('hud-time').textContent = '⏱️ ' + st.elapsed.toFixed(1) + 's';
     }
-
-    avatarGrp.visible = state.thirdPerson;
-    avatarGrp.position.set(state.px, 0, state.pz);
-    avatarGrp.rotation.y = -state.yaw + Math.PI / 2;
-
-    if (state.thirdPerson) {
-      const camDist = window.innerWidth < 768 ? 4.8 : 3.4;
-      camera.position.set(state.px - Math.cos(state.yaw) * camDist, 3.0, state.pz - Math.sin(state.yaw) * camDist);
-      camera.lookAt(state.px + Math.cos(state.yaw) * 4, 1.5 + state.pitch * 3, state.pz + Math.sin(state.yaw) * 4);
-    } else {
-      camera.position.set(state.px, state.py, state.pz);
-      camera.lookAt(state.px + Math.cos(state.yaw) * 5, state.py + Math.sin(state.pitch) * 5, state.pz + Math.sin(state.yaw) * 5);
-    }
-
-    // Center Viewfinder Raycast
-    raycaster.setFromCamera(new THREE.Vector2(0, 0), camera);
-    const hits = raycaster.intersectObjects(targetMeshes.map(t => t.box), false);
-    const vf = document.getElementById('vf-wrap');
-    if (hits.length && hits[0].distance < 22) {
-      state.aimedId = hits[0].object.userData.targetId;
-      vf.classList.add('aimed');
-      document.getElementById('vf-lbl').textContent = '📷 ' + hits[0].object.userData.label;
-    } else {
-      state.aimedId = null;
-      vf.classList.remove('aimed');
-      document.getElementById('vf-lbl').textContent = 'Aim & Snap!';
-    }
-
-    renderer.render(scene, camera);
-    requestAnimationFrame(animate);
+    requestAnimationFrame(loop);
   }
-  requestAnimationFrame(animate);
+  requestAnimationFrame(loop);
 
-  // Build 6-Character Grid
-  document.getElementById('char-grid').innerHTML = CHARS.map((c, i) => `
-    <button class="char-btn ${i === 0 ? 'on' : ''}" data-ch="${i}">
-      <span style="font-size:28px">${c.icon}</span>
-      <span>${c.name}</span>
-    </button>`).join('');
-  document.querySelectorAll('[data-ch]').forEach(b => b.onclick = () => {
-    state.charIdx = +b.dataset.ch;
-    document.querySelectorAll('[data-ch]').forEach(x => x.classList.toggle('on', x === b));
-  });
-  document.querySelectorAll('[data-sr]').forEach(b => b.onclick = () => {
-    state.srMode = b.dataset.sr;
-    document.querySelectorAll('[data-sr]').forEach(x => x.classList.toggle('on', x === b));
+  let rT = null, lastPort = window.innerHeight > window.innerWidth;
+  window.addEventListener('resize', () => {
+    clearTimeout(rT);
+    rT = setTimeout(() => { st.heroAt = null; drawScene(); lastPort = window.innerHeight > window.innerWidth; }, 180);
   });
 
-  document.getElementById('btn-start').onclick = () => startSession(null);
-  document.getElementById('btn-again').onclick = () => startSession(state._lastCustom || null);
-  document.getElementById('btn-snap').onclick = snapPhoto;
-  document.getElementById('btn-listen').onclick = () => { const m = state.missions[state.mIdx]; if (m) speak(m.prompt); };
-  document.getElementById('btn-cam').onclick = () => { state.thirdPerson = !state.thirdPerson; };
-  document.getElementById('btn-bgm').onclick = toggleBgm;
-  document.getElementById('btn-curr').onclick = () => { state.running = false; document.getElementById('start-modal').classList.remove('hidden'); };
-  document.getElementById('btn-clrlb').onclick = () => { localStorage.removeItem(LB_KEY); renderLb(); };
-
-  renderLb();
+  // avatars
+  $('avs').innerHTML = AVATARS.map((a, i) => `<button class="av${i === 0 ? ' on' : ''}" data-av="${i}">${pic(a, 46)}</button>`).join('');
+  document.querySelectorAll('[data-av]').forEach(b => b.onclick = () => {
+    st.avatar = +b.dataset.av;
+    document.querySelectorAll('[data-av]').forEach(x => x.classList.toggle('on', x === b));
+  });
+  $('btn-start').onclick = startGame;
+  $('btn-again').onclick = startGame;
+  $('btn-spk').onclick = () => { const m = st.missions[st.mIdx]; if (m) speak(m.w); };
+  $('btn-hint').onclick = hint;
+  $('btn-snd').onclick = function () { st.sound = !st.sound; this.textContent = st.sound ? '🔊' : '🔇'; };
 
   window.addEventListener('message', ev => {
     if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
-    const words = (ev.data.words || []).map(w => typeof w === 'string' ? w : (w.w || w.en || '')).filter(Boolean);
-    if (!words.length) return;
-    state._lastCustom = words;
-    startSession(words);
+    setWords(ev.data.words || [], ev.data.topicName || '');
+    drawScene();
   });
+
+  setWords(DEMO, 'At home');
+  drawScene();
 })();
 </script>
 </body>
