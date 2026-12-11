@@ -499,7 +499,7 @@
     if (o.w === m.w) {
       st.lock = true;
       st.score++;                      // ✅ tính điểm ngay khi chạm đúng
-      tone(true); speak(o.w);
+      tone(true);
       o.found = true; el.classList.add('good');
       st.heroAt = { x: o.x, y: o.y + st.layout.objSz * .5 };
       const hero = $('hero'); hero.style.left = st.heroAt.x + 'px'; hero.style.top = st.heroAt.y + 'px';
