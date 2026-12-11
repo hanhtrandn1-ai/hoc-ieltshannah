@@ -15,7 +15,7 @@
   'use strict';
 
   /* 👉 Dán "URL ứng dụng web" của Apps Script Xu đổi sticker vào đây (…/exec) */
-  var COIN_API = '';
+  var COIN_API = 'https://script.google.com/macros/s/AKfycbwxmXE7xV32x2bjqfKBRv3aALSRfVQJf1OBFqow2V8RDrq6I5qBlZvNjrbBHQcb3e01/exec';
 
   var GOAL = 100, STICKERS = 10;
   var GAME_NAMES = {
