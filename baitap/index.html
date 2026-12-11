@@ -712,6 +712,40 @@ details.card>summary{cursor:pointer;list-style:none}details.card[open]>summary{m
 .wt1-lb-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border-bottom: 1px solid var(--line); }
 .wt1-lb-row:last-child { border-bottom: none; }
 .wt1-rank-title { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: linear-gradient(135deg,#EDE9FE,#FCE7F3); color: #6D28D9; }
+
+/* ===== Máy tính / máy tính bảng nằm ngang: giao diện rộng, chữ và nút to hơn ===== */
+@media (min-width:1000px) and (min-height:560px) and (orientation:landscape){
+  .wrap,.submitbar .in,.pfwrap{max-width:1200px}
+  .ncov .in,.ncfoot .in2{max-width:1080px}
+  .smf-shell{max-width:1440px;grid-template-columns:300px 1fr}
+  .gpwrap,.dkwrap{max-width:1440px}
+  .lpdoc{max-width:1400px}
+  .kg-grid{grid-template-columns:repeat(3,1fr)}
+  /* Trò 1 · Thám Tử Siêu Tốc: khung chơi rộng theo chiều cao màn hình */
+  .kv-wrap{max-width:1180px}
+  .kv2-wrap{max-width:min(1500px,calc((100dvh - 340px) * 1.6 + 34px));padding-top:14px}
+  .kv2-tw b{font-size:38px}.kv2-tw small{font-size:14px}
+  .kv2-spk{width:64px;height:64px;font-size:30px}
+  .kv2-hearts{font-size:24px}.kv2-time{font-size:18px;padding:8px 16px}.kv2-dots i{width:20px;height:20px}
+  .kv2-pick-card{max-width:760px;padding:34px 34px}.kv2-pick-card h2{font-size:32px}.kv2-pick-card p{font-size:17px}
+  .kv2-hero{font-size:16px;padding:14px 6px 12px}.kv2-go{font-size:22px;padding:18px}
+  /* Trò 2 · Đường Đua Phát Âm: thẻ đọc bên trái, nút micro bên phải */
+  .kp-wrap{max-width:900px}
+  .kr{min-height:100dvh}
+  .kr-wrap{max-width:1240px;display:grid;grid-template-columns:1fr 340px;grid-template-areas:"top top" "road road" "stage ctrl";align-content:start;gap:16px}
+  .kr-top{grid-area:top}.kr-road{grid-area:road}.kr-stage{grid-area:stage;min-height:min(460px,calc(100dvh - 260px))}
+  .kr-ctrl{grid-area:ctrl;justify-content:center;padding:22px 16px}
+  .kr-btns{flex-direction:column;gap:18px}
+  .kr-mic{width:150px;height:150px}
+  .kr-heard{font-size:16px}
+  .kr-card{width:min(100%,600px);padding:56px 28px 30px}
+  .kr-pic{height:180px;transform:scale(1.45)}
+  .kr-word{font-size:58px}
+  .kr-blend{font-size:96px}
+  .kr-hint{font-size:16px}
+  .kr-tag,.kr-num{font-size:15px}
+  .kr-title b{font-size:22px}.kr-title small{font-size:14px}.kr-clock{font-size:22px}
+}
 </style>
 <script src="./hannah-voice.js?v=1"></script>
 <script src="./word-pics.js?v=1"></script>
@@ -721,6 +755,38 @@ details.card>summary{cursor:pointer;list-style:none}details.card[open]>summary{m
 <div id="layer"></div>
 <script>
 var CENTER_API = 'https:\/\/script.google.com/macros/s/AKfycbw-92fSPWOEAsosZT6ka5mImBdbe1OgyStMGh0PL25lqfgkBkVDthRvMFKHaab5dtDdgw/exec';
+/* Khung game: máy tính bảng / máy tính → toàn màn hình + xoay ngang; nút ⛶ để bật lại */
+function hgIsPhone(){ try{ return !!(window.matchMedia && matchMedia('(pointer:coarse)').matches) && Math.min(screen.width, screen.height) < 600; }catch(e){ return false; } }
+function hgFull(ov){ try{
+  var rq=ov.requestFullscreen||ov.webkitRequestFullscreen; if(!rq) return;
+  var lock=function(){ try{ if(screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(function(){}); }catch(e){} };
+  var p=rq.call(ov); if(p && p.then) p.then(lock).catch(function(){}); else lock();
+}catch(e){} }
+function hgGoWide(ov){ try{
+  var bar=ov.firstChild, x=bar && bar.querySelector('button');
+  if(bar && x && (ov.requestFullscreen||ov.webkitRequestFullscreen)){
+    var fb=document.createElement('button'); fb.className='btn sm'; fb.textContent='⛶ Toàn màn hình'; fb.style.cssText='background:#334155;color:#fff;border:0;margin-left:auto;margin-right:8px';
+    fb.onclick=function(){ var fe=document.fullscreenElement||document.webkitFullscreenElement; if(fe){ (document.exitFullscreen||document.webkitExitFullscreen).call(document); } else hgFull(ov); };
+    bar.insertBefore(fb, x);
+  }
+  if(hgIsPhone()) return;
+  hgFull(ov);
+  if(window.matchMedia && matchMedia('(pointer:coarse)').matches){
+    var tip=document.createElement('div');
+    tip.style.cssText='position:absolute;inset:0;z-index:5;display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;background:rgba(15,23,42,.93);color:#fff;font:900 24px system-ui,sans-serif;text-align:center;padding:20px';
+    tip.innerHTML='<div style="font-size:80px">🔄</div>Con xoay ngang máy tính bảng<br>để chơi rộng và dễ hơn nhé!<button style="margin-top:10px;border:0;border-radius:14px;padding:10px 20px;font:900 16px system-ui,sans-serif;background:#f59e0b;color:#fff">Chơi màn hình dọc</button>';
+    ov.appendChild(tip);
+    var off=false, chk=function(){ tip.style.display=(!off && window.innerHeight>window.innerWidth)?'flex':'none'; };
+    tip.querySelector('button').onclick=function(){ off=true; chk(); };
+    chk(); window.addEventListener('resize', chk);
+    ov._hgOff=function(){ window.removeEventListener('resize', chk); };
+  }
+}catch(e){} }
+function hgUnwide(ov){ try{
+  if(ov && ov._hgOff) ov._hgOff();
+  var fe=document.fullscreenElement||document.webkitFullscreenElement; if(fe) (document.exitFullscreen||document.webkitExitFullscreen).call(document);
+  if(screen.orientation && screen.orientation.unlock) screen.orientation.unlock();
+}catch(e){} }
 var BOOT = (function(){
   var q = {}; location.search.replace(/^\?/,'').split('&').forEach(function(kv){ if(!kv) return; var p=kv.split('='); q[decodeURIComponent(p[0])]=decodeURIComponent((p[1]||'').replace(/\+/g,' ')); });
   var api = CENTER_API;
@@ -2506,9 +2572,9 @@ function renderKidsGamesHub(box){
       var ov=document.createElement('div');
       ov.style.cssText='position:fixed;inset:0;width:100vw;height:100dvh;z-index:9999;background:#0f172a;display:flex;flex-direction:column;overflow:hidden;touch-action:none;overscroll-behavior:none';
       ov.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;padding:6px 12px;background:#1e293b;color:#fff;flex-shrink:0"><b style="font-size:14px">🎮 '+esc(topicLbl)+'</b><button class="btn sm" id="kg-ov-x" style="background:#ef4444;color:#fff;border:0">✕ Thoát</button></div><iframe src="'+file+(file.indexOf('?')>=0?'&':'?')+'v=7" style="flex:1;width:100%;height:100%;border:0;touch-action:none" allow="camera; microphone; autoplay; fullscreen"></iframe>';
-      document.body.appendChild(ov);
+      document.body.appendChild(ov); hgGoWide(ov);
       var ifr=ov.querySelector('iframe');
-      function closeOv(){ window.removeEventListener('message', onMsg); document.body.style.overflow=prevOv; document.body.style.touchAction=prevTa; if(ov.parentNode) ov.remove(); }
+      function closeOv(){ hgUnwide(ov); window.removeEventListener('message', onMsg); document.body.style.overflow=prevOv; document.body.style.touchAction=prevTa; if(ov.parentNode) ov.remove(); }
       function onMsg(ev){
         if(ev.data && ev.data.type==='HANNAH_GAME_DONE'){
           if(onDoneCb) onDoneCb(ev.data);
@@ -2841,7 +2907,8 @@ function kidsGameVocab(allCards, scene, onDone){
       '<div class="kv2-foot"><span>👆 Chạm vào hình để nhân vật chạy tới (hoặc dùng phím mũi tên)</span>'+
       '<div class="kv-dpad"><span></span><button data-m="u">⬆️</button><span></span><button data-m="l">⬅️</button><button data-m="d">⬇️</button><button data-m="r">➡️</button></div></div>'+
       '</div></div>';
-    var cv=$('#kv2d'), dpr=Math.min(2, window.devicePixelRatio||1);
+    // màn hình rộng: khung vẽ phóng to → vẽ nét hơn để hình không mờ
+    var cv=$('#kv2d'), shown=Math.max(1, Math.min(2.4, (cv.getBoundingClientRect().width||W)/W)), dpr=Math.min(4, (window.devicePixelRatio||1)*shown);
     cv.width=W*dpr; cv.height=H*dpr;
     var ctx=cv.getContext('2d'); ctx.scale(dpr,dpr);
     var bg=document.createElement('canvas'); bg.width=W*dpr; bg.height=H*dpr;
@@ -3662,7 +3729,7 @@ function renderSmfWorkspace(){
     var ov=document.createElement('div');
     ov.style.cssText='position:fixed;inset:0;width:100vw;height:100dvh;z-index:9999;background:#0f172a;display:flex;flex-direction:column;overflow:hidden;touch-action:none;overscroll-behavior:none';
     ov.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;padding:6px 12px;background:#1e293b;color:#fff;flex-shrink:0"><b style="font-size:14px">'+esc(title)+'</b><button class="btn sm" id="smf-ov-x" style="background:#ef4444;color:#fff;border:0">✕ Thoát</button></div><iframe src="'+file+(file.indexOf('?')>=0?'&':'?')+'v=6" style="flex:1;width:100%;height:100%;border:0;touch-action:none" allow="autoplay; fullscreen"></iframe>';
-    document.body.appendChild(ov);
+    document.body.appendChild(ov); hgGoWide(ov);
     var ifr=ov.querySelector('iframe');
     ifr.addEventListener('load', function(){
       var wList=(parsed.vocab||[]).map(function(v){ return {w:String(v.en||v.w||v||'').trim(), vi:v.vi||'', e:v.e||''}; }).filter(function(x){ return x.w && x.w!=='[object Object]'; });
@@ -3675,7 +3742,7 @@ function renderSmfWorkspace(){
       if(wList.length>=2){ try{ ifr.contentWindow.postMessage({ type:'LOAD_HANNAH_TOPIC', topicName:a.title, words:wList, sentences:parsed.sentences||[], grammar:gram,
         className:(S.student&&S.student.group)||'', level:(S.student&&S.student.level)||'' }, '*'); }catch(e){} }
     });
-    function closeSmfOv(){ window.removeEventListener('message', onSmfMsg); document.body.style.overflow=prevOv; document.body.style.touchAction=prevTa; if(ov.parentNode) ov.remove(); }
+    function closeSmfOv(){ hgUnwide(ov); window.removeEventListener('message', onSmfMsg); document.body.style.overflow=prevOv; document.body.style.touchAction=prevTa; if(ov.parentNode) ov.remove(); }
     function onSmfMsg(ev){ if(ev.data && ev.data.type==='HANNAH_GAME_DONE' && ev.data.game==='sky-obby'){
       try{ var k='skyobby_res_'+((S.student&&S.student.id)||''), r=JSON.parse(store(k)||'{}'); r[a.id]={stars:ev.data.stars, sec:ev.data.sec, coins:ev.data.coins}; store(k, JSON.stringify(r)); }catch(_){}
       setTimeout(closeSmfOv, 900); } }
