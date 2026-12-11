@@ -40,6 +40,9 @@
     var tm = parseTimeToken(s);
     if (tm) return tm;
     if (s === 'desk') return 'SVG:desk';
+    if (s === 'dragonfly') return 'SVG:dragonfly';
+    if (s === 'cicada') return 'SVG:cicada';
+    if (s === 'roly poly bug' || s === 'roly-poly' || s === 'roly poly') return 'SVG:rolypoly';
     if (DAY_MAP[s]) return 'SVG:day:' + DAY_MAP[s];
     if (D[s]) return D[s];
     var s2 = s.replace(/^(a|an|the|some|my|your)\s+/, '');
@@ -106,6 +109,15 @@
     var c = cols[code] || '#3B82F6';
     return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="14" y="18" width="72" height="68" rx="12" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/><path d="M14 30 Q14 18 26 18 L74 18 Q86 18 86 30 L86 42 L14 42 Z" fill="' + c + '" stroke="#1E293B" stroke-width="3"/><rect x="28" y="10" width="8" height="16" rx="4" fill="#94A3B8" stroke="#1E293B" stroke-width="2"/><rect x="64" y="10" width="8" height="16" rx="4" fill="#94A3B8" stroke="#1E293B" stroke-width="2"/><text x="50" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="23" fill="#1E293B">' + code + '</text></svg>');
   }
+  function dragonflySvg() {
+    return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><ellipse cx="32" cy="36" rx="22" ry="8" transform="rotate(-24 32 36)" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" opacity="0.9"/><ellipse cx="68" cy="36" rx="22" ry="8" transform="rotate(24 68 36)" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" opacity="0.9"/><ellipse cx="34" cy="48" rx="18" ry="6.5" transform="rotate(-8 34 48)" fill="#E0F2FE" stroke="#0284C7" stroke-width="2" opacity="0.9"/><ellipse cx="66" cy="48" rx="18" ry="6.5" transform="rotate(8 66 48)" fill="#E0F2FE" stroke="#0284C7" stroke-width="2" opacity="0.9"/><rect x="46.5" y="42" width="7" height="44" rx="3.5" fill="#0D9488" stroke="#134E4A" stroke-width="2"/><ellipse cx="50" cy="38" rx="8" ry="10" fill="#14B8A6" stroke="#134E4A" stroke-width="2"/><circle cx="50" cy="24" r="8" fill="#0F766E" stroke="#134E4A" stroke-width="2"/><circle cx="45.5" cy="22" r="3" fill="#FDE047" stroke="#134E4A" stroke-width="1.2"/><circle cx="54.5" cy="22" r="3" fill="#FDE047" stroke="#134E4A" stroke-width="1.2"/></svg>');
+  }
+  function cicadaSvg() {
+    return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><ellipse cx="36" cy="54" rx="14" ry="28" transform="rotate(-12 36 54)" fill="#E2E8F0" stroke="#475569" stroke-width="2" opacity="0.88"/><ellipse cx="64" cy="54" rx="14" ry="28" transform="rotate(12 64 54)" fill="#E2E8F0" stroke="#475569" stroke-width="2" opacity="0.88"/><ellipse cx="50" cy="52" rx="15" ry="26" fill="#65A30D" stroke="#365314" stroke-width="2.5"/><ellipse cx="50" cy="30" rx="14" ry="10" fill="#84CC16" stroke="#365314" stroke-width="2.5"/><circle cx="38" cy="28" r="4" fill="#DC2626" stroke="#365314" stroke-width="1.5"/><circle cx="62" cy="28" r="4" fill="#DC2626" stroke="#365314" stroke-width="1.5"/><path d="M40 21 Q34 12 28 14 M60 21 Q66 12 72 14" fill="none" stroke="#365314" stroke-width="2" stroke-linecap="round"/><path d="M40 50 L50 56 L60 50 M40 60 L50 66 L60 60" fill="none" stroke="#365314" stroke-width="2" stroke-linecap="round"/></svg>');
+  }
+  function rolyPolySvg() {
+    return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><ellipse cx="50" cy="60" rx="34" ry="24" fill="#64748B" stroke="#1E293B" stroke-width="2.5"/><path d="M22 58 Q50 40 78 58 M24 68 Q50 52 76 68 M30 48 Q50 34 70 48" fill="none" stroke="#334155" stroke-width="2.5"/><circle cx="24" cy="62" r="9" fill="#475569" stroke="#1E293B" stroke-width="2"/><circle cx="21" cy="60" r="2.2" fill="#FFFFFF"/><circle cx="21" cy="60" r="1" fill="#0F172A"/><path d="M18 54 L10 47 M21 53 L16 44" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/><path d="M32 82 L30 89 M44 84 L43 90 M56 84 L57 90 M68 82 L70 89" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/></svg>');
+  }
   function url(e) {
     if (!e) return '';
     if (e.indexOf('CLK:') === 0) {
@@ -113,6 +125,9 @@
       return clockSvg(parseInt(ps[0], 10) || 12, parseInt(ps[1], 10) || 0);
     }
     if (e === 'SVG:desk') return deskSvg();
+    if (e === 'SVG:dragonfly') return dragonflySvg();
+    if (e === 'SVG:cicada') return cicadaSvg();
+    if (e === 'SVG:rolypoly') return rolyPolySvg();
     if (e.indexOf('SVG:day:') === 0) return daySvg(e.slice(8));
     var p = F[cp(e)];
     return p ? CDN + p.split('/').map(encodeURIComponent).join('/') : '';
