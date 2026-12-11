@@ -2,6 +2,7 @@
 <html lang="vi">
 <head>
 <script src="../hannah-voice.js?v=1"></script>
+<script src="../word-pics.js?v=2"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
 <title>Kid Explorer · Vocabulary Adventure</title>
@@ -24,7 +25,8 @@
   @keyframes pulseBtn{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
   .hint-box{display:flex;align-items:center;justify-content:space-between;background:#fff;border:1.5px dashed #cbd5e1;border-radius:12px;padding:6px 10px;font-size:12.5px;font-weight:700}
   .opts{flex:1;display:flex;flex-direction:column;gap:8px;justify-content:center}
-  .opt-pill{border:2px solid #cbd5e1;background:#fff;border-radius:14px;padding:10px 12px;font-size:16px;font-weight:800;color:#0f172a;cursor:pointer;display:flex;align-items:center;gap:10px;transition:.15s;text-align:left}
+  .opt-pill{border:2px solid #cbd5e1;background:#fff;border-radius:14px;padding:8px 12px;font-size:16px;font-weight:800;color:#0f172a;cursor:pointer;display:flex;align-items:center;gap:10px;transition:.15s;text-align:left;min-height:56px}
+  .opt-pic{display:inline-flex;align-items:center;justify-content:center;flex:1}
   .opt-pill:hover{border-color:#3b82f6;background:#eff6ff;transform:translateX(3px)}
   .opt-pill.dead{opacity:.25;pointer-events:none}
   .opt-pill.good{background:#dcfce7;border-color:#22c55e;color:#166534}
@@ -232,7 +234,13 @@
     present:'🎁',gift:'🎁',band:'🎵',music:'🎵',bank:'🏦',cinema:'🎬',hospital:'🏥',library:'📚',supermarket:'🛒',park:'🏞️',cafe:'☕',market:'🏪',school:'🏫',house:'🏠',home:'🏡',book:'📖',star:'⭐',sun:'☀️',moon:'🌙'
   };
   const EMOJI_KEYS = Object.keys(EMOJI).sort((a, b) => b.length - a.length);
-  function getEmoji(w, given) {
+  const HP = window.HPICS;
+  function emoImg(e, sz) {
+    const u = HP && HP.url(e);
+    return u ? `<img src="${u}" alt="" draggable="false" data-e="${e}" style="width:${sz}px;height:${sz}px;object-fit:contain;display:block" onerror="HPICS._fail(this)">` : `<span style="font-size:${Math.round(sz*0.85)}px;line-height:1">${e}</span>`;
+  }
+  function getEmoji(w, given, vi) {
+    if (HP) { const he = HP.emoji(w, vi, given); if (he) return he; }
     if (given && given !== '🌟' && given !== '🖼️') return given;
     const k = String(w || '').toLowerCase().trim();
     if (EMOJI[k]) return EMOJI[k];
@@ -257,6 +265,7 @@
     bgm: false,
     voice: true,
     showHint: false,
+    hideText: false,
     pow: { slow: 3, fifty: 2, time: 2 },
     queue: [],
     choices: [],
@@ -364,18 +373,23 @@
     if (timerId) clearInterval(timerId);
     state.locked = false;
     state.target = state.queue[state.qIdx];
-    const pool = state.words.filter(x => x.w !== state.target.w);
-    const dist = pool.sort(() => Math.random() - 0.5).slice(0, 3);
+    const usedE = { [state.target.e]: 1 };
+    const dist = [];
+    for (const x of state.words.slice().sort(() => Math.random() - 0.5)) {
+      if (x.w !== state.target.w && !usedE[x.e]) { usedE[x.e] = 1; dist.push(x); if (dist.length === 3) break; }
+    }
     state.choices = [state.target, ...dist].sort(() => Math.random() - 0.5);
 
-    document.getElementById('pic-hint').textContent = state.showHint ? state.target.e : '🙈';
+    const hintBox = document.getElementById('pic-hint').closest('.hint-box');
+    if (hintBox) hintBox.style.display = state.hideText ? 'none' : '';
+    document.getElementById('pic-hint').innerHTML = state.showHint ? emoImg(state.target.e, 26) : '🙈';
     document.getElementById('av-msg').textContent = 'Nghe và chọn nhé! 🌟';
 
-    // Left 4 option pills
+    // Left 4 option pills (chỉ hiện HÌNH khi hideText = true cho Super Kids)
     document.getElementById('opts-box').innerHTML = state.choices.map((c, i) => `
       <button class="opt-pill" data-idx="${i}">
         <span class="opt-let">${LETTERS[i]}</span>
-        <span>${c.w}</span>
+        ${state.hideText ? `<span class="opt-pic">${emoImg(c.e, 46)}</span>` : `<span>${c.w}</span>`}
       </button>`).join('');
     document.querySelectorAll('.opt-pill').forEach(b => b.onclick = () => pickAnswer(+b.dataset.idx));
 
@@ -385,7 +399,7 @@
     movEntities = state.choices.map((c, i) => {
       const el = document.createElement('div');
       el.className = 'creature';
-      el.innerHTML = `<div class="float-tag"><span class="b">${LETTERS[i]}</span><span>${c.w}</span></div><div class="cr-art">${c.e}</div>`;
+      el.innerHTML = `<div class="float-tag"><span class="b">${LETTERS[i]}</span>${state.hideText ? '' : `<span>${c.w}</span>`}</div><div class="cr-art">${emoImg(c.e, 64)}</div>`;
       el.onclick = () => pickAnswer(i);
       box.appendChild(el);
       return {
@@ -537,7 +551,7 @@
   document.getElementById('btn-tog-hint').onclick = function() {
     state.showHint = !state.showHint;
     this.textContent = state.showHint ? 'Ẩn gợi ý' : 'Hiện gợi ý';
-    document.getElementById('pic-hint').textContent = state.showHint && state.target ? state.target.e : '🙈';
+    document.getElementById('pic-hint').innerHTML = state.showHint && state.target ? emoImg(state.target.e, 26) : '🙈';
   };
 
   // Power-ups
@@ -571,8 +585,9 @@
 
   window.addEventListener('message', ev => {
     if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
-    const list = (ev.data.words || []).map(w => ({ w: String(w.w || w), e: getEmoji(w.w || w, w.e) }));
+    const list = (ev.data.words || []).map(w => ({ w: String(w.w || w), e: getEmoji(w.w || w, w.e, w.vi) }));
     if (list.length < 4) return;
+    state.hideText = !!ev.data.hideText;
     state.topicName = ev.data.topicName || 'Bài học hôm nay';
     state.words = list;
     document.getElementById('custom-words').value = list.map(x => x.w).join(', ');
