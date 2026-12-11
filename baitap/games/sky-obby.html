@@ -70,6 +70,17 @@ html,body{height:100dvh;width:100vw;overflow:hidden;font-family:'Nunito','Segoe 
 .res{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:8px 0}
 .res div{background:#eef2ff;border-radius:14px;padding:8px 14px;font-weight:900;color:#312e81;text-align:center}
 .res div small{display:block;font-size:12px;color:#6366f1}
+/* máy tính bảng / máy tính nằm ngang: khung câu hỏi rộng, nút to dễ bấm */
+@media (min-width:900px) and (min-height:540px) and (orientation:landscape){
+  #ask{width:min(1040px,calc(100vw - 48px));bottom:18px;padding:16px 22px 20px;border-radius:26px}
+  #ask .q b{font-size:clamp(22px,2.2vw,30px)} #ask .q small{font-size:15px}
+  .spk{width:62px;height:62px;font-size:30px}
+  .opts{gap:16px} .opt{min-height:110px;font-size:clamp(20px,2vw,28px);border-radius:20px}
+  .opt img{width:84px;height:84px} .opt .em{font-size:68px}
+  .chips{gap:12px} .chip{font-size:26px;padding:14px 22px;border-radius:16px} .built span{font-size:24px;padding:8px 14px}
+  .hud{padding:14px 18px} .pill{font-size:19px;padding:8px 16px} .dots i{width:16px;height:16px}
+  .panel{max-width:1080px;padding:26px 30px} .cls b{font-size:19px} .cls small{font-size:14px} .how div{font-size:15px}
+}
 @media (max-width:560px){.opt img{width:44px;height:44px}.opt .em{font-size:36px}.hud{padding:8px}.pill{font-size:13px;padding:5px 9px}}
 </style>
 </head>
@@ -534,7 +545,14 @@ function renderSkins(){
     save.skin=s.id; persist(); renderSkins(); buildCourse(curKey); });
 }
 function startGame(key){ curKey=key; buildCourse(key); $('#start').style.display='none'; $('#hud').style.display='flex'; t0=performance.now(); state='choose'; showGate(); }
-$('#goBtn').onclick=()=>{ beep('coin'); startGame(curKey); };
+// mở riêng (không qua trang bài tập) trên máy tính bảng / máy tính: toàn màn hình + xoay ngang
+function goWide(){ try{
+  if(EMBED) return; const coarse=matchMedia('(pointer:coarse)').matches; if(coarse && Math.min(screen.width,screen.height)<600) return;
+  const el=document.documentElement, rq=el.requestFullscreen||el.webkitRequestFullscreen; if(!rq || document.fullscreenElement) return;
+  const p=rq.call(el); const lock=()=>{ try{ screen.orientation&&screen.orientation.lock&&screen.orientation.lock('landscape').catch(()=>{}); }catch(_){} };
+  p&&p.then ? p.then(lock).catch(()=>{}) : lock();
+}catch(_){} }
+$('#goBtn').onclick=()=>{ beep('coin'); goWide(); startGame(curKey); };
 
 openMenu(); loop();
 
