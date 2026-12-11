@@ -331,7 +331,7 @@
     if (raw.length >= 2) {
       state.words = raw.map(w => ({ w, e: getEmoji(w) }));
     }
-    state.targetCount = state.words.length <= 10 ? 10 : 20;
+    state.targetCount = 10;   // luôn 10 lượt ăn (xu đổi sticker: 10/10)
     state.ptsPerEat = 10 / state.targetCount;
     state.queue = [];
     while (state.queue.length < state.targetCount) {
@@ -361,7 +361,7 @@
       for (let i = 0; i < 60; i++) {
         state.confetti.push({ x: Math.random() * cv.width, y: -20, vx: (Math.random() - 0.5) * 160, vy: 120 + Math.random() * 180, c: ['#ef4444','#facc15','#22c55e','#3b82f6'][i % 4] });
       }
-      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'worm-hunt', sec, score: 10, total: 10 }, '*'); } catch (e) {}
+      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'worm-hunt', sec, score: 10, total: 10, wrong: Math.max(0, 10 - state.hp), players: 1 }, '*'); } catch (e) {}
     } else {
       document.getElementById('end-ico').textContent = '💪🐛';
       document.getElementById('end-title').textContent = 'Hết tim rồi! Try Again!';

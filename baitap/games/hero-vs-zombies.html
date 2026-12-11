@@ -379,6 +379,7 @@
         setTimeout(() => nextWave(), 850);
       } else {
         sfx(false);
+        state.wrong = (state.wrong || 0) + 1;   // đếm câu sai (xu đổi sticker: phải 10/10, không sai)
         z.el.classList.add('boing');
         setTimeout(() => z.el.classList.remove('boing'), 380);
       }
@@ -394,7 +395,7 @@
         ? `Dũng sĩ đạt ${state.scores[0]} / ${state.totalQ} điểm!`
         : `P1: ${state.scores[0]} điểm · P2: ${state.scores[1]} điểm!`;
       document.getElementById('end-modal').classList.remove('hidden');
-      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'hero-vs-zombies', score: state.scores[0], total: state.totalQ }, '*'); } catch (e) {}
+      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'hero-vs-zombies', score: state.scores[0], total: state.totalQ, wrong: state.wrong || 0, players: state.players }, '*'); } catch (e) {}
     } else {
       spawnWave();
     }
@@ -428,7 +429,7 @@
       state.picPool = raw.map(w => ({ w, e: getEmoji(w) }));
     }
     state.totalQ = 10;
-    state.qIdx = 0; state.turn = 0; state.scores = [0, 0]; state.hp = 10;
+    state.qIdx = 0; state.turn = 0; state.scores = [0, 0]; state.hp = 10; state.wrong = 0;
     document.getElementById('hero').textContent = HEROES[state.heroIdx].icon;
     moveHero(1);
     buildWaves();

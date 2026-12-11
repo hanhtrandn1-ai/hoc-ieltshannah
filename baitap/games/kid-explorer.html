@@ -447,6 +447,7 @@
       }, 950);
     } else {
       sfx(false);
+      state.wrong = (state.wrong || 0) + 1;   // đếm câu sai (xu đổi sticker)
       if (optEl) optEl.classList.add('bad');
       if (crEl) crEl.classList.add('shake');
       document.getElementById('av-msg').textContent = 'Thử lại nha bé! 💪';
@@ -467,7 +468,7 @@
         : `P1 (Xanh): ${state.scores[0]} điểm · P2 (Cam): ${state.scores[1]} điểm!`;
       document.getElementById('end-desc').textContent = msg;
       document.getElementById('end-modal').classList.remove('hidden');
-      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'kid-explorer', score: state.scores[0], total: state.totalQ }, '*'); } catch (e) {}
+      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'kid-explorer', score: state.scores[0], total: state.totalQ, wrong: state.wrong || 0, players: state.players }, '*'); } catch (e) {}
     } else {
       startRound();
     }
@@ -478,7 +479,8 @@
     if (raw.length >= 4) {
       state.words = raw.map(w => ({ w, e: getEmoji(w) }));
     }
-    state.totalQ = state.players === 2 ? 20 : Math.min(10, Math.max(4, state.words.length));
+    state.totalQ = state.players === 2 ? 20 : 10;   // 1 người: luôn 10 câu (lặp từ nếu bài ít từ)
+    state.wrong = 0;
     state.queue = [];
     while (state.queue.length < state.totalQ) {
       state.queue.push(...state.words.slice().sort(() => Math.random() - 0.5));

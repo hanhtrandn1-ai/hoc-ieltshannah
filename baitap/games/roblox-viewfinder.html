@@ -545,7 +545,7 @@
       $('end-title').textContent = 'Tìm được kho báu! ' + st.score + ' / ' + st.missions.length + ' điểm';
       $('end-msg').textContent = `Giỏi quá ${st.name}! Con hoàn thành trong ${sec} giây.`;
       $('end-lb').innerHTML = '<b style="font-size:14px;color:#92400e">🏆 Nhanh nhất trên máy này</b>' + arr.map((r, i) => `<div class="lbrow"><span>${['🥇', '🥈', '🥉', '4.', '5.'][i]} ${r.n.replace(/</g, '')}</span><span>${r.s}s</span></div>`).join('');
-      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'treasure-island', sec, score: st.score, total: st.missions.length }, '*'); } catch (e) {}
+      try { window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'treasure-island', sec, score: st.score, total: st.missions.length, wrong: Math.max(0, 10 - st.hp), players: 1 }, '*'); } catch (e) {}
       setTimeout(() => $('end-ov').classList.remove('hidden'), 1100);
     } else {
       $('end-ico').textContent = '💪';
