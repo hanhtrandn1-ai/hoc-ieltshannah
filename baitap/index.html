@@ -3425,7 +3425,7 @@ function mountSmfBubbleGame(vocab, box){
       el.style.left=baseX+'px'; el.style.top=y+'px';
       el.onclick=function(){
         if(c.en===target.en){
-          clearInterval(iv); el.classList.add('pop'); playChime(true); speak(target.en); score+=10; idx++;
+          clearInterval(iv); el.classList.add('pop'); playChime(true); score+=10; idx++;
           setTimeout(startRound, 320);
         } else {
           el.classList.add('bad'); playChime(false); hearts--;
