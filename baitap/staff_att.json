@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T09:23:44.717Z",
+ "updatedAt": "2026-12-12T00:07:03.354Z",
  "leaves": [
   {
    "id": "leave-ha-20261127",
@@ -69,20 +69,8 @@
    "className": "NP Flyers",
    "sessionType": "regular",
    "date": "2026-12-05",
-   "subPersonId": null,
-   "subPersonName": null,
-   "classOff": false
-  },
-  {
-   "id": "leave-bk-20261206-npf",
-   "personId": "bich-khuyen",
-   "personName": "Cô Bích Khuyên",
-   "role": "teacher",
-   "className": "NP Flyers",
-   "sessionType": "regular",
-   "date": "2026-12-06",
-   "subPersonId": null,
-   "subPersonName": null,
+   "subPersonId": "hoang-hiep",
+   "subPersonName": "Thầy Hoàng Hiệp",
    "classOff": false
   },
   {
@@ -93,20 +81,8 @@
    "className": "NP Movers",
    "sessionType": "regular",
    "date": "2026-12-05",
-   "subPersonId": null,
-   "subPersonName": null,
-   "classOff": false
-  },
-  {
-   "id": "leave-bk-20261206-npm",
-   "personId": "bich-khuyen",
-   "personName": "Cô Bích Khuyên",
-   "role": "teacher",
-   "className": "NP Movers",
-   "sessionType": "regular",
-   "date": "2026-12-06",
-   "subPersonId": null,
-   "subPersonName": null,
+   "subPersonId": "hoang-hiep",
+   "subPersonName": "Thầy Hoàng Hiệp",
    "classOff": false
   },
   {
