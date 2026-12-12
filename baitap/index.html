@@ -2868,7 +2868,7 @@ function kidsGameVocab(allCards, scene, onDone){
     L.innerHTML='<div class="pfv kv2"><div class="kv2-pick">'+
       '<button class="kv2-x" id="kvx">✕</button>'+
       '<div class="kv2-pick-card"><div class="kv2-badge">🕵️ Thám Tử Siêu Tốc</div><h2>Chọn nhân vật của con!</h2>'+
-      '<p>Bối cảnh: <b>'+esc(scene.name)+'</b> · Nghe từ rồi chạy tới đúng hình. Tìm đủ <b>10</b> lượt thật nhanh nha! Không chạm nhầm lần nào là được 🪙 1 xu!<br>Có <b>3 trái tim</b> ❤️❤️❤️ – chạm nhầm 3 lần là chơi lại.</p>'+
+      '<p>Bối cảnh: <b>'+esc(scene.name)+'</b> · Nghe từ rồi chạy tới đúng hình. Tìm đủ <b>10</b> lượt thật nhanh nha! Không chạm nhầm lần nào là được 🪙 1 xu!<br>Có <b>10 trái tim</b> ❤️ – chạm nhầm 10 lần là chơi lại.</p>'+
       '<div class="kv2-heroes">'+HEROES.map(function(h,i){ return '<button class="kv2-hero'+(i===0?' on':'')+'" data-c="'+h[0]+'">'+kidsPicHtml(h[0],64)+'<span>'+h[1]+'</span></button>'; }).join('')+'</div>'+
       '<button class="kv2-go" id="kvgo">Bắt đầu tìm từ →</button></div></div></div>';
     $('#kvx').onclick=function(){ L.innerHTML=''; };
@@ -2894,11 +2894,11 @@ function kidsGameVocab(allCards, scene, onDone){
     while(order.length<10){ var sh=shuffle(base); if(order.length && sh.length>1 && sh[0]===order[order.length-1]) sh.push(sh.shift()); order=order.concat(sh); }
     order=order.slice(0,10);
     var startX=W/2, startY=portrait?370:210;
-    var step=0, hearts=3, px=startX, py=startY, tx=null, ty=null, t0=Date.now(), ended=false, raf=null, wrongLock=0, face=1, moving=false;
+    var step=0, hearts=10, destItem=null, px=startX, py=startY, tx=null, ty=null, t0=Date.now(), ended=false, raf=null, wrongLock=0, face=1, moving=false;
     var keys={u:0,d:0,l:0,r:0}, parts=[], clouds=[];
     for(var ci=0;ci<4;ci++) clouds.push({x:Math.random()*W, y:20+ci*22+Math.random()*20, s:0.25+Math.random()*0.35, r:16+Math.random()*12});
     var fmt=function(ms){ var s=Math.floor(ms/1000), m=Math.floor(s/60); s=s%60; return (m<10?'0':'')+m+':'+(s<10?'0':'')+s; };
-    function heartsHtml(){ var h=''; for(var i=0;i<3;i++) h+='<span class="'+(i<hearts?'':'off')+'">❤️</span>'; return h; }
+    function heartsHtml(){ return '<span>❤️</span> <b>'+hearts+'</b>'; }
     function dotsHtml(){ var h=''; for(var i=0;i<order.length;i++) h+='<i class="'+(i<step?'on':'')+'"></i>'; return h; }
     L.innerHTML='<div class="pfv kv2"><div class="kv2-wrap">'+
       '<div class="kv2-hud"><button class="kv2-x sm" id="kvx">✕</button><div class="kv2-hearts" id="kvhearts">'+heartsHtml()+'</div><div class="kv2-dots" id="kvdots">'+dotsHtml()+'</div><div class="kv2-time" id="kvtm">⏱ 00:00</div></div>'+
@@ -2925,6 +2925,9 @@ function kidsGameVocab(allCards, scene, onDone){
       var r=cv.getBoundingClientRect();
       tx=Math.max(28, Math.min(W-28, (e.clientX-r.left)*(W/r.width)));
       ty=Math.max(28, Math.min(H-28, (e.clientY-r.top)*(H/r.height)));
+      // nhớ hình con vừa chạm: trên đường chạy tới, đi ngang hình khác KHÔNG bị tính là nhầm
+      destItem=null; var best=48;
+      items.forEach(function(it){ if(it.found) return; var d=Math.hypot(tx-it.x, ty-it.y); if(d<best){ best=d; destItem=it; } });
     }
     var dragging=false;
     cv.addEventListener('pointerdown',function(e){ dragging=true; setDest(e); });
@@ -2949,12 +2952,15 @@ function kidsGameVocab(allCards, scene, onDone){
     function checkHit(){
       var now=Date.now();
       var target=items[order[step]];
+      // hình đã tìm thấy chỉ hiện lại khi nhân vật đã đi xa (không hiện ngay dưới chân rồi bị tính là nhầm)
+      items.forEach(function(it){ if(it.found && it.back && now>=it.back && Math.hypot(px-it.x, py-it.y)>75){ it.found=false; it.back=0; } });
       for(var i=0;i<items.length;i++){
         var it=items[i];
         if(it.found) continue;
         if(Math.hypot(px-it.x, py-it.y)<40){
+          if(it!==target && tx!=null && destItem && it!==destItem) continue;   // đang chạy tới hình khác → bỏ qua
           if(it===target){
-            it.found=true; playChime(true); (function(x){ setTimeout(function(){ x.found=false; }, 900); })(it);
+            it.found=true; it.back=now+900; destItem=null; playChime(true);
             burst(it.x,it.y,['#FDE047','#F472B6','#4ADE80','#38BDF8','#FFFFFF'],26);
             toast('⭐ Giỏi quá! Đúng là "'+it.w+'"!');
             step++;
@@ -2972,7 +2978,7 @@ function kidsGameVocab(allCards, scene, onDone){
             py=Math.max(30, Math.min(H-30, it.y+Math.sin(ang)*58));
             if(hearts<=0){
               cleanup();
-              modal('<h3>💔 Hết 3 trái tim rồi!</h3><p>Con chạm nhầm 3 lần mất rồi. Nghe kỹ 🔊 rồi chơi lại thật cẩn thận nha!</p>',[{label:'Chơi lại từ đầu ↻',value:true}]).then(function(){ start(); });
+              modal('<h3>💔 Hết 10 trái tim rồi!</h3><p>Con chạm nhầm 10 lần mất rồi. Nghe kỹ 🔊 rồi chơi lại thật cẩn thận nha!</p>',[{label:'Chơi lại từ đầu ↻',value:true}]).then(function(){ start(); });
               return;
             }
             toast('❌ Đây là "'+it.w+'"! Còn '+hearts+' trái tim ❤️');
@@ -3072,7 +3078,7 @@ function kidsGameVocab(allCards, scene, onDone){
       cleanup();
       var sec=Math.round((Date.now()-t0)/100)/10;
       $('#kvdots').innerHTML=dotsHtml();
-      modal('<h3>🎉 Thám tử giỏi quá!</h3><p>Con đã tìm đủ <b>'+order.length+'</b> lượt trong <b>'+sec.toFixed(1)+' giây</b> (còn '+hearts+' ❤️)!</p>',[{label:'Lưu kết quả & Tiếp tục →',value:true}]).then(function(){ L.innerHTML=''; if(window.COINS) COINS.award({game:'kids-detective', score:order.length, total:order.length, wrong:3-hearts}); if(onDone) onDone(sec); });
+      modal('<h3>🎉 Thám tử giỏi quá!</h3><p>Con đã tìm đủ <b>'+order.length+'</b> lượt trong <b>'+sec.toFixed(1)+' giây</b> (còn '+hearts+' ❤️)!</p>',[{label:'Lưu kết quả & Tiếp tục →',value:true}]).then(function(){ L.innerHTML=''; if(window.COINS) COINS.award({game:'kids-detective', score:order.length, total:order.length, wrong:10-hearts}); if(onDone) onDone(sec); });
     }
     $('#kvx').onclick=function(){ cleanup(); L.innerHTML=''; };
     updateTarget();
@@ -3994,17 +4000,17 @@ function updateProgress(){
 /* Trắc nghiệm – phiên bản Game "Vẹt Bay Trên Mây" cho Super Kids & Happy Kids */
 function mountKidsMcqGame(act,i,el){
   W.answers[i] = W.answers[i] || act.items.map(function(){ return null; });
-  var k=0, hearts=3, pts=0, n=act.items.length;
+  var k=0, hearts=10, pts=0, n=act.items.length;
   while(k<n && W.answers[i][k]!=null) k++;
   if(k>=n) k=0;
   function draw(){
     if(k>=n){
       el.innerHTML='<div class="card" style="text-align:center;background:linear-gradient(135deg,#EEFBF8,#FFF8EB);border-color:#7FD4C6"><div style="font-size:40px">🦜🎉</div><h3 style="margin:4px 0">Hoàn thành Vẹt Bay Trên Mây!</h3><p class="muted small">Con đã trả lời xong <b>'+n+'/'+n+'</b> câu · Điểm chơi game: <b>'+pts+'</b> 🏆</p><button class="btn sm plain" id="k3re">Chơi lại để đổi đáp án</button></div>';
-      $('#k3re',el).onclick=function(){ W.answers[i]=act.items.map(function(){ return null; }); k=0; hearts=3; pts=0; updateProgress(); draw(); };
+      $('#k3re',el).onclick=function(){ W.answers[i]=act.items.map(function(){ return null; }); k=0; hearts=10; pts=0; updateProgress(); draw(); };
       return;
     }
     var it=act.items[k];
-    el.innerHTML='<div class="sky3"><div class="sky3-hud"><span>🦜 Vẹt Bay Trên Mây · Câu '+(k+1)+'/'+n+'</span><span>'+('❤️'.repeat(Math.max(0,hearts))||'🤍')+' · 🏆 '+pts+'</span></div>'+
+    el.innerHTML='<div class="sky3"><div class="sky3-hud"><span>🦜 Vẹt Bay Trên Mây · Câu '+(k+1)+'/'+n+'</span><span>❤️ '+Math.max(0,hearts)+' · 🏆 '+pts+'</span></div>'+
       '<div class="sky3-q"><div class="qt rich">'+(k+1)+'. '+rich(it.q)+'</div></div>'+
       '<div class="sky3-lanes">'+it.options.map(function(o,j){
         return '<button type="button" class="sky3-gate'+(W.answers[i][k]===j?' ok':'')+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+rich(o)+'</button>';
