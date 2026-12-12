@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Nhà Bí Ẩn – Mystery House Hunt</title>
+<script src="../hannah-voice.js?v=1"></script>
+<script src="../word-pics.js?v=1"></script>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{margin:0;height:100%;overflow:hidden;background:#1b1f3b;font-family:"Baloo 2","Nunito","Segoe UI",system-ui,sans-serif;color:#fff;touch-action:none}
+#app{position:fixed;inset:0;display:flex;flex-direction:column}
+/* HUD */
+#hud{flex-shrink:0;display:flex;align-items:center;gap:8px;padding:6px 10px;background:linear-gradient(180deg,#2b2f63,#22264f);border-bottom:3px solid #11142e;z-index:5}
+.pill{display:flex;align-items:center;gap:4px;background:#11142e;border:2px solid #3d4390;border-radius:12px;padding:3px 10px;font-weight:900;font-size:clamp(13px,3.6vw,18px);white-space:nowrap}
+#hRoom{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+#hHearts .h{color:#ff4d6d}
+#bag{display:flex;gap:3px;align-items:center}
+#bag img{width:clamp(18px,5vw,28px);height:clamp(18px,5vw,28px);object-fit:contain;filter:drop-shadow(0 2px 0 #0006)}
+.ibtn{background:#ffcf33;color:#3a2600;border:0;border-bottom:4px solid #c98f00;border-radius:12px;font-weight:900;font-size:clamp(14px,3.8vw,18px);padding:4px 10px;cursor:pointer;font-family:inherit}
+.ibtn:active{transform:translateY(2px);border-bottom-width:2px}
+/* viewport + scene */
+#view{position:relative;flex:1;overflow:hidden;background:#0d1030}
+#scene{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+#bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;border-radius:0}
+.obj{position:absolute;transform:translate(-50%,-100%);cursor:pointer;transition:transform .15s}
+.obj img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 4px rgba(0,0,0,.35));pointer-events:none}
+.obj .card{width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(#fff8d6,#ffe08a);color:#5a3a00;border:4px solid #b9770e;border-radius:10px;font-weight:900;line-height:1.05;padding:4px;box-shadow:0 6px 0 #8a5a08,0 10px 12px rgba(0,0,0,.35);pointer-events:none;word-break:break-word}
+.obj .emo{width:100%;height:100%;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 6px 4px rgba(0,0,0,.35));pointer-events:none}
+.obj.bob{animation:bob 2.4s ease-in-out infinite}
+.obj.wrong{animation:shake .45s}
+.obj.got{transition:all .7s cubic-bezier(.5,-0.4,.6,1);opacity:0;pointer-events:none}
+@keyframes bob{0%,100%{margin-top:0}50%{margin-top:-6px}}
+@keyframes shake{0%,100%{margin-left:0}20%{margin-left:-10px}40%{margin-left:10px}60%{margin-left:-7px}80%{margin-left:7px}}
+.door{position:absolute;transform:translate(-50%,-100%);cursor:pointer}
+.door .dd{width:100%;height:100%;background:repeating-linear-gradient(90deg,#9b5a24 0 18%,#87491a 18% 20%);border:6px solid #5b3010;border-bottom:0;border-radius:6px 6px 0 0;position:relative;box-shadow:0 0 0 4px #ffd84a,0 0 30px 10px rgba(255,216,74,.0);transition:box-shadow .3s}
+.door .dd:before{content:"";position:absolute;left:12%;right:12%;top:10%;height:30%;border:4px solid #6e3a12;border-radius:4px}
+.door .dd:after{content:"";position:absolute;right:12%;top:55%;width:14%;aspect-ratio:1;background:#ffd84a;border-radius:50%;box-shadow:0 2px 0 #a47800}
+.door .lk{position:absolute;left:50%;top:-14%;transform:translateX(-50%);font-size:2.2em;filter:drop-shadow(0 3px 0 #0007)}
+.door.ready .dd{animation:glow 1.2s ease-in-out infinite}
+.door.open .dd{transform:perspective(400px) rotateY(-70deg);transform-origin:0 50%;transition:transform .8s}
+@keyframes glow{0%,100%{box-shadow:0 0 0 4px #ffd84a,0 0 18px 6px rgba(255,216,74,.5)}50%{box-shadow:0 0 0 6px #fff3a8,0 0 40px 16px rgba(255,216,74,.9)}}
+#hero{position:absolute;transform:translate(-50%,-100%);transition:left .9s ease-in-out;pointer-events:none;z-index:3}
+#hero img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 5px rgba(0,0,0,.4))}
+#hero.walk img{animation:hop .3s ease-in-out infinite}
+#hero.flip img{transform:scaleX(-1)}
+@keyframes hop{0%,100%{translate:0 0}50%{translate:0 -6%}}
+.spark{position:absolute;pointer-events:none;font-size:28px;animation:sp .9s ease-out forwards;z-index:6}
+@keyframes sp{0%{opacity:1;transform:translate(-50%,-50%) scale(.4)}100%{opacity:0;transform:translate(-50%,-160%) scale(1.6)}}
+/* pan buttons */
+.pan{position:absolute;top:50%;transform:translateY(-50%);z-index:4;width:44px;height:64px;border:0;border-radius:14px;background:rgba(17,20,46,.7);color:#fff;font-size:26px;font-weight:900;cursor:pointer;display:none}
+#panL{left:6px}#panR{right:6px}
+.canpan .pan{display:block}
+/* mission bar */
+#mbar{position:relative;flex-shrink:0;margin:6px auto max(8px,env(safe-area-inset-bottom));width:min(96%,760px);display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.96);color:#26205a;border:4px solid #26205a;border-radius:18px;padding:8px 10px;box-shadow:0 6px 0 #26205a;z-index:5}
+#mNum{flex-shrink:0;background:#7c3aed;color:#fff;border-radius:12px;padding:4px 9px;font-weight:900;font-size:clamp(13px,3.6vw,17px)}
+#mText{flex:1;font-weight:900;font-size:clamp(15px,4.2vw,23px);line-height:1.15}
+#mText small{display:block;font-weight:700;font-size:.68em;color:#6b6799}
+#mSay{flex-shrink:0;width:48px;height:48px;border-radius:50%;border:0;background:#22c55e;color:#fff;font-size:24px;border-bottom:4px solid #15803d;cursor:pointer}
+#toast{position:absolute;left:50%;top:14px;transform:translateX(-50%) translateY(-30px);opacity:0;background:#11142e;border:3px solid #ffcf33;border-radius:14px;padding:8px 14px;font-weight:900;font-size:clamp(14px,4vw,20px);transition:all .25s;z-index:8;max-width:92%;text-align:center}
+#toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+#toast.bad{border-color:#ff4d6d}
+/* overlays */
+.ov{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;background:rgba(10,12,35,.72);padding:14px}
+.ov.on{display:flex}
+.box{width:min(560px,100%);max-height:96%;overflow:auto;background:linear-gradient(#fffef6,#fff1c9);color:#3a2a00;border:5px solid #3a2a00;border-radius:22px;box-shadow:0 8px 0 #3a2a00;padding:16px;text-align:center}
+.box h2{margin:2px 0 8px;font-size:clamp(20px,5.6vw,30px);color:#7c3aed}
+.box p{margin:6px 0;font-weight:700;font-size:clamp(14px,4vw,18px)}
+.opts{display:flex;flex-direction:column;gap:9px;margin:12px 0 4px}
+.opt{display:flex;align-items:center;gap:8px;text-align:left;background:#fff;border:3px solid #3a2a00;border-bottom-width:6px;border-radius:14px;padding:10px 12px;font-weight:900;font-size:clamp(15px,4.3vw,20px);cursor:pointer;color:#26205a;font-family:inherit}
+.opt:active{transform:translateY(2px)}
+.opt.bad{background:#ffd5dc;border-color:#d1123f;animation:shake .45s}
+.opt.ok{background:#c8f7d4;border-color:#15803d}
+.opt .sp{margin-left:auto;font-size:20px}
+.opt img{width:56px;height:56px;object-fit:contain}
+.pics{flex-direction:row;justify-content:center;flex-wrap:wrap}
+.pics .opt{flex-direction:column;justify-content:center;width:30%;min-width:90px}
+.pics .opt img{width:72px;height:72px}
+.q{background:#26205a;color:#fff;border-radius:14px;padding:10px 12px;font-weight:900;font-size:clamp(16px,4.6vw,22px);display:flex;align-items:center;gap:8px;text-align:left}
+.q button{margin-left:auto;flex-shrink:0}
+#cover{background:#000 url(mystery/cover.jpg) center/cover no-repeat}
+#cover .box{background:rgba(255,254,246,.95)}
+.big{font-size:clamp(18px,5vw,26px);padding:10px 24px;margin-top:10px}
+.stars{font-size:44px;letter-spacing:4px}
+#roomCard{position:fixed;inset:0;z-index:15;display:none;align-items:center;justify-content:center;background:rgba(10,12,35,.55);pointer-events:none}
+#roomCard.on{display:flex}
+#roomCard div{background:#ffcf33;color:#3a2600;border:5px solid #3a2600;border-radius:20px;padding:14px 26px;font-weight:900;font-size:clamp(24px,7vw,40px);box-shadow:0 8px 0 #3a2600;animation:pop .5s}
+@keyframes pop{0%{transform:scale(.3)}70%{transform:scale(1.1)}100%{transform:scale(1)}}
+.conf{position:fixed;top:-20px;width:12px;height:12px;z-index:30;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="hud">
+    <div class="pill" id="hHearts"><span class="h">❤️</span><b id="hp">10</b></div>
+    <div class="pill" id="hStep">🔍 <b id="step">1</b>/10</div>
+    <div class="pill" id="hRoom">🏠</div>
+    <div id="bag"></div>
+  </div>
+  <div id="view">
+    <div id="scene"><img id="bg" alt=""><div id="hero"><img src="mystery/hero.png" alt=""></div></div>
+    <button class="pan" id="panL">◀</button><button class="pan" id="panR">▶</button>
+    <div id="toast"></div>
+  </div>
+  <div id="mbar"><span id="mNum">1</span><div id="mText">…</div><button id="mSay" title="Nghe lại">🔊</button></div>
+</div>
+<div class="ov on" id="cover"><div class="box">
+  <h2>🔍 Nhà Bí Ẩn<br><small style="font-size:.6em;color:#b45309">Mystery House Hunt</small></h2>
+  <p id="cvTopic">Đang tải bài học…</p>
+  <p>Đi qua <b>4 căn phòng</b>, tìm đúng đồ vật và mở khóa cửa bằng câu trả lời đúng.</p>
+  <p>Con có <b>10 trái tim ❤️</b>. Chạm sai sẽ mất 1 tim.<br>Đúng hết 10/10 = <b>+1 🪙 xu</b>!</p>
+  <button class="ibtn big" id="btnStart" disabled>▶ Bắt đầu</button>
+</div></div>
+<div class="ov" id="lockOv"><div class="box" id="lockBox"></div></div>
+<div class="ov" id="endOv"><div class="box" id="endBox"></div></div>
+<div id="roomCard"><div id="roomCardT"></div></div>
+<script>
+(function(){
+'use strict';
+var $=function(id){ return document.getElementById(id); };
+function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function norm(s){ return String(s||'').toLowerCase().replace(/[^a-z ]/g,' ').replace(/\s+/g,' ').trim(); }
+
+/* ---------- âm thanh ---------- */
+var AC=null;
+function tone(seq){ try{ AC=AC||new (window.AudioContext||window.webkitAudioContext)(); seq.forEach(function(n,i){ var o=AC.createOscillator(), g=AC.createGain(); o.type=n[2]||'square'; o.frequency.value=n[0]; o.connect(g); g.connect(AC.destination); var t=AC.currentTime+i*0.09; g.gain.setValueAtTime(0.08,t); g.gain.exponentialRampToValueAtTime(0.001,t+(n[1]||0.15)); o.start(t); o.stop(t+(n[1]||0.15)+0.02); }); }catch(e){} }
+var sfx={ ok:function(){ tone([[660],[880],[1320,0.25]]); }, bad:function(){ tone([[220,0.2,'sawtooth'],[160,0.3,'sawtooth']]); }, door:function(){ tone([[392],[523],[659],[784,0.3]]); }, win:function(){ tone([[523],[659],[784],[1047],[784],[1047,0.5]]); } };
+var VOICE=null;
+function pickVoice(){ try{ var vs=speechSynthesis.getVoices(); VOICE=vs.filter(function(v){ return /^en(-|_)(US|GB)/i.test(v.lang) && /female|samantha|google us|zira|jenny|aria/i.test(v.name); })[0] || vs.filter(function(v){ return /^en/i.test(v.lang); })[0] || null; }catch(e){} }
+try{ speechSynthesis.onvoiceschanged=pickVoice; pickVoice(); }catch(e){}
+function say(t, rate){ if(!t) return; try{ speechSynthesis.cancel(); var u=new SpeechSynthesisUtterance(String(t).replace(/…|_{2,}/g,' ')); u.lang='en-US'; if(VOICE && !window.HVOICE) u.voice=VOICE; u.rate=rate||0.85; speechSynthesis.speak(u); }catch(e){} }
+
+/* ---------- kho hình ---------- */
+var IMG='mystery/';
+var OBJ={ towel:'towel', comb:'comb', toothbrush:'toothbrush', soap:'soap', clothes:'clothes', 't shirt':'clothes', tshirt:'clothes', shirt:'clothes',
+  'school bag':'schoolbag', schoolbag:'schoolbag', backpack:'schoolbag', bag:'schoolbag', mug:'mug', cup:'mug', milk:'milk', moon:'moon', map:'map',
+  mouse:'mouse', robot:'robot', duck:'duck', 'rubber duck':'duck', ball:'ball', apple:'apple', shoe:'shoe', shoes:'shoe', sneaker:'shoe', sneakers:'shoe' };
+var FILLERS=['duck','ball','apple','shoe','robot','map','mouse','soap','mug','moon','milk','towel','comb','toothbrush','clothes','schoolbag'];
+var OBJ_WORD={ towel:'towel', comb:'comb', toothbrush:'toothbrush', soap:'soap', clothes:'clothes', schoolbag:'school bag', mug:'mug', milk:'milk', moon:'moon', map:'map', mouse:'mouse', robot:'robot', duck:'duck', ball:'ball', apple:'apple', shoe:'shoe' };
+// cụm hoạt động → đồ vật cần dùng (Daily routines)
+var ROUTINE={ 'wash my face':['towel','I want to wash my face. What do I need?'], 'wash your face':['towel','I want to wash my face. What do I need?'],
+  'comb my hair':['comb','I want to comb my hair. What do I need?'], 'comb your hair':['comb','I want to comb my hair. What do I need?'],
+  'brush my teeth':['toothbrush','I want to brush my teeth. What do I need?'], 'brush your teeth':['toothbrush','I want to brush my teeth. What do I need?'],
+  'get dressed':['clothes','I want to get dressed. What do I need?'], 'go to school':['schoolbag','I want to go to school. What do I need?'],
+  'take a bath':['soap','I want to take a bath. What do I need?'], 'take a shower':['soap','I want to take a shower. What do I need?'],
+  'have breakfast':['milk','I want to have breakfast. What can I drink?'], 'eat breakfast':['milk','I want to eat breakfast. What can I drink?'] };
+
+/* ---------- 4 phòng: vị trí đặt đồ (x%, đáy y%) ---------- */
+var ROOMS=[
+  { id:'bath', name:'🛁 Bathroom', vi:'Phòng tắm', bg:'bath.jpg', slots:[[17,51.5],[40,46.5],[55,46.5],[37,58],[58,58],[81,54.5],[28,89],[52,92],[72,95]], door:[93,97], floor:97 },
+  { id:'bed', name:'🛏️ Bedroom', vi:'Phòng ngủ', bg:'bed.jpg', slots:[[13,51],[30,47],[47,30],[58,40],[88,53],[50,79],[22,92],[70,92],[39,95]], door:[78,64], floor:98, sky:[47,30] },
+  { id:'kitchen', name:'🍳 Kitchen', vi:'Nhà bếp', bg:'kitchen.jpg', slots:[[14,62],[34,61],[44,52.5],[61,53],[74,53],[88,90],[60,90],[40,96],[20,96]], door:[96,96], floor:98 },
+  { id:'yard', name:'🚌 Front yard', vi:'Sân trước nhà', bg:'yard.jpg', slots:[[16,74],[33,69],[47,84],[58,73],[30,93],[52,97],[73,95],[88,93]], door:null, floor:99 }
+];
+
+/* ---------- dữ liệu bài học ---------- */
+var LESSON={ topic:'', words:[], grammar:[], hideText:false, level:'', track:'', m:0, s:0 };
+var DEMO={ topicName:'Happy Kids 4.2 · Daily Routines', track:'happykids', m:4, s:2, level:'happykids',
+  words:[{w:'wash my face',vi:'rửa mặt'},{w:'comb my hair',vi:'chải tóc'},{w:'brush my teeth',vi:'đánh răng'},{w:'get dressed',vi:'mặc quần áo'},{w:'go to school',vi:'đi học'}] };
+var LP=null;
+function loadLP(){ if(LP) return Promise.resolve(LP); return fetch('../lp_data.json?v=6').then(function(r){ return r.ok?r.json():null; }).then(function(j){ LP=j; return j; }).catch(function(){ return null; }); }
+function lpSession(track,m,s){ if(!LP||!LP[track]) return ''; var mo=LP[track].filter(function(x){ return +x.m===+m; })[0]; return (mo&&mo.s)?String(mo.s[s]||mo.s[String(s)]||''):''; }
+// "Q2: What's ...? Why? → My favorite day is ... / ..." hoặc "Questions and Answers: How tall are you? I'm ___ meters tall"
+function parseQA(txt){
+  var out=[]; String(txt||'').split('\n').forEach(function(line){
+    line=line.trim(); if(!line || /https?:|^link/i.test(line)) return;
+    line=line.replace(/^P1\.\s*/i,'').replace(/^(questions?\s*(and|&)\s*answers?|QA)\s*:?\s*/i,'').replace(/^Q\d+\s*:\s*/i,'');
+    var q='', a='';
+    if(line.indexOf('→')>=0){ var p=line.split('→'); q=p[0].trim(); a=p.slice(1).join(' ').trim(); }
+    else { var k=line.lastIndexOf('?'); if(k<0) return; q=line.slice(0,k+1).trim(); a=line.slice(k+1).trim(); }
+    if(!/\?/.test(q) || !a) return;
+    var parts=a.split('/'); a=parts[0].trim();
+    if(!/\b(because|and|but|so)\b/i.test(a)) for(var pi=1;pi<parts.length;pi++){ var mm=parts[pi].match(/\b(because|and|but|so)\b.*$/i); if(mm){ a=a+' '+mm[0].trim(); break; } }
+    a=a.replace(/_{2,}/g,'…').replace(/\s*\(.*?\)\s*/g,' ').replace(/[,;:]\s*$/,'').trim();
+    if(a.length<3 || a.length>90 || q.length>90 || /[+=]/.test(a)) return;
+    if(!/[.!?…]$/.test(a)) a+='.';
+    out.push({q:q.replace(/\s+/g,' '), a:a.charAt(0).toUpperCase()+a.slice(1)});
+  });
+  return out;
+}
+function soundOf(txt){ var m=String(txt||'').match(/new sound\s*\/\s*([a-z])\s*\//i); return m?m[1].toLowerCase():''; }
+
+/* ---------- hình cho 1 từ ---------- */
+function picFor(word, vi, e){
+  var n=norm(word);
+  if(ROUTINE[n]) return { kind:'img', src:IMG+'o_'+ROUTINE[n][0]+'.png', obj:ROUTINE[n][0] };
+  if(OBJ[n]) return { kind:'img', src:IMG+'o_'+OBJ[n]+'.png', obj:OBJ[n] };
+  try{ if(window.HPICS){ var em=HPICS.emoji(word, vi, e); var u=em?HPICS.url(em):''; if(u) return { kind:'img', src:u }; if(em) return { kind:'emo', emo:em }; } }catch(_){}
+  return { kind:'card' };
+}
+function isKids(){ return /kids/i.test(LESSON.level+' '+LESSON.track) || LESSON.hideText; }
+
+/* ---------- tạo 10 nhiệm vụ ---------- */
+var MISSIONS=[], ROOMPLAN=[];
+function buildGame(){
+  var words=LESSON.words.slice(0,12);
+  var pool=shuffle(words);
+  while(pool.length<7){ var more=shuffle(words); if(more[0]===pool[pool.length-1]) more.push(more.shift()); pool=pool.concat(more); }
+  var finds=pool.slice(0,7).map(function(w){ return mkFind(w); });
+  // "go to school" (cặp sách) để dành cho sân trước nhà, cạnh xe buýt
+  var gi=finds.findIndex(function(f){ return f.obj==='schoolbag'; });
+  if(gi>=0 && gi!==6){ var t=finds[6]; finds[6]=finds[gi]; finds[gi]=t; }
+  // âm phonics: thay 2 nhiệm vụ tìm bằng "tìm đồ bắt đầu bằng âm /x/"
+  var snd=LESSON.sound;
+  if(snd){
+    var cands=shuffle(FILLERS.filter(function(o){ return OBJ_WORD[o].charAt(0)===snd && !(snd==='s'&&o==='shoe') && !(snd==='t'&&o==='toothbrush'&&false); }));
+    var used=finds.map(function(f){ return f.obj; });
+    cands=cands.filter(function(o){ return used.indexOf(o)<0; });
+    // ưu tiên thay vào chỗ từ bị lặp lại để không mất từ nào của bài
+    var cnt={}; finds.forEach(function(f){ cnt[f.word]=(cnt[f.word]||0)+1; });
+    var poss=[3,5,1,4,2,0].filter(function(p){ if(finds[p].obj==='schoolbag'&&p===6) return false; if(cnt[finds[p].word]>1){ cnt[finds[p].word]--; return true; } return false; });
+    [3,5].forEach(function(p){ if(poss.length<2 && poss.indexOf(p)<0 && finds[p].obj!=='schoolbag') poss.push(p); });
+    poss=poss.slice(0,2).sort(function(a,b){ return a-b; });
+    poss.forEach(function(pos,i){ if(cands[i]) finds[pos]={ type:'find', phon:snd, obj:cands[i], word:OBJ_WORD[cands[i]], pic:{kind:'img',src:IMG+'o_'+cands[i]+'.png',obj:cands[i]},
+      text:'Find something that starts with /'+snd+'/ !', sub:'Tìm đồ vật có âm đầu /'+snd+'/', speak:'Find something that starts with '+snd+'. '+snd+snd+snd+'.' }; });
+  }
+  var doors=buildDoors();
+  // R1: f f D | R2: f f D | R3: f f D | R4: f
+  MISSIONS=[finds[0],finds[1],doors[0],finds[2],finds[3],doors[1],finds[4],finds[5],doors[2],finds[6]];
+  ROOMPLAN=[[0,1,2],[3,4,5],[6,7,8],[9]];
+}
+function mkFind(w){
+  var word=String(w.w||'').trim(), n=norm(word), pic=picFor(word, w.vi, w.e);
+  var m={ type:'find', word:word, vi:w.vi||'', pic:pic, obj:pic.obj||null };
+  if(ROUTINE[n]){ m.text=ROUTINE[n][1]; m.sub='"'+word+'" – con cần đồ vật nào?'; m.speak=ROUTINE[n][1]; m.routine=true; }
+  else if(isKids()){ m.text=LESSON.hideText?'Listen and find! 🔊':'Find: '+word; m.sub=LESSON.hideText?'Nghe và tìm đồ vật':'Tìm '+(w.vi?('“'+w.vi+'”'):'đồ vật này'); m.speak='Find the '+word+'.'; }
+  else { m.text=w.vi?('Tìm từ: “'+w.vi+'”'):'Listen and find! 🔊'; m.sub='Nghe và tìm đúng từ tiếng Anh'; m.speak=word; }
+  return m;
+}
+function buildDoors(){
+  var out=[];
+  (LESSON.grammar||[]).forEach(function(g){ if(out.length<3 && g.opts && g.opts.length>=2) out.push({ type:'door', q:g.q, say:g.say||'', opts:g.opts.slice(0,3), a:g.a }); });
+  var qa=LESSON.qa||[], other=LESSON.qaOther||[];
+  qa.forEach(function(p){
+    if(out.length>=3) return;
+    var wrong=shuffle(other.filter(function(o){ return norm(o.a)!==norm(p.a) && norm(o.q)!==norm(p.q); }).map(function(o){ return o.a; }));
+    var uniq=[]; wrong.forEach(function(x){ if(uniq.indexOf(x)<0 && uniq.length<2) uniq.push(x); });
+    if(uniq.length<2) return;
+    var opts=shuffle([p.a].concat(uniq));
+    out.push({ type:'door', q:p.q, say:p.q, opts:opts, a:opts.indexOf(p.a), qa:true });
+  });
+  // câu có "because" → điền từ nối
+  qa.forEach(function(p){
+    if(out.length>=3) return;
+    var m=p.a.match(/^(.*?)\s(because|and|but|so)\s(.*)$/i); if(!m) return;
+    var word=m[2].toLowerCase(), opts=shuffle(['because','and','but','so'].filter(function(x){ return x!==word; })).slice(0,2).concat([word]);
+    opts=shuffle(opts);
+    out.push({ type:'door', q:m[1]+' ___ '+m[3], say:p.a, opts:opts, a:opts.indexOf(word), gap:true });
+  });
+  // dự phòng: nghe từ → chọn hình/từ đúng
+  var pool=shuffle(LESSON.words);
+  var i=0;
+  while(out.length<3 && LESSON.words.length>=2){
+    var t=pool[i%pool.length]; i++;
+    var ds=shuffle(LESSON.words.filter(function(x){ return x!==t; })).slice(0,2);
+    var opts=shuffle([t].concat(ds));
+    out.push({ type:'door', listen:true, q:'Listen! Which one is it? 🔊', say:t.w, opts:opts.map(function(x){ return x.w; }), a:opts.indexOf(t), words:opts });
+    if(i>20) break;
+  }
+  return shuffle(out.slice(0,3)).sort(function(a,b){ return (a.listen?1:0)-(b.listen?1:0); });
+}
+
+/* ---------- trạng thái ---------- */
+var st={ hp:10, step:0, room:-1, t0:0, wrong:0, done:false };
+var scene=$('scene'), view=$('view'), hero=$('hero');
+var SC={ w:1600, h:900, s:1, x:0, minX:0 };
+
+function layout(){
+  var vw=view.clientWidth, vh=view.clientHeight;
+  var s=vh/900;
+  var maxW=vw*3.4;
+  if(1600*s>maxW) s=maxW/1600;
+  if(1600*s<vw){ s=Math.min(vw/1600, vh/900); }
+  SC.s=s; SC.w=1600*s; SC.h=900*s;
+  scene.style.width='1600px'; scene.style.height='900px';
+  SC.minX=Math.min(0, vw-SC.w);
+  var y=Math.max(0,(vh-SC.h)/2);
+  SC.y=y;
+  if(SC.minX<0) view.classList.add('canpan'); else view.classList.remove('canpan');
+  if(SC.minX===0) SC.x=(vw-SC.w)/2; else SC.x=Math.max(SC.minX, Math.min(0, SC.x));
+  applyPan();
+}
+function applyPan(){ scene.style.transform='translate('+SC.x+'px,'+SC.y+'px) scale('+SC.s+')'; }
+function panTo(x){ if(SC.minX<0){ SC.x=Math.max(SC.minX, Math.min(0, x)); scene.style.transition='transform .35s'; applyPan(); setTimeout(function(){ scene.style.transition=''; },380); } }
+window.addEventListener('resize', layout);
+// kéo để xem cả phòng
+(function(){
+  var down=false, sx=0, ox=0, moved=0;
+  view.addEventListener('pointerdown', function(e){ if(SC.minX>=0) return; down=true; sx=e.clientX; ox=SC.x; moved=0; });
+  window.addEventListener('pointermove', function(e){ if(!down) return; var dx=e.clientX-sx; moved=Math.max(moved,Math.abs(dx)); SC.x=Math.max(SC.minX, Math.min(0, ox+dx)); applyPan(); });
+  window.addEventListener('pointerup', function(){ down=false; setTimeout(function(){ moved=0; },0); });
+  view.addEventListener('click', function(e){ if(moved>10){ e.stopPropagation(); e.preventDefault(); } }, true);
+  $('panL').onclick=function(e){ e.stopPropagation(); panTo(SC.x+view.clientWidth*0.6); };
+  $('panR').onclick=function(e){ e.stopPropagation(); panTo(SC.x-view.clientWidth*0.6); };
+})();
+
+function toast(t, bad){ var el=$('toast'); el.innerHTML=t; el.className='on'+(bad?' bad':''); clearTimeout(toast._t); toast._t=setTimeout(function(){ el.className=''; },1800); }
+function sparkle(x,y,ch){ var s=document.createElement('div'); s.className='spark'; s.textContent=ch||'✨'; s.style.left=x+'px'; s.style.top=y+'px'; scene.appendChild(s); setTimeout(function(){ s.remove(); },950); }
+function hud(){ $('hp').textContent=st.hp; $('step').textContent=Math.min(10,st.step+1); }
+
+function objHtml(pic, word, size){
+  if(pic.kind==='img') return '<img src="'+esc(pic.src)+'" alt="" onerror="this.parentNode.innerHTML=\'<div class=card style=font-size:'+Math.round(size*0.2)+'px>'+esc(word).replace(/'/g,'')+'</div>\'">';
+  if(pic.kind==='emo') return '<div class="emo" style="font-size:'+Math.round(size*0.8)+'px">'+pic.emo+'</div>';
+  return '<div class="card" style="font-size:'+Math.max(18,Math.round(size*(word.length>10?0.17:0.24)))+'px">'+esc(word)+'</div>';
+}
+
+function enterRoom(r){
+  st.room=r; var R=ROOMS[r];
+  scene.querySelectorAll('.obj,.door').forEach(function(n){ n.remove(); });
+  $('bg').src=IMG+R.bg;
+  $('hRoom').textContent=R.name;
+  var ids=ROOMPLAN[r], finds=ids.map(function(i){ return MISSIONS[i]; }).filter(function(m){ return m.type==='find'; });
+  // đồ vật trong phòng: đồ cần tìm + đồ gây nhiễu
+  var items=finds.map(function(m){ return { word:m.word, pic:m.pic, obj:m.obj, target:m }; });
+  var phon=finds.filter(function(m){ return m.phon; }).map(function(m){ return m.phon; });
+  var taken=items.map(function(it){ return norm(it.word); });
+  function okExtra(word, obj){ var w=norm(word); if(taken.indexOf(w)>=0) return false; if(obj && items.some(function(it){ return it.obj===obj; })) return false; for(var k=0;k<phon.length;k++){ if(w.charAt(0)===phon[k]) return false; } return true; }
+  var nSlots=R.slots.length, want=Math.min(nSlots, finds.length+4);
+  // ưu tiên từ khác của bài để con phân biệt
+  shuffle(LESSON.words).forEach(function(w){ if(items.length>=want-1) return; var p=picFor(w.w,w.vi,w.e); if(okExtra(w.w,p.obj)){ items.push({word:w.w,pic:p,obj:p.obj}); taken.push(norm(w.w)); } });
+  shuffle(FILLERS).forEach(function(o){ if(items.length>=want) return; if(okExtra(OBJ_WORD[o],o) && !(r===1&&o==='moon'&&false)){ items.push({word:OBJ_WORD[o],pic:{kind:'img',src:IMG+'o_'+o+'.png',obj:o},obj:o}); taken.push(o); } });
+  var slots=shuffle(R.slots.map(function(s,i){ return i; }));
+  // mặt trăng đặt ngoài cửa sổ phòng ngủ
+  items.forEach(function(it,k){
+    var si=slots[k]; var sl=R.slots[si];
+    if(it.obj==='moon' && R.sky){ var j=R.slots.findIndex(function(s){ return s===R.sky; }); var kk=slots.indexOf(j); if(kk>=0){ slots[kk]=si; slots[k]=j; sl=R.sky; } }
+    var size=it.pic.kind==='card'?150:(it.obj==='moon'&&sl===R.sky?110:125);
+    var el=document.createElement('div'); el.className='obj bob'; el.style.left=sl[0]+'%'; el.style.top=sl[1]+'%';
+    el.style.width=(it.pic.kind==='card'?190:size)+'px'; el.style.height=size+'px'; el.style.animationDelay=(-Math.random()*2.4)+'s';
+    el.innerHTML=objHtml(it.pic, it.word, size);
+    el._it=it; el.onclick=function(ev){ ev.stopPropagation(); tapObj(el); };
+    scene.appendChild(el);
+  });
+  if(R.door){
+    var d=document.createElement('div'); d.className='door'; d.id='door'; d.style.left=R.door[0]+'%'; d.style.top=R.door[1]+'%'; d.style.width='120px'; d.style.height='210px';
+    d.innerHTML='<div class="dd"></div><div class="lk">🔒</div>'; d.onclick=function(ev){ ev.stopPropagation(); tapDoor(); };
+    scene.appendChild(d);
+  }
+  hero.style.transition='none'; hero.style.left='8%'; hero.style.top=R.floor+'%'; hero.style.width='150px'; hero.style.height='220px'; void hero.offsetWidth; hero.style.transition='';
+  SC.x=0; layout();
+  var rc=$('roomCard'); $('roomCardT').innerHTML=R.name+'<div style="font-size:.5em;border:0;box-shadow:none;padding:0;background:none;animation:none">'+R.vi+'</div>'; rc.classList.add('on'); setTimeout(function(){ rc.classList.remove('on'); },1300);
+  setTimeout(showMission, 900);
+}
+function cur(){ return MISSIONS[st.step]; }
+function showMission(){
+  var m=cur(); if(!m) return; hud();
+  $('mNum').textContent=(st.step+1)+'/10';
+  if(m.type==='find'){ $('mText').innerHTML=esc(m.text)+(m.sub?'<small>'+esc(m.sub)+'</small>':''); say(m.speak); }
+  else { $('mText').innerHTML='🔒 Mở khóa cửa!<small>Chạm vào cánh cửa đang sáng để trả lời câu hỏi</small>'; var d=$('door'); if(d){ d.classList.add('ready'); var dx=parseFloat(d.style.left)/100*1600*SC.s; if(SC.minX<0) panTo(view.clientWidth/2-dx); } say('Open the door!'); }
+}
+$('mSay').onclick=function(){ var m=cur(); if(!m) return; if(m.type==='find') say(m.speak); else if($('lockOv').classList.contains('on')) say(m.say||m.q); else say('Open the door!'); };
+
+function walkTo(el, cb){
+  var x=parseFloat(el.style.left); var hx=parseFloat(hero.style.left)||8;
+  hero.classList.toggle('flip', x<hx); hero.classList.add('walk');
+  hero.style.left=Math.max(5,Math.min(95,x+(x<hx?6:-6)))+'%';
+  setTimeout(function(){ hero.classList.remove('walk'); if(cb) cb(); }, 900);
+}
+var busy=false;
+function lose(msg){
+  st.hp--; st.wrong++; hud(); sfx.bad(); toast(msg,true);
+  var hh=$('hHearts'); hh.style.animation='none'; void hh.offsetWidth; hh.style.animation='shake .45s';
+  if(st.hp<=0){ setTimeout(gameOver,700); return true; }
+  return false;
+}
+function tapObj(el){
+  if(busy || st.done) return;
+  var m=cur(), it=el._it;
+  if(!m || m.type!=='find'){ if(m&&m.type==='door'){ toast('🚪 Chạm vào cánh cửa đang sáng nhé!'); } return; }
+  if(it.target===m){
+    busy=true; sfx.ok(); say(m.routine? (m.word+'! A '+(OBJ_WORD[it.obj]||it.word)+'!') : (m.phon? OBJ_WORD[it.obj]+'. '+m.phon+m.phon+', '+OBJ_WORD[it.obj]+'!' : it.word+'!'), 0.9);
+    walkTo(el, function(){
+      var r=el.getBoundingClientRect(); sparkle(parseFloat(el.style.left)/100*1600, parseFloat(el.style.top)/100*900-60,'⭐');
+      el.classList.remove('bob'); el.classList.add('got'); el.style.top='-20%'; el.style.left=(parseFloat(el.style.left))+'%';
+      var b=document.createElement('img'); if(it.pic.kind==='img'){ b.src=it.pic.src; $('bag').appendChild(b); while($('bag').children.length>5) $('bag').removeChild($('bag').firstChild); }
+      setTimeout(function(){ el.remove(); busy=false; next(); }, 700);
+    });
+  } else {
+    el.classList.remove('wrong'); void el.offsetWidth; el.classList.add('wrong');
+    var nm=it.pic.kind==='card'?it.word:(OBJ_WORD[it.obj]||it.word);
+    say(nm, 0.9);
+    lose('❌ Đây là <b>'+esc(nm)+'</b>. Thử lại nhé! (−1 ❤️)');
+  }
+}
+function tapDoor(){
+  if(busy || st.done) return;
+  var m=cur();
+  if(!m || m.type!=='door'){ toast('🔍 Tìm đồ vật trước đã nhé!'); return; }
+  openLock(m);
+}
+function openLock(m){
+  var box=$('lockBox');
+  var hasPics=m.listen && m.words && m.words.every(function(w){ return picFor(w.w,w.vi,w.e).kind!=='card'; }) && isKids();
+  var qtxt=(m.listen && !isKids())?'Listen! Which word is it? 🔊':m.q;
+  box.innerHTML='<h2>🔒 Mở khóa cửa</h2><div class="q"><span>'+esc(qtxt)+'</span><button class="ibtn" id="qSay">🔊</button></div>'+
+    '<div class="opts'+(hasPics?' pics':'')+'">'+m.opts.map(function(o,i){
+      var inner=hasPics? (function(){ var p=picFor(m.words[i].w,m.words[i].vi,m.words[i].e); return p.kind==='img'?'<img src="'+esc(p.src)+'" alt="">':'<span style="font-size:56px">'+p.emo+'</span>'; })()+(LESSON.hideText?'':'<span>'+esc(o)+'</span>') : '<span>'+esc(o)+'</span><span class="sp" data-say="'+i+'">🔊</span>';
+      return '<button class="opt" data-i="'+i+'">'+inner+'</button>'; }).join('')+'</div>';
+  $('lockOv').classList.add('on');
+  var speakQ=function(){ say(m.listen? m.say : (m.say||m.q)); };
+  setTimeout(speakQ, 250);
+  $('qSay').onclick=speakQ;
+  box.querySelectorAll('.opt').forEach(function(b){
+    b.onclick=function(ev){
+      var i=+b.dataset.i;
+      if(ev.target && ev.target.dataset && ev.target.dataset.say!=null){ say(m.opts[+ev.target.dataset.say]); return; }
+      if(b.classList.contains('bad') || busy) return;
+      if(i===m.a){
+        busy=true; b.classList.add('ok'); sfx.door(); say(m.gap? m.say : m.opts[i]);
+        setTimeout(function(){ $('lockOv').classList.remove('on'); var d=$('door'); if(d){ d.classList.remove('ready'); d.classList.add('open'); d.querySelector('.lk').textContent='🔓'; walkTo(d); }
+          setTimeout(function(){ busy=false; next(); }, 1300); }, 900);
+      } else {
+        b.classList.add('bad');
+        if(lose('❌ Chưa đúng rồi! (−1 ❤️)')) $('lockOv').classList.remove('on');
+      }
+    };
+  });
+}
+function next(){
+  st.step++;
+  if(st.step>=MISSIONS.length){ win(); return; }
+  var r=ROOMPLAN.findIndex(function(ids){ return ids.indexOf(st.step)>=0; });
+  if(r!==st.room) enterRoom(r); else showMission();
+}
+function confetti(){ var cs=['#ff4d6d','#ffcf33','#22c55e','#3b82f6','#a855f7']; for(var i=0;i<70;i++){ var c=document.createElement('div'); c.className='conf'; c.style.left=Math.random()*100+'vw'; c.style.background=cs[i%5]; c.style.animationDuration=(1.6+Math.random()*1.8)+'s'; c.style.animationDelay=(Math.random()*0.6)+'s'; document.body.appendChild(c); (function(c){ setTimeout(function(){ c.remove(); },4200); })(c); } }
+function report(){
+  if(report.sent) return; report.sent=true;
+  var sec=Math.round((Date.now()-st.t0)/100)/10;
+  try{ window.parent.postMessage({ type:'HANNAH_GAME_DONE', game:'mystery-house', sec:sec, score:10, total:10, wrong:st.wrong, players:1, hearts:st.hp }, '*'); }catch(e){}
+}
+function win(){
+  st.done=true; sfx.win(); confetti(); say('Great job! You solved the mystery!');
+  var sec=Math.round((Date.now()-st.t0)/1000);
+  var stars=st.wrong===0?3:(st.hp>=7?2:1);
+  $('endBox').innerHTML='<h2>🎉 Giải mã thành công!</h2><div class="stars">'+'⭐'.repeat(stars)+'<span style="opacity:.25">'+'⭐'.repeat(3-stars)+'</span></div>'+
+    '<p>Con hoàn thành <b>10/10</b> nhiệm vụ trong <b>'+sec+' giây</b>, còn <b>'+st.hp+' ❤️</b>.</p>'+
+    (st.wrong===0?'<p style="color:#15803d">Không sai lần nào – con được <b>+1 🪙 xu</b>!</p>':'<p>Sai '+st.wrong+' lần. Chơi lại và đúng hết 10/10 để nhận <b>🪙 xu</b> nhé!</p>')+
+    '<button class="ibtn big" id="btnDone">✔ Xong</button> <button class="ibtn big" id="btnAgain" style="background:#a5f3c4;border-bottom-color:#16a34a">↻ Chơi lại</button>';
+  $('endOv').classList.add('on');
+  report();
+  $('btnDone').onclick=function(){ try{ window.parent.postMessage({ type:'HANNAH_GAME_EXIT', game:'mystery-house' }, '*'); }catch(e){} };
+  $('btnAgain').onclick=restart;
+}
+function gameOver(){
+  st.done=true;
+  $('endBox').innerHTML='<h2>💔 Hết 10 trái tim rồi!</h2><p>Con đã làm được <b>'+st.step+'/10</b> nhiệm vụ.</p><p>Đừng lo – chơi lại để giải mã ngôi nhà nhé!</p><button class="ibtn big" id="btnAgain">↻ Chơi lại</button>';
+  $('endOv').classList.add('on'); $('lockOv').classList.remove('on');
+  $('btnAgain').onclick=restart;
+}
+function restart(){
+  $('endOv').classList.remove('on'); $('bag').innerHTML='';
+  report.sent=false;
+  buildGame(); st={ hp:10, step:0, room:-1, t0:Date.now(), wrong:0, done:false }; hud(); enterRoom(0);
+}
+
+/* ---------- nhận bài học ---------- */
+var started=false;
+function ready(data){
+  if(started) return; started=true;
+  data=data||DEMO;
+  LESSON.topic=data.topicName||'';
+  LESSON.words=(data.words||[]).map(function(w){ return typeof w==='string'?{w:w}:{w:String(w.w||w.en||'').trim(), vi:w.vi||'', e:w.e||''}; }).filter(function(w){ return w.w && w.w.length<=40; });
+  var seen={}; LESSON.words=LESSON.words.filter(function(w){ var k=norm(w.w); if(!k||seen[k]) return false; seen[k]=1; return true; });
+  LESSON.grammar=(data.grammar||[]).filter(function(g){ return g && g.q && g.opts && typeof g.a==='number'; });
+  LESSON.hideText=!!data.hideText; LESSON.level=String(data.level||''); LESSON.track=String(data.track||''); LESSON.m=+data.m||0; LESSON.s=+data.s||0;
+  if(LESSON.words.length<2) LESSON.words=DEMO.words.slice();
+  $('cvTopic').innerHTML='📚 <b>'+esc(LESSON.topic||'Bài học hôm nay')+'</b><br><small>'+LESSON.words.slice(0,6).map(function(w){ return esc(w.w); }).join(' · ')+'</small>';
+  var p=(LESSON.track&&LESSON.m)? loadLP() : Promise.resolve(null);
+  p.then(function(){
+    if(LP && LESSON.track && LESSON.m){
+      var t=lpSession(LESSON.track,LESSON.m,LESSON.s||1);
+      LESSON.sound=soundOf(t);
+      var qa=parseQA(t);
+      for(var k=1;k<=2 && qa.length<2;k++){ var s2=(LESSON.s||1)-k; if(s2>=1) parseQA(lpSession(LESSON.track,LESSON.m,s2)).forEach(function(x){ qa.push(x); }); }
+      var other=[]; (LP[LESSON.track]||[]).forEach(function(mo){ Object.keys(mo.s||{}).forEach(function(k){ parseQA(mo.s[k]).forEach(function(x){ other.push(x); }); }); });
+      LESSON.qa=qa; LESSON.qaOther=other;
+    }
+    buildGame();
+    var b=$('btnStart'); b.disabled=false;
+    b.onclick=function(){ $('cover').classList.remove('on'); say('Welcome to the mystery house!'); st.t0=Date.now(); enterRoom(0); };
+  });
+}
+window.addEventListener('message', function(ev){ var d=ev.data; if(d && d.type==='LOAD_HANNAH_TOPIC') ready(d); });
+var qs=new URLSearchParams(location.search);
+setTimeout(function(){ if(!started && (window.parent===window || qs.get('demo'))) ready(DEMO); }, qs.get('demo')?50:1500);
+setTimeout(function(){ if(!started) ready(DEMO); }, 5000);
+layout();
+// tải trước ảnh
+['bath','bed','kitchen','yard'].forEach(function(n){ var i=new Image(); i.src=IMG+n+'.jpg'; });
+window.__MH={ st:function(){ return st; }, missions:function(){ return MISSIONS; }, lesson:LESSON };
+})();
+</script>
+</body>
+</html>
