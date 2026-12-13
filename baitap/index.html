@@ -1712,8 +1712,10 @@ function tabReports(){
   });
 
   var seenIds = {}, uniqueRows = [];
+  var skipIds = { ha2f07f19c0:1, h1d38920123:1 };
   (r.rows || []).forEach(function(row){
     var uid = row.studentId || row.name;
+    if(skipIds[uid] || skipIds[row.studentId]) return;
     if(!seenIds[uid]){
       seenIds[uid] = true;
       uniqueRows.push(row);
@@ -2357,6 +2359,7 @@ function wt1LookupCode(name){
   return WT1_CANONICAL_CODES[k] || '';
 }
 function wt1DedupRows(cls, arr){
+  arr = (arr||[]).filter(function(s){ return s && s.id!=='ha2f07f19c0' && s.id!=='h1d38920123'; });
   if(!/writing\s*task\s*1\s*7\.cn/i.test(cls||'')) return arr;
   var seen = {}, out = [];
   (arr||[]).forEach(function(s){
@@ -5221,6 +5224,12 @@ function renderResult(res){
 /* =================================================================== */
 var T = { pin:null, data:null, tab:'hw', level:'all' };
 
+function filterDupStudents(d){
+  if(d && Array.isArray(d.students)){
+    d.students = d.students.filter(function(s){ return s && s.id!=='ha2f07f19c0' && s.id!=='h1d38920123'; });
+  }
+  return d;
+}
 function startTeacher(){
   var p=sstore('hw_pin');
   if(p){ T.pin=p; loadTeacher(); return; }
@@ -5228,7 +5237,7 @@ function startTeacher(){
     '<input type="password" id="pin" inputmode="numeric" placeholder="Mã giáo viên"><div class="err" id="perr"></div>'+
     '<div class="row" style="margin-top:14px"><button class="btn" id="go">Vào</button><button class="link" id="back">← Trang học viên</button></div></div>';
   var go=function(){ T.pin=$('#pin').value.trim(); $('#go').disabled=true;
-    api('t_load',T.pin).then(function(d){ sstore('hw_pin',T.pin); T.data=d; renderTeacher(); })
+    api('t_load',T.pin).then(function(d){ sstore('hw_pin',T.pin); T.data=filterDupStudents(d); renderTeacher(); })
       .catch(function(e){ $('#go').disabled=false; $('#perr').textContent=e.message||e; }); };
   $('#go').onclick=go; $('#pin').onkeydown=function(e){ if(e.key==='Enter') go(); };
   $('#back').onclick=function(){ BOOT.teacher=false; startStudent(); };
@@ -5236,7 +5245,7 @@ function startTeacher(){
 }
 function loadTeacher(){
   loading('Đang tải dữ liệu…');
-  return api('t_load',T.pin).then(function(d){ T.data=d; renderTeacher(); })
+  return api('t_load',T.pin).then(function(d){ T.data=filterDupStudents(d); renderTeacher(); })
     .catch(function(e){ sstore('hw_pin',null); T.pin=null; startTeacher(); toast(e.message||String(e)); });
 }
 function isAdmin(){ return !T.data || !T.data.me || T.data.me.role==='admin'; }
