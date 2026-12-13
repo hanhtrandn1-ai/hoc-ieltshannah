@@ -110,7 +110,7 @@
   function loadData() {
     if (CG_DATA) return Promise.resolve(CG_DATA);
     if (CG_LOADING) return CG_LOADING;
-    CG_LOADING = fetch('./games_data.json?v=3')
+    CG_LOADING = fetch('./games_data.json?v=4')
       .then(function(r) { if (!r.ok) throw new Error('Không tải được games_data.json'); return r.json(); })
       .then(function(d) { CG_DATA = d; return d; });
     return CG_LOADING;
@@ -221,7 +221,7 @@
           '<button class="cg-btn warn" id="cg-close">✕ Đóng Game</button>' +
         '</div>' +
       '</div>' +
-      '<iframe id="cg-ifr" src="' + g.file + '?v=4" style="flex:1;width:100%;border:0;background:#0f172a" allow="autoplay; fullscreen"></iframe>';
+      '<iframe id="cg-ifr" src="' + g.file + '?v=5" style="flex:1;width:100%;border:0;background:#0f172a" allow="autoplay; fullscreen"></iframe>';
 
     document.body.appendChild(ov);
     var ifr = ov.querySelector('#cg-ifr');
@@ -367,7 +367,7 @@
         '<div style="margin-top:10px;font-size:13px"><b>Chủ đề buổi:</b> ' + esc(sess.topic || ('Buổi ' + CG.m + '.' + CG.s)) + '</div>' +
         '<div class="cg-words-bar">' +
           words.map(function(w) {
-            return '<span class="cg-wchip" data-cgsay="' + esc(w.w) + '" title="Bấm để nghe phát âm">' + esc(w.e || '🌟') + ' ' + esc(w.w) + (w.from ? ' <small style="color:#6366F1">(' + esc(w.from) + ')</small>' : '') + '</span>';
+            return '<span class="cg-wchip" data-cgsay="' + esc(w.w) + '" title="Bấm để nghe phát âm">' + ((window.HPICS && HPICS.img(w.w, {size:20, vi:w.vi, e:w.e})) || esc(w.e || '🌟')) + ' ' + esc(w.w) + (w.from ? ' <small style="color:#6366F1">(' + esc(w.from) + ')</small>' : '') + '</span>';
           }).join('') +
         '</div>' +
       '</div>' +
@@ -404,7 +404,7 @@
       var cur = words.map(function(w) { return w.w; }).join(', ');
       var raw = window.prompt('Nhập hoặc dán danh sách từ cách nhau bởi dấu phẩy (,):', cur);
       if (raw !== null) {
-        var arr = raw.split(/[,;\n]+/).map(function(x){ return x.trim(); }).filter(Boolean).map(function(w){ return { w: w, vi: '', e: '🌟' }; });
+        var arr = raw.split(/[,;\n]+/).map(function(x){ return x.trim(); }).filter(Boolean).map(function(w){ return { w: w, vi: '', e: (window.HPICS ? HPICS.emoji(w) : '🌟') || '🌟' }; });
         if (arr.length) { CG.customWords = arr; renderMain(host); }
       }
     };

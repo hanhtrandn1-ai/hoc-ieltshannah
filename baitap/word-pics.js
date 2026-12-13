@@ -44,6 +44,8 @@
     if (s === 'cicada') return 'SVG:cicada';
     if (s === 'roly poly bug' || s === 'roly-poly' || s === 'roly poly') return 'SVG:rolypoly';
     if (DAY_MAP[s]) return 'SVG:day:' + DAY_MAP[s];
+    if (EXTRA_SVG[s]) return EXTRA_SVG[s];
+    if (EXTRA_EMO[s]) return EXTRA_EMO[s];
     if (D[s]) return D[s];
     var s2 = s.replace(/^(a|an|the|some|my|your)\s+/, '');
     if (D[s2]) return D[s2];
@@ -119,6 +121,58 @@
   function rolyPolySvg() {
     return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><ellipse cx="50" cy="60" rx="34" ry="24" fill="#64748B" stroke="#1E293B" stroke-width="2.5"/><path d="M22 58 Q50 40 78 58 M24 68 Q50 52 76 68 M30 48 Q50 34 70 48" fill="none" stroke="#334155" stroke-width="2.5"/><circle cx="24" cy="62" r="9" fill="#475569" stroke="#1E293B" stroke-width="2"/><circle cx="21" cy="60" r="2.2" fill="#FFFFFF"/><circle cx="21" cy="60" r="1" fill="#0F172A"/><path d="M18 54 L10 47 M21 53 L16 44" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/><path d="M32 82 L30 89 M44 84 L43 90 M56 84 L57 90 M68 82 L70 89" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/></svg>');
   }
+  var EXTRA_SVG = {
+    'on':'SVG:prep:on', 'in':'SVG:prep:in', 'under':'SVG:prep:under', 'behind':'SVG:prep:behind',
+    'between':'SVG:prep:between', 'in front of':'SVG:prep:front', 'next to':'SVG:prep:next',
+    'opposite':'SVG:prep:opp', 'above':'SVG:prep:above', 'below':'SVG:prep:below',
+    'by':'SVG:prep:next', 'at':'SVG:prep:at', 'off':'SVG:prep:off',
+    'eleven':'SVG:num:11', 'twelve':'SVG:num:12', 'numbers 11-20':'SVG:num:11-20',
+    'fourth':'SVG:num:4th', 'fifth':'SVG:num:5th', 'tenth':'SVG:num:10th',
+    'eleventh':'SVG:num:11th', 'twelfth':'SVG:num:12th', 'twentieth':'SVG:num:20th', 'thousand':'SVG:num:1000',
+    'always':'SVG:freq:100', 'usually':'SVG:freq:80', 'often':'SVG:freq:60',
+    'sometimes':'SVG:freq:40', 'rarely':'SVG:freq:15', 'never':'SVG:freq:0'
+  };
+  var EXTRA_EMO = {
+    'parents':'👨', 'family':'🏠', 'niece':'👧', 'nephew':'👦', 'audience':'👥', 'slim':'🧍',
+    'cheeks':'😊', 'chest':'👕', 'stomach':'🤰', 'sightseeing':'📸', 'vocabulary':'📚', 'practice':'📝',
+    'went':'🏃', 'saw':'👀', 'ate':'😋', 'drank':'🥤', 'bought':'🛍️', 'made':'🔨',
+    'wrote':'✍️', 'took':'📸', 'gave':'🎁', 'came':'🚶', 'slept':'😴', 'found':'🔍',
+    'rinse off':'🚿', 'put on my underwear':'🩲', 'tuck the sheet under the mattress':'🛏️',
+    'turn on the gas':'🔥', 'zip it up':'🧥', 'put them in my pockets':'👖',
+    'step on the clutch':'🚗', 'let up on the accelerator':'🚗', 'step on the brake':'🛑',
+    'put my turn signal on':'🚕', 'turn on the windshield wipers':'🌧️', 'wait on the platform':'🚉',
+    'trip on a crack':'🏃', 'pick up my mail':'📬', 'put a lid on the saucepan':'🍲',
+    'turn off the burner':'🔥', 'pour off the fat':'🍳', 'stir in some spices':'🍲',
+    'put the dishes in the dish rack':'🍽️', 'hold the disc at the edge':'💿', 'pick up the remote':'📺',
+    'punch in the track number':'🎵', 'put on the earphones':'🎧', 'turn on the vcr':'📺',
+    'turn the machine on':'🧺', 'pick up things':'🧹', 'put them on a compost pile':'🪴',
+    'put fertilizer on the soil':'🌱', 'wipe off the dashboard':'🚗', 'wipe the wax off':'🚗',
+    'work on the engine':'🔧', 'pick up the receiver':'☎️', 'stick on the stamps':'📮'
+  };
+  function prepSvg(type) {
+    var b = '<rect x="30" y="48" width="40" height="34" rx="5" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.5"/>';
+    var o = '<circle cx="50" cy="36" r="12" fill="#F97316" stroke="#9A3412" stroke-width="2.5"/>';
+    if (type === 'on') return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">' + b + o + '</svg>');
+    if (type === 'in') return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="26" y="42" width="48" height="40" rx="5" fill="#93C5FD" stroke="#1E3A8A" stroke-width="2.5"/><circle cx="50" cy="54" r="13" fill="#F97316" stroke="#9A3412" stroke-width="2.5"/><rect x="26" y="56" width="48" height="26" rx="4" fill="#3B82F6" fill-opacity="0.88" stroke="#1E3A8A" stroke-width="2.5"/></svg>');
+    if (type === 'under') return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="20" y="34" width="60" height="10" rx="3" fill="#B45309" stroke="#78350F" stroke-width="2"/><rect x="24" y="44" width="7" height="40" fill="#92400E"/><rect x="69" y="44" width="7" height="40" fill="#92400E"/><circle cx="50" cy="70" r="12" fill="#F97316" stroke="#9A3412" stroke-width="2.5"/></svg>');
+    if (type === 'behind') return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="64" cy="48" r="13" fill="#F97316" stroke="#9A3412" stroke-width="2.5"/><rect x="24" y="40" width="42" height="40" rx="5" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.5"/></svg>');
+    if (type === 'front') return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="34" y="34" width="42" height="40" rx="5" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.5"/><circle cx="38" cy="68" r="13" fill="#F97316" stroke="#9A3412" stroke-width="2.5"/></svg>');
+    if (type === 'between') return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="10" y="42" width="26" height="36" rx="4" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2"/><rect x="64" y="42" width="26" height="36" rx="4" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2"/><circle cx="50" cy="64" r="11" fill="#F97316" stroke="#9A3412" stroke-width="2.5"/></svg>');
+    if (type === 'next') return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="18" y="44" width="38" height="36" rx="5" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.5"/><circle cx="72" cy="67" r="13" fill="#F97316" stroke="#9A3412" stroke-width="2.5"/></svg>');
+    if (type === 'opp') return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="24" cy="52" r="14" fill="#F97316" stroke="#9A3412" stroke-width="2.5"/><circle cx="76" cy="52" r="14" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.5"/><path d="M42 48 L58 48 M54 43 L59 48 L54 53 M46 56 L41 51 L46 46" stroke="#1E293B" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>');
+    if (type === 'above') return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="28" y="58" width="44" height="26" rx="5" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.5"/><circle cx="50" cy="24" r="13" fill="#F97316" stroke="#9A3412" stroke-width="2.5"/></svg>');
+    if (type === 'below') return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="28" y="18" width="44" height="26" rx="5" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.5"/><circle cx="50" cy="74" r="13" fill="#F97316" stroke="#9A3412" stroke-width="2.5"/></svg>');
+    if (type === 'off') return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="22" y="54" width="40" height="28" rx="5" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.5"/><circle cx="76" cy="28" r="12" fill="#F97316" stroke="#9A3412" stroke-width="2.5"/><path d="M52 44 L66 34" stroke="#EF4444" stroke-width="3" stroke-dasharray="4 3" stroke-linecap="round"/></svg>');
+    return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="42" r="22" fill="#EF4444" stroke="#991B1B" stroke-width="2.5"/><circle cx="50" cy="40" r="8" fill="#FFFFFF"/><path d="M50 64 L50 86" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/></svg>');
+  }
+  function numSvg(txt) {
+    var fs = txt.length >= 5 ? 24 : txt.length >= 3 ? 32 : 42;
+    return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="10" y="14" width="80" height="72" rx="18" fill="#4F46E5" stroke="#312E81" stroke-width="3"/><text x="50" y="63" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="' + fs + '" fill="#FFFFFF">' + txt + '</text></svg>');
+  }
+  function freqSvg(pct) {
+    var col = pct >= 80 ? '#16A34A' : pct >= 40 ? '#F59E0B' : '#EF4444';
+    return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="10" y="22" width="80" height="56" rx="14" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/><rect x="18" y="54" width="64" height="14" rx="7" fill="#E2E8F0"/><rect x="18" y="54" width="' + Math.round(64 * pct / 100) + '" height="14" rx="7" fill="' + col + '"/><text x="50" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="22" fill="' + col + '">' + pct + '%</text></svg>');
+  }
   function url(e) {
     if (!e) return '';
     if (e.indexOf('IMG:') === 0) return e.slice(4);
@@ -131,8 +185,12 @@
     if (e === 'SVG:cicada') return cicadaSvg();
     if (e === 'SVG:rolypoly') return rolyPolySvg();
     if (e.indexOf('SVG:day:') === 0) return daySvg(e.slice(8));
+    if (e.indexOf('SVG:prep:') === 0) return prepSvg(e.slice(9));
+    if (e.indexOf('SVG:num:') === 0) return numSvg(e.slice(8));
+    if (e.indexOf('SVG:freq:') === 0) return freqSvg(parseInt(e.slice(9), 10) || 0);
     var p = F[cp(e)];
-    return p ? CDN + p.split('/').map(encodeURIComponent).join('/') : '';
+    if (p) return CDN + p.split('/').map(encodeURIComponent).join('/');
+    return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#FEF3C7" stroke="#F59E0B" stroke-width="3"/><text x="50" y="67" text-anchor="middle" font-size="56">' + e + '</text></svg>');
   }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function img(word, opts) {
