@@ -166,12 +166,21 @@ HM.renderTeacherMonth = function(box, cls, lv, key){
     '<div class="card" style="padding:0;overflow:auto;max-height:70vh"><table class="hm-t"><thead><tr><th style="text-align:left">Học viên</th>'+
       cols.map(function(a,i){ return '<th title="'+esc(a.title)+'">'+(g.subs[i]?'Buổi '+esc(g.subs[i]):'Bài '+(i+1))+'<div class="muted" style="font-weight:600">'+ddmm(g.dates[i])+'</div></th>'; }).join('')+
       '<th>Đã làm</th><th>ĐTB</th></tr></thead><tbody>'+
-      rows.map(function(r){ return '<tr class="'+(g.course&&r.done<Math.min(5,t)?'low':'')+'"><td class="nm">'+esc(r.s.name)+'</td>'+
-        r.cells.map(function(c){ return '<td style="'+color(c)+'">'+txt(c)+'</td>'; }).join('')+
+      rows.map(function(r){ return '<tr class="'+(g.course&&r.done<Math.min(5,t)?'low':'')+'"><td class="nm" data-hmpf="'+esc(r.s.id)+'" style="cursor:pointer;text-decoration:underline;text-underline-offset:2px" title="Bấm mở hồ sơ '+esc(r.s.name)+'">'+esc(r.s.name)+'</td>'+
+        r.cells.map(function(c,ci){
+          var a=cols[ci];
+          return '<td'+(c.any?' data-hma="'+esc(a.id)+'" data-hms="'+esc(r.s.id)+'" data-hmn="'+esc(r.s.name)+'" data-hmt="'+esc(a.title)+'" title="Bấm để xem bài, nghe phát âm &amp; chấm lại"':'')+' style="'+color(c)+(c.any?';cursor:pointer':'')+'">'+txt(c)+'</td>';
+        }).join('')+
         '<td><b>'+r.done+'/'+t+'</b></td><td>'+(r.avg==null?'–':fmtScore(r.avg))+'</td></tr>'; }).join('')+
     '</tbody></table></div>'+
-    '<p class="muted small">Chỉ tính các bài của <b>'+esc(g.label)+'</b> (không cộng dồn tháng trước). Xanh = làm đủ, vàng = làm một phần, – = chưa làm. Tên đỏ = chưa đạt 5/8 bài.</p>'+
+    '<p class="muted small">💡 <b>Bấm thẳng vào ô điểm từng buổi</b> để xem bài, nghe phát âm &amp; chấm/nhận xét lại; hoặc bấm vào <b>tên học viên</b> để mở hồ sơ cả khoá. Xanh = làm đủ, vàng = làm một phần, – = chưa làm.</p>'+
     '<div class="row"><button class="btn sm soft" id="hmLow">📋 DS chưa đạt 5/8 tháng này</button><button class="btn sm plain" id="hmLast">🔔 DS chưa làm bài gần nhất</button><button class="btn sm plain" id="hmRf">↻ Tải lại</button></div>';
+  box.querySelectorAll('[data-hma]').forEach(function(td){
+    td.onclick=function(){ if(window.openHwGradeModal) openHwGradeModal(td.dataset.hma, td.dataset.hms, td.dataset.hmn, td.dataset.hmt); };
+  });
+  box.querySelectorAll('[data-hmpf]').forEach(function(td){
+    td.onclick=function(){ if(typeof openProfile==='function') openProfile(td.dataset.hmpf); };
+  });
   $('#hmRf').onclick=function(){ D.data=null; tabStudents(); };
   $('#hmLow').onclick=function(){
     var low=rows.filter(function(r){ return r.done<Math.min(5,t); });

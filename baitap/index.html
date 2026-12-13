@@ -5889,6 +5889,45 @@ function stBindAdd(lv){
 }
 
 /* ---------------- Trang hồ sơ 1 học viên ---------------- */
+function renderHwGradeBody(box, aid, sid, onSaved){
+  box.innerHTML='<div class="muted small">⏳ Đang tải chi tiết bài làm &amp; file ghi âm…</div>';
+  api('t_getSubmissions',T.pin,aid).then(function(d){
+    var sub=(d.submissions||[]).filter(function(x){ return x.studentId===sid; })[0];
+    if(!sub){
+      box.innerHTML='<div class="muted small">Buổi này học viên làm qua link ngoài hoặc chưa có dữ liệu chi tiết trong app.</div>';
+      box.dataset.loaded='1'; return;
+    }
+    var h=detailHtml(d.assignment, sub, (d.ext||{})[sid]);
+    h+='<div class="sec" style="margin-top:10px;padding-top:10px;border-top:1.5px dashed #cbd5e1">'+
+      '<label class="f" style="margin-top:0">Điểm của cô (chấm lại)</label>'+
+      '<input type="text" class="pf_g_sc" value="'+esc(sub.teacherScore||'')+'" placeholder="VD: 9/10, 9.5, Band 6.5…">'+
+      '<label class="f">Nhận xét gửi học viên / phụ huynh cho buổi này</label>'+
+      '<textarea class="pf_g_cm" placeholder="Nhận xét bài làm, phát âm…">'+esc(sub.comment||'')+'</textarea>'+
+      '<div class="chips" style="margin-top:8px">'+QUICK.map(function(q,n){ return '<button type="button" class="chip pf_qk" style="border:0;cursor:pointer" data-qk="'+n+'">'+esc(q)+'</button>'; }).join('')+'</div>'+
+      '<div class="row" style="margin-top:10px;gap:8px;flex-wrap:wrap"><button type="button" class="btn sm pf_g_save">💾 Lưu điểm &amp; nhận xét</button>'+(sub.gradedAt?'<span class="muted small">Đã chấm lúc '+fmtTime(sub.gradedAt)+'</span>':'')+'</div></div>';
+    box.innerHTML=h;
+    box.dataset.loaded='1';
+    bindAudio(box);
+    $$('[data-cpw]',box).forEach(function(b){ b.onclick=function(){ var acts=Array.isArray(sub.answers)?sub.answers:((sub.answers||{}).acts||[]); copyText((acts[+b.dataset.cpw]||{}).text||''); }; });
+    $$('.pf_qk',box).forEach(function(b){ b.onclick=function(){ var ta=$('.pf_g_cm',box); ta.value=(ta.value.trim()?ta.value.trim()+' ':'')+QUICK[+b.dataset.qk]; ta.focus(); }; });
+    $('.pf_g_save',box).onclick=function(){
+      var sb=this; sb.disabled=true; sb.textContent='Đang lưu…';
+      var sc=$('.pf_g_sc',box).value.trim(), cm=$('.pf_g_cm',box).value.trim();
+      api('t_grade',T.pin,sub.id,sc,cm).then(function(){
+        toast('Đã lưu điểm & nhận xét ✅');
+        T.stCache={}; if(window.D) D.data=null;
+        if(onSaved) onSaved();
+      }).catch(function(e){ sb.disabled=false; sb.textContent='💾 Lưu điểm & nhận xét'; toast(e.message||e); });
+    };
+  }).catch(function(e){ box.innerHTML='<div class="err small">'+esc(e.message||e)+'</div>'; });
+}
+window.openHwGradeModal=function(aid, sid, stuName, aTitle){
+  var L=$('#layer');
+  L.innerHTML='<div class="pfv"><div class="pfbar"><button class="btn sm plain" id="hmg_x">✕ Đóng</button><b>✏️ '+esc(stuName||'Học viên')+' · '+esc(aTitle||'Bài tập')+'</b></div><div class="pfscroll"><div class="pfwrap"><div class="card" id="hmg_box"></div></div></div></div>';
+  var close=function(){ L.innerHTML=''; };
+  $('#hmg_x',L).onclick=close;
+  renderHwGradeBody($('#hmg_box',L), aid, sid, function(){ close(); if(T.tab==='students') tabStudents(); });
+};
 function openProfile(id){
   var L=$('#layer');
   L.innerHTML='<div class="pfv"><div class="pfbar"><button class="btn sm plain" id="pfx">← Quay lại</button><b>Hồ sơ học viên</b></div><div class="pfscroll"><div class="loading"><div><div class="spin"></div>Đang mở hồ sơ…</div></div></div></div>';
@@ -5955,36 +5994,7 @@ function renderProfile(p){
       if(box.style.display!=='none' && box.dataset.loaded==='1'){ box.style.display='none'; return; }
       box.style.display='block';
       if(box.dataset.loaded==='1') return;
-      box.innerHTML='<div class="muted small">⏳ Đang tải chi tiết bài làm &amp; file ghi âm…</div>';
-      api('t_getSubmissions',T.pin,aid).then(function(d){
-        var sub=(d.submissions||[]).filter(function(x){ return x.studentId===s.id; })[0];
-        if(!sub){
-          box.innerHTML='<div class="muted small">Buổi này học viên làm qua link ngoài hoặc chưa có dữ liệu chi tiết trong app.</div>';
-          box.dataset.loaded='1'; return;
-        }
-        var h=detailHtml(d.assignment, sub, (d.ext||{})[s.id]);
-        h+='<div class="sec" style="margin-top:10px;padding-top:10px;border-top:1.5px dashed #cbd5e1">'+
-          '<label class="f" style="margin-top:0">Điểm của cô (chấm lại)</label>'+
-          '<input type="text" class="pf_g_sc" value="'+esc(sub.teacherScore||'')+'" placeholder="VD: 9/10, 9.5, Band 6.5…">'+
-          '<label class="f">Nhận xét gửi học viên / phụ huynh cho buổi này</label>'+
-          '<textarea class="pf_g_cm" placeholder="Nhận xét bài làm, phát âm…">'+esc(sub.comment||'')+'</textarea>'+
-          '<div class="chips" style="margin-top:8px">'+QUICK.map(function(q,n){ return '<button type="button" class="chip pf_qk" style="border:0;cursor:pointer" data-qk="'+n+'">'+esc(q)+'</button>'; }).join('')+'</div>'+
-          '<div class="row" style="margin-top:10px;gap:8px;flex-wrap:wrap"><button type="button" class="btn sm pf_g_save">💾 Lưu điểm &amp; nhận xét</button>'+(sub.gradedAt?'<span class="muted small">Đã chấm lúc '+fmtTime(sub.gradedAt)+'</span>':'')+'</div></div>';
-        box.innerHTML=h;
-        box.dataset.loaded='1';
-        bindAudio(box);
-        $$('[data-cpw]',box).forEach(function(b){ b.onclick=function(){ var acts=Array.isArray(sub.answers)?sub.answers:((sub.answers||{}).acts||[]); copyText((acts[+b.dataset.cpw]||{}).text||''); }; });
-        $$('.pf_qk',box).forEach(function(b){ b.onclick=function(){ var ta=$('.pf_g_cm',box); ta.value=(ta.value.trim()?ta.value.trim()+' ':'')+QUICK[+b.dataset.qk]; ta.focus(); }; });
-        $('.pf_g_save',box).onclick=function(){
-          var sb=this; sb.disabled=true; sb.textContent='Đang lưu…';
-          var sc=$('.pf_g_sc',box).value.trim(), cm=$('.pf_g_cm',box).value.trim();
-          api('t_grade',T.pin,sub.id,sc,cm).then(function(){
-            toast('Đã lưu điểm & nhận xét ✅');
-            T.stCache={};
-            openProfile(s.id);
-          }).catch(function(e){ sb.disabled=false; sb.textContent='💾 Lưu điểm & nhận xét'; toast(e.message||e); });
-        };
-      }).catch(function(e){ box.innerHTML='<div class="err small">'+esc(e.message||e)+'</div>'; });
+      renderHwGradeBody(box, aid, s.id, function(){ openProfile(s.id); });
     };
   });
 }
@@ -8360,7 +8370,7 @@ window.SOTAY_ALLOW = function(){
 <script src="../sotay.js?v=2"></script>
 <script src="./classroom_games.js?v=6"></script>
 <script src="./tongquan.js?v=1"></script>
-<script src="./hwmonth.js?v=1"></script>
+<script src="./hwmonth.js?v=2"></script>
 <script src="./hwboost.js?v=1"></script>
 <script src="./coins.js?v=2"></script>
 <script src="./xaynen.js?v=1"></script>
