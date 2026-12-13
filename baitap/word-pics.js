@@ -72,6 +72,7 @@
   function emoji(word, vi, given) {
     if (word && typeof word === 'object') { vi = word.vi; given = word.e; word = word.w || word.en; }
     if (given && COLOR_GIVEN.indexOf(given) >= 0) return given;
+    if (given && String(given).indexOf('IMG:') === 0) return given; // hình riêng của bài (vd. hình sách Xây Nền)
     var nw = norm(word).replace(/^(a|an|the)\s+/, ''), nv = norm(vi);
     if (HOMO[nw] && nv) for (var h = 0; h < HOMO[nw].length; h++) if (nv.indexOf(HOMO[nw][h][0]) >= 0) return HOMO[nw][h][1];
     return lookupEn(word) || (!isBad(given) ? given : '') || lookupVi(vi) || '';
@@ -120,6 +121,7 @@
   }
   function url(e) {
     if (!e) return '';
+    if (e.indexOf('IMG:') === 0) return e.slice(4);
     if (e.indexOf('CLK:') === 0) {
       var ps = e.slice(4).split(':');
       return clockSvg(parseInt(ps[0], 10) || 12, parseInt(ps[1], 10) || 0);
@@ -166,5 +168,22 @@
   function preload(list) { (list || []).forEach(function (x) { image(typeof x === 'string' && x.length <= 12 && !/[a-z]/i.test(x) ? x : emoji(x)); }); }
   function has(word, vi, given) { return !!emoji(word, vi, given); }
 
+  /* Bổ sung 13/12/2026 – hình cho bài đọc từ & cặp từ luyện phát âm lớp Xây Nền (chỉ thêm từ chưa có) */
+  (function () {
+    var XD = { lip: '👄', lips: '👄', bean: '🫘', heel: '👠', seat: '💺', chip: '🍟', pill: '💊', nut: '🥜', hut: '🛖', bun: '🥯', ice: '🧊', vest: '🦺', wine: '🍷', vine: '🍇',
+      jeep: '🚙', wing: '🪽', jet: '✈️', zip: '🤐', cab: '🚕', prize: '🏆', tin: '🥫', fuel: '⛽', buzz: '🐝', price: '🏷️', joke: '😂', rich: '🤑', writer: '✍️', rider: '🏇',
+      internet: '🌐', interview: '🎤', center: '🎯', sentence: '📝', burn: '🔥', heat: '🔥', hurt: '🤕', pain: '🤕', shut: '🚪', sip: '🥤', cot: '🛏️', rod: '🎣', lane: '🛣️',
+      cute: '🥰', cop: '👮', luck: '🍀', gin: '🍸', question: '❓', quick: '⚡', west: '🧭', led: '💡', jello: '🍮', jess: '👧', kate: '👩', luke: '👦', sue: '👩',
+      late: '⏰', peel: '🍌', leap: '🐸', grin: '😁', coot: '🦆', fool: '🤡', hood: '🧥', tone: '🎵', wick: '🕯️', rang: '🔔', sin: '😈', chin: '🧔', ridge: '⛰️', vet: '🧑‍⚕️' };
+    var XF = { '1f460': 'High-heeled shoe/3D/high-heeled_shoe_3d.png', '1f4ba': 'Seat/3D/seat_3d.png', '1f95c': 'Peanuts/3D/peanuts_3d.png', '1f6d6': 'Hut/3D/hut_3d.png',
+      '1f96f': 'Bagel/3D/bagel_3d.png', '1f9ba': 'Safety vest/3D/safety_vest_3d.png', '1f377': 'Wine glass/3D/wine_glass_3d.png', '1f699': 'Sport utility vehicle/3D/sport_utility_vehicle_3d.png',
+      '1fabd': 'Wing/3D/wing_3d.png', '1f910': 'Zipper-mouth face/3D/zipper-mouth_face_3d.png', '1f96b': 'Canned food/3D/canned_food_3d.png', '26fd': 'Fuel pump/3D/fuel_pump_3d.png',
+      '1f911': 'Money-mouth face/3D/money-mouth_face_3d.png', '1f310': 'Globe with meridians/3D/globe_with_meridians_3d.png', '1f3af': 'Bullseye/3D/bullseye_3d.png',
+      '1f970': 'Smiling face with hearts/3D/smiling_face_with_hearts_3d.png', '1f340': 'Four leaf clover/3D/four_leaf_clover_3d.png', '1f378': 'Cocktail glass/3D/cocktail_glass_3d.png',
+      '2753': 'Red question mark/3D/red_question_mark_3d.png', '1f9ed': 'Compass/3D/compass_3d.png', '1f36e': 'Custard/3D/custard_3d.png',
+      '1f601': 'Beaming face with smiling eyes/3D/beaming_face_with_smiling_eyes_3d.png', '1f608': 'Smiling face with horns/3D/smiling_face_with_horns_3d.png' };
+    Object.keys(XF).forEach(function (k) { if (!F[k]) F[k] = XF[k]; });
+    Object.keys(XD).forEach(function (w) { if (!D[w]) D[w] = XD[w]; });
+  })();
   g.HPICS = { emoji: emoji, has: has, url: url, img: img, image: image, preload: preload, _fail: _fail, norm: norm };
 })(window);
