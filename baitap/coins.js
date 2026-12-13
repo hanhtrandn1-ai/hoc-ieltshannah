@@ -17,11 +17,12 @@
   /* 👉 Dán "URL ứng dụng web" của Apps Script Xu đổi sticker vào đây (…/exec) */
   var COIN_API = 'https://script.google.com/macros/s/AKfycbwxmXE7xV32x2bjqfKBRv3aALSRfVQJf1OBFqow2V8RDrq6I5qBlZvNjrbBHQcb3e01/exec';
 
-  var GOAL = 100, STICKERS = 10;
+  var GOAL = 100, STICKERS = 10, MAX_PER_GAME = 10;
   var GAME_NAMES = {
     'hero-vs-zombies': '⚔️ Đại Chiến Từ Vựng', 'kid-explorer': '🗺️ Thám Tử Nhí', 'worm-hunt': '🐛 Giun Săn Mồi',
-    'treasure-island': '🏝️ Đảo Kho Báu', 'sky-obby': '🏝️ Đảo Mây', 'kids-detective': '🕵️ Thám Tử Siêu Tốc',
-    'kids-phonics': '🎤 Đường Đua Phát Âm', 'smf-bubble': '🫧 Bắn bong bóng', 'smf-match': '🧩 Nối từ', 'smf-bridge': '🌉 Xây cầu'
+    'treasure-island': '🏝️ Đảo Kho Báu', 'sky-obby': '🏝️ Đảo Mây', 'mystery-house': '🔍 Nhà Bí Ẩn',
+    'kids-detective': '🕵️ Thám Tử Siêu Tốc', 'kids-phonics': '🎤 Đường Đua Phát Âm',
+    'smf-bubble': '🫧 Bắn bong bóng', 'smf-match': '🧩 Nối từ', 'smf-bridge': '🌉 Xây cầu'
   };
 
   var C = window.COINS = { goal: GOAL };
@@ -92,7 +93,17 @@
       return false;
     }
     var o = load(s.id);
+    var aid = (window.W && window.W.a && window.W.a.id) ? String(window.W.a.id) : 'hub';
+    var gk = String(run.game || '') + '|' + aid;
+    o.gc = o.gc || {};
+    var used = Number(o.gc[gk] || 0);
+    if (used >= MAX_PER_GAME) {
+      setTimeout(function () { say('Con đã tích đủ tối đa ' + MAX_PER_GAME + '/' + MAX_PER_GAME + ' xu ở trò này rồi! Chơi trò khác hoặc bài khác để tích thêm xu nhé 🌟'); }, 900);
+      return false;
+    }
+    o.gc[gk] = used + 1;
     var r = { game: String(run.game || ''), score: score, total: total, wrong: 0, players: 1,
+      gameCount: o.gc[gk],
       runId: s.id + '-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8),
       name: s.name || '', cls: s.group || s.note || '', at: new Date().toISOString() };
     o.q.push(r); save(s.id, o);
@@ -183,6 +194,7 @@
     setTimeout(function () {
       overlay(rain + '<div class="coin-big">🪙</div><h2>+1 xu!</h2>' +
         '<p>Con đúng hết <b>10/10</b> câu' + (GAME_NAMES[r.game] ? ' ở <b>' + E(GAME_NAMES[r.game]) + '</b>' : '') + '. Giỏi quá! 🎉</p>' +
+        (r.gameCount ? '<p class="small" style="color:#0F766E;font-weight:700">Lượt tích xu ở trò này: ' + r.gameCount + '/' + MAX_PER_GAME + ' lần</p>' : '') +
         '<p style="font-size:18px">Ví xu: <b style="color:#B45309">' + n.bal + ' 🪙</b></p>' +
         '<div class="bar"><i style="width:' + pct + '%"></i></div><p class="small" style="font-size:14px">' + E(progText(n.bal)) + '</p>' +
         '<button data-close>Tuyệt vời! 🌟</button>');
@@ -197,7 +209,7 @@
       '<div class="bar"><i style="width:' + pct + '%"></i></div><p>' + E(progText(n.bal)) + '</p>' +
       (n.redeemed ? '<p class="small">Con đã đổi sticker <b>' + n.redeemed + '</b> lần (' + (n.redeemed * STICKERS) + ' sticker) 🎁</p>' : '') +
       (n.pending ? '<p class="small" style="color:#B45309">⏳ ' + n.pending + ' xu đang chờ gửi lên cho cô (khi có mạng sẽ tự gửi).</p>' : '') +
-      '<div class="how"><b>Cách kiếm xu:</b><br>🎮 Chơi game ôn tập, đúng hết <b>10/10 câu</b> (không sai câu nào) = <b>+1 xu</b>.<br>🔁 Chơi lại mà vẫn đúng 10/10 = thêm 1 xu nữa.<br>🎁 Đủ <b>' + GOAL + ' xu</b> = cô đổi <b>' + STICKERS + ' sticker</b> trên lớp.</div>' +
+      '<div class="how"><b>Cách kiếm xu:</b><br>🎮 Chơi đúng trọn vẹn 1 game (đạt <b>10/10</b>, không sai câu nào) = <b>+1 xu</b>.<br>🔁 Mỗi game con được chơi lại tối đa <b>' + MAX_PER_GAME + ' lần</b> (tích tối đa <b>' + MAX_PER_GAME + ' xu/game</b>) để vừa chơi vui vừa thuộc bài thật chắc.<br>🎁 Đủ <b>' + GOAL + ' xu</b> = cô đổi <b>' + STICKERS + ' sticker</b> trên lớp.</div>' +
       '<button data-close>Đóng</button>');
   }
   C.showWallet = showWallet;
