@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
 <title>Vocabulary Worm Hunt · Giun Săn Mồi</title>
-<script src="../word-pics.js?v=1"></script>
+<script src="../word-pics.js?v=2"></script>
 <style>
   *{box-sizing:border-box;margin:0;padding:0;user-select:none;-webkit-user-select:none}
   html,body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#0f172a;color:#0f172a;height:100dvh;width:100vw;overflow:hidden;position:relative;touch-action:none;overscroll-behavior:none}
@@ -518,7 +518,7 @@
       const im = HP && f.e ? HP.image(f.e) : null;
       if (im && im.hpOk) {
         ctx.drawImage(im, f.x - 27, fy - 27, 54, 54);
-      } else if (f.e) {
+      } else if (f.e && String(f.e).indexOf('IMG:') !== 0) {
         ctx.font = '36px "Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif';
         ctx.fillStyle = '#0f172a';
         ctx.fillText(f.e, f.x, fy + 1);
