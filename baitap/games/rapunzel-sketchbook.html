@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <script src="../hannah-voice.js?v=1"></script>
+<script src="../word-pics.js?v=3"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Rapunzel's Sketchbook</title>
@@ -521,7 +522,7 @@
     state.trailDust = [];
     document.getElementById('btn-pause').textContent = '⏸ Pause';
     document.getElementById('color-layer').classList.remove('show');
-    document.getElementById('color-art').innerHTML = card.svg;
+    document.getElementById('color-art').innerHTML = card.img ? `<img src="${esc(card.img)}" style="max-width:100%;max-height:100%;object-fit:contain" alt="">` : card.svg;
     document.getElementById('word-txt').textContent = card.word;
     document.getElementById('tb-topic').textContent = state.topic;
     document.getElementById('tb-count').textContent = `${state.idx + 1} / ${state.cards.length}`;
@@ -736,7 +737,14 @@
 
   window.addEventListener('message', ev => {
     if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
-    const list = (ev.data.words || []).map(w => makeFallbackCard(String(w.w || w), w.e || ''));
+    const list = (ev.data.words || []).map(w => {
+      const word = String(w.w || w), vi = w.vi || '';
+      const em = window.HPICS ? HPICS.emoji(word, vi, w.e) : (w.e || '');
+      const u = (em && window.HPICS) ? HPICS.url(em) : '';
+      const card = makeFallbackCard(word, em || '');
+      if (u) card.img = u;
+      return card;
+    });
     if (!list.length) return;
     state.topic = ev.data.topicName || 'Lesson Review';
     state.cards = list;

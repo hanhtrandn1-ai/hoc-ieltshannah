@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <script src="../hannah-voice.js?v=1"></script>
+<script src="../word-pics.js?v=3"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Sticker Puzzle — Classroom Vocabulary Game</title>
@@ -333,7 +334,12 @@ document.getElementById('t-edit').onclick = () => {
 
 window.addEventListener('message', ev => {
   if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
-  const list = (ev.data.words || []).map(w => ({ word: String(w.w || w), emoji: w.e || '🧩', img: '' }));
+  const list = (ev.data.words || []).map(w => {
+    const word = String(w.w || w), vi = w.vi || '';
+    const em = window.HPICS ? HPICS.emoji(word, vi, w.e) : (w.e || '');
+    const u = (em && window.HPICS) ? HPICS.url(em) : '';
+    return { word, emoji: em || '🧩', img: u || '' };
+  });
   if (!list.length) return;
   state.catName = ev.data.topicName || 'Lesson Review';
   state.cards = list; state.idx = 0; loadPuzzle();

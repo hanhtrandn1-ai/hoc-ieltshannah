@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <script src="../hannah-voice.js?v=1"></script>
+<script src="../word-pics.js?v=3"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>FLASH DASH! — Classroom Vocabulary Race</title>
@@ -712,12 +713,17 @@ window.addEventListener('keydown', e => {
 // Bridge for IELTS Hannah Lesson Plan integration
 window.addEventListener('message', ev => {
   if (!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
-  const cards = (ev.data.words || []).map(w => ({
-    word: String(w.w || w).toUpperCase(),
-    meaning: w.vi || '',
-    img: '',
-    svg: autoCardArt(w.w || w, w.e)
-  }));
+  const cards = (ev.data.words || []).map(w => {
+    const word = String(w.w || w), vi = w.vi || '';
+    const em = window.HPICS ? HPICS.emoji(word, vi, w.e) : (w.e || '');
+    const u = (em && window.HPICS) ? HPICS.url(em) : '';
+    return {
+      word: word.toUpperCase(),
+      meaning: vi,
+      img: u || '',
+      svg: u ? '' : autoCardArt(word, em)
+    };
+  });
   if (!cards.length) return;
   const id = 'hannah_session';
   state.decks = state.decks.filter(d => d.id !== id);
