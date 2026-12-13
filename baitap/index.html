@@ -2233,6 +2233,33 @@ function renderProgress(box){
   }).catch(function(e){ box.innerHTML='<div class="card err">'+esc(e.message||e)+'</div>'; });
 }
 
+var WT1_CANONICAL_CODES = {
+  "bui duc hai":"HN3867","cao thanh ngoc":"HN3882","nguyen ai quynh nhu":"HN8525","nguyen ngoc truc anh":"HN5680",
+  "nguyen phuong linh":"HN6479","ngo thien bao":"HN5702","tran huynh phuong trang":"HN5323","tran ngoc gia han":"HN9136",
+  "tran ngoc gia ky":"HN5296","tran ngoc kieu trinh":"HN7685","tran pham hoai thuong":"HN5087","vu nguyen quynh chi":"HN1693",
+  "dinh phuong khanh ngoc":"HN7170","dinh van tien":"HN8223","doan dinh hai nam":"HN7305","nguyen hoang kieu anh":"HN1113",
+  "nguyen thi kim yen":"HN8775","tran tuyet nhi":"HN4603","vu ngoc tuong vi":"HN8140","nguyen tran bao vi":"HN6817",
+  "tran thi thu ha":"HN9043","pham dong giang":"HN7226","nguyen phat dat":"HN5415","nguyen ngoc thao phuong":"HN4316",
+  "nguyen duc hieu":"HN1787","hoang cong minh":"HN8901","nguyen thanh thuy huyen":"HN7102","nguyen hoang ngoc diep":"HN3211",
+  "nguyen ngoc khanh dan":"HN4900","tran hoang hiep":"HN9045"
+};
+function wt1LookupCode(name){
+  var k = plainVi(name).replace(/\s+/g,' ').trim();
+  return WT1_CANONICAL_CODES[k] || '';
+}
+function wt1DedupRows(cls, arr){
+  if(!/writing\s*task\s*1\s*7\.cn/i.test(cls||'')) return arr;
+  var seen = {}, out = [];
+  (arr||[]).forEach(function(s){
+    var k = plainVi(s.name).replace(/\s+/g,' ').trim();
+    var wantCode = WT1_CANONICAL_CODES[k];
+    if(wantCode && s.code && s.code !== wantCode) return;
+    if(seen[k]) return;
+    seen[k] = 1;
+    out.push(s);
+  });
+  return out.length ? out : arr;
+}
 /* Đăng nhập: mã PIN lớp + họ tên */
 function loginPin(msg){
   var last={}; try{ last=JSON.parse(store('hw_last')||'{}')||{}; }catch(e){}
@@ -2251,6 +2278,18 @@ function loginPin(msg){
     if(!pin){ $('#lerr').textContent='Con nhập mã lớp nhé.'; return; }
     if(name.split(' ').length<2){ $('#lerr').textContent='Con gõ đầy đủ họ và tên nhé (vd: Nguyễn Minh Anh).'; return; }
     $('#lgo').disabled=true; $('#lgo').textContent='Đang kiểm tra…'; $('#lerr').textContent='';
+    if(pin==='7679'){
+      var wtCode=wt1LookupCode(name);
+      if(wtCode){
+        api('api_loginCode', wtCode).then(function(r){
+          store('hw_student', JSON.stringify({t:r.ticket, name:r.name, cls:r.cls}));
+          store('hw_code', wtCode);
+          store('hw_last', JSON.stringify({pin:pin, name:r.name}));
+          S.tab='todo'; openHome(r.ticket);
+        }).catch(function(e){ $('#lgo').disabled=false; $('#lgo').textContent='Vào làm bài →'; $('#lerr').textContent=(e&&e.message)||String(e); });
+        return;
+      }
+    }
     api('api_login', pin, name).then(function(r){
       store('hw_student', JSON.stringify({t:r.ticket, name:r.name, cls:r.cls}));
       store('hw_last', JSON.stringify({pin:pin, name:r.name}));
@@ -5817,8 +5856,9 @@ function tabStudents(){
     $$('[data-stm]').forEach(function(b){ b.onclick=function(){ T.stMon=b.dataset.stm; tabStudents(); }; });
   };
   if(mGroups.length && T.stMon!=='list'){
-    $('#tb').innerHTML=head+'<div id="hmBox"></div>';
+    $('#tb').innerHTML=head+(lv==='ielts_wt1'?'<div id="wt1HwBar"></div>':'')+'<div id="hmBox"></div>';
     bindTop();
+    if(lv==='ielts_wt1' && $('#wt1HwBar')) renderWT1HwScoresBar($('#wt1HwBar'));
     HM.renderTeacherMonth($('#hmBox'), key, lv, T.stMon);
     return;
   }
@@ -5829,7 +5869,7 @@ function tabStudents(){
       .catch(function(e){ $('#tb').innerHTML=head+'<div class="card err">'+esc(e.message||e)+'</div>'; bindTop(); });
     return;
   }
-  var all=hit.list, q=plainVi(T.stQ);
+  var all=wt1DedupRows(key, hit.list), q=plainVi(T.stQ);
   var act=all.filter(function(s){ return s.active; });
   var weak=act.filter(function(s){ return s.stats && s.stats.rate!==null && s.stats.rate<60; });
   var list=all.filter(function(s){
@@ -6037,10 +6077,11 @@ function printCards(cls, list){
     w.document.close();
   };
   if(list) go(list);
-  else api('t_cards',T.pin,cls).then(function(arr){ if(!arr.length){ w.close(); toast('Lớp chưa có học viên'); return; } go(arr); }).catch(function(e){ w.close(); toast(e.message); });
+  else api('t_cards',T.pin,cls).then(function(arr){ arr=wt1DedupRows(cls, arr); if(!arr.length){ w.close(); toast('Lớp chưa có học viên'); return; } go(arr); }).catch(function(e){ w.close(); toast(e.message); });
 }
 function zaloCodes(cls){
   api('t_cards',T.pin,cls).then(function(arr){
+    arr=wt1DedupRows(cls, arr);
     copyText('📚 Bài tập về nhà lớp '+cls+'\nTừ nay mỗi bạn có 1 mã đăng nhập riêng (không cần nhập tên nữa). Ba mẹ bấm đúng link của con, lần sau điện thoại tự nhớ ạ:\n\n'+
       arr.map(function(s){ return '• '+s.name+': '+s.code+'\n  '+studentLink(s.code); }).join('\n')+'\n\nNên mở bằng Chrome hoặc Safari để ghi âm được ạ.');
   }).catch(function(e){ toast(e.message); });
@@ -6054,7 +6095,8 @@ function tabLinks(){
       '<p class="lead">Cả trung tâm dùng <b>chung 1 link</b>. Mỗi học viên có <b>1 mã đăng nhập riêng</b> (in thẻ có mã QR, hoặc gửi tin Zalo từng bạn). Mã PIN lớp vẫn dùng được cho bạn chưa có thẻ.</p>'+
       '<div class="card row between"><div style="min-width:0;flex:1"><b>🔗 Link làm bài (mọi lớp)</b><div class="muted small" style="word-break:break-all">'+esc(url)+'</div></div><button class="btn sm soft" id="cpurl">Sao chép</button></div>'+
       '<div class="card"><h3>🔑 Mã từng lớp</h3>'+(list.length?list.map(function(c){
-        return '<div class="pinrow" data-id="'+esc(c.id)+'"><div class="n">'+esc(c.name)+'<div class="muted small" style="font-weight:500">'+c.students+' học viên'+(c.active?'':' · đang khoá')+'</div></div>'+
+        var scCnt=/writing\s*task\s*1\s*7\.cn/i.test(c.name||'')?Object.keys(WT1_CANONICAL_CODES).length:c.students;
+        return '<div class="pinrow" data-id="'+esc(c.id)+'"><div class="n">'+esc(c.name)+'<div class="muted small" style="font-weight:500">'+scCnt+' học viên'+(c.active?'':' · đang khoá')+'</div></div>'+
           (isAdmin()?'<input type="text" class="cp_pin" inputmode="numeric" maxlength="6" value="'+esc(c.pin)+'"><label class="switch small"><input type="checkbox" class="cp_act"'+(c.active?' checked':'')+'> Mở</label><button class="btn sm cp_save">Lưu</button>'
             :'<span class="chip brand" style="font-size:16px;letter-spacing:2px">'+esc(c.pin)+'</span>')+
           '<button class="btn sm soft cp_card" data-n="'+esc(c.name)+'">🖨 In thẻ</button><button class="btn sm plain cp_codes" data-n="'+esc(c.name)+'">📋 Mã từng bạn</button><button class="btn sm plain cp_ph" data-n="'+esc(c.name)+'">👪 Link phụ huynh</button><button class="btn sm plain cp_msg" data-n="'+esc(c.name)+'" data-p="'+esc(c.pin)+'">📋 Tin Zalo (mã lớp)</button></div>';
@@ -7986,13 +8028,58 @@ function wt1Form(preSid){
     };
   }).catch(function(e){ toast(e.message||e); });
 }
+function renderWT1HwScoresBar(box){
+  if(!box) return;
+  box.innerHTML='<div class="card"><div class="muted small">⏳ Đang tải thanh điểm BTVN viết tay theo buổi (Dec 2026)…</div></div>';
+  fetch('./wt1_hw_scores.json?v=1&_=' + Date.now()).then(function(r){ if(!r.ok) throw new Error('Chưa có dữ liệu điểm'); return r.json(); }).then(function(d){
+    var sess = d.sessions || [], studs = d.students || [];
+    if(!sess.length || !studs.length){ box.innerHTML=''; return; }
+    var avgOf = function(sc){
+      var vals = sess.map(function(s){ return sc[s]; }).filter(function(v){ return v!=null && !isNaN(v); });
+      return vals.length ? (Math.round(vals.reduce(function(a,b){ return a+b; },0)/vals.length*10)/10) : null;
+    };
+    var colStyle = function(v){
+      if(v==null) return '';
+      return v>=5.5?'background:#DDF5E5;color:#0E6B34;font-weight:700':v>=4.5?'background:#FFF3D6;color:#8A5B00;font-weight:700':'background:#FBE3E0;color:#B3261E;font-weight:700';
+    };
+    var sumRow = sess.map(function(s){
+      var vals = studs.map(function(st){ return (st.scores||{})[s]; }).filter(function(v){ return v!=null; });
+      var a = vals.length ? (vals.reduce(function(p,c){ return p+c; },0)/vals.length).toFixed(1) : '–';
+      return '<span class="chip ok">'+esc(s)+': '+vals.length+' bài · TB '+a+'</span>';
+    }).join(' ');
+    box.innerHTML='<div class="card" style="border:1.5px solid #C4B5FD;background:#FAF5FF;margin-bottom:12px">' +
+      '<div class="row between" style="flex-wrap:wrap;gap:8px;margin-bottom:8px">' +
+        '<div><b style="color:#4C1D95">✍️ Thanh điểm BTVN viết tay theo buổi (Dec 2026)</b>' +
+        '<div class="muted small">Đồng bộ tự động từ thư mục chấm bài Writing Task 1</div></div>' +
+        '<button type="button" class="btn sm soft" id="wt1CpHw">📋 Sao chép bảng điểm</button>' +
+      '</div>' +
+      '<div class="chips" style="margin-bottom:8px">'+sumRow+'</div>' +
+      '<div style="overflow:auto;max-height:360px;background:#fff;border-radius:10px;border:1px solid #E9D5FF">' +
+        '<table class="hm-t" style="width:100%"><thead><tr><th style="text-align:left">#</th><th style="text-align:left">Học viên</th>' +
+          sess.map(function(s){ return '<th>'+esc(s)+'</th>'; }).join('') + '<th>ĐTB</th></tr></thead><tbody>' +
+          studs.map(function(st, i){
+            var sc = st.scores || {}, avg = avgOf(sc);
+            return '<tr><td class="muted small">'+(i+1)+'</td><td class="nm" style="text-align:left;font-weight:600">'+esc(st.name)+'</td>' +
+              sess.map(function(s){ var v=sc[s]; return '<td style="'+colStyle(v)+'">'+(v!=null?v.toFixed(1):'<span class="muted">–</span>')+'</td>'; }).join('') +
+              '<td><b>'+(avg!=null?avg.toFixed(1):'–')+'</b></td></tr>';
+          }).join('') +
+        '</tbody></table>' +
+      '</div></div>';
+    var cp=$('#wt1CpHw',box);
+    if(cp) cp.onclick=function(){
+      copyText('✍️ ĐIỂM BTVN IELTS WRITING TASK 1 (DEC 2026)\n' +
+        studs.map(function(st,i){ var sc=st.scores||{}; return (i+1)+'. '+st.name+': '+sess.map(function(s){ return s+' '+(sc[s]!=null?sc[s]:'–'); }).join(' | '); }).join('\n'));
+    };
+  }).catch(function(){ box.innerHTML=''; });
+}
 function renderWT1TeacherPanel(container){
   WT1.isTeacher = true;
   if(WT1.timer){ clearInterval(WT1.timer); WT1.timer = null; }
   container.innerHTML = '<div class="card"><div class="muted">Đang tải 24 buổi IELTS Writing Task 1…</div></div>';
   loadWT1Data().then(function(data){
     var sessions = data.sessions || [], used = wt1AssignedMap();
-    var html = '<div class="card" style="background:linear-gradient(135deg,#F5F3FF,#EDE9FE);border:1.5px solid #C4B5FD">' +
+    var html = '<div id="wt1HwPanelBar"></div>' +
+      '<div class="card" style="background:linear-gradient(135deg,#F5F3FF,#EDE9FE);border:1.5px solid #C4B5FD">' +
       '<div class="row between" style="flex-wrap:wrap;gap:10px">' +
       '<div><h3 style="margin:0;color:#4C1D95">✍️ Kho 24 Buổi IELTS Writing Task 1</h3>' +
       '<div class="muted small" style="margin-top:4px">Bấm <b>📤 Giao buổi này</b> sau khi dạy xong buổi đó. Học viên chỉ làm được các buổi cô đã giao và có thể làm lại bài cũ để tăng hạng.</div></div>' +
@@ -8013,6 +8100,7 @@ function renderWT1TeacherPanel(container){
       html += '</div>';
     });
     container.innerHTML = html;
+    renderWT1HwScoresBar($('#wt1HwPanelBar', container));
     $$('[data-wt1give]').forEach(function(b){ b.onclick=function(){ wt1Form(+b.dataset.wt1give); }; });
     $$('[data-wt1prev]').forEach(function(b){ b.onclick=function(){ openWT1Session(+b.dataset.wt1prev, $('#tb'), null); }; });
     $('#wt1lbBtn').onclick = function(){ renderWT1Leaderboard($('#tb'), function(){ tabHomework(); }); };
