@@ -1622,10 +1622,10 @@ function tabReports(){
 
   var bindTop = function(){
     $$('#rpcls button').forEach(function(b){
-      b.onclick = function(){ T.rpCls = b.dataset.c; T.rpTest = ''; tabReports(); };
+      b.onclick = function(){ if(typeof window._rpFlush === 'function') window._rpFlush(); T.rpCls = b.dataset.c; T.rpTest = ''; tabReports(); };
     });
-    if($('#rpViewTable')) $('#rpViewTable').onclick = function(){ T.rpView = 'table'; tabReports(); };
-    if($('#rpViewReports')) $('#rpViewReports').onclick = function(){ T.rpView = 'reports'; tabReports(); };
+    if($('#rpViewTable')) $('#rpViewTable').onclick = function(){ if(typeof window._rpFlush === 'function') window._rpFlush(); T.rpView = 'table'; tabReports(); };
+    if($('#rpViewReports')) $('#rpViewReports').onclick = function(){ if(typeof window._rpFlush === 'function') window._rpFlush(); T.rpView = 'reports'; tabReports(); };
   };
 
   if(!T.rpCls){
@@ -1679,6 +1679,38 @@ function tabReports(){
     if(T.rpTest) r.test = T.rpTest;
     else if(!r.test && r.tests && r.tests[0]) r.test = r.tests[0].id;
   }catch(e){}
+  var activeTestId = r.test || T.rpTest || 'month_1';
+  var scoreKey = T.rpCls + '|' + activeTestId;
+  var srvScores = (T.rpScoreCache || {})[scoreKey];
+  if(!srvScores){
+    $('#tb').innerHTML = head + '<div class="loading"><div><div class="spin"></div>Đang tải bảng điểm đã lưu trên hệ thống…</div></div>';
+    bindTop();
+    api('t_mtScores', T.pin, '__rp__' + activeTestId, T.rpCls).then(function(list){
+      (T.rpScoreCache = T.rpScoreCache || {})[scoreKey] = Array.isArray(list) ? list : [];
+      if(T.tab === 'rep') tabReports();
+    }).catch(function(){
+      (T.rpScoreCache = T.rpScoreCache || {})[scoreKey] = [];
+      if(T.tab === 'rep') tabReports();
+    });
+    return;
+  }
+
+  var srvMap = {}, srvMeta = null;
+  (srvScores || []).forEach(function(sc){
+    if(sc.studentId === '__rp_meta__' && sc.comment && sc.comment.indexOf('__RPMETA__') === 0){
+      try{ srvMeta = JSON.parse(sc.comment.slice(10)); }catch(_){}
+      if(sc.date && (!srvMeta || !srvMeta.date)){ srvMeta = srvMeta || {}; srvMeta.date = sc.date; }
+      return;
+    }
+    if(sc.comment && sc.comment.indexOf('__RP1__') === 0){
+      try{
+        var d = JSON.parse(sc.comment.slice(7));
+        srvMap[sc.studentId || sc.studentName] = d;
+        if(sc.studentName) srvMap[sc.studentName] = d;
+      }catch(_){}
+    }
+  });
+
   var seenIds = {}, uniqueRows = [];
   (r.rows || []).forEach(function(row){
     var uid = row.studentId || row.name;
@@ -1705,16 +1737,21 @@ function tabReports(){
     }
   });
 
-  var storageKey = 'rp_scores_' + T.rpCls + '_' + (r.test || T.rpTest || 'default');
-  var savedScores = {};
+  var storageKey = 'rp_scores_' + T.rpCls + '_' + activeTestId;
+  var savedObj = {}, savedScores = {}, hasDirtyDraft = false;
   try {
-    savedScores = JSON.parse(localStorage.getItem(storageKey) || '{}');
+    savedObj = JSON.parse(localStorage.getItem(storageKey) || '{}') || {};
+    if(savedObj && savedObj._rows){ savedScores = savedObj._rows; hasDirtyDraft = !!savedObj._dirty; }
+    else { savedScores = savedObj; }
   } catch(e){}
 
   var studentItems = uniqueRows.map(function(row, idx){
     var uid = row.studentId || row.name;
-    var saved = savedScores[uid] || savedScores[row.name];
+    var srv = srvMap[uid] || srvMap[row.name];
+    var loc = savedScores[uid] || savedScores[row.name];
+    var saved = (hasDirtyDraft && loc) ? loc : (srv || loc);
     if(saved){
+      var cmtVal = saved.c !== undefined ? saved.c : (saved.comment !== undefined ? saved.comment : '');
       return {
         id: uid,
         name: row.name,
@@ -1724,7 +1761,7 @@ function tabReports(){
         wri: saved.wri !== undefined && saved.wri !== '' ? Number(saved.wri) : '',
         absent: !!saved.absent,
         customCmt: !!saved.customCmt,
-        comment: saved.comment !== undefined ? saved.comment : '',
+        comment: cmtVal,
         rawRow: row
       };
     }
@@ -1751,10 +1788,10 @@ function tabReports(){
   });
 
   var currentTestObj = (r.tests || []).find(function(t){ return t.id === r.test; }) || (r.tests && r.tests[0]);
-  var dateStorageKey = 'rp_date_' + T.rpCls + '_' + (r.test || 'month_1');
+  var dateStorageKey = 'rp_date_' + T.rpCls + '_' + activeTestId;
   var savedDate = '';
   try{ savedDate = localStorage.getItem(dateStorageKey) || ''; }catch(e){}
-  var activeDate = savedDate || (currentTestObj && currentTestObj.date) || '';
+  var activeDate = (srvMeta && srvMeta.date) || savedDate || (currentTestObj && currentTestObj.date) || '';
   if(currentTestObj && activeDate) currentTestObj.date = activeDate;
   var testOpts = (r.tests || []).map(function(t){
     var dStr = (t.id === (currentTestObj && currentTestObj.id) ? activeDate : t.date) || '';
@@ -1768,7 +1805,8 @@ function tabReports(){
         '<label class="small muted">Ngày KT:</label><input type="date" id="rpTestDate" value="' + esc(activeDate) + '" style="width:auto;padding:5px 8px;border:1.5px solid #CBD5E1;border-radius:8px;font-weight:600">'+
         '<button class="btn sm soft" id="rpAddTestBtn">+ Thêm bài kiểm tra</button>'+
       '</div>'+
-      '<div class="row" style="flex-wrap:wrap;gap:6px">'+
+      '<div class="row" style="flex-wrap:wrap;gap:6px;align-items:center">'+
+        '<span id="rpAutoStatus" class="small muted" style="margin-right:4px">'+(hasDirtyDraft?'⏳ Có thay đổi chưa đồng bộ…':(Object.keys(srvMap).length?'✅ Đã đồng bộ máy chủ':''))+'</span>'+
         '<button class="btn sm" id="rpSaveScoresBtn" style="background:#0E7C72;color:#fff">💾 Lưu bảng điểm</button>'+
         '<button class="btn sm plain" id="rpCopyTableBtn">📋 Chép bảng điểm</button>'+
         (isAdmin() ? '<button class="btn sm soft" id="rpmake">🔄 Cập nhật báo cáo</button>' : '')+
@@ -1852,16 +1890,18 @@ function tabReports(){
 function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
   schema = schema || rpSchema(T.rpCls);
   var colMap = {}; schema.cols.forEach(function(c){ colMap[c.key] = c; });
-  if($('#rpw')) $('#rpw').onchange = function(){ T.rpTest = this.value; tabReports(); };
+  var activeTestId = r.test || T.rpTest || 'month_1';
+  if($('#rpw')) $('#rpw').onchange = function(){ if(typeof window._rpFlush === 'function') window._rpFlush(); T.rpTest = this.value; tabReports(); };
   if($('#rpTestDate')) $('#rpTestDate').onchange = function(){
     var dVal = this.value;
-    var dKey = 'rp_date_' + T.rpCls + '_' + (r.test || 'month_1');
+    var dKey = 'rp_date_' + T.rpCls + '_' + activeTestId;
     try{ localStorage.setItem(dKey, dVal); }catch(e){}
     if(r.tests){
       var tObj = r.tests.find(function(t){ return t.id === r.test; });
       if(tObj) tObj.date = dVal;
     }
     toast('📅 Đã lưu ngày kiểm tra: ' + (dVal ? fmtD(dVal) : 'trống'));
+    rpScheduleAutoSave();
   };
   if($('#rpmake')) $('#rpmake').onclick = function(){
     var b = this; b.disabled = true; b.textContent = 'Đang tạo…';
@@ -1902,10 +1942,11 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
       var idx = Number(tr.dataset.stidx);
       var field = this.dataset.field;
       var item = studentItems[idx];
-      var val = this.value.trim();
+      var val = this.value.trim().replace(',', '.');
       var col = colMap[field] || { max:25, min:0, warn:12.5 };
       var num = val === '' ? '' : Math.min(col.max, Math.max(col.min || 0, Number(val)));
       if(val !== '' && !isNaN(num)) this.value = num;
+      else if(val !== '' && isNaN(num)) num = '';
       item[field] = num;
 
       if(num !== '' && Number(num) < col.warn){
@@ -2002,8 +2043,9 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
     };
   });
 
-  var rpAutoTimer = null;
-  function rpSaveNow(silent){
+  var rpAutoTimer = null, rpSaving = false, rpNeedResave = false;
+  var rpClsSnap = T.rpCls, rpTestSnap = activeTestId;
+  function rpBuildDraft(){
     var toSave = {};
     studentItems.forEach(function(item){
       var tot = rpCalcTotal(item, schema);
@@ -2013,21 +2055,82 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
         total: total, absent: item.absent, customCmt: item.customCmt, comment: item.comment
       };
     });
-    try {
-      localStorage.setItem(storageKey, JSON.stringify(toSave));
-      var btn = $('#rpSaveScoresBtn');
-      if(btn){ btn.textContent = '✅ Đã tự lưu'; setTimeout(function(){ if(btn) btn.textContent = '💾 Lưu bảng điểm'; }, 1500); }
-      if(!silent) toast('💾 Đã lưu bảng điểm bài kiểm tra tháng thành công!');
-    } catch(e){
-      if(!silent) toast('Lỗi lưu điểm: ' + (e.message || e));
-    }
+    return toSave;
+  }
+  function rpSaveLocalDraft(dirty){
+    try{
+      localStorage.setItem(storageKey, JSON.stringify({ _dirty: !!dirty, _ts: Date.now(), _rows: rpBuildDraft() }));
+    }catch(e){}
+  }
+  function rpSetStatus(msg, color){
+    var st = $('#rpAutoStatus');
+    if(st){ st.textContent = msg; st.style.color = color || ''; }
+  }
+  function rpSaveNow(silent){
+    clearTimeout(rpAutoTimer);
+    rpAutoTimer = null;
+    rpSaveLocalDraft(true);
+    if(rpSaving){ rpNeedResave = true; return; }
+    rpSaving = true;
+    var btn = $('#rpSaveScoresBtn');
+    if(btn) btn.textContent = '🔄 Đang lưu…';
+    rpSetStatus('🔄 Đang lưu lên hệ thống…', '#0369A1');
+
+    var dVal = ($('#rpTestDate') && $('#rpTestDate').value) || ((r.tests||[]).find(function(t){ return t.id===rpTestSnap; })||{}).date || '';
+    var curTitle = ((r.tests||[]).find(function(t){ return t.id===rpTestSnap; })||{}).title || 'Kiểm tra tháng';
+    var srvRows = [{
+      studentId: '__rp_meta__',
+      studentName: '__rp_meta__',
+      p1: '',
+      p2: '',
+      comment: '__RPMETA__' + JSON.stringify({ title: curTitle, date: dVal })
+    }];
+    studentItems.forEach(function(item){
+      var tot = rpCalcTotal(item, schema);
+      var total = (tot !== '' && !item.absent) ? tot : '';
+      var payload = {
+        spk: item.spk, lis: item.lis, rea: item.rea, wri: item.wri,
+        absent: !!item.absent, customCmt: !!item.customCmt, c: item.comment || ''
+      };
+      srvRows.push({
+        studentId: item.id,
+        studentName: item.name,
+        p1: total,
+        p2: item.absent ? 1 : 0,
+        comment: '__RP1__' + JSON.stringify(payload)
+      });
+    });
+
+    api('t_mtSave', T.pin, '__rp__' + rpTestSnap, rpClsSnap, dVal, srvRows).then(function(){
+      rpSaving = false;
+      (T.rpScoreCache = T.rpScoreCache || {})[rpClsSnap + '|' + rpTestSnap] = srvRows.map(function(rw){
+        return { studentId: rw.studentId, studentName: rw.studentName, p1: rw.p1, p2: rw.p2, comment: rw.comment, date: dVal };
+      });
+      rpSaveLocalDraft(false);
+      var nowStr = new Date().toTimeString().slice(0, 8);
+      rpSetStatus('✅ Đã tự động lưu lúc ' + nowStr, '#0E7C72');
+      if(btn){ btn.textContent = '✅ Đã lưu'; setTimeout(function(){ if(btn) btn.textContent = '💾 Lưu bảng điểm'; }, 1500); }
+      if(!silent) toast('💾 Đã lưu bảng điểm lên hệ thống thành công!');
+      if(rpNeedResave){ rpNeedResave = false; rpSaveNow(true); }
+    }).catch(function(e){
+      rpSaving = false;
+      rpSetStatus('⚠️ Lỗi lưu máy chủ (đã giữ nháp trên máy)', '#B91C1C');
+      if(btn) btn.textContent = '💾 Lưu bảng điểm';
+      if(!silent) toast('⚠️ Chưa lưu được lên máy chủ: ' + (e.message || e) + ' (đã giữ nháp trên máy)');
+      if(rpNeedResave){ rpNeedResave = false; rpSaveNow(true); }
+    });
   }
   function rpScheduleAutoSave(){
+    rpSaveLocalDraft(true);
     clearTimeout(rpAutoTimer);
     var btn = $('#rpSaveScoresBtn');
-    if(btn) btn.textContent = '⏳ Đang tự lưu…';
+    if(btn) btn.textContent = '⏳ Tự lưu (2s)…';
+    rpSetStatus('⏳ Tự động lưu sau 2 giây…', '#B45309');
     rpAutoTimer = setTimeout(function(){ rpSaveNow(true); }, 2000);
   }
+  window._rpFlush = function(){
+    if(rpAutoTimer){ clearTimeout(rpAutoTimer); rpAutoTimer = null; rpSaveNow(true); }
+  };
   if($('#rpScoreTable')){
     $('#rpScoreTable').addEventListener('input', rpScheduleAutoSave);
     $('#rpScoreTable').addEventListener('click', function(ev){
@@ -2035,8 +2138,14 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
     });
   }
   if($('#rpSaveScoresBtn')){
-    $('#rpSaveScoresBtn').onclick = function(){ clearTimeout(rpAutoTimer); rpSaveNow(false); };
+    $('#rpSaveScoresBtn').onclick = function(){ rpSaveNow(false); };
   }
+  try{
+    var _dCheck = JSON.parse(localStorage.getItem(storageKey) || '{}');
+    if(_dCheck && _dCheck._dirty && studentItems.length){
+      rpAutoTimer = setTimeout(function(){ rpSaveNow(true); }, 2000);
+    }
+  }catch(_){}
 
   if($('#rpCopyTableBtn')){
     $('#rpCopyTableBtn').onclick = function(){
@@ -6831,6 +6940,7 @@ function lpProcess(box, r){
   });
 }
 function lpDocViewer(url, title){
+  if(/1drv\.ms|onedrive\.live\.com/i.test(url)){ window.open(url, '_blank', 'noopener,noreferrer'); return; }
   var V=document.createElement('div'); V.className='lpvid';
   V.addEventListener('contextmenu',function(e){ e.preventDefault(); return false; });
   var hasWheel = LPX.cur && window.CLASSROOM_GAMES;
