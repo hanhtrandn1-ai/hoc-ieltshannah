@@ -1339,7 +1339,8 @@ function rpSchema(clsName){
   }
   if(lvs.starters || lvs.movers || lvs.flyers || /starter|mover|flyer|\bkt\s*[smf]/.test(cl)){
     return {
-      key:'smf', title:'STARTERS / MOVERS / FLYERS – 60 ĐIỂM', maxTotal:60, single:false,
+      key:'smf', isMoverFlyer:!!(lvs.movers || lvs.flyers || /mover|flyer|\bkt\s*[mf]/.test(cl)),
+      title:'STARTERS / MOVERS / FLYERS – 60 ĐIỂM', maxTotal:60, single:false,
       cols:[
         { key:'spk', label:'Vocab', max:15, min:0, step:0.5, warn:7.5 },
         { key:'lis', label:'Grammar', max:15, min:0, step:0.5, warn:7.5 },
@@ -1387,6 +1388,10 @@ function rpParseSkillsFromText(text){
   return res;
 }
 
+function rpIs50Exc(schema){
+  return !!(schema && (schema.key === 'xaynen' || schema.isMoverFlyer));
+}
+
 function rpAutoComment(item, absent, total, schema){
   if(absent) return 'Vắng buổi kiểm tra';
   if(total === '' || total === null || total === undefined) return '';
@@ -1397,8 +1402,9 @@ function rpAutoComment(item, absent, total, schema){
     if(b >= 5.5) return 'Đạt yêu cầu cơ bản, cần chú ý thì & paraphrase';
     return 'Cần ôn kỹ lại bố cục 4 đoạn và từ vựng xu hướng/so sánh';
   }
-  var pct = schema ? (Number(total) / (schema.maxTotal || 100) * 100) : Number(total);
-  if(pct >= 98) return 'Xuất sắc toàn diện 🌟';
+  var totN = Number(total);
+  var pct = schema ? (totN / (schema.maxTotal || 100) * 100) : totN;
+  if(rpIs50Exc(schema) ? (totN >= 59) : (pct >= 98)) return 'Xuất sắc toàn diện 🌟';
   var weak = [];
   (schema ? schema.cols : []).forEach(function(c){
     var v = item[c.key];
@@ -1406,7 +1412,7 @@ function rpAutoComment(item, absent, total, schema){
   });
   if(weak.length === 1) return 'Còn yếu phần ' + weak[0] + ', cần rèn luyện thêm';
   if(weak.length >= 2) return 'Cần rèn luyện thêm ' + weak.join(' & ');
-  if(pct >= 90) return 'Làm bài rất tốt, tiếp thu bài nhanh và tự tin';
+  if(rpIs50Exc(schema) ? (totN >= 50) : (pct >= 90)) return 'Làm bài rất tốt, tiếp thu bài nhanh và tự tin';
   if(pct >= 80) return 'Nắm bài tốt, có ý thức học tập chăm chỉ';
   if(pct >= 65) return 'Đạt yêu cầu, cần chú ý ôn tập thêm';
   return 'Cần cố gắng nhiều hơn và dành thêm thời gian ôn bài';
@@ -1423,8 +1429,13 @@ function rpGetGrade(total, isAbsent, schema){
     return { text:'Cần cải thiện', style:'background:#fee2e2;color:#991b1b;font-weight:700' };
   }
   var pct = schema ? (t / (schema.maxTotal || 100) * 100) : t;
-  if(pct >= 98) return { text:'Giỏi nhất 🏆', style:'background:#581c87;color:#fff;font-weight:700' };
-  if(pct >= 90) return { text:'Xuất sắc 🌟', style:'background:#f3e8ff;color:#6b21a8;font-weight:700' };
+  if(rpIs50Exc(schema)){
+    if(t >= 59) return { text:'Giỏi nhất 🏆', style:'background:#581c87;color:#fff;font-weight:700' };
+    if(t >= 50) return { text:'Xuất sắc 🌟', style:'background:#f3e8ff;color:#6b21a8;font-weight:700' };
+  } else {
+    if(pct >= 98) return { text:'Giỏi nhất 🏆', style:'background:#581c87;color:#fff;font-weight:700' };
+    if(pct >= 90) return { text:'Xuất sắc 🌟', style:'background:#f3e8ff;color:#6b21a8;font-weight:700' };
+  }
   if(pct >= 80) return { text:'Giỏi', style:'background:#dbeafe;color:#1e40af;font-weight:700' };
   if(pct >= 65) return { text:'Khá', style:'background:#dcfce7;color:#166534;font-weight:700' };
   if(pct >= 50) return { text:'Đạt', style:'background:#ffedd5;color:#9a3412;font-weight:700' };
@@ -1519,6 +1530,13 @@ function rpCertTier(tot, schema){
     if(b >= 8.0) return { key:'best', order:1, label:'The best student', color:'#061b4d', accent:'#1e3a8a', vi:'Giỏi nhất' };
     if(b >= 7.0) return { key:'exc', order:2, label:'Excellent student', color:'#940b05', accent:'#b91c1c', vi:'Xuất sắc' };
     if(b >= 6.0) return { key:'vg', order:3, label:'Very good student', color:'#8c52ff', accent:'#6d28d9', vi:'Giỏi' };
+    return { key:'other', order:4, label:'Certificate of Effort', color:'#0E7C72', accent:'#0f766e', vi:rpGetGrade(tot,false,schema).text };
+  }
+  if(rpIs50Exc(schema)){
+    var n = Number(tot);
+    if(n >= 59) return { key:'best', order:1, label:'The best student', color:'#061b4d', accent:'#1e3a8a', vi:'Giỏi nhất' };
+    if(n >= 50) return { key:'exc', order:2, label:'Excellent student', color:'#940b05', accent:'#b91c1c', vi:'Xuất sắc' };
+    if(pct >= 80) return { key:'vg', order:3, label:'Very good student', color:'#8c52ff', accent:'#6d28d9', vi:'Giỏi' };
     return { key:'other', order:4, label:'Certificate of Effort', color:'#0E7C72', accent:'#0f766e', vi:rpGetGrade(tot,false,schema).text };
   }
   if(pct >= 98) return { key:'best', order:1, label:'The best student', color:'#061b4d', accent:'#1e3a8a', vi:'Giỏi nhất' };
@@ -6461,7 +6479,7 @@ function xnOpenTestPdf(m, mode){
           '<table class="t"><tr><th>#</th><th>Câu tiếng Việt</th><th>Model answer</th><th>Structure / check</th></tr>'+p4Ans+'</table>'+
           '<div class="secbar"><span>QUY ĐỔI ĐIỂM SANG TEST REPORT (TỔNG 60 ĐIỂM)</span><span>60 PTS</span></div>'+
           '<table class="t"><tr><th>NEED IMPROVEMENT (★)</th><th>PASS (★★)</th><th>GOOD (★★★)</th><th>VERY GOOD (★★★★)</th><th>EXCELLENT (★★★★★)</th><th>THE BEST (★★★★★)</th></tr>'+
-          '<tr style="text-align:center;font-weight:700"><td>0 – 29</td><td>30 – 39</td><td>40 – 46</td><td>47 – 52</td><td>53 – 58</td><td>59 – 60</td></tr></table>'+
+          '<tr style="text-align:center;font-weight:700"><td>0 – 29</td><td>30 – 39</td><td>40 – 46</td><td>47 – 49</td><td>50 – 58</td><td>59 – 60</td></tr></table>'+
         '</div>';
     }
     w.document.open();
