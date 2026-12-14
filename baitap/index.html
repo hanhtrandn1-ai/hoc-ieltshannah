@@ -1680,36 +1680,35 @@ function tabReports(){
     else if(!r.test && r.tests && r.tests[0]) r.test = r.tests[0].id;
   }catch(e){}
   var activeTestId = r.test || T.rpTest || 'month_1';
-  var scoreKey = T.rpCls + '|' + activeTestId;
-  var srvScores = (T.rpScoreCache || {})[scoreKey];
-  if(!srvScores){
-    $('#tb').innerHTML = head + '<div class="loading"><div><div class="spin"></div>Đang tải bảng điểm đã lưu trên hệ thống…</div></div>';
+  function rpStoreId(cls, tid){
+    return 'rp_store__' + plainVi(cls||'').replace(/[^a-z0-9]+/gi,'_').replace(/^_|_$/g,'') + '__' + String(tid||'month_1').replace(/[^a-z0-9_-]+/gi,'_');
+  }
+  var nowMs = Date.now();
+  if(!T.rpSyncAt || (nowMs - T.rpSyncAt) > 15000){
+    T.rpSyncAt = nowMs;
+    $('#tb').innerHTML = head + '<div class="loading"><div><div class="spin"></div>Đang đồng bộ bảng điểm từ hệ thống…</div></div>';
     bindTop();
-    api('t_mtScores', T.pin, '__rp__' + activeTestId, T.rpCls).then(function(list){
-      (T.rpScoreCache = T.rpScoreCache || {})[scoreKey] = Array.isArray(list) ? list : [];
+    api('t_load', T.pin).then(function(d){
+      if(d && Array.isArray(d.assignments) && T.data) T.data.assignments = d.assignments;
       if(T.tab === 'rep') tabReports();
     }).catch(function(){
-      (T.rpScoreCache = T.rpScoreCache || {})[scoreKey] = [];
       if(T.tab === 'rep') tabReports();
     });
     return;
   }
 
   var srvMap = {}, srvMeta = null;
-  (srvScores || []).forEach(function(sc){
-    if(sc.studentId === '__rp_meta__' && sc.comment && sc.comment.indexOf('__RPMETA__') === 0){
-      try{ srvMeta = JSON.parse(sc.comment.slice(10)); }catch(_){}
-      if(sc.date && (!srvMeta || !srvMeta.date)){ srvMeta = srvMeta || {}; srvMeta.date = sc.date; }
-      return;
+  var storeId = rpStoreId(T.rpCls, activeTestId);
+  var storeRec = ((T.data && T.data.assignments) || []).find(function(a){ return a.id === storeId; });
+  if(storeRec && Array.isArray(storeRec.activities) && storeRec.activities[0]){
+    var pack = storeRec.activities[0];
+    if(pack.meta) srvMeta = pack.meta;
+    if(pack.rows && typeof pack.rows === 'object'){
+      Object.keys(pack.rows).forEach(function(k){
+        srvMap[k] = pack.rows[k];
+      });
     }
-    if(sc.comment && sc.comment.indexOf('__RP1__') === 0){
-      try{
-        var d = JSON.parse(sc.comment.slice(7));
-        srvMap[sc.studentId || sc.studentName] = d;
-        if(sc.studentName) srvMap[sc.studentName] = d;
-      }catch(_){}
-    }
-  });
+  }
 
   var seenIds = {}, uniqueRows = [];
   var skipIds = { ha2f07f19c0:1, h1d38920123:1 };
@@ -2080,34 +2079,27 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
 
     var dVal = ($('#rpTestDate') && $('#rpTestDate').value) || ((r.tests||[]).find(function(t){ return t.id===rpTestSnap; })||{}).date || '';
     var curTitle = ((r.tests||[]).find(function(t){ return t.id===rpTestSnap; })||{}).title || 'Kiểm tra tháng';
-    var srvRows = [{
-      studentId: '__rp_meta__',
-      studentName: '__rp_meta__',
-      p1: '',
-      p2: '',
-      comment: '__RPMETA__' + JSON.stringify({ title: curTitle, date: dVal })
-    }];
-    studentItems.forEach(function(item){
-      var tot = rpCalcTotal(item, schema);
-      var total = (tot !== '' && !item.absent) ? tot : '';
-      var payload = {
-        spk: item.spk, lis: item.lis, rea: item.rea, wri: item.wri,
-        absent: !!item.absent, customCmt: !!item.customCmt, c: item.comment || ''
-      };
-      srvRows.push({
-        studentId: item.id,
-        studentName: item.name,
-        p1: total,
-        p2: item.absent ? 1 : 0,
-        comment: '__RP1__' + JSON.stringify(payload)
-      });
-    });
+    var storeId = 'rp_store__' + plainVi(rpClsSnap||'').replace(/[^a-z0-9]+/gi,'_').replace(/^_|_$/g,'') + '__' + String(rpTestSnap||'month_1').replace(/[^a-z0-9_-]+/gi,'_');
+    var rowsObj = rpBuildDraft();
+    var assignPayload = {
+      id: storeId,
+      level: '_rp_store_',
+      title: '__RP_STORE__ ' + rpClsSnap + ' ' + rpTestSnap,
+      description: dVal || '',
+      draft: true,
+      classes: [rpClsSnap],
+      activities: [{ meta: { title: curTitle, date: dVal }, rows: rowsObj }]
+    };
 
-    api('t_mtSave', T.pin, '__rp__' + rpTestSnap, rpClsSnap, dVal, srvRows).then(function(){
+    api('t_saveAssignment', T.pin, assignPayload).then(function(){
       rpSaving = false;
-      (T.rpScoreCache = T.rpScoreCache || {})[rpClsSnap + '|' + rpTestSnap] = srvRows.map(function(rw){
-        return { studentId: rw.studentId, studentName: rw.studentName, p1: rw.p1, p2: rw.p2, comment: rw.comment, date: dVal };
-      });
+      T.rpSyncAt = Date.now();
+      if(T.data && Array.isArray(T.data.assignments)){
+        var idx = T.data.assignments.findIndex(function(a){ return a.id === storeId; });
+        var memRec = { id: storeId, level: '_rp_store_', title: assignPayload.title, description: dVal || '', published: false, classes: [rpClsSnap], activities: assignPayload.activities };
+        if(idx >= 0) T.data.assignments[idx] = memRec;
+        else T.data.assignments.push(memRec);
+      }
       rpSaveLocalDraft(false);
       var nowStr = new Date().toTimeString().slice(0, 8);
       rpSetStatus('✅ Đã tự động lưu lúc ' + nowStr, '#0E7C72');
