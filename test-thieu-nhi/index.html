@@ -113,8 +113,16 @@
     <div class="bd-grid" id="resBreakdown"></div>
 
     <div style="background:#f8fafc;border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:10px">
-      <b style="color:var(--navy)">💡 Lộ trình cô Hannah đề xuất:</b>
+      <b style="color:var(--navy)">💡 Lộ trình &amp; Tiêu chí xếp lớp cô Hannah đề xuất:</b>
       <p id="resAdvice" style="margin:6px 0 0;color:var(--muted);font-size:14.5px"></p>
+    </div>
+
+    <div style="margin-top:16px;overflow-x:auto">
+      <h3 style="margin:0 0 8px;font-size:15px">📋 Tiêu chí phân loại lớp Tiếng Anh Thiếu Nhi (tự động đối chiếu):</h3>
+      <table style="width:100%;border-collapse:collapse;font-size:13px;border:1px solid var(--line);border-radius:12px;overflow:hidden">
+        <thead><tr style="background:#f1f5f9;text-align:left"><th style="padding:9px 10px">Lớp phù hợp</th><th style="padding:9px 10px">Tiêu chí điểm &amp; độ tuổi</th><th style="padding:9px 10px">Lịch học hiện có</th></tr></thead>
+        <tbody id="resCriteriaBody"></tbody>
+      </table>
     </div>
 
     <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
@@ -229,28 +237,61 @@
       if(answers[i] === q.ans){ total++; partScores[q.part]++; }
     });
     var age = new Date().getFullYear() - Number(student.birth);
-    var recClass = 'Super Kids', advice = '';
-    if(total <= 6 || (age <= 7 && total <= 9)){
-      recClass = 'Super Kids (Khởi động)';
-      advice = 'Bé phù hợp lớp Super Kids: làm quen bảng chữ cái & ghép âm Jolly Phonics, từ vựng qua trò chơi vận động và phản xạ hỏi-đáp tự nhiên (Lịch: T2 & T4 17h30 hoặc T7 & CN 16h15 tại Kim Thượng).';
-    } else if(total <= 11){
-      recClass = 'Happy Kids';
-      advice = 'Bé đã có nền tảng ban đầu và phù hợp lớp Happy Kids: phát triển đều 4 kỹ năng Nghe – Nói – Đọc – Viết và chuẩn bị bước vào hệ thống Cambridge (Lịch: Kim Thượng & Ninh Phát).';
-    } else if(total <= 16){
-      recClass = 'Cambridge Starters (Pre-A1)';
-      advice = 'Bé nắm tốt từ vựng cơ bản, phù hợp lớp Starters để chuẩn hóa ngữ pháp Pre-A1, ghép câu hoàn chỉnh và luyện phản xạ Speaking 4 phần.';
-    } else if(total <= 21){
-      recClass = 'Cambridge Movers (A1)';
-      advice = 'Bé có nền tảng rất tốt! Phù hợp lớp Movers để mở rộng thì Quá khứ đơn, so sánh, mô tả tranh Speaking và giải đề chuẩn Cambridge A1.';
-    } else {
-      recClass = 'Cambridge Flyers (A2)';
-      advice = 'Xuất sắc! Bé đạt mức sẵn sàng cho lớp Flyers (A2) để luyện ngữ pháp nâng cao, đọc hiểu học thuật và chuẩn bị chuyển tiếp lên bậc Xây Nền / IELTS THCS.';
-    }
+    var tierIdx = 0;
+    if(total <= 6 || (age <= 7 && total <= 9)) tierIdx = 0;
+    else if(total <= 11) tierIdx = 1;
+    else if(total <= 16) tierIdx = 2;
+    else if(total <= 21) tierIdx = 3;
+    else tierIdx = 4;
+
+    var tiers = [
+      {
+        name:'Super Kids (Khởi động)',
+        criteria:'0–6/25 điểm (hoặc bé 5–7 tuổi ≤ 9/25)',
+        sched:'Kim Thượng: T2 & T4 (17h30) · T7 & CN (16h15)',
+        advice:'Bé phù hợp lớp Super Kids: làm quen bảng chữ cái & ghép âm Jolly Phonics, từ vựng qua trò chơi vận động và phản xạ hỏi-đáp tự nhiên.'
+      },
+      {
+        name:'Happy Kids',
+        criteria:'7–11/25 điểm (nắm từ vựng & câu đơn cơ bản)',
+        sched:'KT: T2 & T6 (19h), T7 & CN (9h30) · NP: T3 & T6 (18h)',
+        advice:'Bé đã có nền tảng ban đầu và phù hợp lớp Happy Kids: phát triển đều 4 kỹ năng Nghe – Nói – Đọc – Viết và chuẩn bị bước vào hệ thống Cambridge.'
+      },
+      {
+        name:'Cambridge Starters (Pre-A1)',
+        criteria:'12–16/25 điểm (vững ngữ pháp Pre-A1)',
+        sched:'Kim Thượng & Ninh Phát (theo lịch xếp lớp)',
+        advice:'Bé nắm tốt từ vựng cơ bản, phù hợp lớp Starters để chuẩn hóa ngữ pháp Pre-A1, ghép câu hoàn chỉnh và luyện phản xạ Speaking 4 phần.'
+      },
+      {
+        name:'Cambridge Movers (A1)',
+        criteria:'17–21/25 điểm (đạt phần Quá khứ đơn, so sánh)',
+        sched:'KT: T3 & T5 (19h15), T7 & CN (9h30 / 14h30) · NP: T7 & CN (17h)',
+        advice:'Bé có nền tảng rất tốt! Phù hợp lớp Movers để mở rộng thì Quá khứ đơn, so sánh, mô tả tranh Speaking và giải đề chuẩn Cambridge A1.'
+      },
+      {
+        name:'Cambridge Flyers (A2)',
+        criteria:'22–25/25 điểm (đạt thì Hoàn thành, điều kiện, đọc hiểu)',
+        sched:'Ninh Phát: T7 & CN (15h00)',
+        advice:'Xuất sắc! Bé đạt mức sẵn sàng cho lớp Flyers (A2) để luyện ngữ pháp nâng cao, đọc hiểu học thuật và chuẩn bị chuyển tiếp lên bậc Xây Nền / IELTS THCS.'
+      }
+    ];
+    var chosen = tiers[tierIdx];
+    var recClass = chosen.name;
 
     document.getElementById('resClass').textContent = 'Đề xuất: ' + recClass;
     document.getElementById('resScore').textContent = total + ' / 25 câu đúng';
-    document.getElementById('resMeta').textContent = 'Bé: ' + student.name + ' (Sinh năm ' + student.birth + ') · SĐT PH: ' + student.phone;
-    document.getElementById('resAdvice').textContent = advice;
+    document.getElementById('resMeta').textContent = 'Bé: ' + student.name + ' (Sinh năm ' + student.birth + ' · ' + age + ' tuổi) · SĐT PH: ' + student.phone;
+    document.getElementById('resAdvice').textContent = chosen.advice + ' (Lịch gợi ý: ' + chosen.sched + ').';
+
+    document.getElementById('resCriteriaBody').innerHTML = tiers.map(function(t, idx){
+      var hit = idx === tierIdx;
+      return '<tr style="border-top:1px solid var(--line);background:'+(hit?'#ecfdf5':'#fff')+';font-weight:'+(hit?'700':'400')+'">'+
+        '<td style="padding:9px 10px;color:'+(hit?'#065f46':'var(--navy)')+'">'+(hit?'✅ ':'')+t.name+'</td>'+
+        '<td style="padding:9px 10px">'+t.criteria+'</td>'+
+        '<td style="padding:9px 10px">'+t.sched+'</td>'+
+      '</tr>';
+    }).join('');
 
     var labels = ['Super Kids','Happy Kids','Starters','Movers','Flyers'];
     document.getElementById('resBreakdown').innerHTML = labels.map(function(lb, idx){
@@ -262,7 +303,9 @@
       '👦 Bé: ' + student.name + ' (Sinh năm ' + student.birth + ')',
       '📞 SĐT phụ huynh: ' + student.phone,
       '✅ Điểm tổng: ' + total + '/25 (' + labels.map(function(lb,i){ return lb + ': ' + partScores[i] + '/5'; }).join(' | ') + ')',
-      '🏫 Lớp đề xuất: ' + recClass
+      '📌 Tiêu chí đạt: ' + chosen.criteria,
+      '🏫 Lớp đề xuất: ' + recClass,
+      '⏰ Lịch gợi ý: ' + chosen.sched
     ].join('\n');
 
     document.getElementById('copyResBtn').onclick = function(){
