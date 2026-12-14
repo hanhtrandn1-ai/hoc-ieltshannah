@@ -146,13 +146,32 @@
         }
       }).catch(function(){});
   }
+  function lookupChineseZh(text){
+    return fetchJson('https://translate.googleapis.com/translate_a/single?client=gtx&sl=zh-CN&tl=vi&dt=t&dt=rm&q=' + encodeURIComponent(text))
+      .then(function(data){
+        var vi = '', py = '';
+        if(data && data[0]){
+          for(var i=0;i<data[0].length;i++){
+            var row = data[0][i];
+            if(!row) continue;
+            if(row[0]) vi += row[0];
+            if(row[3]) py += (py ? ' ' : '') + String(row[3]).trim();
+          }
+        }
+        return { vi: vi.trim(), pinyin: py.trim().toLowerCase() };
+      }).catch(function(){ return { vi:'', pinyin:'' }; });
+  }
   function lookupWord(rawInput){
     var text = String(rawInput || '').trim();
     var res = { word: text.toLowerCase(), ipa: '', vi: '', example: '' };
     var p;
     if(isChineseText(text)){
       res.word = text;
-      p = translateText(text, 'zh-CN', 'vi').then(function(vi){ if(vi) res.vi = vi; }).catch(function(){});
+      p = lookupChineseZh(text).then(function(zh){
+        if(zh.vi) res.vi = zh.vi;
+        if(zh.pinyin) res.ipa = zh.pinyin;
+        if(!res.vi) return translateText(text, 'zh-CN', 'vi').then(function(vi){ if(vi) res.vi = vi; }).catch(function(){});
+      }).catch(function(){});
     } else if(isVietnameseText(text)){
       res.vi = text;
       p = translateText(text, 'vi', 'en').then(function(en){
@@ -169,7 +188,7 @@
       ]);
     }
     return p.catch(function(){}).then(function(){
-      if(!res.ipa) res.ipa = isChineseText(res.word) ? '(Tiếng Trung)' : '/' + res.word + '/';
+      if(!res.ipa) res.ipa = isChineseText(res.word) ? '' : '/' + res.word + '/';
       if(!res.vi) res.vi = '(chưa tra được nghĩa)';
       if(!res.example) res.example = isChineseText(res.word) ? '我今天学了「' + res.word + '」。' : 'I learned the phrase "' + res.word + '" today.';
       return res;
@@ -263,12 +282,36 @@
     }
   }
 
+  var _bfRunning = false;
+  function backfillChinesePinyin(){
+    if(_bfRunning) return;
+    var words = loadWords();
+    var todo = words.filter(function(w){ return isChineseText(w.word) && (!w.ipa || w.ipa === '(Tiếng Trung)'); });
+    if(!todo.length) return;
+    _bfRunning = true;
+    Promise.all(todo.map(function(w){
+      return lookupChineseZh(w.word).then(function(zh){
+        if(zh && zh.pinyin) w.ipa = zh.pinyin;
+      }).catch(function(){});
+    })).then(function(){
+      _bfRunning = false;
+      saveWords(words);
+      if(state.fcQueue && state.fcQueue.length){
+        state.fcQueue.forEach(function(q){
+          var m = words.find(function(x){ return x.id === q.id; });
+          if(m && m.ipa) q.ipa = m.ipa;
+        });
+      }
+      if(state.open) renderModal();
+    });
+  }
   function openModal(){
     state.open = true;
     var rem = document.getElementById('st-remind');
     if(rem) rem.remove();
     initFlashcardQueue();
     renderModal();
+    backfillChinesePinyin();
   }
   function closeModal(){
     state.open = false;
@@ -450,7 +493,7 @@
     var chkHtml = '<div class="st-card" style="margin-top:14px"><b>📋 Checklist từ vựng hôm nay (' + checklist.length + ' từ)</b><div style="margin-top:8px">' +
       (checklist.length ? checklist.map(function(w){
         var isDone = w.lastReviewed === todayStr();
-        return '<div class="st-chk-row ' + (isDone ? 'done' : '') + '"><div class="st-w">' + (isDone ? '✅ ' : '⬜ ') + '<b>' + esc(w.word) + '</b> — ' + esc(w.vi) + '</div>' +
+        return '<div class="st-chk-row ' + (isDone ? 'done' : '') + '"><div class="st-w">' + (isDone ? '✅ ' : '⬜ ') + '<b>' + esc(w.word) + '</b>' + (w.ipa ? ' <span style="color:#0E7C72;font-size:13px">' + esc(w.ipa) + '</span>' : '') + ' — ' + esc(w.vi) + '</div>' +
           '<span style="font-size:12px;color:#64748B">' + (w.nextReview ? ('Ôn lại: ' + fmtDateVi(w.nextReview)) : 'Hôm nay') + '</span></div>';
       }).join('') : '<div style="color:#64748B;font-size:13.5px">Chưa có từ nào cần ôn hôm nay.</div>') +
       '</div></div>';
