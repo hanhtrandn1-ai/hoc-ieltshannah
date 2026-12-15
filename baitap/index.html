@@ -2733,6 +2733,9 @@ function renderKidsGamesHub(box){
         '<div class="kg-card g1" style="border-color:#7c3aed;background:linear-gradient(135deg,#f5f3ff,#fff7ed)"><span class="tag">🔍 Trò 7 · Nhà Bí Ẩn · MỚI</span><h3>Mystery House Hunt</h3>'+
           '<div class="meta">Đi qua 4 căn phòng, tìm đồ vật theo từ vựng – âm phonics và mở khóa cửa bằng câu hỏi của buổi học!'+(gs.g7Sec!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g7Sec.toFixed(1)+' giây · còn '+gs.g7Hp+' ❤️</span>':'')+'</div>'+
           '<button class="btn" id="kg7" style="background:#7c3aed;border-color:#6d28d9">'+(gs.g7Sec!=null?'Chơi lại Trò 7':'Bắt đầu Trò 7 →')+'</button></div>'+
+        '<div class="kg-card g1" style="border-color:#ec4899;background:linear-gradient(135deg,#fdf2f8,#fef3c7)"><span class="tag">🧸 Trò 8 · Gắp Thú · MỚI</span><h3>Claw Machine Hunt</h3>'+
+          '<div class="meta">Điều khiển cần cẩu gắp đúng chú thú ôm hình ảnh từ vựng của buổi học!'+(gs.g8Sec!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g8Sec+' giây</span>':'')+'</div>'+
+          '<button class="btn" id="kg8" style="background:#ec4899;border-color:#db2777">'+(gs.g8Sec!=null?'Chơi lại Trò 8':'Bắt đầu Trò 8 →')+'</button></div>'+
       '</div>'+sumHtml+'</div>';
     function openKidsGameOverlay(file, wordList, topicLbl, onDoneCb, extra){
       var prevOv=document.body.style.overflow, prevTa=document.body.style.touchAction;
@@ -2790,6 +2793,12 @@ function renderKidsGamesHub(box){
       openKidsGameOverlay('./games/mystery-house.html', cards.map(function(c){ return {w:c.w, e:c.e, vi:c.vi}; }), 'Nhà Bí Ẩn', function(res){
         var st=getKidsGameState(); st.g7Sec=Math.max(1, Number(res.sec||30)); st.g7Hp=Number(res.hearts||0); saveKidsGameState(st);
       }, { hideText: isSk, payload:{ track:kidsTrack(), m:cur.m, s:cur.s, level:(S.student&&S.student.level)||'', className:(S.student&&S.student.group)||'' } });
+    };
+    $('#kg8').onclick=function(){
+      openKidsGameOverlay('./games/claw-machine.html', cards.map(function(c){ return {w:c.w, e:c.e, vi:c.vi}; }), 'Gắp Thú Từ Vựng', function(res){
+        var st=getKidsGameState(); st.g8Sec=Math.max(1, Number(res.sec||30)); saveKidsGameState(st);
+        renderKidsGamesHub(box);
+      });
     };
     $('#kg6').onclick=function(){
       openKidsGameOverlay('./games/sky-obby.html?embed=1', cards.map(function(c){ return {w:c.w, e:c.e, vi:c.vi}; }), 'Đảo Mây Phiêu Lưu', function(res){
@@ -3862,6 +3871,7 @@ function smfBuildSidebar(activeId, todo, done){
         '<button type="button" class="smf-btn'+(SMF_VIEW==='g5'?' on':'')+'" data-smf="g5">🏝️ Đảo Kho Báu</button>'+
         '<button type="button" class="smf-btn'+(SMF_VIEW==='g6'?' on':'')+'" data-smf="g6">☁️ Đảo Mây Phiêu Lưu <b style="background:#f59e0b;color:#fff;border-radius:6px;padding:0 5px;font-size:11px">MỚI</b></button>'+
         '<button type="button" class="smf-btn'+(SMF_VIEW==='g7'?' on':'')+'" data-smf="g7">🔍 Nhà Bí Ẩn <b style="background:#7c3aed;color:#fff;border-radius:6px;padding:0 5px;font-size:11px">MỚI</b></button>'+
+        '<button type="button" class="smf-btn'+(SMF_VIEW==='g8'?' on':'')+'" data-smf="g8">🧸 Gắp thú <b style="background:#ec4899;color:#fff;border-radius:6px;padding:0 5px;font-size:11px">MỚI</b></button>'+
       '</div>'+
     '</div>' : '';
     return '<button type="button" class="smf-btn'+(isOn?' on':'')+'" data-smfopen="'+it.id+'">'+(it.partsDone>0?'🟡 ':'🔴 ')+esc(it.title)+'</button>'+sub;
@@ -3945,13 +3955,14 @@ function renderSmfWorkspace(){
     window.addEventListener('message', onSmfMsg);
     ov.querySelector('#smf-ov-x').onclick=closeSmfOv;
   }
-  if(SMF_VIEW==='g0'||SMF_VIEW==='g4'||SMF_VIEW==='g5'||SMF_VIEW==='g6'||SMF_VIEW==='g7'){
+  if(SMF_VIEW==='g0'||SMF_VIEW==='g4'||SMF_VIEW==='g5'||SMF_VIEW==='g6'||SMF_VIEW==='g7'||SMF_VIEW==='g8'){
     var gmMeta={
       g0:{ f:'./games/worm-hunt.html', t:'🐛 Giun Săn Mồi · '+a.title, d:'Điều khiển chú giun săn đúng từ vựng của buổi học!' },
       g4:{ f:'./games/hero-vs-zombies.html', t:'⚔️ Đại Chiến Từ Vựng · '+a.title, d:'Bảo vệ khu vườn bằng cách chọn đúng từ vựng!' },
       g5:{ f:'./games/roblox-viewfinder.html', t:'🏝️ Đảo Kho Báu · '+a.title, d:'Nghe từ, tìm đúng hình trên hòn đảo và chạm để nhặt kho báu!' },
       g6:{ f:'./games/sky-obby.html?embed=1', t:'☁️ Đảo Mây Phiêu Lưu · '+a.title, d:'Nhảy qua cầu từ vựng, leo tháp ngữ pháp, ghép câu xây cầu về đích. Nhặt 💎 kim cương để mua nhân vật mới!' },
-      g7:{ f:'./games/mystery-house.html', t:'🔍 Nhà Bí Ẩn · '+a.title, d:'Đi qua 4 căn phòng, tìm đúng từ vựng và mở khóa cửa bằng câu ngữ pháp của buổi học. 10 trái tim ❤️ – đúng hết 10/10 được +1 🪙 xu!' }
+      g7:{ f:'./games/mystery-house.html', t:'🔍 Nhà Bí Ẩn · '+a.title, d:'Đi qua 4 căn phòng, tìm đúng từ vựng và mở khóa cửa bằng câu ngữ pháp của buổi học. 10 trái tim ❤️ – đúng hết 10/10 được +1 🪙 xu!' },
+      g8:{ f:'./games/claw-machine.html', t:'🧸 Gắp Thú · '+a.title, d:'Điều khiển cần cẩu gắp đúng chú thú ôm hình ảnh từ vựng của buổi học!' }
     }[SMF_VIEW];
     if(SMF_VIEW==='g6'){ try{ var rr=JSON.parse(store('skyobby_res_'+((S.student&&S.student.id)||''))||'{}')[a.id]; if(rr) gmMeta.d+=' · Lần trước: '+'⭐'.repeat(rr.stars||1)+' · '+rr.sec+' giây · ví '+rr.coins+' 💎'; }catch(_){} }
     main.innerHTML='<div class="card" style="text-align:center;padding:24px"><h3 style="margin-top:0">'+esc(gmMeta.t)+'</h3><p class="muted">'+esc(gmMeta.d)+'</p><button class="btn lg" id="smf-open-fs">🎮 Mở Cửa Sổ Chơi Toàn Màn Hình →</button></div>';
@@ -8595,6 +8606,6 @@ window.SOTAY_ALLOW = function(){
 <script src="./coins.js?v=3"></script>
 <script src="./xaynen.js?v=1"></script>
 <script src="./wt2.js?v=4"></script>
-<script src="./wt2bank.js?v=1"></script>
+<script src="./wt2bank.js?v=2"></script>
 </body>
 </html>
