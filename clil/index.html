@@ -190,25 +190,91 @@ details summary{cursor:pointer;font:600 18px var(--display);min-height:44px;disp
 .recall .a{font-weight:800;color:var(--good)}
 @media (max-width:640px){.read,.make,.wheelbox,.mov{grid-template-columns:minmax(0,1fr)}.pick{font-size:52px;min-height:92px}.dot{width:32px;height:32px}}
 @media (max-width:640px){#syltable thead{display:none}#syltable tr{display:grid;gap:2px;padding-block:8px;border-bottom:1px solid var(--line)}#syltable td{border:0;padding:2px 0}}
+
+/* ===== redesign 15/12 ===== */
+body{background:var(--bg)}
+.wrap{max-width:900px;gap:20px;padding-block:18px 80px}
+.topbar{background:var(--paper);border-bottom:1px solid var(--line)}
+.topin{max-width:900px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:16px}
+.brand{flex:none;font:700 17px var(--display);color:var(--andy);text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;color:var(--muted);text-decoration:none;font-weight:700;font-size:14px;padding:6px 10px;border-radius:10px}
+.links a:hover{background:var(--soft);color:var(--ink)}
+.heroband{background:light-dark(#2347b8,#1a2a6b);color:#fff}
+body.amy .heroband{background:light-dark(#c2336f,#5a1d43)}
+.heroin{max-width:900px;margin:0 auto;padding:26px max(16px,env(safe-area-inset-right,0px)) 30px max(16px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.herotext{display:flex;flex-direction:column;gap:8px}
+.eyebrow{font-weight:800;font-size:14px;color:rgba(255,255,255,.82)}
+.heroband h1{font-size:clamp(30px,6vw,46px);color:#fff;line-height:1.05}
+.topic{font:600 clamp(18px,3.4vw,22px)/1.3 var(--display);color:#ffe3b0;margin-bottom:6px}
+.kids{position:static;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0;background:none;max-width:460px}
+.kidbtn{min-height:62px;border:2px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;justify-content:flex-start;padding:8px 12px;gap:10px;text-align:left}
+.kidbtn b{display:block;font:600 20px var(--display)}
+.kidbtn small{display:block;color:rgba(255,255,255,.8);font-size:12px}
+.kidbtn .av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:700 18px var(--display);background:rgba(255,255,255,.2);flex:none}
+.kidbtn[aria-pressed=true]#k-andy,.kidbtn[aria-pressed=true]#k-amy{background:#fff;border-color:#fff}
+.kidbtn[aria-pressed=true]#k-andy{color:#1a2140}.kidbtn[aria-pressed=true]#k-andy .av{background:#2854c5;color:#fff}
+.kidbtn[aria-pressed=true]#k-amy{color:#1a2140}.kidbtn[aria-pressed=true]#k-amy .av{background:#d23d7c;color:#fff}
+.kidbtn[aria-pressed=true] small{color:#5b6585}
+.daybadge{position:relative;width:132px;height:132px}
+.daybadge svg{width:100%;height:100%}
+.daybadge div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.daybadge b{font:700 42px/1 var(--display)}
+.daybadge small{font-size:12px;font-weight:800;color:rgba(255,255,255,.85)}
+.weektabs{margin-top:-6px;gap:10px;padding-bottom:8px}
+.wt{min-width:108px;border-radius:18px;padding:10px 12px;background:var(--paper);box-shadow:0 1px 0 var(--line)}
+.wt b{font-size:17px}
+.wt[aria-pressed=true]{border-color:var(--kid);background:var(--kid-soft);box-shadow:none}
+.today{border:0;box-shadow:0 10px 30px light-dark(rgba(35,71,184,.10),rgba(0,0,0,.35));gap:16px}
+.today .task{border-width:2px;padding:14px 16px;background:var(--bg)}
+.today .task b{font-size:19px}
+.stats{gap:10px}
+.stat{background:var(--bg);border-radius:16px;padding:10px 14px;flex:1;min-width:120px}
+.btn.big{min-height:52px;font-size:17px;padding:12px 20px;border-radius:16px}
+.sunbtn{background:var(--sun);color:#1a2140}
+.status{font-size:13px}
+.steps{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 2px;margin-block:-6px;background:var(--bg)}
+.steps::-webkit-scrollbar{display:none}
+.steps a{flex:none;display:flex;align-items:center;gap:6px;text-decoration:none;color:var(--ink);background:var(--paper);border:2px solid var(--line);border-radius:99px;padding:6px 12px 6px 6px;font:600 15px var(--display);min-height:40px}
+.steps a span{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--muted);font-size:13px}
+.steps a.done{border-color:var(--good)}.steps a.done span{background:var(--good);color:#fff}
+section{border:0;box-shadow:0 1px 0 var(--line),0 6px 18px light-dark(rgba(26,33,64,.05),rgba(0,0,0,.25));scroll-margin-top:72px;padding:22px}
+.sh{align-items:center}
+.sh h2{font-size:23px}
+.game{background:var(--paper);padding:0;gap:0;overflow:hidden}
+.game .gh{width:100%;background:none;border:0;color:var(--ink);text-align:left;padding:14px 16px;min-height:64px;align-items:center;border-radius:0;font:inherit;cursor:pointer}
+.game .gh h3{font-size:19px}
+.game .gh .tog{font:700 14px var(--body);color:var(--kid);background:var(--kid-soft);border-radius:99px;padding:6px 12px;white-space:nowrap}
+.game .gb{padding:4px 16px 18px;display:flex;flex-direction:column;gap:12px}
+.game.won .gh{background:var(--good-soft)}
+.game.won .gh .tog{background:var(--good);color:#fff}
+#reward{background:light-dark(#fff8ec,#2a2216)}
+@media (max-width:640px){.heroin{grid-template-columns:1fr;padding-block:20px 22px}.daybadge{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:18px;width:84px;height:84px}.daybadge b{font-size:26px}.daybadge small{font-size:10px}.heroin{position:relative}.herotext h1,.herotext .eyebrow{padding-right:92px}.today .task .tag{display:none}.today .task b{font-size:18px}.kids{max-width:none}}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition:none!important}.gift{animation:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="hero">
-    <nav class="row" style="gap:8px;font-size:14px"><a class="btn ghost" href="/" style="min-height:36px;padding:6px 12px">← Trang chủ IELTS Hannah</a><a class="btn ghost" href="/vocab/" style="min-height:36px;padding:6px 12px">IELTS Vocabulary</a><a class="btn ghost" href="/amy/" style="min-height:36px;padding:6px 12px">Trung – Anh – Việt cho bé</a><a class="btn ghost" href="/hsk4/" style="min-height:36px;padding:6px 12px">HSK 4</a><a class="btn ghost" href="/baitap/" style="min-height:36px;padding:6px 12px">Góc Bài Tập</a></nav>
-    <span class="date" id="date">Đang tải bài học…</span>
+<div class="topbar"><div class="topin">
+  <a class="brand" href="/">IELTS Hannah</a>
+  <nav class="links" aria-label="Trang khác"><a href="/vocab/">IELTS Vocabulary</a><a href="/amy/">Trung – Anh – Việt cho bé</a><a href="/hsk4/">HSK 4</a><a href="/baitap/">Góc Bài Tập</a></nav>
+</div></div>
+<header class="heroband"><div class="heroin">
+  <div class="herotext">
+    <span class="eyebrow" id="date">Đang tải bài học…</span>
     <h1>Góc Tự Học CLIL</h1>
-    <p class="note" id="topicline"></p>
-    <div class="weektabs" id="weektabs" aria-label="Bài học trong tuần"></div>
-  </header>
-
-  <div class="kids" role="group" aria-label="Chọn bé">
-    <button class="kidbtn" id="k-andy" aria-pressed="true">Andy <small>7 tuổi</small></button>
-    <button class="kidbtn" id="k-amy" aria-pressed="false">Amy <small>4 tuổi</small></button>
+    <p class="topic" id="topicline"></p>
+    <div class="kids" role="group" aria-label="Chọn bé">
+      <button class="kidbtn" id="k-andy" aria-pressed="true"><span class="av">A</span><span><b>Andy</b><small>7 tuổi · Movers</small></span></button>
+      <button class="kidbtn" id="k-amy" aria-pressed="false"><span class="av">A</span><span><b>Amy</b><small>4 tuổi · Pre-A1</small></span></button>
+    </div>
   </div>
+  <div class="daybadge" aria-label="Ngày trong lộ trình"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="10"/><circle id="dayring" cx="60" cy="60" r="52" fill="none" stroke="#ffc35c" stroke-width="10" stroke-linecap="round" stroke-dasharray="0 400" transform="rotate(-90 60 60)"/></svg><div><b id="daynum">–</b><small>/100 ngày</small></div></div>
+</div></header>
+<div class="wrap">
+  <div class="weektabs" id="weektabs" aria-label="Bài học trong tuần"></div>
 
-  <section id="s-today">
+  <section id="s-today" class="today">
     <div class="streak">
       <div>
         <h2 id="kidname">Hôm nay của Andy</h2>
@@ -219,11 +285,12 @@ details summary{cursor:pointer;font:600 18px var(--display);min-height:44px;disp
     <div class="bar"><i id="bar"></i></div>
     <div class="tasks" id="tasks"></div>
     <div class="stats" id="stats"></div>
-    <a class="btn" id="spinbadge" href="#reward" hidden>You have a spin! Go to the prize wheel</a>
+    <div class="row"><a class="btn big" id="startbtn" href="#s-video">Bắt đầu học ▶</a><a class="btn big sunbtn" id="spinbadge" href="#reward" hidden>Quay thưởng ngay 🎡</a></div>
     <p class="status" id="status">Tiến trình đang được lưu trên máy này.</p>
   </section>
 
   <div id="bigprize"></div>
+  <nav class="steps" id="steps" aria-label="Các bước bài học"></nav>
   <div id="review"></div>
   <div id="lesson"></div>
   <div id="movers"></div>
@@ -367,7 +434,8 @@ function renderToday() {
   $("bar").style.width = (n / list.length * 100) + "%";
   const s = streak(kid), inCycle = complete(kid, TODAY) ? ((s - 1) % 5) + 1 : s % 5;
   $("trail").innerHTML = [1, 2, 3, 4, 5].map(i => `<span class="dot ${i <= inCycle ? "on" : ""} ${i === 5 && i > inCycle ? "gift" : ""}">${i === 5 && i > inCycle ? "🎁" : i}</span>`).join("");
-  $("streaktext").textContent = n === list.length ? `Xong hết nhiệm vụ! Chuỗi hiện tại: ${s} ngày liên tiếp.` : `${n}/${list.length} nhiệm vụ · chuỗi ${s} ngày · còn ${5 - inCycle} ngày nữa là mở quà to`;
+  $("streaktext").textContent = n === list.length ? `Xong bài hôm nay! Chuỗi ${s} ngày liên tiếp.` : `Chuỗi ${s} ngày · học thêm ${5 - inCycle} ngày nữa là mở quà to`;
+  $("startbtn").hidden = n === list.length; updateSteps();
   const tt = totals(kid);
   $("stats").innerHTML = `<div class="stat"><b>${tt.st}</b><span>stickers won</span></div><div class="stat"><b>${tt.phone}</b><span>minutes of phone time won</span></div><div class="stat"><b>${tt.big.length}</b><span>quà to đã mở</span></div>`;
   renderBig(); renderSpin();
@@ -448,10 +516,14 @@ const W = id => L.words.find(w => w.id === id) || { id, en: id, vi: "", pic: "�
 const pic = p => String(p).trim().startsWith("<svg") ? p : esc(p);
 function gameShell(g, i) {
   const el = document.createElement("div"); el.className = "game" + (lp().games[i] ? " won" : "");
-  el.innerHTML = `<div class="gh"><div><h3>${esc(g.title)}</h3><p class="note">${esc(g.vi || "")}</p></div><span class="star" aria-hidden="true">⭐</span></div><div class="gb"></div>`;
+  el.innerHTML = `<button class="gh" aria-expanded="false"><div><h3>${i + 1}. ${esc(g.title)}</h3><p class="note">${esc(g.vi || "")}</p></div><span class="tog">${lp().games[i] ? "Xong ⭐" : "Chơi ▸"}</span></button><div class="gb" hidden></div>`;
+  el.querySelector(".gh").onclick = () => openGame(el, el.querySelector(".gb").hidden);
   return el;
 }
-function win(el, i, msg) { el.classList.add("won"); lp().games[i] = true; save(); say(msg || "Well done!"); checkEnglish(); }
+function openGame(el, open) { el.querySelector(".gb").hidden = !open; el.querySelector(".gh").setAttribute("aria-expanded", open); const t = el.querySelector(".tog"); if (t && !el.classList.contains("won")) t.textContent = open ? "Thu gọn ▾" : "Chơi ▸"; if (open) el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); }
+function win(el, i, msg) { el.classList.add("won"); const t = el.querySelector(".tog"); if (t) t.textContent = "Xong ⭐"; lp().games[i] = true; save(); say(msg || "Well done!"); checkEnglish();
+  const next = [...document.querySelectorAll("#games .game")].find(g => !g.classList.contains("won") && g.querySelector(".gb").hidden);
+  if (next) setTimeout(() => { el.querySelector(".gb").hidden = true; el.querySelector(".gh").setAttribute("aria-expanded", false); openGame(next, true); }, 1600); }
 const G = {};
 G.findit = (g, el, i) => {
   const b = el.querySelector(".gb"); const order = shuffle(g.words); let k = 0, ok = 0;
@@ -572,7 +644,22 @@ G.spell = (g, el, i) => {
 };
 
 /* ---------- lesson ---------- */
+function updateSteps() {
+  const nav = $("steps"); if (!L || !nav) return;
+  const P = lp(), r = rec(kid), gs = L.games[kid] || [], due = dueTopics(kid);
+  const st = [
+    ["s-review", "Ôn bài cũ", !due.length || due.every(t => r.rev && r.rev[t.date])],
+    ["s-video", "Video", false],
+    ["s-words", "Từ mới", false],
+    ["s-learn", "Bài đọc", false],
+    ["s-games", `Trò chơi ${gs.filter((g, i) => P.games[i]).length}/${gs.length}`, gs.length && gs.every((g, i) => P.games[i])],
+    ["s-make", "Thực hành", P.explore],
+    ["s-show", "Thuyết trình", P.show.every(Boolean)],
+    ["reward", "Quay thưởng", !!(r.spins && r.spins.english)]];
+  nav.innerHTML = st.map(([id, t, ok], j) => `<a href="#${id}" class="${ok ? "done" : ""}"><span>${ok ? "✓" : j}</span>${t}</a>`).join("");
+}
 function checkEnglish() {
+  updateSteps();
   const r = rec(kid), P = lp(), gs = L.games[kid] || [];
   const allGames = gs.every((g, i) => P.games[i]), read = P.show.every(Boolean), revs = dueTopics(kid).every(t => r.rev && r.rev[t.date]);
   if (allGames && read && !P.done) { P.done = true; save(); renderWeek(); }
@@ -630,10 +717,13 @@ function renderLesson() {
   </section>`;
   const gbox = $("games");
   (L.games[kid] || []).forEach((g, i) => { const el = gameShell(g, i); gbox.appendChild(el); (G[g.type] || (() => {}))(g, el, i); });
+  const firstOpen = [...gbox.querySelectorAll(".game")].find(g => !g.classList.contains("won")); if (firstOpen) { firstOpen.querySelector(".gb").hidden = false; firstOpen.querySelector(".gh").setAttribute("aria-expanded", true); firstOpen.querySelector(".tog").textContent = "Thu gọn ▾"; }
+  ["s-video", "s-words", "s-learn", "s-games", "s-make", "s-show"].forEach((id, j) => { const sec = box.querySelectorAll(":scope > section")[j]; if (sec) sec.id = id; });
+  updateSteps();
   box.querySelectorAll("[data-speak]").forEach(b => b.addEventListener("click", () => say(b.dataset.speak)));
   $("sayScript").onclick = () => say($("script").innerText);
   box.querySelectorAll("[data-show]").forEach(c => c.onchange = () => { lp().show[+c.dataset.show] = c.checked; save(); checkEnglish(); });
-  $("explore").onchange = e => { lp().explore = e.target.checked; save(); };
+  $("explore").onchange = e => { lp().explore = e.target.checked; save(); updateSteps(); };
   if (L.make.record) {
     const upd = () => { const e = lp().exp; $("bpm").textContent = e.rest && e.after ? (kid === "andy" ? `Nhịp tim mỗi phút: lúc nghỉ ${e.rest * 4}, sau khi nhảy ${e.after * 4}. ${+e.after > +e.rest ? "Tim đập nhanh hơn sau khi vận động!" : ""}` : (+e.after > +e.rest ? "After jumping: FAST! 🐆" : "")) : ""; $("script").innerHTML = L.showtell[kid].map(l => `<p>${fillShow(l)}</p>`).join(""); };
     ["rest", "after"].forEach(k => $("exp-" + k).oninput = ev => { lp().exp[k] = ev.target.value; save(); upd(); });
@@ -743,6 +833,7 @@ async function loadLesson(date) {
   try { L = await loadJSON("lessons/" + date + ".json"); }
   catch (e) { L = await loadJSON("lesson.json"); }
   const sd = SYL && SYL.days.find(x => x.date === L.date);
+  $("daynum").textContent = sd ? sd.day : "–"; $("dayring").setAttribute("stroke-dasharray", `${sd ? sd.day / 100 * 326.7 : 0} 400`);
   $("date").textContent = `${sd ? "Ngày " + sd.day + "/100 · " : ""}${L.dayLabel}${L.date === TODAY ? "" : " · hôm nay " + ddmm(TODAY)} · ${L.strand}`;
   $("topicline").textContent = `${L.topic} — ${L.topicVi}`;
   renderAll();
@@ -771,8 +862,8 @@ function dueTopics(k) {
 }
 function renderReview() {
   const box = $("review"), list = dueTopics(kid), r = rec(kid); r.rev = r.rev || {};
-  if (!list.length) { box.innerHTML = BANK.length ? `<section><div class="sh"><h2>0 · Review time</h2><span class="k">Ôn bài cũ</span></div><p class="note">Hôm nay chưa có bài cũ nào đến hạn ôn. Giỏi lắm!</p></section>` : ""; return; }
-  box.innerHTML = `<section><div class="sh"><h2>0 · Review time</h2><span class="k">Ôn ${list.length} bài cũ</span></div>
+  if (!list.length) { box.innerHTML = BANK.length ? `<section id="s-review"><div class="sh"><h2>0 · Review time</h2><span class="k">Ôn bài cũ</span></div><p class="note">Hôm nay chưa có bài cũ nào đến hạn ôn. Giỏi lắm!</p></section>` : ""; return; }
+  box.innerHTML = `<section id="s-review"><div class="sh"><h2>0 · Review time</h2><span class="k">Ôn ${list.length} bài cũ</span></div>
     <p class="note">Ôn lại bài cũ theo lịch spaced repetition (sau 1, 2, 4, 7, 14, 30 ngày). ${kid === "andy" ? "Nhìn hình chọn đúng từ, rồi trả lời câu hỏi." : "Nghe và chạm đúng hình, rồi trả lời câu hỏi cùng ba mẹ."}</p>
     <div class="rvgrid">${list.map((t, i) => `<div class="rv ${r.rev[t.date] ? (r.rev[t.date].ok ? "won" : "weak") : ""}" data-i="${i}"></div>`).join("")}</div></section>`;
   box.querySelectorAll(".rv").forEach(el => reviewCard(el, list[+el.dataset.i]));
