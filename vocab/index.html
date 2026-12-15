@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IELTS Vocabulary – Góc Tự Học | hoc.ieltshannah.com/vocab/</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lexend:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f8fafc;--card:#fff;--ink:#0f172a;--navy:#061b4d;--muted:#475569;
+      --line:#e2e8f0;--brand:#d92d20;--teal:#0e7c72;--blue:#2563eb;
+      --green:#16a34a;--amber:#d97706
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:"Be Vietnam Pro",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+    .wrap{max-width:1120px;margin:0 auto;padding:20px 16px 96px}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 15px;border-radius:12px;font-weight:700;font-size:14px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:.15s}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-navy{background:var(--navy);color:#fff}
+    .btn-soft{background:#e2e8f0;color:var(--navy)}
+    .btn-teal{background:var(--teal);color:#fff}
+    .btn-blue{background:var(--blue);color:#fff}
+    .btn-green{background:var(--green);color:#fff}
+    .btn-amber{background:#fef3c7;color:#92400e;border:1px solid #fcd34d}
+    .btn-sm{padding:6px 12px;font-size:13px;border-radius:10px}
+
+    .hero{background:linear-gradient(135deg,#061b4d,#1e3a8a 60%,#0e7c72);color:#fff;border-radius:22px;padding:24px 26px;margin-bottom:18px;box-shadow:0 12px 30px rgba(6,27,77,.14)}
+    .hero h1{margin:0 0 6px;font-family:"Lexend",sans-serif;font-size:clamp(22px,3.2vw,32px)}
+    .hero p{margin:0;color:#dbeafe;font-size:14.5px}
+    .voice-pill{display:inline-flex;align-items:center;gap:6px;margin-top:10px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:5px 12px;border-radius:999px;font-size:12.5px;font-weight:600;color:#fff}
+
+    .sub-nav{display:flex;gap:8px;flex-wrap:wrap;background:#fff;padding:8px;border-radius:16px;border:1px solid var(--line);margin-bottom:18px;box-shadow:0 2px 10px rgba(15,23,42,.04)}
+    .stab{flex:1;min-width:130px;padding:10px 14px;border-radius:12px;border:0;background:transparent;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted);font-family:inherit;display:flex;align-items:center;justify-content:center;gap:6px}
+    .stab.on{background:#eff6ff;color:var(--blue)}
+    .due-badge{background:var(--brand);color:#fff;font-size:11px;padding:1px 7px;border-radius:999px;font-weight:800}
+
+    .topic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+    .tcard{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:18px;cursor:pointer;transition:.16s;display:flex;flex-direction:column;gap:8px}
+    .tcard:hover{border-color:var(--blue);box-shadow:0 8px 22px rgba(37,99,235,.1);transform:translateY(-2px)}
+    .tcard-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+    .ticon{width:42px;height:42px;border-radius:12px;background:#eff6ff;display:flex;align-items:center;justify-content:center;font-size:22px}
+    .pbar{height:7px;background:#e2e8f0;border-radius:999px;overflow:hidden}
+    .pbar-fill{height:100%;background:linear-gradient(90deg,#2563eb,#0e7c72);border-radius:999px;transition:.3s}
+
+    .panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 4px 18px rgba(15,23,42,.04)}
+    .detail-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:14px}
+    .chunk-list{display:flex;flex-direction:column;gap:10px}
+    .chunk-row{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:#fff;transition:.14s}
+    .chunk-row:hover{border-color:#93c5fd;background:#f8fafc}
+    .spk-btn{width:40px;height:40px;flex-shrink:0;border-radius:50%;border:0;background:#eff6ff;color:var(--blue);font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+    .spk-btn:hover{background:#dbeafe}
+    .status-pill{font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+    .st-new{background:#f1f5f9;color:#475569;border-color:#cbd5e1}
+    .st-learning{background:#fef3c7;color:#92400e;border-color:#fde68a}
+    .st-done{background:#dcfce7;color:#166534;border-color:#bbf7d0}
+
+    .fc-box{max-width:620px;margin:0 auto;text-align:center}
+    .fc-card{background:linear-gradient(180deg,#ffffff,#f8fafc);border:2px solid #cbd5e1;border-radius:22px;padding:34px 24px;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;cursor:pointer;box-shadow:0 10px 26px rgba(15,23,42,.06);user-select:none}
+    .fc-word{font-family:"Lexend",sans-serif;font-size:clamp(22px,3.2vw,30px);color:var(--navy);font-weight:800}
+    .fc-ipa{color:var(--muted);font-size:14px;font-family:monospace}
+    .fc-vi{font-size:19px;font-weight:700;color:var(--teal)}
+    .fc-ex{font-size:14px;color:#334155;background:#eff6ff;padding:10px 14px;border-radius:12px;margin-top:6px}
+
+    .qbox{border:1.5px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px;background:#fff}
+    .opt-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+    .opt-btn{padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:#f8fafc;font-weight:600;font-size:14px;cursor:pointer;text-align:left;font-family:inherit}
+    .opt-btn:hover{border-color:var(--blue);background:#eff6ff}
+    .opt-btn.ok{background:#dcfce7;border-color:#16a34a;color:#14532d}
+    .opt-btn.bad{background:#fee2e2;border-color:#dc2626;color:#7f1d1d}
+    .match-wrap{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+    .m-col{display:flex;flex-direction:column;gap:8px}
+    .m-item{padding:10px 12px;border-radius:11px;border:1.5px solid var(--line);background:#f8fafc;font-weight:600;font-size:13.5px;cursor:pointer;text-align:left}
+    .m-item.sel{border-color:var(--blue);background:#dbeafe}
+    .m-item.matched{border-color:var(--green);background:#dcfce7;color:#166534;pointer-events:none}
+    textarea.ans-inp{width:100%;min-height:82px;border:1.5px solid #cbd5e1;border-radius:12px;padding:12px;font-family:inherit;font-size:14.5px;resize:vertical;margin-top:8px}
+    .ai-fb{margin-top:10px;padding:12px 14px;border-radius:12px;background:#f0fdf4;border:1px solid #bbf7d0;font-size:13.5px}
+    .ai-fb.warn{background:#fffbeb;border-color:#fde68a}
+
+    .links{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+    .lcard{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;color:var(--navy);font-weight:700;display:block}
+    .lcard:hover{border-color:var(--brand)}
+    @media(max-width:780px){
+      .links,.opt-grid,.match-wrap{grid-template-columns:1fr}
+      .chunk-row{flex-direction:column}
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="btn btn-soft" href="/">← Về trang chủ IELTS Hannah</a>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn btn-teal" href="/clil/">🧠 Góc Tự Học CLIL</a>
+      <a class="btn btn-navy" href="/baitap/">🎒 Góc Bài Tập (Mã HV)</a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <h1>📘 IELTS Vocabulary – Góc Tự Học Miễn Phí</h1>
+    <p>Học 20 chủ đề IELTS theo cụm từ học thuật (Lexical Chunks), luyện tập 10 câu (Trắc nghiệm/Nghe/Ghép cặp, Dịch câu, Tự đặt câu) có AI chấm điểm &amp; nhắc ôn Spaced Repetition.</p>
+    <div class="voice-pill">🔊 Giọng đọc AI tiếng Anh Mỹ (nữ, tông vừa–cao, ấm áp) · 📒 Sổ Tay Từ Vựng Của Tôi ở góc dưới bên trái</div>
+  </div>
+
+  <div class="sub-nav">
+    <button class="stab on" data-st="topics" onclick="setIeltsTab('topics')">📘 Chủ đề (20)</button>
+    <button class="stab" data-st="due" onclick="setIeltsTab('due')">🔄 Thẻ đến hạn <span class="due-badge" id="dueCountBadge">0</span></button>
+    <button class="stab" data-st="practice" onclick="setIeltsTab('practice')">✍️ Luyện tập</button>
+    <button class="stab" data-st="progress" onclick="setIeltsTab('progress')">📊 Tiến độ</button>
+  </div>
+  <div id="ieltsView"></div>
+
+  <h2 style="margin:34px 0 12px;font-family:'Lexend',sans-serif;color:var(--navy)">Kho tự học mở rộng tại IELTS Hannah</h2>
+  <div class="links">
+    <a class="lcard" href="/clil/">🧠 Góc Tự Học CLIL<div style="font-size:13px;color:var(--muted);font-weight:500;margin-top:4px">Khoa học, Địa lý &amp; Văn hóa</div></a>
+    <a class="lcard" href="/90cautruc.html">📘 90 Cấu trúc câu thông dụng<div style="font-size:13px;color:var(--muted);font-weight:500;margin-top:4px">Luyện dịch &amp; viết câu tự nhiên</div></a>
+    <a class="lcard" href="/60ngay/">🗣️ 60 ngày Luyện nghĩ &amp; Phản xạ<div style="font-size:13px;color:var(--muted);font-weight:500;margin-top:4px">Video + AI chấm phát âm</div></a>
+    <a class="lcard" href="/hsk4/">📖 Ôn luyện HSK 4<div style="font-size:13px;color:var(--muted);font-weight:500;margin-top:4px">Spaced Repetition &amp; Sổ tay từ vựng</div></a>
+  </div>
+</div>
+
+<script src="./ielts-vocab-data.js?v=1"></script>
+<script>
+(function(){
+  var chosenVoice = null;
+  function pickUsFemaleVoice(){
+    try{
+      var voices = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+      if(!voices || !voices.length) return null;
+      var enUs = voices.filter(function(v){ return /^en[-_]US/i.test(v.lang); });
+      var prefer = ['aria','jenny','samantha','ava','allison','victoria','zira','google us english','female','natural'];
+      for(var i=0;i<prefer.length;i++){
+        var found = enUs.find(function(v){ return v.name.toLowerCase().indexOf(prefer[i]) !== -1; });
+        if(found) return found;
+      }
+      return enUs[0] || voices.find(function(v){ return /^en/i.test(v.lang); }) || null;
+    }catch(e){ return null; }
+  }
+  if(window.speechSynthesis){
+    chosenVoice = pickUsFemaleVoice();
+    window.speechSynthesis.onvoiceschanged = function(){ chosenVoice = pickUsFemaleVoice(); };
+  }
+  window.speakAI = function(txt){
+    try{
+      if(!window.speechSynthesis) return;
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(txt);
+      u.lang = 'en-US';
+      if(!chosenVoice) chosenVoice = pickUsFemaleVoice();
+      if(chosenVoice) u.voice = chosenVoice;
+      u.pitch = 1.08;
+      u.rate = 0.94;
+      window.speechSynthesis.speak(u);
+    }catch(e){}
+  };
+
+  var STORE_KEY = 'ih_ielts_vocab_srs_v1';
+  var PRAC_KEY = 'ih_ielts_vocab_prac_v1';
+  var INTERVALS = [1, 3, 7, 14, 30];
+  var DAY_MS = 86400000;
+
+  function loadSrs(){ try{ return JSON.parse(localStorage.getItem(STORE_KEY) || '{}'); }catch(e){ return {}; } }
+  function saveSrs(obj){ try{ localStorage.setItem(STORE_KEY, JSON.stringify(obj)); }catch(e){} updateDueBadge(); }
+  function loadPrac(){ try{ return JSON.parse(localStorage.getItem(PRAC_KEY) || '{}'); }catch(e){ return {}; } }
+  function savePrac(obj){ try{ localStorage.setItem(PRAC_KEY, JSON.stringify(obj)); }catch(e){} }
+  function cardKey(topicId, idx){ return topicId + ':' + idx; }
+  function getDueCards(){
+    var srs = loadSrs(), now = Date.now(), due = [];
+    (window.IELTS_VOCAB_TOPICS || []).forEach(function(t){
+      t.chunks.forEach(function(c, idx){
+        var k = cardKey(t.id, idx), rec = srs[k];
+        if(rec && rec.nextDue <= now) due.push({ topic: t, chunk: c, idx: idx, key: k, rec: rec });
+      });
+    });
+    return due;
+  }
+  function updateDueBadge(){
+    var el = document.getElementById('dueCountBadge');
+    if(el) el.textContent = String(getDueCards().length);
+  }
+  function recordReview(key, remembered){
+    var srs = loadSrs(), cur = srs[key] || { box: 0, reps: 0 };
+    if(remembered){
+      var nextBox = Math.min(cur.box + 1, INTERVALS.length - 1);
+      var days = INTERVALS[nextBox];
+      srs[key] = { box: nextBox, reps: cur.reps + 1, last: Date.now(), nextDue: Date.now() + days * DAY_MS, days: days };
+    }else{
+      srs[key] = { box: 0, reps: cur.reps + 1, last: Date.now(), nextDue: Date.now() + 1 * DAY_MS, days: 1 };
+    }
+    saveSrs(srs);
+  }
+  function markLearned(key){
+    var srs = loadSrs();
+    if(!srs[key]){
+      srs[key] = { box: 0, reps: 1, last: Date.now(), nextDue: Date.now() + 1 * DAY_MS, days: 1 };
+      saveSrs(srs);
+    }
+  }
+
+  var curTab = 'topics', activeTopicId = null, flashQueue = [], flashPos = 0, flashFlipped = false, pracState = null;
+
+  window.setIeltsTab = function(tab){
+    curTab = tab;
+    if(tab !== 'topics') activeTopicId = null;
+    flashQueue = [];
+    document.querySelectorAll('.stab').forEach(function(b){ b.classList.toggle('on', b.dataset.st === tab); });
+    renderIelts();
+  };
+
+  function getTopic(id){ return (window.IELTS_VOCAB_TOPICS || []).find(function(t){ return t.id === id; }); }
+  function topicLearnedCount(t){
+    var srs = loadSrs(), cnt = 0;
+    t.chunks.forEach(function(_, i){ if(srs[cardKey(t.id, i)]) cnt++; });
+    return cnt;
+  }
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+  function renderIelts(){
+    updateDueBadge();
+    var root = document.getElementById('ieltsView');
+    if(!window.IELTS_VOCAB_TOPICS || !window.IELTS_VOCAB_TOPICS.length){
+      root.innerHTML = '<div class="panel">Đang tải dữ liệu 20 chủ đề IELTS Vocabulary...</div>';
+      return;
+    }
+    if(curTab === 'topics'){
+      if(flashQueue.length){ renderFlashcards(root, false); return; }
+      if(activeTopicId){ renderTopicDetail(root, getTopic(activeTopicId)); return; }
+      renderTopicsGrid(root);
+    }else if(curTab === 'due'){
+      renderDueView(root);
+    }else if(curTab === 'practice'){
+      renderPracticeView(root);
+    }else{
+      renderProgressView(root);
+    }
+  }
+
+  function renderTopicsGrid(root){
+    var html = '<div class="topic-grid">';
+    window.IELTS_VOCAB_TOPICS.forEach(function(t, idx){
+      var done = topicLearnedCount(t);
+      var pct = Math.round(done / t.chunks.length * 100);
+      html += '<div class="tcard" onclick="openTopic(\''+t.id+'\')">'
+        + '<div class="tcard-top"><div class="ticon">'+t.icon+'</div><span class="status-pill '+(done===10?'st-done':done>0?'st-learning':'st-new')+'">'+done+'/10 cụm</span></div>'
+        + '<div style="font-weight:800;font-size:16px;color:var(--navy)">'+(idx+1)+'. '+esc(t.en)+'</div>'
+        + '<div style="font-size:13.5px;color:var(--muted)">'+esc(t.vi)+'</div>'
+        + '<div class="pbar"><div class="pbar-fill" style="width:'+pct+'%"></div></div>'
+        + '</div>';
+    });
+    html += '</div>';
+    root.innerHTML = html;
+  }
+
+  window.openTopic = function(id){ activeTopicId = id; flashQueue = []; renderIelts(); };
+
+  function renderTopicDetail(root, t){
+    if(!t){ activeTopicId = null; renderTopicsGrid(root); return; }
+    var srs = loadSrs(), learned = topicLearnedCount(t);
+    var html = '<div class="panel">';
+    html += '<div class="detail-head">'
+      + '<div>'
+      + '<button class="btn btn-soft btn-sm" onclick="openTopic(null)">← Quay lại 20 chủ đề</button>'
+      + '<h2 style="margin:10px 0 2px;font-family:Lexend,sans-serif;color:var(--navy)">'+t.icon+' '+esc(t.en)+' <span style="font-weight:500;color:var(--muted);font-size:15px">('+esc(t.vi)+')</span></h2>'
+      + '<div style="font-size:13px;color:var(--muted)">Đã học <b>'+learned+'/10</b> cụm · Nhấn 🔊 để nghe giọng AI tiếng Anh Mỹ</div>'
+      + '</div>'
+      + '<div style="display:flex;gap:8px;flex-wrap:wrap">'
+      + '<button class="btn btn-blue btn-sm" onclick="startTopicFlashcards(\''+t.id+'\',5)">+ Học 5 thẻ mới</button>'
+      + '<button class="btn btn-teal btn-sm" onclick="startTopicFlashcards(\''+t.id+'\',10)">🃏 Lật cả 10 thẻ</button>'
+      + '<button class="btn btn-amber btn-sm" onclick="startTopicPractice(\''+t.id+'\')">✍️ Làm bài tập (10 câu)</button>'
+      + '</div></div><div class="chunk-list">';
+    t.chunks.forEach(function(c, i){
+      var rec = srs[cardKey(t.id, i)];
+      var stCls = !rec ? 'st-new' : (rec.box >= 2 ? 'st-done' : 'st-learning');
+      var stTxt = !rec ? 'Chưa học' : (rec.box >= 2 ? 'Đã thuộc · Ôn sau '+rec.days+' ngày' : 'Đang học · Ôn sau '+rec.days+' ngày');
+      html += '<div class="chunk-row">'
+        + '<div style="display:flex;gap:12px;align-items:flex-start">'
+        + '<button class="spk-btn" title="Nghe phát âm AI" onclick="speakAndMark(\''+t.id+'\','+i+',this.dataset.say)" data-say="'+esc(c.en)+'">🔊</button>'
+        + '<div>'
+        + '<div style="font-weight:800;font-size:16px;color:var(--navy)">'+esc(c.en)+' <span style="font-weight:500;font-size:13px;color:var(--muted);font-family:monospace">'+esc(c.ipa)+'</span></div>'
+        + '<div style="color:var(--teal);font-weight:700;font-size:14px">'+esc(c.vi)+'</div>'
+        + '<div style="font-size:13px;color:#475569;margin-top:4px">💬 <i>'+esc(c.ex)+'</i> <button class="btn btn-soft btn-sm" style="padding:2px 8px;font-size:11.5px;margin-left:4px" data-say="'+esc(c.ex)+'" onclick="speakAI(this.dataset.say)">🔊 Nghe câu</button></div>'
+        + '</div></div>'
+        + '<span class="status-pill '+stCls+'">'+stTxt+'</span></div>';
+    });
+    html += '</div></div>';
+    root.innerHTML = html;
+  }
+
+  window.speakAndMark = function(tid, idx, txt){ speakAI(txt); markLearned(cardKey(tid, idx)); updateDueBadge(); };
+
+  window.startTopicFlashcards = function(tid, limit){
+    var t = getTopic(tid); if(!t) return;
+    var srs = loadSrs(), list = [];
+    t.chunks.forEach(function(c, i){
+      if(limit === 5 && srs[cardKey(tid, i)]) return;
+      list.push({ topic: t, chunk: c, idx: i, key: cardKey(tid, i) });
+    });
+    if(!list.length) list = t.chunks.map(function(c, i){ return { topic: t, chunk: c, idx: i, key: cardKey(tid, i) }; });
+    flashQueue = list.slice(0, limit); flashPos = 0; flashFlipped = false;
+    renderIelts(); speakAI(flashQueue[0].chunk.en);
+  };
+
+  function renderFlashcards(root, isDue){
+    if(flashPos >= flashQueue.length){
+      root.innerHTML = '<div class="panel fc-box"><div style="font-size:44px">🎉</div><h2 style="color:var(--navy);margin:8px 0">Hoàn thành lượt học thẻ!</h2><p style="color:var(--muted)">Lịch nhắc ôn tập Spaced Repetition (1 → 3 → 7 → 14 → 30 ngày) đã được cập nhật.</p><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px">'
+        + (activeTopicId ? '<button class="btn btn-amber" onclick="startTopicPractice(\''+activeTopicId+'\')">✍️ Làm bài tập chủ đề này (10 câu)</button>' : '')
+        + '<button class="btn btn-soft" onclick="exitFlash()">← Quay lại</button></div></div>';
+      return;
+    }
+    var item = flashQueue[flashPos];
+    root.innerHTML = '<div class="panel fc-box"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">'
+      + '<button class="btn btn-soft btn-sm" onclick="exitFlash()">← Thoát</button>'
+      + '<span style="font-weight:800;color:var(--navy)">'+(isDue ? '🔄 Ôn thẻ đến hạn' : item.topic.icon+' '+esc(item.topic.en))+' · Thẻ '+(flashPos+1)+'/'+flashQueue.length+'</span>'
+      + '<button class="btn btn-blue btn-sm" data-say="'+esc(item.chunk.en)+'" onclick="speakAI(this.dataset.say)">🔊 Nghe</button></div>'
+      + '<div class="fc-card" onclick="flipFlash()"><div class="fc-word">'+esc(item.chunk.en)+'</div><div class="fc-ipa">'+esc(item.chunk.ipa)+'</div>'
+      + (flashFlipped ? '<div class="fc-vi">'+esc(item.chunk.vi)+'</div><div class="fc-ex">💬 '+esc(item.chunk.ex)+'</div>' : '<div style="color:#94a3b8;font-size:13.5px;margin-top:10px">👆 Chạm vào thẻ để lật xem nghĩa &amp; ví dụ</div>')
+      + '</div><div style="display:flex;gap:12px;justify-content:center;margin-top:16px">'
+      + '<button class="btn" style="background:#fee2e2;color:#b91c1c" onclick="rateFlash(false)">❌ Chưa nhớ (Ôn sau 1 ngày)</button>'
+      + '<button class="btn btn-green" onclick="rateFlash(true)">✅ Đã nhớ (Tăng lịch nhắc)</button></div></div>';
+  }
+
+  window.exitFlash = function(){ flashQueue = []; renderIelts(); };
+  window.flipFlash = function(){ flashFlipped = !flashFlipped; renderIelts(); };
+  window.rateFlash = function(ok){
+    recordReview(flashQueue[flashPos].key, ok);
+    flashPos++; flashFlipped = false; renderIelts();
+    if(flashPos < flashQueue.length) speakAI(flashQueue[flashPos].chunk.en);
+  };
+
+  function renderDueView(root){
+    if(flashQueue.length){ renderFlashcards(root, true); return; }
+    var due = getDueCards();
+    if(!due.length){
+      root.innerHTML = '<div class="panel" style="text-align:center;padding:36px 20px"><div style="font-size:44px">✅</div><h3 style="color:var(--navy);margin:8px 0">Hôm nay bạn không có thẻ nào đến hạn ôn tập!</h3><p style="color:var(--muted);margin:0 0 16px">Hãy chọn một chủ đề và bấm 🔊 hoặc học Flashcards để hệ thống tự lên lịch nhắc Spaced Repetition (1 → 3 → 7 → 14 → 30 ngày).</p><button class="btn btn-blue" onclick="setIeltsTab(\'topics\')">📘 Xem 20 chủ đề</button></div>';
+      return;
+    }
+    var html = '<div class="panel"><div class="detail-head"><div><h3 style="margin:0;color:var(--navy)">🔄 Có '+due.length+' thẻ đến hạn ôn tập hôm nay</h3><div style="font-size:13px;color:var(--muted)">Ôn đúng nhịp Spaced Repetition giúp nhớ lâu gấp 3 lần.</div></div><button class="btn btn-teal" onclick="startDueFlash()">▶ Bắt đầu ôn tất cả ('+due.length+' thẻ)</button></div><div class="chunk-list">';
+    due.slice(0, 15).forEach(function(d){
+      html += '<div class="chunk-row"><div><b>'+esc(d.chunk.en)+'</b> <span style="color:var(--muted);font-size:13px">('+esc(d.topic.en)+')</span><div style="font-size:13.5px;color:var(--teal)">'+esc(d.chunk.vi)+'</div></div><button class="spk-btn" data-say="'+esc(d.chunk.en)+'" onclick="speakAI(this.dataset.say)">🔊</button></div>';
+    });
+    html += '</div></div>';
+    root.innerHTML = html;
+  }
+
+  window.startDueFlash = function(){ flashQueue = getDueCards(); flashPos = 0; flashFlipped = false; renderIelts(); if(flashQueue.length) speakAI(flashQueue[0].chunk.en); };
+
+  function shuffle(arr){ var a=arr.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var tmp=a[i]; a[i]=a[j]; a[j]=tmp; } return a; }
+
+  window.startTopicPractice = function(tid){
+    var t = getTopic(tid) || window.IELTS_VOCAB_TOPICS[0];
+    curTab = 'practice';
+    document.querySelectorAll('.stab').forEach(function(b){ b.classList.toggle('on', b.dataset.st === 'practice'); });
+    var chunks = shuffle(t.chunks);
+    pracState = {
+      topic: t,
+      mcqs: [buildMcq(chunks[0],t.chunks,'mcq'), buildMcq(chunks[1],t.chunks,'mcq'), buildMcq(chunks[2],t.chunks,'listen'), buildMcq(chunks[3],t.chunks,'listen')],
+      matches: [buildMatch(chunks.slice(4,8)), buildMatch(chunks.slice(6,10))],
+      transAns: ['', '', ''], transRes: [null, null, null], freeAns: '', freeRes: null, score6: 0
+    };
+    renderIelts();
+  };
+
+  function buildMcq(target, pool, kind){
+    var others = shuffle(pool.filter(function(c){ return c.en !== target.en; })).slice(0, 3);
+    return { kind: kind, target: target, opts: shuffle([target].concat(others)), picked: -1 };
+  }
+  function buildMatch(four){
+    return {
+      left: shuffle(four.map(function(c){ return { id: c.en, txt: c.en }; })),
+      right: shuffle(four.map(function(c){ return { id: c.en, txt: c.vi }; })),
+      selLeft: null, matchedIds: {}, done: false
+    };
+  }
+
+  function renderPracticeView(root){
+    if(!pracState){ startTopicPractice(window.IELTS_VOCAB_TOPICS[0].id); return; }
+    var t = pracState.topic;
+    var html = '<div class="panel"><div class="detail-head"><div><h2 style="margin:0;color:var(--navy)">✍️ Bài tập chủ đề: '+t.icon+' '+esc(t.en)+'</h2><div style="font-size:13px;color:var(--muted)">6 câu Trắc nghiệm / Nghe / Ghép cặp + 3 câu Dịch Việt–Anh + 1 câu Tự đặt câu (AI chấm điểm)</div></div>'
+      + '<select onchange="startTopicPractice(this.value)" style="padding:9px 12px;border-radius:10px;border:1.5px solid var(--line);font-weight:700;font-family:inherit">'
+      + window.IELTS_VOCAB_TOPICS.map(function(x){ return '<option value="'+x.id+'" '+(x.id===t.id?'selected':'')+'>'+x.icon+' '+esc(x.en)+'</option>'; }).join('')
+      + '</select></div>';
+
+    pracState.mcqs.forEach(function(q, qi){
+      html += '<div class="qbox">';
+      if(q.kind === 'mcq') html += '<div><b>Câu '+(qi+1)+' (Trắc nghiệm):</b> Cụm từ <span style="color:var(--blue);font-weight:800">"'+esc(q.target.en)+'"</span> có nghĩa là gì? <button class="btn btn-soft btn-sm" data-say="'+esc(q.target.en)+'" onclick="speakAI(this.dataset.say)">🔊</button></div>';
+      else html += '<div><b>Câu '+(qi+1)+' (Nghe AI chọn cụm đúng):</b> Bấm loa để nghe và chọn cụm từ tương ứng <button class="btn btn-blue btn-sm" data-say="'+esc(q.target.en)+'" onclick="speakAI(this.dataset.say)">🔊 Nghe audio</button></div>';
+      html += '<div class="opt-grid">';
+      q.opts.forEach(function(o, oi){
+        var cls = 'opt-btn';
+        if(q.picked !== -1){ if(o.en === q.target.en) cls += ' ok'; else if(q.picked === oi) cls += ' bad'; }
+        html += '<button class="'+cls+'" '+(q.picked!==-1?'disabled':'')+' onclick="pickMcq('+qi+','+oi+')">'+String.fromCharCode(65+oi)+'. '+esc(q.kind==='mcq'?o.vi:o.en)+'</button>';
+      });
+      html += '</div></div>';
+    });
+
+    pracState.matches.forEach(function(m, mi){
+      html += '<div class="qbox"><div><b>Câu '+(5+mi)+' (Ghép cặp Anh – Việt):</b> Chọn 1 cụm tiếng Anh bên trái rồi ghép với nghĩa đúng bên phải '+(m.done?'<span style="color:var(--green);font-weight:800">✅ Hoàn thành!</span>':'')+'</div><div class="match-wrap"><div class="m-col">';
+      m.left.forEach(function(it){
+        var cls = 'm-item' + (m.matchedIds[it.id]?' matched':(m.selLeft===it.id?' sel':''));
+        html += '<button class="'+cls+'" onclick="clickMatchLeft('+mi+',\''+esc(it.id).replace(/'/g,"\\'")+'\')">'+esc(it.txt)+'</button>';
+      });
+      html += '</div><div class="m-col">';
+      m.right.forEach(function(it){
+        var cls = 'm-item' + (m.matchedIds[it.id]?' matched':'');
+        html += '<button class="'+cls+'" onclick="clickMatchRight('+mi+',\''+esc(it.id).replace(/'/g,"\\'")+'\')">'+esc(it.txt)+'</button>';
+      });
+      html += '</div></div></div>';
+    });
+
+    t.trans.forEach(function(tr, ti){
+      var res = pracState.transRes[ti];
+      html += '<div class="qbox"><div><b>Câu '+(7+ti)+' (Dịch Việt → Anh):</b> <span style="color:var(--navy)">"'+esc(tr.vi)+'"</span></div>'
+        + '<textarea class="ans-inp" id="trInp'+ti+'" placeholder="Nhập câu tiếng Anh của bạn (nên dùng cụm từ đã học trong chủ đề)...">'+esc(pracState.transAns[ti])+'</textarea>'
+        + '<div style="display:flex;gap:8px;margin-top:8px;align-items:center"><button class="btn btn-blue btn-sm" onclick="gradeTrans('+ti+')">🤖 AI Chấm &amp; Sửa câu</button>'
+        + (res ? '<button class="btn btn-soft btn-sm" data-say="'+esc(tr.en)+'" onclick="speakAI(this.dataset.say)">🔊 Nghe câu mẫu</button>' : '')
+        + '</div>'+(res ? '<div class="ai-fb '+(res.score<7?'warn':'')+'"><b>Điểm AI: '+res.score+'/10</b> · '+res.msg+'<br><b>Gợi ý chuẩn IELTS:</b> <i>'+esc(tr.en)+'</i></div>' : '')+'</div>';
+    });
+
+    var fres = pracState.freeRes;
+    html += '<div class="qbox"><div><b>Câu 10 (Tự đặt 1 câu IELTS hoàn chỉnh):</b> Hãy tự viết 1 câu tiếng Anh có sử dụng ít nhất 1 cụm từ trong chủ đề <b>'+esc(t.en)+'</b>.</div>'
+      + '<div style="font-size:12.5px;color:var(--muted);margin-top:4px">Gợi ý cụm từ: '+t.chunks.slice(0,5).map(function(c){return '<code>'+esc(c.en)+'</code>';}).join(', ')+'...</div>'
+      + '<textarea class="ans-inp" id="freeInp" placeholder="Ví dụ: Governments should invest heavily in ...">'+esc(pracState.freeAns)+'</textarea>'
+      + '<div style="display:flex;gap:8px;margin-top:8px"><button class="btn btn-teal btn-sm" onclick="gradeFree()">🤖 AI Chấm &amp; Sửa câu tự đặt</button></div>'
+      + (fres ? '<div class="ai-fb '+(fres.score<7?'warn':'')+'"><b>Điểm AI: '+fres.score+'/10</b> · '+fres.msg+'</div>' : '')+'</div></div>';
+    root.innerHTML = html;
+  }
+
+  window.pickMcq = function(qi, oi){ var q=pracState.mcqs[qi]; if(q.picked!==-1)return; q.picked=oi; if(q.opts[oi].en===q.target.en)pracState.score6++; renderIelts(); };
+  window.clickMatchLeft = function(mi, id){ pracState.matches[mi].selLeft=id; renderIelts(); };
+  window.clickMatchRight = function(mi, id){
+    var m=pracState.matches[mi]; if(!m.selLeft)return;
+    if(m.selLeft===id){ m.matchedIds[id]=true; m.selLeft=null; if(Object.keys(m.matchedIds).length===m.left.length&&!m.done){m.done=true;pracState.score6++;} }
+    else m.selLeft=null;
+    renderIelts();
+  };
+
+  window.gradeTrans = function(ti){
+    var val=(document.getElementById('trInp'+ti).value||'').trim(); pracState.transAns[ti]=val;
+    if(!val || val.split(/\s+/).length<3){ pracState.transRes[ti]={score:2,msg:'Câu quá ngắn hoặc chưa hoàn chỉnh. Em hãy viết thành một câu tiếng Anh đầy đủ chủ ngữ – vị ngữ nhé.'}; renderIelts(); return; }
+    var tr=pracState.topic.trans[ti], low=val.toLowerCase(), hits=0;
+    tr.keys.forEach(function(k){ if(low.indexOf(k.toLowerCase())!==-1) hits++; });
+    var score=Math.min(10,Math.max(3,Math.round(4+(hits/Math.max(1,tr.keys.length))*5+(/^[A-Z]/.test(val)&&/[.!?]$/.test(val)?1:0))));
+    var msg=hits===tr.keys.length ? 'Tuyệt vời! Em đã dùng chính xác các cụm từ trọng tâm và cấu trúc câu rõ ràng.' : 'Em đã truyền đạt được ý chính ('+hits+'/'+tr.keys.length+' cụm từ khóa khớp). Hãy đối chiếu thêm cụm từ chuẩn bên dưới để nâng band điểm nhé.';
+    pracState.transRes[ti]={score:score,msg:msg}; savePracScore(); renderIelts();
+  };
+
+  window.gradeFree = function(){
+    var val=(document.getElementById('freeInp').value||'').trim(); pracState.freeAns=val;
+    var words=val?val.split(/\s+/):[];
+    if(words.length<5){ pracState.freeRes={score:3,msg:'Câu hơi ngắn ('+words.length+' từ). Để đạt điểm IELTS tốt, em hãy viết câu dài hơn (từ 8 từ trở lên) và lồng ghép ít nhất 1 cụm từ của bài.'}; renderIelts(); return; }
+    var low=val.toLowerCase();
+    var used=pracState.topic.chunks.filter(function(c){ var r=c.en.toLowerCase().split(' ').slice(0,2).join(' '); return low.indexOf(c.en.toLowerCase())!==-1||low.indexOf(r)!==-1; });
+    var score=5+(used.length>=1?3:0)+(words.length>=10?1:0)+(/^[A-Z]/.test(val)&&/[.!?]$/.test(val)?1:0);
+    var msg=used.length ? 'Rất tốt! Câu có sử dụng cụm từ chủ đề ('+used.map(function(u){return u.en;}).join(', ')+'), cấu trúc mạch lạc.' : 'Câu đúng ngữ pháp cơ bản nhưng chưa thấy rõ cụm từ của chủ đề <b>'+esc(pracState.topic.en)+'</b>. Em thử đưa thêm 1 cụm từ bài học vào câu nhé!';
+    pracState.freeRes={score:Math.min(10,score),msg:msg}; savePracScore(); renderIelts();
+  };
+
+  function savePracScore(){
+    var p=loadPrac(), tScore=pracState.transRes.reduce(function(s,r){return s+(r?r.score:0);},0), fScore=pracState.freeRes?pracState.freeRes.score:0;
+    p[pracState.topic.id]={score:Math.round((pracState.score6+tScore/10+fScore/10)*10)/10,date:new Date().toLocaleDateString('vi-VN')};
+    savePrac(p);
+  }
+
+  function renderProgressView(root){
+    var srs=loadSrs(), prac=loadPrac(), totalLearned=Object.keys(srs).length, due=getDueCards().length;
+    var html='<div class="panel"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:18px">'
+      +'<div class="qbox" style="margin:0;text-align:center"><div style="font-size:28px;font-weight:800;color:var(--blue)">'+totalLearned+' / 200</div><div style="font-size:13px;color:var(--muted)">Cụm từ đã học</div></div>'
+      +'<div class="qbox" style="margin:0;text-align:center"><div style="font-size:28px;font-weight:800;color:var(--brand)">'+due+'</div><div style="font-size:13px;color:var(--muted)">Thẻ đến hạn hôm nay</div></div>'
+      +'<div class="qbox" style="margin:0;text-align:center"><div style="font-size:28px;font-weight:800;color:var(--teal)">'+Object.keys(prac).length+' / 20</div><div style="font-size:13px;color:var(--muted)">Chủ đề đã làm bài tập</div></div>'
+      +'</div><div class="chunk-list">';
+    window.IELTS_VOCAB_TOPICS.forEach(function(t){
+      var done=topicLearnedCount(t), pr=prac[t.id];
+      html+='<div class="chunk-row" style="align-items:center"><div><b>'+t.icon+' '+esc(t.en)+'</b> <span style="color:var(--muted);font-size:13px">('+done+'/10 cụm)</span></div>'
+        +'<div style="display:flex;gap:8px;align-items:center">'+(pr?'<span class="status-pill st-done">Bài tập: '+pr.score+'/10</span>':'<span class="status-pill st-new">Chưa làm bài tập</span>')
+        +'<button class="btn btn-soft btn-sm" onclick="setIeltsTab(\'topics\');openTopic(\''+t.id+'\')">Học tiếp</button></div></div>';
+    });
+    html+='</div></div>';
+    root.innerHTML=html;
+  }
+
+  renderIelts();
+})();
+</script>
+<script src="/sotay.js?v=2"></script>
+</body>
+</html>
