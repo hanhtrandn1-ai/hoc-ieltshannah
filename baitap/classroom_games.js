@@ -36,7 +36,8 @@
     { id: 'kidexplorer',file: './games/kid-explorer.html',        name: 'Kid Explorer (4 Bối cảnh)',    tag: 'Game 6 · Bé 4–7 tuổi',      icon: '🗺️', bg: 'linear-gradient(135deg,#0EA5E9,#2563EB)', desc: '4 bối cảnh Biển/Nông trại/Vườn cây/Phố xá, 1–2 người chơi, loa đọc + nhạc nền tự giảm âm lượng & Power-ups!' },
     { id: 'herozombies',file: './games/hero-vs-zombies.html',     name: 'Hero vs. Cute Zombies',        tag: 'Game 7 · Đại Chiến Từ Vựng', icon: '⚔️', bg: 'linear-gradient(135deg,#F97316,#DC2626)', desc: '4 làn phòng thủ, 4 dũng sĩ, Zombie kéo cuộn giấy từ vựng & Hỏi-Đáp mẫu câu, 1–2 người chơi!' },
     { id: 'wormhunt',   file: './games/worm-hunt.html',           name: 'Vocabulary Worm Hunt',         tag: 'Game 8 · Giun Săn Mồi',     icon: '🐛', bg: 'linear-gradient(135deg,#10B981,#059669)', desc: '6 skin Giun dễ thương, 4 bối cảnh, tự chia 10/20 lượt ăn đạt 10 điểm, bảng xếp hạng Top 10!' },
-    { id: 'robloxvf',   file: './games/roblox-viewfinder.html',   name: 'Roblox Viewfinder Hunt 3D',    tag: 'Game 9 · 3D Scavenger',     icon: '📷', bg: 'linear-gradient(135deg,#2563EB,#7C3AED)', desc: '6 nhân vật Roblox, khám phá nhà & vườn 3D, ngắm chụp đúng mục tiêu, mất 3 tim reset từ đầu!' }
+    { id: 'robloxvf',   file: './games/roblox-viewfinder.html',   name: 'Roblox Viewfinder Hunt 3D',    tag: 'Game 9 · 3D Scavenger',     icon: '📷', bg: 'linear-gradient(135deg,#2563EB,#7C3AED)', desc: '6 nhân vật Roblox, khám phá nhà & vườn 3D, ngắm chụp đúng mục tiêu, mất 3 tim reset từ đầu!' },
+    { id: 'speakingdiary', file: './games/speaking-diary.html',   name: 'Speaking Diary (Free Talk)',   tag: 'Game 10 · QA & Phản xạ',    icon: '📖', bg: 'linear-gradient(135deg,#1E3A8A,#2563EB)', desc: 'Sổ tay lò xo Polaroid luyện nói 4 câu QA mỗi tháng (Kids/YLE) & 60 ngày Phản xạ (Xây Nền)!' }
   ];
 
   var AC = null;
@@ -229,7 +230,7 @@
       var list = mode === 'cumul' ? buildCumulativeSR(CG.lv, CG.m, CG.s) : todayWords;
       var lbl = mode === 'cumul' ? (lvName + ' · Từ đầu → B' + CG.m + '.' + CG.s) : todayLabel;
       try {
-        ifr.contentWindow.postMessage({ type: 'LOAD_HANNAH_TOPIC', topicName: lbl, words: list }, '*');
+        ifr.contentWindow.postMessage({ type: 'LOAD_HANNAH_TOPIC', topicName: lbl, words: list, lv: CG.lv, m: CG.m, s: CG.s, mode: mode }, '*');
       } catch (e) {}
     }
     var initMode = sourceMode === 'cumul' ? 'cumul' : 'today';
