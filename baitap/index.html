@@ -1711,7 +1711,7 @@ function tabReports(){
   }
 
   var seenIds = {}, uniqueRows = [];
-  var skipIds = { ha2f07f19c0:1, h1d38920123:1, 's-kt-happy-kids-26-34':1 };
+  var skipIds = { ha2f07f19c0:1, h1d38920123:1, 's-kt-happy-kids-26-34':1, 's-ielts-xay-nen-sang-17':1, 's-ielts-xay-nen-sang-19':1, 's-ielts-xay-nen-sang-20':1 };
   (r.rows || []).forEach(function(row){
     var uid = row.studentId || row.name;
     if(skipIds[uid] || skipIds[row.studentId]) return;
@@ -2355,7 +2355,7 @@ function wt1LookupCode(name){
   return WT1_CANONICAL_CODES[k] || '';
 }
 function wt1DedupRows(cls, arr){
-  arr = (arr||[]).filter(function(s){ return s && s.id!=='ha2f07f19c0' && s.id!=='h1d38920123' && s.id!=='s-kt-happy-kids-26-34'; });
+  arr = (arr||[]).filter(function(s){ return s && s.id!=='ha2f07f19c0' && s.id!=='h1d38920123' && s.id!=='s-kt-happy-kids-26-34' && s.id!=='s-ielts-xay-nen-sang-17' && s.id!=='s-ielts-xay-nen-sang-19' && s.id!=='s-ielts-xay-nen-sang-20'; });
   if(!/writing\s*task\s*1\s*7\.cn/i.test(cls||'')) return arr;
   var seen = {}, out = [];
   (arr||[]).forEach(function(s){
@@ -5235,7 +5235,7 @@ var T = { pin:null, data:null, tab:'hw', level:'all' };
 
 function filterDupStudents(d){
   if(d && Array.isArray(d.students)){
-    d.students = d.students.filter(function(s){ return s && s.id!=='ha2f07f19c0' && s.id!=='h1d38920123' && s.id!=='s-kt-happy-kids-26-34'; });
+    d.students = d.students.filter(function(s){ return s && s.id!=='ha2f07f19c0' && s.id!=='h1d38920123' && s.id!=='s-kt-happy-kids-26-34' && s.id!=='s-ielts-xay-nen-sang-17' && s.id!=='s-ielts-xay-nen-sang-19' && s.id!=='s-ielts-xay-nen-sang-20'; });
   }
   return d;
 }
