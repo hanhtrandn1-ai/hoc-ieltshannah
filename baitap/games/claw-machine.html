@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Gắp Thú Từ Vựng – IELTS Hannah</title>
+  <script src="../word-pics.js?v=2"></script>
+  <style>
+    *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
+    html,body{margin:0;padding:0;width:100%;height:100dvh;overflow:hidden;touch-action:none;overscroll-behavior:none;font-family:"Nunito","Be Vietnam Pro",system-ui,sans-serif;background:linear-gradient(180deg,#581c87,#9d174d 55%,#f472b6)}
+    .wrap{position:relative;width:100%;height:100dvh;max-width:980px;margin:0 auto;display:flex;flex-direction:column;padding:8px 10px 10px;gap:8px}
+    .hud{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;z-index:10}
+    .pill{background:rgba(255,255,255,.92);color:#3b0764;padding:5px 12px;border-radius:999px;font-weight:800;font-size:13px;display:inline-flex;align-items:center;gap:6px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+    .btn-pill{border:0;cursor:pointer;font-family:inherit;background:#fef08a;color:#422006;padding:6px 12px;border-radius:999px;font-weight:800;font-size:12.5px;box-shadow:0 3px 10px rgba(0,0,0,.18)}
+
+    .prompt-banner{align-self:center;background:#fff;border:4px solid #f472b6;border-radius:26px;padding:8px 24px 10px;text-align:center;box-shadow:0 10px 26px rgba(88,28,135,.35);z-index:10;min-width:min(92%,420px)}
+    .prompt-sub{font-size:12px;font-weight:800;color:#db2777;letter-spacing:.4px;text-transform:uppercase}
+    .prompt-word{font-size:clamp(22px,4.5vw,34px);font-weight:900;color:#0f172a;display:flex;align-items:center;justify-content:center;gap:10px;line-height:1.2;margin-top:2px}
+    .spk-btn{width:38px;height:38px;border-radius:50%;border:0;background:#0ea5e9;color:#fff;font-size:18px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 3px 8px rgba(14,165,233,.4)}
+
+    .cabinet{position:relative;flex:1;min-height:0;background:radial-gradient(circle at 50% 25%,rgba(236,72,153,.38),rgba(46,16,101,.88));border:6px solid #fbcfe8;border-radius:28px;overflow:hidden;box-shadow:inset 0 0 40px rgba(255,255,255,.22),0 12px 32px rgba(0,0,0,.35);display:flex;flex-direction:column;justify-content:flex-end;padding:0 12px 14px}
+    .rail{position:absolute;top:0;left:0;right:0;height:14px;background:linear-gradient(180deg,#f9a8d4,#db2777);z-index:6;box-shadow:0 3px 8px rgba(0,0,0,.25)}
+
+    /* Claw assembly */
+    .claw-rig{position:absolute;top:12px;left:50%;transform:translateX(-50%);width:84px;display:flex;flex-direction:column;align-items:center;z-index:8;pointer-events:none;transition:left .42s cubic-bezier(.22,.9,.35,1)}
+    .claw-cable{width:8px;height:44px;background:repeating-linear-gradient(180deg,#e2e8f0 0 4px,#94a3b8 4px 8px);border-radius:4px;transition:height .38s ease-in-out}
+    .claw-head{width:76px;height:54px;position:relative;display:flex;align-items:flex-start;justify-content:center}
+    .claw-carry{position:absolute;top:36px;transition:opacity .2s}
+
+    .shelves{position:relative;z-index:4;display:flex;flex-direction:column;gap:14px;margin-top:auto;padding-bottom:6px}
+    .shelf-row{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:end;padding:0 8px}
+    .shelf-plank{height:16px;background:linear-gradient(180deg,#fbcfe8,#f472b6);border-radius:10px;box-shadow:0 6px 0 #be185d,0 10px 18px rgba(0,0,0,.28);margin-top:-6px}
+
+    .plush-slot{display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .16s;position:relative}
+    .plush-slot:hover{transform:translateY(-4px) scale(1.03)}
+    .plush-slot:active{transform:scale(.95)}
+    .plush-slot.caught{opacity:0;pointer-events:none;transform:scale(.5)}
+    .plush-slot.shake{animation:shake .38s ease}
+    @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+
+    .plush{position:relative;width:min(120px,26vw);height:min(126px,17vh);display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+    .plush-body{position:relative;width:96%;height:88%;border-radius:46% 46% 38% 38%;box-shadow:inset 0 -8px 0 rgba(0,0,0,.12),0 6px 12px rgba(0,0,0,.25);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:8px}
+    .plush-ear{position:absolute;top:-12px;width:28%;height:28%;border-radius:50%;box-shadow:inset 0 -4px 0 rgba(0,0,0,.1)}
+    .plush-ear.l{left:10%}.plush-ear.r{right:10%}
+    .plush-eyes{position:absolute;top:14%;display:flex;gap:24px}
+    .plush-eye{width:9px;height:9px;border-radius:50%;background:#1e293b;box-shadow:0 0 0 2px #fff}
+    .pic-card{width:76%;height:60%;background:#fff;border-radius:14px;border:3px solid #fef08a;display:flex;align-items:center;justify-content:center;padding:4px;box-shadow:0 3px 8px rgba(0,0,0,.18);overflow:hidden;z-index:2}
+    .pic-card img{max-width:100%;max-height:100%;object-fit:contain}
+    .pic-card span{font-size:clamp(30px,5.5vw,44px);line-height:1}
+
+    .chute-row{display:flex;justify-content:space-between;align-items:center;gap:10px;z-index:10;margin-top:2px}
+    .chute{background:rgba(255,255,255,.22);border:2.5px dashed #fef08a;border-radius:14px;padding:6px 14px;color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;gap:8px}
+    .feedback{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(15,23,42,.92);color:#fff;padding:14px 24px;border-radius:20px;font-weight:800;font-size:18px;z-index:20;display:none;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+
+    .modal-bg{position:fixed;inset:0;background:rgba(15,23,42,.72);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+    .modal{background:#fff;border-radius:24px;padding:24px;max-width:420px;width:100%;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+    .modal h2{margin:0 0 8px;color:#6b21a8}
+    .cta{background:linear-gradient(135deg,#ec4899,#8b5cf6);color:#fff;border:0;padding:12px 24px;border-radius:14px;font-weight:900;font-size:16px;cursor:pointer;width:100%;margin-top:12px}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hud">
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <div class="pill">🧸 Câu <span id="qCur">1</span>/<span id="qTot">10</span></div>
+      <div class="pill" id="scorePill">⭐ <span id="scVal">0</span>/10</div>
+      <div class="pill">❤️ <span id="hpVal">10</span></div>
+    </div>
+    <div style="display:flex;gap:6px">
+      <button class="btn-pill" id="modeBtn" onclick="toggleTeamMode()">👤 1 Người</button>
+      <button class="btn-pill" id="sndBtn" onclick="toggleSound()">🔊 Âm thanh</button>
+    </div>
+  </div>
+
+  <div class="prompt-banner">
+    <div class="prompt-sub" id="turnBadge">Find the right PICTURE!</div>
+    <div class="prompt-word">
+      <span id="targetWord">apple</span>
+      <button class="spk-btn" onclick="speakTarget()" title="Nghe lại">🔊</button>
+    </div>
+  </div>
+
+  <div class="cabinet" id="cabinet">
+    <div class="rail"></div>
+    <div class="claw-rig" id="clawRig">
+      <div class="claw-cable" id="clawCable"></div>
+      <div class="claw-head">
+        <svg width="74" height="52" viewBox="0 0 74 52">
+          <rect x="25" y="0" width="24" height="12" rx="6" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+          <path d="M27 12 C10 18, 8 36, 20 46" fill="none" stroke="#fef08a" stroke-width="6" stroke-linecap="round"/>
+          <path d="M47 12 C64 18, 66 36, 54 46" fill="none" stroke="#fef08a" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+        <div class="claw-carry" id="clawCarry"></div>
+      </div>
+    </div>
+
+    <div class="shelves">
+      <div class="shelf-row" id="rowTop"></div>
+      <div class="shelf-plank"></div>
+      <div class="shelf-row" id="rowBot"></div>
+      <div class="shelf-plank"></div>
+    </div>
+
+    <div class="feedback" id="fbBox"></div>
+  </div>
+
+  <div class="chute-row">
+    <div class="chute" id="chute1">🎁 Đã gắp: <span id="caughtCnt">0</span> thú</div>
+    <div class="chute" id="team2Box" style="display:none">🏆 Đội 2: <span id="sc2Val">0</span></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="endModal" style="display:none">
+  <div class="modal">
+    <div style="font-size:48px">🧸🎉</div>
+    <h2 id="endTitle">Hoàn thành Gắp Thú!</h2>
+    <p id="endDesc" style="color:#475569;margin:6px 0 12px"></p>
+    <button class="cta" onclick="restartGame()">🔄 Chơi lại</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var DEFAULT_WORDS = [
+    {w:'have a bath', e:'🛁', vi:'tắm bồn'},
+    {w:'brush teeth', e:'🪥', vi:'đánh răng'},
+    {w:'eat breakfast', e:'🍳', vi:'ăn sáng'},
+    {w:'go to school', e:'🏫', vi:'đi học'},
+    {w:'read a book', e:'📖', vi:'đọc sách'},
+    {w:'ride a bike', e:'🚴', vi:'đi xe đạp'},
+    {w:'play football', e:'⚽', vi:'chơi bóng đá'},
+    {w:'sleep', e:'😴', vi:'ngủ'},
+    {w:'drink milk', e:'🥛', vi:'uống sữa'},
+    {w:'do homework', e:'📝', vi:'làm bài tập'}
+  ];
+
+  var PLUSH_COLORS = [
+    {bg:'#fb923c', ear:'#ea580c'},
+    {bg:'#facc15', ear:'#eab308'},
+    {bg:'#f472b6', ear:'#db2777'},
+    {bg:'#38bdf8', ear:'#0284c7'},
+    {bg:'#4ade80', ear:'#16a34a'},
+    {bg:'#c084fc', ear:'#9333ea'}
+  ];
+
+  var words = DEFAULT_WORDS.slice();
+  var queue = [], qIdx = 0, score1 = 0, score2 = 0, hp = 10, caught = 0;
+  var teamMode = false, curTeam = 1, soundOn = true, busy = false, startTs = Date.now();
+  var audioCtx = null;
+
+  function beep(freq, dur, type){
+    if(!soundOn) return;
+    try{
+      if(!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      var o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      o.type = type || 'sine'; o.frequency.value = freq;
+      g.gain.setValueAtTime(0.14, audioCtx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(); o.stop(audioCtx.currentTime + dur);
+    }catch(e){}
+  }
+
+  window.speakTarget = function(){
+    if(!soundOn || !queue[qIdx]) return;
+    try{
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(queue[qIdx].w);
+      u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.speak(u);
+    }catch(e){}
+  };
+
+  window.toggleSound = function(){
+    soundOn = !soundOn;
+    document.getElementById('sndBtn').textContent = soundOn ? '🔊 Âm thanh' : '🔇 Tắt tiếng';
+  };
+
+  window.toggleTeamMode = function(){
+    teamMode = !teamMode;
+    document.getElementById('modeBtn').textContent = teamMode ? '👥 2 Đội' : '👤 1 Người';
+    document.getElementById('team2Box').style.display = teamMode ? 'flex' : 'none';
+    restartGame();
+  };
+
+  function picHtml(item){
+    if(item.img){
+      return '<img src="'+item.img+'" alt="">';
+    }
+    if(window.HPICS && typeof HPICS.img === 'function'){
+      var h = HPICS.img({w:item.w, vi:item.vi||'', e:item.e||''}, {size:76});
+      if(h) return h;
+    }
+    return '<span>'+(item.e || '🧸')+'</span>';
+  }
+
+  function shuffle(arr){
+    var a = arr.slice();
+    for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; }
+    return a;
+  }
+
+  function buildQueue(){
+    var list = [];
+    while(list.length < 10){
+      list = list.concat(shuffle(words));
+    }
+    queue = list.slice(0, 10);
+  }
+
+  function renderRound(){
+    if(qIdx >= queue.length || hp <= 0){ finishGame(); return; }
+    busy = false;
+    var target = queue[qIdx];
+    document.getElementById('qCur').textContent = String(qIdx + 1);
+    document.getElementById('qTot').textContent = String(queue.length);
+    document.getElementById('targetWord').textContent = target.w;
+    document.getElementById('turnBadge').textContent = teamMode ? ('Lượt Đội ' + curTeam + ' · Find the right PICTURE!') : 'Find the right PICTURE!';
+    document.getElementById('clawRig').style.left = '50%';
+    document.getElementById('clawCable').style.height = '44px';
+    document.getElementById('clawCarry').innerHTML = '';
+
+    var others = shuffle(words.filter(function(x){ return x.w !== target.w; })).slice(0, 5);
+    var picks = shuffle([target].concat(others));
+    while(picks.length < 6) picks.push(target);
+
+    var topHtml = '', botHtml = '';
+    picks.forEach(function(it, idx){
+      var col = PLUSH_COLORS[idx % PLUSH_COLORS.length];
+      var slot = '<div class="plush-slot" data-w="'+it.w.replace(/"/g,'&quot;')+'" onclick="grabPlush(this)">'
+        + '<div class="plush"><div class="plush-body" style="background:'+col.bg+'">'
+        + '<div class="plush-ear l" style="background:'+col.ear+'"></div><div class="plush-ear r" style="background:'+col.ear+'"></div>'
+        + '<div class="plush-eyes"><div class="plush-eye"></div><div class="plush-eye"></div></div>'
+        + '<div class="pic-card">'+picHtml(it)+'</div>'
+        + '</div></div></div>';
+      if(idx < 3) topHtml += slot; else botHtml += slot;
+    });
+    document.getElementById('rowTop').innerHTML = topHtml;
+    document.getElementById('rowBot').innerHTML = botHtml;
+    setTimeout(speakTarget, 220);
+  }
+
+  window.grabPlush = function(el){
+    if(busy) return;
+    busy = true;
+    var chosen = el.getAttribute('data-w');
+    var target = queue[qIdx];
+    var cab = document.getElementById('cabinet').getBoundingClientRect();
+    var rect = el.getBoundingClientRect();
+    var centerX = rect.left + rect.width / 2 - cab.left;
+    var dropH = Math.max(60, rect.top - cab.top - 48);
+
+    var rig = document.getElementById('clawRig');
+    var cable = document.getElementById('clawCable');
+    rig.style.left = centerX + 'px';
+
+    setTimeout(function(){
+      cable.style.height = dropH + 'px';
+      beep(380, 0.08, 'triangle');
+      setTimeout(function(){
+        if(chosen === target.w){
+          el.classList.add('caught');
+          document.getElementById('clawCarry').innerHTML = '<div style="transform:scale(.55)">'+el.innerHTML+'</div>';
+          cable.style.height = '44px';
+          beep(660, 0.12); setTimeout(function(){ beep(880, 0.18); }, 110);
+          setTimeout(function(){
+            rig.style.left = '14%';
+            setTimeout(function(){
+              document.getElementById('clawCarry').innerHTML = '';
+              caught++;
+              if(teamMode){
+                if(curTeam === 1) score1++; else score2++;
+                document.getElementById('scVal').textContent = String(score1);
+                document.getElementById('sc2Val').textContent = String(score2);
+                curTeam = curTeam === 1 ? 2 : 1;
+              }else{
+                score1++;
+                document.getElementById('scVal').textContent = String(score1);
+              }
+              document.getElementById('caughtCnt').textContent = String(caught);
+              qIdx++;
+              renderRound();
+            }, 380);
+          }, 360);
+        }else{
+          cable.style.height = '44px';
+          el.classList.add('shake');
+          hp = Math.max(0, hp - 1);
+          document.getElementById('hpVal').textContent = String(hp);
+          beep(210, 0.18, 'sawtooth');
+          showFb('Oops! Hãy gắp đúng hình "' + target.w + '" nhé!');
+          setTimeout(function(){
+            el.classList.remove('shake');
+            if(hp <= 0) finishGame();
+            else busy = false;
+          }, 850);
+        }
+      }, 400);
+    }, 380);
+  };
+
+  function showFb(msg){
+    var box = document.getElementById('fbBox');
+    box.textContent = msg;
+    box.style.display = 'block';
+    setTimeout(function(){ box.style.display = 'none'; }, 900);
+  }
+
+  function finishGame(){
+    var sec = Math.max(1, Math.round((Date.now() - startTs) / 1000));
+    var title = hp <= 0 ? 'Hết lượt mất rồi!' : 'Tuyệt vời! Con đã gắp đủ 10 thú!';
+    var desc = teamMode
+      ? ('Đội 1: ' + score1 + ' điểm · Đội 2: ' + score2 + ' điểm (' + sec + 's)')
+      : ('Điểm: ' + score1 + '/10 · Thời gian: ' + sec + ' giây');
+    document.getElementById('endTitle').textContent = title;
+    document.getElementById('endDesc').textContent = desc;
+    document.getElementById('endModal').style.display = 'flex';
+    if(hp > 0){
+      try{
+        window.parent.postMessage({ type: 'HANNAH_GAME_DONE', game: 'claw-machine', score: score1, sec: sec }, '*');
+      }catch(e){}
+    }
+  }
+
+  window.restartGame = function(){
+    document.getElementById('endModal').style.display = 'none';
+    qIdx = 0; score1 = 0; score2 = 0; hp = 10; caught = 0; curTeam = 1; startTs = Date.now();
+    document.getElementById('scVal').textContent = '0';
+    document.getElementById('sc2Val').textContent = '0';
+    document.getElementById('hpVal').textContent = '10';
+    document.getElementById('caughtCnt').textContent = '0';
+    buildQueue();
+    renderRound();
+  };
+
+  window.addEventListener('message', function(ev){
+    if(!ev.data || ev.data.type !== 'LOAD_HANNAH_TOPIC') return;
+    var list = (ev.data.words || []).map(function(w){
+      if(typeof w === 'string') return { w: w.trim(), e: '', vi: '' };
+      return { w: String(w.w || w.en || '').trim(), e: w.e || '', vi: w.vi || '', img: w.img || '' };
+    }).filter(function(x){ return x.w && x.w !== '[object Object]'; });
+    if(list.length >= 2){
+      words = list;
+      restartGame();
+    }
+  });
+
+  buildQueue();
+  renderRound();
+})();
+</script>
+</body>
+</html>
