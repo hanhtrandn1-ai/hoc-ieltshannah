@@ -6823,7 +6823,7 @@ function lpBuildHtml(lv, m, s, arr){
   var age = lv==='superkids'?'5–7 tuổi':lv==='happykids'?'7–9 tuổi':isM?'8–12 tuổi':'9–14 tuổi';
   var bookName = lv==='superkids'?'Super Kids (Jolly Phonics 1 & Little Fox)':lv==='happykids'?'Happy Kids (Jolly Phonics 1 & Little Fox)':isM?'Get Ready for Movers (Oxford)':'Get Ready for Flyers 2nd Edition (Oxford)';
   var prayerUrl = 'https://youtu.be/16pp-ghfFeo?si=eDyXjvG0sCuk5TQW';
-  var clsEngUrl = isM?'https://canva.link/y87lg':'https://canva.link/xakq4br06l2gd27';
+  var clsEngUrl = isK?'https://canva.link/y87lgotdjnbkma4':(isM?'https://canva.link/y87lg':'https://canva.link/xakq4br06l2gd27');
   var lines = String(raw).split(/\n/).map(function(x){ return x.trim(); }).filter(Boolean);
   var sec = {qa:[],vocab:[],grammar:[],skills:[],other:[]}, cur='other';
   lines.forEach(function(ln){
