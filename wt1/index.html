@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IELTS Writing Task 1 – 24 Ngày | IELTS Hannah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lexend:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#16325c;--brand:#dc2626;--mint:#10b981;--amber:#f59e0b;--bg:#f8fafc;--card:#fff;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:"Be Vietnam Pro",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+    .head{background:linear-gradient(135deg,#0f172a,#1e3a8a);color:#fff;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:20;box-shadow:0 4px 14px rgba(15,23,42,.15)}
+    .wrap{max-width:1180px;margin:0 auto;padding:18px 16px 96px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 16px;border-radius:10px;font-weight:700;font-size:14px;border:0;cursor:pointer;font-family:inherit;text-decoration:none;transition:.15s}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-navy{background:var(--navy);color:#fff}
+    .btn-brand{background:var(--brand);color:#fff}
+    .btn-mint{background:var(--mint);color:#fff}
+    .btn-soft{background:#fff;color:var(--navy);border:1.5px solid #cbd5e1}
+    .btn-sm{padding:6px 12px;font-size:13px;border-radius:8px}
+    .pill{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#eef2ff;color:#3730a3}
+    .pill.free{background:#dcfce7;color:#166534}
+    .pill.lock{background:#fee2e2;color:#991b1b}
+
+    .layout{display:grid;grid-template-columns:330px 1fr;gap:18px;align-items:start}
+    .card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 4px 14px rgba(15,23,42,.04)}
+    .sidebar{position:sticky;top:74px;max-height:calc(100vh - 96px);overflow:auto}
+    .litem{padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);margin-bottom:8px;cursor:pointer;transition:.14s;display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff}
+    .litem:hover{border-color:#6366f1;background:#f8fafc}
+    .litem.on{border-color:#4f46e5;background:#eef2ff}
+    .litem.done{border-color:#86efac;background:#f0fdf4}
+    .litem.locked{opacity:.72;background:#f8fafc}
+
+    .vwrap{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#0f172a;margin:12px 0}
+    .vwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .vempty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#cbd5e1;text-align:center;padding:20px;gap:8px}
+
+    .vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:10px}
+    .vcard{border:1.5px solid var(--line);border-radius:12px;padding:12px;background:#f8fafc}
+    .qopt{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:#fff;margin-top:8px;cursor:pointer;font-family:inherit;font-size:14px;font-weight:600}
+    .qopt:hover{border-color:#6366f1;background:#eef2ff}
+    .qopt.ok{border-color:#10b981;background:#d1fae5;color:#065f46}
+    .qopt.bad{border-color:#ef4444;background:#fee2e2;color:#991b1b}
+
+    @media(max-width:900px){
+      .layout{grid-template-columns:1fr}
+      .sidebar{position:static;max-height:none}
+    }
+  </style>
+</head>
+<body>
+<header class="head">
+  <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+    <a class="btn btn-sm" style="background:rgba(255,255,255,.15);color:#fff" href="/">← Trang chủ</a>
+    <div>
+      <div style="font-family:'Lexend',sans-serif;font-weight:800;font-size:17px">✍️ IELTS Writing Task 1 — 24 Ngày Thực Chiến</div>
+      <div style="font-size:12px;opacity:.85">9 dạng biểu đồ · Học thử miễn phí 3 buổi đầu · Tự động đồng bộ video Drive</div>
+    </div>
+  </div>
+  <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+    <span class="pill" id="progPill" style="background:rgba(255,255,255,.18);color:#fff">Tiến độ: 0/24</span>
+    <button class="btn btn-sm" style="background:rgba(255,255,255,.18);color:#fff" onclick="syncFromDrive(true)">🔄 Đồng bộ Drive</button>
+    <button class="btn btn-sm btn-brand" id="unlockBtn" onclick="openUnlock()">🔓 Nhập mã mở khóa</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <div id="syncNote" class="card" style="display:none;margin-bottom:14px;background:#ecfdf5;border-color:#86efac;padding:10px 14px;font-size:13.5px;font-weight:600;color:#065f46"></div>
+
+  <div class="layout">
+    <aside class="card sidebar">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+        <b style="font-family:'Lexend',sans-serif;color:var(--navy)">📚 Lộ trình 24 Buổi</b>
+        <span class="pill free">Mở 3 buổi thử</span>
+      </div>
+      <div id="lessonList"></div>
+    </aside>
+
+    <main class="card" id="lessonStage"></main>
+  </div>
+</div>
+
+<script src="./data.js?v=1"></script>
+<script>
+const DONE_KEY = "wt1_done_v1";
+const UNLOCK_KEY = "wt1_unlocked_v1";
+const SYNC_CACHE_KEY = "wt1_drive_cache_v1";
+const VALID_CODES = ["WT1-24DAY", "HANNAH2026", "IELTSHANNAH"];
+
+function loadDone(){ try{ return JSON.parse(localStorage.getItem(DONE_KEY)||"{}"); }catch(_){ return {}; } }
+function saveDone(d){ try{ localStorage.setItem(DONE_KEY, JSON.stringify(d)); }catch(_){} }
+function isUnlocked(){
+  const q = new URLSearchParams(location.search);
+  if (q.get("full") === "1" || q.get("gv") === "1") return true;
+  const code = (localStorage.getItem(UNLOCK_KEY)||"").toUpperCase().trim();
+  return VALID_CODES.includes(code) || /^HN\d{3,6}$/.test(code);
+}
+
+let curIdx = 0;
+
+function applyDriveCache(){
+  try{
+    const cached = JSON.parse(localStorage.getItem(SYNC_CACHE_KEY)||"[]");
+    mergeDriveFiles(cached);
+  }catch(_){}
+}
+
+function mergeDriveFiles(files){
+  if (!Array.isArray(files) || !files.length) return 0;
+  let added = 0;
+  files.forEach(f => {
+    const idx = (Number(f.n) || 0) - 1;
+    if (idx >= 0 && idx < window.WT1_COURSE.lessons.length && f.id){
+      const les = window.WT1_COURSE.lessons[idx];
+      if (les.driveId !== f.id){
+        les.driveId = f.id;
+        if (f.name) les.driveFileName = f.name;
+        added++;
+      }
+    }
+  });
+  return added;
+}
+
+async function syncFromDrive(manual = false){
+  const url = (window.WT1_COURSE.syncApiUrl || "").trim();
+  if (!url){
+    if (manual){
+      alert("Để bật tự động đồng bộ video mới mỗi khi cô tải lên Drive, cô dán URL Web App từ file wt1/drive_sync.gs vào biến syncApiUrl trong wt1/data.js nhé ạ!\n\nHiện tại Buổi 1–6 đã được gắn sẵn từ thư mục Drive.");
+    }
+    return;
+  }
+  try{
+    const r = await fetch(url, { cache: "no-store" });
+    const j = await r.json();
+    if (j && Array.isArray(j.files)){
+      localStorage.setItem(SYNC_CACHE_KEY, JSON.stringify(j.files));
+      const added = mergeDriveFiles(j.files);
+      renderList();
+      renderStage();
+      if (manual || added > 0){
+        const note = document.getElementById("syncNote");
+        note.style.display = "block";
+        note.textContent = "✅ Đã đồng bộ " + j.files.length + " video từ Google Drive (cập nhật " + added + " buổi mới).";
+      }
+    }
+  }catch(e){
+    if (manual) alert("Không kết nối được API đồng bộ Drive: " + (e.message || e));
+  }
+}
+
+function esc(s){ return String(s||"").replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+function speak(t){
+  if (!("speechSynthesis" in window)) return;
+  try{
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(t);
+    u.lang = "en-US"; u.rate = 0.88;
+    window.speechSynthesis.speak(u);
+  }catch(_){}
+}
+
+function openUnlock(){
+  const code = window.prompt("Nhập Mã học viên (VD: HN1024) hoặc Mã mở khóa khóa học WT1 24 ngày để xem đủ 24 buổi:\n\n(Buổi 1, 2, 3 luôn mở miễn phí để học thử!)");
+  if (!code) return;
+  const clean = code.trim().toUpperCase();
+  if (VALID_CODES.includes(clean) || /^HN\d{3,6}$/.test(clean)){
+    localStorage.setItem(UNLOCK_KEY, clean);
+    alert("🎉 Đã mở khóa đủ 24 buổi IELTS Writing Task 1!");
+    renderAll();
+  } else {
+    alert("Mã chưa hợp lệ. Học viên mới vui lòng nhắn Zalo cô Hannah (0935 248 855) để được cấp mã mở khóa ạ!");
+  }
+}
+
+function renderList(){
+  const done = loadDone();
+  const unlocked = isUnlocked();
+  const lessons = window.WT1_COURSE.lessons;
+  const doneCnt = lessons.filter(l => done[l.n]).length;
+  document.getElementById("progPill").textContent = `Tiến độ: ${doneCnt}/24`;
+  const ub = document.getElementById("unlockBtn");
+  if (unlocked){ ub.textContent = "✅ Đã mở 24 buổi"; ub.className = "btn btn-sm btn-mint"; }
+
+  document.getElementById("lessonList").innerHTML = lessons.map((l, i) => {
+    const isTrial = l.n <= window.WT1_COURSE.trialCount;
+    const locked = !unlocked && !isTrial;
+    const isDone = !!done[l.n];
+    return `
+      <div class="litem ${i===curIdx?'on':''} ${isDone?'done':''} ${locked?'locked':''}" onclick="selectLesson(${i})">
+        <div style="min-width:0">
+          <div style="font-weight:700;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(l.title)}</div>
+          <div style="font-size:11.5px;color:var(--muted)">${esc(l.tag)} ${l.driveId?'· 🎬 Có video':'· ⏳ Sắp cập nhật'}</div>
+        </div>
+        <div>
+          ${isDone ? '<span class="pill free">✔</span>' : isTrial ? '<span class="pill free">Thử</span>' : locked ? '<span class="pill lock">🔒</span>' : '<span class="pill">Mở</span>'}
+        </div>
+      </div>`;
+  }).join("");
+}
+
+function selectLesson(i){
+  curIdx = i;
+  renderList();
+  renderStage();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function renderStage(){
+  const l = window.WT1_COURSE.lessons[curIdx];
+  const unlocked = isUnlocked();
+  const isTrial = l.n <= window.WT1_COURSE.trialCount;
+  const locked = !unlocked && !isTrial;
+  const done = loadDone();
+  const isDone = !!done[l.n];
+  const box = document.getElementById("lessonStage");
+
+  if (locked){
+    box.innerHTML = `
+      <div style="text-align:center;padding:42px 16px">
+        <div style="font-size:46px">🔒</div>
+        <h2 style="font-family:'Lexend',sans-serif;color:var(--navy);margin:8px 0">${esc(l.title)}</h2>
+        <p style="color:var(--muted);max-width:480px;margin:0 auto 18px">Bạn đang ở chế độ <b>Học thử miễn phí 3 buổi đầu (Buổi 1–3)</b>. Nhập mã học viên hoặc đăng ký khóa học với cô Hannah để mở khóa toàn bộ 24 buổi!</p>
+        <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-brand" onclick="openUnlock()">🔓 Nhập mã mở khóa</button>
+          <a class="btn btn-soft" target="_blank" href="https://zalo.me/0935248855">💬 Nhắn Zalo cô Hannah</a>
+        </div>
+      </div>`;
+    return;
+  }
+
+  const videoBlock = l.driveId ? `
+    <div class="vwrap">
+      <iframe src="https://drive.google.com/file/d/${l.driveId}/preview" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px">
+      <span style="font-size:12.5px;color:var(--muted)">💡 Nếu mạng chậm hoặc xem trong Zalo bị nhỏ, bấm nút bên phải để mở toàn màn hình.</span>
+      <a class="btn btn-soft btn-sm" target="_blank" href="https://drive.google.com/file/d/${l.driveId}/view">📺 Mở video trên Drive ↗</a>
+    </div>` : `
+    <div class="vwrap">
+      <div class="vempty">
+        <div style="font-size:40px">🎬</div>
+        <b>Video buổi ${l.n} đang được cô Hannah cập nhật lên Drive</b>
+        <a class="btn btn-sm btn-soft" target="_blank" href="https://drive.google.com/drive/folders/${window.WT1_COURSE.folderId}">Mở thư mục Drive lớp ↗</a>
+      </div>
+    </div>`;
+
+  const vocabBlock = l.vocab ? `
+    <h3 style="margin:18px 0 6px;font-family:'Lexend',sans-serif;color:var(--navy)">📖 Từ vựng &amp; Cấu trúc ăn điểm</h3>
+    <div class="vgrid">
+      ${l.vocab.map(v => `
+        <div class="vcard">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+            <b style="color:var(--navy);font-size:15px">${esc(v.en)}</b>
+            <button class="btn btn-sm btn-soft" onclick="speak('${esc(v.en).replace(/'/g,"\\'")}')">🔊</button>
+          </div>
+          <div style="color:var(--brand);font-weight:700;font-size:13.5px;margin:2px 0">${esc(v.vi)}</div>
+          <div style="font-size:12.5px;color:var(--muted)"><i>${esc(v.ex)}</i></div>
+        </div>`).join("")}
+    </div>` : "";
+
+  const quizBlock = l.quiz ? `
+    <div style="margin-top:18px;background:#f8fafc;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px">
+      <b style="color:var(--navy)">📝 Kiểm tra nhanh kiến thức Buổi ${l.n}:</b>
+      <div style="margin:6px 0 4px;font-weight:600">${esc(l.quiz.q)}</div>
+      <div id="qOpts">
+        ${l.quiz.opts.map((o, idx) => `<button class="qopt" onclick="checkQuiz(${idx})">${String.fromCharCode(65+idx)}. ${esc(o)}</button>`).join("")}
+      </div>
+      <div id="qFb" style="margin-top:10px;font-size:13.5px;font-weight:600"></div>
+    </div>` : "";
+
+  box.innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <div>
+        <span class="pill">${esc(l.tag)}</span>
+        ${isTrial?'<span class="pill free" style="margin-left:6px">Học thử miễn phí</span>':''}
+        <h2 style="margin:6px 0 0;font-family:'Lexend',sans-serif;color:var(--navy)">${esc(l.title)}</h2>
+      </div>
+      <button class="btn ${isDone?'btn-mint':'btn-navy'} btn-sm" onclick="toggleDone(${l.n})">${isDone?'✅ Đã hoàn thành':'☑ Đánh dấu hoàn thành'}</button>
+    </div>
+    ${videoBlock}
+    ${vocabBlock}
+    ${quizBlock}
+    <div style="display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap">
+      <button class="btn btn-soft" ${curIdx===0?'disabled':''} onclick="selectLesson(${curIdx-1})">← Buổi trước</button>
+      <button class="btn btn-brand" ${curIdx===23?'disabled':''} onclick="selectLesson(${curIdx+1})">Buổi tiếp theo →</button>
+    </div>`;
+}
+
+function checkQuiz(pick){
+  const q = window.WT1_COURSE.lessons[curIdx].quiz;
+  document.querySelectorAll("#qOpts .qopt").forEach((b, i) => {
+    b.classList.remove("ok","bad");
+    if (i === q.ans) b.classList.add("ok");
+    else if (i === pick) b.classList.add("bad");
+  });
+  const fb = document.getElementById("qFb");
+  fb.style.color = pick === q.ans ? "#065f46" : "#991b1b";
+  fb.textContent = (pick === q.ans ? "✅ Chính xác! " : "❌ Chưa đúng. ") + q.exp;
+}
+
+function toggleDone(n){
+  const d = loadDone();
+  d[n] = !d[n];
+  saveDone(d);
+  renderAll();
+}
+
+function renderAll(){
+  renderList();
+  renderStage();
+}
+
+applyDriveCache();
+renderAll();
+syncFromDrive(false);
+</script>
+<script src="/sotay.js?v=2" defer></script>
+</body>
+</html>
