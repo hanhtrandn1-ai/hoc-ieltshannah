@@ -10,7 +10,9 @@ window.TODDLERS_ENGLISH_12M = [
     desc: "10 từ đầu đời gần gũi nhất giúp bé nhận biết giọng mẹ, cha và nhu cầu cơ bản.",
     videos: [
       { title: "Hello Song for Toddlers – Super Simple Songs", yt: "tVlcKp3bWH8" },
-      { title: "Finger Family Song – Nursery Rhymes", yt: "YJyNoFkud6g" }
+      { title: "Finger Family Song – Nursery Rhymes", yt: "YJyNoFkud6g" },
+      { title: "Bye Bye Goodbye – Super Simple Songs", yt: "PraN5ZoSjiY" },
+      { title: "I Love You – Super Simple Songs", yt: "V2bbNO8y7X8" }
     ],
     items: [
       { en: "Mama", vi: "Mẹ", pic: "mom", em: "👩", momSay: "Mama is here! Look at Mama!", momTip: "Chỉ tay vào mình mỗi khi bế bé và lặp lại nhẹ nhàng: 'Mama, Mama loves you!'", act: "Trò chơi Gương soi: Hai mẹ con nhìn vào gương, mẹ chỉ vào mẹ nói 'Mama', chỉ vào bé nói 'Baby'." },
@@ -36,7 +38,9 @@ window.TODDLERS_ENGLISH_12M = [
     desc: "Giúp bé nhận biết mắt, mũi, miệng, tay chân qua các trò chơi chạm nhẹ đầy tiếng cười.",
     videos: [
       { title: "Head Shoulders Knees & Toes – Super Simple Songs", yt: "ZanHgPprl-0" },
-      { title: "One Little Finger – Super Simple Songs", yt: "eBVqcTEC3zQ" }
+      { title: "One Little Finger – Super Simple Songs", yt: "eBVqcTEC3zQ" },
+      { title: "Clap Your Hands – Super Simple Songs", yt: "C3c8fzbsfOE" },
+      { title: "My Eyes Nose Mouth Ears – Maple Leaf Learning", yt: "h4eueDYPTIg" }
     ],
     items: [
       { en: "Eyes", vi: "Đôi mắt", pic: "eyes", em: "👀", momSay: "Look at my eyes! Blink, blink!", momTip: "Chớp mắt thật to và vui để bé bật cười nhìn vào mắt mẹ.", act: "Lấy tay che mắt rồi mở ra 'Peek-a-boo! Eyes!'." },
@@ -62,7 +66,9 @@ window.TODDLERS_ENGLISH_12M = [
     desc: "Bé rất thích bắt chước tiếng kêu động vật – bước đệm tuyệt vời để phát âm phụ âm đầu!",
     videos: [
       { title: "Old MacDonald Had a Farm – Super Simple Songs", yt: "_6HzoUcx3eo" },
-      { title: "I Have A Pet – Super Simple Songs", yt: "pWepfJ-8XU0" }
+      { title: "I Have A Pet – Super Simple Songs", yt: "pWepfJ-8XU0" },
+      { title: "Five Little Ducks – Super Simple Songs", yt: "pZw9veQ76fo" },
+      { title: "Baa Baa Black Sheep – Super Simple Songs", yt: "MR5XSOdjKMA" }
     ],
     items: [
       { en: "Dog - Woof", vi: "Con chó - Gâu gâu", pic: "dog", em: "🐶", momSay: "Look, a dog! The dog says woof woof!", momTip: "Cho bé nói 'Woof woof!' trước, sau đó mới gắn dần từ 'Dog'.", act: "Bò nhẹ trên thảm như cún con và sủa 'Woof woof!'." },
@@ -88,7 +94,9 @@ window.TODDLERS_ENGLISH_12M = [
     desc: "Từ vựng gắn ngay với bữa ăn hằng ngày giúp mẹ dùng tiếng Anh tự nhiên không cần sách vở.",
     videos: [
       { title: "Do You Like Broccoli Ice Cream? – Super Simple Songs", yt: "frN3nvhIHUk" },
-      { title: "Apples and Bananas – Super Simple Songs", yt: "r5WLXZspD1M" }
+      { title: "Apples and Bananas – Super Simple Songs", yt: "r5WLXZspD1M" },
+      { title: "Yes Yes Vegetables Song – CoComelon", yt: "RE5tvaveVak" },
+      { title: "Are You Hungry? – Super Simple Songs", yt: "ykTR0uFGwE0" }
     ],
     items: [
       { en: "Apple", vi: "Quả táo", pic: "apple", em: "🍎", momSay: "Red apple! Crunch, crunch!", momTip: "Cho bé cầm quả táo thật lăn tròn trên bàn trước khi gọt.", act: "Giả vờ cắn miếng táo lớn: 'Crunch! Yummy apple!'." },
@@ -114,7 +122,9 @@ window.TODDLERS_ENGLISH_12M = [
     desc: "Phát triển thị giác và từ vựng màu sắc cơ bản qua đồ chơi hằng ngày.",
     videos: [
       { title: "The Rainbow Colors Song – KidsTV123", yt: "tRNy2i75tCc" },
-      { title: "Shapes Song – Super Simple Songs", yt: "OEbRDtCAFdU" }
+      { title: "Shapes Song – Super Simple Songs", yt: "OEbRDtCAFdU" },
+      { title: "I See Something Blue – Super Simple Songs", yt: "jYAWf8Y91hA" },
+      { title: "Red Yellow Green Blue – Maple Leaf Learning", yt: "zxIpA5nF_LY" }
     ],
     items: [
       { en: "Red", vi: "Màu đỏ", pic: "red", em: "🔴", momSay: "Red ball! Red apple! Look, it's red!", momTip: "Cả ngày hôm đó mẹ chỉ tập trung chỉ những món màu đỏ quanh nhà.", act: "Truy tìm kho báu màu đỏ: Bé gom 3 món đồ màu đỏ bỏ vào rổ." },
@@ -140,7 +150,9 @@ window.TODDLERS_ENGLISH_12M = [
     desc: "Trẻ nhỏ học ngôn ngữ nhanh nhất qua vận động toàn thân (TPR - Total Physical Response).",
     videos: [
       { title: "Walking Walking – Super Simple Songs", yt: "fPMjnlTEcwU" },
-      { title: "Peekaboo! – Super Simple Songs", yt: "ltnkH2_9K5I" }
+      { title: "Peekaboo! – Super Simple Songs", yt: "ltnkH2_9K5I" },
+      { title: "Hop Little Bunnies – Super Simple Songs", yt: "BRjsn1vR4_0" },
+      { title: "Action Song for Kids – The Singing Walrus", yt: "dUXk8Nc5qQ8" }
     ],
     items: [
       { en: "Jump", vi: "Nhảy lên", pic: "jump", em: "🦘", momSay: "Jump, jump, jump! High!", momTip: "Cầm hai tay bé nhấc nhẹ lên khi đếm '1, 2, 3, Jump!'.", act: "Nhảy từ bậc thảm thấp xuống nền nhà êm." },
@@ -166,7 +178,9 @@ window.TODDLERS_ENGLISH_12M = [
     desc: "Biến giờ chơi mỗi ngày thành lớp học tiếng Anh tự nhiên với những món đồ quen thuộc.",
     videos: [
       { title: "The Pinocchio – Super Simple Songs", yt: "JV-D_K3_Mcc" },
-      { title: "Toys Song for Kids – Maple Leaf Learning", yt: "RE5tvaveVak" }
+      { title: "Toys Song for Kids – Maple Leaf Learning", yt: "RE5tvaveVak" },
+      { title: "Pop The Bubbles – Super Simple Songs", yt: "tVlcKp3bWH8" },
+      { title: "Wheels on the Bus – Super Simple Songs", yt: "GzrjwOQpAl0" }
     ],
     items: [
       { en: "Ball", vi: "Quả bóng", pic: "ball", em: "⚽", momSay: "Roll the ball! Catch the ball!", momTip: "Ngồi đối diện lăn bóng qua lại cùng bé để giao tiếp mắt.", act: "Đá nhẹ bóng vào thùng giấy làm khung thành." },
@@ -192,7 +206,9 @@ window.TODDLERS_ENGLISH_12M = [
     desc: "Tận dụng 5 phút thay quần áo mỗi ngày để bé thuộc tên trang phục cực nhanh.",
     videos: [
       { title: "Put On Your Shoes – Super Simple Songs", yt: "-jBfb33_KHU" },
-      { title: "This Is The Way We Get Dressed – Super Simple Songs", yt: "1GDFa-nEzlg" }
+      { title: "This Is The Way We Get Dressed – Super Simple Songs", yt: "1GDFa-nEzlg" },
+      { title: "Clothing Song for Kids – Maple Leaf Learning", yt: "Q_EwuVHDb5U" },
+      { title: "Getting Dressed Song – CoComelon", yt: "jdgZFLjcLFY" }
     ],
     items: [
       { en: "Shirt", vi: "Áo", pic: "shirt", em: "👕", momSay: "Put on your shirt! One arm, two arms!", momTip: "Chơi trò 'Tay đâu rồi?' khi luồn tay bé qua tay áo.", act: "Cho bé chọn 1 trong 2 chiếc áo: 'This shirt or that shirt?'." },
@@ -218,7 +234,9 @@ window.TODDLERS_ENGLISH_12M = [
     desc: "Từ vựng đồ vật trong nhà và thói quen êm dịu trước khi bé chìm vào giấc ngủ.",
     videos: [
       { title: "Twinkle Twinkle Little Star – Super Simple Songs", yt: "yCjJyiqpAuU" },
-      { title: "Bath Song – Super Simple Songs", yt: "Hv8p4J993rI" }
+      { title: "Bath Song – Super Simple Songs", yt: "Hv8p4J993rI" },
+      { title: "Brush Your Teeth – Super Simple Songs", yt: "wCio_xVlgQ0" },
+      { title: "Good Night Song – Super Simple Songs", yt: "3r72X4X9d60" }
     ],
     items: [
       { en: "Bed", vi: "Cái giường", pic: "bed", em: "🛏️", momSay: "Big soft bed! Hop into bed!", momTip: "Vỗ nhẹ lên nệm mời bé leo lên giường trước giờ ngủ.", act: "Đặt các bạn thú bông nằm ngay ngắn lên giường." },
@@ -244,7 +262,9 @@ window.TODDLERS_ENGLISH_12M = [
     desc: "Mỗi buổi sáng mở cửa sổ hoặc đi dạo ngoài trời là một bài học thiên nhiên sinh động.",
     videos: [
       { title: "How's The Weather? – Super Simple Songs", yt: "rD6FRDd9Hew" },
-      { title: "Rain Rain Go Away – Super Simple Songs", yt: "LFrKYjrIDs8" }
+      { title: "Rain Rain Go Away – Super Simple Songs", yt: "LFrKYjrIDs8" },
+      { title: "Sun Rain Wind and Snow – Maple Leaf Learning", yt: "XcW9Ct000yY" },
+      { title: "Mr. Sun – Super Simple Songs", yt: "hlzvrEfyL2Y" }
     ],
     items: [
       { en: "Sun", vi: "Mặt trời", pic: "sun", em: "☀️", momSay: "Bright sun! Good morning, Sun!", momTip: "Mở rèm cửa mỗi sáng và chỉ ánh nắng vàng ấm áp.", act: "Giơ hai tay tạo vòng tròn lớn trên đầu làm mặt trời." },
@@ -270,7 +290,9 @@ window.TODDLERS_ENGLISH_12M = [
     desc: "Giúp bé gọi tên cảm xúc thay vì ăn vạ và hình thành thói quen nói lời cảm ơn, xin lỗi.",
     videos: [
       { title: "If You're Happy – Super Simple Songs", yt: "l4WNrvVjiTw" },
-      { title: "Please and Thank You Song – CoComelon", yt: "zXIxDoCRc84" }
+      { title: "Please and Thank You Song – CoComelon", yt: "zXIxDoCRc84" },
+      { title: "Feelings Song – The Singing Walrus", yt: "a1NIWWr0R-k" },
+      { title: "Magic Words Please Thank You – Super Simple Songs", yt: "o1v5Z3e5P3Q" }
     ],
     items: [
       { en: "Happy", vi: "Vui vẻ", pic: "happy", em: "😊", momSay: "You are happy! Big smile!", momTip: "Gọi tên cảm xúc khi bé đang cười: 'You feel happy!'.", act: "Soi gương và cùng làm mặt cười thật tươi." },
@@ -296,7 +318,9 @@ window.TODDLERS_ENGLISH_12M = [
     desc: "Bước nhảy vọt tuyệt vời: ghép 2 từ đơn giản để bé bắt đầu nói thành cụm từ có nghĩa!",
     videos: [
       { title: "One Little Finger + Put On Shoes Mix – Super Simple", yt: "yCjJyiqpAuU" },
-      { title: "Open Shut Them – Super Simple Songs", yt: "RNUZgadSv0o" }
+      { title: "Open Shut Them – Super Simple Songs", yt: "RNUZgadSv0o" },
+      { title: "Big and Small Song – Maple Leaf Learning", yt: "h_7wV1_5cM0" },
+      { title: "First English Phrases for Kids – Super Simple", yt: "tVlcKp3bWH8" }
     ],
     items: [
       { en: "Big ball", vi: "Quả bóng to", pic: "ball", em: "⚽", momSay: "Look! Big ball! Small ball!", momTip: "Đặt 1 bóng to và 1 bóng nhỏ cạnh nhau để bé thấy sự khác biệt.", act: "Tìm bóng to lăn cho mẹ, bóng nhỏ lăn cho gấu." },

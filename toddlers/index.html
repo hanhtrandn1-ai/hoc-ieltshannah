@@ -207,16 +207,38 @@ function getPicHtml(item, cls=""){
   return `<span class="em">${item.em || "🧸"}</span>`;
 }
 
-function speakEn(text, rate = 0.88, onEnd = null){
+let cachedVoice = null;
+function pickCuteUSFemaleVoice(){
+  if (!("speechSynthesis" in window)) return null;
+  const voices = window.speechSynthesis.getVoices() || [];
+  if (!voices.length) return cachedVoice;
+  const isMale = v => /\b(david|mark|guy|andrew|brian|christopher|eric|ryan|daniel|george|james|richard|steffan|roger|male)\b/i.test(v.name);
+  const enUs = voices.filter(v => /en[-_]US/i.test(v.lang) && !isMale(v));
+  const enAny = voices.filter(v => /^en/i.test(v.lang) && !isMale(v));
+  const pick =
+    enUs.find(v => /Ava|Emma|Jenny|Aria|Ana|Michelle|Sara|Ashley/i.test(v.name) && /Natural|Online/i.test(v.name)) ||
+    enUs.find(v => /Google US English/i.test(v.name)) ||
+    enUs.find(v => /Ava|Emma|Jenny|Aria|Ana|Samantha|Nicky|Allison|Victoria|Zira/i.test(v.name)) ||
+    enUs[0] ||
+    enAny[0] ||
+    voices.find(v => /en/i.test(v.lang));
+  if (pick) cachedVoice = pick;
+  return cachedVoice;
+}
+if ("speechSynthesis" in window) {
+  pickCuteUSFemaleVoice();
+  window.speechSynthesis.onvoiceschanged = () => pickCuteUSFemaleVoice();
+}
+
+function speakEn(text, rate = 0.86, onEnd = null){
   if (!("speechSynthesis" in window)) { if (onEnd) setTimeout(onEnd, 1200); return; }
   try {
     window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = "en-US";
     u.rate = rate;
-    u.pitch = 1.08;
-    const voices = window.speechSynthesis.getVoices();
-    const pref = voices.find(v => /en[-_]US/i.test(v.lang) && /Samantha|Aria|Jenny|Google US/i.test(v.name)) || voices.find(v => /en/i.test(v.lang));
+    u.pitch = 1.18;
+    const pref = pickCuteUSFemaleVoice();
     if (pref) u.voice = pref;
     if (onEnd) u.onend = onEnd;
     window.speechSynthesis.speak(u);
