@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tự học Từ Vựng Tiếng Anh Cho Bé (12 Tháng) – IELTS Hannah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Lexend:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fff9f2;--card:#fff;--ink:#1e293b;--navy:#1e1b4b;--muted:#64748b;
+      --pink:#ec4899;--sky:#0ea5e9;--mint:#10b981;--amber:#f59e0b;--line:#f1e6d8
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:"Nunito",sans-serif;background:radial-gradient(circle at 12% 10%,#ffe4e6 0,transparent 35%),radial-gradient(circle at 88% 15%,#dbeafe 0,transparent 38%),radial-gradient(circle at 50% 90%,#dcfce7 0,transparent 40%),var(--bg);color:var(--ink);line-height:1.55;min-height:100vh}
+    .wrap{max-width:1120px;margin:0 auto;padding:18px 16px 96px}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 16px;border-radius:999px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:.16s;box-shadow:0 4px 12px rgba(15,23,42,.08)}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-soft{background:#fff;color:var(--navy);border:2px solid #e2e8f0}
+    .btn-pink{background:linear-gradient(135deg,#ec4899,#f43f5e);color:#fff}
+    .btn-sky{background:linear-gradient(135deg,#0ea5e9,#3b82f6);color:#fff}
+    .btn-mint{background:linear-gradient(135deg,#10b981,#14b8a6);color:#fff}
+    .btn-amber{background:linear-gradient(135deg,#f59e0b,#f97316);color:#fff}
+    .btn-sm{padding:7px 14px;font-size:13px}
+
+    .hero{background:linear-gradient(135deg,#ff9a9e,#fad0c4 45%,#a1c4fd);border-radius:28px;padding:24px 26px;margin-bottom:20px;box-shadow:0 14px 32px rgba(236,72,153,.16);border:4px solid #fff;position:relative;overflow:hidden}
+    .hero h1{margin:0 0 6px;font-family:"Lexend",sans-serif;font-size:clamp(22px,3.4vw,34px);color:#3b0764;text-shadow:0 2px 0 rgba(255,255,255,.7)}
+    .hero p{margin:0;color:#4c1d95;font-weight:700;font-size:15px}
+    .star-pill{display:inline-flex;align-items:center;gap:6px;background:#fff;color:#b45309;padding:6px 14px;border-radius:999px;font-weight:900;font-size:14px;margin-top:10px;box-shadow:0 4px 10px rgba(0,0,0,.08)}
+
+    .month-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+    .mcard{background:#fff;border-radius:24px;padding:18px;border:3px solid #fff;box-shadow:0 10px 24px rgba(15,23,42,.06);cursor:pointer;transition:.18s;display:flex;flex-direction:column;gap:8px;position:relative}
+    .mcard:hover{transform:translateY(-4px) scale(1.01);box-shadow:0 16px 30px rgba(236,72,153,.15)}
+    .mcard-top{display:flex;align-items:center;justify-content:space-between}
+    .micon{width:54px;height:54px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.08)}
+    .mbadge{padding:4px 11px;border-radius:999px;font-size:12px;font-weight:900;color:#fff}
+
+    .panel{background:#fff;border-radius:26px;padding:22px;border:3px solid #fde68a;box-shadow:0 12px 30px rgba(15,23,42,.07)}
+    .sec-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0 20px}
+    .stab{padding:12px 10px;border-radius:18px;border:2px solid #e2e8f0;background:#f8fafc;font-weight:900;font-size:14px;cursor:pointer;font-family:inherit;color:var(--muted);transition:.15s;display:flex;align-items:center;justify-content:center;gap:6px}
+    .stab.on{background:linear-gradient(135deg,#ec4899,#8b5cf6);color:#fff;border-color:transparent;box-shadow:0 8px 18px rgba(236,72,153,.28)}
+
+    /* Videos */
+    .vid-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+    .vid-box{background:#f8fafc;border:2px solid #e2e8f0;border-radius:20px;overflow:hidden;padding:12px}
+    .vid-frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#0f172a}
+    .vid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+    /* 2-Sided Flashcard */
+    .fc-stage{max-width:520px;margin:0 auto;text-align:center}
+    .fc-controls{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:14px}
+    .fc-perspective{perspective:1100px;width:100%;height:320px;cursor:pointer;margin:0 auto}
+    .fc-inner{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.34,1.35,.64,1);transform-style:preserve-3d}
+    .fc-inner.flipped{transform:rotateY(180deg)}
+    .fc-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-shadow:0 16px 36px rgba(15,23,42,.12);border:5px solid #fff}
+    .fc-front{background:linear-gradient(160deg,#fffbeb,#e0f2fe)}
+    .fc-back{background:linear-gradient(160deg,#fdf2f8,#ede9fe);transform:rotateY(180deg)}
+    .fc-pic img{width:155px;height:155px;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(0,0,0,.12))}
+    .fc-pic span{font-size:112px;line-height:1}
+    .fc-en{font-family:"Lexend",sans-serif;font-size:clamp(30px,5vw,44px);font-weight:800;color:#1e1b4b;margin-bottom:6px}
+    .fc-vi{font-size:22px;font-weight:800;color:#db2777;margin-bottom:14px}
+
+    /* Activities */
+    .act-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .act-card{border-radius:22px;padding:18px;border:2.5px solid #e2e8f0;display:flex;flex-direction:column;gap:10px}
+    .act-craft{background:#fff1f2;border-color:#fecdd3}
+    .act-color{background:#fffbeb;border-color:#fde68a}
+    .act-exp{background:#ecfdf5;border-color:#a7f3d0}
+
+    /* Printable PDF Flashcards Grid */
+    .pdf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+    .pdf-card{border:2px dashed #cbd5e1;border-radius:16px;padding:14px 10px;text-align:center;background:#fff;display:flex;flex-direction:column;align-items:center;gap:6px;page-break-inside:avoid}
+    .pdf-card img{width:84px;height:84px;object-fit:contain}
+    .pdf-card span.em{font-size:62px;line-height:1}
+
+    @media(max-width:780px){
+      .sec-tabs,.act-grid,.pdf-grid{grid-template-columns:1fr}
+      .fc-perspective{height:285px}
+    }
+    @media print{
+      body{background:#fff !important}
+      .no-print,#st-fab{display:none !important}
+      .wrap{padding:0;max-width:100%}
+      .panel{border:0;box-shadow:none;padding:0}
+      .pdf-grid{grid-template-columns:repeat(3,1fr);gap:10px}
+      .pdf-card{border:2px dashed #64748b;padding:16px 8px}
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top no-print">
+    <a class="btn btn-soft btn-sm" href="/">← Về trang chủ IELTS Hannah</a>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn btn-sky btn-sm" href="/clil/">🧠 Tự học CLIL</a>
+      <a class="btn btn-pink btn-sm" href="/vocab/">📘 Tự học IELTS Vocab</a>
+    </div>
+  </div>
+
+  <div class="hero no-print">
+    <h1>🧸 Tự học Từ Vựng Tiếng Anh Cho Bé (12 Tháng)</h1>
+    <p>Mỗi tháng gồm 4 phần vui học: 🎬 Xem Video · 🃏 Flashcards 2 mặt tự đọc · 🎨 Activity (Thủ công, Tô màu, Thí nghiệm) · 🖨️ Bộ PDF in cho bé.</p>
+    <div class="star-pill">⭐ Sao tích lũy của bé: <span id="kidStars">0</span> sao</div>
+  </div>
+
+  <div id="appView"></div>
+</div>
+
+<script src="/baitap/word-pics.js?v=2"></script>
+<script src="./data.js?v=1"></script>
+<script>
+(function(){
+  var STAR_KEY = 'ih_kids_12m_stars_v1';
+  var ACT_KEY = 'ih_kids_12m_acts_v1';
+  function getStars(){ try{ return Number(localStorage.getItem(STAR_KEY)||0); }catch(e){ return 0; } }
+  function addStar(n){ try{ localStorage.setItem(STAR_KEY, String(getStars()+n)); }catch(e){} updateStarsUI(); }
+  function getDoneActs(){ try{ return JSON.parse(localStorage.getItem(ACT_KEY)||'{}'); }catch(e){ return {}; } }
+  function markActDone(k){ var d=getDoneActs(); if(d[k]) return; d[k]=1; try{ localStorage.setItem(ACT_KEY, JSON.stringify(d)); }catch(e){} addStar(1); }
+  function updateStarsUI(){ var el=document.getElementById('kidStars'); if(el) el.textContent=String(getStars()); }
+
+  var activeMonth = null; // 1..12
+  var activeSec = 'fc';   // video | fc | act | pdf
+  var fcIdx = 0;
+  var fcFlipped = false;
+  var autoTimer = null;
+  var autoRunning = false;
+  var autoSpeed = 1; // 1 = normal, 1.4 = slow
+
+  function stopAuto(){
+    autoRunning = false;
+    clearTimeout(autoTimer);
+    autoTimer = null;
+  }
+
+  function speakEn(txt){
+    try{
+      if(!window.speechSynthesis) return;
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(txt);
+      u.lang = 'en-US';
+      u.rate = 0.85;
+      u.pitch = 1.08;
+      window.speechSynthesis.speak(u);
+    }catch(e){}
+  }
+
+  function picHtml(c, size){
+    if(window.HPICS && typeof HPICS.img === 'function'){
+      var h = HPICS.img({ w: c.w, vi: c.vi, e: c.e }, { size: size || 150 });
+      if(h) return h;
+    }
+    return '<span class="em">'+(c.e||'⭐')+'</span>';
+  }
+
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+  function render(){
+    updateStarsUI();
+    var root = document.getElementById('appView');
+    var months = window.KIDS_VOCAB_12M || [];
+    if(!activeMonth){
+      stopAuto();
+      var html = '<div class="month-grid">';
+      months.forEach(function(m){
+        html += '<div class="mcard" style="background:'+m.bg+';border-color:'+m.color+'44" onclick="openMonth('+m.m+')">'
+          + '<div class="mcard-top"><div class="micon" style="background:#fff">'+m.icon+'</div>'
+          + '<span class="mbadge" style="background:'+m.color+'">Tháng '+m.m+'</span></div>'
+          + '<div style="font-family:Lexend,sans-serif;font-weight:800;font-size:18px;color:var(--navy)">'+esc(m.en)+'</div>'
+          + '<div style="font-size:14px;font-weight:700;color:var(--muted)">'+esc(m.vi)+'</div>'
+          + '<div style="font-size:12.5px;color:#475569;margin-top:auto">🎬 Video · 🃏 '+m.cards.length+' thẻ · 🎨 3 Activity · 🖨️ PDF</div>'
+          + '</div>';
+      });
+      html += '</div>';
+      root.innerHTML = html;
+      return;
+    }
+
+    var mObj = months.find(function(x){ return x.m === activeMonth; });
+    if(!mObj){ activeMonth = null; render(); return; }
+
+    var html = '<div class="panel">';
+    html += '<div class="no-print" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">'
+      + '<div><button class="btn btn-soft btn-sm" onclick="openMonth(null)">← Chọn Tháng khác (1–12)</button>'
+      + '<h2 style="margin:10px 0 2px;font-family:Lexend,sans-serif;color:var(--navy)">'+mObj.icon+' Tháng '+mObj.m+': '+esc(mObj.en)+' <span style="font-size:16px;color:var(--muted)">('+esc(mObj.vi)+')</span></h2></div>'
+      + (mObj.driveUrl ? '<a class="btn btn-amber btn-sm" href="'+esc(mObj.driveUrl)+'" target="_blank" rel="noopener">📂 Mở thư mục Google Drive gốc</a>' : '')
+      + '</div>';
+
+    html += '<div class="sec-tabs no-print">'
+      + '<button class="stab '+(activeSec==='video'?'on':'')+'" onclick="setSec(\'video\')">🎬 1. Xem Video</button>'
+      + '<button class="stab '+(activeSec==='fc'?'on':'')+'" onclick="setSec(\'fc\')">🃏 2. Flashcards 2 mặt</button>'
+      + '<button class="stab '+(activeSec==='act'?'on':'')+'" onclick="setSec(\'act\')">🎨 3. Activity cho bé</button>'
+      + '<button class="stab '+(activeSec==='pdf'?'on':'')+'" onclick="setSec(\'pdf\')">🖨️ 4. Bộ PDF in thẻ</button>'
+      + '</div>';
+
+    if(activeSec === 'video'){
+      html += '<div class="vid-grid">';
+      mObj.videos.forEach(function(v){
+        html += '<div class="vid-box"><div style="font-weight:800;margin-bottom:8px;color:var(--navy)">📺 '+esc(v.title)+'</div>'
+          + '<div class="vid-frame"><iframe src="https://www.youtube.com/embed/'+esc(v.yt)+'" allowfullscreen></iframe></div></div>';
+      });
+      html += '</div>';
+      if(mObj.driveUrl){
+        html += '<div style="margin-top:16px;text-align:center"><a class="btn btn-sky" href="'+esc(mObj.driveUrl)+'" target="_blank" rel="noopener">📂 Xem thêm Video &amp; MP3 trong Google Drive Tháng '+mObj.m+'</a></div>';
+      }
+    }
+    else if(activeSec === 'fc'){
+      var card = mObj.cards[fcIdx] || mObj.cards[0];
+      html += '<div class="fc-stage">';
+      html += '<div class="fc-controls">'
+        + '<button class="btn btn-sm '+(autoRunning?'btn-amber':'btn-mint')+'" onclick="toggleAuto()">'+(autoRunning?'⏸️ Tạm dừng tự chạy':'▶️ Tự động chạy Flashcards')+'</button>'
+        + '<button class="btn btn-soft btn-sm" onclick="toggleSpeed()">'+(autoSpeed>1?'🐢 Tốc độ: Chậm':'🐇 Tốc độ: Vừa')+'</button>'
+        + '<span class="btn btn-soft btn-sm" style="cursor:default">Thẻ '+(fcIdx+1)+' / '+mObj.cards.length+'</span>'
+        + '</div>';
+
+      html += '<div class="fc-perspective" onclick="flipCard()">'
+        + '<div class="fc-inner '+(fcFlipped?'flipped':'')+'" id="fcInner">'
+        + '<div class="fc-face fc-front">'
+        + '<div class="fc-pic">'+picHtml(card, 160)+'</div>'
+        + '<div style="margin-top:12px;font-weight:800;color:#64748b;font-size:15px">👆 Chạm vào thẻ để lật &amp; nghe tiếng Anh!</div>'
+        + '</div>'
+        + '<div class="fc-face fc-back">'
+        + '<div class="fc-en">'+esc(card.w)+'</div>'
+        + '<div class="fc-vi">'+esc(card.vi)+'</div>'
+        + '<button class="btn btn-sky" onclick="event.stopPropagation();speakCurrent()">🔊 Nghe lại</button>'
+        + '</div>'
+        + '</div></div>';
+
+      html += '<div class="fc-controls" style="margin-top:16px">'
+        + '<button class="btn btn-soft" onclick="prevCard()">◀ Thẻ trước</button>'
+        + '<button class="btn btn-pink" onclick="flipCard()">🔄 Lật thẻ</button>'
+        + '<button class="btn btn-soft" onclick="nextCard()">Thẻ sau ▶</button>'
+        + '</div></div>';
+    }
+    else if(activeSec === 'act'){
+      var done = getDoneActs();
+      html += '<div class="act-grid">';
+      mObj.activities.forEach(function(a, ai){
+        var k = 'm'+mObj.m+'_a'+ai;
+        var cls = a.type==='craft'?'act-craft':(a.type==='color'?'act-color':'act-exp');
+        html += '<div class="act-card '+cls+'">'
+          + '<h3 style="margin:0;color:var(--navy);font-size:17px">'+esc(a.title)+'</h3>'
+          + '<div style="font-size:13.5px"><b>🧰 Chuẩn bị:</b> '+esc(a.prep)+'</div>'
+          + '<div style="font-size:13.5px"><b>✨ Cách làm:</b> '+esc(a.steps)+'</div>'
+          + '<div style="font-size:13px;color:#0f766e;font-weight:800">🗣️ Từ vựng thực hành: '+esc(a.words)+'</div>'
+          + '<button class="btn btn-sm '+(done[k]?'btn-mint':'btn-amber')+'" style="margin-top:auto" onclick="completeAct(\''+k+'\')">'+(done[k]?'✅ Bé đã hoàn thành (+1 ⭐)':'⭐ Đánh dấu Bé đã làm xong!')+'</button>'
+          + '</div>';
+      });
+      html += '</div>';
+    }
+    else if(activeSec === 'pdf'){
+      html += '<div class="no-print" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;background:#fefce8;border:2px solid #fde047;border-radius:18px;padding:14px 18px">'
+        + '<div><b>🖨️ Bộ PDF Flashcards In Cho Bé – Tháng '+mObj.m+' ('+mObj.cards.length+' thẻ)</b><div style="font-size:13px;color:#64748b">Bấm nút bên cạnh để in ra giấy A4 hoặc lưu thành file PDF cho bé cắt thẻ học mỗi ngày!</div></div>'
+        + '<div style="display:flex;gap:8px;flex-wrap:wrap">'
+        + '<button class="btn btn-pink btn-sm" onclick="window.print()">🖨️ In / Lưu PDF Flashcards (A4)</button>'
+        + (mObj.driveUrl ? '<a class="btn btn-sky btn-sm" href="'+esc(mObj.driveUrl)+'" target="_blank" rel="noopener">📂 Tải PDF gốc trên Drive</a>' : '')
+        + '</div></div>';
+      html += '<div class="pdf-grid">';
+      mObj.cards.forEach(function(c){
+        html += '<div class="pdf-card">'
+          + picHtml(c, 84)
+          + '<div style="font-family:Lexend,sans-serif;font-weight:800;font-size:18px;color:#1e1b4b">'+esc(c.w)+'</div>'
+          + '<div style="font-size:13.5px;font-weight:700;color:#db2777">'+esc(c.vi)+'</div>'
+          + '</div>';
+      });
+      html += '</div>';
+    }
+
+    html += '</div>';
+    root.innerHTML = html;
+  }
+
+  window.openMonth = function(m){ stopAuto(); activeMonth = m; activeSec = 'fc'; fcIdx = 0; fcFlipped = false; render(); };
+  window.setSec = function(s){ stopAuto(); activeSec = s; fcIdx = 0; fcFlipped = false; render(); };
+  window.flipCard = function(){
+    fcFlipped = !fcFlipped;
+    var el = document.getElementById('fcInner');
+    if(el) el.classList.toggle('flipped', fcFlipped);
+    if(fcFlipped){
+      var mObj = window.KIDS_VOCAB_12M.find(function(x){ return x.m === activeMonth; });
+      if(mObj && mObj.cards[fcIdx]) speakEn(mObj.cards[fcIdx].w);
+    }
+  };
+  window.speakCurrent = function(){
+    var mObj = window.KIDS_VOCAB_12M.find(function(x){ return x.m === activeMonth; });
+    if(mObj && mObj.cards[fcIdx]) speakEn(mObj.cards[fcIdx].w);
+  };
+  window.prevCard = function(){
+    var mObj = window.KIDS_VOCAB_12M.find(function(x){ return x.m === activeMonth; });
+    if(!mObj) return;
+    fcIdx = (fcIdx - 1 + mObj.cards.length) % mObj.cards.length;
+    fcFlipped = false; render();
+  };
+  window.nextCard = function(){
+    var mObj = window.KIDS_VOCAB_12M.find(function(x){ return x.m === activeMonth; });
+    if(!mObj) return;
+    fcIdx = (fcIdx + 1) % mObj.cards.length;
+    fcFlipped = false; render();
+  };
+
+  function runAutoStep(){
+    if(!autoRunning) return;
+    var mObj = window.KIDS_VOCAB_12M.find(function(x){ return x.m === activeMonth; });
+    if(!mObj) return;
+    if(!fcFlipped){
+      autoTimer = setTimeout(function(){
+        if(!autoRunning) return;
+        fcFlipped = true;
+        var el = document.getElementById('fcInner');
+        if(el) el.classList.add('flipped');
+        if(mObj.cards[fcIdx]) speakEn(mObj.cards[fcIdx].w);
+        runAutoStep();
+      }, Math.round(2300 * autoSpeed));
+    }else{
+      autoTimer = setTimeout(function(){
+        if(!autoRunning) return;
+        fcIdx = (fcIdx + 1) % mObj.cards.length;
+        fcFlipped = false;
+        render();
+        runAutoStep();
+      }, Math.round(3000 * autoSpeed));
+    }
+  }
+  window.toggleAuto = function(){
+    if(autoRunning){ stopAuto(); render(); }
+    else{ autoRunning = true; fcFlipped = false; render(); runAutoStep(); }
+  };
+  window.toggleSpeed = function(){ autoSpeed = autoSpeed > 1 ? 1 : 1.45; render(); };
+  window.completeAct = function(k){ markActDone(k); render(); };
+
+  render();
+})();
+</script>
+<script src="/sotay.js?v=2"></script>
+</body>
+</html>
