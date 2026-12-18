@@ -362,7 +362,6 @@
             [1,2,3,4,5,6,7,8].map(function(n) { return '<option value="' + n + '"' + (n === +CG.s ? ' selected' : '') + '>Buổi ' + CG.m + '.' + n + '</option>'; }).join('') +
           '</select></label>' +
           '<button class="btn sm soft" id="cg-editw">✏️ Sửa/Dán từ nhanh (' + words.length + ' từ)</button>' +
-          '<button class="btn sm accent" id="cg-wheel">🎡 Vòng xoay &amp; Loa buổi này</button>' +
           (CG.customWords ? '<button class="btn sm plain" id="cg-clrw">↺ Dùng lại từ của buổi</button>' : '') +
         '</div>' +
         '<div style="margin-top:10px;font-size:13px"><b>Chủ đề buổi:</b> ' + esc(sess.topic || ('Buổi ' + CG.m + '.' + CG.s)) + '</div>' +
@@ -400,7 +399,6 @@
     host.querySelectorAll('[data-cgplay]').forEach(function(b) {
       b.onclick = function() { openGameIframe(b.dataset.cgplay, b.dataset.les); };
     });
-    host.querySelector('#cg-wheel').onclick = openWheelOverlay;
     host.querySelector('#cg-editw').onclick = function() {
       var cur = words.map(function(w) { return w.w; }).join(', ');
       var raw = window.prompt('Nhập hoặc dán danh sách từ cách nhau bởi dấu phẩy (,):', cur);

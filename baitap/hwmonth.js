@@ -159,14 +159,34 @@ HM.renderTeacherMonth = function(box, cls, lv, key){
   function color(c){ if(!c.any) return ''; if(!c.full) return 'background:#FFF3D6;color:#8A5B00';
     var v=c.v; return v==null||v>=9?'background:#DDF5E5;color:#0E6B34':v>=7?'background:#E7F3FF;color:#1D5FA8':v>=5?'background:#FFF3D6;color:#8A5B00':'background:#FBE3E0;color:#B3261E'; }
   function txt(c){ if(!c.any) return '<span class="muted">–</span>'; if(c.v!=null) return fmtScore(c.v)+(c.full?'':'<div style="font-size:10.5px">'+c.done+'/'+c.total+' phần</div>'); return c.full?'✔':c.done+'/'+c.total; }
+  var top3 = rows.slice(0, 3);
+  var medals = ['🥇','🥈','🥉'];
+  var topColors = ['linear-gradient(135deg,#FEF3C7,#FDE68A);border-color:#F59E0B','linear-gradient(135deg,#F1F5F9,#E2E8F0);border-color:#94A3B8','linear-gradient(135deg,#FFEDD5,#FED7AA);border-color:#FB923C'];
+  var podium = top3.length ? (
+    '<div style="background:#FFFBEB;border:2px solid #FDE68A;border-radius:16px;padding:12px 14px;margin-bottom:10px">' +
+      '<div style="font-weight:800;color:#92400E;margin-bottom:8px;font-size:14px">🏆 Xếp hạng ' + esc(g.label) + ' (Top 1, 2, 3)</div>' +
+      '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px">' +
+        top3.map(function(r, idx) {
+          return '<div style="background:' + topColors[idx] + ';border:2px solid;border-radius:12px;padding:9px 12px;display:flex;align-items:center;gap:8px;cursor:pointer" data-hmpf="' + esc(r.s.id) + '">' +
+            '<span style="font-size:24px;line-height:1">' + medals[idx] + '</span>' +
+            '<div style="min-width:0"><div style="font-weight:800;font-size:13.5px;color:#1E293B;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Top ' + (idx+1) + ': ' + esc(r.s.name) + '</div>' +
+            '<div style="font-size:12px;font-weight:700;color:#475569">Đã làm ' + r.done + '/' + t + ' · ĐTB ' + (r.avg==null?'–':fmtScore(r.avg)) + '</div></div>' +
+          '</div>';
+        }).join('') +
+      '</div>' +
+    '</div>'
+  ) : '';
   box.innerHTML=
     '<div class="chips" style="margin:2px 0 10px"><span class="chip brand">'+esc(g.label)+'</span><span class="chip">Cô đã giao '+HM.givenCount(g)+(g.course?'/8':'')+' bài</span>'+
       '<span class="chip ok">Cả lớp làm đủ '+full+'/'+(rows.length*cols.length)+' lượt</span>'+
       (g.course?'<span class="chip '+(pass===rows.length?'ok':'sun')+'">'+pass+'/'+rows.length+' bạn đạt ≥ 5/8</span>':'')+'</div>'+
-    '<div class="card" style="padding:0;overflow:auto;max-height:70vh"><table class="hm-t"><thead><tr><th style="text-align:left">Học viên</th>'+
+    podium +
+    '<div class="card" style="padding:0;overflow:auto;max-height:70vh"><table class="hm-t"><thead><tr><th>Hạng</th><th style="text-align:left">Học viên</th>'+
       cols.map(function(a,i){ return '<th title="'+esc(a.title)+'">'+(g.subs[i]?'Buổi '+esc(g.subs[i]):'Bài '+(i+1))+'<div class="muted" style="font-weight:600">'+ddmm(g.dates[i])+'</div></th>'; }).join('')+
       '<th>Đã làm</th><th>ĐTB</th></tr></thead><tbody>'+
-      rows.map(function(r){ return '<tr class="'+(g.course&&r.done<Math.min(5,t)?'low':'')+'"><td class="nm" data-hmpf="'+esc(r.s.id)+'" style="cursor:pointer;text-decoration:underline;text-underline-offset:2px" title="Bấm mở hồ sơ '+esc(r.s.name)+'">'+esc(r.s.name)+'</td>'+
+      rows.map(function(r, rIdx){
+        var rkHtml = rIdx<3 ? '<span style="font-size:16px">'+medals[rIdx]+'</span>' : '<b>#'+(rIdx+1)+'</b>';
+        return '<tr class="'+(g.course&&r.done<Math.min(5,t)?'low':'')+'"><td>'+rkHtml+'</td><td class="nm" data-hmpf="'+esc(r.s.id)+'" style="cursor:pointer;text-decoration:underline;text-underline-offset:2px" title="Bấm mở hồ sơ '+esc(r.s.name)+'">'+esc(r.s.name)+'</td>'+
         r.cells.map(function(c,ci){
           var a=cols[ci];
           return '<td'+(c.any?' data-hma="'+esc(a.id)+'" data-hms="'+esc(r.s.id)+'" data-hmn="'+esc(r.s.name)+'" data-hmt="'+esc(a.title)+'" title="Bấm để xem bài, nghe phát âm &amp; chấm lại"':'')+' style="'+color(c)+(c.any?';cursor:pointer':'')+'">'+txt(c)+'</td>';

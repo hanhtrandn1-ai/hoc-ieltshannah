@@ -2214,72 +2214,229 @@ function funNames(){
 function funShuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
 function shortName(n){ var p=String(n).trim().split(/\s+/); return p.length>2?p.slice(-2).join(' '):n; }
 
-/* ----- Đua vịt ----- */
-function duckRace(){
-  var all=funNames(); if(!all.length){ toast('Lớp chưa có học viên'); return; }
+/* ----- Choose Students (4 English Modes: Basket Catch, Duck Race, Lucky Wheel, Mystery Cards) ----- */
+function chooseStudents(){
+  var all=funNames(); if(!all.length){ toast('No active students in this class'); return; }
   var cls=T.stCls, called=FUN.called[cls]=FUN.called[cls]||[];
-  var L=$('#layer');
-  var render=function(){
-    var skip=$('#dkskip')?$('#dkskip').checked:true;
+  var L=$('#layer'), mode=FUN.pickMode||'basket', rafId=null;
+  var closeAll=function(){ if(rafId){ cancelAnimationFrame(rafId); rafId=null; } L.innerHTML=''; };
+  var getPool=function(){
+    var skip=$('#pkskip')?$('#pkskip').checked:(FUN.skip!==false);
+    FUN.skip=skip;
     var pool=all.filter(function(n){ return !skip || called.indexOf(n)<0; });
-    if(!pool.length){ called.length=0; pool=all.slice(); toast('Cả lớp đã được gọi – bắt đầu vòng mới!'); }
-    var lanes=funShuffle(pool);
-    L.innerHTML='<div class="pfv funv"><div class="pfbar"><button class="btn sm plain" id="dkx">✕ Đóng</button><b>🦆 Đua vịt – '+esc(cls)+'</b><span class="muted small" style="margin-left:auto">'+pool.length+' bạn</span></div>'+
-      '<div class="dkwrap"><div class="dkwin" id="dkwin">Bấm <b>Bắt đầu</b> để thả vịt! 🏁</div><div class="dktrack" id="dktrack">'+
-      lanes.map(function(n,i){ var sn=shortName(n), dup=lanes.filter(function(x){ return shortName(x)===sn; }).length>1; return '<div class="dklane"><span class="dkname" title="'+esc(n)+'">'+esc(dup?n:sn)+'</span><div class="dkrun"><span class="dk" data-i="'+i+'">🦆</span></div><span class="dkflag">🏁</span></div>'; }).join('')+'</div>'+
-      '<div class="dkbar"><label class="switch small"><input type="checkbox" id="dkskip" '+(skip?'checked':'')+'> Bỏ qua bạn đã được gọi'+(called.length?' ('+called.length+')':'')+'</label><button class="btn lg" id="dkgo">🏁 Bắt đầu</button></div></div></div>';
-    $('#dkx').onclick=function(){ L.innerHTML=''; };
-    $('#dkskip').onchange=render;
-    $('#dkgo').onclick=function(){ race(lanes); };
+    if(!pool.length){ called.length=0; pool=all.slice(); toast('All students called – starting a new round!'); }
+    return {pool:funShuffle(pool), skip:skip};
   };
-  var race=function(lanes){
-    var btn=$('#dkgo'); btn.disabled=true; $('#dkskip').disabled=true;
-    var ducks=$$('.dk',L), n=ducks.length, pos=[], sp=[], winner=-1, t0=performance.now();
-    var track=$('.dkrun',L), W=track.clientWidth-34;
-    for(var i=0;i<n;i++){ pos[i]=0; sp[i]=0.6+Math.random()*0.5; }
-    var lucky=Math.floor(Math.random()*n); // bạn được gọi, chọn ngẫu nhiên công bằng
-    $('#dkwin').innerHTML='Vịt đang chạy… 🦆💨';
-    var step=function(now){
-      var el=(now-t0)/1000, done=false;
-      for(var i=0;i<n;i++){
-        if(Math.random()<0.08) sp[i]=0.45+Math.random()*0.7;   // tăng tốc / chững lại cho vui
-        var boost=(i===lucky && el>3.2)?0.55:0;                  // về cuối, vịt may mắn bứt lên
-        var cap=(i!==lucky && el>2.5)?0.93:1;                    // các vịt khác không vượt vạch trước
-        pos[i]=Math.min(W*cap, pos[i]+(sp[i]+boost)*W/420);
-        ducks[i].style.transform='translateX('+pos[i]+'px) scaleX(-1)'+(Math.floor(now/120+i)%2?' rotate(-6deg)':' rotate(6deg)');
-        if(i===lucky && pos[i]>=W) done=true;
+  var renderShell=function(){
+    if(rafId){ cancelAnimationFrame(rafId); rafId=null; }
+    var st=getPool(), pool=st.pool, skip=st.skip;
+    var tabs=[
+      {id:'basket', label:'🧺 Basket Catch'},
+      {id:'duck', label:'🦆 Duck Race'},
+      {id:'wheel', label:'🎡 Lucky Wheel'},
+      {id:'cards', label:'🃏 Mystery Cards'}
+    ];
+    L.innerHTML='<div class="pfv funv"><div class="pfbar"><button class="btn sm plain" id="pkx">✕ Close</button><b>🎯 Choose Students – '+esc(cls)+'</b><span class="muted small" style="margin-left:auto">'+pool.length+' students</span></div>'+
+      '<div style="display:flex;gap:6px;flex-wrap:wrap;padding:8px 14px;background:#F8FAFC;border-bottom:1px solid #E2E8F0;align-items:center">'+
+        tabs.map(function(tb){ return '<button class="btn sm '+(mode===tb.id?'':'plain')+'" data-pkmode="'+tb.id+'">'+tb.label+'</button>'; }).join('')+
+        '<label class="switch small" style="margin-left:auto"><input type="checkbox" id="pkskip" '+(skip?'checked':'')+'> Skip already called'+(called.length?' ('+called.length+')':'')+'</label>'+
+      '</div>'+
+      '<div id="pkstage" style="flex:1;overflow:auto;padding:12px"></div></div>';
+    $('#pkx',L).onclick=closeAll;
+    $('#pkskip',L).onchange=renderShell;
+    $$('[data-pkmode]',L).forEach(function(b){ b.onclick=function(){ mode=FUN.pickMode=b.dataset.pkmode; renderShell(); }; });
+    var stage=$('#pkstage',L);
+    if(mode==='basket') runBasket(stage, pool);
+    else if(mode==='duck') runDuck(stage, pool);
+    else if(mode==='wheel') runWheel(stage, pool);
+    else runCards(stage, pool);
+  };
+
+  /* Mode 1: Basket Catch (inspired by countryside duck catching game) */
+  function runBasket(stage, pool){
+    stage.innerHTML='<div class="dkwrap" style="max-width:860px;margin:0 auto"><div class="dkwin" id="bkwin">Click <b>Catch!</b> to drop the basket! 🧺</div>'+
+      '<div style="position:relative;border-radius:18px;overflow:hidden;border:3px solid #86EFAC;background:#ECFCCB"><canvas id="bkcv" width="820" height="400" style="display:block;width:100%;height:auto"></canvas></div>'+
+      '<div class="dkbar" style="justify-content:center"><button class="btn lg" id="bkgo">🧺 Catch a Student!</button></div></div>';
+    var cv=$('#bkcv',stage), ctx=cv.getContext('2d'), btn=$('#bkgo',stage), winBox=$('#bkwin',stage);
+    var ducks=pool.slice(0, 24).map(function(n){
+      return { name:n, sn:shortName(n), x:70+Math.random()*680, y:140+Math.random()*220, vx:(Math.random()-.5)*1.8, vy:(Math.random()-.5)*1.2, col:['#FACC15','#F8FAFC','#94A3B8','#A16207'][Math.floor(Math.random()*4)] };
+    });
+    var catcher={x:410, y:110, tx:410, ty:110}, state='idle', targetIdx=-1, bopT=0;
+    function drawScene(){
+      // Sky & hills
+      ctx.fillStyle='#FEF9C3'; ctx.fillRect(0,0,820,120);
+      ctx.fillStyle='#BBF7D0';
+      for(var hx=40;hx<820;hx+=130){ ctx.beginPath(); ctx.arc(hx,120,65,Math.PI,0); ctx.fill(); }
+      // Sun
+      ctx.fillStyle='#FACC15'; ctx.beginPath(); ctx.arc(750,52,28,0,Math.PI*2); ctx.fill();
+      // Grass
+      ctx.fillStyle='#D9F99D'; ctx.fillRect(0,120,820,280);
+      // Pond
+      ctx.fillStyle='#BAE6FD'; ctx.beginPath(); ctx.ellipse(600,305,135,62,0,0,Math.PI*2); ctx.fill();
+      ctx.strokeStyle='#38BDF8'; ctx.lineWidth=3; ctx.stroke();
+      // Ducks + name pills
+      ducks.forEach(function(d, idx){
+        if(state!=='caught' || idx!==targetIdx){
+          d.x+=d.vx; d.y+=d.vy;
+          if(d.x<45||d.x>775) d.vx*=-1;
+          if(d.y<140||d.y>370) d.vy*=-1;
+        }
+        ctx.fillStyle=d.col; ctx.beginPath(); ctx.ellipse(d.x,d.y,18,12,0,0,Math.PI*2); ctx.fill();
+        ctx.strokeStyle='#334155'; ctx.lineWidth=1.8; ctx.stroke();
+        ctx.beginPath(); ctx.arc(d.x+(d.vx>=0?13:-13),d.y-10,8,0,Math.PI*2); ctx.fill(); ctx.stroke();
+        ctx.fillStyle='#F97316'; ctx.beginPath(); ctx.arc(d.x+(d.vx>=0?21:-21),d.y-9,4,0,Math.PI*2); ctx.fill();
+        // Name tag
+        ctx.font='bold 12px sans-serif';
+        var tw=ctx.measureText(d.sn).width+14;
+        ctx.fillStyle='#FFFFFF'; ctx.beginPath(); ctx.roundRect(d.x-tw/2, d.y-36, tw, 19, 8); ctx.fill();
+        ctx.strokeStyle='#0F172A'; ctx.lineWidth=1.2; ctx.stroke();
+        ctx.fillStyle='#0F172A'; ctx.textAlign='center'; ctx.fillText(d.sn, d.x, d.y-22);
+      });
+      // Catcher with bamboo basket
+      if(state==='seeking'){
+        var td=ducks[targetIdx];
+        catcher.x += (td.x - catcher.x)*0.07;
+        catcher.y += (td.y - 18 - catcher.y)*0.07;
+        if(Math.hypot(td.x-catcher.x, td.y-18-catcher.y)<14){
+          state='caught'; bopT=performance.now();
+          called.push(td.name);
+          winBox.innerHTML='<div class="confetti">🎉🧺✨</div><div class="dkname-big">'+esc(td.name)+'</div><div class="muted">BOP! Gotcha — It\'s your turn! 💪</div>';
+          btn.disabled=false; btn.textContent='🔁 Catch Again'; btn.onclick=renderShell;
+        }
       }
-      if(!done && el<9) requestAnimationFrame(step);
-      else finish(lucky);
+      // Draw basket/catcher
+      ctx.save(); ctx.translate(catcher.x, catcher.y);
+      ctx.fillStyle='#D97706'; ctx.beginPath(); ctx.moveTo(-22,22); ctx.lineTo(-14,-8); ctx.lineTo(14,-8); ctx.lineTo(22,22); ctx.closePath(); ctx.fill();
+      ctx.strokeStyle='#78350F'; ctx.lineWidth=2.5; ctx.stroke();
+      if(state==='caught'){
+        ctx.fillStyle='#EF4444'; ctx.font='900 22px sans-serif'; ctx.textAlign='center'; ctx.fillText('BOP!', 0, -20);
+      }
+      ctx.restore();
+      rafId=requestAnimationFrame(drawScene);
+    }
+    btn.onclick=function(){
+      btn.disabled=true;
+      targetIdx=Math.floor(Math.random()*ducks.length);
+      state='seeking';
+      winBox.innerHTML='Sneaking up with the basket… 🧺💨';
     };
-    var finish=function(i){
-      var name=lanes[i]; called.push(name);
-      ducks[i].parentNode.parentNode.classList.add('win');
-      $('#dkwin').innerHTML='<div class="confetti">🎉✨🎊</div><div class="dkname-big">'+esc(name)+'</div><div class="muted">lên khảo bài nhé! 💪</div>';
-      btn.disabled=false; btn.textContent='🔁 Đua tiếp'; btn.onclick=render; $('#dkskip').disabled=false;
+    rafId=requestAnimationFrame(drawScene);
+  }
+
+  /* Mode 2: Duck Race (English) */
+  function runDuck(stage, lanes){
+    stage.innerHTML='<div class="dkwrap"><div class="dkwin" id="dkwin">Click <b>Start</b> to race! 🏁</div><div class="dktrack" id="dktrack">'+
+      lanes.map(function(n,i){ var sn=shortName(n), dup=lanes.filter(function(x){ return shortName(x)===sn; }).length>1; return '<div class="dklane"><span class="dkname" title="'+esc(n)+'">'+esc(dup?n:sn)+'</span><div class="dkrun"><span class="dk" data-i="'+i+'">🦆</span></div><span class="dkflag">🏁</span></div>'; }).join('')+'</div>'+
+      '<div class="dkbar" style="justify-content:center"><button class="btn lg" id="dkgo">🏁 Start Race</button></div></div>';
+    var btn=$('#dkgo',stage);
+    btn.onclick=function(){
+      btn.disabled=true;
+      var ducks=$$('.dk',stage), n=ducks.length, pos=[], sp=[], t0=performance.now();
+      var track=$('.dkrun',stage), W=track.clientWidth-34;
+      for(var i=0;i<n;i++){ pos[i]=0; sp[i]=0.6+Math.random()*0.5; }
+      var lucky=Math.floor(Math.random()*n);
+      $('#dkwin',stage).innerHTML='Ducks are racing… 🦆💨';
+      var step=function(now){
+        var el=(now-t0)/1000, done=false;
+        for(var i=0;i<n;i++){
+          if(Math.random()<0.08) sp[i]=0.45+Math.random()*0.7;
+          var boost=(i===lucky && el>3.2)?0.55:0;
+          var cap=(i!==lucky && el>2.5)?0.93:1;
+          pos[i]=Math.min(W*cap, pos[i]+(sp[i]+boost)*W/420);
+          ducks[i].style.transform='translateX('+pos[i]+'px) scaleX(-1)'+(Math.floor(now/120+i)%2?' rotate(-6deg)':' rotate(6deg)');
+          if(i===lucky && pos[i]>=W) done=true;
+        }
+        if(!done && el<9) rafId=requestAnimationFrame(step);
+        else {
+          var name=lanes[lucky]; called.push(name);
+          ducks[lucky].parentNode.parentNode.classList.add('win');
+          $('#dkwin',stage).innerHTML='<div class="confetti">🎉✨🎊</div><div class="dkname-big">'+esc(name)+'</div><div class="muted">It\'s your turn! 💪</div>';
+          btn.disabled=false; btn.textContent='🔁 Race Again'; btn.onclick=renderShell;
+        }
+      };
+      rafId=requestAnimationFrame(step);
     };
-    requestAnimationFrame(step);
-  };
-  render();
+  }
+
+  /* Mode 3: Lucky Wheel (English) */
+  function runWheel(stage, pool){
+    var COLORS=['#F43F5E','#F59E0B','#10B981','#3B82F6','#8B5CF6','#EC4899','#14B8A6','#F97316'];
+    stage.innerHTML='<div style="display:flex;flex-direction:column;align-items:center;gap:12px;padding:8px">'+
+      '<div class="dkwin" id="whwin">Click <b>SPIN!</b> to pick a student 🎯</div>'+
+      '<div style="position:relative;width:340px;height:340px;max-width:85vw;max-height:85vw"><div style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);z-index:5;font-size:30px">🔻</div><canvas id="whcv" width="340" height="340" style="width:100%;height:100%;border-radius:50%;border:5px solid #6366F1;background:#fff"></canvas></div>'+
+      '<button class="btn lg" id="whgo">🎡 SPIN!</button></div>';
+    var cv=$('#whcv',stage), ctx=cv.getContext('2d'), angle=0, spinning=false, btn=$('#whgo',stage);
+    function draw(){
+      var n=pool.length, arc=(Math.PI*2)/n, cx=170, cy=170, r=162;
+      ctx.clearRect(0,0,340,340);
+      for(var i=0;i<n;i++){
+        var a0=angle+i*arc, a1=a0+arc;
+        ctx.beginPath(); ctx.moveTo(cx,cy); ctx.arc(cx,cy,r,a0,a1); ctx.closePath();
+        ctx.fillStyle=COLORS[i%COLORS.length]; ctx.fill(); ctx.lineWidth=2; ctx.strokeStyle='#fff'; ctx.stroke();
+        ctx.save(); ctx.translate(cx,cy); ctx.rotate(a0+arc/2); ctx.textAlign='right'; ctx.fillStyle='#fff'; ctx.font='bold 12px sans-serif';
+        ctx.fillText(shortName(pool[i]), r-12, 4); ctx.restore();
+      }
+    }
+    draw();
+    btn.onclick=function(){
+      if(spinning) return; spinning=true; btn.disabled=true;
+      var startA=angle, extra=(5+Math.random()*4)*Math.PI*2+Math.random()*Math.PI*2, dur=3200, t0=performance.now();
+      function step(now){
+        var p=Math.min(1,(now-t0)/dur);
+        angle=startA+extra*(1-Math.pow(1-p,3)); draw();
+        if(p<1) rafId=requestAnimationFrame(step);
+        else{
+          spinning=false;
+          var n=pool.length, arc=(Math.PI*2)/n, norm=((-Math.PI/2-angle)%(Math.PI*2)+Math.PI*2)%(Math.PI*2);
+          var win=pool[Math.floor(norm/arc)%n]; called.push(win);
+          $('#whwin',stage).innerHTML='<div class="confetti">🎉🎡✨</div><div class="dkname-big">'+esc(win)+'</div><div class="muted">Selected student! 🌟</div>';
+          btn.disabled=false; btn.textContent='🔁 Spin Again'; btn.onclick=renderShell;
+        }
+      }
+      rafId=requestAnimationFrame(step);
+    };
+  }
+
+  /* Mode 4: Mystery Cards (English) */
+  function runCards(stage, pool){
+    stage.innerHTML='<div style="max-width:840px;margin:0 auto;text-align:center"><div class="dkwin" id="cdwin">Tap any mystery card or click <b>Pick Random</b>! 🃏</div>'+
+      '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin:12px 0">'+
+        pool.map(function(n,i){ return '<button type="button" class="card" data-pkc="'+i+'" style="padding:20px 8px;font-weight:800;font-size:15px;cursor:pointer;border:2px solid #C7D2FE;background:linear-gradient(135deg,#EEF2FF,#FDF2F8)">❓ Card #'+(i+1)+'</button>'; }).join('')+
+      '</div><button class="btn lg" id="cdgo">🎲 Pick Random Card</button></div>';
+    var picked=false;
+    var reveal=function(idx){
+      if(picked) return; picked=true;
+      var win=pool[idx]; called.push(win);
+      var card=$('[data-pkc="'+idx+'"]',stage);
+      card.style.background='linear-gradient(135deg,#FEF3C7,#FDE68A)'; card.style.borderColor='#F59E0B';
+      card.innerHTML='🌟 '+esc(win);
+      $('#cdwin',stage).innerHTML='<div class="confetti">🎉🃏✨</div><div class="dkname-big">'+esc(win)+'</div><div class="muted">Lucky card! Your turn! 💪</div>';
+      var b=$('#cdgo',stage); b.textContent='🔁 Next Round'; b.onclick=renderShell;
+    };
+    $$('[data-pkc]',stage).forEach(function(b){ b.onclick=function(){ reveal(+b.dataset.pkc); }; });
+    $('#cdgo',stage).onclick=function(){ reveal(Math.floor(Math.random()*pool.length)); };
+  }
+
+  renderShell();
 }
 
-/* ----- Chia nhóm ----- */
+/* ----- Group Maker (English) ----- */
 function splitGroups(){
-  var all=funNames(); if(!all.length){ toast('Lớp chưa có học viên'); return; }
+  var all=funNames(); if(!all.length){ toast('No active students in this class'); return; }
   var cls=T.stCls, L=$('#layer'), k=FUN.k||4;
   var draw=function(){
     var sh=funShuffle(all), g=[]; for(var i=0;i<k;i++) g.push([]);
     sh.forEach(function(n,i){ g[i%k].push(n); });
     FUN.last=g;
     var colors=['#0E7C72','#F0604D','#7B57E0','#E8A317','#0B6E8E','#B4447A'];
-    L.innerHTML='<div class="pfv funv"><div class="pfbar"><button class="btn sm plain" id="gpx">✕ Đóng</button><b>👥 Chia nhóm – '+esc(cls)+'</b><span class="muted small" style="margin-left:auto">'+all.length+' bạn</span></div>'+
-      '<div class="pfscroll"><div class="gpwrap"><div class="gpk">Số nhóm: '+[2,3,4,5,6].map(function(x){ return '<button class="'+(x===k?'on':'')+'" data-k="'+x+'">'+x+'</button>'; }).join('')+
-      '<button class="btn sm" id="gpre">🔀 Chia lại</button><button class="btn sm plain" id="gpcp">📋 Chép</button></div>'+
-      '<div class="gpgrid g'+k+'">'+g.map(function(m,i){ return '<div class="gp" style="--c:'+colors[i]+'"><h3>Nhóm '+(i+1)+' <small>('+m.length+')</small></h3>'+m.map(function(n,j){ return '<div class="gpn" style="animation-delay:'+(j*60+i*30)+'ms">'+esc(n)+'</div>'; }).join('')+'</div>'; }).join('')+'</div></div></div></div>';
+    L.innerHTML='<div class="pfv funv"><div class="pfbar"><button class="btn sm plain" id="gpx">✕ Close</button><b>👥 Group Maker – '+esc(cls)+'</b><span class="muted small" style="margin-left:auto">'+all.length+' students</span></div>'+
+      '<div class="pfscroll"><div class="gpwrap"><div class="gpk">Groups: '+[2,3,4,5,6].map(function(x){ return '<button class="'+(x===k?'on':'')+'" data-k="'+x+'">'+x+'</button>'; }).join('')+
+      '<button class="btn sm" id="gpre">🔀 Shuffle</button><button class="btn sm plain" id="gpcp">📋 Copy</button></div>'+
+      '<div class="gpgrid g'+k+'">'+g.map(function(m,i){ return '<div class="gp" style="--c:'+colors[i]+'"><h3>Group '+(i+1)+' <small>('+m.length+')</small></h3>'+m.map(function(n,j){ return '<div class="gpn" style="animation-delay:'+(j*60+i*30)+'ms">'+esc(n)+'</div>'; }).join('')+'</div>'; }).join('')+'</div></div></div></div>';
     $('#gpx').onclick=function(){ L.innerHTML=''; };
     $('#gpre').onclick=draw;
     $$('[data-k]',L).forEach(function(b){ b.onclick=function(){ k=FUN.k=+b.dataset.k; draw(); }; });
-    $('#gpcp').onclick=function(){ copyText('👥 Chia nhóm lớp '+cls+'\n\n'+g.map(function(m,i){ return 'Nhóm '+(i+1)+': '+m.join(', '); }).join('\n')); };
+    $('#gpcp').onclick=function(){ copyText('👥 Groups for '+cls+'\n\n'+g.map(function(m,i){ return 'Group '+(i+1)+': '+m.join(', '); }).join('\n')); };
   };
   draw();
 }
@@ -6034,7 +6191,7 @@ function tabStudents(){
   var cr=avgRate(act);
   $('#tb').innerHTML=head+
     '<div class="stsum"><div><b>'+act.length+'</b><span>đang học</span></div><div><b>'+(cr===null?'–':cr+'%')+'</b><span>nộp bài TB</span></div><div class="'+(weak.length?'bad':'')+'"><b>'+weak.length+'</b><span>nộp dưới 60%</span></div></div>'+
-    '<div class="funbtns"><button class="btn soft" id="fduck">🦆 Đua vịt gọi khảo bài</button><button class="btn soft" id="fgrp">👥 Chia nhóm</button></div>'+
+    '<div class="funbtns"><button class="btn soft" id="fchoose">🎯 Choose Students</button><button class="btn soft" id="fgrp">👥 Group Maker</button></div>'+
     '<div class="card"><div class="row" style="margin-bottom:6px"><input type="search" id="stq" placeholder="🔎 Tìm tên học viên…" value="'+esc(T.stQ)+'" style="flex:1;min-width:160px">'+
     '<select id="stf" style="width:auto"><option value="all"'+(T.stF==='all'?' selected':'')+'>Đang học</option><option value="weak"'+(T.stF==='weak'?' selected':'')+'>Nộp bài dưới 60%</option><option value="fire"'+(T.stF==='fire'?' selected':'')+'>🔥 Xếp theo chuỗi ngày học</option>'+(isAdmin()?'<option value="off"'+(T.stF==='off'?' selected':'')+'>Đã nghỉ / bảo lưu</option>':'')+'</select>'+
     '<button class="btn sm plain" id="strf" title="Tính lại">↻</button></div>'+
@@ -6046,7 +6203,7 @@ function tabStudents(){
   $('#stf').onchange=function(){ T.stF=this.value; tabStudents(); };
   $('#strf').onclick=function(){ delete T.stCache[key]; tabStudents(); };
   $$('[data-pf]').forEach(function(r){ r.onclick=function(){ openProfile(r.dataset.pf); }; });
-  $('#fduck').onclick=duckRace; $('#fgrp').onclick=splitGroups;
+  $('#fchoose').onclick=chooseStudents; $('#fgrp').onclick=splitGroups;
   stBindAdd(lv);
 }
 function plainVi(s){ return String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase().trim(); }
