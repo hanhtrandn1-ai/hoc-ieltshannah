@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toddlers' English (12 Tháng Cho Bé Mới Tập Nói) – IELTS Hannah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Lexend:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fffaf5;--card:#fff;--ink:#1e293b;--navy:#1e1b4b;--muted:#64748b;
+      --pink:#ec4899;--sky:#0ea5e9;--mint:#10b981;--amber:#f59e0b;--purple:#8b5cf6;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:"Nunito",sans-serif;background:radial-gradient(circle at 10% 8%,#ffe4e6 0,transparent 34%),radial-gradient(circle at 90% 12%,#e0f2fe 0,transparent 36%),radial-gradient(circle at 50% 92%,#fef3c7 0,transparent 40%),var(--bg);color:var(--ink);line-height:1.55;min-height:100vh}
+    .wrap{max-width:1140px;margin:0 auto;padding:18px 16px 96px}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 16px;border-radius:999px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:.16s;box-shadow:0 4px 12px rgba(15,23,42,.08)}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-soft{background:#fff;color:var(--navy);border:2px solid #e2e8f0}
+    .btn-pink{background:linear-gradient(135deg,#ec4899,#f43f5e);color:#fff}
+    .btn-sky{background:linear-gradient(135deg,#0ea5e9,#3b82f6);color:#fff}
+    .btn-mint{background:linear-gradient(135deg,#10b981,#14b8a6);color:#fff}
+    .btn-amber{background:linear-gradient(135deg,#f59e0b,#f97316);color:#fff}
+    .btn-purple{background:linear-gradient(135deg,#8b5cf6,#6366f1);color:#fff}
+    .btn-sm{padding:7px 14px;font-size:13px}
+
+    .hero{background:linear-gradient(135deg,#fbcfe8,#fde68a 52%,#bae6fd);border-radius:28px;padding:24px 26px;margin-bottom:20px;box-shadow:0 14px 32px rgba(236,72,153,.14);border:4px solid #fff}
+    .hero h1{margin:0 0 6px;font-family:"Lexend",sans-serif;font-size:clamp(22px,3.4vw,34px);color:#4c1d95;text-shadow:0 2px 0 rgba(255,255,255,.7)}
+    .hero p{margin:0;color:#3b0764;font-weight:700;font-size:15px}
+    .stats-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .pill{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--navy);padding:6px 14px;border-radius:999px;font-weight:900;font-size:13px;box-shadow:0 4px 10px rgba(0,0,0,.07)}
+
+    .month-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+    .mcard{background:#fff;border-radius:24px;padding:18px;border:3px solid #fff;box-shadow:0 10px 24px rgba(15,23,42,.06);cursor:pointer;transition:.18s;display:flex;flex-direction:column;gap:8px}
+    .mcard:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(236,72,153,.15)}
+    .mcard-top{display:flex;align-items:center;justify-content:space-between}
+    .micon{width:54px;height:54px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.08)}
+    .mbadge{padding:4px 11px;border-radius:999px;font-size:12px;font-weight:900;color:#fff}
+
+    .panel{background:#fff;border-radius:26px;padding:22px;border:3px solid #fbcfe8;box-shadow:0 12px 30px rgba(15,23,42,.07)}
+    .lesson-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0}
+    .lpill{padding:8px 10px;border-radius:14px;border:2px solid #e2e8f0;background:#f8fafc;cursor:pointer;font-family:inherit;font-weight:800;font-size:12.5px;color:var(--ink);display:flex;align-items:center;gap:6px;transition:.14s;text-align:left}
+    .lpill:hover{border-color:#f472b6;background:#fdf2f8}
+    .lpill.on{background:linear-gradient(135deg,#ec4899,#8b5cf6);color:#fff;border-color:transparent;box-shadow:0 6px 14px rgba(236,72,153,.25)}
+    .lpill.done{border-color:#10b981}
+
+    .sec-tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:16px 0 20px}
+    .stab{padding:11px 8px;border-radius:16px;border:2px solid #e2e8f0;background:#f8fafc;font-weight:900;font-size:13px;cursor:pointer;font-family:inherit;color:var(--muted);transition:.15s;display:flex;align-items:center;justify-content:center;gap:5px;text-align:center}
+    .stab.on{background:linear-gradient(135deg,#ec4899,#f59e0b);color:#fff;border-color:transparent;box-shadow:0 8px 18px rgba(236,72,153,.24)}
+
+    /* Flashcards */
+    .fc-stage{max-width:540px;margin:0 auto;text-align:center}
+    .fc-controls{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:14px}
+    .fc-perspective{perspective:1100px;width:100%;height:330px;cursor:pointer;margin:0 auto}
+    .fc-inner{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.34,1.35,.64,1);transform-style:preserve-3d}
+    .fc-inner.flipped{transform:rotateY(180deg)}
+    .fc-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-shadow:0 16px 36px rgba(15,23,42,.12);border:5px solid #fff}
+    .fc-front{background:linear-gradient(160deg,#fffbeb,#e0f2fe)}
+    .fc-back{background:linear-gradient(160deg,#fdf2f8,#ede9fe);transform:rotateY(180deg)}
+    .fc-pic img{width:160px;height:160px;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(0,0,0,.12))}
+    .fc-pic span{font-size:118px;line-height:1}
+    .fc-en{font-family:"Lexend",sans-serif;font-size:clamp(30px,5vw,44px);font-weight:800;color:#1e1b4b;margin-bottom:4px}
+    .fc-vi{font-size:22px;font-weight:800;color:#db2777;margin-bottom:12px}
+
+    /* 30-Min Language Bath Player */
+    .bath-box{background:linear-gradient(135deg,#eef2ff,#fdf2f8);border:3px solid #c7d2fe;border-radius:24px;padding:22px;text-align:center}
+    .bath-timer{font-family:"Lexend",sans-serif;font-size:clamp(36px,6vw,54px);font-weight:800;color:#312e81;letter-spacing:1px}
+    .bath-bar{height:12px;background:#e2e8f0;border-radius:999px;overflow:hidden;margin:12px auto;max-width:560px}
+    .bath-fill{height:100%;background:linear-gradient(90deg,#ec4899,#8b5cf6,#0ea5e9);width:0%;transition:width .4s}
+
+    /* Mom Talk & Activity */
+    .mom-hero{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;margin-bottom:16px}
+    .mom-card{background:#fffbeb;border:2.5px solid #fde68a;border-radius:22px;padding:18px}
+    .act-card{background:#ecfdf5;border:2.5px solid #a7f3d0;border-radius:22px;padding:18px}
+    .mini-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+    .mini-item{background:#f8fafc;border:2px solid #e2e8f0;border-radius:18px;padding:14px}
+    .mini-item.on{border-color:#ec4899;background:#fdf2f8}
+
+    /* Videos */
+    .vid-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+    .vid-box{background:#f8fafc;border:2px solid #e2e8f0;border-radius:20px;overflow:hidden;padding:12px}
+    .vid-frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#0f172a}
+    .vid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+    /* PDF Print */
+    .pdf-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+    .pdf-card{border:2.5px dashed #cbd5e1;border-radius:18px;padding:16px 12px;text-align:center;background:#fff;display:flex;flex-direction:column;align-items:center;gap:6px;page-break-inside:avoid}
+    .pdf-card img{width:92px;height:92px;object-fit:contain}
+    .pdf-card span.em{font-size:66px;line-height:1}
+
+    /* Diary */
+    .diary-form{background:#f8fafc;border:2px solid #e2e8f0;border-radius:20px;padding:18px;margin-bottom:16px}
+    .fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px}
+    .inp{width:100%;padding:10px 12px;border-radius:12px;border:2px solid #cbd5e1;font-family:inherit;font-size:14px;font-weight:700;background:#fff}
+    .diary-item{background:#fff;border:2px solid #e2e8f0;border-left:6px solid #ec4899;border-radius:16px;padding:14px;margin-bottom:10px}
+
+    @media(max-width:900px){
+      .sec-tabs{grid-template-columns:repeat(3,1fr)}
+      .lesson-strip{grid-template-columns:repeat(2,1fr)}
+      .mom-hero,.fgrid{grid-template-columns:1fr}
+    }
+    @media(max-width:600px){
+      .sec-tabs{grid-template-columns:repeat(2,1fr)}
+      .pdf-grid{grid-template-columns:1fr}
+      .fc-perspective{height:290px}
+    }
+    @media print{
+      body{background:#fff !important}
+      .no-print,#st-fab{display:none !important}
+      .wrap{padding:0;max-width:100%}
+      .panel{border:0;box-shadow:none;padding:0}
+      .pdf-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+      .pdf-card{border:2px dashed #64748b;padding:16px 10px}
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top no-print">
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn btn-soft btn-sm" href="/">← Trang chủ</a>
+      <a class="btn btn-soft btn-sm" href="/tuvungbe/">🧸 Từ vựng cho bé</a>
+      <a class="btn btn-soft btn-sm" href="/clil/">🧠 CLIL</a>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn btn-pink btn-sm" onclick="openDiaryGlobal()">📔 Nhật ký của bé (<span id="diaryCountTop">0</span>)</button>
+    </div>
+  </div>
+
+  <div class="hero no-print">
+    <h1>🐣 Toddlers' English — Tiếng Anh Cho Bé Mới Tập Nói (12 Tháng)</h1>
+    <p>Mỗi tháng gồm 10 nội dung nhỏ siêu gần gũi • Tắm ngôn ngữ 30 phút • Flashcards 2 mặt tự đọc • Mẹ nói cùng con &amp; Nhật ký từng buổi học</p>
+    <div class="stats-row">
+      <span class="pill">📚 12 Tháng × 10 Nội dung = 120 bài nhỏ</span>
+      <span class="pill">🎧 MP3 Tắm ngôn ngữ 30 phút</span>
+      <span class="pill">⭐ Đã hoàn thành: <b id="doneTotal">0</b>/120 buổi</span>
+      <span class="pill">📔 Nhật ký đã ghi: <b id="diaryTotal">0</b> buổi</span>
+    </div>
+  </div>
+
+  <div id="monthGridView"></div>
+
+  <div id="monthDetailView" style="display:none">
+    <div class="panel">
+      <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <button class="btn btn-soft btn-sm" onclick="backToMonths()">← Chọn tháng khác</button>
+        <div id="mHeaderBadge" class="mbadge" style="font-size:14px;padding:6px 16px"></div>
+      </div>
+
+      <h2 id="mTitle" class="no-print" style="margin:12px 0 4px;font-family:'Lexend',sans-serif;color:var(--navy)"></h2>
+      <p id="mDesc" class="no-print" style="margin:0 0 10px;color:var(--muted);font-weight:700"></p>
+
+      <div id="lessonStrip" class="lesson-strip no-print"></div>
+
+      <div class="sec-tabs no-print">
+        <button class="stab on" data-t="cards" onclick="switchTab('cards')">🃏 Flashcards</button>
+        <button class="stab" data-t="bath" onclick="switchTab('bath')">🎧 Tắm 30 Phút</button>
+        <button class="stab" data-t="mom" onclick="switchTab('mom')">👩‍👧 Mẹ Nói &amp; Chơi</button>
+        <button class="stab" data-t="videos" onclick="switchTab('videos')">🎬 Video YouTube</button>
+        <button class="stab" data-t="pdf" onclick="switchTab('pdf')">🖨️ In PDF</button>
+        <button class="stab" data-t="diary" onclick="switchTab('diary')">📔 Nhật Ký</button>
+      </div>
+
+      <div id="tabBody"></div>
+    </div>
+  </div>
+</div>
+
+<script src="/baitap/word-pics.js?v=2"></script>
+<script src="/toddlers/data.js"></script>
+<script>
+const PROG_KEY = "toddlers_done_v1";
+const DIARY_KEY = "toddlers_diary_v1";
+
+function loadDone(){ try{ return JSON.parse(localStorage.getItem(PROG_KEY) || "{}"); }catch(_){ return {}; } }
+function saveDone(d){ try{ localStorage.setItem(PROG_KEY, JSON.stringify(d)); }catch(_){} }
+function loadDiary(){ try{ return JSON.parse(localStorage.getItem(DIARY_KEY) || "[]"); }catch(_){ return []; } }
+function saveDiary(d){ try{ localStorage.setItem(DIARY_KEY, JSON.stringify(d)); }catch(_){} }
+
+let curMonth = null;
+let curLessonIdx = 0;
+let curTab = "cards";
+let isFlipped = false;
+let autoTimer = null;
+let autoSpeed = 3200;
+
+// 30-Minute Language Bath State
+let bathRunning = false;
+let bathSecondsLeft = 1800; // 30 minutes
+let bathTickTimer = null;
+let bathSpeakTimer = null;
+let bathLoopIdx = 0;
+let bathSingleOnly = false;
+let bathWithMomTalk = true;
+let bathRate = 0.85;
+let bathGapMs = 2200;
+let bathMusicOn = true;
+let audioCtx = null;
+let musicInterval = null;
+
+function esc(s){ return String(s||"").replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+
+function getPicHtml(item, cls=""){
+  const url = window.WORD_PICS && window.WORD_PICS[item.pic];
+  if (url) return `<img class="${cls}" src="${url}" alt="${esc(item.en)}" loading="lazy" onerror="this.outerHTML='<span class=em>${item.em||'🧸'}</span>'">`;
+  return `<span class="em">${item.em || "🧸"}</span>`;
+}
+
+function speakEn(text, rate = 0.88, onEnd = null){
+  if (!("speechSynthesis" in window)) { if (onEnd) setTimeout(onEnd, 1200); return; }
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US";
+    u.rate = rate;
+    u.pitch = 1.08;
+    const voices = window.speechSynthesis.getVoices();
+    const pref = voices.find(v => /en[-_]US/i.test(v.lang) && /Samantha|Aria|Jenny|Google US/i.test(v.name)) || voices.find(v => /en/i.test(v.lang));
+    if (pref) u.voice = pref;
+    if (onEnd) u.onend = onEnd;
+    window.speechSynthesis.speak(u);
+  } catch(_) {
+    if (onEnd) setTimeout(onEnd, 1200);
+  }
+}
+
+function updateTopStats(){
+  const done = loadDone();
+  const doneCount = Object.values(done).filter(Boolean).length;
+  const diary = loadDiary();
+  document.getElementById("doneTotal").textContent = doneCount;
+  document.getElementById("diaryTotal").textContent = diary.length;
+  document.getElementById("diaryCountTop").textContent = diary.length;
+}
+
+function renderMonths(){
+  updateTopStats();
+  const done = loadDone();
+  const grid = document.getElementById("monthGridView");
+  grid.innerHTML = `<div class="month-grid">` + window.TODDLERS_ENGLISH_12M.map(m => {
+    let mDone = 0;
+    m.items.forEach((_, idx) => { if (done[`m${m.id}_l${idx+1}`]) mDone++; });
+    return `
+      <div class="mcard" style="border-color:${m.color}33" onclick="openMonth(${m.id})">
+        <div class="mcard-top">
+          <div class="micon" style="background:${m.bg}">${m.icon}</div>
+          <span class="mbadge" style="background:${m.color}">${esc(m.badge)} • ${mDone}/10</span>
+        </div>
+        <div style="font-family:'Lexend',sans-serif;font-size:17px;font-weight:800;color:var(--navy)">${esc(m.title)}</div>
+        <div style="font-size:12.5px;font-weight:800;color:${m.color}">${esc(m.enTitle)}</div>
+        <div style="font-size:13px;color:var(--muted);font-weight:600">${esc(m.desc)}</div>
+      </div>`;
+  }).join("") + `</div>`;
+}
+
+function openMonth(id, tab = "cards"){
+  stopAuto();
+  stopBath();
+  curMonth = window.TODDLERS_ENGLISH_12M.find(x => x.id === id) || window.TODDLERS_ENGLISH_12M[0];
+  curLessonIdx = 0;
+  isFlipped = false;
+  curTab = tab;
+  document.getElementById("monthGridView").style.display = "none";
+  document.getElementById("monthDetailView").style.display = "block";
+  document.getElementById("mTitle").textContent = curMonth.title + " (" + curMonth.enTitle + ")";
+  document.getElementById("mDesc").textContent = curMonth.desc;
+  const hb = document.getElementById("mHeaderBadge");
+  hb.textContent = curMonth.badge + " • 10 nội dung nhỏ";
+  hb.style.background = curMonth.color;
+  renderLessonStrip();
+  switchTab(tab);
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function openDiaryGlobal(){
+  if (!curMonth) openMonth(1, "diary");
+  else switchTab("diary");
+}
+
+function backToMonths(){
+  stopAuto();
+  stopBath();
+  document.getElementById("monthDetailView").style.display = "none";
+  document.getElementById("monthGridView").style.display = "block";
+  renderMonths();
+}
+
+function renderLessonStrip(){
+  const done = loadDone();
+  document.getElementById("lessonStrip").innerHTML = curMonth.items.map((it, idx) => {
+    const isDone = !!done[`m${curMonth.id}_l${idx+1}`];
+    return `
+      <button class="lpill ${idx===curLessonIdx?'on':''} ${isDone?'done':''}" onclick="selectLesson(${idx})">
+        <span style="font-size:18px">${it.em}</span>
+        <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${idx+1}. ${esc(it.en)}</span>
+        ${isDone?'<span>✅</span>':''}
+      </button>`;
+  }).join("");
+}
+
+function selectLesson(idx){
+  stopAuto();
+  curLessonIdx = idx;
+  isFlipped = false;
+  renderLessonStrip();
+  renderTab();
+}
+
+function switchTab(t){
+  stopAuto();
+  if (t !== "bath") stopBath();
+  curTab = t;
+  document.querySelectorAll(".stab").forEach(b => b.classList.toggle("on", b.dataset.t === t));
+  renderTab();
+}
+
+function renderTab(){
+  const el = document.getElementById("tabBody");
+  if (curTab === "cards") renderCards(el);
+  else if (curTab === "bath") renderBath(el);
+  else if (curTab === "mom") renderMomAndAct(el);
+  else if (curTab === "videos") renderVideos(el);
+  else if (curTab === "pdf") renderPdf(el);
+  else if (curTab === "diary") renderDiary(el);
+}
+
+/* 1. 2-Sided Flashcards */
+function renderCards(el){
+  const item = curMonth.items[curLessonIdx];
+  el.innerHTML = `
+    <div class="fc-stage">
+      <div class="fc-controls">
+        <button class="btn ${autoTimer?'btn-pink':'btn-mint'} btn-sm" onclick="toggleAuto()">${autoTimer?'⏸ Dừng tự động':'▶ Tự động chạy Flashcards'}</button>
+        <select class="btn btn-soft btn-sm" onchange="setAutoSpeed(this.value)" style="padding:7px 12px">
+          <option value="4500" ${autoSpeed===4500?'selected':''}>🐢 Tốc độ Chậm (4.5s)</option>
+          <option value="3200" ${autoSpeed===3200?'selected':''}>🚶 Tốc độ Vừa (3.2s)</option>
+          <option value="2000" ${autoSpeed===2000?'selected':''}>⚡ Tốc độ Nhanh (2.0s)</option>
+        </select>
+        <span class="pill">Thẻ ${curLessonIdx+1} / 10</span>
+      </div>
+      <div class="fc-perspective" onclick="flipCard()">
+        <div class="fc-inner ${isFlipped?'flipped':''}" id="fcInner">
+          <div class="fc-face fc-front">
+            <div class="fc-pic">${getPicHtml(item)}</div>
+            <div style="margin-top:16px;font-size:14px;font-weight:800;color:var(--muted)">👆 Chạm vào hình để lật mặt sau &amp; nghe đọc</div>
+          </div>
+          <div class="fc-face fc-back">
+            <div class="fc-en">${esc(item.en)}</div>
+            <div class="fc-vi">${esc(item.vi)}</div>
+            <button class="btn btn-sky btn-sm" onclick="event.stopPropagation();speakEn('${esc(item.en).replace(/'/g,"\\'")}',0.85)">🔊 Nghe lại tiếng Anh</button>
+            <div style="margin-top:12px;font-size:13px;font-weight:700;color:#4c1d95;max-width:420px">👩‍👧 Mẹ nói: "${esc(item.momSay)}"</div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:center;gap:10px;margin-top:16px;flex-wrap:wrap">
+        <button class="btn btn-soft" onclick="prevCard()">← Thẻ trước</button>
+        <button class="btn btn-amber" onclick="flipCard()">🔄 Lật thẻ</button>
+        <button class="btn btn-pink" onclick="nextCard()">Thẻ tiếp theo →</button>
+      </div>
+    </div>`;
+}
+
+function flipCard(){
+  isFlipped = !isFlipped;
+  const inner = document.getElementById("fcInner");
+  if (inner) inner.classList.toggle("flipped", isFlipped);
+  if (isFlipped){
+    const item = curMonth.items[curLessonIdx];
+    speakEn(item.en, 0.85);
+  }
+}
+function prevCard(){ stopAuto(); curLessonIdx = (curLessonIdx + 9) % 10; isFlipped = false; renderLessonStrip(); renderTab(); }
+function nextCard(){ stopAuto(); curLessonIdx = (curLessonIdx + 1) % 10; isFlipped = false; renderLessonStrip(); renderTab(); }
+function setAutoSpeed(v){ autoSpeed = Number(v) || 3200; if (autoTimer){ stopAuto(); toggleAuto(); } }
+function stopAuto(){ if (autoTimer){ clearInterval(autoTimer); autoTimer = null; } }
+function toggleAuto(){
+  if (autoTimer){ stopAuto(); renderTab(); return; }
+  isFlipped = false;
+  renderTab();
+  const stepMs = Math.max(1100, Math.round(autoSpeed / 2));
+  autoTimer = setInterval(() => {
+    if (!isFlipped){
+      isFlipped = true;
+      const inner = document.getElementById("fcInner");
+      if (inner) inner.classList.add("flipped");
+      speakEn(curMonth.items[curLessonIdx].en, 0.85);
+    } else {
+      curLessonIdx = (curLessonIdx + 1) % 10;
+      isFlipped = false;
+      renderLessonStrip();
+      renderTab();
+    }
+  }, stepMs);
+}
+
+/* 2. 30-Minute Language Bath Player */
+function fmtTime(sec){
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+}
+
+function startLullaby(){
+  if (!bathMusicOn || musicInterval) return;
+  try{
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    const notes = [523.25, 659.25, 783.99, 659.25, 587.33, 698.46, 880.0, 783.99];
+    let step = 0;
+    musicInterval = setInterval(() => {
+      if (!bathRunning || !bathMusicOn) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.value = notes[step % notes.length];
+      gain.gain.setValueAtTime(0.025, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.0005, audioCtx.currentTime + 1.1);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 1.15);
+      step++;
+    }, 1250);
+  }catch(_){}
+}
+
+function stopLullaby(){
+  if (musicInterval){ clearInterval(musicInterval); musicInterval = null; }
+}
+
+function renderBath(el){
+  const pct = Math.round(((1800 - bathSecondsLeft) / 1800) * 100);
+  const activeList = bathSingleOnly ? [curMonth.items[curLessonIdx]] : curMonth.items;
+  const currentItem = activeList[bathLoopIdx % activeList.length];
+  el.innerHTML = `
+    <div class="bath-box">
+      <div style="font-weight:900;color:#4338ca;font-size:14px">🎧 PHÁT ÂM THANH TẮM NGÔN NGỮ 30 PHÚT (LẶP LẠI LIÊN TỤC)</div>
+      <p style="margin:6px 0 12px;color:var(--muted);font-weight:700;font-size:13.5px">Mở cho bé nghe thụ động khi chơi, ăn hoặc trước giờ ngủ để thấm âm điệu tiếng Anh tự nhiên.</p>
+      <div class="bath-timer" id="bathTimerTxt">${fmtTime(bathSecondsLeft)}</div>
+      <div class="bath-bar"><div class="bath-fill" id="bathFill" style="width:${pct}%"></div></div>
+      <div id="bathNowPlaying" style="display:inline-flex;align-items:center;gap:10px;background:#fff;padding:10px 18px;border-radius:18px;box-shadow:0 6px 16px rgba(0,0,0,.06);margin:8px 0 14px">
+        <span style="font-size:32px">${currentItem.em}</span>
+        <div style="text-align:left">
+          <div style="font-family:'Lexend',sans-serif;font-weight:800;font-size:18px;color:var(--navy)">${esc(currentItem.en)} <span style="color:#db2777;font-size:14px">(${esc(currentItem.vi)})</span></div>
+          <div style="font-size:12.5px;font-weight:700;color:var(--muted)">${esc(currentItem.momSay)}</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:14px">
+        <button class="btn ${bathRunning?'btn-pink':'btn-mint'}" onclick="toggleBath()">${bathRunning?'⏸ Tạm dừng':'▶ Bắt đầu Tắm Ngôn Ngữ 30 Phút'}</button>
+        <button class="btn btn-soft" onclick="resetBath()">🔄 Đặt lại 30:00</button>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;font-size:13px;font-weight:800">
+        <label class="pill" style="cursor:pointer"><input type="checkbox" ${bathSingleOnly?'checked':''} onchange="bathSingleOnly=this.checked;bathLoopIdx=0;renderTab()"> Chỉ lặp buổi ${curLessonIdx+1} (${esc(curMonth.items[curLessonIdx].en)})</label>
+        <label class="pill" style="cursor:pointer"><input type="checkbox" ${bathWithMomTalk?'checked':''} onchange="bathWithMomTalk=this.checked"> Đọc kèm câu giao tiếp của mẹ</label>
+        <label class="pill" style="cursor:pointer"><input type="checkbox" ${bathMusicOn?'checked':''} onchange="bathMusicOn=this.checked;if(bathRunning){bathMusicOn?startLullaby():stopLullaby();}"> Nhạc nền ru nhẹ</label>
+        <select class="pill" style="border:1px solid #cbd5e1;cursor:pointer" onchange="bathRate=Number(this.value)">
+          <option value="0.75" ${bathRate===0.75?'selected':''}>Giọng chậm êm (0.75x)</option>
+          <option value="0.85" ${bathRate===0.85?'selected':''}>Giọng chuẩn cho bé (0.85x)</option>
+        </select>
+      </div>
+    </div>`;
+}
+
+function runBathCycle(){
+  if (!bathRunning || bathSecondsLeft <= 0) return;
+  const activeList = bathSingleOnly ? [curMonth.items[curLessonIdx]] : curMonth.items;
+  const item = activeList[bathLoopIdx % activeList.length];
+  const np = document.getElementById("bathNowPlaying");
+  if (np){
+    np.innerHTML = `<span style="font-size:32px">${item.em}</span><div style="text-align:left"><div style="font-family:'Lexend',sans-serif;font-weight:800;font-size:18px;color:var(--navy)">${esc(item.en)} <span style="color:#db2777;font-size:14px">(${esc(item.vi)})</span></div><div style="font-size:12.5px;font-weight:700;color:var(--muted)">${esc(item.momSay)}</div></div>`;
+  }
+  const phrase = bathWithMomTalk ? `${item.en}. ${item.en}. ${item.momSay}` : `${item.en}. ${item.en}.`;
+  speakEn(phrase, bathRate, () => {
+    if (!bathRunning) return;
+    bathLoopIdx++;
+    bathSpeakTimer = setTimeout(runBathCycle, bathGapMs);
+  });
+}
+
+function toggleBath(){
+  if (bathRunning){
+    stopBath();
+    renderTab();
+    return;
+  }
+  bathRunning = true;
+  if (bathSecondsLeft <= 0) bathSecondsLeft = 1800;
+  startLullaby();
+  bathTickTimer = setInterval(() => {
+    bathSecondsLeft = Math.max(0, bathSecondsLeft - 1);
+    const t = document.getElementById("bathTimerTxt");
+    const f = document.getElementById("bathFill");
+    if (t) t.textContent = fmtTime(bathSecondsLeft);
+    if (f) f.style.width = Math.round(((1800 - bathSecondsLeft) / 1800) * 100) + "%";
+    if (bathSecondsLeft === 0){
+      stopBath();
+      alert("🎉 Tuyệt vời! Bé đã hoàn thành 30 phút tắm ngôn ngữ hôm nay. Mẹ nhớ ghi vào Nhật ký nhé!");
+      renderTab();
+    }
+  }, 1000);
+  renderTab();
+  runBathCycle();
+}
+
+function stopBath(){
+  bathRunning = false;
+  if (bathTickTimer){ clearInterval(bathTickTimer); bathTickTimer = null; }
+  if (bathSpeakTimer){ clearTimeout(bathSpeakTimer); bathSpeakTimer = null; }
+  stopLullaby();
+  try{ window.speechSynthesis && window.speechSynthesis.cancel(); }catch(_){}
+}
+
+function resetBath(){
+  stopBath();
+  bathSecondsLeft = 1800;
+  bathLoopIdx = 0;
+  renderTab();
+}
+
+/* 3. Mom Talk & Activity */
+function renderMomAndAct(el){
+  const done = loadDone();
+  const item = curMonth.items[curLessonIdx];
+  const key = `m${curMonth.id}_l${curLessonIdx+1}`;
+  const isDone = !!done[key];
+  el.innerHTML = `
+    <div class="mom-hero">
+      <div class="mom-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px">
+          <span style="font-weight:900;color:#b45309;font-size:13px">👩‍👧 GỢI Ý MẸ NÓI CÙNG CON — BUỔI ${curLessonIdx+1}</span>
+          <button class="btn btn-amber btn-sm" onclick="speakEn('${esc(item.momSay).replace(/'/g,"\\'")}',0.85)">🔊 Mẹ nghe mẫu</button>
+        </div>
+        <div style="font-family:'Lexend',sans-serif;font-size:20px;color:#1e1b4b;margin-bottom:6px">"${esc(item.momSay)}"</div>
+        <div style="font-size:14px;font-weight:700;color:#78350f;background:#fff;padding:10px 12px;border-radius:14px">💡 <b>Mẹo nhớ từ cho mẹ:</b> ${esc(item.momTip)}</div>
+      </div>
+      <div class="act-card">
+        <div style="font-weight:900;color:#047857;font-size:13px;margin-bottom:8px">🎨 ACTIVITY CHO BÉ TẬP NÓI (${esc(item.en)})</div>
+        <div style="font-size:14.5px;font-weight:700;color:#064e3b;margin-bottom:12px">${esc(item.act)}</div>
+        <button class="btn ${isDone?'btn-soft':'btn-mint'} btn-sm" onclick="toggleLessonDone('${key}')">${isDone?'✅ Bé đã hoàn thành buổi này (Bấm để bỏ)':'⭐ Đánh dấu bé đã chơi xong buổi này'}</button>
+      </div>
+    </div>
+    <h3 style="margin:12px 0 10px;font-family:'Lexend',sans-serif;color:var(--navy);font-size:16px">📋 Toàn bộ 10 nội dung nhỏ trong ${esc(curMonth.badge)}:</h3>
+    <div class="mini-list">
+      ${curMonth.items.map((it, idx) => `
+        <div class="mini-item ${idx===curLessonIdx?'on':''}" onclick="selectLesson(${idx})" style="cursor:pointer">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <b>${idx+1}. ${it.em} ${esc(it.en)} — ${esc(it.vi)}</b>
+            ${done[`m${curMonth.id}_l${idx+1}`]?'<span>✅</span>':''}
+          </div>
+          <div style="font-size:12.5px;color:#b45309;font-weight:700;margin-top:4px">💬 "${esc(it.momSay)}"</div>
+          <div style="font-size:12.5px;color:var(--muted);font-weight:600;margin-top:3px">🎲 ${esc(it.act)}</div>
+        </div>`).join("")}
+    </div>`;
+}
+
+function toggleLessonDone(key){
+  const d = loadDone();
+  d[key] = !d[key];
+  saveDone(d);
+  updateTopStats();
+  renderLessonStrip();
+  renderTab();
+}
+
+/* 4. YouTube Videos */
+function renderVideos(el){
+  el.innerHTML = `
+    <p style="margin:0 0 14px;color:var(--muted);font-weight:700">Video ca nhạc &amp; hoạt hình chậm rãi chuẩn giọng bản ngữ cho bé mới làm quen tiếng Anh:</p>
+    <div class="vid-grid">
+      ${curMonth.videos.map(v => `
+        <div class="vid-box">
+          <div class="vid-frame"><iframe src="https://www.youtube.com/embed/${v.yt}?rel=0" allowfullscreen loading="lazy"></iframe></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px">
+            <b style="font-size:14px">${esc(v.title)}</b>
+            <a class="btn btn-soft btn-sm" target="_blank" href="https://www.youtube.com/watch?v=${v.yt}">Mở YouTube ↗</a>
+          </div>
+        </div>`).join("")}
+    </div>`;
+}
+
+/* 5. Printable PDF Flashcards */
+function renderPdf(el){
+  el.innerHTML = `
+    <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#f8fafc;padding:14px 16px;border-radius:18px;border:2px solid #e2e8f0">
+      <div><b>🖨️ Bộ Flashcards PDF (${esc(curMonth.badge)} — 10 thẻ lớn cho bé)</b><div style="font-size:13px;color:var(--muted)">Khổ A4 rõ nét kèm câu Mẹ nói cùng con để dán góc học tập hoặc ép plastic cho bé cầm chơi.</div></div>
+      <button class="btn btn-pink" onclick="window.print()">🖨️ In / Lưu PDF Flashcards</button>
+    </div>
+    <div class="pdf-grid">
+      ${curMonth.items.map((it, idx) => `
+        <div class="pdf-card">
+          <div style="font-size:11px;font-weight:900;color:#94a3b8">${esc(curMonth.badge)} • Buổi ${idx+1}</div>
+          ${getPicHtml(it)}
+          <div style="font-family:'Lexend',sans-serif;font-size:22px;font-weight:800;color:#1e1b4b">${esc(it.en)}</div>
+          <div style="font-size:15px;font-weight:800;color:#db2777">${esc(it.vi)}</div>
+          <div style="font-size:12px;font-weight:700;color:#475569;margin-top:2px">💬 "${esc(it.momSay)}"</div>
+        </div>`).join("")}
+    </div>`;
+}
+
+/* 6. Learning Diary */
+function renderDiary(el){
+  const list = loadDiary();
+  const today = new Date().toISOString().slice(0,10);
+  const totalMins = list.reduce((s, x) => s + (Number(x.mins) || 0), 0);
+  const wordsSpoken = new Set();
+  list.forEach(x => String(x.spoken||"").split(/[,;]+/).map(w=>w.trim()).filter(Boolean).forEach(w=>wordsSpoken.add(w.toLowerCase())));
+
+  el.innerHTML = `
+    <div class="no-print" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px">
+      <span class="pill" style="background:#fdf2f8;color:#be185d">📅 Tổng số buổi đã học: <b>${list.length}</b></span>
+      <span class="pill" style="background:#ecfdf5;color:#047857">🗣️ Số từ bé đã bật âm: <b>${wordsSpoken.size}</b></span>
+      <span class="pill" style="background:#eff6ff;color:#1d4ed8">🎧 Tổng phút tắm ngôn ngữ: <b>${totalMins} phút</b></span>
+      <button class="btn btn-soft btn-sm" style="margin-left:auto" onclick="window.print()">🖨️ In Nhật Ký</button>
+    </div>
+    <div class="diary-form no-print">
+      <h3 style="margin:0 0 10px;font-family:'Lexend',sans-serif;color:var(--navy)">✍️ Ghi nhận buổi học hôm nay của bé</h3>
+      <div class="fgrid">
+        <div><label style="font-size:12px;font-weight:800">Tên bé</label><input id="dName" class="inp" placeholder="VD: Bé Bông / Sóc" value="${esc(localStorage.getItem('toddler_name')||'')}"></div>
+        <div><label style="font-size:12px;font-weight:800">Ngày học</label><input id="dDate" type="date" class="inp" value="${today}"></div>
+        <div><label style="font-size:12px;font-weight:800">Nội dung đã học</label>
+          <select id="dLesson" class="inp">
+            ${curMonth.items.map((it, idx) => `<option value="${esc(curMonth.badge)} - Buổi ${idx+1}: ${esc(it.en)}" ${idx===curLessonIdx?'selected':''}>${esc(curMonth.badge)} - Buổi ${idx+1}: ${esc(it.en)}</option>`).join("")}
+          </select>
+        </div>
+        <div><label style="font-size:12px;font-weight:800">Thời gian tắm ngôn ngữ (phút)</label><input id="dMins" type="number" class="inp" value="30" min="1" max="180"></div>
+        <div><label style="font-size:12px;font-weight:800">Phản ứng của bé</label>
+          <select id="dMood" class="inp">
+            <option value="🎉 Tự bật âm nói theo">🎉 Tự bật âm nói theo</option>
+            <option value="😄 Hào hứng, cười vui">😄 Hào hứng, cười vui</option>
+            <option value="👀 Chăm chú lắng nghe">👀 Chăm chú lắng nghe</option>
+            <option value="😴 Hơi buồn ngủ / ít tập trung">😴 Hơi buồn ngủ / ít tập trung</option>
+          </select>
+        </div>
+        <div><label style="font-size:12px;font-weight:800">Từ bé đã bập bẹ / nói được</label><input id="dSpoken" class="inp" placeholder="VD: Mama, woof, ball..."></div>
+      </div>
+      <div style="margin-bottom:10px"><label style="font-size:12px;font-weight:800">Ghi chú kỷ niệm của mẹ</label><input id="dNote" class="inp" placeholder="VD: Hôm nay con tự chỉ vào con chó và nói Woof woof!"></div>
+      <button class="btn btn-pink" onclick="addDiaryEntry()">💾 Lưu vào Nhật ký của bé</button>
+    </div>
+    <div>
+      ${list.length ? list.map((x, i) => `
+        <div class="diary-item">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+            <b>${esc(x.name||'Bé yêu')} • ${esc(x.date)} • <span style="color:#db2777">${esc(x.lesson)}</span></b>
+            <div style="display:flex;gap:8px;align-items:center">
+              <span class="pill" style="background:#f1f5f9;font-size:12px">🎧 ${esc(x.mins)} phút • ${esc(x.mood)}</span>
+              <button class="btn btn-soft btn-sm no-print" onclick="delDiary(${i})" style="padding:4px 10px">🗑️</button>
+            </div>
+          </div>
+          ${x.spoken?`<div style="margin-top:6px;font-size:13.5px;font-weight:800;color:#047857">🗣️ Bé đã bật âm: ${esc(x.spoken)}</div>`:''}
+          ${x.note?`<div style="margin-top:4px;font-size:13.5px;color:#334155;font-weight:600">📝 ${esc(x.note)}</div>`:''}
+        </div>`).join("") : `<div style="text-align:center;color:var(--muted);padding:24px;font-weight:700">Chưa có ghi nhận buổi học nào. Mẹ hãy lưu buổi học đầu tiên cho bé nhé!</div>`}
+    </div>`;
+}
+
+function addDiaryEntry(){
+  const name = document.getElementById("dName").value.trim() || "Bé yêu";
+  try{ localStorage.setItem("toddler_name", name); }catch(_){}
+  const entry = {
+    name,
+    date: document.getElementById("dDate").value,
+    lesson: document.getElementById("dLesson").value,
+    mins: document.getElementById("dMins").value || 30,
+    mood: document.getElementById("dMood").value,
+    spoken: document.getElementById("dSpoken").value.trim(),
+    note: document.getElementById("dNote").value.trim()
+  };
+  const list = loadDiary();
+  list.unshift(entry);
+  saveDiary(list);
+  updateTopStats();
+  renderTab();
+}
+
+function delDiary(idx){
+  const list = loadDiary();
+  list.splice(idx, 1);
+  saveDiary(list);
+  updateTopStats();
+  renderTab();
+}
+
+renderMonths();
+</script>
+<script src="/sotay.js?v=2" defer></script>
+</body>
+</html>
