@@ -1,7 +1,7 @@
 // Dán mã này vào Google Apps Script (script.google.com) -> Triển khai (Deploy) dưới dạng Web App (Ai cũng có quyền truy cập: Bất kỳ ai / Anyone)
 // Mỗi khi cô Hannah tải video mới (ví dụ "07 Line Graph.mp4") vào thư mục Drive, web /wt1/ sẽ tự động nhận diện và hiển thị!
 
-const WT1_FOLDER_ID = '1dsZibzzV6_D_YWjClotN_hWiYsx90MSf';
+const WT1_FOLDER_ID = '1dsZibzzY6_D_YWjCIotN_hWiYsx90MSf';
 
 function doGet(e) {
   const folder = DriveApp.getFolderById(WT1_FOLDER_ID);
