@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đọc Truyện Tiếng Anh (Story Time – Vooks) – IELTS Hannah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Lexend:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f8fafc;--card:#fff;--ink:#0f172a;--navy:#1e1b4b;--muted:#64748b;
+      --pink:#ec4899;--sky:#0ea5e9;--mint:#10b981;--amber:#f59e0b;--purple:#7c3aed;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:"Nunito",sans-serif;background:radial-gradient(circle at 12% 8%,#dbeafe 0,transparent 35%),radial-gradient(circle at 88% 12%,#fce7f3 0,transparent 35%),var(--bg);color:var(--ink);line-height:1.55;min-height:100vh}
+    .wrap{max-width:1160px;margin:0 auto;padding:18px 16px 96px}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 16px;border-radius:999px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:.16s;box-shadow:0 4px 12px rgba(15,23,42,.08)}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-soft{background:#fff;color:var(--navy);border:2px solid #e2e8f0}
+    .btn-pink{background:linear-gradient(135deg,#ec4899,#f43f5e);color:#fff}
+    .btn-sky{background:linear-gradient(135deg,#0ea5e9,#3b82f6);color:#fff}
+    .btn-mint{background:linear-gradient(135deg,#10b981,#14b8a6);color:#fff}
+    .btn-amber{background:linear-gradient(135deg,#f59e0b,#f97316);color:#fff}
+    .btn-sm{padding:6px 13px;font-size:13px}
+
+    .hero{background:linear-gradient(135deg,#c7d2fe,#fbcfe8 50%,#fde68a);border-radius:26px;padding:22px 26px;margin-bottom:22px;border:4px solid #fff;box-shadow:0 14px 32px rgba(79,70,229,.12)}
+    .hero h1{margin:0 0 6px;font-family:"Lexend",sans-serif;font-size:clamp(22px,3.2vw,32px);color:#1e1b4b}
+    .hero p{margin:0;color:#312e81;font-weight:700;font-size:15px}
+    .pill{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--navy);padding:5px 13px;border-radius:999px;font-weight:800;font-size:13px;box-shadow:0 3px 8px rgba(0,0,0,.06)}
+
+    .sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:24px 0 12px}
+    .sec-head h2{margin:0;font-family:"Lexend",sans-serif;font-size:20px;color:var(--navy)}
+    .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+    .scard{background:#fff;border-radius:20px;overflow:hidden;border:2px solid #e2e8f0;box-shadow:0 8px 20px rgba(15,23,42,.05);cursor:pointer;transition:.16s;display:flex;flex-direction:column}
+    .scard:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(15,23,42,.11);border-color:#a5b4fc}
+    .sthumb{position:relative;padding-top:56.25%;background:#0f172a;overflow:hidden}
+    .sthumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .sbadge{position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;font-size:11.5px;font-weight:900;color:#fff;box-shadow:0 3px 8px rgba(0,0,0,.2)}
+    .sbody{padding:13px 15px;display:flex;flex-direction:column;gap:4px;flex:1}
+
+    .panel{background:#fff;border-radius:26px;padding:22px;border:2px solid #e2e8f0;box-shadow:0 12px 30px rgba(15,23,42,.07)}
+    .step-tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0 20px}
+    .stab{padding:11px 8px;border-radius:16px;border:2px solid #e2e8f0;background:#f8fafc;font-weight:900;font-size:13px;cursor:pointer;font-family:inherit;color:var(--muted);transition:.15s;display:flex;align-items:center;justify-content:center;gap:5px;text-align:center}
+    .stab.on{background:linear-gradient(135deg,#6366f1,#ec4899);color:#fff;border-color:transparent;box-shadow:0 8px 18px rgba(99,102,241,.24)}
+
+    /* Video */
+    .vframe{position:relative;padding-top:56.25%;border-radius:20px;overflow:hidden;background:#0f172a;max-width:820px;margin:0 auto;box-shadow:0 12px 28px rgba(0,0,0,.15)}
+    .vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+    /* 1-Page Grid Flashcards (matching screenshot 2) */
+    .fc-toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+    .fc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .fc-tile{perspective:900px;height:215px;cursor:pointer}
+    .fc-tile-inner{position:relative;width:100%;height:100%;transition:transform .5s cubic-bezier(.34,1.3,.64,1);transform-style:preserve-3d}
+    .fc-tile-inner.flipped{transform:rotateY(180deg)}
+    .fc-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;border:2px solid #e2e8f0;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;box-shadow:0 6px 14px rgba(15,23,42,.05);text-align:center}
+    .fc-front{background:#ffffff}
+    .fc-back{background:linear-gradient(155deg,#eef2ff,#fdf2f8);border-color:#c7d2fe;transform:rotateY(180deg)}
+    .fc-front img{width:96px;height:96px;object-fit:contain}
+    .fc-front span.em{font-size:74px;line-height:1}
+    .fc-listen{margin-top:8px;display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:800;color:#059669;background:#ecfdf5;padding:4px 10px;border-radius:999px;border:0;cursor:pointer;font-family:inherit}
+    .fc-hint{margin-top:6px;font-size:11.5px;color:#94a3b8;font-weight:700}
+
+    /* Games */
+    .game-hud{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#f8fafc;border:2px solid #e2e8f0;border-radius:18px;padding:10px 14px;margin-bottom:12px}
+    .gcanvas-wrap{position:relative;max-width:860px;margin:0 auto;border-radius:22px;overflow:hidden;border:3px solid #cbd5e1;background:#e0f2fe;touch-action:none}
+    canvas.gcanvas{display:block;width:100%;height:auto;cursor:crosshair}
+
+    /* Lucky Wheel */
+    .wheel-wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+    .wheel-stage{position:relative;width:330px;height:330px;max-width:90vw;max-height:90vw}
+    .wheel-ptr{position:absolute;top:-14px;left:50%;transform:translateX(-50%);font-size:32px;z-index:5;filter:drop-shadow(0 3px 4px rgba(0,0,0,.3))}
+
+    @media(max-width:920px){
+      .fc-grid{grid-template-columns:repeat(2,1fr)}
+      .step-tabs{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:520px){
+      .fc-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+      .fc-tile{height:190px}
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn btn-soft btn-sm" href="/">← Trang chủ</a>
+      <a class="btn btn-soft btn-sm" href="/tuvungbe/">🧸 Từ vựng cho bé</a>
+      <a class="btn btn-soft btn-sm" href="/toddlers/">🐣 Toddlers' English</a>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn btn-amber btn-sm" target="_blank" href="https://www.youtube.com/@VooksStorybooks">📺 Kênh Vooks Storybooks ↗</a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <h1>📖 Đọc Truyện Tiếng Anh (Story Time – Vooks Storybooks)</h1>
+    <p>Xem truyện tranh chuyển động giọng đọc bản ngữ • Ôn Flashcards 2 mặt trên 1 trang • Chơi Worm Hunt &amp; Mystery House • Quay thưởng sau khi đọc xong!</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+      <span class="pill">👶 Theo độ tuổi (Watch by age)</span>
+      <span class="pill">🎨 Theo chủ đề (Themes)</span>
+      <span class="pill">⭐ Đang được ưa chuộng (Favorites)</span>
+      <span class="pill">🎡 Phần thưởng đã nhận: <b id="rewardCount">0</b></span>
+    </div>
+  </div>
+
+  <div id="homeView"></div>
+
+  <div id="storyView" style="display:none">
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <button class="btn btn-soft btn-sm" onclick="backHome()">← Chọn truyện khác</button>
+        <span id="storyBadge" class="pill" style="color:#fff"></span>
+      </div>
+      <h2 id="storyTitle" style="margin:12px 0 4px;font-family:'Lexend',sans-serif;color:var(--navy)"></h2>
+      <p id="storySub" style="margin:0;color:var(--muted);font-weight:700"></p>
+
+      <div class="step-tabs">
+        <button class="stab on" data-t="video" onclick="switchTab('video')">1. 🎬 Xem Truyện</button>
+        <button class="stab" data-t="cards" onclick="switchTab('cards')">2. 🃏 Flashcards (1 trang)</button>
+        <button class="stab" data-t="worm" onclick="switchTab('worm')">3. 🐛 Worm Hunt</button>
+        <button class="stab" data-t="house" onclick="switchTab('house')">4. 🔦 Mystery House</button>
+        <button class="stab" data-t="wheel" onclick="switchTab('wheel')">5. 🎡 Vòng Quay</button>
+      </div>
+
+      <div id="tabBody"></div>
+    </div>
+  </div>
+</div>
+
+<script src="/baitap/word-pics.js?v=2"></script>
+<script src="/storytime/data.js"></script>
+<script>
+const REWARD_KEY = "storytime_rewards_v1";
+function loadRewards(){ try{ return JSON.parse(localStorage.getItem(REWARD_KEY)||"[]"); }catch(_){ return []; } }
+function saveRewards(r){ try{ localStorage.setItem(REWARD_KEY, JSON.stringify(r)); }catch(_){} }
+
+let curStory = null;
+let curTab = "video";
+let curWords = [];
+let flippedMap = {};
+let gameLoopId = null;
+
+function esc(s){ return String(s||"").replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+
+function getPicHtml(item){
+  const url = window.WORD_PICS && window.WORD_PICS[item.pic];
+  if (url) return `<img src="${url}" alt="${esc(item.en)}" loading="lazy" onerror="this.outerHTML='<span class=em>${item.em||'📖'}</span>'">`;
+  return `<span class="em">${item.em || "📖"}</span>`;
+}
+
+function speakEn(text){
+  if (!("speechSynthesis" in window)) return;
+  try{
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US";
+    u.rate = 0.88;
+    window.speechSynthesis.speak(u);
+  }catch(_){}
+}
+
+function playTone(freq, dur=0.14, type="sine"){
+  try{
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.type = type; o.frequency.value = freq;
+    g.gain.setValueAtTime(0.08, ctx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + dur);
+    o.connect(g); g.connect(ctx.destination);
+    o.start(); o.stop(ctx.currentTime + dur + 0.02);
+  }catch(_){}
+}
+
+function renderSection(title, items){
+  return `
+    <div class="sec-head"><h2>${title}</h2></div>
+    <div class="sgrid">
+      ${items.map(s => `
+        <div class="scard" onclick="openStory('${s.id}')">
+          <div class="sthumb">
+            <img src="https://i.ytimg.com/vi/${s.yt}/hqdefault.jpg" alt="${esc(s.title)}" loading="lazy">
+            <span class="sbadge" style="background:${s.color}">${esc(s.badge)}</span>
+          </div>
+          <div class="sbody">
+            <div style="font-family:'Lexend',sans-serif;font-weight:800;font-size:15.5px;color:var(--navy)">${s.icon} ${esc(s.title)}</div>
+            <div style="font-size:12.5px;color:var(--muted);font-weight:600">${esc(s.sub)}</div>
+            <div style="margin-top:auto;padding-top:6px;font-size:12px;font-weight:800;color:${s.color}">10 từ vựng • 2 Games • Vòng quay →</div>
+          </div>
+        </div>`).join("")}
+    </div>`;
+}
+
+function renderHome(){
+  document.getElementById("rewardCount").textContent = loadRewards().length;
+  const D = window.STORYTIME_DATA;
+  document.getElementById("homeView").innerHTML =
+    renderSection("👶 Theo Độ Tuổi (Watch By Age)", D.age) +
+    renderSection("🎨 Theo Chủ Đề (Themes)", D.themes) +
+    renderSection("⭐ Đang Được Ưa Chuộng (Favorites)", D.favorites);
+}
+
+function findStory(id){
+  const D = window.STORYTIME_DATA;
+  return [...D.age, ...D.themes, ...D.favorites].find(x => x.id === id);
+}
+
+function stopGames(){
+  if (gameLoopId){ cancelAnimationFrame(gameLoopId); gameLoopId = null; }
+}
+
+function openStory(id){
+  stopGames();
+  curStory = findStory(id);
+  if (!curStory) return;
+  curWords = [...curStory.words];
+  flippedMap = {};
+  curTab = "video";
+  document.getElementById("homeView").style.display = "none";
+  document.getElementById("storyView").style.display = "block";
+  document.getElementById("storyTitle").textContent = curStory.icon + " " + curStory.title;
+  document.getElementById("storySub").textContent = curStory.sub;
+  const sb = document.getElementById("storyBadge");
+  sb.textContent = curStory.badge;
+  sb.style.background = curStory.color;
+  switchTab("video");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function backHome(){
+  stopGames();
+  document.getElementById("storyView").style.display = "none";
+  document.getElementById("homeView").style.display = "block";
+  renderHome();
+}
+
+function switchTab(t){
+  stopGames();
+  curTab = t;
+  document.querySelectorAll(".stab").forEach(b => b.classList.toggle("on", b.dataset.t === t));
+  const el = document.getElementById("tabBody");
+  if (t === "video") renderVideo(el);
+  else if (t === "cards") renderGridCards(el);
+  else if (t === "worm") renderWormHunt(el);
+  else if (t === "house") renderMysteryHouse(el);
+  else if (t === "wheel") renderWheel(el);
+}
+
+/* 1. Video */
+function renderVideo(el){
+  const embedSrc = curStory.list
+    ? `https://www.youtube.com/embed/${curStory.yt}?list=${curStory.list}&rel=0`
+    : `https://www.youtube.com/embed/${curStory.yt}?rel=0`;
+  const ytLink = curStory.list
+    ? `https://www.youtube.com/playlist?list=${curStory.list}`
+    : `https://www.youtube.com/watch?v=${curStory.yt}`;
+  el.innerHTML = `
+    <div class="vframe"><iframe src="${embedSrc}" allowfullscreen></iframe></div>
+    <div style="display:flex;justify-content:center;gap:10px;margin-top:16px;flex-wrap:wrap">
+      <a class="btn btn-soft" target="_blank" href="${ytLink}">📺 Mở danh sách trên YouTube ↗</a>
+      <button class="btn btn-pink" onclick="switchTab('cards')">Đã xem xong → Học Flashcards 2 mặt →</button>
+    </div>`;
+}
+
+/* 2. 1-Page Grid Flashcards (Front: Image, Back: English + Vietnamese) */
+function renderGridCards(el){
+  el.innerHTML = `
+    <div class="fc-toolbar">
+      <div>
+        <b style="font-size:15px;color:var(--navy)">Học ${curWords.length} từ vựng trong truyện</b>
+        <span style="font-size:13px;color:var(--muted);margin-left:8px">Nhìn hình minh họa, đoán từ rồi chạm để lật xem chữ</span>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn btn-soft btn-sm" onclick="flipAll(true)">Lật tất cả</button>
+        <button class="btn btn-soft btn-sm" onclick="flipAll(false)">Úp tất cả</button>
+        <button class="btn btn-sky btn-sm" onclick="shuffleGrid()">🔀 Trộn thẻ</button>
+        <button class="btn btn-mint btn-sm" onclick="switchTab('worm')">Chơi Game nhớ từ →</button>
+      </div>
+    </div>
+    <div class="fc-grid">
+      ${curWords.map((w, i) => `
+        <div class="fc-tile" onclick="toggleTile(${i})">
+          <div class="fc-tile-inner ${flippedMap[i]?'flipped':''}" id="tile_${i}">
+            <div class="fc-face fc-front">
+              ${getPicHtml(w)}
+              <button class="fc-listen" onclick="event.stopPropagation();speakEn('${esc(w.en).replace(/'/g,"\\'")}')">🔊 Nghe</button>
+              <div class="fc-hint">Chạm để lật</div>
+            </div>
+            <div class="fc-face fc-back">
+              <div style="font-family:'Lexend',sans-serif;font-size:22px;font-weight:800;color:var(--navy)">${esc(w.en)}</div>
+              <div style="font-size:15px;font-weight:800;color:#db2777;margin:4px 0 10px">${esc(w.vi)}</div>
+              <button class="fc-listen" onclick="event.stopPropagation();speakEn('${esc(w.en).replace(/'/g,"\\'")}')">🔊 Nghe lại</button>
+            </div>
+          </div>
+        </div>`).join("")}
+    </div>`;
+}
+
+function toggleTile(i){
+  flippedMap[i] = !flippedMap[i];
+  const el = document.getElementById("tile_" + i);
+  if (el) el.classList.toggle("flipped", !!flippedMap[i]);
+  if (flippedMap[i]) speakEn(curWords[i].en);
+}
+function flipAll(state){
+  curWords.forEach((_, i) => { flippedMap[i] = state; });
+  renderGridCards(document.getElementById("tabBody"));
+}
+function shuffleGrid(){
+  for (let i = curWords.length - 1; i > 0; i--){
+    const j = Math.floor(Math.random() * (i + 1));
+    [curWords[i], curWords[j]] = [curWords[j], curWords[i]];
+  }
+  flippedMap = {};
+  renderGridCards(document.getElementById("tabBody"));
+}
+
+/* 3. Game 1: Worm Hunt (spaced items, steady board, 10 hearts) */
+function renderWormHunt(el){
+  el.innerHTML = `
+    <div class="game-hud">
+      <div>🐛 <b>Worm Hunt:</b> Di chuột/ngón tay điều khiển giun ăn đúng hình của từ!</div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <span class="pill" id="wTarget">Tìm: ...</span>
+        <button class="btn btn-sky btn-sm" onclick="speakEn(window.__wGoal||'')">🔊 Nghe</button>
+        <span class="pill" id="wScore">⭐ 0 / 10</span>
+        <span class="pill" id="wLives">❤️ 10</span>
+      </div>
+    </div>
+    <div class="gcanvas-wrap">
+      <canvas id="wormCanvas" class="gcanvas" width="840" height="440"></canvas>
+    </div>`;
+
+  const cv = document.getElementById("wormCanvas");
+  const ctx = cv.getContext("2d");
+  const words = [...curWords];
+  let score = 0, lives = 10, goalIdx = 0;
+  let pointer = { x: 420, y: 220 };
+  const segs = Array.from({length: 12}, (_, i) => ({ x: 420 - i*10, y: 220 }));
+
+  // Preload images for canvas
+  const imgCache = {};
+  words.forEach(w => {
+    const url = window.WORD_PICS && window.WORD_PICS[w.pic];
+    if (url){ const im = new Image(); im.src = url; imgCache[w.en] = im; }
+  });
+
+  // Place items far apart, never re-scramble whole board on eat
+  let foods = [];
+  function placeItem(w){
+    let x = 80, y = 80;
+    for (let tries = 0; tries < 30; tries++){
+      const tx = 65 + Math.random() * (cv.width - 130);
+      const ty = 65 + Math.random() * (cv.height - 130);
+      const ok = foods.every(f => Math.hypot(f.x - tx, f.y - ty) > 95) && Math.hypot(segs[0].x - tx, segs[0].y - ty) > 110;
+      if (ok){ x = tx; y = ty; break; }
+    }
+    return { w, x, y, r: 26, cool: 0 };
+  }
+  words.forEach(w => foods.push(placeItem(w)));
+
+  function updateHud(){
+    const gw = words[goalIdx % words.length];
+    window.__wGoal = gw.en;
+    document.getElementById("wTarget").textContent = "Tìm: " + gw.en + " " + gw.em;
+    document.getElementById("wScore").textContent = `⭐ ${score} / 10`;
+    document.getElementById("wLives").textContent = `❤️ ${lives}`;
+    speakEn(gw.en);
+  }
+  updateHud();
+
+  function setPtr(clientX, clientY){
+    const r = cv.getBoundingClientRect();
+    pointer.x = (clientX - r.left) * (cv.width / r.width);
+    pointer.y = (clientY - r.top) * (cv.height / r.height);
+  }
+  cv.addEventListener("mousemove", e => setPtr(e.clientX, e.clientY));
+  cv.addEventListener("touchmove", e => { e.preventDefault(); if (e.touches[0]) setPtr(e.touches[0].clientX, e.touches[0].clientY); }, {passive:false});
+
+  function step(){
+    // Move head smoothly (kid-friendly pace)
+    const head = segs[0];
+    const dx = pointer.x - head.x, dy = pointer.y - head.y;
+    const dist = Math.hypot(dx, dy);
+    if (dist > 4){
+      const spd = Math.min(2.8, dist * 0.08);
+      head.x += (dx / dist) * spd;
+      head.y += (dy / dist) * spd;
+    }
+    for (let i = 1; i < segs.length; i++){
+      const prev = segs[i-1], cur = segs[i];
+      const vx = prev.x - cur.x, vy = prev.y - cur.y;
+      const d = Math.hypot(vx, vy) || 1;
+      if (d > 11){ cur.x = prev.x - (vx/d)*11; cur.y = prev.y - (vy/d)*11; }
+    }
+
+    // Check eat (direct touch only, no auto-magnet!)
+    const gw = words[goalIdx % words.length];
+    for (let i = 0; i < foods.length; i++){
+      const f = foods[i];
+      if (f.cool > 0){ f.cool--; continue; }
+      if (Math.hypot(head.x - f.x, head.y - f.y) < f.r + 12){
+        if (f.w.en === gw.en){
+          playTone(660, 0.16);
+          score++;
+          segs.push({...segs[segs.length-1]}, {...segs[segs.length-1]});
+          foods[i] = placeItem(f.w);
+          goalIdx++;
+          if (score >= 10){
+            playTone(880, 0.3);
+            draw();
+            setTimeout(() => {
+              if (confirm("🎉 Xuất sắc! Bé đã đạt 10/10 điểm Worm Hunt! Bấm OK để qua Game Mystery House hoặc Vòng Quay!")) switchTab("house");
+            }, 150);
+            return;
+          }
+          updateHud();
+        } else {
+          playTone(220, 0.18, "triangle");
+          lives--;
+          f.cool = 55;
+          document.getElementById("wLives").textContent = `❤️ ${lives}`;
+          if (lives <= 0){
+            alert("Hết lượt rồi! Chơi lại từ đầu nhé bé ơi!");
+            switchTab("worm");
+            return;
+          }
+        }
+      }
+    }
+    draw();
+    gameLoopId = requestAnimationFrame(step);
+  }
+
+  function draw(){
+    ctx.fillStyle = "#ecfeff";
+    ctx.fillRect(0, 0, cv.width, cv.height);
+    // Soft dots grid
+    ctx.fillStyle = "#bae6fd";
+    for (let gx = 40; gx < cv.width; gx += 60){
+      for (let gy = 40; gy < cv.height; gy += 60){
+        ctx.beginPath(); ctx.arc(gx, gy, 3, 0, Math.PI*2); ctx.fill();
+      }
+    }
+    // Foods
+    for (const f of foods){
+      ctx.fillStyle = f.cool > 0 ? "#fee2e2" : "#ffffff";
+      ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, Math.PI*2); ctx.fill();
+      ctx.strokeStyle = "#94a3b8"; ctx.lineWidth = 2; ctx.stroke();
+      const im = imgCache[f.w.en];
+      if (im && im.complete && im.naturalWidth > 0){
+        ctx.drawImage(im, f.x - 18, f.y - 20, 36, 36);
+      } else {
+        ctx.font = "26px sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        ctx.fillText(f.w.em, f.x, f.y - 2);
+      }
+      ctx.font = "bold 11px Nunito, sans-serif"; ctx.fillStyle = "#1e293b"; ctx.textAlign = "center";
+      ctx.fillText(f.w.en, f.x, f.y + f.r + 12);
+    }
+    // Worm body
+    for (let i = segs.length - 1; i >= 0; i--){
+      const s = segs[i];
+      ctx.fillStyle = i === 0 ? "#10b981" : (i % 2 === 0 ? "#34d399" : "#6ee7b7");
+      ctx.beginPath(); ctx.arc(s.x, s.y, i===0?16:12, 0, Math.PI*2); ctx.fill();
+      ctx.strokeStyle = "#047857"; ctx.lineWidth = 2; ctx.stroke();
+    }
+    // Eyes
+    const h = segs[0];
+    ctx.fillStyle = "#fff";
+    ctx.beginPath(); ctx.arc(h.x-5, h.y-4, 4, 0, Math.PI*2); ctx.arc(h.x+5, h.y-4, 4, 0, Math.PI*2); ctx.fill();
+    ctx.fillStyle = "#0f172a";
+    ctx.beginPath(); ctx.arc(h.x-5, h.y-4, 2, 0, Math.PI*2); ctx.arc(h.x+5, h.y-4, 2, 0, Math.PI*2); ctx.fill();
+  }
+  gameLoopId = requestAnimationFrame(step);
+}
+
+/* 4. Game 2: Mystery House (Flashlight hidden picture hunt) */
+function renderMysteryHouse(el){
+  el.innerHTML = `
+    <div class="game-hud">
+      <div>🔦 <b>Mystery House:</b> Rọi đèn pin quanh căn phòng tối và bấm vào hình đúng!</div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <span class="pill" id="hTarget">Tìm: ...</span>
+        <button class="btn btn-sky btn-sm" onclick="speakEn(window.__hGoal||'')">🔊 Nghe</button>
+        <span class="pill" id="hScore">⭐ 0 / 10</span>
+        <span class="pill" id="hLives">❤️ 10</span>
+      </div>
+    </div>
+    <div class="gcanvas-wrap" style="background:#0f172a">
+      <canvas id="houseCanvas" class="gcanvas" width="840" height="440"></canvas>
+    </div>`;
+
+  const cv = document.getElementById("houseCanvas");
+  const ctx = cv.getContext("2d");
+  const words = [...curWords];
+  let score = 0, lives = 10, goalIdx = 0;
+  let spot = { x: 420, y: 220 };
+
+  const imgCache = {};
+  words.forEach(w => {
+    const url = window.WORD_PICS && window.WORD_PICS[w.pic];
+    if (url){ const im = new Image(); im.src = url; imgCache[w.en] = im; }
+  });
+
+  // Arrange 10 items in 2 rows of 5 cozy house spots
+  const spots = words.map((w, idx) => ({
+    w,
+    x: 95 + (idx % 5) * 162,
+    y: idx < 5 ? 125 : 315,
+    r: 36
+  }));
+
+  function updateHud(){
+    const gw = words[goalIdx % words.length];
+    window.__hGoal = gw.en;
+    document.getElementById("hTarget").textContent = "Tìm: " + gw.en + " (" + gw.vi + ")";
+    document.getElementById("hScore").textContent = `⭐ ${score} / 10`;
+    document.getElementById("hLives").textContent = `❤️ ${lives}`;
+    speakEn(gw.en);
+  }
+  updateHud();
+
+  function getPos(clientX, clientY){
+    const r = cv.getBoundingClientRect();
+    return { x: (clientX - r.left) * (cv.width / r.width), y: (clientY - r.top) * (cv.height / r.height) };
+  }
+  cv.addEventListener("mousemove", e => { spot = getPos(e.clientX, e.clientY); });
+  cv.addEventListener("touchmove", e => { e.preventDefault(); if (e.touches[0]) spot = getPos(e.touches[0].clientX, e.touches[0].clientY); }, {passive:false});
+  cv.addEventListener("click", e => {
+    const p = getPos(e.clientX, e.clientY);
+    spot = p;
+    const gw = words[goalIdx % words.length];
+    for (const s of spots){
+      if (Math.hypot(p.x - s.x, p.y - s.y) <= s.r + 10){
+        if (s.w.en === gw.en){
+          playTone(720, 0.18);
+          score++;
+          goalIdx++;
+          if (score >= 10){
+            playTone(880, 0.35);
+            setTimeout(() => {
+              if (confirm("🎉 Bé giỏi quá! Đã giải mã xong Mystery House 10/10! Bấm OK để tới Vòng Quay May Mắn nhận thưởng!")) switchTab("wheel");
+            }, 150);
+            return;
+          }
+          updateHud();
+        } else {
+          playTone(210, 0.18, "triangle");
+          lives--;
+          document.getElementById("hLives").textContent = `❤️ ${lives}`;
+          if (lives <= 0){
+            alert("Hết lượt rồi! Mình cùng soi đèn lại nhé!");
+            switchTab("house");
+          }
+        }
+        break;
+      }
+    }
+  });
+
+  function drawHouse(){
+    // Cozy warm room underneath
+    ctx.fillStyle = "#fef3c7";
+    ctx.fillRect(0, 0, cv.width, cv.height);
+    ctx.fillStyle = "#fde68a";
+    ctx.fillRect(0, 220, cv.width, 10);
+    // Items
+    for (const s of spots){
+      ctx.fillStyle = "#fff";
+      ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI*2); ctx.fill();
+      ctx.strokeStyle = "#f59e0b"; ctx.lineWidth = 3; ctx.stroke();
+      const im = imgCache[s.w.en];
+      if (im && im.complete && im.naturalWidth > 0){
+        ctx.drawImage(im, s.x - 24, s.y - 24, 48, 48);
+      } else {
+        ctx.font = "34px sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        ctx.fillText(s.w.em, s.x, s.y);
+      }
+    }
+    // Darkness overlay with radial flashlight hole
+    const grad = ctx.createRadialGradient(spot.x, spot.y, 28, spot.x, spot.y, 92);
+    grad.addColorStop(0, "rgba(15,23,42,0)");
+    grad.addColorStop(0.75, "rgba(15,23,42,0.55)");
+    grad.addColorStop(1, "rgba(15,23,42,0.97)");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, cv.width, cv.height);
+    gameLoopId = requestAnimationFrame(drawHouse);
+  }
+  gameLoopId = requestAnimationFrame(drawHouse);
+}
+
+/* 5. Lucky Wheel (exact 6 prizes requested) */
+const PRIZES = [
+  { label: "1 sticker", color: "#ec4899", icon: "🌟" },
+  { label: "2 stickers", color: "#8b5cf6", icon: "✨" },
+  { label: "1 candy", color: "#f59e0b", icon: "🍬" },
+  { label: "2 candies", color: "#10b981", icon: "🍭" },
+  { label: "10 minute phone time", color: "#0ea5e9", icon: "📱" },
+  { label: "15 minute phone time", color: "#ef4444", icon: "🎁" }
+];
+let wheelAngle = 0;
+let spinning = false;
+
+function renderWheel(el){
+  const hist = loadRewards();
+  el.innerHTML = `
+    <div class="wheel-wrap">
+      <h3 style="margin:0;font-family:'Lexend',sans-serif;color:var(--navy)">🎡 Vòng Quay May Mắn Sau Khi Đọc Xong Truyện!</h3>
+      <div class="wheel-stage">
+        <div class="wheel-ptr">🔻</div>
+        <canvas id="wheelCanvas" width="330" height="330" style="width:100%;height:100%"></canvas>
+      </div>
+      <button id="spinBtn" class="btn btn-pink" style="font-size:17px;padding:12px 28px" onclick="spinWheel()">🎲 QUAY NGAY!</button>
+      <div id="wheelRes" style="font-family:'Lexend',sans-serif;font-size:20px;color:#db2777;min-height:30px"></div>
+      <div style="width:100%;max-width:560px;background:#f8fafc;border:2px solid #e2e8f0;border-radius:18px;padding:14px;text-align:left">
+        <b>🏆 Phần thưởng bé đã quay được (${hist.length}):</b>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">
+          ${hist.length ? hist.slice(0, 12).map(h => `<span class="pill" style="font-size:12px">${h.icon} ${esc(h.label)} (${esc(h.date)})</span>`).join("") : `<span style="font-size:13px;color:var(--muted)">Chưa có lượt quay nào. Hãy bấm QUAY NGAY!</span>`}
+        </div>
+      </div>
+    </div>`;
+  drawWheel();
+}
+
+function drawWheel(){
+  const cv = document.getElementById("wheelCanvas");
+  if (!cv) return;
+  const ctx = cv.getContext("2d");
+  const cx = 165, cy = 165, r = 152;
+  const arc = (Math.PI * 2) / PRIZES.length;
+  ctx.clearRect(0, 0, 330, 330);
+
+  PRIZES.forEach((p, i) => {
+    const a0 = wheelAngle + i * arc;
+    const a1 = a0 + arc;
+    ctx.beginPath();
+    ctx.moveTo(cx, cy);
+    ctx.arc(cx, cy, r, a0, a1);
+    ctx.closePath();
+    ctx.fillStyle = p.color;
+    ctx.fill();
+    ctx.strokeStyle = "#fff";
+    ctx.lineWidth = 3;
+    ctx.stroke();
+
+    ctx.save();
+    ctx.translate(cx, cy);
+    ctx.rotate(a0 + arc / 2);
+    ctx.fillStyle = "#fff";
+    ctx.font = "bold 12px Nunito, sans-serif";
+    ctx.textAlign = "right";
+    ctx.fillText(p.icon + " " + p.label, r - 12, 4);
+    ctx.restore();
+  });
+
+  ctx.beginPath();
+  ctx.arc(cx, cy, 24, 0, Math.PI * 2);
+  ctx.fillStyle = "#fff";
+  ctx.fill();
+  ctx.strokeStyle = "#1e1b4b";
+  ctx.lineWidth = 4;
+  ctx.stroke();
+}
+
+function spinWheel(){
+  if (spinning) return;
+  spinning = true;
+  document.getElementById("wheelRes").textContent = "Đang quay...";
+  const extra = Math.PI * 8 + Math.random() * Math.PI * 4;
+  const start = wheelAngle;
+  const dur = 3400;
+  const t0 = performance.now();
+
+  function anim(now){
+    const t = Math.min(1, (now - t0) / dur);
+    const ease = 1 - Math.pow(1 - t, 3);
+    wheelAngle = start + extra * ease;
+    drawWheel();
+    if (t < 1){
+      requestAnimationFrame(anim);
+    } else {
+      spinning = false;
+      const arc = (Math.PI * 2) / PRIZES.length;
+      // Pointer is at -Math.PI/2 (top)
+      const norm = ((-Math.PI / 2 - wheelAngle) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2);
+      const idx = Math.floor(norm / arc) % PRIZES.length;
+      const prize = PRIZES[idx];
+      playTone(880, 0.25);
+      document.getElementById("wheelRes").textContent = `🎉 Chúc mừng bé trúng: ${prize.icon} ${prize.label}!`;
+      speakEn("Congratulations! You win " + prize.label);
+      const hist = loadRewards();
+      hist.unshift({ label: prize.label, icon: prize.icon, date: new Date().toLocaleDateString("vi-VN") });
+      saveRewards(hist);
+      document.getElementById("rewardCount").textContent = hist.length;
+      setTimeout(() => { if (curTab === "wheel") renderWheel(document.getElementById("tabBody")); }, 1800);
+    }
+  }
+  requestAnimationFrame(anim);
+}
+
+renderHome();
+</script>
+<script src="/sotay.js?v=2" defer></script>
+</body>
+</html>
