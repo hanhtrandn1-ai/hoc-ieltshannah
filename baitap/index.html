@@ -1683,22 +1683,27 @@ function tabReports(){
   function rpStoreId(cls, tid){
     return 'rp_store__' + plainVi(cls||'').replace(/[^a-z0-9]+/gi,'_').replace(/^_|_$/g,'') + '__' + String(tid||'month_1').replace(/[^a-z0-9_-]+/gi,'_');
   }
+  var storeId = rpStoreId(T.rpCls, activeTestId);
+  T.rpMtCache = T.rpMtCache || {};
+  var mtNeedFetch = !(storeId in T.rpMtCache);
   var nowMs = Date.now();
-  if(!T.rpSyncAt || (nowMs - T.rpSyncAt) > 15000){
+  if(mtNeedFetch || !T.rpSyncAt || (nowMs - T.rpSyncAt) > 15000){
     T.rpSyncAt = nowMs;
     $('#tb').innerHTML = head + '<div class="loading"><div><div class="spin"></div>Đang đồng bộ bảng điểm từ hệ thống…</div></div>';
     bindTop();
-    api('t_load', T.pin).then(function(d){
+    Promise.all([
+      api('t_mtScores', T.pin, storeId, T.rpCls).catch(function(){ return []; }),
+      api('t_load', T.pin).catch(function(){ return null; })
+    ]).then(function(res){
+      T.rpMtCache[storeId] = Array.isArray(res[0]) ? res[0] : [];
+      var d = res[1];
       if(d && Array.isArray(d.assignments) && T.data) T.data.assignments = d.assignments;
-      if(T.tab === 'rep') tabReports();
-    }).catch(function(){
       if(T.tab === 'rep') tabReports();
     });
     return;
   }
 
   var srvMap = {}, srvMeta = null;
-  var storeId = rpStoreId(T.rpCls, activeTestId);
   var storeRec = ((T.data && T.data.assignments) || []).find(function(a){ return a.id === storeId; });
   if(storeRec && Array.isArray(storeRec.activities) && storeRec.activities[0]){
     var pack = storeRec.activities[0];
@@ -1709,6 +1714,20 @@ function tabReports(){
       });
     }
   }
+  (T.rpMtCache[storeId] || []).forEach(function(mr){
+    if(!mr || !mr.comment) return;
+    try{
+      var p = JSON.parse(mr.comment);
+      if(p && p.__rp){
+        if(mr.date && (!srvMeta || !srvMeta.date)) srvMeta = { title: (srvMeta&&srvMeta.title)||'', date: mr.date };
+        var prev = srvMap[mr.studentId];
+        if(!prev || (p.ts || 0) >= (prev._ts || 0)){
+          srvMap[mr.studentId] = p;
+          if(mr.studentName) srvMap[mr.studentName] = p;
+        }
+      }
+    }catch(_){}
+  });
 
   var seenIds = {}, uniqueRows = [];
   var skipIds = { ha2f07f19c0:1, h1d38920123:1, 's-kt-happy-kids-26-34':1, 's-ielts-xay-nen-sang-17':1, 's-ielts-xay-nen-sang-19':1, 's-ielts-xay-nen-sang-20':1 };
@@ -1753,7 +1772,25 @@ function tabReports(){
     var uid = row.studentId || row.name;
     var srv = srvMap[uid] || srvMap[row.name];
     var loc = savedScores[uid] || savedScores[row.name];
-    var saved = (hasDirtyDraft && loc) ? loc : (srv || loc);
+    var locTs = (savedObj && savedObj._ts) || 0;
+    var srvTs = (srv && srv._ts) || 0;
+    var saved = null;
+    if(srv && loc){
+      var preferLoc = hasDirtyDraft && locTs > srvTs;
+      var pri = preferLoc ? loc : srv, sec = preferLoc ? srv : loc;
+      var hasVal = function(x){ return x !== undefined && x !== null && x !== ''; };
+      saved = {
+        spk: hasVal(pri.spk) ? pri.spk : sec.spk,
+        lis: hasVal(pri.lis) ? pri.lis : sec.lis,
+        rea: hasVal(pri.rea) ? pri.rea : sec.rea,
+        wri: hasVal(pri.wri) ? pri.wri : sec.wri,
+        absent: pri.absent !== undefined ? pri.absent : sec.absent,
+        customCmt: pri.customCmt !== undefined ? pri.customCmt : sec.customCmt,
+        comment: (pri.comment !== undefined && pri.comment !== '') ? pri.comment : (pri.c !== undefined ? pri.c : sec.comment)
+      };
+    } else {
+      saved = (hasDirtyDraft && loc) ? loc : (srv || loc);
+    }
     if(saved){
       var cmtVal = saved.c !== undefined ? saved.c : (saved.comment !== undefined ? saved.comment : '');
       return {
@@ -2083,7 +2120,27 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
     var dVal = ($('#rpTestDate') && $('#rpTestDate').value) || ((r.tests||[]).find(function(t){ return t.id===rpTestSnap; })||{}).date || '';
     var curTitle = ((r.tests||[]).find(function(t){ return t.id===rpTestSnap; })||{}).title || 'Kiểm tra tháng';
     var storeId = 'rp_store__' + plainVi(rpClsSnap||'').replace(/[^a-z0-9]+/gi,'_').replace(/^_|_$/g,'') + '__' + String(rpTestSnap||'month_1').replace(/[^a-z0-9_-]+/gi,'_');
+    var saveTs = Date.now();
     var rowsObj = rpBuildDraft();
+    Object.keys(rowsObj).forEach(function(k){ rowsObj[k]._ts = saveTs; });
+    var mtRows = studentItems.map(function(item){
+      var rItem = rowsObj[item.id] || {};
+      var tot = rpCalcTotal(item, schema);
+      var num = (tot !== '' && !item.absent) ? Math.min(10, Math.round((Number(tot) / (schema.maxTotal || 100)) * 1000) / 100) : '';
+      var a = num === '' ? '' : Math.min(5, num);
+      var b = num === '' ? '' : Math.max(0, Math.round((num - a) * 100) / 100);
+      return {
+        studentId: item.id,
+        studentName: item.name,
+        p1: a,
+        p2: b,
+        comment: JSON.stringify({
+          __rp: 1, ts: saveTs,
+          spk: rItem.spk, lis: rItem.lis, rea: rItem.rea, wri: rItem.wri,
+          total: rItem.total, absent: rItem.absent, customCmt: rItem.customCmt, comment: rItem.comment
+        })
+      };
+    });
     var stuLv = (((T.data && T.data.students) || []).find(function(s){ return s.group === rpClsSnap && s.level; }) || {}).level;
     if(!stuLv){
       var lowC = plainVi(rpClsSnap||'').toLowerCase();
@@ -2099,9 +2156,13 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
       activities: [{ meta: { title: curTitle, date: dVal }, rows: rowsObj }]
     };
 
-    api('t_saveAssignment', T.pin, assignPayload).then(function(){
+    api('t_mtSave', T.pin, storeId, rpClsSnap, dVal || mtTodayIso(), mtRows).then(function(){
+      if(isAdmin()){
+        api('t_saveAssignment', T.pin, assignPayload).catch(function(){});
+      }
       rpSaving = false;
       T.rpSyncAt = Date.now();
+      if(T.rpMtCache) delete T.rpMtCache[storeId];
       if(T.data && Array.isArray(T.data.assignments)){
         var idx = T.data.assignments.findIndex(function(a){ return a.id === storeId; });
         var memRec = { id: storeId, level: stuLv, title: assignPayload.title, description: dVal || '', published: false, classes: [rpClsSnap], activities: assignPayload.activities };
