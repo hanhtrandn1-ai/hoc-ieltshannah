@@ -2218,6 +2218,17 @@ function shortName(n){ var p=String(n).trim().split(/\s+/); return p.length>2?p.
 
 /* ----- Choose Students (4 English Modes: Basket Catch, Duck Race, Lucky Wheel, Mystery Cards) ----- */
 function chooseStudents(){
+  if(window.openChooseStudents){
+    var all=funNames(), cls=T.stCls, called=FUN.called[cls]=FUN.called[cls]||[];
+    return window.openChooseStudents(all, cls, called, FUN, toast);
+  }
+}
+function splitGroups(){
+  if(window.openGroupMaker){
+    return window.openGroupMaker(funNames(), T.stCls, FUN, copyText, toast);
+  }
+}
+function _unusedChooseStudents(){
   var all=funNames(); if(!all.length){ toast('No active students in this class'); return; }
   var cls=T.stCls, called=FUN.called[cls]=FUN.called[cls]||[];
   var L=$('#layer'), mode=FUN.pickMode||'basket', rafId=null;
@@ -8767,6 +8778,7 @@ window.SOTAY_ALLOW = function(){
 <script src="./classroom_games.js?v=7"></script>
 <script src="./tongquan.js?v=1"></script>
 <script src="./hwmonth.js?v=2"></script>
+<script src="./choose_students.js?v=1"></script>
 <script src="./hwboost.js?v=1"></script>
 <script src="./coins.js?v=3"></script>
 <script src="./xaynen.js?v=1"></script>
