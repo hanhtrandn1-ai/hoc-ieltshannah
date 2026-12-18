@@ -1344,7 +1344,7 @@ function rpSchema(clsName){
       cols:[
         { key:'spk', label:'Vocab', max:15, min:0, step:0.5, warn:7.5 },
         { key:'lis', label:'Grammar', max:15, min:0, step:0.5, warn:7.5 },
-        { key:'rea', label:'Speaking', max:15, min:0, step:0.5, warn:7.5 },
+        { key:'rea', label:'Reading & Writing', max:15, min:0, step:0.5, warn:7.5 },
         { key:'wri', label:'Speaking (Q&A)', max:15, min:0, step:0.5, warn:7.5 }
       ]
     };
@@ -1380,7 +1380,7 @@ function rpParseSkillsFromText(text){
     var line = m[1];
     var sm = line.match(/(?:Speaking|Vocab|Listening|Band)\s*([\d\.,]+)\/[\d\.]+/i); if(sm) res.spk = Number(sm[1].replace(',','.'));
     var lm = line.match(/(?:Listening|Grammar|Pronunciation)\s*([\d\.,]+)\/[\d\.]+/i); if(lm && line.indexOf(lm[0]) !== (sm?line.indexOf(sm[0]):-1)) res.lis = Number(lm[1].replace(',','.'));
-    var rm = line.match(/(?:Reading|Speaking|Vocabulary)\s*([\d\.,]+)\/[\d\.]+/i); if(rm) res.rea = Number(rm[1].replace(',','.'));
+    var rm = line.match(/(?:Reading(?:\s*&\s*Writing)?|Speaking|Vocabulary)\s*([\d\.,]+)\/[\d\.]+/i); if(rm) res.rea = Number(rm[1].replace(',','.'));
     var wm = line.match(/(?:Writing|Speaking \(Q&A\))\s*([\d\.,]+)\/[\d\.]+/i); if(wm) res.wri = Number(wm[1].replace(',','.'));
   }
   var cm = text.match(/💬\s*Nhận xét[^:]*:\s*([^\n]+)/i);
@@ -2084,9 +2084,14 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
     var curTitle = ((r.tests||[]).find(function(t){ return t.id===rpTestSnap; })||{}).title || 'Kiểm tra tháng';
     var storeId = 'rp_store__' + plainVi(rpClsSnap||'').replace(/[^a-z0-9]+/gi,'_').replace(/^_|_$/g,'') + '__' + String(rpTestSnap||'month_1').replace(/[^a-z0-9_-]+/gi,'_');
     var rowsObj = rpBuildDraft();
+    var stuLv = (((T.data && T.data.students) || []).find(function(s){ return s.group === rpClsSnap && s.level; }) || {}).level;
+    if(!stuLv){
+      var lowC = plainVi(rpClsSnap||'').toLowerCase();
+      stuLv = /super/.test(lowC)?'superkids':/happy/.test(lowC)?'happykids':/starter/.test(lowC)?'starters':/mover/.test(lowC)?'movers':/flyer/.test(lowC)?'flyers':/xay/.test(lowC)?'xaynen':/writing/.test(lowC)?'ielts_w':'superkids';
+    }
     var assignPayload = {
       id: storeId,
-      level: '_rp_store_',
+      level: stuLv,
       title: '__RP_STORE__ ' + rpClsSnap + ' ' + rpTestSnap,
       description: dVal || '',
       draft: true,
@@ -2099,7 +2104,7 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
       T.rpSyncAt = Date.now();
       if(T.data && Array.isArray(T.data.assignments)){
         var idx = T.data.assignments.findIndex(function(a){ return a.id === storeId; });
-        var memRec = { id: storeId, level: '_rp_store_', title: assignPayload.title, description: dVal || '', published: false, classes: [rpClsSnap], activities: assignPayload.activities };
+        var memRec = { id: storeId, level: stuLv, title: assignPayload.title, description: dVal || '', published: false, classes: [rpClsSnap], activities: assignPayload.activities };
         if(idx >= 0) T.data.assignments[idx] = memRec;
         else T.data.assignments.push(memRec);
       }
