@@ -2208,8 +2208,10 @@ function rpBindEvents(r, studentItems, storageKey, uniqueRows, schema){
 /* ================= Đua vịt gọi khảo bài + Chia nhóm ngẫu nhiên (tab 👧 Học viên) ================= */
 var FUN={called:{}};
 function funNames(){
-  var hit=(T.stCache||{})[T.stCls]; if(!hit) return [];
-  return hit.list.filter(function(s){ return s.active; }).map(function(s){ return s.name; });
+  var hit=(T.stCache||{})[T.stCls];
+  if(hit && hit.list && hit.list.length) return hit.list.filter(function(s){ return s.active; }).map(function(s){ return s.name; });
+  if(window.D && D.data && D.data.students) return D.data.students.filter(function(s){ return s.active && s.note===T.stCls; }).map(function(s){ return s.name; });
+  return [];
 }
 function funShuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
 function shortName(n){ var p=String(n).trim().split(/\s+/); return p.length>2?p.slice(-2).join(' '):n; }
@@ -6160,8 +6162,9 @@ function tabStudents(){
     $$('[data-stm]').forEach(function(b){ b.onclick=function(){ T.stMon=b.dataset.stm; tabStudents(); }; });
   };
   if(mGroups.length && T.stMon!=='list'){
-    $('#tb').innerHTML=head+(lv==='ielts_wt1'?'<div id="wt1HwBar"></div>':'')+'<div id="hmBox"></div>';
+    $('#tb').innerHTML=head+'<div class="funbtns" style="margin:6px 0 10px"><button class="btn soft" id="fchoose">🎯 Choose Students</button><button class="btn soft" id="fgrp">👥 Group Maker</button></div>'+(lv==='ielts_wt1'?'<div id="wt1HwBar"></div>':'')+'<div id="hmBox"></div>';
     bindTop();
+    $('#fchoose').onclick=chooseStudents; $('#fgrp').onclick=splitGroups;
     if(lv==='ielts_wt1' && $('#wt1HwBar')) renderWT1HwScoresBar($('#wt1HwBar'));
     HM.renderTeacherMonth($('#hmBox'), key, lv, T.stMon);
     return;
