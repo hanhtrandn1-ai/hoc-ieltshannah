@@ -8226,12 +8226,77 @@ function wt1GradeEn2Vi(ans, item){
 function wt1NormEn(str){
   return String(str||'').toLowerCase()
     .replace(/[’‘]/g,"'").replace(/[“”]/g,'"')
-    .replace(/[^a-z0-9%$'.\-\s]/g,' ')
+    .replace(/(\d)\.(\d)/g,'$1__DEC__$2')
+    .replace(/[^a-z0-9%$'\-\s]/g,' ')
+    .replace(/__DEC__/g,'.')
     .replace(/\s+/g,' ').trim();
 }
 function wt1Tokens(str){
   var n = wt1NormEn(str);
   return n ? n.split(' ') : [];
+}
+function wt1Canonical(str){
+  var s = ' ' + wt1NormEn(str) + ' ';
+  var rules = [
+    [/\b(the )?(united states of america|united states|u\.?s\.?a\.?|u\.?s\.?|america)\b/g, ' __us__ '],
+    [/\b(the )?(united kingdom|great britain|britain|u\.?k\.?)\b/g, ' __uk__ '],
+    [/\bper cent\b/g, ' percent '],
+    [/\b(gives|provides|offers|presents) information (on|about)\b/g, ' __shows__ '],
+    [/\b(illustrates|depicts|presents|compares|indicates|demonstrates|shows|outlines)\b/g, ' __shows__ '],
+    [/\b(bar|line) (chart|graph)s?\b/g, ' $1 chart '],
+    [/\b(the )?(sales of computers|computer sales)\b/g, ' computer sales '],
+    [/\b(different patterns of household spending|household spending patterns|household expenditure|patterns of household spending|how households spent)\b/g, ' household spending '],
+    [/\b(the )?(percentage|proportion|rate|share) of\b/g, ' __pct__ '],
+    [/\b(the )?(number|figure|figures) (of|for)\b/g, ' __num__ '],
+    [/\b(the )?(amount|quantity) of\b/g, ' __amt__ '],
+    [/\b(how many)\b/g, ' __num__ '],
+    [/\b(how much)\b/g, ' __amt__ '],
+    [/\b(between)\s+(\d{4})\s+(and)\s+(\d{4})\b/g, ' __span__ $2 $4 '],
+    [/\b(from)\s+(\d{4})\s+(to)\s+(\d{4})\b/g, ' __span__ $2 $4 '],
+    [/\b(in terms of|regarding|concerning|with respect to)\b/g, ' __about__ '],
+    [/\b(rose|increased|grew|climbed|went up|surged|soared)\b/g, ' __rose__ '],
+    [/\b(fell|decreased|dropped|declined|went down|plummeted|dipped)\b/g, ' __fell__ '],
+    [/\b(sharply|dramatically|significantly|rapidly|steeply|considerably)\b/g, ' __sharply__ '],
+    [/\b(slightly|modestly|gradually|slowly|steadily)\b/g, ' __slightly__ '],
+    [/\b(remained stable|stayed constant|remained unchanged|stayed steady|remained steady)\b/g, ' __stable__ '],
+    [/\b(peaked at|reached a peak of|hit a high of)\b/g, ' __peak__ '],
+    [/\b(whereas|while)\b/g, ' __while__ '],
+    [/\b(annually|per year|each year|every year)\b/g, ' __yearly__ ']
+  ];
+  rules.forEach(function(r){ s = s.replace(r[0], r[1]); });
+  return s.replace(/\s+/g,' ').trim();
+}
+function wt1HasGrammarGlitch(ans){
+  var s = wt1NormEn(ans);
+  if(/\bthere (was|were|is|are) a (sharply|dramatically|significantly|rapidly|slightly|gradually|slowly)\b/.test(s)) return 'Sau "a/an" cần tính từ (sharp/slight), không dùng trạng từ (-ly).';
+  if(/\b(was|were|is|are) (increase|decrease|rise|fall|drop|grow|decline)\b/.test(s)) return 'Động từ xu hướng không chia bị động với be + V nguyên mẫu.';
+  if(/\bthe number of\b[^.]{0,30}\bare\b/.test(s)) return '"The number of + N nhiều" chia động từ số ít.';
+  return '';
+}
+function wt1SemanticCheck(ans, bestCand){
+  var glitch = wt1HasGrammarGlitch(ans);
+  if(glitch) return { ok:false, glitch:glitch };
+  var usrCan = wt1Canonical(ans), tgtCan = wt1Canonical(bestCand);
+  if(usrCan === tgtCan) return { ok:true };
+  var stop = { the:1, a:1, an:1, of:1, in:1, on:1, at:1, to:1, for:1, and:1, that:1, which:1, who:1, '__about__':1 };
+  var numsT = (tgtCan.match(/\b\d+(?:\.\d+)?%?/g) || []);
+  for(var ni=0; ni<numsT.length; ni++){
+    if(usrCan.indexOf(numsT[ni]) < 0) return { ok:false };
+  }
+  var places = ['__us__','__uk__','new zealand','china','japan','vietnam','australia','canada','europe','france','germany'];
+  for(var pi=0; pi<places.length; pi++){
+    if(tgtCan.indexOf(places[pi]) >= 0 && usrCan.indexOf(places[pi]) < 0) return { ok:false };
+  }
+  var tToks = tgtCan.split(' ').filter(function(w){ return w && !stop[w]; });
+  var uToks = usrCan.split(' ').filter(function(w){ return w && !stop[w]; });
+  if(!tToks.length || uToks.length < Math.max(3, Math.floor(tToks.length * 0.55))) return { ok:false };
+  var uSet = {}; uToks.forEach(function(w){ uSet[w] = (uSet[w]||0) + 1; });
+  var hit = 0;
+  tToks.forEach(function(w){ if(uSet[w] > 0){ hit++; uSet[w]--; } });
+  var recall = hit / tToks.length;
+  var precision = hit / Math.max(uToks.length, 1);
+  if(recall >= 0.78 && precision >= 0.65) return { ok:true };
+  return { ok:false };
 }
 function wt1MaskWord(w, level){
   var clean = w.replace(/[^a-zA-Z0-9]/g,'');
@@ -8257,6 +8322,16 @@ function wt1DiffVi2En(ans, item, attempt){
     var sc = hit / Math.max(ct.length, at.length, 1);
     if(sc > bestScore){ bestScore = sc; bestCand = cand; }
   });
+  for(var scIdx=0; scIdx<candidates.length; scIdx++){
+    var sem = wt1SemanticCheck(ans, candidates[scIdx]);
+    if(sem.ok){
+      return {
+        ok:true,
+        html:'<span class="wt1-okw">'+esc(ans)+'</span>',
+        hints:['✅ <b>Đạt yêu cầu!</b> Câu của bạn đúng đại ý, từ vựng &amp; ngữ pháp Task 1.']
+      };
+    }
+  }
   var tgt = wt1Tokens(bestCand), usr = wt1Tokens(ans);
   var tgtSet = {}; tgt.forEach(function(t){ tgtSet[t] = (tgtSet[t]||0)+1; });
   var usrSet = {}; usr.forEach(function(t){ usrSet[t] = (usrSet[t]||0)+1; });
@@ -8277,6 +8352,8 @@ function wt1DiffVi2En(ans, item, attempt){
     return { ok:true, html:htmlParts.join(' '), hints:[] };
   }
   var hints = [];
+  var glitchInfo = wt1HasGrammarGlitch(ans);
+  if(glitchInfo) hints.push('⚠️ <b>Lỗi ngữ pháp:</b> ' + esc(glitchInfo));
   if(item.hint) hints.push('💡 <b>Gợi ý cấu trúc/từ vựng:</b> ' + esc(item.hint));
   var tagMsg = {
     tense: '⏰ Kiểm tra lại <b>thì động từ</b> (quá khứ đơn, quá khứ hoàn thành với "by + năm", hiện tại đơn cho quy trình, hay cấu trúc dự đoán tương lai).',
