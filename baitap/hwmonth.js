@@ -136,7 +136,9 @@ HM.renderTeacherMonth = function(box, cls, lv, key){
   var d=D.data;
   var groups=HM.classGroups(d.assignments, cls, lv), g=HM.pick(groups, key);
   if(!g){ box.innerHTML='<div class="card empty"><div class="e">📭</div>Lớp này chưa được giao bài nào.</div>'; return; }
-  var studs=d.students.filter(function(s){ return s.active && s.note===cls; }).sort(function(a,b){ return a.name.localeCompare(b.name,'vi'); });
+  var studsAll=d.students.filter(function(s){ return s.active && s.note===cls; });
+  var studsLv=lv ? studsAll.filter(function(s){ return s.level===lv || (s.levels && s.levels.indexOf(lv)>=0); }) : studsAll;
+  var studsRaw=(studsLv.length ? studsLv : studsAll).sort(function(a,b){ return a.name.localeCompare(b.name,'vi'); });
   var sub={}; d.submissions.forEach(function(x){ sub[x.assignmentId+'|'+x.studentId]=x; });
   var extDone=d.extDone||{};
   function cellOf(a,s){
@@ -146,14 +148,21 @@ HM.renderTeacherMonth = function(box, cls, lv, key){
     return {x:x, v:sc==null?finalScore(x):sc, done:done, total:total, full:done>=total, any:!!x||e>0};
   }
   var cols=g.items, t=HM.target(g);
-  var rows=studs.map(function(s){
+  var rowsAll=studsRaw.map(function(s){
     var cells=cols.map(function(a){ return cellOf(a,s); });
     var seen={}, done=0;
     cells.forEach(function(c,i){ if(!c.full) return; var k=g.subs[i]||'#'+i; if(!seen[k]){ seen[k]=1; done++; } });
     var sc=cells.filter(function(c){ return c.v!=null; });
     var avg=sc.length?Math.round(sc.reduce(function(p,c){ return p+c.v; },0)/sc.length*10)/10:null;
     return {s:s, cells:cells, done:done, avg:avg};
-  }).sort(function(a,b){ return b.done-a.done || (b.avg||0)-(a.avg||0); });
+  });
+  var byNm={};
+  rowsAll.forEach(function(r){
+    var nk=String(r.s.name||'').trim().toLowerCase().replace(/\s+/g,' ');
+    var prev=byNm[nk];
+    if(!prev || r.done>prev.done || (r.done===prev.done && (r.avg||-1)>(prev.avg||-1))) byNm[nk]=r;
+  });
+  var rows=Object.keys(byNm).map(function(k){ return byNm[k]; }).sort(function(a,b){ return b.done-a.done || (b.avg||0)-(a.avg||0) || a.s.name.localeCompare(b.s.name,'vi'); });
   var pass=rows.filter(function(r){ return r.done>=Math.min(5,t); }).length;
   var full=rows.reduce(function(p,r){ return p+r.done; },0);
   function color(c){ if(!c.any) return ''; if(!c.full) return 'background:#FFF3D6;color:#8A5B00';
