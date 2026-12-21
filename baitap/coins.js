@@ -17,7 +17,7 @@
   /* 👉 Dán "URL ứng dụng web" của Apps Script Xu đổi sticker vào đây (…/exec) */
   var COIN_API = 'https://script.google.com/macros/s/AKfycbwxmXE7xV32x2bjqfKBRv3aALSRfVQJf1OBFqow2V8RDrq6I5qBlZvNjrbBHQcb3e01/exec';
 
-  var GOAL = 100, STICKERS = 10, MAX_PER_GAME = 10;
+  var GOAL = 100, STICKERS = 10, MAX_PER_GAME = 5, MAX_PLAYS_PER_DAY = 5;
   var GAME_NAMES = {
     'hero-vs-zombies': '⚔️ Đại Chiến Từ Vựng', 'kid-explorer': '🗺️ Thám Tử Nhí', 'worm-hunt': '🐛 Giun Săn Mồi',
     'treasure-island': '🏝️ Đảo Kho Báu', 'sky-obby': '🏝️ Đảo Mây', 'mystery-house': '🔍 Nhà Bí Ẩn',
@@ -111,6 +111,63 @@
     renderWallets();
     flush();
     return true;
+  };
+
+  /* ---------------- giới hạn tối đa 5 lượt chơi/trò/ngày (bảo vệ mắt học viên) ---------------- */
+  function todayKey() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function playStoreKey(sid) { return 'hn_gplay_v1_' + sid + '_' + todayKey(); }
+  function loadPlays(sid) {
+    try { return JSON.parse(localStorage.getItem(playStoreKey(sid)) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function savePlays(sid, map) {
+    try { localStorage.setItem(playStoreKey(sid), JSON.stringify(map)); } catch (e) {}
+  }
+  function normGameId(g) {
+    return String(g || '').replace(/^.*\/games\//, '').replace(/\.html.*$/, '').toLowerCase().trim();
+  }
+  C.MAX_PLAYS = MAX_PLAYS_PER_DAY;
+  C.playCount = function (gameId) {
+    var s = stu(); if (!s || isTeacherPage()) return 0;
+    return Number(loadPlays(s.id)[normGameId(gameId)] || 0);
+  };
+  C.playsLeft = function (gameId) {
+    return Math.max(0, MAX_PLAYS_PER_DAY - C.playCount(gameId));
+  };
+  C.canPlay = function (gameId) {
+    var s = stu(); if (!s || isTeacherPage()) return true;
+    return C.playCount(gameId) < MAX_PLAYS_PER_DAY;
+  };
+  C.usePlay = function (gameId) {
+    var s = stu(); if (!s || isTeacherPage()) return 0;
+    var k = normGameId(gameId); if (!k) return 0;
+    var map = loadPlays(s.id);
+    map[k] = Number(map[k] || 0) + 1;
+    savePlays(s.id, map);
+    return map[k];
+  };
+  C.playBadgeHtml = function (gameId) {
+    if (isTeacherPage() || !stu()) return '';
+    var used = C.playCount(gameId), left = Math.max(0, MAX_PLAYS_PER_DAY - used);
+    if (left <= 0) {
+      return '<span class="chip" style="margin-top:6px;background:#fef3c7;color:#b45309;border:1px solid #fcd34d">👀 Đã đủ ' + MAX_PLAYS_PER_DAY + '/' + MAX_PLAYS_PER_DAY + ' lượt hôm nay</span>';
+    }
+    return '<span class="chip" style="margin-top:6px;background:#e0f2fe;color:#0369a1">🎮 Còn ' + left + '/' + MAX_PLAYS_PER_DAY + ' lượt hôm nay</span>';
+  };
+  C.showLimitModal = function (gameLabel) {
+    addCss();
+    var ov = document.createElement('div'); ov.className = 'coin-ov';
+    ov.innerHTML = '<div class="coin-card">' +
+      '<div style="font-size:64px;line-height:1">👀✨</div>' +
+      '<h2 style="color:#0369a1;font-size:22px">Bảo vệ đôi mắt của con!</h2>' +
+      '<p>Con đã chơi đủ tối đa <b>' + MAX_PLAYS_PER_DAY + '/' + MAX_PLAYS_PER_DAY + ' lượt</b> trò <b>' + E(gameLabel || 'này') + '</b> trong hôm nay rồi.</p>' +
+      '<p style="font-size:14px;color:#475569">Hãy nghỉ mắt một chút cho mắt thật khỏe, hoặc chuyển sang làm bài tập / trò chơi khác nhé! Ngày mai con lại chơi tiếp nha 🌟</p>' +
+      '<button type="button" id="glim-ok">Dạ con hiểu rồi! 👍</button></div>';
+    document.body.appendChild(ov);
+    ov.querySelector('#glim-ok').onclick = function () { ov.remove(); };
+    ov.onclick = function (e) { if (e.target === ov) ov.remove(); };
   };
 
   // Game trong iframe báo kết quả

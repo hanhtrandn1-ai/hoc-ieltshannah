@@ -2906,34 +2906,40 @@ function renderKidsGamesHub(box){
     var g3Title = isSk ? '🗺️ Trò 3 · Thám Tử Nhí' : '⚔️ Trò 3 · Đại Chiến Từ Vựng';
     var g3Sub = isSk ? 'Kid Explorer (4 bối cảnh)' : 'Hero vs. Cute Zombies';
     var g3File = isSk ? './games/kid-explorer.html' : './games/hero-vs-zombies.html';
-    box.innerHTML='<div class="kg-sec"><div class="kg-head"><div class="ic">🎮</div><div><b>Game ôn tập · đua xếp hạng</b><small>Nộp bài tập xong rồi chơi 6 trò thật nhanh để leo hạng đầu lớp nhé!</small></div></div>'+
+    var g3Id = isSk ? 'kid-explorer' : 'hero-vs-zombies';
+    function pB(id){ return window.COINS && COINS.playBadgeHtml ? '<br>'+COINS.playBadgeHtml(id) : ''; }
+    function pDis(id){ return (window.COINS && COINS.canPlay && !COINS.canPlay(id)); }
+    box.innerHTML='<div class="kg-sec"><div class="kg-head"><div class="ic">🎮</div><div><b>Game ôn tập · đua xếp hạng</b><small>Mỗi trò chơi được tối đa 5 lượt/ngày để bảo vệ mắt cho con nhé! 👀</small></div></div>'+
       '<div class="kg-grid">'+
         '<div class="kg-card g1"><span class="tag">🕵️ Trò 1 · Từ vựng</span><h3>Thám Tử Siêu Tốc: Ai Tìm Nhanh Nhất?</h3>'+
-          '<div class="meta">Bối cảnh: <b>'+esc(scene.name)+'</b> · '+Math.min(6,cards.length)+' từ vựng'+(g1Done?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g1Sec.toFixed(1)+' giây</span>':'')+'</div>'+
-          '<button class="btn" id="kg1">'+(g1Done?'Chơi lại Trò 1':'Bắt đầu Trò 1 →')+'</button></div>'+
+          '<div class="meta">Bối cảnh: <b>'+esc(scene.name)+'</b> · '+Math.min(6,cards.length)+' từ vựng'+(g1Done?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g1Sec.toFixed(1)+' giây</span>':'')+pB('kids-detective')+'</div>'+
+          '<button class="btn" id="kg1">'+(pDis('kids-detective')?'👀 Hết 5/5 lượt hôm nay':(g1Done?'Chơi lại Trò 1':'Bắt đầu Trò 1 →'))+'</button></div>'+
         '<div class="kg-card g2"><span class="tag">🎤 Trò 2 · Đua phát âm</span><h3>Đường Đua Phát Âm: Đọc Chuẩn Về Đích!</h3>'+
-          '<div class="meta">Đọc to <b>5 từ vựng + 5 từ blending</b> đúng bài đã học, máy chấm phát âm từng từ!'+(g2Done?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g2Sec.toFixed(1)+' giây</span>':'')+'</div>'+
-          '<button class="btn accent" id="kg2">'+(g2Done?'Chơi lại Trò 2':'Bắt đầu Trò 2 →')+'</button></div>'+
+          '<div class="meta">Đọc to <b>5 từ vựng + 5 từ blending</b> đúng bài đã học, máy chấm phát âm từng từ!'+(g2Done?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g2Sec.toFixed(1)+' giây</span>':'')+pB('kids-phonics')+'</div>'+
+          '<button class="btn accent" id="kg2">'+(pDis('kids-phonics')?'👀 Hết 5/5 lượt hôm nay':(g2Done?'Chơi lại Trò 2':'Bắt đầu Trò 2 →'))+'</button></div>'+
         '<div class="kg-card g1" style="border-color:#0ea5e9"><span class="tag">'+g3Title+'</span><h3>'+g3Sub+'</h3>'+
-          '<div class="meta">Ôn tập '+cards.length+' từ vựng buổi học hôm nay theo phong cách mới!'+(gs.g3Score!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g3Score+' điểm</span>':'')+'</div>'+
-          '<button class="btn" id="kg3">'+(gs.g3Score!=null?'Chơi lại Trò 3':'Bắt đầu Trò 3 →')+'</button></div>'+
+          '<div class="meta">Ôn tập '+cards.length+' từ vựng buổi học hôm nay theo phong cách mới!'+(gs.g3Score!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g3Score+' điểm</span>':'')+pB(g3Id)+'</div>'+
+          '<button class="btn" id="kg3">'+(pDis(g3Id)?'👀 Hết 5/5 lượt hôm nay':(gs.g3Score!=null?'Chơi lại Trò 3':'Bắt đầu Trò 3 →'))+'</button></div>'+
         '<div class="kg-card g1" style="border-color:#10b981"><span class="tag">🐛 Trò 4 · Giun Săn Mồi</span><h3>Vocabulary Worm Hunt</h3>'+
-          '<div class="meta">Điều khiển chú giun săn '+cards.length+' từ vựng buổi học thật nhanh!'+(gs.g4Sec!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g4Sec.toFixed(1)+' giây</span>':'')+'</div>'+
-          '<button class="btn" id="kg4" style="background:#10b981;border-color:#059669">'+(gs.g4Sec!=null?'Chơi lại Trò 4':'Bắt đầu Trò 4 →')+'</button></div>'+
+          '<div class="meta">Điều khiển chú giun săn '+cards.length+' từ vựng buổi học thật nhanh!'+(gs.g4Sec!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g4Sec.toFixed(1)+' giây</span>':'')+pB('worm-hunt')+'</div>'+
+          '<button class="btn" id="kg4" style="background:#10b981;border-color:#059669">'+(pDis('worm-hunt')?'👀 Hết 5/5 lượt hôm nay':(gs.g4Sec!=null?'Chơi lại Trò 4':'Bắt đầu Trò 4 →'))+'</button></div>'+
         '<div class="kg-card g1" style="border-color:#6366f1"><span class="tag">🏝️ Trò 5 · Đảo Kho Báu</span><h3>Treasure Island Hunt</h3>'+
-          '<div class="meta">Nghe từ – tìm đúng hình trên đảo và chạm để nhặt kho báu!'+(gs.g5Sec!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g5Sec.toFixed(1)+' giây</span>':'')+'</div>'+
-          '<button class="btn" id="kg5" style="background:#6366f1;border-color:#4f46e5">'+(gs.g5Sec!=null?'Chơi lại Trò 5':'Bắt đầu Trò 5 →')+'</button></div>'+
+          '<div class="meta">Nghe từ – tìm đúng hình trên đảo và chạm để nhặt kho báu!'+(gs.g5Sec!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g5Sec.toFixed(1)+' giây</span>':'')+pB('roblox-viewfinder')+'</div>'+
+          '<button class="btn" id="kg5" style="background:#6366f1;border-color:#4f46e5">'+(pDis('roblox-viewfinder')?'👀 Hết 5/5 lượt hôm nay':(gs.g5Sec!=null?'Chơi lại Trò 5':'Bắt đầu Trò 5 →'))+'</button></div>'+
         '<div class="kg-card g1" style="border-color:#f59e0b;background:linear-gradient(135deg,#fffbeb,#e0f2fe)"><span class="tag">🏝️ Trò 6 · Đảo Mây Phiêu Lưu · MỚI</span><h3>Vượt cầu trên mây 3D</h3>'+
-          '<div class="meta">Nhảy qua cầu từ vựng, leo tháp mẫu câu, ghép câu xây cầu về đích. Nhặt 💎 kim cương mua nhân vật!'+(gs.g6Stars!=null?'<br><span class="chip ok" style="margin-top:6px">'+'⭐'.repeat(gs.g6Stars)+' · '+gs.g6Sec+' giây</span>':'')+(gs.g6Coins!=null?' <span class="chip sun" style="margin-top:6px">💎 '+gs.g6Coins+' kim cương</span>':'')+'</div>'+
-          '<button class="btn" id="kg6" style="background:#f59e0b;border-color:#d97706">'+(gs.g6Stars!=null?'Chơi lại Trò 6':'Bắt đầu Trò 6 →')+'</button></div>'+
+          '<div class="meta">Nhảy qua cầu từ vựng, leo tháp mẫu câu, ghép câu xây cầu về đích. Nhặt 💎 kim cương mua nhân vật!'+(gs.g6Stars!=null?'<br><span class="chip ok" style="margin-top:6px">'+'⭐'.repeat(gs.g6Stars)+' · '+gs.g6Sec+' giây</span>':'')+(gs.g6Coins!=null?' <span class="chip sun" style="margin-top:6px">💎 '+gs.g6Coins+' kim cương</span>':'')+pB('sky-obby')+'</div>'+
+          '<button class="btn" id="kg6" style="background:#f59e0b;border-color:#d97706">'+(pDis('sky-obby')?'👀 Hết 5/5 lượt hôm nay':(gs.g6Stars!=null?'Chơi lại Trò 6':'Bắt đầu Trò 6 →'))+'</button></div>'+
         '<div class="kg-card g1" style="border-color:#7c3aed;background:linear-gradient(135deg,#f5f3ff,#fff7ed)"><span class="tag">🔍 Trò 7 · Nhà Bí Ẩn · MỚI</span><h3>Mystery House Hunt</h3>'+
-          '<div class="meta">Đi qua 4 căn phòng, tìm đồ vật theo từ vựng – âm phonics và mở khóa cửa bằng câu hỏi của buổi học!'+(gs.g7Sec!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g7Sec.toFixed(1)+' giây · còn '+gs.g7Hp+' ❤️</span>':'')+'</div>'+
-          '<button class="btn" id="kg7" style="background:#7c3aed;border-color:#6d28d9">'+(gs.g7Sec!=null?'Chơi lại Trò 7':'Bắt đầu Trò 7 →')+'</button></div>'+
+          '<div class="meta">Đi qua 4 căn phòng, tìm đồ vật theo từ vựng – âm phonics và mở khóa cửa bằng câu hỏi của buổi học!'+(gs.g7Sec!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g7Sec.toFixed(1)+' giây · còn '+gs.g7Hp+' ❤️</span>':'')+pB('mystery-house')+'</div>'+
+          '<button class="btn" id="kg7" style="background:#7c3aed;border-color:#6d28d9">'+(pDis('mystery-house')?'👀 Hết 5/5 lượt hôm nay':(gs.g7Sec!=null?'Chơi lại Trò 7':'Bắt đầu Trò 7 →'))+'</button></div>'+
         '<div class="kg-card g1" style="border-color:#ec4899;background:linear-gradient(135deg,#fdf2f8,#fef3c7)"><span class="tag">🧸 Trò 8 · Gắp Thú · MỚI</span><h3>Claw Machine Hunt</h3>'+
-          '<div class="meta">Điều khiển cần cẩu gắp đúng chú thú ôm hình ảnh từ vựng của buổi học!'+(gs.g8Sec!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g8Sec+' giây</span>':'')+'</div>'+
-          '<button class="btn" id="kg8" style="background:#ec4899;border-color:#db2777">'+(gs.g8Sec!=null?'Chơi lại Trò 8':'Bắt đầu Trò 8 →')+'</button></div>'+
+          '<div class="meta">Điều khiển cần cẩu gắp đúng chú thú ôm hình ảnh từ vựng của buổi học!'+(gs.g8Sec!=null?'<br><span class="chip ok" style="margin-top:6px">✔ '+gs.g8Sec+' giây</span>':'')+pB('claw-machine')+'</div>'+
+          '<button class="btn" id="kg8" style="background:#ec4899;border-color:#db2777">'+(pDis('claw-machine')?'👀 Hết 5/5 lượt hôm nay':(gs.g8Sec!=null?'Chơi lại Trò 8':'Bắt đầu Trò 8 →'))+'</button></div>'+
       '</div>'+sumHtml+'</div>';
     function openKidsGameOverlay(file, wordList, topicLbl, onDoneCb, extra){
+      if(window.COINS && COINS.canPlay && !COINS.canPlay(file)){ COINS.showLimitModal(topicLbl); return; }
+      if(window.COINS && COINS.usePlay) COINS.usePlay(file);
+      var runsInSession=0;
       var prevOv=document.body.style.overflow, prevTa=document.body.style.touchAction;
       document.body.style.overflow='hidden'; document.body.style.touchAction='none';
       var ov=document.createElement('div');
@@ -2941,13 +2947,16 @@ function renderKidsGamesHub(box){
       ov.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;padding:6px 12px;background:#1e293b;color:#fff;flex-shrink:0"><b style="font-size:14px">🎮 '+esc(topicLbl)+'</b><button class="btn sm" id="kg-ov-x" style="background:#ef4444;color:#fff;border:0">✕ Thoát</button></div><iframe src="'+file+(file.indexOf('?')>=0?'&':'?')+'v=7" style="flex:1;width:100%;height:100%;border:0;touch-action:none" allow="camera; microphone; autoplay; fullscreen"></iframe>';
       document.body.appendChild(ov); hgGoWide(ov);
       var ifr=ov.querySelector('iframe');
-      function closeOv(){ hgUnwide(ov); window.removeEventListener('message', onMsg); document.body.style.overflow=prevOv; document.body.style.touchAction=prevTa; if(ov.parentNode) ov.remove(); }
+      function closeOv(){ hgUnwide(ov); window.removeEventListener('message', onMsg); document.body.style.overflow=prevOv; document.body.style.touchAction=prevTa; if(ov.parentNode) ov.remove(); renderKidsGamesHub(box); }
       function onMsg(ev){
         if(ev.data && ev.data.type==='HANNAH_GAME_DONE'){
+          runsInSession++;
+          if(runsInSession>1 && window.COINS && COINS.usePlay) COINS.usePlay(file);
           if(onDoneCb) onDoneCb(ev.data);
-          if(ev.data.game!=='mystery-house') setTimeout(closeOv, 1200); // Nhà Bí Ẩn: con tự bấm Xong / Chơi lại
+          var hitLimit = window.COINS && COINS.canPlay && !COINS.canPlay(file);
+          if(hitLimit || ev.data.game!=='mystery-house') setTimeout(function(){ closeOv(); if(hitLimit) COINS.showLimitModal(topicLbl); }, 1400);
         }
-        if(ev.data && ev.data.type==='HANNAH_GAME_EXIT'){ closeOv(); renderKidsGamesHub(box); }
+        if(ev.data && ev.data.type==='HANNAH_GAME_EXIT'){ closeOv(); }
       }
       window.addEventListener('message', onMsg);
       ifr.addEventListener('load', function(){
@@ -2955,12 +2964,18 @@ function renderKidsGamesHub(box){
       });
       ov.querySelector('#kg-ov-x').onclick=closeOv;
     }
-    $('#kg1').onclick=function(){ kidsGameVocab(cards, scene, function(sec){
-      var st=getKidsGameState(); st.g1Sec=sec; saveKidsGameState(st);
-      try{ api('api_fcSave', S.student.id, cards.slice(0,6).map(function(c){ return {w:c.w, ok:true}; }), 6); }catch(e){}
-      renderKidsGamesHub(box);
-    }); };
+    $('#kg1').onclick=function(){
+      if(window.COINS && COINS.canPlay && !COINS.canPlay('kids-detective')){ COINS.showLimitModal('Thám Tử Siêu Tốc'); return; }
+      if(window.COINS && COINS.usePlay) COINS.usePlay('kids-detective');
+      kidsGameVocab(cards, scene, function(sec){
+        var st=getKidsGameState(); st.g1Sec=sec; saveKidsGameState(st);
+        try{ api('api_fcSave', S.student.id, cards.slice(0,6).map(function(c){ return {w:c.w, ok:true}; }), 6); }catch(e){}
+        renderKidsGamesHub(box);
+      });
+    };
     $('#kg2').onclick=function(){
+      if(window.COINS && COINS.canPlay && !COINS.canPlay('kids-phonics')){ COINS.showLimitModal('Đường Đua Phát Âm'); return; }
+      if(window.COINS && COINS.usePlay) COINS.usePlay('kids-phonics');
       kidsGamePhonics(cards, function(sec, ok){
         var st=getKidsGameState(); st.g2Sec=Math.max(1, Number(sec||30)); st.g2Ok=ok; saveKidsGameState(st);
         renderKidsGamesHub(box);
@@ -3874,6 +3889,11 @@ function parseSmfLesson(a){
 }
 function mountSmfBubbleGame(vocab, box){
   if(!vocab.length){ box.innerHTML='<div class="card empty">Chưa có danh sách từ vựng trong phần Kiến thức trên lớp để chơi Bắn bong bóng.</div>'; return; }
+  if(window.COINS && COINS.canPlay && !COINS.canPlay('smf-bubble')){
+    box.innerHTML='<div class="card" style="text-align:center;padding:26px"><div style="font-size:52px">👀✨</div><h3 style="color:#0369a1">Con đã chơi đủ 5/5 lượt Bắn bong bóng hôm nay rồi!</h3><p class="muted">Hãy nghỉ mắt một chút cho mắt thật khỏe, hoặc chuyển sang làm bài tập / trò chơi khác nhé 🌟</p></div>';
+    return;
+  }
+  if(window.COINS && COINS.usePlay) COINS.usePlay('smf-bubble');
   var total = 10; // luôn 10 lượt (đúng hết 10/10 = 🪙 1 xu)
   var queue = shuffle(vocab); while(queue.length<total) queue=queue.concat(shuffle(vocab)); queue=queue.slice(0,total);
   var idx=0, hearts=10, score=0, iv=null, bubs=[];
@@ -3964,6 +3984,11 @@ function mountSmfBubbleGame(vocab, box){
 }
 function mountSmfMatchGame(vocab, box){
   if(vocab.length<2){ box.innerHTML='<div class="card empty">Chưa đủ từ vựng để chơi Nối từ.</div>'; return; }
+  if(window.COINS && COINS.canPlay && !COINS.canPlay('smf-match')){
+    box.innerHTML='<div class="card" style="text-align:center;padding:26px"><div style="font-size:52px">👀✨</div><h3 style="color:#0369a1">Con đã chơi đủ 5/5 lượt Nối từ hôm nay rồi!</h3><p class="muted">Hãy nghỉ mắt một chút cho mắt thật khỏe, hoặc chuyển sang làm bài tập / trò chơi khác nhé 🌟</p></div>';
+    return;
+  }
+  if(window.COINS && COINS.usePlay) COINS.usePlay('smf-match');
   // 10 cặp (đúng hết 10/10 = 🪙 1 xu), chia nhiều bảng tối đa 5 cặp cho vừa màn hình điện thoại
   var NQ=10, boards=[], cnt=0;
   while(cnt<NQ){ var bd=shuffle(vocab).slice(0, Math.min(5, NQ-cnt)); boards.push(bd); cnt+=bd.length; }
@@ -4011,6 +4036,11 @@ function mountSmfMatchGame(vocab, box){
   drawBoard();
 }
 function mountSmfBridgeGame(sentences, box){
+  if(window.COINS && COINS.canPlay && !COINS.canPlay('smf-bridge')){
+    box.innerHTML='<div class="card" style="text-align:center;padding:26px"><div style="font-size:52px">👀✨</div><h3 style="color:#0369a1">Con đã chơi đủ 5/5 lượt Xây cầu hôm nay rồi!</h3><p class="muted">Hãy nghỉ mắt một chút cho mắt thật khỏe, hoặc chuyển sang làm bài tập / trò chơi khác nhé 🌟</p></div>';
+    return;
+  }
+  if(window.COINS && COINS.usePlay) COINS.usePlay('smf-bridge');
   // 10 câu (đúng hết 10/10 = 🪙 1 xu); bài ít câu mẫu thì lặp lại
   var list=[]; while(sentences.length && list.length<10) list=list.concat(shuffle(sentences)); list=list.slice(0,10);
   var k=0, hearts=10, score=0;
@@ -4125,6 +4155,9 @@ function renderSmfWorkspace(){
     return;
   }
   function launchSmfGameModal(file, title){
+    if(window.COINS && COINS.canPlay && !COINS.canPlay(file)){ COINS.showLimitModal(title); return; }
+    if(window.COINS && COINS.usePlay) COINS.usePlay(file);
+    var runsInSession=0;
     var prevOv=document.body.style.overflow, prevTa=document.body.style.touchAction;
     document.body.style.overflow='hidden'; document.body.style.touchAction='none';
     var ov=document.createElement('div');
@@ -4144,10 +4177,20 @@ function renderSmfWorkspace(){
         className:(S.student&&S.student.group)||'', level:(S.student&&S.student.level)||'' }, '*'); }catch(e){} }
     });
     function closeSmfOv(){ hgUnwide(ov); window.removeEventListener('message', onSmfMsg); document.body.style.overflow=prevOv; document.body.style.touchAction=prevTa; if(ov.parentNode) ov.remove(); }
-    function onSmfMsg(ev){ if(ev.data && ev.data.type==='HANNAH_GAME_DONE' && ev.data.game==='sky-obby'){
-      try{ var k='skyobby_res_'+((S.student&&S.student.id)||''), r=JSON.parse(store(k)||'{}'); r[a.id]={stars:ev.data.stars, sec:ev.data.sec, coins:ev.data.coins}; store(k, JSON.stringify(r)); }catch(_){}
-      setTimeout(closeSmfOv, 900); }
-      if(ev.data && ev.data.type==='HANNAH_GAME_EXIT') closeSmfOv(); }
+    function onSmfMsg(ev){
+      if(ev.data && ev.data.type==='HANNAH_GAME_DONE'){
+        runsInSession++;
+        if(runsInSession>1 && window.COINS && COINS.usePlay) COINS.usePlay(file);
+        if(ev.data.game==='sky-obby'){
+          try{ var k='skyobby_res_'+((S.student&&S.student.id)||''), r=JSON.parse(store(k)||'{}'); r[a.id]={stars:ev.data.stars, sec:ev.data.sec, coins:ev.data.coins}; store(k, JSON.stringify(r)); }catch(_){}
+        }
+        var hitLimit = window.COINS && COINS.canPlay && !COINS.canPlay(file);
+        if(hitLimit || ev.data.game==='sky-obby'){
+          setTimeout(function(){ closeSmfOv(); if(hitLimit) COINS.showLimitModal(title); }, 1200);
+        }
+      }
+      if(ev.data && ev.data.type==='HANNAH_GAME_EXIT') closeSmfOv();
+    }
     window.addEventListener('message', onSmfMsg);
     ov.querySelector('#smf-ov-x').onclick=closeSmfOv;
   }
@@ -4161,9 +4204,13 @@ function renderSmfWorkspace(){
       g8:{ f:'./games/claw-machine.html', t:'🧸 Gắp Thú · '+a.title, d:'Điều khiển cần cẩu gắp đúng chú thú ôm hình ảnh từ vựng của buổi học!' }
     }[SMF_VIEW];
     if(SMF_VIEW==='g6'){ try{ var rr=JSON.parse(store('skyobby_res_'+((S.student&&S.student.id)||''))||'{}')[a.id]; if(rr) gmMeta.d+=' · Lần trước: '+'⭐'.repeat(rr.stars||1)+' · '+rr.sec+' giây · ví '+rr.coins+' 💎'; }catch(_){} }
-    main.innerHTML='<div class="card" style="text-align:center;padding:24px"><h3 style="margin-top:0">'+esc(gmMeta.t)+'</h3><p class="muted">'+esc(gmMeta.d)+'</p><button class="btn lg" id="smf-open-fs">🎮 Mở Cửa Sổ Chơi Toàn Màn Hình →</button></div>';
-    $('#smf-open-fs',main).onclick=function(){ launchSmfGameModal(gmMeta.f, gmMeta.t); };
-    launchSmfGameModal(gmMeta.f, gmMeta.t);
+    var smfBadge = (window.COINS && COINS.playBadgeHtml) ? '<div style="margin-bottom:12px">'+COINS.playBadgeHtml(gmMeta.f)+'</div>' : '';
+    var smfBlocked = (window.COINS && COINS.canPlay && !COINS.canPlay(gmMeta.f));
+    main.innerHTML='<div class="card" style="text-align:center;padding:24px"><h3 style="margin-top:0">'+esc(gmMeta.t)+'</h3><p class="muted">'+esc(gmMeta.d)+'</p>'+smfBadge+(smfBlocked?'<p style="color:#b45309;font-weight:700">👀 Con đã chơi đủ 5/5 lượt trò này hôm nay rồi! Nghỉ mắt chút hoặc chuyển sang làm bài tập nhé 🌟</p>':'<button class="btn lg" id="smf-open-fs">🎮 Mở Cửa Sổ Chơi Toàn Màn Hình →</button>')+'</div>';
+    if(!smfBlocked){
+      $('#smf-open-fs',main).onclick=function(){ launchSmfGameModal(gmMeta.f, gmMeta.t); };
+      launchSmfGameModal(gmMeta.f, gmMeta.t);
+    }
     return;
   }
   if(SMF_VIEW==='g1'){ mountSmfBubbleGame(parsed.vocab, main); if(window.HB) HB.prepend(main, a.id); return; }
@@ -4197,6 +4244,10 @@ function renderSmfWorkspace(){
 /* ---------- Super Kids / Happy Kids: Thanh dọc Parroto + 2 Game + Làm bài ---------- */
 var KIDS_VIEW = 'knowledge'; // 'knowledge' | 'work' | 'hub'
 function launchKidsGame(which, afterDone){
+  var gId = which===1 ? 'kids-detective' : 'kids-phonics';
+  var gLbl = which===1 ? 'Thám Tử Siêu Tốc' : 'Đường Đua Phát Âm';
+  if(window.COINS && COINS.canPlay && !COINS.canPlay(gId)){ COINS.showLimitModal(gLbl); return; }
+  if(window.COINS && COINS.usePlay) COINS.usePlay(gId);
   api('api_fcToday', S.student.id).then(function(d){
     S.fc=d;
     var mon=detectKidsMonth(), ph=SYLLABUS_PHONICS[mon]||SYLLABUS_PHONICS[1];
@@ -7582,9 +7633,9 @@ var SL_PAYROLL_CONFIG = {
   tas: [
     { id: 'kim-chi', name: 'Kim Chi', classes: ['Super Kids 2.4', 'Happy Kids 2.6', 'KT Movers cũ'], defaultRegular: 18, defaultExam: 2 },
     { id: 'hoai-thuong', name: 'Hoài Thương', classes: ['Happy Kids 2.6', 'KT Movers sáng'], defaultRegular: 10, defaultExam: 1 },
-    { id: 'thanh-nga', name: 'Thanh Nga (cô Nga)', classes: ['NP Happy Kids', 'Happy Kids 7.CN'], conditionalClasses: [{ className: 'Super Kids 7.CN', fromMonth: '2026-12', addRegular: 7, addExam: 1 }], defaultRegular: 11, defaultExam: 1 },
+    { id: 'thanh-nga', name: 'Thanh Nga (cô Nga)', classes: ['NP Happy Kids', 'Happy Kids 7.CN'], conditionalClasses: [{ className: 'Super Kids 7.CN', fromMonth: '2026-12', addRegular: 7, addExam: 1 }], defaultRegular: 11, defaultExam: 1, endMonth: '2026-12', endDate: '2026-12-31', leaveNote: 'Nghỉ việc hết tháng 12/2026' },
     { id: 'bao-chau', name: 'Bảo Châu', classes: ['NP Happy Kids', 'NP Movers'], defaultRegular: 10, defaultExam: 2 },
-    { id: 'lam-giang', name: 'Lamgiang', classes: ['NP Flyers'], defaultRegular: 7, defaultExam: 1 }
+    { id: 'lam-giang', name: 'Lamgiang', classes: ['NP Flyers'], defaultRegular: 7, defaultExam: 1, endMonth: '2026-12', endDate: '2026-12-31', leaveNote: 'Nghỉ việc hết tháng 12/2026' }
   ],
   teacherRules: {
     gasPerClass: 50000,
@@ -7605,7 +7656,16 @@ var SL_PAYROLL_INITIAL_LEAVES = [
   { id: 'leave-ha-20261127', personId: 'hoang-anh', personName: 'Cô Hoàng Anh', role: 'teacher', className: 'NP Happy Kids', sessionType: 'regular', date: '2026-11-27', subPersonId: 'thanh-nga', subPersonName: 'Thanh Nga (cô Nga)', subPayRate: 160000, note: 'Cô Hoàng Anh nghỉ, cô Nga dạy thay (160k/buổi)' },
   { id: 'leave-ha-20261128', personId: 'hoang-anh', personName: 'Cô Hoàng Anh', role: 'teacher', className: 'Super Kids 7.CN', sessionType: 'regular', date: '2026-11-28', subPersonId: 'thanh-nga', subPersonName: 'Thanh Nga (cô Nga)', subPayRate: 160000, note: 'Cô Hoàng Anh nghỉ, cô Nga dạy thay (160k/buổi)' },
   { id: 'leave-ha-20261129', personId: 'hoang-anh', personName: 'Cô Hoàng Anh', role: 'teacher', className: 'Super Kids 7.CN', sessionType: 'regular', date: '2026-11-29', subPersonId: 'thanh-nga', subPersonName: 'Thanh Nga (cô Nga)', subPayRate: 160000, note: 'Cô Hoàng Anh nghỉ, cô Nga dạy thay (160k/buổi)' },
-  { id: 'leave-ht-20261123', personId: 'hoai-thuong', personName: 'Hoài Thương', role: 'ta', className: 'Super Kids 2.4', sessionType: 'regular', date: '2026-11-23', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'TG Hoài Thương xin nghỉ lớp SK 2.4 KT' }
+  { id: 'leave-ht-20261123', personId: 'hoai-thuong', personName: 'Hoài Thương', role: 'ta', className: 'Super Kids 2.4', sessionType: 'regular', date: '2026-11-23', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'TG Hoài Thương xin nghỉ lớp SK 2.4 KT' },
+  { id: 'leave-bk-20261204-hk26', personId: 'bich-khuyen', personName: 'Cô Bích Khuyên', role: 'teacher', className: 'Happy Kids 2.6', sessionType: 'regular', date: '2026-12-04', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'Cô Bích Khuyên nghỉ, cô Hannah dạy thay' },
+  { id: 'leave-bk-20261205-npf', personId: 'bich-khuyen', personName: 'Cô Bích Khuyên', role: 'teacher', className: 'NP Flyers', sessionType: 'regular', date: '2026-12-05', subPersonId: 'hoang-hiep', subPersonName: 'Thầy Hoàng Hiệp', subPayRate: 210000, note: 'Cô Bích Khuyên nghỉ Thứ Bảy 05/12/2026 lớp NP Flyers, thầy Hoàng Hiệp dạy thay' },
+  { id: 'leave-bk-20261205-npm', personId: 'bich-khuyen', personName: 'Cô Bích Khuyên', role: 'teacher', className: 'NP Movers', sessionType: 'regular', date: '2026-12-05', subPersonId: 'hoang-hiep', subPersonName: 'Thầy Hoàng Hiệp', subPayRate: 210000, note: 'Cô Bích Khuyên nghỉ Thứ Bảy 05/12/2026 lớp NP Movers, thầy Hoàng Hiệp dạy thay' },
+  { id: 'leave-ha-20261208', personId: 'hoang-anh', personName: 'Cô Hoàng Anh', role: 'teacher', className: 'NP Happy Kids', sessionType: 'regular', date: '2026-12-08', subPersonId: 'thanh-nga', subPersonName: 'Thanh Nga (cô Nga)', subPayRate: 160000, note: 'Cô Hoàng Anh xin nghỉ 1 buổi (Thứ Ba 08/12), cô Thanh Nga dạy thay (160k/buổi)' },
+  { id: 'leave-bk-20261210-ktmc', personId: 'bich-khuyen', personName: 'Cô Bích Khuyên', role: 'teacher', className: 'Movers 3.5 KT', sessionType: 'regular', date: '2026-12-10', subPersonId: null, subPersonName: null, subPayRate: 0, noAttendanceBonus: true, note: 'Cô Bích Khuyên nghỉ đột xuất Thứ Năm 10/12/2026, không thưởng chuyên cần T12/2026' },
+  { id: 'leave-bc-20261211-nphk', personId: 'bao-chau', personName: 'Bảo Châu', role: 'ta', className: 'NP Happy Kids', sessionType: 'regular', date: '2026-12-11', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'TG Bảo Châu xin nghỉ trợ giảng lớp NP Happy Kids T6 11/12/2026' },
+  { id: 'leave-tn-20261213-hk7cn', personId: 'thanh-nga', personName: 'Thanh Nga', role: 'ta', className: 'Happy Kids 7.CN', sessionType: 'regular', date: '2026-12-13', subPersonId: null, subPersonName: 'Thư Trần (trực thay)', subPayRate: 0, note: 'TG Thanh Nga báo bận đột xuất sáng CN 13/12/2026 lớp Happy Kids 7.CN, nhờ Thư Trần trực thay' },
+  { id: 'leave-tn-20261220-hk7cn', personId: 'thanh-nga', personName: 'Thanh Nga', role: 'ta', className: 'Happy Kids 7.CN', sessionType: 'regular', date: '2026-12-20', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'TG Thanh Nga xin nghỉ TA lớp Happy Kids 7.CN CN 20/12/2026' },
+  { id: 'leave-tn-20261226-hk7cn', personId: 'thanh-nga', personName: 'Thanh Nga', role: 'ta', className: 'Happy Kids 7.CN', sessionType: 'regular', date: '2026-12-26', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'TG Thanh Nga xin nghỉ TA lớp Happy Kids 7.CN T7 26/12/2026' }
 ];
 
 function slGetPayrollLeaves(){
@@ -7677,11 +7737,13 @@ function slCalcPayroll(month){
   });
 
   var tas = SL_PAYROLL_CONFIG.tas.map(function(ta){
-    var assignedClasses = ta.classes.slice();
-    var defReg = ta.defaultRegular;
-    var defExam = ta.defaultExam;
+    var isResigned = !!(ta.endMonth && month > ta.endMonth);
+    var isLastMonth = !!(ta.endMonth && month === ta.endMonth);
+    var assignedClasses = isResigned ? [] : ta.classes.slice();
+    var defReg = isResigned ? 0 : ta.defaultRegular;
+    var defExam = isResigned ? 0 : ta.defaultExam;
 
-    if(ta.conditionalClasses){
+    if(!isResigned && ta.conditionalClasses){
       ta.conditionalClasses.forEach(function(cc){
         if(month >= cc.fromMonth){
           if(assignedClasses.indexOf(cc.className) < 0) assignedClasses.push(cc.className);
@@ -7729,6 +7791,8 @@ function slCalcPayroll(month){
     var totalSalary = sessionSalary + gas;
 
     var notes = [];
+    if(isResigned) notes.push('Đã nghỉ việc (hết ' + ta.endMonth + ')');
+    else if(isLastMonth && ta.leaveNote) notes.push(ta.leaveNote);
     myLeaves.forEach(function(l){ notes.push('Nghỉ ' + l.date + (l.className ? ' (' + l.className + ')' : '')); });
     taSubLeaves.forEach(function(l){ notes.push('Trực thay TG ' + l.date + (l.className ? ' (' + l.className + ')' : '')); });
     if(teacherSubLeaves.length > 0){
@@ -7744,6 +7808,7 @@ function slCalcPayroll(month){
       sessionSalary: sessionSalary, gas: gas, attendanceBonus: 0,
       leaveCount: myLeaves.length, subCount: subbedForOthers.length,
       totalSalary: totalSalary, notes: notes.join('; '),
+      isResigned: isResigned, isLastMonth: isLastMonth,
       isOverride: (typeof ov.regular === 'number' || typeof ov.exam === 'number')
     };
   });
@@ -7877,8 +7942,8 @@ function slRenderPayrollHtml(){
       var isNewSK = c === 'Super Kids 7.CN';
       return '<span class="chip" style="font-size:11.5px;padding:2px 6px;margin:1px;' + (isNewSK ? 'background:#FEF3C7;border-color:#F59E0B' : '') + '">' + esc(c) + (isNewSK ? ' ⭐(từ 5/12)' : '') + '</span>';
     }).join(' ');
-    h += '<tr>'+
-      '<td class="stk" style="text-align:left"><b>' + esc(ta.name) + '</b></td>'+
+    h += '<tr' + (ta.isResigned ? ' style="opacity:.55"' : '') + '>'+
+      '<td class="stk" style="text-align:left"><b>' + esc(ta.name) + '</b>' + (ta.isResigned ? '<br><span class="chip" style="font-size:10.5px">Đã nghỉ việc</span>' : (ta.isLastMonth ? '<br><span class="chip bad" style="font-size:10.5px">Nghỉ hết T12/2026</span>' : '')) + '</td>'+
       '<td>' + clsChips + '</td>'+
       '<td>'+
         '<div class="row" style="justify-content:center;gap:4px;align-items:center">'+
@@ -8878,7 +8943,7 @@ window.SOTAY_ALLOW = function(){
 <script src="./hwmonth.js?v=2"></script>
 <script src="./choose_students.js?v=2"></script>
 <script src="./hwboost.js?v=1"></script>
-<script src="./coins.js?v=3"></script>
+<script src="./coins.js?v=4"></script>
 <script src="./xaynen.js?v=1"></script>
 <script src="./wt2.js?v=4"></script>
 <script src="./wt2bank.js?v=2"></script>
