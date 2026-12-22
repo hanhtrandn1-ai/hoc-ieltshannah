@@ -105,8 +105,8 @@ const CENTER_API = "https://script.google.com/macros/s/AKfycbw-92fSPWOEAsosZT6ka
 const DEMO_SENTS = [
   {
     id: 1,
-    s: 30.5,
-    e: 33.08,
+    s: 31.00,
+    e: 32.56,
     text: "This is a good spot.",
     vi: "Đây là một chỗ đẹp.",
     words: [
@@ -120,8 +120,8 @@ const DEMO_SENTS = [
   },
   {
     id: 2,
-    s: 32.58,
-    e: 36.55,
+    s: 32.86,
+    e: 36.06,
     text: "Let's stop and have our picnic next to the river.",
     vi: "Chúng ta dừng lại và ăn picnic bên cạnh con sông nhé.",
     words: [
@@ -140,8 +140,8 @@ const DEMO_SENTS = [
   },
   {
     id: 3,
-    s: 36.05,
-    e: 39.89,
+    s: 36.35,
+    e: 39.43,
     text: "Good idea. Walking always makes me hungry.",
     vi: "Ý hay đấy. Đi bộ lúc nào cũng làm tôi đói.",
     words: [
@@ -187,7 +187,7 @@ async function initRealAudio(){
 
     st.textContent = "✅ Đã nạp giọng thật LPTD Unit 1 (MP3 gốc)";
     st.style.background = "#dcfce7"; st.style.color = "#166534";
-    drawPitchCanvas();
+    renderSent();
   } catch (e) {
     st.textContent = "⚠️ Lỗi tải audio gốc: " + (e.message || e);
     st.style.background = "#fee2e2"; st.style.color = "#991b1b";
@@ -226,7 +226,35 @@ function extractAllRefContours(buf){
       const a = filled[Math.max(0, i - 1)], b = filled[i], c = filled[Math.min(filled.length - 1, i + 1)];
       return (a + b * 2 + c) / 4;
     });
-    if (smooth.length >= 6) sent.refCurve = smooth;
+    if (smooth.length >= 6) {
+      sent.refCurve = smooth;
+      syncWordLevelsFromCurve(sent);
+    }
+  });
+}
+
+function syncWordLevelsFromCurve(sent){
+  const curve = sent.refCurve;
+  if (!curve || curve.length < 2) return;
+  const ranges = getWordRanges(sent);
+  const wordVals = ranges.map(r => {
+    const i0 = Math.floor(r.t0 * (curve.length - 1));
+    const i1 = Math.max(i0, Math.ceil(r.t1 * (curve.length - 1)));
+    let sum = 0, cnt = 0;
+    for (let i = i0; i <= i1; i++) { sum += curve[i]; cnt++; }
+    return cnt ? sum / cnt : 0.5;
+  });
+  const minV = Math.min(...wordVals), maxV = Math.max(...wordVals);
+  const span = Math.max(0.05, maxV - minV);
+  sent.words.forEach((w, idx) => {
+    const rel = (wordVals[idx] - minV) / span;
+    if (rel >= 0.65) { w.lv = "hi"; w.ar = "↗ Cao"; }
+    else if (rel <= 0.30) {
+      w.lv = "lo";
+      w.ar = (idx === sent.words.length - 1 || (idx > 0 && wordVals[idx] < wordVals[idx - 1] - 0.04)) ? "↘ Xuống" : "→";
+    } else {
+      w.lv = "mid"; w.ar = "→";
+    }
   });
 }
 
@@ -379,10 +407,13 @@ function drawPitchCanvas(playProgress = null){
   }
 }
 
+let playCtx = null, curSource = null;
+
 function stopRefAudio(){
   refLoopCancelled = true;
   if (refPlayTimer) { clearInterval(refPlayTimer); refPlayTimer = null; }
   if (karaokeRaf) { cancelAnimationFrame(karaokeRaf); karaokeRaf = null; }
+  if (curSource) { try { curSource.onended = null; curSource.stop(); } catch(_){} curSource = null; }
   activePlayProgress = null;
   setKaraokeWord(null);
   if (realAudioEl) { try { realAudioEl.pause(); } catch(_){} }
@@ -391,41 +422,50 @@ function stopRefAudio(){
 
 function playSliceOnce(rate, onDone){
   const sent = DEMO_SENTS[curIdx];
-  if (!realAudioEl || !realAudioUrl) {
+  if (!realAudioBuf) {
     alert("Đang tải file audio gốc từ máy chủ, vui lòng đợi 1–2 giây rồi bấm lại!");
     return;
   }
   if (refPlayTimer) { clearInterval(refPlayTimer); refPlayTimer = null; }
   if (karaokeRaf) { cancelAnimationFrame(karaokeRaf); karaokeRaf = null; }
-  try { realAudioEl.pause(); } catch(_){}
-  realAudioEl.playbackRate = rate;
-  realAudioEl.currentTime = sent.s;
-  const p = realAudioEl.play();
-  if (p && p.catch) p.catch(() => {});
+  if (curSource) { try { curSource.onended = null; curSource.stop(); } catch(_){} curSource = null; }
 
+  if (!playCtx) playCtx = new (window.AudioContext || window.webkitAudioContext)();
+  if (playCtx.state === "suspended") playCtx.resume();
+
+  const dur = Math.max(0.1, sent.e - sent.s);
+  const src = playCtx.createBufferSource();
+  src.buffer = realAudioBuf;
+  src.playbackRate.value = rate;
+  src.connect(playCtx.destination);
+  curSource = src;
+
+  const tStart = performance.now();
+  const playDurMs = (dur / rate) * 1000;
   const ranges = getWordRanges(sent);
+
   const anim = () => {
-    if (!realAudioEl || realAudioEl.paused || realAudioEl.currentTime >= sent.e || realAudioEl.ended) return;
-    const prog = Math.max(0, Math.min(1, (realAudioEl.currentTime - sent.s) / Math.max(0.1, sent.e - sent.s)));
+    if (curSource !== src) return;
+    const prog = Math.max(0, Math.min(1, (performance.now() - tStart) / playDurMs));
     activePlayProgress = prog;
     const wObj = ranges.find(r => prog >= r.t0 && prog <= r.t1) || ranges[ranges.length - 1];
     setKaraokeWord(wObj ? wObj.i : null);
     drawPitchCanvas(prog);
-    karaokeRaf = requestAnimationFrame(anim);
+    if (prog < 1) karaokeRaf = requestAnimationFrame(anim);
   };
   karaokeRaf = requestAnimationFrame(anim);
 
-  refPlayTimer = setInterval(() => {
-    if (!realAudioEl || realAudioEl.currentTime >= sent.e || realAudioEl.ended) {
-      clearInterval(refPlayTimer); refPlayTimer = null;
-      if (karaokeRaf) { cancelAnimationFrame(karaokeRaf); karaokeRaf = null; }
-      activePlayProgress = null;
-      setKaraokeWord(null);
-      try { realAudioEl.pause(); } catch(_){}
-      drawPitchCanvas(null);
-      if (onDone) onDone();
-    }
-  }, 30);
+  src.onended = () => {
+    if (curSource !== src) return;
+    curSource = null;
+    if (karaokeRaf) { cancelAnimationFrame(karaokeRaf); karaokeRaf = null; }
+    activePlayProgress = null;
+    setKaraokeWord(null);
+    drawPitchCanvas(null);
+    if (onDone) onDone();
+  };
+  // Sample-accurate playback: stops at the exact millisecond sent.e with zero bleed!
+  src.start(0, sent.s, dur);
 }
 
 function playRef(rate = 0.8){
