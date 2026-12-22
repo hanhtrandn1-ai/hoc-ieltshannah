@@ -52,13 +52,13 @@
     /* Flashcards */
     .fc-stage{max-width:540px;margin:0 auto;text-align:center}
     .fc-controls{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:14px}
-    .fc-perspective{perspective:1100px;width:100%;height:330px;cursor:pointer;margin:0 auto}
+    .fc-perspective{perspective:1100px;width:100%;height:355px;cursor:pointer;margin:0 auto}
     .fc-inner{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.34,1.35,.64,1);transform-style:preserve-3d}
     .fc-inner.flipped{transform:rotateY(180deg)}
     .fc-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-shadow:0 16px 36px rgba(15,23,42,.12);border:5px solid #fff}
     .fc-front{background:linear-gradient(160deg,#fffbeb,#e0f2fe)}
     .fc-back{background:linear-gradient(160deg,#fdf2f8,#ede9fe);transform:rotateY(180deg)}
-    .fc-pic img{width:240px;height:185px;object-fit:cover;border-radius:20px;border:4px solid #fff;box-shadow:0 10px 24px rgba(15,23,42,.15)}
+    .fc-pic img{width:320px;height:230px;object-fit:cover;border-radius:22px;border:5px solid #fff;box-shadow:0 12px 28px rgba(15,23,42,.16)}
     .fc-pic span{font-size:118px;line-height:1}
     .fc-en{font-family:"Lexend",sans-serif;font-size:clamp(30px,5vw,44px);font-weight:800;color:#1e1b4b;margin-bottom:4px}
     .fc-vi{font-size:22px;font-weight:800;color:#db2777;margin-bottom:12px}
@@ -105,7 +105,8 @@
     @media(max-width:600px){
       .sec-tabs{grid-template-columns:repeat(2,1fr)}
       .pdf-grid{grid-template-columns:1fr}
-      .fc-perspective{height:290px}
+      .fc-perspective{height:310px}
+      .fc-pic img{width:260px;height:195px}
     }
     @page{size:A4 portrait;margin:8mm}
     @media print{
@@ -175,7 +176,7 @@
 </div>
 
 <script src="/baitap/word-pics.js?v=2"></script>
-<script src="/toddlers/data.js?v=2"></script>
+<script src="/toddlers/data.js?v=3"></script>
 <script>
 const PROG_KEY = "toddlers_done_v1";
 const DIARY_KEY = "toddlers_diary_v1";

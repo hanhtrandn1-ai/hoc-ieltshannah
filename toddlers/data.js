@@ -95,7 +95,7 @@ window.TODDLERS_ENGLISH_12M = [
         "momSay": "Big hug for you! Hug Mama!",
         "momTip": "Dang rộng hai tay trước khi ôm chặt bé để bé gắn hành động với từ 'Hug'.",
         "act": "Chơi 'Group Hug': Mẹ, bé và gấu bông cùng chụm lại ôm nhau.",
-        "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bride_and_groom_at_the_ruins_of_Sutro_Bath_1.jpg/960px-Bride_and_groom_at_the_ruins_of_Sutro_Bath_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        "photo": "./assets/hug.jpg"
       },
       {
         "en": "Milk",
@@ -175,7 +175,7 @@ window.TODDLERS_ENGLISH_12M = [
         "momSay": "Beep beep! Touch your nose!",
         "momTip": "Chạm nhẹ đầu ngón tay vào mũi bé và kêu 'Beep!' như còi xe.",
         "act": "Chạm mũi mẹ – mũi con – mũi gấu bông theo nhịp.",
-        "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Face_of_a_child_with_cancrum_oris_Wellcome_L0062942.jpg/960px-Face_of_a_child_with_cancrum_oris_Wellcome_L0062942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        "photo": "./assets/nose.jpg"
       },
       {
         "en": "Mouth",
@@ -195,7 +195,7 @@ window.TODDLERS_ENGLISH_12M = [
         "momSay": "Listen! Touch your ears!",
         "momTip": "Thì thầm nhẹ bên tai bé hoặc rung chuông nhỏ gần tai.",
         "act": "Trò chơi Lắng nghe: Bé chạm tai và đoán tiếng chuông hay tiếng vỗ tay.",
-        "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Roman_stone_head_close_up_of_ear_%28FindID_63035%29.jpg/960px-Roman_stone_head_close_up_of_ear_%28FindID_63035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        "photo": "./assets/ears.jpg"
       },
       {
         "en": "Hands",
