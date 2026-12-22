@@ -317,7 +317,7 @@ function renderLogin(tab){
   tab = tab || S.ltab || "reg"; S.ltab = tab;
   $("#app").innerHTML = `<div class="wrap">
     ${header()}
-    <div class="card" style="background:var(--accent);color:var(--accent-ink)"><h1 style="color:inherit">Mỗi ngày 1 hoạt động – nghĩ và nói tiếng Anh tự nhiên 🗣️</h1><p style="margin:6px 0 0;opacity:.9">59 ngày theo sách <i>English for Everyday Activities</i>: từ vựng có tranh, nhớ cụm, kể chuyện, phản xạ trả lời. <b>Ngày 1 học miễn phí.</b></p></div>
+    <div class="card" style="background:var(--accent);color:var(--accent-ink)"><h1 style="color:inherit">Mỗi ngày 1 hoạt động – nghĩ và nói tiếng Anh tự nhiên 🗣️</h1><p style="margin:6px 0 0;opacity:.9">59 ngày theo sách <i>English for Everyday Activities</i>: từ vựng có tranh, nhớ cụm, kể chuyện, phản xạ trả lời. <b>Mở miễn phí 3 buổi đầu (Ngày 1, 2, 3).</b></p></div>
     <div class="card">
       <div class="seg" id="tabs"><button type="button" data-t="reg" aria-pressed="${tab==='reg'}">Đăng ký học thử</button><button type="button" data-t="in" aria-pressed="${tab==='in'}">Đăng nhập</button></div>
       <form id="loginForm" style="display:flex;flex-direction:column;gap:14px;margin-top:14px" novalidate>
@@ -325,7 +325,7 @@ function renderLogin(tab){
         <div class="field"><label for="ph">Số điện thoại</label><input id="ph" type="tel" autocomplete="tel" placeholder="Ví dụ: 0912345678"></div>
         <div class="field"><label for="pw">Mật khẩu</label><input id="pw" type="password" placeholder="Ít nhất 4 ký tự"></div>
         <p id="loginErr" class="err" hidden></p>
-        <button class="btn" id="loginBtn" type="submit">${tab==='reg' ? 'Đăng ký và học Ngày 1' : 'Đăng nhập'}</button>
+        <button class="btn" id="loginBtn" type="submit">${tab==='reg' ? 'Đăng ký và học thử 3 ngày miễn phí' : 'Đăng nhập'}</button>
         <p class="muted small" style="margin:0">Học viên lớp Xây Nền: mở bài bằng nút "Mở bài" trên trang bài tập của cô, không cần đăng ký.</p>
       </form>
     </div>
@@ -344,6 +344,9 @@ function renderLogin(tab){
 }
 async function goHome(openDay){
   const h = await gas("api_home", S.tok);
+  if (h && Array.isArray(h.days)) {
+    h.days.forEach(d => { if (d.day <= 3) d.open = true; });
+  }
   S.home = h; S.name = h.user.name; S.cls = h.user.cls || "Online"; S.viaTicket = h.user.kind === "class"; S.pw = S.tok;
   if (openDay && unitOf(openDay) && LESSONS[String(unitOf(openDay))] && ((h.days[openDay-1] && h.days[openDay-1].open) || h.user.kind === "class")){
     return startLesson(String(unitOf(openDay)));
@@ -376,7 +379,7 @@ function renderLessons(){
       const st = (STEPS.find(x => x[0] === d.step) || [0, ""])[1];
       return `<div class="card" style="border:2px solid var(--accent)"><b>📌 Em đang làm dở Ngày ${dd.day}</b>${st ? ` – phần ${esc(st)}` : ""}. Bài làm đã được lưu trên máy này.<div class="row" style="margin-top:8px"><button class="btn" id="resume">Làm tiếp →</button></div></div>`; })()}
     ${micCheckCard()}
-    ${lock ? `<div class="demo"><b>🔒 Em đang học thử.</b> Ngày 1 miễn phí. Để học tiếp Ngày 2 → ${days.length}, em liên hệ cô Hannah đăng ký khoá học; cô mở khoá cho số điện thoại em đã đăng ký.</div>` : ""}
+    ${lock ? `<div class="demo"><b>🔒 Em đang học thử (Miễn phí Ngày 1, 2, 3).</b> Để học tiếp Ngày 4 → ${days.length}, em liên hệ cô Hannah đăng ký khoá học; cô mở khoá cho số điện thoại em đã đăng ký.</div>` : ""}
     ${SECTIONS.map(sec => { const ds = days.filter(d => d.unit >= sec.from && d.unit <= sec.to && LESSONS[d.unit]); if (!ds.length) return ""; return `
     <section style="display:flex;flex-direction:column;gap:12px"><h2 class="eyebrow" style="font-size:.8rem">Phần ${sec.n} · ${esc(sec.name)}</h2>
     <div class="lessons">
