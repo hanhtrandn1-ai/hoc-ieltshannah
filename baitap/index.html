@@ -235,6 +235,23 @@ td.part{background:#FFF3D6;color:#8A5B00}
 .nchead .tt{flex:1;font-weight:800;line-height:1.25}.nchead .tt small{display:block;font-weight:500;color:var(--muted)}
 .ncsteps{display:flex;gap:6px;margin:0 0 14px}.ncsteps span{flex:1;text-align:center;font-size:12.5px;font-weight:700;padding:7px 4px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--muted)}
 .ncsteps span.on{background:var(--brand);border-color:var(--brand);color:#fff}.ncsteps span.dn{background:var(--brand-soft);color:var(--brand);border-color:var(--brand-soft)}
+.sh-flow{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 4px;padding:22px 14px 14px;background:linear-gradient(180deg,#f8fafc,#eef2ff);border-radius:14px;border:1.5px solid #c7d2fe;margin:10px 0;min-height:96px}
+.sh-wb{display:inline-flex;flex-direction:column;align-items:center;padding:5px 9px;border-radius:11px;background:#fff;border:1.5px solid #e2e8f0;position:relative;transition:.15s}
+.sh-wb.hi{transform:translateY(-14px);border-color:#ec4899;background:#fdf2f8;box-shadow:0 5px 12px rgba(236,72,153,.16)}
+.sh-wb.mid{transform:translateY(-6px);border-color:#6366f1}
+.sh-wb.lo{transform:translateY(0);color:#475569}
+.sh-wb.karaoke{background:linear-gradient(135deg,#fef08a,#fde047)!important;border-color:#f59e0b!important;color:#78350f!important;box-shadow:0 0 0 4px rgba(250,204,21,.45),0 8px 18px rgba(245,158,11,.32)!important;scale:1.1;z-index:3}
+.sh-wb .ar{font-size:11px;font-weight:800;line-height:1;margin-bottom:2px}
+.sh-wb.hi .ar{color:#db2777}.sh-wb.mid .ar{color:#4f46e5}.sh-wb.lo .ar{color:#64748b}
+.sh-wb .tx{font-size:16px;font-weight:700}
+.sh-lnk{display:inline-flex;align-items:center;font-size:17px;font-weight:900;color:#ec4899;margin:0 -2px;padding-bottom:3px}
+.sh-pau{display:inline-flex;align-items:center;padding:3px 7px;border-radius:7px;background:#fef3c7;color:#b45309;font-weight:800;font-size:11px;margin:0 3px}
+.sh-pbox{background:#0f172a;border-radius:14px;padding:10px;margin:10px 0;color:#fff}
+.sh-pbox canvas{display:block;width:100%;height:auto;border-radius:9px;background:#1e293b}
+.sh-scs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.sh-sc{background:#f8fafc;border:1.5px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.sh-sc b{display:block;font-size:22px;color:var(--brand)}
+@media(max-width:600px){.sh-scs{grid-template-columns:repeat(2,1fr)}}
 .nctimer{font-size:40px;font-weight:800;letter-spacing:1px;color:var(--brand);text-align:center;font-variant-numeric:tabular-nums}
 .nctimer.end{color:var(--accent)}
 .ncv{display:grid;grid-template-columns:40px 1fr;gap:4px 10px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line)}
@@ -5150,10 +5167,10 @@ function mountDict(act,i,el){
   var ref=(act.items||[])[0]?String(act.items[0].ref):'';
   function draw(){
     var L=(act.lessons||[])[0], ans=W.answers[i], prev=W.prev&&W.prev.actScores?W.prev.actScores[i]:null, sv=ncGet(i);
-    var info = ans&&ans.done ? '<div class="chips" style="margin-top:6px"><span class="chip ok">✔ Đạt '+ans.pct+'%</span><span class="chip">Từ vựng '+ans.vocab+'%</span><span class="chip">Chép chính tả '+ans.dict+'%</span></div>'
+    var info = ans&&ans.done ? '<div class="chips" style="margin-top:6px"><span class="chip ok">✔ Đạt '+ans.pct+'%</span><span class="chip">Từ vựng '+ans.vocab+'%</span><span class="chip">Chép chính tả '+ans.dict+'%</span>'+(ans.shadow!=null?'<span class="chip">Shadowing '+ans.shadow+'%</span>':'')+'</div>'
       : prev!=null ? '<div class="chips" style="margin-top:6px"><span class="chip ok">Lần trước: '+Math.round(prev*10)+'%</span></div>' : '';
     el.innerHTML='<div class="nccard"><div style="font-size:34px">🎧</div><div class="t"><b>Bài '+esc(ref)+(L&&L.title?': '+esc(L.title):'')+'</b>'+
-      '<div class="muted small">① Học từ vựng (5 phút) → ② Luyện từ vựng → ③ Nghe và chép từng câu'+(L&&L.sents?' ('+L.sents.length+' câu)':'')+'</div>'+info+'</div>'+
+      '<div class="muted small">① Học từ → ② Luyện từ → ③ Nghe chép'+(L&&L.sents?' ('+L.sents.length+' câu)':'')+' → ④ Shadowing</div>'+info+'</div>'+
       '<button class="btn" id="ncgo'+i+'">'+(ans&&ans.done||prev!=null?'Làm lại':sv&&sv.stage?'Làm tiếp →':'Bắt đầu →')+'</button></div>';
     $('#ncgo'+i).onclick=function(){ ncOpen(act,i); };
   }
@@ -5162,23 +5179,28 @@ function mountDict(act,i,el){
     api('api_ncLesson',ref).then(function(L){ act.lessons=[L]; draw(); }).catch(function(){});
   }
 }
+var NC_BUF = {};
 function ncLoadAudio(n){
   if(NC_AUDIO[n]) return NC_AUDIO[n];
   NC_AUDIO[n]=api('api_ncAudio',n).then(function(r){
     var bin=atob(r.data), u8=new Uint8Array(bin.length); for(var k=0;k<bin.length;k++) u8[k]=bin.charCodeAt(k);
+    try{
+      var ac=new (window.AudioContext||window.webkitAudioContext)();
+      NC_BUF[n]=ac.decodeAudioData(u8.buffer.slice(0)).then(function(b){ try{ac.close();}catch(_){} return b; }).catch(function(){ try{ac.close();}catch(_){} return null; });
+    }catch(_){}
     return URL.createObjectURL(new Blob([u8],{type:r.mime||'audio/mpeg'}));
   });
-  NC_AUDIO[n].catch(function(){ delete NC_AUDIO[n]; });
+  NC_AUDIO[n].catch(function(){ delete NC_AUDIO[n]; delete NC_BUF[n]; });
   return NC_AUDIO[n];
 }
 function ncOpen(act,i){
   var L=(act.lessons||[])[0];
   if(!L||!L.sents||!L.sents.length){ toast('Đang tải bài, con đợi chút rồi bấm lại nhé.'); return; }
   var sv=ncGet(i);
-  NCS={act:act,i:i,L:L,stage:1,vocab:{c:0,t:0},ex:0,s:0,res:[],tries:0,rate:1};
+  NCS={act:act,i:i,L:L,stage:1,vocab:{c:0,t:0},ex:0,s:0,res:[],sh:0,shadRes:[],tries:0,rate:1};
   var go=function(resume){
-    if(resume&&sv){ NCS.stage=sv.stage; NCS.vocab=sv.vocab||NCS.vocab; NCS.ex=sv.ex||0; NCS.s=sv.s||0; NCS.res=sv.res||[]; }
-    var ov=document.createElement('div'); ov.className='ncov'; ov.id='ncov'; ov.innerHTML='<div class="in"><div class="nchead"><div class="tt">🎧 Bài '+L.n+': '+esc(L.title)+'<small>Nghe – chép chính tả</small></div><button class="btn sm plain" id="ncx">✕ Thoát</button></div><div class="ncsteps"><span>① Học từ</span><span>② Luyện từ</span><span>③ Chép chính tả</span></div><div id="ncb"></div></div><div class="ncfoot" id="ncf" style="display:none"><div class="in2"></div></div>';
+    if(resume&&sv){ NCS.stage=sv.stage; NCS.vocab=sv.vocab||NCS.vocab; NCS.ex=sv.ex||0; NCS.s=sv.s||0; NCS.res=sv.res||[]; NCS.sh=sv.sh||0; NCS.shadRes=sv.shadRes||[]; }
+    var ov=document.createElement('div'); ov.className='ncov'; ov.id='ncov'; ov.innerHTML='<div class="in"><div class="nchead"><div class="tt">🎧 Bài '+L.n+': '+esc(L.title)+'<small>Nghe – chép chính tả &amp; Shadowing</small></div><button class="btn sm plain" id="ncx">✕ Thoát</button></div><div class="ncsteps"><span>① Học từ</span><span>② Luyện từ</span><span>③ Chép chính tả</span><span>④ Shadowing</span></div><div id="ncb"></div></div><div class="ncfoot" id="ncf" style="display:none"><div class="in2"></div></div>';
     document.body.appendChild(ov); document.body.style.overflow='hidden';
     $('#ncx').onclick=function(){ ncClose(true); };
     ncLoadAudio(L.n);
@@ -5187,18 +5209,18 @@ function ncOpen(act,i){
   if(sv&&sv.stage>1&&sv.n===L.n) modal('<h3>Làm tiếp bài cũ?</h3><p>Con đã làm dở bài này. Con muốn làm tiếp hay làm lại từ đầu?</p>',[{label:'Làm lại từ đầu',cls:'plain',value:false},{label:'Làm tiếp',value:true}]).then(function(r){ if(!r) ncPut(i,null); go(!!r); });
   else go(false);
 }
-function ncSaveState(){ if(!NCS) return; ncPut(NCS.i,{n:NCS.L.n,stage:NCS.stage,vocab:NCS.vocab,ex:NCS.ex,s:NCS.s,res:NCS.res}); }
+function ncSaveState(){ if(!NCS) return; ncPut(NCS.i,{n:NCS.L.n,stage:NCS.stage,vocab:NCS.vocab,ex:NCS.ex,s:NCS.s,res:NCS.res,sh:NCS.sh,shadRes:NCS.shadRes}); }
 function ncClose(ask){
-  var fin=function(){ ncStop(); clearInterval(NCS&&NCS.timer); var ov=$('#ncov'); if(ov) ov.remove(); document.body.style.overflow=''; NCS=null; if(W&&W.ui) Object.keys(W.ui).forEach(function(k){ if(W.ui[k]&&W.ui[k].draw&&W.a.activities[k]&&W.a.activities[k].type==='dict') W.ui[k].draw(); }); };
-  if(ask&&NCS&&NCS.stage<4) modal('<h3>Thoát bài nghe?</h3><p>Phần đã làm được lưu lại trên máy này, lần sau con bấm “Làm tiếp” nhé.</p>',[{label:'Ở lại',cls:'plain',value:false},{label:'Thoát',value:true}]).then(function(r){ if(r){ ncSaveState(); fin(); } });
+  var fin=function(){ if(window.shStopAll) shStopAll(); ncStop(); clearInterval(NCS&&NCS.timer); var ov=$('#ncov'); if(ov) ov.remove(); document.body.style.overflow=''; NCS=null; if(W&&W.ui) Object.keys(W.ui).forEach(function(k){ if(W.ui[k]&&W.ui[k].draw&&W.a.activities[k]&&W.a.activities[k].type==='dict') W.ui[k].draw(); }); };
+  if(ask&&NCS&&NCS.stage<5) modal('<h3>Thoát bài nghe?</h3><p>Phần đã làm được lưu lại trên máy này, lần sau con bấm “Làm tiếp” nhé.</p>',[{label:'Ở lại',cls:'plain',value:false},{label:'Thoát',value:true}]).then(function(r){ if(r){ ncSaveState(); fin(); } });
   else fin();
 }
 function ncFoot(html){ var f=$('#ncf'); if(!f) return; if(!html){ f.style.display='none'; return; } f.style.display=''; $('.in2',f).innerHTML=html; }
 function ncSteps(){ $$('.ncsteps span').forEach(function(sp,k){ sp.className=k+1<NCS.stage?'dn':k+1===NCS.stage?'on':''; }); }
 function ncRender(){
-  if(!NCS) return; ncSteps(); ncStop(); clearInterval(NCS.timer);
+  if(!NCS) return; ncSteps(); ncStop(); if(window.shStopAll) shStopAll(); clearInterval(NCS.timer);
   var b=$('#ncb'); $('#ncov').scrollTop=0;
-  if(NCS.stage===1) ncStudy(b); else if(NCS.stage===2) ncPractice(b); else if(NCS.stage===3) ncDictate(b); else ncSummary(b);
+  if(NCS.stage===1) ncStudy(b); else if(NCS.stage===2) ncPractice(b); else if(NCS.stage===3) ncDictate(b); else if(NCS.stage===4) ncShadow(b); else ncSummary(b);
 }
 /* ① Học từ vựng */
 function ncStudy(b){
@@ -5335,22 +5357,320 @@ function ncCheck(){
 function ncNextBtn(){
   ncSaveState();
   var last=NCS.s>=NCS.L.sents.length-1;
-  ncFoot('<button class="btn sm soft" id="ncrep">🔁 Nghe lại câu</button><button class="btn" id="ncnext">'+(last?'Xem kết quả →':'Câu tiếp →')+'</button>');
+  ncFoot('<button class="btn sm soft" id="ncrep">🔁 Nghe lại câu</button><button class="btn" id="ncnext">'+(last?'Qua phần Shadowing →':'Câu tiếp →')+'</button>');
   $('#ncrep').onclick=ncPlay;
-  $('#ncnext').onclick=function(){ NCS.s++; if(NCS.s>=NCS.L.sents.length) NCS.stage=4; ncSaveState(); ncRender(); };
+  $('#ncnext').onclick=function(){ NCS.s++; if(NCS.s>=NCS.L.sents.length){ NCS.stage=4; NCS.sh=0; NCS.shadRes=NCS.shadRes||[]; } ncSaveState(); ncRender(); };
   var ta=$('#ncin'); if(ta) ta.onkeydown=null;
   var nb=$('#ncnext'); setTimeout(function(){ try{ nb.focus(); }catch(e){} },50);
 }
 function ncResult(){
-  var L=NCS.L, n=L.sents.length, sum=0; for(var k=0;k<n;k++) sum+=(NCS.res[k]&&NCS.res[k].sc)||0;
-  var d=Math.round(sum/n*100), v=NCS.vocab.t?Math.round(NCS.vocab.c/NCS.vocab.t*100):0;
-  return {d:d, v:v, p:Math.round(NC_W_VOCAB*v+(1-NC_W_VOCAB)*d)};
+  var L=NCS.L, n=L.sents.length, sum=0, shSum=0, shCnt=0;
+  for(var k=0;k<n;k++){ sum+=(NCS.res[k]&&NCS.res[k].sc)||0; if(NCS.shadRes&&NCS.shadRes[k]!=null){ shSum+=NCS.shadRes[k]; shCnt++; } }
+  var d=Math.round(sum/n*100), v=NCS.vocab.t?Math.round(NCS.vocab.c/NCS.vocab.t*100):0, sh=shCnt?Math.round(shSum/shCnt):0;
+  return {d:d, v:v, sh:sh, p:Math.round(NC_W_VOCAB*v+(1-NC_W_VOCAB)*d)};
 }
+/* ④ Shadowing + Sơ đồ Ngữ điệu & Nối âm (áp dụng cho cả 40 bài LPTD) */
+(function(){
+  var shPlayCtx=null, shCurSrc=null, shKaraokeRaf=null, shLoopStop=false;
+  var shRecOn=false, shStream=null, shAc=null, shRaf=null, shRec=null, shStu=[], shHeard='';
+
+  function detectPitch(buf, sr){
+    var rms=0; for(var i=0;i<buf.length;i++) rms+=buf[i]*buf[i];
+    rms=Math.sqrt(rms/buf.length); if(rms<0.018) return -1;
+    var minL=Math.floor(sr/340), maxL=Math.floor(sr/80), bestL=-1, bestN=0;
+    for(var lag=minL;lag<=maxL;lag++){
+      var c=0,e1=0,e2=0,n=buf.length-lag;
+      for(var i=0;i<n;i++){ var a=buf[i],b=buf[i+lag]; c+=a*b; e1+=a*a; e2+=b*b; }
+      var norm=c/(Math.sqrt(e1*e2)||1);
+      if(norm>bestN){ bestN=norm; bestL=lag; }
+    }
+    return (bestL>0&&bestN>0.45)?sr/bestL:-1;
+  }
+
+  function trimSentenceBounds(buf, s, e, nextS){
+    var sr=buf.sampleRate, ch=buf.getChannelData(0), step=Math.floor(sr*0.02);
+    function rmsAt(t){
+      var idx=Math.max(0,Math.min(ch.length-step,Math.floor(t*sr))), sum=0;
+      for(var i=0;i<step;i++){ var v=ch[idx+i]; sum+=v*v; }
+      return Math.sqrt(sum/step);
+    }
+    var cleanS=s, cleanE=e;
+    for(var t=s; t<Math.min(e-0.3, s+0.8); t+=0.02){
+      if(rmsAt(t)>0.02){ cleanS=Math.max(s, t-0.04); break; }
+    }
+    if(nextS!=null && cleanE>nextS-0.05){
+      var bestT=Math.max(cleanS+0.4, nextS-0.12), minR=999;
+      for(var t=Math.max(cleanS+0.4, nextS-0.55); t<=Math.min(ch.length/sr-0.05, nextS+0.08); t+=0.015){
+        var r=rmsAt(t); if(r<minR){ minR=r; bestT=t; }
+      }
+      cleanE=bestT;
+    } else {
+      for(var t=e; t>cleanS+0.4; t-=0.02){
+        if(rmsAt(t)>0.02){ cleanE=Math.min(e, t+0.08); break; }
+      }
+    }
+    return { s: cleanS, e: Math.max(cleanS+0.4, cleanE) };
+  }
+
+  function extractCurve(buf, s, e){
+    var sr=buf.sampleRate, ch=buf.getChannelData(0), win=Math.floor(sr*0.045);
+    var i0=Math.max(0,Math.floor(s*sr)), i1=Math.min(ch.length,Math.floor(e*sr)), tot=i1-i0, steps=28, raw=[];
+    for(var i=0;i<steps;i++){
+      var pos=i0+Math.floor((i/steps)*Math.max(1,tot-win));
+      var hz=detectPitch(ch.subarray(pos,Math.min(ch.length,pos+win)),sr);
+      raw.push((hz>75&&hz<400)?Math.max(0,Math.min(1,(hz-95)/200)):null);
+    }
+    var filled=[], last=0.45;
+    for(var i=0;i<raw.length;i++){
+      if(raw[i]!=null){ last=raw[i]; filled.push(raw[i]); }
+      else {
+        var nxt=last; for(var j=i+1;j<raw.length;j++){ if(raw[j]!=null){ nxt=raw[j]; break; } }
+        filled.push((last+nxt)/2);
+      }
+    }
+    return filled.map(function(v,i){ return (filled[Math.max(0,i-1)]+v*2+filled[Math.min(filled.length-1,i+1)])/4; });
+  }
+
+  function buildWords(text, curve){
+    var raw=String(text||'').trim().split(/\s+/).filter(Boolean);
+    var words=raw.map(function(w,i){
+      var clean=w.toLowerCase().replace(/[^a-z']/g,'');
+      var nxt=raw[i+1]?raw[i+1].toLowerCase().replace(/[^a-z']/g,''):'';
+      var endsCons=/[bcdfghjklmnpqrstvwxz]$/.test(clean) || /(ve|se|ce|ge)$/.test(clean);
+      var startsVow=/^[aeiou]/.test(nxt);
+      var hasPunct=/[,;.!?]$/.test(w);
+      return { w:w, lv:'mid', ar:'→', linkNext:(!hasPunct && endsCons && startsVow), pauseAfter:(i<raw.length-1 && /[,;.!?]$/.test(w)) };
+    });
+    var weights=words.map(function(w){ return Math.max(2,w.w.replace(/[^a-zA-Z]/g,'').length)+(w.pauseAfter?3:0); });
+    var sum=weights.reduce(function(a,b){return a+b;},0)||1, acc=0;
+    var ranges=words.map(function(w,i){ var t0=acc/sum; acc+=weights[i]; var t1=acc/sum; return {w:w.w,t0:t0,t1:t1,mid:(t0+t1)/2,i:i}; });
+    if(curve && curve.length>=6){
+      var wVals=ranges.map(function(r){
+        var a=Math.floor(r.t0*(curve.length-1)), b=Math.max(a,Math.ceil(r.t1*(curve.length-1))), s=0, c=0;
+        for(var k=a;k<=b;k++){ s+=curve[k]; c++; } return c?s/c:0.5;
+      });
+      var minV=Math.min.apply(null,wVals), maxV=Math.max.apply(null,wVals), span=Math.max(0.05,maxV-minV);
+      words.forEach(function(w,idx){
+        var rel=(wVals[idx]-minV)/span;
+        if(rel>=0.65){ w.lv='hi'; w.ar='↗ Cao'; }
+        else if(rel<=0.30){ w.lv='lo'; w.ar=(idx===words.length-1||(idx>0&&wVals[idx]<wVals[idx-1]-0.04))?'↘ Xuống':'→'; }
+        else { w.lv='mid'; w.ar='→'; }
+      });
+    }
+    return { words:words, ranges:ranges };
+  }
+
+  window.shStopAll=function(){
+    shLoopStop=true;
+    if(shKaraokeRaf){ cancelAnimationFrame(shKaraokeRaf); shKaraokeRaf=null; }
+    if(shCurSrc){ try{ shCurSrc.onended=null; shCurSrc.stop(); }catch(_){} shCurSrc=null; }
+    if(shRecOn){ shRecOn=false; if(shRaf) cancelAnimationFrame(shRaf); try{if(shRec)shRec.stop();}catch(_){} try{if(shStream)shStream.getTracks().forEach(function(t){t.stop();});}catch(_){} try{if(shAc)shAc.close();}catch(_){} }
+  };
+
+  window.ncShadow=function(b){
+    if(!NCS) return;
+    var L=NCS.L, idx=NCS.sh||0, S=L.sents[idx], nextS=L.sents[idx+1]?L.sents[idx+1].s:null, n=L.sents.length;
+    shStopAll(); shStu=[]; shHeard='';
+    var refCurve=[0.5,0.55,0.6,0.5,0.4,0.3], bounds={s:S.s,e:S.e}, meta=buildWords(S.en,null);
+
+    b.innerHTML='<div class="card"><div class="row between"><b>🎙️ Shadowing Câu '+(idx+1)+'/'+n+'</b><span class="muted small">Nghe 3 lần → Đọc theo đường sóng (≥ 70% qua câu)</span></div>'+
+      '<div class="ncbar"><i style="width:'+Math.round(idx/n*100)+'%"></i></div>'+
+      '<div style="font-weight:800;font-size:17px;margin-top:6px">“'+esc(S.en)+'”</div><div class="muted small" style="margin-bottom:10px">🇻🇳 '+esc(S.vi)+'</div>'+
+      '<div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn sm soft" id="shSlow">🐢 Nghe chậm (0.8x)</button><button class="btn sm" id="shPlay3">🔊 Nghe mẫu 3 lần (<span id="shCnt">0</span>/3)</button><span class="muted small" id="shLd"></span></div>'+
+      '<div style="margin-top:10px;font-size:12.5px;font-weight:700">📊 Sơ đồ Cao độ (↗ Cao / ↘ Xuống), Nối âm (<span style="color:#ec4899">‿</span>) &amp; Ngắt nghỉ (<span style="color:#b45309">|</span>):</div>'+
+      '<div class="sh-flow" id="shFlow"></div>'+
+      '<div class="sh-pbox"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:12px;margin-bottom:6px"><span>📈 <b>Đường Cao Độ (Hz)</b> — <span style="color:#38bdf8">━━ Mẫu chuẩn</span> · <span style="color:#f472b6">━━ Giọng của bạn</span></span><span id="shHz" style="color:#fde047;font-weight:700">Sẵn sàng thu âm</span></div><canvas id="shCv" width="840" height="175"></canvas></div>'+
+      '<div class="row" style="justify-content:center;gap:10px;margin-top:10px"><button class="btn accent" id="shRecBtn">🎙️ Bấm Thu Âm Shadowing (AI Chấm)</button><button class="btn sm plain" id="shRst">🔄 Làm lại</button></div>'+
+      '<div id="shRes" style="display:none;margin-top:14px;border-top:1.5px solid var(--line);padding-top:12px"><div style="font-weight:700;margin-bottom:6px">🗣️ Máy nghe được: <span id="shHeard" style="color:var(--brand)"></span></div>'+
+      '<div class="sh-scs"><div class="sh-sc"><b id="shP">0</b><span>Phát âm</span></div><div class="sh-sc"><b id="shL">0</b><span>Nối âm</span></div><div class="sh-sc"><b id="shI">0</b><span>Nhấn nhá</span></div><div class="sh-sc" style="background:#ecfdf5;border-color:#86efac"><b id="shT" style="color:#059669">0</b><span>Tổng điểm</span></div></div>'+
+      '<div id="shTips" style="margin-top:10px;border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:600;border:1.5px solid #fde68a"></div>'+
+      '<div id="shActs" class="row" style="justify-content:center;gap:8px;margin-top:10px"></div></div></div>';
+    ncFoot('');
+
+    function drawFlow(){
+      var fl=$('#shFlow'); if(!fl) return;
+      fl.innerHTML=meta.words.map(function(w,k){
+        return '<div class="sh-wb '+w.lv+'" id="shwb-'+k+'"><span class="ar">'+w.ar+'</span><span class="tx">'+esc(w.w)+'</span></div>'+
+          (w.linkNext?'<span class="sh-lnk">‿</span>':'')+(w.pauseAfter?'<span class="sh-pau">| Nghỉ 0.2s</span>':'');
+      }).join('');
+    }
+    function setKaraoke(wIdx){
+      $$('.sh-wb.karaoke').forEach(function(el){ el.classList.remove('karaoke'); });
+      if(wIdx!=null){ var el=$('#shwb-'+wIdx); if(el) el.classList.add('karaoke'); }
+    }
+    function drawCv(prog){
+      var cv=$('#shCv'); if(!cv) return; var ctx=cv.getContext('2d'), W=cv.width, H=cv.height;
+      ctx.clearRect(0,0,W,H);
+      ctx.strokeStyle='rgba(148,163,184,0.18)'; ctx.lineWidth=1;
+      [34,84,134].forEach(function(y){ ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(W,y); ctx.stroke(); });
+      ctx.fillStyle='rgba(148,163,184,0.65)'; ctx.font='11px sans-serif';
+      ctx.fillText('Cao',8,28); ctx.fillText('Trung',8,78); ctx.fillText('Thấp',8,128);
+      var activeW=prog!=null?(meta.ranges.filter(function(r){return prog>=r.t0&&prog<=r.t1;})[0]||meta.ranges[meta.ranges.length-1]):null;
+      ctx.textAlign='center';
+      meta.ranges.forEach(function(r){
+        var wx=34+r.mid*(W-68), on=activeW&&activeW.i===r.i;
+        ctx.font=on?'800 12.5px sans-serif':'600 11px sans-serif';
+        ctx.fillStyle=on?'#fde047':'rgba(203,213,225,0.72)';
+        ctx.fillText(r.w,wx,H-7);
+      });
+      ctx.textAlign='left';
+      function curve(arr,col,dash){
+        if(!arr||arr.length<2) return;
+        ctx.save(); ctx.strokeStyle=col; ctx.lineWidth=3.5; ctx.lineJoin='round'; ctx.lineCap='round';
+        if(dash) ctx.setLineDash([7,5]); ctx.beginPath();
+        arr.forEach(function(v,i){ var x=34+(i/(arr.length-1))*(W-68), y=H-26-Math.max(0,Math.min(1,v))*(H-50); if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y); });
+        ctx.stroke(); ctx.restore();
+      }
+      curve(refCurve,'#38bdf8',true);
+      if(shStu.length>1) curve(shStu,'#f472b6',false);
+      if(prog!=null&&refCurve.length>1){
+        var f=Math.max(0,Math.min(1,prog))*(refCurve.length-1), i0=Math.floor(f), i1=Math.min(refCurve.length-1,i0+1);
+        var v=refCurve[i0]+(refCurve[i1]-refCurve[i0])*(f-i0), px=34+prog*(W-68), py=H-26-Math.max(0,Math.min(1,v))*(H-50);
+        ctx.save(); ctx.strokeStyle='rgba(250,204,21,0.45)'; ctx.lineWidth=2; ctx.setLineDash([4,4]);
+        ctx.beginPath(); ctx.moveTo(px,14); ctx.lineTo(px,H-22); ctx.stroke(); ctx.restore();
+        ctx.fillStyle='#fde047'; ctx.strokeStyle='#fff'; ctx.lineWidth=2;
+        ctx.beginPath(); ctx.arc(px,py,9,0,Math.PI*2); ctx.fill(); ctx.stroke();
+        var lbl='🎵 '+(activeW?activeW.w:''); ctx.font='800 12px sans-serif';
+        var tw=ctx.measureText(lbl).width+14, bx=Math.max(8,Math.min(W-tw-8,px-tw/2)), by=Math.max(4,py-32);
+        ctx.fillStyle='#f59e0b'; ctx.beginPath(); if(ctx.roundRect) ctx.roundRect(bx,by,tw,22,11); else ctx.rect(bx,by,tw,22); ctx.fill();
+        ctx.fillStyle='#fff'; ctx.textAlign='center'; ctx.fillText(lbl,bx+tw/2,by+15); ctx.textAlign='left';
+      }
+    }
+
+    drawFlow(); drawCv(null);
+    var ld=$('#shLd'), decodedBuf=null;
+    if(ld) ld.textContent='Đang tải audio…';
+    ncLoadAudio(L.n).then(function(){ return NC_BUF[L.n]; }).then(function(buf){
+      if(!NCS||NCS.sh!==idx) return;
+      decodedBuf=buf;
+      if(buf){
+        bounds=trimSentenceBounds(buf,S.s,S.e,nextS);
+        refCurve=extractCurve(buf,bounds.s,bounds.e);
+        meta=buildWords(S.en,refCurve);
+        drawFlow(); drawCv(null);
+      }
+      if(ld) ld.textContent='';
+    }).catch(function(){ if(ld) ld.textContent='Chưa tải được audio'; });
+
+    function playSlice(rate, onDone){
+      if(!decodedBuf){ toast('Đang tải audio, con đợi 1 giây nhé.'); return; }
+      if(shKaraokeRaf) cancelAnimationFrame(shKaraokeRaf);
+      if(shCurSrc){ try{ shCurSrc.onended=null; shCurSrc.stop(); }catch(_){} }
+      if(!shPlayCtx) shPlayCtx=new (window.AudioContext||window.webkitAudioContext)();
+      if(shPlayCtx.state==='suspended') shPlayCtx.resume();
+      var dur=Math.max(0.1,bounds.e-bounds.s), src=shPlayCtx.createBufferSource();
+      src.buffer=decodedBuf; src.playbackRate.value=rate; src.connect(shPlayCtx.destination); shCurSrc=src;
+      var t0=performance.now(), playMs=(dur/rate)*1000;
+      function anim(){
+        if(shCurSrc!==src) return;
+        var p=Math.max(0,Math.min(1,(performance.now()-t0)/playMs));
+        var wO=meta.ranges.filter(function(r){return p>=r.t0&&p<=r.t1;})[0]||meta.ranges[meta.ranges.length-1];
+        setKaraoke(wO?wO.i:null); drawCv(p);
+        if(p<1) shKaraokeRaf=requestAnimationFrame(anim);
+      }
+      shKaraokeRaf=requestAnimationFrame(anim);
+      src.onended=function(){
+        if(shCurSrc!==src) return; shCurSrc=null;
+        if(shKaraokeRaf) cancelAnimationFrame(shKaraokeRaf);
+        setKaraoke(null); drawCv(null); if(onDone) onDone();
+      };
+      src.start(0,bounds.s,dur);
+    }
+
+    $('#shSlow').onclick=function(){ shLoopStop=false; playSlice(0.8); };
+    $('#shPlay3').onclick=function(){
+      shLoopStop=false; var k=0;
+      function next(){ if(shLoopStop||k>=3||!NCS||NCS.sh!==idx) return; k++; var c=$('#shCnt'); if(c) c.textContent=k; playSlice(1.0,function(){ if(!shLoopStop&&k<3) setTimeout(next,420); }); }
+      next();
+    };
+
+    function scoreIt(){
+      var tgt=S.en.toLowerCase().replace(/[^a-z0-9'\s]/g,'').split(/\s+/).filter(Boolean);
+      var usr=(shHeard||'').toLowerCase().replace(/[^a-z0-9'\s]/g,'').split(/\s+/).filter(Boolean);
+      var uSet={}; usr.forEach(function(w){ uSet[w]=1; });
+      var missed=[], hits=0; tgt.forEach(function(w){ if(uSet[w]) hits++; else missed.push(w); });
+      var pSc=usr.length?(missed.length===0?100:Math.round(hits/tgt.length*100)):(shStu.length>=10?60:0);
+      var lnkGrps=[], curG=[]; meta.words.forEach(function(w){ curG.push(w.w); if(!w.linkNext){ if(curG.length>1) lnkGrps.push(curG.join(' ‿ ')); curG=[]; } });
+      var lSc=shStu.length<8?40:(shStu.length<14?78:(missed.length?Math.max(65,100-missed.length*12):100));
+      var iSc=100;
+      if(shStu.length<6) iSc=35;
+      else {
+        var mR=refCurve.reduce(function(a,b){return a+b;},0)/refCurve.length;
+        var mS=shStu.reduce(function(a,b){return a+b;},0)/shStu.length, dSum=0;
+        for(var i=0;i<refCurve.length;i++){ var si=Math.min(shStu.length-1,Math.floor((i/(refCurve.length-1))*(shStu.length-1))); dSum+=Math.abs((refCurve[i]-mR)-(shStu[si]-mS)); }
+        var avgD=dSum/refCurve.length; iSc=avgD<=0.14?100:Math.max(35,Math.round(100-(avgD-0.14)*165));
+      }
+      var tot=Math.round(pSc*0.4+lSc*0.3+iSc*0.3), ok=tot>=70;
+      NCS.shadRes[idx]=Math.max(NCS.shadRes[idx]||0,tot); ncSaveState();
+      $('#shHeard').textContent=shHeard||'(Chưa nghe rõ — kiểm tra micro)';
+      $('#shP').textContent=pSc; $('#shL').textContent=lSc; $('#shI').textContent=iSc; $('#shT').textContent=tot;
+      var tb=$('#shTips'), ab=$('#shActs'), tips=[];
+      var hiW=meta.words.filter(function(w){return w.lv==='hi';}).map(function(w){return w.w;});
+      if(ok){
+        tb.style.background='#ecfdf5'; tb.style.borderColor='#86efac'; tb.style.color='#166534';
+        tips.push('🌟 <b>Đạt '+tot+'/100 điểm (≥ 70%)!</b>');
+        if(tot<95){
+          if(pSc<95&&missed.length) tips.push('• Phát âm rõ hơn: '+esc(missed.join(', ')));
+          if(lSc<95&&lnkGrps.length) tips.push('• Nối âm liền hơn: '+esc(lnkGrps.join(', ')));
+          if(iSc<95&&hiW.length) tips.push('• Nhấn cao hơn ở: '+esc(hiW.join(', ')));
+        }
+        tb.innerHTML=tips.join('<br>');
+        var last=idx>=n-1;
+        ab.innerHTML='<button class="btn" style="background:#10b981;color:#fff" id="shNext">'+(last?'Xem tổng kết →':'Tiếp tục Câu '+(idx+2)+' →')+'</button><button class="btn sm plain" id="shAgain">🎙️ Thu lại</button>';
+        $('#shNext').onclick=function(){ if(last) NCS.stage=5; else NCS.sh=idx+1; ncSaveState(); ncRender(); };
+        $('#shAgain').onclick=function(){ $('#shRst').click(); $('#shRecBtn').click(); };
+      } else {
+        tb.style.background='#fef2f2'; tb.style.borderColor='#fca5a5'; tb.style.color='#991b1b';
+        tips.push('⚠️ <b>Chưa đạt '+tot+'/100</b> (cần ≥ 70% để qua câu). Các chỗ cần sửa:');
+        if(pSc<95) tips.push(missed.length?'• <b>Phát âm ('+pSc+'đ):</b> Chưa nghe rõ từ: <b>'+esc(missed.join(', '))+'</b>':'• <b>Phát âm ('+pSc+'đ):</b> Đọc to, rõ hơn vào micro.');
+        if(lSc<95) tips.push('• <b>Nối âm ('+lSc+'đ):</b> Đọc liền hơi '+(lnkGrps.length?'cụm <b>'+esc(lnkGrps.join(', '))+'</b>':'theo dấu ‿')+'.');
+        if(iSc<95) tips.push('• <b>Nhấn nhá ('+iSc+'đ):</b> '+(hiW.length?'Nhấn cao ở <b>'+esc(hiW.join(', '))+'</b> (↗ Cao)':'Bám theo đường cong xanh')+'.');
+        tb.innerHTML=tips.join('<br>');
+        ab.innerHTML='<button class="btn accent" id="shReRec">🎙️ Bấm ghi âm lại câu này</button><button class="btn sm soft" id="shRePlay">🔊 Nghe lại mẫu</button>';
+        $('#shReRec').onclick=function(){ $('#shRst').click(); $('#shRecBtn').click(); };
+        $('#shRePlay').onclick=function(){ playSlice(1.0); };
+      }
+      $('#shRes').style.display='block';
+    }
+
+    function stopRec(){
+      shRecOn=false; var rb=$('#shRecBtn'); if(rb) rb.textContent='🎙️ Bấm Thu Âm Shadowing (AI Chấm)';
+      if(shRaf) cancelAnimationFrame(shRaf);
+      try{if(shRec)shRec.stop();}catch(_){}
+      try{if(shStream)shStream.getTracks().forEach(function(t){t.stop();});}catch(_){}
+      try{if(shAc)shAc.close();}catch(_){}
+      var hz=$('#shHz'); if(hz) hz.textContent='Đã thu xong!';
+      setTimeout(scoreIt,350);
+    }
+
+    $('#shRecBtn').onclick=function(){
+      if(shRecOn){ stopRec(); return; }
+      if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){ toast('Trình duyệt chưa hỗ trợ thu âm.'); return; }
+      navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){
+        shStream=st; shAc=new (window.AudioContext||window.webkitAudioContext)();
+        var src=shAc.createMediaStreamSource(st), an=shAc.createAnalyser(); an.fftSize=2048; src.connect(an);
+        var buf=new Float32Array(an.fftSize); shStu=[]; shHeard=''; shRecOn=true;
+        $('#shRecBtn').textContent='⏹️ Dừng & Chấm điểm';
+        var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+        if(SR){ shRec=new SR(); shRec.lang='en-US'; shRec.continuous=true; shRec.interimResults=true; shRec.onresult=function(ev){ shHeard=Array.from(ev.results).map(function(r){return r[0].transcript;}).join(' ').trim(); }; shRec.start(); }
+        function tick(){
+          if(!shRecOn) return;
+          an.getFloatTimeDomainData(buf);
+          var hz=detectPitch(buf,shAc.sampleRate);
+          if(hz>75&&hz<400){ shStu.push(Math.max(0,Math.min(1,(hz-95)/200))); var h=$('#shHz'); if(h) h.textContent='Đang thu: '+Math.round(hz)+' Hz'; drawCv(null); }
+          shRaf=requestAnimationFrame(tick);
+        }
+        shRaf=requestAnimationFrame(tick);
+      }).catch(function(e){ toast('Cần cấp quyền Micro: '+(e&&e.message||e)); });
+    };
+    $('#shRst').onclick=function(){ shStu=[]; shHeard=''; $('#shRes').style.display='none'; $('#shHz').textContent='Sẵn sàng thu âm'; drawCv(null); };
+  };
+})();
 function ncSummary(b){
   var L=NCS.L, R=ncResult(), stars=R.p>=90?'⭐⭐⭐':R.p>=70?'⭐⭐':R.p>=40?'⭐':'💪';
   var ic=function(x){ return !x?'⬜':x.t===1?'✅':x.t===2?'🟡':x.t===3?'🟠':'❌'; };
   b.innerHTML='<div class="card result"><div class="stars">'+stars+'</div><div class="big">'+R.p+'%</div><h2 style="margin:0">'+(R.p>=90?'Xuất sắc!':R.p>=70?'Giỏi lắm!':R.p>=40?'Cố gắng thêm chút nữa nhé!':'Con nghe lại và làm lại nhé!')+'</h2>'+
-    '<div class="ncsum"><div><b>'+R.v+'%</b>Luyện từ vựng</div><div><b>'+R.d+'%</b>Chép chính tả</div><div><b>'+R.p+'%</b>Phần 1</div></div>'+
+    '<div class="ncsum"><div><b>'+R.v+'%</b>Luyện từ vựng</div><div><b>'+R.d+'%</b>Chép chính tả</div><div><b>'+R.sh+'%</b>Shadowing</div><div><b>'+R.p+'%</b>Phần 1</div></div>'+
     '<p class="muted small">Phần 1 = 20% luyện từ vựng + 80% chép chính tả. Mỗi câu: đúng lần 1 = 100%, lần 2 = 70%, lần 3 = 40%, phải xem đáp án = tối đa 30%.</p></div>'+
     '<div class="card"><h3 style="margin-top:0">Từng câu</h3><div class="muted small" style="margin-bottom:6px">✅ đúng lần 1 · 🟡 lần 2 · 🟠 lần 3 · ❌ xem đáp án</div><div class="nclist">'+
     L.sents.map(function(S,k){ return '<div class="r"><span>'+ic(NCS.res[k])+'</span><span>'+esc(S.en)+'<br><span class="muted small">'+esc(S.vi)+'</span></span></div>'; }).join('')+'</div></div>';
@@ -5358,7 +5678,7 @@ function ncSummary(b){
   $('#ncredo').onclick=function(){ ncPut(NCS.i,null); NCS.stage=1; NCS.res=[]; NCS.s=0; NCS.ex=0; NCS.order=null; ncRender(); };
   $('#ncsave').onclick=function(){
     var i=NCS.i;
-    W.answers[i]={done:true, n:L.n, pct:R.p, vocab:R.v, dict:R.d, vc:NCS.vocab.c, vt:NCS.vocab.t, tries:L.sents.map(function(_,k){ return NCS.res[k]?NCS.res[k].t:0; })};
+    W.answers[i]={done:true, n:L.n, pct:R.p, vocab:R.v, dict:R.d, shadow:R.sh, vc:NCS.vocab.c, vt:NCS.vocab.t, tries:L.sents.map(function(_,k){ return NCS.res[k]?NCS.res[k].t:0; })};
     ncPut(i,null); ncClose(false); updateProgress(); ncAutoSave(i);
   };
 }
