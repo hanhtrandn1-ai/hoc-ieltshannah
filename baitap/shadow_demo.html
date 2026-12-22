@@ -29,6 +29,7 @@
     .wbox.hi{transform:translateY(-16px);border-color:#ec4899;background:#fdf2f8;box-shadow:0 6px 14px rgba(236,72,153,.16)}
     .wbox.mid{transform:translateY(-7px);border-color:#6366f1}
     .wbox.lo{transform:translateY(0);color:#475569}
+    .wbox.karaoke{background:linear-gradient(135deg,#fef08a,#fde047)!important;border-color:#f59e0b!important;color:#78350f!important;box-shadow:0 0 0 4px rgba(250,204,21,.45),0 10px 22px rgba(245,158,11,.35)!important;scale:1.12;z-index:3}
     .wbox .ar{font-size:12px;font-weight:800;line-height:1;margin-bottom:2px}
     .wbox.hi .ar{color:#db2777}.wbox.mid .ar{color:#4f46e5}.wbox.lo .ar{color:#64748b}
     .wbox .tx{font-family:"Lexend",sans-serif;font-size:17px;font-weight:700}
@@ -220,9 +221,28 @@ function extractAllRefContours(buf){
         filled.push((last + next) / 2);
       }
     }
-    if (filled.length >= 6) sent.refCurve = filled;
+    // Smooth 3-point moving average to remove single-frame jitter
+    const smooth = filled.map((v, i) => {
+      const a = filled[Math.max(0, i - 1)], b = filled[i], c = filled[Math.min(filled.length - 1, i + 1)];
+      return (a + b * 2 + c) / 4;
+    });
+    if (smooth.length >= 6) sent.refCurve = smooth;
   });
 }
+
+function getWordRanges(sent){
+  const weights = sent.words.map(w => Math.max(2, w.w.replace(/[^a-zA-Z]/g, "").length) + (w.pauseAfter ? 3 : 0));
+  const sum = weights.reduce((a, b) => a + b, 0) || 1;
+  let acc = 0;
+  return sent.words.map((w, i) => {
+    const t0 = acc / sum;
+    acc += weights[i];
+    const t1 = acc / sum;
+    return { w: w.w, t0, t1, mid: (t0 + t1) / 2, i };
+  });
+}
+
+let karaokeRaf = null, activePlayProgress = null;
 
 function renderTabs(){
   document.getElementById("sentTabs").innerHTML = DEMO_SENTS.map((s, i) =>
@@ -244,25 +264,61 @@ function renderSent(){
   document.getElementById("sTitle").textContent = `Câu ${s.id}: "${s.text}"`;
   document.getElementById("sVi").textContent = `Nghĩa tiếng Việt: ${s.vi}`;
   document.getElementById("flowBox").innerHTML = s.words.map((w, idx) => `
-    <div class="wbox ${w.lv}">
+    <div class="wbox ${w.lv}" id="wbox-${idx}">
       <span class="ar">${w.ar}</span>
       <span class="tx">${w.w}</span>
     </div>
     ${w.linkNext ? '<span class="link-arc" title="Nối âm">‿</span>' : ''}
     ${w.pauseAfter ? '<span class="pause-bar" title="Ngắt nhịp ngắn">| Nghỉ 0.2s</span>' : ''}
   `).join("");
-  drawPitchCanvas();
+  drawPitchCanvas(activePlayProgress);
 }
 
-function drawPitchCanvas(){
+function setKaraokeWord(idx){
+  document.querySelectorAll(".wbox.karaoke").forEach(el => el.classList.remove("karaoke"));
+  if (idx != null) {
+    const el = document.getElementById("wbox-" + idx);
+    if (el) el.classList.add("karaoke");
+  }
+}
+
+function drawPitchCanvas(playProgress = null){
   const cv = document.getElementById("pitchCv"), ctx = cv.getContext("2d");
   const W = cv.width, H = cv.height;
   ctx.clearRect(0, 0, W, H);
   // Grid lines (Hz bands)
   ctx.strokeStyle = "rgba(148,163,184,0.18)"; ctx.lineWidth = 1;
-  [40, 95, 150].forEach(y => { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); });
+  [36, 90, 144].forEach(y => { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); });
   ctx.fillStyle = "rgba(148,163,184,0.65)"; ctx.font = "11px sans-serif";
-  ctx.fillText("Cao (280 Hz)", 8, 34); ctx.fillText("Trung (180 Hz)", 8, 90); ctx.fillText("Thấp (110 Hz)", 8, 145);
+  ctx.fillText("Cao (280 Hz)", 8, 30); ctx.fillText("Trung (180 Hz)", 8, 84); ctx.fillText("Thấp (110 Hz)", 8, 138);
+
+  const sent = DEMO_SENTS[curIdx];
+  const ranges = getWordRanges(sent);
+  let activeWordObj = null;
+  if (playProgress != null) {
+    activeWordObj = ranges.find(r => playProgress >= r.t0 && playProgress <= r.t1) || ranges[ranges.length - 1];
+  }
+
+  // Word labels along bottom X-axis (Karaoke guide)
+  ctx.textAlign = "center";
+  ranges.forEach(r => {
+    const wx = 34 + r.mid * (W - 68);
+    const isOn = activeWordObj && activeWordObj.i === r.i;
+    ctx.font = isOn ? "800 13px sans-serif" : "600 11.5px sans-serif";
+    ctx.fillStyle = isOn ? "#fde047" : "rgba(203,213,225,0.72)";
+    ctx.fillText(r.w, wx, H - 8);
+  });
+  ctx.textAlign = "left";
+
+  const getXY = (arr, t) => {
+    const f = Math.max(0, Math.min(1, t)) * (arr.length - 1);
+    const i0 = Math.floor(f), i1 = Math.min(arr.length - 1, i0 + 1);
+    const v = arr[i0] + (arr[i1] - arr[i0]) * (f - i0);
+    return {
+      x: 34 + Math.max(0, Math.min(1, t)) * (W - 68),
+      y: H - 30 - Math.max(0, Math.min(1, v)) * (H - 56)
+    };
+  };
 
   const drawCurve = (arr, color, dashed) => {
     if (!arr || arr.length < 2) return;
@@ -271,22 +327,66 @@ function drawPitchCanvas(){
     if (dashed) ctx.setLineDash([8, 6]);
     ctx.beginPath();
     arr.forEach((v, i) => {
-      const x = 30 + (i / (arr.length - 1)) * (W - 60);
-      const y = H - 25 - Math.max(0, Math.min(1, v)) * (H - 50);
+      const x = 34 + (i / (arr.length - 1)) * (W - 68);
+      const y = H - 30 - Math.max(0, Math.min(1, v)) * (H - 56);
       if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
     });
     ctx.stroke();
     ctx.restore();
   };
 
-  drawCurve(DEMO_SENTS[curIdx].refCurve, "#38bdf8", true);
+  drawCurve(sent.refCurve, "#38bdf8", true);
   if (stuCurve.length > 1) drawCurve(stuCurve, "#f472b6", false);
+
+  // Karaoke bouncing ball / music note on refCurve
+  if (playProgress != null && sent.refCurve && sent.refCurve.length > 1) {
+    const pt = getXY(sent.refCurve, playProgress);
+    // Vertical guide line
+    ctx.save();
+    ctx.strokeStyle = "rgba(250,204,21,0.45)";
+    ctx.lineWidth = 2;
+    ctx.setLineDash([4, 4]);
+    ctx.beginPath(); ctx.moveTo(pt.x, 16); ctx.lineTo(pt.x, H - 24); ctx.stroke();
+    ctx.restore();
+
+    // Glowing golden orb
+    const g = ctx.createRadialGradient(pt.x, pt.y, 2, pt.x, pt.y, 22);
+    g.addColorStop(0, "rgba(250,204,21,0.95)");
+    g.addColorStop(0.5, "rgba(245,158,11,0.55)");
+    g.addColorStop(1, "rgba(245,158,11,0)");
+    ctx.fillStyle = g;
+    ctx.beginPath(); ctx.arc(pt.x, pt.y, 22, 0, Math.PI * 2); ctx.fill();
+
+    ctx.fillStyle = "#fde047";
+    ctx.strokeStyle = "#ffffff";
+    ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.arc(pt.x, pt.y, 10, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+    // Music note + word pill
+    const lbl = "🎵 " + (activeWordObj ? activeWordObj.w : "");
+    ctx.font = "800 13px sans-serif";
+    const tw = ctx.measureText(lbl).width + 16;
+    const bx = Math.max(8, Math.min(W - tw - 8, pt.x - tw / 2));
+    const by = Math.max(6, pt.y - 36);
+    ctx.fillStyle = "#f59e0b";
+    ctx.beginPath();
+    ctx.roundRect(bx, by, tw, 24, 12);
+    ctx.fill();
+    ctx.fillStyle = "#ffffff";
+    ctx.textAlign = "center";
+    ctx.fillText(lbl, bx + tw / 2, by + 16);
+    ctx.textAlign = "left";
+  }
 }
 
 function stopRefAudio(){
   refLoopCancelled = true;
   if (refPlayTimer) { clearInterval(refPlayTimer); refPlayTimer = null; }
+  if (karaokeRaf) { cancelAnimationFrame(karaokeRaf); karaokeRaf = null; }
+  activePlayProgress = null;
+  setKaraokeWord(null);
   if (realAudioEl) { try { realAudioEl.pause(); } catch(_){} }
+  drawPitchCanvas(null);
 }
 
 function playSliceOnce(rate, onDone){
@@ -296,18 +396,36 @@ function playSliceOnce(rate, onDone){
     return;
   }
   if (refPlayTimer) { clearInterval(refPlayTimer); refPlayTimer = null; }
+  if (karaokeRaf) { cancelAnimationFrame(karaokeRaf); karaokeRaf = null; }
   try { realAudioEl.pause(); } catch(_){}
   realAudioEl.playbackRate = rate;
   realAudioEl.currentTime = sent.s;
   const p = realAudioEl.play();
   if (p && p.catch) p.catch(() => {});
+
+  const ranges = getWordRanges(sent);
+  const anim = () => {
+    if (!realAudioEl || realAudioEl.paused || realAudioEl.currentTime >= sent.e || realAudioEl.ended) return;
+    const prog = Math.max(0, Math.min(1, (realAudioEl.currentTime - sent.s) / Math.max(0.1, sent.e - sent.s)));
+    activePlayProgress = prog;
+    const wObj = ranges.find(r => prog >= r.t0 && prog <= r.t1) || ranges[ranges.length - 1];
+    setKaraokeWord(wObj ? wObj.i : null);
+    drawPitchCanvas(prog);
+    karaokeRaf = requestAnimationFrame(anim);
+  };
+  karaokeRaf = requestAnimationFrame(anim);
+
   refPlayTimer = setInterval(() => {
     if (!realAudioEl || realAudioEl.currentTime >= sent.e || realAudioEl.ended) {
       clearInterval(refPlayTimer); refPlayTimer = null;
+      if (karaokeRaf) { cancelAnimationFrame(karaokeRaf); karaokeRaf = null; }
+      activePlayProgress = null;
+      setKaraokeWord(null);
       try { realAudioEl.pause(); } catch(_){}
+      drawPitchCanvas(null);
       if (onDone) onDone();
     }
-  }, 35);
+  }, 30);
 }
 
 function playRef(rate = 0.8){
@@ -332,20 +450,25 @@ function playRef3(){
   runNext();
 }
 
-// Autocorrelation F0 Pitch Detector (browser-native Praat-like pitch extraction)
+// Autocorrelation F0 Pitch Detector with normalized voiced check (browser-native Praat-like)
 function detectPitch(buf, sampleRate){
   let rms = 0;
   for (let i = 0; i < buf.length; i++) rms += buf[i] * buf[i];
   rms = Math.sqrt(rms / buf.length);
-  if (rms < 0.015) return -1;
-  const minLag = Math.floor(sampleRate / 380), maxLag = Math.floor(sampleRate / 80);
-  let bestLag = -1, bestCorr = 0;
+  if (rms < 0.018) return -1;
+  const minLag = Math.floor(sampleRate / 340), maxLag = Math.floor(sampleRate / 80);
+  let bestLag = -1, bestNorm = 0;
   for (let lag = minLag; lag <= maxLag; lag++){
-    let corr = 0;
-    for (let i = 0; i < buf.length - lag; i++) corr += buf[i] * buf[i + lag];
-    if (corr > bestCorr){ bestCorr = corr; bestLag = lag; }
+    let corr = 0, e1 = 0, e2 = 0;
+    const n = buf.length - lag;
+    for (let i = 0; i < n; i++) {
+      const a = buf[i], b = buf[i + lag];
+      corr += a * b; e1 += a * a; e2 += b * b;
+    }
+    const norm = corr / (Math.sqrt(e1 * e2) || 1);
+    if (norm > bestNorm){ bestNorm = norm; bestLag = lag; }
   }
-  return bestLag > 0 ? sampleRate / bestLag : -1;
+  return (bestLag > 0 && bestNorm > 0.45) ? sampleRate / bestLag : -1;
 }
 
 async function toggleRecord(){
