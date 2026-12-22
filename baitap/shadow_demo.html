@@ -49,7 +49,7 @@
 <div class="wrap">
   <div class="head">
     <div style="font-size:12px;font-weight:700;opacity:.85;margin-bottom:4px">BẢN THỬ NGHIỆM (DEMO) · XÂY NỀN PRE-IELTS DICTATION UNIT 1</div>
-    <h1>🎙️ Shadowing + Sơ Đồ Ngữ Điệu &amp; Nối Âm (Praat-Style trên Web)</h1>
+    <h1>🎙️ Shadowing + Sơ Đồ Ngữ Điệu &amp; Nối Âm</h1>
     <p style="margin:0;opacity:.92;font-size:14px">Nghe câu gốc 3 lần → Quan sát từ cao/thấp, nối âm <b>‿</b> &amp; ngắt nghỉ <b>|</b> → Bấm thu âm bắt chước y chang để AI chấm 3 điểm!</p>
   </div>
 
@@ -62,7 +62,7 @@
         <div style="font-size:13px;color:var(--muted)" id="sVi"></div>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-        <span id="audioStatus" style="font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;background:#fef3c7;color:#92400e">⏳ Đang tải giọng thật LPTD Unit 1...</span>
+        <span id="audioStatus" style="font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;background:#fef3c7;color:#92400e">⏳ Đang tải audio...</span>
         <button class="btn btn-soft" id="btnSlow" onclick="playRef(0.8)">🐢 Nghe chậm (0.8x)</button>
         <button class="btn btn-brand" id="btnPlay3" onclick="playRef3()">🔊 Nghe mẫu 3 lần (<span id="listenCnt">0</span>/3)</button>
       </div>
@@ -94,7 +94,8 @@
         <div class="sc"><b id="scPitch">0</b><span>Ngữ điệu Pitch (/100)</span></div>
         <div class="sc" style="background:#ecfdf5;border-color:#86efac"><b id="scTotal" style="color:#059669">0</b><span>Tổng điểm (/100)</span></div>
       </div>
-      <div id="aiTips" style="margin-top:12px;background:#fffbeb;border:1.5px solid #fde68a;border-radius:12px;padding:10px 14px;font-size:13.5px;font-weight:600;color:#78350f"></div>
+      <div id="aiTips" style="margin-top:12px;background:#fffbeb;border:1.5px solid #fde68a;border-radius:12px;padding:12px 14px;font-size:13.5px;font-weight:600;color:#78350f"></div>
+      <div id="resultActions" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px"></div>
     </div>
   </div>
 </div>
@@ -185,8 +186,7 @@ async function initRealAudio(){
     extractAllRefContours(realAudioBuf);
     try { ac.close(); } catch(_){}
 
-    st.textContent = "✅ Đã nạp giọng thật LPTD Unit 1 (MP3 gốc)";
-    st.style.background = "#dcfce7"; st.style.color = "#166534";
+    st.style.display = "none";
     renderSent();
   } catch (e) {
     st.textContent = "⚠️ Lỗi tải audio gốc: " + (e.message || e);
@@ -566,41 +566,108 @@ function scoreShadowing(){
   const s = DEMO_SENTS[curIdx];
   const tgtWords = s.text.toLowerCase().replace(/[^a-z0-9'\s]/g, "").split(/\s+/).filter(Boolean);
   const usrWords = (heardText || "").toLowerCase().replace(/[^a-z0-9'\s]/g, "").split(/\s+/).filter(Boolean);
-  let hits = 0;
   const uSet = new Set(usrWords);
-  tgtWords.forEach(w => { if (uSet.has(w)) hits++; });
-  const pronScore = usrWords.length ? Math.round((hits / tgtWords.length) * 100) : Math.min(82, stuCurve.length ? 70 : 0);
+  const missedWords = [];
+  let hits = 0;
+  tgtWords.forEach(w => {
+    if (uSet.has(w)) hits++;
+    else missedWords.push(w);
+  });
 
-  // Linking score: continuity of voiced pitch frames around linking zones
-  const linkScore = stuCurve.length >= 12 ? Math.min(98, 68 + Math.round(Math.min(30, stuCurve.length / 2))) : 45;
+  // 1. Phát âm: 100 nếu đúng đủ tất cả từ; chỉ trừ theo số từ sai/thiếu
+  const pronScore = usrWords.length
+    ? (missedWords.length === 0 ? 100 : Math.round((hits / tgtWords.length) * 100))
+    : (stuCurve.length >= 10 ? 60 : 0);
 
-  // Pitch contour correlation against refCurve
-  let pitchScore = 60;
-  if (stuCurve.length >= 6){
+  // 2. Nối âm: kiểm tra độ liền mạch của giọng nói quanh các cụm có dấu ‿
+  const linkGroups = [];
+  let curGrp = [];
+  s.words.forEach((w, idx) => {
+    curGrp.push(w.w);
+    if (!w.linkNext) {
+      if (curGrp.length > 1) linkGroups.push(curGrp.join(" ‿ "));
+      curGrp = [];
+    }
+  });
+  let linkScore = 100;
+  if (stuCurve.length < 8) linkScore = 40;
+  else if (stuCurve.length < 14) linkScore = 78;
+  else if (missedWords.length > 0) linkScore = Math.max(65, 100 - missedWords.length * 12);
+
+  // 3. Ngữ điệu / Nhấn nhá (Pitch): so sánh hình dáng lên/xuống (mean-centered) với giọng mẫu
+  let pitchScore = 100;
+  const hiWords = s.words.filter(w => w.lv === "hi").map(w => w.w);
+  const loWords = s.words.filter(w => w.lv === "lo").map(w => w.w);
+  if (stuCurve.length < 6){
+    pitchScore = 35;
+  } else {
     const ref = s.refCurve;
+    const meanRef = ref.reduce((a, b) => a + b, 0) / ref.length;
+    const meanStu = stuCurve.reduce((a, b) => a + b, 0) / stuCurve.length;
     let diffSum = 0;
     for (let i = 0; i < ref.length; i++){
       const si = Math.min(stuCurve.length - 1, Math.floor((i / (ref.length - 1)) * (stuCurve.length - 1)));
-      diffSum += Math.abs(ref[i] - stuCurve[si]);
+      diffSum += Math.abs((ref[i] - meanRef) - (stuCurve[si] - meanStu));
     }
-    pitchScore = Math.max(40, Math.min(98, Math.round((1 - diffSum / ref.length * 1.4) * 100)));
-  } else {
-    pitchScore = 35;
+    const avgDiff = diffSum / ref.length;
+    // Nếu lệch hình dáng <= 0.14 thì đạt trọn 100 điểm; ngược lại trừ dần theo độ lệch
+    pitchScore = avgDiff <= 0.14 ? 100 : Math.max(35, Math.round(100 - (avgDiff - 0.14) * 165));
   }
 
   const total = Math.round(pronScore * 0.4 + linkScore * 0.3 + pitchScore * 0.3);
+  const passed = total >= 95;
+
   document.getElementById("heardTxt").textContent = heardText || "(Chưa nhận diện được lời nói — kiểm tra micro)";
   document.getElementById("scPron").textContent = pronScore;
   document.getElementById("scLink").textContent = linkScore;
   document.getElementById("scPitch").textContent = pitchScore;
   document.getElementById("scTotal").textContent = total;
 
+  const tipsBox = document.getElementById("aiTips");
+  const actBox = document.getElementById("resultActions");
   const tips = [];
-  if (pronScore < 80) tips.push("• <b>Phát âm:</b> Nghe lại 3 lần và chú ý đọc rõ các từ trọng tâm.");
-  if (linkScore < 80) tips.push("• <b>Nối âm (‿):</b> Không ngắt hơi ở chỗ dấu ‿ (đọc liền như 1 cụm).");
-  if (pitchScore < 80) tips.push("• <b>Ngữ điệu:</b> Nhấn cao giọng ở từ màu hồng (↗ Cao) và hạ giọng cuối câu (↘ Xuống).");
-  if (!tips.length) tips.push("🌟 Tuyệt vời! Con bắt chước rất sát giọng mẫu cả phát âm, nối âm và ngữ điệu!");
-  document.getElementById("aiTips").innerHTML = tips.join("<br>");
+
+  if (passed){
+    tipsBox.style.background = "#ecfdf5";
+    tipsBox.style.borderColor = "#86efac";
+    tipsBox.style.color = "#166534";
+    tips.push(`🌟 <b>Xuất sắc! Bạn đạt ${total}/100 điểm (đạt chuẩn ≥ 95 điểm)!</b>`);
+    if (total === 100) tips.push("🏆 Hoàn hảo <b>100/100</b>: Phát âm chuẩn, nối âm mượt và nhấn nhá ngữ điệu y chang giọng mẫu!");
+    else tips.push("✅ Bạn đã đọc rất sát giọng mẫu. Bấm <b>Tiếp tục</b> để sang câu tiếp theo!");
+    tipsBox.innerHTML = tips.join("<br>");
+
+    const hasNext = curIdx < DEMO_SENTS.length - 1;
+    actBox.innerHTML = hasNext
+      ? `<button class="btn" style="background:#10b981;color:#fff" onclick="pickSent(${curIdx + 1})">➡️ Tiếp tục Câu ${curIdx + 2}</button>
+         <button class="btn btn-soft" onclick="resetAttempt();toggleRecord()">🎙️ Thu lại (nếu muốn 100đ)</button>`
+      : `<button class="btn" style="background:#10b981;color:#fff" onclick="alert('🎉 Chúc mừng bạn đã hoàn thành xuất sắc cả 3 câu Demo!')">🎉 Hoàn thành 3 câu Demo!</button>
+         <button class="btn btn-soft" onclick="pickSent(0)">🔁 Luyện lại từ Câu 1</button>`;
+  } else {
+    tipsBox.style.background = "#fef2f2";
+    tipsBox.style.borderColor = "#fca5a5";
+    tipsBox.style.color = "#991b1b";
+    tips.push(`⚠️ <b>Chưa đạt ${total}/100 điểm</b> (cần đạt <b>≥ 95 điểm</b> để qua câu). Các chỗ cần sửa:`);
+    if (pronScore < 95) {
+      tips.push(missedWords.length
+        ? `• <b>Phát âm sai/thiếu (${pronScore}đ):</b> Hệ thống chưa nghe rõ từ: <span style="background:#fee2e2;padding:1px 6px;border-radius:6px">${missedWords.join(", ")}</span>.`
+        : `• <b>Phát âm (${pronScore}đ):</b> Nói to, rõ ràng hơn vào micro.`);
+    }
+    if (linkScore < 95) {
+      const grpTxt = linkGroups.length ? `cụm <b>"${linkGroups.join('", "')}"</b>` : "các từ liền nhau";
+      tips.push(`• <b>Nối âm chưa đủ (${linkScore}đ):</b> Bạn đọc còn bị ngắt quãng ở ${grpTxt} (cần đọc liền hơi theo dấu <b>‿</b>).`);
+    }
+    if (pitchScore < 95) {
+      const hiTxt = hiWords.length ? `nhấn cao rõ ở <b>"${hiWords.join('", "')}"</b> (↗ Cao)` : "lên giọng ở từ trọng tâm";
+      const loTxt = loWords.length ? `và hạ giọng ở <b>"${loWords.join('", "')}"</b>` : "";
+      tips.push(`• <b>Nhấn nhá chưa đủ (${pitchScore}đ):</b> Cần ${hiTxt} ${loTxt} cho khớp đường cong xanh.`);
+    }
+    tipsBox.innerHTML = tips.join("<br>");
+
+    actBox.innerHTML = `
+      <button class="btn btn-pink" onclick="resetAttempt();toggleRecord()">🎙️ Bấm ghi âm lại câu này</button>
+      <button class="btn btn-soft" onclick="playRef(1.0)">🔊 Nghe lại giọng mẫu 1 lần</button>
+    `;
+  }
   document.getElementById("resultArea").style.display = "block";
 }
 
