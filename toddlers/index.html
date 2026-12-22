@@ -58,7 +58,7 @@
     .fc-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-shadow:0 16px 36px rgba(15,23,42,.12);border:5px solid #fff}
     .fc-front{background:linear-gradient(160deg,#fffbeb,#e0f2fe)}
     .fc-back{background:linear-gradient(160deg,#fdf2f8,#ede9fe);transform:rotateY(180deg)}
-    .fc-pic img{width:160px;height:160px;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(0,0,0,.12))}
+    .fc-pic img{width:240px;height:185px;object-fit:cover;border-radius:20px;border:4px solid #fff;box-shadow:0 10px 24px rgba(15,23,42,.15)}
     .fc-pic span{font-size:118px;line-height:1}
     .fc-en{font-family:"Lexend",sans-serif;font-size:clamp(30px,5vw,44px);font-weight:800;color:#1e1b4b;margin-bottom:4px}
     .fc-vi{font-size:22px;font-weight:800;color:#db2777;margin-bottom:12px}
@@ -83,11 +83,13 @@
     .vid-frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#0f172a}
     .vid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
-    /* PDF Print */
+    /* PDF Print (A4 Portrait - Khung in A4 dọc) */
     .pdf-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
-    .pdf-card{border:2.5px dashed #cbd5e1;border-radius:18px;padding:16px 12px;text-align:center;background:#fff;display:flex;flex-direction:column;align-items:center;gap:6px;page-break-inside:avoid}
-    .pdf-card img{width:92px;height:92px;object-fit:contain}
-    .pdf-card span.em{font-size:66px;line-height:1}
+    .pdf-grid.big2{grid-template-columns:1fr;max-width:540px;margin:14px auto 0}
+    .pdf-card{border:2.5px dashed #94a3b8;border-radius:18px;padding:12px;text-align:center;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:6px;page-break-inside:avoid;break-inside:avoid}
+    .pdf-card img{width:100%;height:190px;object-fit:cover;border-radius:14px;border:2px solid #f1f5f9}
+    .pdf-grid.big2 .pdf-card img{height:300px}
+    .pdf-card span.em{font-size:80px;line-height:1}
 
     /* Diary */
     .diary-form{background:#f8fafc;border:2px solid #e2e8f0;border-radius:20px;padding:18px;margin-bottom:16px}
@@ -105,13 +107,18 @@
       .pdf-grid{grid-template-columns:1fr}
       .fc-perspective{height:290px}
     }
+    @page{size:A4 portrait;margin:8mm}
     @media print{
       body{background:#fff !important}
       .no-print,#st-fab{display:none !important}
-      .wrap{padding:0;max-width:100%}
+      .wrap{padding:0;max-width:100%;width:194mm;margin:0 auto}
       .panel{border:0;box-shadow:none;padding:0}
-      .pdf-grid{grid-template-columns:repeat(2,1fr);gap:12px}
-      .pdf-card{border:2px dashed #64748b;padding:16px 10px}
+      .pdf-grid{grid-template-columns:repeat(2,1fr);gap:6mm;margin-top:0}
+      .pdf-grid .pdf-card{height:132mm;border:1.8px dashed #475569;padding:6mm 5mm;border-radius:12px}
+      .pdf-grid .pdf-card img{width:100%;height:76mm;object-fit:cover;border-radius:10px}
+      .pdf-grid.big2{grid-template-columns:1fr;max-width:100%;gap:8mm}
+      .pdf-grid.big2 .pdf-card{height:133mm;padding:7mm}
+      .pdf-grid.big2 .pdf-card img{width:100%;height:86mm;object-fit:cover}
     }
   </style>
 </head>
@@ -168,7 +175,7 @@
 </div>
 
 <script src="/baitap/word-pics.js?v=2"></script>
-<script src="/toddlers/data.js"></script>
+<script src="/toddlers/data.js?v=2"></script>
 <script>
 const PROG_KEY = "toddlers_done_v1";
 const DIARY_KEY = "toddlers_diary_v1";
@@ -202,7 +209,7 @@ let musicInterval = null;
 function esc(s){ return String(s||"").replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
 
 function getPicHtml(item, cls=""){
-  const url = window.WORD_PICS && window.WORD_PICS[item.pic];
+  const url = item.photo || (window.WORD_PICS && window.WORD_PICS[item.pic]);
   if (url) return `<img class="${cls}" src="${url}" alt="${esc(item.en)}" loading="lazy" onerror="this.outerHTML='<span class=em>${item.em||'🧸'}</span>'">`;
   return `<span class="em">${item.em || "🧸"}</span>`;
 }
@@ -601,21 +608,26 @@ function renderVideos(el){
     </div>`;
 }
 
-/* 5. Printable PDF Flashcards */
+/* 5. Printable PDF Flashcards (Khung in A4 dọc) */
+let pdfBig2 = false;
 function renderPdf(el){
   el.innerHTML = `
     <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#f8fafc;padding:14px 16px;border-radius:18px;border:2px solid #e2e8f0">
-      <div><b>🖨️ Bộ Flashcards PDF (${esc(curMonth.badge)} — 10 thẻ lớn cho bé)</b><div style="font-size:13px;color:var(--muted)">Khổ A4 rõ nét kèm câu Mẹ nói cùng con để dán góc học tập hoặc ép plastic cho bé cầm chơi.</div></div>
-      <button class="btn btn-pink" onclick="window.print()">🖨️ In / Lưu PDF Flashcards</button>
+      <div><b>🖨️ Bộ Flashcards Ảnh Thật (${esc(curMonth.badge)} — Khung in A4 dọc)</b><div style="font-size:13px;color:var(--muted)">100% ảnh thật người thật, vật thật. Cài đặt sẵn khổ giấy <b>A4 dọc (Portrait)</b> với đường cắt nét đứt để cô in &amp; ép plastic cho bé.</div></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn ${!pdfBig2?'btn-sky':'btn-soft'} btn-sm" onclick="pdfBig2=false;renderTab()">4 thẻ / trang A4 dọc</button>
+        <button class="btn ${pdfBig2?'btn-sky':'btn-soft'} btn-sm" onclick="pdfBig2=true;renderTab()">2 thẻ lớn / trang A4 dọc</button>
+        <button class="btn btn-pink" onclick="window.print()">🖨️ In / Lưu PDF (A4 dọc)</button>
+      </div>
     </div>
-    <div class="pdf-grid">
+    <div class="pdf-grid ${pdfBig2?'big2':''}">
       ${curMonth.items.map((it, idx) => `
         <div class="pdf-card">
-          <div style="font-size:11px;font-weight:900;color:#94a3b8">${esc(curMonth.badge)} • Buổi ${idx+1}</div>
+          <div style="font-size:11px;font-weight:900;color:#64748b">${esc(curMonth.badge)} • Thẻ ${idx+1}/10 • IELTS Hannah</div>
           ${getPicHtml(it)}
-          <div style="font-family:'Lexend',sans-serif;font-size:22px;font-weight:800;color:#1e1b4b">${esc(it.en)}</div>
-          <div style="font-size:15px;font-weight:800;color:#db2777">${esc(it.vi)}</div>
-          <div style="font-size:12px;font-weight:700;color:#475569;margin-top:2px">💬 "${esc(it.momSay)}"</div>
+          <div style="font-family:'Lexend',sans-serif;font-size:${pdfBig2?'28px':'23px'};font-weight:800;color:#1e1b4b;line-height:1.15">${esc(it.en)}</div>
+          <div style="font-size:${pdfBig2?'17px':'15px'};font-weight:800;color:#db2777">${esc(it.vi)}</div>
+          <div style="font-size:12px;font-weight:700;color:#475569">💬 "${esc(it.momSay)}"</div>
         </div>`).join("")}
     </div>`;
 }
