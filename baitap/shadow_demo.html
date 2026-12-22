@@ -615,7 +615,7 @@ function scoreShadowing(){
   }
 
   const total = Math.round(pronScore * 0.4 + linkScore * 0.3 + pitchScore * 0.3);
-  const passed = total >= 95;
+  const passed = total >= 70;
 
   document.getElementById("heardTxt").textContent = heardText || "(Chưa nhận diện được lời nói — kiểm tra micro)";
   document.getElementById("scPron").textContent = pronScore;
@@ -631,22 +631,28 @@ function scoreShadowing(){
     tipsBox.style.background = "#ecfdf5";
     tipsBox.style.borderColor = "#86efac";
     tipsBox.style.color = "#166534";
-    tips.push(`🌟 <b>Xuất sắc! Bạn đạt ${total}/100 điểm (đạt chuẩn ≥ 95 điểm)!</b>`);
+    tips.push(`🌟 <b>Đạt yêu cầu! Bạn đạt ${total}/100 điểm (≥ 70%)!</b>`);
     if (total === 100) tips.push("🏆 Hoàn hảo <b>100/100</b>: Phát âm chuẩn, nối âm mượt và nhấn nhá ngữ điệu y chang giọng mẫu!");
-    else tips.push("✅ Bạn đã đọc rất sát giọng mẫu. Bấm <b>Tiếp tục</b> để sang câu tiếp theo!");
+    else if (total >= 95) tips.push("✅ Bạn đã đọc rất sát giọng mẫu. Bấm <b>Tiếp tục</b> để sang câu tiếp theo!");
+    else {
+      tips.push("✅ Bạn đã đủ điểm qua câu! Nếu muốn điểm cao hơn (95–100đ), có thể cải thiện thêm:");
+      if (pronScore < 95 && missedWords.length) tips.push(`• <b>Phát âm (${pronScore}đ):</b> Đọc rõ hơn từ <span style="background:#dcfce7;padding:1px 6px;border-radius:6px">${missedWords.join(", ")}</span>.`);
+      if (linkScore < 95 && linkGroups.length) tips.push(`• <b>Nối âm (${linkScore}đ):</b> Đọc liền hơn cụm <b>"${linkGroups.join('", "')}"</b>.`);
+      if (pitchScore < 95 && hiWords.length) tips.push(`• <b>Nhấn nhá (${pitchScore}đ):</b> Nhấn cao rõ hơn ở <b>"${hiWords.join('", "')}"</b>.`);
+    }
     tipsBox.innerHTML = tips.join("<br>");
 
     const hasNext = curIdx < DEMO_SENTS.length - 1;
     actBox.innerHTML = hasNext
       ? `<button class="btn" style="background:#10b981;color:#fff" onclick="pickSent(${curIdx + 1})">➡️ Tiếp tục Câu ${curIdx + 2}</button>
-         <button class="btn btn-soft" onclick="resetAttempt();toggleRecord()">🎙️ Thu lại (nếu muốn 100đ)</button>`
-      : `<button class="btn" style="background:#10b981;color:#fff" onclick="alert('🎉 Chúc mừng bạn đã hoàn thành xuất sắc cả 3 câu Demo!')">🎉 Hoàn thành 3 câu Demo!</button>
+         <button class="btn btn-soft" onclick="resetAttempt();toggleRecord()">🎙️ Thu lại (nếu muốn điểm cao hơn)</button>`
+      : `<button class="btn" style="background:#10b981;color:#fff" onclick="alert('🎉 Chúc mừng bạn đã hoàn thành cả 3 câu Demo!')">🎉 Hoàn thành 3 câu Demo!</button>
          <button class="btn btn-soft" onclick="pickSent(0)">🔁 Luyện lại từ Câu 1</button>`;
   } else {
     tipsBox.style.background = "#fef2f2";
     tipsBox.style.borderColor = "#fca5a5";
     tipsBox.style.color = "#991b1b";
-    tips.push(`⚠️ <b>Chưa đạt ${total}/100 điểm</b> (cần đạt <b>≥ 95 điểm</b> để qua câu). Các chỗ cần sửa:`);
+    tips.push(`⚠️ <b>Chưa đạt ${total}/100 điểm</b> (cần <b>≥ 70%</b> để qua câu). Các chỗ cần sửa:`);
     if (pronScore < 95) {
       tips.push(missedWords.length
         ? `• <b>Phát âm sai/thiếu (${pronScore}đ):</b> Hệ thống chưa nghe rõ từ: <span style="background:#fee2e2;padding:1px 6px;border-radius:6px">${missedWords.join(", ")}</span>.`
