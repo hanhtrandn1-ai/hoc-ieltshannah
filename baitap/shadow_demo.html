@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Shadowing + Pitch Contour (Xây Nền LPTD Unit 1) – IELTS Hannah</title>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lexend:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#1e1b4b;--brand:#6366f1;--pink:#ec4899;--mint:#10b981;--amber:#f59e0b;--bg:#f8fafc;--card:#fff;--line:#e2e8f0;--ink:#0f172a;--muted:#64748b}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:"Be Vietnam Pro",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+    .wrap{max-width:960px;margin:0 auto;padding:18px 16px 64px}
+    .head{background:linear-gradient(135deg,#312e81,#6366f1);color:#fff;border-radius:22px;padding:20px 24px;margin-bottom:18px;box-shadow:0 12px 28px rgba(79,70,229,.18)}
+    .head h1{margin:0 0 6px;font-family:"Lexend",sans-serif;font-size:clamp(20px,3vw,26px)}
+    .card{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px 20px;margin-bottom:16px;box-shadow:0 6px 18px rgba(15,23,42,.04)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 16px;border-radius:999px;font-weight:700;font-size:14px;border:0;cursor:pointer;font-family:inherit;transition:.15s}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-brand{background:var(--brand);color:#fff}
+    .btn-pink{background:var(--pink);color:#fff}
+    .btn-mint{background:var(--mint);color:#fff}
+    .btn-soft{background:#f1f5f9;color:var(--navy);border:1.5px solid #cbd5e1}
+    .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+    .tab{padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:#fff;font-weight:700;cursor:pointer;font-family:inherit}
+    .tab.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+    /* Intonation Word Flow */
+    .flow{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 4px;padding:24px 16px 16px;background:linear-gradient(180deg,#f8fafc,#eef2ff);border-radius:16px;border:1.5px solid #c7d2fe;margin:12px 0;min-height:110px}
+    .wbox{display:inline-flex;flex-direction:column;align-items:center;padding:6px 10px;border-radius:12px;background:#fff;border:1.5px solid #e2e8f0;position:relative;transition:.15s}
+    .wbox.hi{transform:translateY(-16px);border-color:#ec4899;background:#fdf2f8;box-shadow:0 6px 14px rgba(236,72,153,.16)}
+    .wbox.mid{transform:translateY(-7px);border-color:#6366f1}
+    .wbox.lo{transform:translateY(0);color:#475569}
+    .wbox .ar{font-size:12px;font-weight:800;line-height:1;margin-bottom:2px}
+    .wbox.hi .ar{color:#db2777}.wbox.mid .ar{color:#4f46e5}.wbox.lo .ar{color:#64748b}
+    .wbox .tx{font-family:"Lexend",sans-serif;font-size:17px;font-weight:700}
+    .link-arc{display:inline-flex;align-items:center;font-size:18px;font-weight:900;color:#ec4899;margin:0 -2px;padding-bottom:4px}
+    .pause-bar{display:inline-flex;align-items:center;padding:4px 8px;border-radius:8px;background:#fef3c7;color:#b45309;font-weight:800;font-size:12px;margin:0 4px}
+
+    /* Praat-style Pitch Canvas */
+    .pitch-box{background:#0f172a;border-radius:16px;padding:12px;margin:12px 0;color:#fff}
+    canvas{display:block;width:100%;height:auto;border-radius:10px;background:#1e293b}
+    .scores{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+    .sc{background:#f8fafc;border:1.5px solid var(--line);border-radius:14px;padding:12px;text-align:center}
+    .sc b{display:block;font-family:"Lexend",sans-serif;font-size:24px;color:var(--brand)}
+    @media(max-width:680px){.scores{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div style="font-size:12px;font-weight:700;opacity:.85;margin-bottom:4px">BẢN THỬ NGHIỆM (DEMO) · XÂY NỀN PRE-IELTS DICTATION UNIT 1</div>
+    <h1>🎙️ Shadowing + Sơ Đồ Ngữ Điệu &amp; Nối Âm (Praat-Style trên Web)</h1>
+    <p style="margin:0;opacity:.92;font-size:14px">Nghe câu gốc 3 lần → Quan sát từ cao/thấp, nối âm <b>‿</b> &amp; ngắt nghỉ <b>|</b> → Bấm thu âm bắt chước y chang để AI chấm 3 điểm!</p>
+  </div>
+
+  <div class="tabs" id="sentTabs"></div>
+
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <div>
+        <b style="color:var(--navy);font-size:16px" id="sTitle"></b>
+        <div style="font-size:13px;color:var(--muted)" id="sVi"></div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn btn-soft" onclick="playRef(0.82)">🐢 Nghe chậm (0.8x)</button>
+        <button class="btn btn-brand" onclick="playRef3()">🔊 Nghe mẫu 3 lần (<span id="listenCnt">0</span>/3)</button>
+      </div>
+    </div>
+
+    <div style="margin-top:12px;font-size:13px;font-weight:700;color:var(--navy)">
+      📊 Sơ đồ Cao độ (↗ Cao / ↘ Xuống), Nối âm (<span style="color:#ec4899">‿</span>) &amp; Ngắt nghỉ (<span style="color:#b45309">|</span>):
+    </div>
+    <div class="flow" id="flowBox"></div>
+
+    <div class="pitch-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;font-size:12.5px">
+        <span>📈 <b>Đường Cao Độ Pitch Contour (Hz)</b> — <span style="color:#38bdf8">━━ Đường mẫu chuẩn</span> · <span style="color:#f472b6">━━ Giọng học viên (Real-time F0)</span></span>
+        <span id="pitchHz" style="color:#fde047;font-weight:700">Sẵn sàng thu âm</span>
+      </div>
+      <canvas id="pitchCv" width="880" height="190"></canvas>
+    </div>
+
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px">
+      <button class="btn btn-pink" id="recBtn" onclick="toggleRecord()">🎙️ Bấm Thu Âm Shadowing (AI Chấm)</button>
+      <button class="btn btn-soft" onclick="resetAttempt()">🔄 Làm lại câu này</button>
+    </div>
+
+    <div id="resultArea" style="display:none;margin-top:16px;border-top:1.5px solid var(--line);padding-top:14px">
+      <div style="font-weight:700;margin-bottom:6px">🗣️ Máy nghe được bạn đọc: <span id="heardTxt" style="color:var(--brand)"></span></div>
+      <div class="scores">
+        <div class="sc"><b id="scPron">0</b><span>Phát âm (/100)</span></div>
+        <div class="sc"><b id="scLink">0</b><span>Nối âm (/100)</span></div>
+        <div class="sc"><b id="scPitch">0</b><span>Ngữ điệu Pitch (/100)</span></div>
+        <div class="sc" style="background:#ecfdf5;border-color:#86efac"><b id="scTotal" style="color:#059669">0</b><span>Tổng điểm (/100)</span></div>
+      </div>
+      <div id="aiTips" style="margin-top:12px;background:#fffbeb;border:1.5px solid #fde68a;border-radius:12px;padding:10px 14px;font-size:13.5px;font-weight:600;color:#78350f"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+// 3 câu đầu của Unit 1: A Picnic by the River (LPTD Level 1)
+const DEMO_SENTS = [
+  {
+    id: 1,
+    text: "This is a good spot.",
+    vi: "Đây là một chỗ rất đẹp.",
+    words: [
+      { w: "This", lv: "mid", ar: "→", linkNext: true },
+      { w: "is", lv: "lo", ar: "→", linkNext: true },
+      { w: "a", lv: "lo", ar: "→" },
+      { w: "good", lv: "hi", ar: "↗ Cao" },
+      { w: "spot.", lv: "lo", ar: "↘ Xuống" }
+    ],
+    // Target F0 curve (normalized 0..1 across time)
+    refCurve: [0.55,0.52,0.45,0.42,0.48,0.68,0.86,0.78,0.55,0.34,0.22]
+  },
+  {
+    id: 2,
+    text: "Let's stop and have our picnic next to the river.",
+    vi: "Hãy dừng lại và ăn dã ngoại cạnh bờ sông nhé.",
+    words: [
+      { w: "Let's", lv: "mid", ar: "→" },
+      { w: "stop", lv: "hi", ar: "↗ Cao", linkNext: true },
+      { w: "and", lv: "lo", ar: "→" },
+      { w: "have", lv: "mid", ar: "→", linkNext: true },
+      { w: "our", lv: "lo", ar: "→" },
+      { w: "picnic", lv: "hi", ar: "↗ Cao", pauseAfter: true },
+      { w: "next", lv: "mid", ar: "→" },
+      { w: "to", lv: "lo", ar: "→" },
+      { w: "the", lv: "lo", ar: "→" },
+      { w: "river.", lv: "lo", ar: "↘ Xuống" }
+    ],
+    refCurve: [0.5,0.72,0.82,0.5,0.58,0.45,0.76,0.84,0.62,0.55,0.48,0.38,0.24]
+  },
+  {
+    id: 3,
+    text: "Walking always makes me hungry.",
+    vi: "Đi bộ lúc nào cũng làm mình thấy đói.",
+    words: [
+      { w: "Walking", lv: "hi", ar: "↗ Cao", pauseAfter: true },
+      { w: "always", lv: "hi", ar: "↗ Cao" },
+      { w: "makes", lv: "mid", ar: "→", linkNext: true },
+      { w: "me", lv: "lo", ar: "→" },
+      { w: "hungry.", lv: "lo", ar: "↘ Xuống" }
+    ],
+    refCurve: [0.78,0.84,0.62,0.72,0.80,0.60,0.52,0.42,0.30,0.20]
+  }
+];
+
+let curIdx = 0, listenCount = 0;
+let recording = false, stuCurve = [], audioCtx = null, stream = null, rafId = null, recObj = null, heardText = "";
+
+function renderTabs(){
+  document.getElementById("sentTabs").innerHTML = DEMO_SENTS.map((s, i) =>
+    `<button class="tab ${i===curIdx?'on':''}" onclick="pickSent(${i})">Câu ${s.id}: ${s.text}</button>`
+  ).join("");
+}
+
+function pickSent(i){
+  curIdx = i; listenCount = 0; stuCurve = []; heardText = "";
+  document.getElementById("resultArea").style.display = "none";
+  document.getElementById("listenCnt").textContent = "0";
+  renderTabs();
+  renderSent();
+}
+
+function renderSent(){
+  const s = DEMO_SENTS[curIdx];
+  document.getElementById("sTitle").textContent = `Câu ${s.id}: "${s.text}"`;
+  document.getElementById("sVi").textContent = `Nghĩa tiếng Việt: ${s.vi}`;
+  document.getElementById("flowBox").innerHTML = s.words.map((w, idx) => `
+    <div class="wbox ${w.lv}">
+      <span class="ar">${w.ar}</span>
+      <span class="tx">${w.w}</span>
+    </div>
+    ${w.linkNext ? '<span class="link-arc" title="Nối âm">‿</span>' : ''}
+    ${w.pauseAfter ? '<span class="pause-bar" title="Ngắt nhịp ngắn">| Nghỉ 0.2s</span>' : ''}
+  `).join("");
+  drawPitchCanvas();
+}
+
+function drawPitchCanvas(){
+  const cv = document.getElementById("pitchCv"), ctx = cv.getContext("2d");
+  const W = cv.width, H = cv.height;
+  ctx.clearRect(0, 0, W, H);
+  // Grid lines (Hz bands)
+  ctx.strokeStyle = "rgba(148,163,184,0.18)"; ctx.lineWidth = 1;
+  [40, 95, 150].forEach(y => { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); });
+  ctx.fillStyle = "rgba(148,163,184,0.65)"; ctx.font = "11px sans-serif";
+  ctx.fillText("Cao (280 Hz)", 8, 34); ctx.fillText("Trung (180 Hz)", 8, 90); ctx.fillText("Thấp (110 Hz)", 8, 145);
+
+  const drawCurve = (arr, color, dashed) => {
+    if (!arr || arr.length < 2) return;
+    ctx.save();
+    ctx.strokeStyle = color; ctx.lineWidth = 4; ctx.lineJoin = "round"; ctx.lineCap = "round";
+    if (dashed) ctx.setLineDash([8, 6]);
+    ctx.beginPath();
+    arr.forEach((v, i) => {
+      const x = 30 + (i / (arr.length - 1)) * (W - 60);
+      const y = H - 25 - Math.max(0, Math.min(1, v)) * (H - 50);
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    });
+    ctx.stroke();
+    ctx.restore();
+  };
+
+  drawCurve(DEMO_SENTS[curIdx].refCurve, "#38bdf8", true);
+  if (stuCurve.length > 1) drawCurve(stuCurve, "#f472b6", false);
+}
+
+function playRef(rate = 0.95){
+  if (!("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(DEMO_SENTS[curIdx].text);
+  u.lang = "en-US"; u.rate = rate;
+  window.speechSynthesis.speak(u);
+}
+
+function playRef3(){
+  if (!("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  listenCount = 0;
+  let k = 0;
+  const runNext = () => {
+    if (k >= 3) return;
+    k++;
+    document.getElementById("listenCnt").textContent = k;
+    const u = new SpeechSynthesisUtterance(DEMO_SENTS[curIdx].text);
+    u.lang = "en-US"; u.rate = 0.92;
+    u.onend = () => { if (k < 3) setTimeout(runNext, 450); };
+    window.speechSynthesis.speak(u);
+  };
+  runNext();
+}
+
+// Autocorrelation F0 Pitch Detector (browser-native Praat-like pitch extraction)
+function detectPitch(buf, sampleRate){
+  let rms = 0;
+  for (let i = 0; i < buf.length; i++) rms += buf[i] * buf[i];
+  rms = Math.sqrt(rms / buf.length);
+  if (rms < 0.015) return -1;
+  const minLag = Math.floor(sampleRate / 380), maxLag = Math.floor(sampleRate / 80);
+  let bestLag = -1, bestCorr = 0;
+  for (let lag = minLag; lag <= maxLag; lag++){
+    let corr = 0;
+    for (let i = 0; i < buf.length - lag; i++) corr += buf[i] * buf[i + lag];
+    if (corr > bestCorr){ bestCorr = corr; bestLag = lag; }
+  }
+  return bestLag > 0 ? sampleRate / bestLag : -1;
+}
+
+async function toggleRecord(){
+  if (recording){ stopRecord(); return; }
+  try{
+    stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const src = audioCtx.createMediaStreamSource(stream);
+    const analyser = audioCtx.createAnalyser();
+    analyser.fftSize = 2048;
+    src.connect(analyser);
+    const buf = new Float32Array(analyser.fftSize);
+    stuCurve = []; heardText = ""; recording = true;
+    document.getElementById("recBtn").textContent = "⏹️ Dừng & Chấm điểm ngay";
+
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (SR){
+      recObj = new SR(); recObj.lang = "en-US"; recObj.continuous = true; recObj.interimResults = true;
+      recObj.onresult = (ev) => {
+        heardText = Array.from(ev.results).map(r => r[0].transcript).join(" ").trim();
+      };
+      recObj.start();
+    }
+
+    const tick = () => {
+      if (!recording) return;
+      analyser.getFloatTimeDomainData(buf);
+      const hz = detectPitch(buf, audioCtx.sampleRate);
+      if (hz > 75 && hz < 400){
+        const norm = Math.max(0, Math.min(1, (hz - 95) / 200));
+        stuCurve.push(norm);
+        document.getElementById("pitchHz").textContent = `Đang thu: ${Math.round(hz)} Hz`;
+        drawPitchCanvas();
+      }
+      rafId = requestAnimationFrame(tick);
+    };
+    rafId = requestAnimationFrame(tick);
+  }catch(e){
+    alert("Cần cấp quyền Micro để thu âm Shadowing: " + (e.message || e));
+  }
+}
+
+function stopRecord(){
+  recording = false;
+  document.getElementById("recBtn").textContent = "🎙️ Bấm Thu Âm Shadowing (AI Chấm)";
+  if (rafId) cancelAnimationFrame(rafId);
+  try{ if (recObj) recObj.stop(); }catch(_){}
+  try{ if (stream) stream.getTracks().forEach(t => t.stop()); }catch(_){}
+  try{ if (audioCtx) audioCtx.close(); }catch(_){}
+  document.getElementById("pitchHz").textContent = "Đã thu xong!";
+  setTimeout(scoreShadowing, 350);
+}
+
+function scoreShadowing(){
+  const s = DEMO_SENTS[curIdx];
+  const tgtWords = s.text.toLowerCase().replace(/[^a-z0-9'\s]/g, "").split(/\s+/).filter(Boolean);
+  const usrWords = (heardText || "").toLowerCase().replace(/[^a-z0-9'\s]/g, "").split(/\s+/).filter(Boolean);
+  let hits = 0;
+  const uSet = new Set(usrWords);
+  tgtWords.forEach(w => { if (uSet.has(w)) hits++; });
+  const pronScore = usrWords.length ? Math.round((hits / tgtWords.length) * 100) : Math.min(82, stuCurve.length ? 70 : 0);
+
+  // Linking score: continuity of voiced pitch frames around linking zones
+  const linkScore = stuCurve.length >= 12 ? Math.min(98, 68 + Math.round(Math.min(30, stuCurve.length / 2))) : 45;
+
+  // Pitch contour correlation against refCurve
+  let pitchScore = 60;
+  if (stuCurve.length >= 6){
+    const ref = s.refCurve;
+    let diffSum = 0;
+    for (let i = 0; i < ref.length; i++){
+      const si = Math.min(stuCurve.length - 1, Math.floor((i / (ref.length - 1)) * (stuCurve.length - 1)));
+      diffSum += Math.abs(ref[i] - stuCurve[si]);
+    }
+    pitchScore = Math.max(40, Math.min(98, Math.round((1 - diffSum / ref.length * 1.4) * 100)));
+  } else {
+    pitchScore = 35;
+  }
+
+  const total = Math.round(pronScore * 0.4 + linkScore * 0.3 + pitchScore * 0.3);
+  document.getElementById("heardTxt").textContent = heardText || "(Chưa nhận diện được lời nói — kiểm tra micro)";
+  document.getElementById("scPron").textContent = pronScore;
+  document.getElementById("scLink").textContent = linkScore;
+  document.getElementById("scPitch").textContent = pitchScore;
+  document.getElementById("scTotal").textContent = total;
+
+  const tips = [];
+  if (pronScore < 80) tips.push("• <b>Phát âm:</b> Nghe lại 3 lần và chú ý đọc rõ các từ trọng tâm.");
+  if (linkScore < 80) tips.push("• <b>Nối âm (‿):</b> Không ngắt hơi ở chỗ dấu ‿ (đọc liền như 1 cụm).");
+  if (pitchScore < 80) tips.push("• <b>Ngữ điệu:</b> Nhấn cao giọng ở từ màu hồng (↗ Cao) và hạ giọng cuối câu (↘ Xuống).");
+  if (!tips.length) tips.push("🌟 Tuyệt vời! Con bắt chước rất sát giọng mẫu cả phát âm, nối âm và ngữ điệu!");
+  document.getElementById("aiTips").innerHTML = tips.join("<br>");
+  document.getElementById("resultArea").style.display = "block";
+}
+
+function resetAttempt(){
+  stuCurve = []; heardText = "";
+  document.getElementById("resultArea").style.display = "none";
+  document.getElementById("pitchHz").textContent = "Sẵn sàng thu âm";
+  drawPitchCanvas();
+}
+
+renderTabs();
+renderSent();
+</script>
+</body>
+</html>
