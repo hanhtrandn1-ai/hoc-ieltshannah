@@ -7041,7 +7041,7 @@ function mtScore(t){
     var map={}; (old||[]).forEach(function(o){ map[o.studentId]=o; });
     var st=T.data.students.filter(function(s){ return s.note===cur && s.levels.indexOf(t.level)>=0; }).sort(function(a,b){ return a.name.localeCompare(b.name,'vi'); });
     var date=(old&&old[0]&&old[0].date)||mtTodayIso();
-    var single=(t.level==='superkids'||t.level==='happykids'||t.level==='xaynen'||t.level==='ielts_wt1');
+    var single=true; /* mọi cấp độ (kể cả Starters/Movers/Flyers) chỉ nhập 1 cột Tổng /10 */
     L.innerHTML='<div class="wrap" style="max-width:980px"><div class="row between" style="margin:14px 0"><h2 style="margin:0">✏️ Chấm điểm – '+esc(t.title)+'</h2><button class="btn plain" id="mtc">✕ Đóng</button></div>'+
       '<div class="card"><div class="row" style="flex-wrap:wrap;gap:10px"><label>Lớp <select id="mtcl">'+cls.map(function(c){ return '<option'+(c===cur?' selected':'')+'>'+esc(c)+'</option>'; }).join('')+'</select></label>'+
       '<label>Ngày kiểm tra <input type="date" id="mtdt" value="'+esc(date)+'" style="width:auto"></label></div>'+
