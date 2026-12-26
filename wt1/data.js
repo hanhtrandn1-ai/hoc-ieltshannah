@@ -52,7 +52,14 @@ window.WT1_COURSE = {
       ],
       quiz: { q: "Overview có nên đưa số liệu chi tiết vào không?", opts: ["Có, càng nhiều số liệu càng tốt", "Không, chỉ nêu xu hướng chung và điểm nổi bật nhất", "Chỉ ghi số của năm cuối"], ans: 1, exp: "Overview không đưa số liệu chi tiết; số liệu dành cho 2 đoạn Body." }
     },
-    { n: 7, title: "Buổi 7: Line Graph — Biểu đồ đường (1 đường & nhiều đường)", driveId: "", tag: "Line Graph" },
+    { n: 7, title: "Buổi 7: So sánh hơn, nhất, gấp đôi & gấp ba", driveId: "1pDeIteqpQzhifR-a1BL4t-2O0-i1kwSU", tag: "Comparison",
+      vocab: [
+        { en: "twice as high as", vi: "cao gấp đôi so với", ex: "Sales in 2020 were twice as high as those in 2015." },
+        { en: "three times as many ... as", vi: "nhiều gấp ba lần so với", ex: "Country A had three times as many visitors as Country B." },
+        { en: "by far the highest", vi: "cao nhất vượt trội", ex: "Coffee was by far the highest export item." }
+      ],
+      quiz: { q: "Cấu trúc nào đúng để diễn đạt số liệu gấp đôi?", opts: ["twice higher than", "twice as high as", "two times higher as"], ans: 1, exp: "Dùng 'twice as + adj + as' (hoặc 'double the figure for...'), không dùng 'twice higher than' trong văn phong học thuật." }
+    },
     { n: 8, title: "Buổi 8: Line Graph — Thực hành chia đoạn & viết bài hoàn chỉnh", driveId: "", tag: "Line Graph" },
     { n: 9, title: "Buổi 9: Bar Chart (Dynamic) — Biểu đồ cột có thời gian", driveId: "", tag: "Bar Chart" },
     { n: 10, title: "Buổi 10: Bar Chart (Static) — Ngôn ngữ so sánh & thứ hạng", driveId: "", tag: "Bar Chart" },
