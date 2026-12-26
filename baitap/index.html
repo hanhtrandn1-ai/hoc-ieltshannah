@@ -9201,6 +9201,7 @@ function openWT1Session(sid, container, assignment){
     });
     if($('#wt1submit')){
       $('#wt1submit').onclick = function(){
+        var subBtn = this;
         sess.en2vi.forEach(function(q, qi){
           var ta = container.querySelector('[data-e2v="'+qi+'"]');
           var val = ta ? ta.value : (st.en2vi[qi]&&st.en2vi[qi].val||'');
@@ -9221,20 +9222,18 @@ function openWT1Session(sid, container, assignment){
             }
           }
         });
-        st.submitted = true;
         var finalSc = wt1ComputeScore(sess, st);
         wt1SaveState(sid, st);
         wt1SaveBoard(sid, finalSc.total, st.elapsed);
+        var finishLocal = function(){
+          st.submitted = true;
+          wt1SaveState(sid, st);
+          draw();
+          toast('Đã nộp & chấm bài Buổi '+sess.id+': '+finalSc.total.toFixed(2)+'/10 điểm!');
+        };
         if(assignment && S.student && S.student.id && S.student.id!=='preview'){
-          store('hw_open_'+S.student.id, null);
-          if(S.home && Array.isArray(S.home.assignments)){
-            S.home.assignments.forEach(function(x){
-              if(x.id===assignment.id){
-                x.score = Math.max(x.score||0, finalSc.total);
-                x.submission = x.submission || { submittedAt: Date.now(), attempts: 1 };
-              }
-            });
-          }
+          subBtn.disabled = true;
+          subBtn.textContent = '⏳ Đang lưu bài lên máy chủ…';
           var wt1Payload = {
             wt1: {
               sid: sess.id,
@@ -9248,15 +9247,51 @@ function openWT1Session(sid, container, assignment){
             }
           };
           api('api_submit',{assignmentId:assignment.id,studentId:S.student.id,answers:wt1Payload,audios:[],linksDone:[true],partsDone:1,durationSec:st.elapsed,score:finalSc.total})
-            .then(function(){ if(S.student && S.student.id) api('api_getStudentHome', S.student.id).then(function(h){ S.home=h; }); })
-            .catch(function(e){ toast('Chưa lưu được lên máy chủ: '+((e&&e.message)||e)); });
+            .then(function(){
+              store('hw_open_'+S.student.id, null);
+              if(S.home && Array.isArray(S.home.assignments)){
+                S.home.assignments.forEach(function(x){
+                  if(x.id===assignment.id){
+                    x.score = Math.max(x.score||0, finalSc.total);
+                    x.submission = x.submission || { submittedAt: Date.now(), attempts: 1 };
+                  }
+                });
+              }
+              api('api_getStudentHome', S.student.id).then(function(h){ S.home=h; }).catch(function(){});
+              finishLocal();
+            })
+            .catch(function(e){
+              subBtn.disabled = false;
+              subBtn.textContent = '📩 Nộp bài & Chấm điểm Buổi '+sess.id;
+              toast('⚠️ Chưa lưu được lên máy chủ, bạn bấm Nộp bài lại nhé: '+((e&&e.message)||e));
+            });
+        } else {
+          finishLocal();
         }
-        draw();
-        toast('Đã chấm bài Buổi '+sess.id+': '+finalSc.total.toFixed(2)+'/10 điểm!');
       };
     }
   }
   draw();
+  // Tự đồng bộ nếu học viên đã bấm nộp trên máy trước đó nhưng máy chủ chưa ghi nhận
+  if(st.submitted && assignment && !assignment.submission && S.student && S.student.id && S.student.id!=='preview'){
+    var syncSc = wt1ComputeScore(sess, st);
+    var syncPayload = {
+      wt1: {
+        sid: sess.id,
+        mcqPts: syncSc.mcq, en2viPts: syncSc.en2vi, vi2enPts: syncSc.vi2en, total: syncSc.total, mcq: st.mcq,
+        en2vi: sess.en2vi.map(function(q, qi){ return { q:q.en, val:(st.en2vi[qi]&&st.en2vi[qi].val)||'', ok:!!(st.en2vi[qi]&&st.en2vi[qi].ok) }; }),
+        vi2en: sess.vi2en.map(function(q, qi){ var r=st.vi2en[qi]||{}; var t0=(r.tries&&r.tries[0])||{}; return { q:q.vi, en:q.en, val1:t0.val||'', ok1:!!r.ok1, solved:!!(r.ok1||r.ok2||r.ok3) }; })
+      }
+    };
+    api('api_submit',{assignmentId:assignment.id,studentId:S.student.id,answers:syncPayload,audios:[],linksDone:[true],partsDone:1,durationSec:st.elapsed||60,score:syncSc.total})
+      .then(function(){
+        if(S.home && Array.isArray(S.home.assignments)){
+          S.home.assignments.forEach(function(x){ if(x.id===assignment.id){ x.score=Math.max(x.score||0,syncSc.total); x.submission={submittedAt:Date.now(),attempts:1}; } });
+        }
+        api('api_getStudentHome', S.student.id).then(function(h){ S.home=h; }).catch(function(){});
+        toast('✅ Đã đồng bộ bài làm Buổi '+sess.id+' lên máy chủ!');
+      }).catch(function(){});
+  }
 }
 
 /* ===== App cài được (PWA) – chỉ có ở bản hoc.ieltshannah.com ===== */
