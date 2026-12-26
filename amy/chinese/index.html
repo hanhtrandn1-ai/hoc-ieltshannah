@@ -323,11 +323,20 @@ function storyHome(){
 
 function storySteps(l,review){
   const V=l.vocab.map(fixImg);
-  // Build ALL sentences from l.phrases (never slice to 2!)
+  const pFreq={};
+  (l.phrases||[]).forEach(ph=>(ph.words||[]).forEach(w=>{pFreq[w.zh]=(pFreq[w.zh]||0)+1;}));
+  // Build ALL sentences from l.phrases (never slice to 2!) and pick the most distinctive vocab image
   const allLines=(l.phrases||[]).map((p,idx)=>{
     const zh=p.words.map(w=>w.zh).join("");
     const py=p.words.map(w=>w.py).join(" ");
-    const w0=V.find(v=>p.words.some(w=>w.zh===v.zh))||V[idx%Math.max(1,V.length)];
+    let w0=null, bestSc=1e9;
+    for(let i=p.words.length-1;i>=0;i--){
+      const m=V.find(v=>v.zh===p.words[i].zh && (v.img||v.em));
+      if(!m) continue;
+      const sc=pFreq[p.words[i].zh]||1;
+      if(sc<bestSc){bestSc=sc;w0=m;}
+    }
+    if(!w0) w0=V[idx%Math.max(1,V.length)];
     return {zh,py,vi:p.vi,img:w0&&w0.img,em:w0&&w0.em};
   });
 
