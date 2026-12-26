@@ -6268,6 +6268,18 @@ function detailHtml(a,s,ext){
   var ans=s.answers||{}, acts=Array.isArray(ans)?ans:(ans.acts||[]), linksDone=ans.linksDone||[];
   var h='';
   if(a.links.length) h+='<div class="ans"><b>🔗 Link'+(a.activities.length?' (trợ giúp, không tính điểm)':'')+':</b> '+a.links.map(function(l,i){ return (linksDone[i]?'✅ ':'⬜ ')+esc(l.label||'Link '+(i+1)); }).join(' · ')+'</div>';
+  if(ans && ans.wt1){
+    var w1=ans.wt1;
+    h+='<div class="sec" style="margin-top:10px;padding-top:10px"><b>✍️ Kết quả IELTS Writing Task 1 – Buổi '+esc(w1.sid||'')+'</b> <span class="chip ok">'+(w1.total!=null?Number(w1.total).toFixed(2)+'/10':'')+'</span>'+
+      '<div class="chips" style="margin:6px 0"><span class="chip">Trắc nghiệm: '+(w1.mcqPts!=null?Number(w1.mcqPts).toFixed(2):'0')+'/2.5</span><span class="chip">Anh→Việt: '+(w1.en2viPts!=null?Number(w1.en2viPts).toFixed(2):'0')+'/2.5</span><span class="chip">Việt→Anh: '+(w1.vi2enPts!=null?Number(w1.vi2enPts).toFixed(2):'0')+'/5.0</span></div>';
+    if(Array.isArray(w1.en2vi)&&w1.en2vi.length){
+      h+='<div style="margin-top:6px"><b>Dịch Anh → Việt:</b></div>'+w1.en2vi.map(function(x,k){ return '<div class="ans">'+(k+1)+'. '+esc(x.q||'')+'<br>→ '+(x.val?(x.ok?'<span class="ok">'+esc(x.val)+' ✔</span>':'<span class="bad">'+esc(x.val)+'</span>'):'<span class="muted">(bỏ trống)</span>')+'</div>'; }).join('');
+    }
+    if(Array.isArray(w1.vi2en)&&w1.vi2en.length){
+      h+='<div style="margin-top:6px"><b>Dịch Việt → Anh (Lần 1):</b></div>'+w1.vi2en.map(function(x,k){ return '<div class="ans">'+(k+1)+'. '+esc(x.q||'')+'<br>→ '+(x.val1?(x.ok1?'<span class="ok">'+esc(x.val1)+' ✔</span>':'<span class="bad">'+esc(x.val1)+'</span>'):'<span class="muted">(bỏ trống)</span>')+(x.en?' <span class="muted">(đáp án: '+esc(x.en)+')</span>':'')+'</div>'; }).join('');
+    }
+    h+='</div>';
+  }
   a.activities.forEach(function(act,i){
     var x=acts[i], k=KINDS[act.type]||{label:act.type,icon:''};
     var ps=s.actScores?s.actScores[i]:null;
@@ -8524,7 +8536,7 @@ function isWT1Student(){
 }
 function loadWT1Data(){
   if(WT1.data) return Promise.resolve(WT1.data);
-  return fetch('./wt1_data.json?v=1').then(function(r){
+  return fetch('./wt1_data.json?v=2').then(function(r){
     if(!r.ok) throw new Error('Không tải được wt1_data.json');
     return r.json();
   }).then(function(d){ WT1.data = d; return d; });
@@ -9037,7 +9049,7 @@ function openWT1Session(sid, container, assignment){
       for(var a=1; a<=3; a++){
         var prev = tries[a-1];
         if(a > 1 && (!tries[a-2] || tries[a-2].ok || (a===2 && rec.ok1) || (a===3 && (rec.ok1||rec.ok2)))) continue;
-        var val = prev ? prev.val : (a > 1 && tries[a-2] ? tries[a-2].val : '');
+        var val = prev ? prev.val : (a > 1 && tries[a-2] ? tries[a-2].val : (a === 1 && rec.draft ? rec.draft : ''));
         var doneTry = !!prev;
         html += '<div style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)">' +
           '<div class="small muted"><b>Lần '+a+(a===1?' (Tính điểm)':' (Luyện sửa lỗi)')+':</b></div>' +
@@ -9071,7 +9083,6 @@ function openWT1Session(sid, container, assignment){
         '<span class="chip">Trắc nghiệm: <b>'+sc.mcq.toFixed(2)+'/2.5</b></span>' +
         '<span class="chip">Dịch Anh→Việt: <b>'+sc.en2vi.toFixed(2)+'/2.5</b></span>' +
         '<span class="chip">Dịch Việt→Anh (Lần 1): <b>'+sc.vi2en.toFixed(2)+'/5.0</b></span>' +
-        '<span class="chip ok">Tổng: <b>'+sc.total.toFixed(2)+'/10</b></span>' +
         '<span class="chip ok">Tổng: <b>'+sc.total.toFixed(2)+'/10</b></span>' +
         '<span class="wt1-rank-title">'+wt1RankTitle(sc.total, st.elapsed)+'</span>' +
         '</div><div class="row" style="margin-top:12px;gap:8px"><button class="btn sm accent" id="wt1retry">🔄 Làm lại bài này để tăng hạng</button><button class="btn sm soft" id="wt1viewlb">🏆 Xem bảng xếp hạng</button></div></div>';
@@ -9147,6 +9158,16 @@ function openWT1Session(sid, container, assignment){
         draw();
       };
     });
+    $$('[data-v2e]').forEach(function(t){
+      t.oninput = function(){
+        var qi = +t.dataset.v2e, att = +t.dataset.att;
+        if(att === 1){
+          if(!st.vi2en[qi]) st.vi2en[qi] = { tries:[] };
+          st.vi2en[qi].draft = t.value;
+          wt1SaveState(sid, st);
+        }
+      };
+    });
     $$('[data-chkv2e]').forEach(function(b){
       b.onclick = function(){
         var qi = +b.dataset.chkv2e, att = +b.dataset.att;
@@ -9186,6 +9207,20 @@ function openWT1Session(sid, container, assignment){
           var res = wt1GradeEn2Vi(val, q);
           st.en2vi[qi] = { val:val, checked:true, ok:res.ok, ratio:res.ratio, missing:res.missing };
         });
+        sess.vi2en.forEach(function(q, qi){
+          var rec = st.vi2en[qi] || { tries:[] };
+          if(!rec.tries || !rec.tries[0]){
+            var ta = container.querySelector('[data-v2e="'+qi+'"][data-att="1"]');
+            var val = ta ? ta.value.trim() : (rec.draft ? String(rec.draft).trim() : '');
+            if(val){
+              var diff = wt1DiffVi2En(val, q, 1);
+              rec.tries = rec.tries || [];
+              rec.tries[0] = { val:val, ok:diff.ok, diffHtml:diff.html, hints:diff.hints };
+              if(diff.ok) rec.ok1 = true;
+              st.vi2en[qi] = rec;
+            }
+          }
+        });
         st.submitted = true;
         var finalSc = wt1ComputeScore(sess, st);
         wt1SaveState(sid, st);
@@ -9200,7 +9235,21 @@ function openWT1Session(sid, container, assignment){
               }
             });
           }
-          api('api_submit',{assignmentId:assignment.id,studentId:S.student.id,answers:[],audios:[],linksDone:[true],partsDone:1,durationSec:st.elapsed,score:finalSc.total}).catch(function(){});
+          var wt1Payload = {
+            wt1: {
+              sid: sess.id,
+              mcqPts: finalSc.mcq,
+              en2viPts: finalSc.en2vi,
+              vi2enPts: finalSc.vi2en,
+              total: finalSc.total,
+              mcq: st.mcq,
+              en2vi: sess.en2vi.map(function(q, qi){ return { q:q.en, val:(st.en2vi[qi]&&st.en2vi[qi].val)||'', ok:!!(st.en2vi[qi]&&st.en2vi[qi].ok) }; }),
+              vi2en: sess.vi2en.map(function(q, qi){ var r=st.vi2en[qi]||{}; var t0=(r.tries&&r.tries[0])||{}; return { q:q.vi, en:q.en, val1:t0.val||'', ok1:!!r.ok1, solved:!!(r.ok1||r.ok2||r.ok3) }; })
+            }
+          };
+          api('api_submit',{assignmentId:assignment.id,studentId:S.student.id,answers:wt1Payload,audios:[],linksDone:[true],partsDone:1,durationSec:st.elapsed,score:finalSc.total})
+            .then(function(){ if(S.student && S.student.id) api('api_getStudentHome', S.student.id).then(function(h){ S.home=h; }); })
+            .catch(function(e){ toast('Chưa lưu được lên máy chủ: '+((e&&e.message)||e)); });
         }
         draw();
         toast('Đã chấm bài Buổi '+sess.id+': '+finalSc.total.toFixed(2)+'/10 điểm!');
