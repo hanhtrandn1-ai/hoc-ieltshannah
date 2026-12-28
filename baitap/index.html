@@ -132,17 +132,17 @@ audio{height:40px;max-width:100%}
 .linkitem:last-child{border-bottom:0}
 .linkitem .t{flex:1;min-width:0;font-weight:600;word-break:break-word}
 .chk{width:24px;height:24px;accent-color:var(--ok);flex:none}
-.submitbar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,248,240,.96);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom));z-index:10;backdrop-filter:blur(6px)}
+.submitbar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,248,240,.96);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom));z-index:900;backdrop-filter:blur(6px)}
 .submitbar .in{max-width:860px;margin:0 auto;display:flex;gap:12px;align-items:center}
 .prog{flex:1;height:10px;background:#EDE2D6;border-radius:99px;overflow:hidden}
 .prog i{display:block;height:100%;background:var(--ok);border-radius:99px;transition:width .3s}
 .result{text-align:center;padding:26px 16px}
 .stars{font-size:46px;letter-spacing:6px}
 .big{font-size:44px;font-weight:800;line-height:1.1;margin:8px 0}
-.overlay{position:fixed;inset:0;background:rgba(31,42,51,.45);display:grid;place-items:center;z-index:50;padding:16px}
+.overlay{position:fixed;inset:0;background:rgba(31,42,51,.45);display:grid;place-items:center;z-index:1000;padding:16px}
 .modal{background:#fff;border-radius:18px;padding:20px;max-width:440px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.2)}
 .modal h3{margin-top:0}
-.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:12px;font-weight:600;z-index:60;max-width:90vw;text-align:center}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:12px;font-weight:600;z-index:1100;max-width:90vw;text-align:center}
 .loading{display:grid;place-items:center;padding:60px 0;color:var(--muted)}
 .spin{width:34px;height:34px;border:4px solid var(--brand-soft);border-top-color:var(--brand);border-radius:50%;animation:sp 1s linear infinite;margin-bottom:10px}
 @keyframes sp{to{transform:rotate(360deg)}}
@@ -4256,6 +4256,8 @@ function renderSmfWorkspace(){
   });
   $('#submit').onclick=trySubmit;
   updateProgress();
+  if(window.HB&&W&&W.a) HB.refresh(W.a.id);
+  var pb=document.getElementById('pwabar'); if(pb) pb.remove();
 }
 
 /* ---------- Super Kids / Happy Kids: Thanh dọc Parroto + 2 Game + Làm bài ---------- */
@@ -4394,6 +4396,8 @@ function renderKidsWorkspace(){
   });
   $('#submit').onclick=trySubmit;
   updateProgress();
+  if(window.HB&&W&&W.a) HB.refresh(W.a.id);
+  var pb=document.getElementById('pwabar'); if(pb) pb.remove();
   window.scrollTo(0,0);
 }
 
@@ -4403,6 +4407,7 @@ function renderWork(){
   if(isSmfClass()){ SMF_VIEW=goWork?'work':'knowledge'; renderSmfWorkspace(); return; }
   if(isKidsClass()){ KIDS_VIEW=(goWork||!(W.a&&W.a.description))?'work':'knowledge'; renderKidsWorkspace(); return; }
   if(window.HB) HB.refresh(W.a.id);
+  var pb=document.getElementById('pwabar'); if(pb) pb.remove();
   var a=W.a;
   var html = header()+'<button class="link" id="bk">← Danh sách bài</button>'+
     '<h2>'+esc(a.title)+'</h2>'+
@@ -8962,6 +8967,8 @@ function openWT1Session(sid, container, assignment){
   (WT1.data.sessions||[]).forEach(function(s){ if(s.id===sid) sess=s; });
   if(!sess) return;
   WT1.activeSid = sid;
+  if(window.HB) HB.refresh(assignment ? assignment.id : ('wt1_'+sid));
+  var pb=document.getElementById('pwabar'); if(pb) pb.remove();
   var st = wt1LoadState(sid);
   if(WT1.timer) clearInterval(WT1.timer);
   WT1.timer = setInterval(function(){
@@ -9263,7 +9270,8 @@ function openWT1Session(sid, container, assignment){
             .catch(function(e){
               subBtn.disabled = false;
               subBtn.textContent = '📩 Nộp bài & Chấm điểm Buổi '+sess.id;
-              toast('⚠️ Chưa lưu được lên máy chủ, bạn bấm Nộp bài lại nhé: '+((e&&e.message)||e));
+              if(/Phiên đăng nhập/.test((e&&e.message)||'')){ store('hw_student',null); loginCode(e.message); return; }
+              modal('<h3>Chưa nộp được</h3><p>'+esc((e&&e.message)||e)+'</p><p class="muted small">Kiểm tra mạng rồi bấm Nộp bài lần nữa nhé.</p>',[{label:'Đóng'}]);
             });
         } else {
           finishLocal();
