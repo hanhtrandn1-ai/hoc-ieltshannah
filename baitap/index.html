@@ -6273,8 +6273,8 @@ function detailHtml(a,s,ext){
   var ans=s.answers||{}, acts=Array.isArray(ans)?ans:(ans.acts||[]), linksDone=ans.linksDone||[];
   var h='';
   if(a.links.length) h+='<div class="ans"><b>🔗 Link'+(a.activities.length?' (trợ giúp, không tính điểm)':'')+':</b> '+a.links.map(function(l,i){ return (linksDone[i]?'✅ ':'⬜ ')+esc(l.label||'Link '+(i+1)); }).join(' · ')+'</div>';
-  if(ans && ans.wt1){
-    var w1=ans.wt1;
+  var w1 = (ans && ans.wt1) || (acts[0] && acts[0].wt1) || null;
+  if(w1){
     h+='<div class="sec" style="margin-top:10px;padding-top:10px"><b>✍️ Kết quả IELTS Writing Task 1 – Buổi '+esc(w1.sid||'')+'</b> <span class="chip ok">'+(w1.total!=null?Number(w1.total).toFixed(2)+'/10':'')+'</span>'+
       '<div class="chips" style="margin:6px 0"><span class="chip">Trắc nghiệm: '+(w1.mcqPts!=null?Number(w1.mcqPts).toFixed(2):'0')+'/2.5</span><span class="chip">Anh→Việt: '+(w1.en2viPts!=null?Number(w1.en2viPts).toFixed(2):'0')+'/2.5</span><span class="chip">Việt→Anh: '+(w1.vi2enPts!=null?Number(w1.vi2enPts).toFixed(2):'0')+'/5.0</span></div>';
     if(Array.isArray(w1.en2vi)&&w1.en2vi.length){
@@ -9253,7 +9253,7 @@ function openWT1Session(sid, container, assignment){
               vi2en: sess.vi2en.map(function(q, qi){ var r=st.vi2en[qi]||{}; var t0=(r.tries&&r.tries[0])||{}; return { q:q.vi, en:q.en, val1:t0.val||'', ok1:!!r.ok1, solved:!!(r.ok1||r.ok2||r.ok3) }; })
             }
           };
-          api('api_submit',{assignmentId:assignment.id,studentId:S.student.id,answers:wt1Payload,audios:[],linksDone:[true],partsDone:1,durationSec:st.elapsed,score:finalSc.total})
+          api('api_submit',{assignmentId:assignment.id,studentId:S.student.id,answers:[wt1Payload],audios:[],linksDone:[true],partsDone:1,durationSec:st.elapsed,score:finalSc.total})
             .then(function(){
               store('hw_open_'+S.student.id, null);
               if(S.home && Array.isArray(S.home.assignments)){
@@ -9291,7 +9291,7 @@ function openWT1Session(sid, container, assignment){
         vi2en: sess.vi2en.map(function(q, qi){ var r=st.vi2en[qi]||{}; var t0=(r.tries&&r.tries[0])||{}; return { q:q.vi, en:q.en, val1:t0.val||'', ok1:!!r.ok1, solved:!!(r.ok1||r.ok2||r.ok3) }; })
       }
     };
-    api('api_submit',{assignmentId:assignment.id,studentId:S.student.id,answers:syncPayload,audios:[],linksDone:[true],partsDone:1,durationSec:st.elapsed||60,score:syncSc.total})
+    api('api_submit',{assignmentId:assignment.id,studentId:S.student.id,answers:[syncPayload],audios:[],linksDone:[true],partsDone:1,durationSec:st.elapsed||60,score:syncSc.total})
       .then(function(){
         if(S.home && Array.isArray(S.home.assignments)){
           S.home.assignments.forEach(function(x){ if(x.id===assignment.id){ x.score=Math.max(x.score||0,syncSc.total); x.submission={submittedAt:Date.now(),attempts:1}; } });
