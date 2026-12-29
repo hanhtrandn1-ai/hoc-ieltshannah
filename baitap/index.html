@@ -229,7 +229,7 @@ table.sc td.cl{cursor:pointer;font-weight:700}
 td.part{background:#FFF3D6;color:#8A5B00}
 
 /* ---- Nghe – chép chính tả ---- */
-.ncov{position:fixed;inset:0;z-index:60;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.ncov{position:fixed;inset:0;z-index:950;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch}
 .ncov .in{max-width:760px;margin:0 auto;padding:12px 16px 120px}
 .nchead{display:flex;align-items:center;gap:10px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2;border-bottom:1px solid var(--line);margin-bottom:12px}
 .nchead .tt{flex:1;font-weight:800;line-height:1.25}.nchead .tt small{display:block;font-weight:500;color:var(--muted)}
@@ -285,7 +285,7 @@ td.part{background:#FFF3D6;color:#8A5B00}
 .ncsum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
 .ncsum div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}.ncsum b{display:block;font-size:26px;color:var(--brand)}
 .nclist .r{display:flex;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line);font-size:14.5px}.nclist .r span:first-child{flex:none;width:28px}
-.ncfoot{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px;z-index:3}
+.ncfoot{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:960}
 .ncfoot .in2{max-width:760px;margin:0 auto;display:flex;gap:10px;justify-content:flex-end;align-items:center}.ncfoot .muted{line-height:1.3}
 .nccard{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.nccard .t{flex:1;min-width:200px}
 @media (max-width:520px){.ncfoot .muted{display:none}.ncopts{grid-template-columns:1fr}.ncslot{flex-wrap:wrap}.ncslot .d{width:100%}.ncsum b{font-size:22px}}
@@ -294,7 +294,7 @@ td.part{background:#FFF3D6;color:#8A5B00}
 .mtmon button.on{background:var(--ink,#1F2A33);color:#fff;border-color:transparent}
 .mtgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
 .mtc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}.mtc .tt{font-weight:800;font-size:17px}.mtc .sb{color:#5b6670;font-size:14px;margin:4px 0 8px}
-.mtp{position:fixed;inset:0;z-index:60;background:#fff;display:flex;flex-direction:column}
+.mtp{position:fixed;inset:0;z-index:950;background:#fff;display:flex;flex-direction:column}
 .mtbar{display:flex;align-items:center;gap:8px;padding:10px 14px;flex-wrap:wrap}
 .mtbar .grp{display:flex;align-items:center;border:1.5px solid #CFDBF7;border-radius:12px;overflow:hidden;background:#fff}
 .mtbar .grp button{border:0;background:#fff;color:#2F5BD3;font-size:18px;padding:8px 12px;cursor:pointer}.mtbar .grp button+button,.mtbar .grp span+button{border-left:1.5px solid #CFDBF7}
@@ -354,7 +354,7 @@ td.part{background:#FFF3D6;color:#8A5B00}
 .lpcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}
 .lpcard b{font-size:16px}.lpcard span{color:var(--muted);font-size:13px}.lpcard.test{background:#FFF6E2}
 .lpcard:hover{border-color:var(--brand)}
-.lpv{position:fixed;inset:0;z-index:60;background:#F4F6F8;display:flex;flex-direction:column;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.lpv{position:fixed;inset:0;z-index:950;background:#F4F6F8;display:flex;flex-direction:column;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 @media print{body.lp-open *{display:none!important}body.lp-open::after{content:"Lesson Plan nội bộ IELTS Hannah – Chỉ xem trực tiếp trên web, không in hoặc tải về.";display:block;padding:48px 20px;font-size:18px;font-weight:700;text-align:center;color:#0E7C72}}
 .lpbar{display:flex;align-items:center;gap:8px;padding:8px 12px;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .lpbar .grp{display:flex;align-items:center;border:1.5px solid #CFDBF7;border-radius:12px;overflow:hidden}
@@ -387,7 +387,7 @@ td.part{background:#FFF3D6;color:#8A5B00}
 .lptm .lptd{font-weight:800;font-size:22px;min-width:64px;text-align:center;font-variant-numeric:tabular-nums;color:#7a5200}
 .lptm button{border:0;background:#fff;border-radius:8px;padding:5px 8px;font-weight:700;cursor:pointer}
 .lptm.end{background:#F36B6B;animation:mtblink 1s infinite}.lptm.end .lptd{color:#fff}
-.lpvid{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.7);display:grid;place-items:center;padding:16px}
+.lpvid{position:fixed;inset:0;z-index:970;background:rgba(0,0,0,.7);display:grid;place-items:center;padding:16px}
 .lpvidin{background:#fff;border-radius:14px;padding:12px;width:min(960px,100%)}
 .lpvwrap{position:relative;padding-top:56.25%}.lpvwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:8px}
 @media print{.lpv,.lpvid{display:none!important}}
@@ -398,7 +398,7 @@ td.part{background:#FFF3D6;color:#8A5B00}
 .stsum b{display:block;font-size:24px;line-height:1.1;color:var(--brand)}.stsum span{font-size:12.5px;color:var(--muted)}
 .stsum .bad b{color:var(--bad)}
 .st-row[data-pf]{flex-wrap:wrap;row-gap:6px}.st-row[data-pf] .n{flex:1 1 210px;min-width:0}.st-row .chips{gap:6px}
-.pfv{position:fixed;inset:0;z-index:55;background:var(--bg);display:flex;flex-direction:column}
+.pfv{position:fixed;inset:0;z-index:950;background:var(--bg);display:flex;flex-direction:column}
 .pfbar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:#fff;border-bottom:1px solid var(--line)}
 .pfscroll{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}.pfwrap{max-width:860px;margin:0 auto;padding:16px 16px 60px}
 .pfhead{display:flex;gap:14px;align-items:center}.pfav{width:56px;height:56px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:24px;font-weight:800;flex:none}
@@ -8002,7 +8002,9 @@ var SL_PAYROLL_INITIAL_LEAVES = [
   { id: 'leave-bc-20261211-nphk', personId: 'bao-chau', personName: 'Bảo Châu', role: 'ta', className: 'NP Happy Kids', sessionType: 'regular', date: '2026-12-11', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'TG Bảo Châu xin nghỉ trợ giảng lớp NP Happy Kids T6 11/12/2026' },
   { id: 'leave-tn-20261213-hk7cn', personId: 'thanh-nga', personName: 'Thanh Nga', role: 'ta', className: 'Happy Kids 7.CN', sessionType: 'regular', date: '2026-12-13', subPersonId: null, subPersonName: 'Thư Trần (trực thay)', subPayRate: 0, note: 'TG Thanh Nga báo bận đột xuất sáng CN 13/12/2026 lớp Happy Kids 7.CN, nhờ Thư Trần trực thay' },
   { id: 'leave-tn-20261220-hk7cn', personId: 'thanh-nga', personName: 'Thanh Nga', role: 'ta', className: 'Happy Kids 7.CN', sessionType: 'regular', date: '2026-12-20', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'TG Thanh Nga xin nghỉ TA lớp Happy Kids 7.CN CN 20/12/2026' },
-  { id: 'leave-tn-20261226-hk7cn', personId: 'thanh-nga', personName: 'Thanh Nga', role: 'ta', className: 'Happy Kids 7.CN', sessionType: 'regular', date: '2026-12-26', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'TG Thanh Nga xin nghỉ TA lớp Happy Kids 7.CN T7 26/12/2026' }
+  { id: 'leave-tn-20261226-hk7cn', personId: 'thanh-nga', personName: 'Thanh Nga', role: 'ta', className: 'Happy Kids 7.CN', sessionType: 'regular', date: '2026-12-26', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'TG Thanh Nga xin nghỉ TA lớp Happy Kids 7.CN T7 26/12/2026' },
+  { id: 'leave-tn-20261227-hk7cn', personId: 'thanh-nga', personName: 'Thanh Nga', role: 'ta', className: 'Happy Kids 7.CN', sessionType: 'regular', date: '2026-12-27', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'TG Thanh Nga (cô Nga) xin nghỉ TA lớp Happy Kids 7.CN sáng CN 27/12/2026 (chị Hannah báo 29/12/2026)' },
+  { id: 'leave-bc-20261227-npm', personId: 'bao-chau', personName: 'Bảo Châu', role: 'ta', className: 'NP Movers', sessionType: 'regular', date: '2026-12-27', subPersonId: null, subPersonName: null, subPayRate: 0, note: 'TG Bảo Châu (cô Châu) xin nghỉ trợ giảng lớp NP Movers CN 27/12/2026 (nhà có việc, chị Hannah xác nhận 29/12/2026)' }
 ];
 
 function slGetPayrollLeaves(){
