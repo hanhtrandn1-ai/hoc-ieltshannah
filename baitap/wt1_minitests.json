@@ -1,0 +1,1649 @@
+{
+  "version": 1,
+  "tests": [
+    {
+      "id": "mt-wt-1-1",
+      "m": 1,
+      "s": 1,
+      "session": 1,
+      "title": "Mini test 1.1 (Buổi 1)",
+      "sub": "Kiểm tra kiến thức Buổi 1: Đầu vào & Định hướng Task 1",
+      "note": "Buổi 1 trên lớp là Tổng quan & làm test đầu vào. Mini test 1.1 dùng để kiểm tra lại kiến thức Buổi 1 đầu Buổi 2 (10 câu trắc nghiệm × 1đ = 10đ).",
+      "mode": "mcq10",
+      "mcq": [
+        {
+          "q": "Thời gian lý tưởng nên dành cho IELTS Writing Task 1 là bao nhiêu phút?",
+          "opts": [
+            "15 phút",
+            "20 phút",
+            "25 phút",
+            "30 phút"
+          ],
+          "ans": 1,
+          "exp": "Task 1 chiếm 1/3 điểm Writing nên dành đúng 20 phút (3' phân tích, 2' dàn ý, 13' viết, 2' soát lỗi)."
+        },
+        {
+          "q": "Số từ tối thiểu bắt buộc của bài IELTS Writing Task 1 là bao nhiêu?",
+          "opts": [
+            "100 từ",
+            "120 từ",
+            "150 từ",
+            "200 từ"
+          ],
+          "ans": 2,
+          "exp": "Viết dưới 150 từ sẽ bị trừ điểm tiêu chí Task Achievement."
+        },
+        {
+          "q": "Bốn tiêu chí chấm điểm Writing Task 1 gồm những tiêu chí nào?",
+          "opts": [
+            "TA, CC, LR, GRA",
+            "TA, Pronunciation, LR, GRA",
+            "Fluency, CC, LR, GRA",
+            "TA, CC, Spelling, GRA"
+          ],
+          "ans": 0,
+          "exp": "4 tiêu chí (mỗi tiêu chí 25%): Task Achievement, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy."
+        },
+        {
+          "q": "Dynamic chart là biểu đồ có đặc điểm gì?",
+          "opts": [
+            "Chỉ có 0 hoặc 1 mốc thời gian",
+            "Có từ 2 mốc thời gian trở lên",
+            "Luôn là biểu đồ tròn",
+            "Không có số liệu"
+          ],
+          "ans": 1,
+          "exp": "Dynamic chart có từ 2 mốc thời gian trở lên → mô tả xu hướng (rise, fall, fluctuate...)."
+        },
+        {
+          "q": "Static chart dùng để làm gì là chính?",
+          "opts": [
+            "Mô tả quy trình sản xuất",
+            "Mô tả xu hướng tăng giảm qua nhiều năm",
+            "So sánh các đối tượng tại 0 hoặc 1 mốc thời gian",
+            "Dự đoán tương lai"
+          ],
+          "ans": 2,
+          "exp": "Static chart có 0 hoặc 1 mốc thời gian → tập trung so sánh các đối tượng (higher, the highest, twice as much...)."
+        },
+        {
+          "q": "Biểu đồ về năm 1980 và 2008 thuộc loại nào?",
+          "opts": [
+            "Static chart",
+            "Dynamic chart",
+            "Process",
+            "Map"
+          ],
+          "ans": 1,
+          "exp": "Có 2 mốc thời gian (1980 & 2008) nên là Dynamic chart."
+        },
+        {
+          "q": "Biểu đồ chỉ có số liệu của năm 2002 thuộc loại nào?",
+          "opts": [
+            "Dynamic chart",
+            "Static chart",
+            "Mixed chart",
+            "Life cycle"
+          ],
+          "ans": 1,
+          "exp": "Chỉ có 1 mốc thời gian (năm 2002) → Static chart."
+        },
+        {
+          "q": "Bố cục chuẩn của một bài Writing Task 1 gồm mấy đoạn?",
+          "opts": [
+            "2 đoạn",
+            "3 đoạn",
+            "4 đoạn",
+            "5 đoạn"
+          ],
+          "ans": 2,
+          "exp": "Bố cục chuẩn 4 đoạn: Introduction, Overview, Body 1, Body 2."
+        },
+        {
+          "q": "Đoạn Overview nên viết như thế nào?",
+          "opts": [
+            "Viết 4-5 câu liệt kê hết số liệu",
+            "Viết 2 câu nêu đặc điểm nổi bật, KHÔNG đưa số liệu",
+            "Chép lại nguyên văn câu đề",
+            "Chỉ viết 1 từ khóa"
+          ],
+          "ans": 1,
+          "exp": "Overview chỉ nên viết 2 câu tổng quát, nêu xu hướng/khác biệt chính và KHÔNG có số liệu."
+        },
+        {
+          "q": "Lỗi nào sau đây khiến Task Achievement chỉ dừng ở Band 5?",
+          "opts": [
+            "Dùng từ nối như while, whereas",
+            "Liệt kê số liệu máy móc và thiếu Overview rõ ràng",
+            "Paraphrase câu đề ở Introduction",
+            "Chia Body 1 và Body 2"
+          ],
+          "ans": 1,
+          "exp": "Recounting detail mechanically with no clear overview là dấu hiệu điển hình của Band 5."
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-1-2",
+      "m": 1,
+      "s": 2,
+      "session": 2,
+      "title": "Mini test 1.2 (Buổi 2)",
+      "sub": "Kiểm tra kiến thức Buổi 2: Introduction không lặp từ đề",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "illustrate",
+          "vi": "minh họa"
+        },
+        {
+          "en": "compare",
+          "vi": "so sánh"
+        },
+        {
+          "en": "give information about",
+          "vi": "cung cấp thông tin về"
+        },
+        {
+          "en": "show",
+          "vi": "cho thấy"
+        },
+        {
+          "en": "provide data on",
+          "vi": "cung cấp số liệu về"
+        },
+        {
+          "en": "paraphrase",
+          "vi": "viết lại bằng từ của mình, giữ nguyên ý"
+        },
+        {
+          "en": "illustrate / show / depict",
+          "vi": "minh họa / cho thấy"
+        },
+        {
+          "en": "compare ... in terms of ...",
+          "vi": "so sánh ... về mặt ..."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Biểu đồ cột minh họa có bao nhiêu huy chương Olympic đã được giành bởi mười hai quốc gia.",
+          "en": "The bar chart illustrates how many Olympic medals were won by twelve countries.",
+          "alts": [
+            "The bar chart illustrates how many Olympic medals were won in total by twelve countries."
+          ]
+        },
+        {
+          "vi": "Biểu đồ cột minh họa bao nhiêu dầu đã được sản xuất và tiêu thụ bởi các quốc gia dẫn đầu.",
+          "en": "The bar graph compares how much oil was produced and consumed by the leading countries.",
+          "alts": [
+            "The bar chart illustrates how much oil was produced and consumed by the leading countries."
+          ]
+        },
+        {
+          "vi": "Biểu đồ cột cung cấp thông tin về doanh số máy tính ở Mỹ vào năm 2011.",
+          "en": "The bar chart gives information about the sales of computers in America in the year 2011.",
+          "alts": [
+            "The line chart gives information about the sales of computers in America in the year 2011.",
+            "The bar chart provides information on computer sales in the US in 2011."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-1-3",
+      "m": 1,
+      "s": 3,
+      "session": 3,
+      "title": "Mini test 1.3 (Buổi 3)",
+      "sub": "Kiểm tra kiến thức Buổi 3: Paraphrase Bank theo chủ điểm",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "the proportion of → the percentage of",
+          "vi": "tỉ lệ phần trăm của"
+        },
+        {
+          "en": "teenagers / adolescents",
+          "vi": "thanh thiếu niên 13–19 tuổi"
+        },
+        {
+          "en": "elderly people / senior citizens",
+          "vi": "người cao tuổi 65+"
+        },
+        {
+          "en": "the 18–24 age group",
+          "vi": "nhóm tuổi 18–24"
+        },
+        {
+          "en": "males and females / their male counterparts",
+          "vi": "nam và nữ / những người nam tương ứng"
+        },
+        {
+          "en": "in three European countries",
+          "vi": "ở ba nước châu Âu"
+        },
+        {
+          "en": "spending on → expenditure on",
+          "vi": "chi tiêu cho"
+        },
+        {
+          "en": "the consumption of → the amount of … consumed",
+          "vi": "lượng … được tiêu thụ"
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Sơ đồ minh họa cách đường được sản xuất từ cây mía.",
+          "en": "The diagram illustrates how sugar is produced from sugar cane.",
+          "alts": [
+            "The diagram illustrates how sugar is manufactured from sugar cane."
+          ]
+        },
+        {
+          "vi": "Chi tiêu cho thực phẩm chiếm một phần rất nhỏ trong ngân sách của họ.",
+          "en": "Expenditure on food held a rather miniscule share of their budget.",
+          "alts": [
+            "Spending on food made up an insignificant part of their budget.",
+            "Expenditure on food held a small stake in their budget."
+          ]
+        },
+        {
+          "vi": "Số lượng người đi xe đạp tăng mạnh trong nhóm tuổi từ 18 đến 24.",
+          "en": "The number of cyclists increased dramatically in the 18-to-24 age group.",
+          "alts": [
+            "The number of people who rode bikes rose significantly among 18-to-24-year-olds."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-1-4",
+      "m": 1,
+      "s": 4,
+      "session": 4,
+      "title": "Mini test 1.4 (Buổi 4)",
+      "sub": "Kiểm tra kiến thức Buổi 4: Ngôn ngữ xu hướng (4 Structures)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "increase / rise",
+          "vi": "tăng"
+        },
+        {
+          "en": "decrease / decline",
+          "vi": "giảm"
+        },
+        {
+          "en": "remain stable",
+          "vi": "giữ ổn định"
+        },
+        {
+          "en": "fluctuate",
+          "vi": "dao động"
+        },
+        {
+          "en": "slight / gradual / steady",
+          "vi": "nhẹ / dần dần / đều đặn"
+        },
+        {
+          "en": "dramatic / sharp",
+          "vi": "đột ngột / mạnh"
+        },
+        {
+          "en": "about, around, just under, just over",
+          "vi": "khoảng, xấp xỉ, ngay dưới, ngay trên"
+        },
+        {
+          "en": "increase / rise / grow",
+          "vi": "tăng lên"
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Các số liệu đã giữ nguyên không đổi trong suốt thời gian 20 năm.",
+          "en": "The figures remained unchanged over a 20-year period.",
+          "alts": [
+            "The figures stayed the same over a 20-year period.",
+            "The figures remained unchanged over a twenty-year period."
+          ]
+        },
+        {
+          "vi": "Doanh thu từ du lịch của Ý tăng gấp đôi, đạt 50 tỉ đô la vào năm 2015.",
+          "en": "Italy saw its revenue from tourism double, reaching $50 billion in 2015.",
+          "alts": [
+            "Italy's revenue from tourism doubled, reaching $50 billion in 2015."
+          ]
+        },
+        {
+          "vi": "Đã có một sự biến động nhỏ trong số lượng lương thực từ năm 1930 đến 1950 ở Ấn Độ. (S2)",
+          "en": "There was a slight fluctuation in the amount of food in India from 1930 to 1950.",
+          "alts": [
+            "There was a slight fluctuation in the amount of food from 1930 to 1950 in India."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-1-5",
+      "m": 1,
+      "s": 5,
+      "session": 5,
+      "title": "Mini test 1.5 (Buổi 5)",
+      "sub": "Kiểm tra kiến thức Buổi 5: Câu dài & 4 cấu trúc biến đổi",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "with + noun",
+          "vi": "với…"
+        },
+        {
+          "en": "reaching a peak of",
+          "vi": "đạt đỉnh ở mức"
+        },
+        {
+          "en": "before + V-ing",
+          "vi": "trước khi…"
+        },
+        {
+          "en": "a gradual increase",
+          "vi": "sự tăng dần"
+        },
+        {
+          "en": "before + V-ing / after + V-ing",
+          "vi": "trước khi / sau khi"
+        },
+        {
+          "en": "followed by + N",
+          "vi": "theo sau bởi"
+        },
+        {
+          "en": "which + V (mệnh đề quan hệ)",
+          "vi": "điều này / mà ..."
+        },
+        {
+          "en": "witness / experience / see + a rise",
+          "vi": "chứng kiến một sự tăng"
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Mỹ đã chứng kiến một sự giảm nhẹ về số lượng bé trai dưới 15 tuổi cho đến đầu những năm 2000. (S3)",
+          "en": "The USA saw a slight decrease in the number of boys under 15 until the early 2000s.",
+          "alts": [
+            "The USA saw a slight decrease in the number of males under 15 until the early 2000s."
+          ]
+        },
+        {
+          "vi": "Số lượng phụ nữ thất nghiệp ở Nhật Bản tăng đều đặn và đạt đỉnh tại 2 triệu vào năm 2000. (S1)",
+          "en": "The number of jobless women in Japan increased steadily and peaked at 2 million in 2000.",
+          "alts": [
+            "The number of unemployed women in Japan increased steadily and peaked at 2 million in 2000."
+          ]
+        },
+        {
+          "vi": "Chi tiêu hằng năm của một ngôi trường ở Mỹ giảm mạnh 10% giữa năm 2000 và 2002. (S1)",
+          "en": "The yearly expenditure of a school in the USA dropped sharply by 10% between 2000 and 2002.",
+          "alts": [
+            "The annual spending of a school in the USA fell sharply by 10% between 2000 and 2002."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-1-6",
+      "m": 1,
+      "s": 6,
+      "session": 6,
+      "title": "Mini test 1.6 (Buổi 6)",
+      "sub": "Kiểm tra kiến thức Buổi 6: Overview (2 câu, không số liệu)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "Overall,",
+          "vi": "Nhìn chung,"
+        },
+        {
+          "en": "It is clear that",
+          "vi": "Rõ ràng là"
+        },
+        {
+          "en": "the most noticeable feature",
+          "vi": "đặc điểm nổi bật nhất"
+        },
+        {
+          "en": "the general trend",
+          "vi": "xu hướng chung"
+        },
+        {
+          "en": "main features",
+          "vi": "đặc điểm chính"
+        },
+        {
+          "en": "Overall, ...",
+          "vi": "Nhìn chung, ..."
+        },
+        {
+          "en": "In general, ...",
+          "vi": "Nhìn chung, ..."
+        },
+        {
+          "en": "an upward trend",
+          "vi": "xu hướng tăng"
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Rõ ràng là carbohydrate chiếm phần lớn nhất trong hai chế độ ăn lành mạnh.",
+          "en": "It is clear that carbohydrates hold the lion's share of the two healthy diets.",
+          "alts": [
+            "It is clear that carbohydrates make up the vast majority of the two healthy diets."
+          ]
+        },
+        {
+          "vi": "Xu hướng giảm gần như là xu hướng chung ở hầu hết các hạng mục trong suốt giai đoạn được cho.",
+          "en": "Downward trends were roughly the norm in most categories over the period shown.",
+          "alts": [
+            "Downward trends were roughly the norm across most categories over the period shown."
+          ]
+        },
+        {
+          "vi": "Cũng đáng chú ý là chất béo chiếm tỉ lệ nhỏ nhất trong cả ba chế độ ăn.",
+          "en": "It is also noticeable that fat makes up the smallest percentage of all three diets.",
+          "alts": [
+            "It is also noteworthy that fat accounts for the smallest percentage of all three diets."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-1-7",
+      "m": 1,
+      "s": 7,
+      "session": 7,
+      "title": "Mini test 1.7 (Buổi 7)",
+      "sub": "Kiểm tra kiến thức Buổi 7: Ngôn ngữ so sánh (Hơn, nhất, gấp đôi, một nửa)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "higher than / the highest",
+          "vi": "cao hơn / cao nhất"
+        },
+        {
+          "en": "as … as",
+          "vi": "bằng"
+        },
+        {
+          "en": "similar to / the same as",
+          "vi": "tương tự / giống như"
+        },
+        {
+          "en": "half / double / triple",
+          "vi": "một nửa / gấp đôi / gấp ba"
+        },
+        {
+          "en": "while / by contrast",
+          "vi": "trong khi / ngược lại"
+        },
+        {
+          "en": "compared to / in comparison with",
+          "vi": "so với"
+        },
+        {
+          "en": "higher than / lower than",
+          "vi": "cao hơn / thấp hơn"
+        },
+        {
+          "en": "the highest / the lowest",
+          "vi": "cao nhất / thấp nhất"
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Cappuccino đứng thứ ba, với khoảng 65 ly được bán ra.",
+          "en": "Cappuccino was ranked third, with around 65 cups sold.",
+          "alts": [
+            "Cappuccino ranked third, with about 65 cups sold."
+          ]
+        },
+        {
+          "vi": "Đã có một sự gia tăng gấp 4 lần về tỉ lệ thất nghiệp ở Việt Nam từ năm 2005 đến 2010.",
+          "en": "There was a fourfold increase in the unemployment rate in Vietnam between 2005 and 2010.",
+          "alts": [
+            "There was a fourfold rise in Vietnam's unemployment rate from 2005 to 2010."
+          ]
+        },
+        {
+          "vi": "Số lượng nam giới ở Việt Nam năm 2010 gần như gấp ba lần số lượng nữ giới.",
+          "en": "The number of men in Vietnam in 2010 was almost three times as high as the number of women.",
+          "alts": [
+            "The number of males in Vietnam was almost three times higher than that of females in 2010.",
+            "The number of males in Vietnam was almost triple that of females in 2010."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-1-8",
+      "m": 1,
+      "s": 8,
+      "session": 8,
+      "title": "Mini test 1.8 (Buổi 8)",
+      "sub": "Kiểm tra kiến thức Buổi 8: Thì & Ngôn ngữ dự đoán",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "predict / expect / forecast",
+          "vi": "dự đoán / kỳ vọng / dự báo"
+        },
+        {
+          "en": "project / anticipate",
+          "vi": "dự kiến / lường trước"
+        },
+        {
+          "en": "is set to",
+          "vi": "được dự đoán sẽ"
+        },
+        {
+          "en": "It is predicted that",
+          "vi": "Người ta dự đoán rằng"
+        },
+        {
+          "en": "by 2030",
+          "vi": "trước/đến năm 2030"
+        },
+        {
+          "en": "predict / forecast / expect",
+          "vi": "dự đoán / dự báo / kỳ vọng"
+        },
+        {
+          "en": "be set to (+ V)",
+          "vi": "được dự kiến sẽ"
+        },
+        {
+          "en": "It is predicted that + S + will...",
+          "vi": "Người ta dự đoán rằng..."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Số lượng người đi xe buýt được dự kiến sẽ giảm nhẹ xuống khoảng 3 triệu vào năm 2030.",
+          "en": "The number of bus users is projected to fall slightly to about 3 million by 2030.",
+          "alts": [
+            "The number of bus passengers is expected to drop slightly to around 3 million by 2030."
+          ]
+        },
+        {
+          "vi": "Vào năm 2025, khoảng 25 triệu tòa nhà được kỳ vọng sẽ nhận năng lượng từ sức gió.",
+          "en": "In 2025, about 25 million buildings are expected to receive energy from wind power.",
+          "alts": [
+            "In 2025, around 25 million buildings are expected to get energy from wind power."
+          ]
+        },
+        {
+          "vi": "Người ta dự đoán rằng số lượng tòa nhà sử dụng năng lượng mặt trời sẽ tăng trong tương lai.",
+          "en": "It is predicted that the number of solar-powered buildings will increase in the future.",
+          "alts": [
+            "It is predicted that the number of buildings powered by solar energy will increase in the future."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-2-1",
+      "m": 2,
+      "s": 1,
+      "session": 9,
+      "title": "Mini test 2.1 (Buổi 9)",
+      "sub": "Kiểm tra kiến thức Buổi 9: Cấu trúc Band 7+ (Câu phức)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "whereas",
+          "vi": "trong khi đó"
+        },
+        {
+          "en": "exceeding",
+          "vi": "vượt quá"
+        },
+        {
+          "en": "overtaking",
+          "vi": "vượt lên trên"
+        },
+        {
+          "en": "followed by",
+          "vi": "theo sau là"
+        },
+        {
+          "en": "starting at",
+          "vi": "bắt đầu ở mức"
+        },
+        {
+          "en": "in comparison to X, which …",
+          "vi": "so với X, cái mà …"
+        },
+        {
+          "en": "Cụm danh từ (noun phrase)",
+          "vi": "Clause, followed by + Noun Phrase (vd: followed by a sh"
+        },
+        {
+          "en": "before / after + V-ing",
+          "vi": "Clause, prior to / before / after + V-ing."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Tính đến năm 2015, số người sử dụng điện thoại di động ở Việt Nam đã tăng lên 70 triệu người.",
+          "en": "By 2015, the number of mobile phone users in Vietnam had risen to 70 million.",
+          "alts": [
+            "By 2015, the number of mobile phone users in Vietnam had increased to 70 million."
+          ]
+        },
+        {
+          "vi": "Người ta dự đoán rằng đến năm 2030, số lượng người sử dụng tàu điện sẽ đã tăng nhanh chóng.",
+          "en": "It is predicted that by 2030, the number of train users will have increased rapidly.",
+          "alts": [
+            "It is predicted that by 2030, the number of train passengers will have risen rapidly."
+          ]
+        },
+        {
+          "vi": "Năm 2008, Mỹ thải ra 5 tấn chất thải mỗi tuần, trong khi số liệu tương ứng ở Trung Quốc cao gấp ba lần.",
+          "en": "In 2008, the USA produced 5 tonnes of waste per week, while the equivalent figure for China was three times as high.",
+          "alts": [
+            "In 2008, the USA produced 5 tons of waste per week, while the equivalent figure for China was three times as high."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-2-2",
+      "m": 2,
+      "s": 2,
+      "session": 10,
+      "title": "Mini test 2.2 (Buổi 10)",
+      "sub": "Kiểm tra kiến thức Buổi 10: Line Chart 1 (Chọn đặc điểm & Chia 2 Body)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "reach a peak",
+          "vi": "đạt đỉnh"
+        },
+        {
+          "en": "hit a low",
+          "vi": "chạm đáy"
+        },
+        {
+          "en": "level off",
+          "vi": "chững lại"
+        },
+        {
+          "en": "the starting and ending figures",
+          "vi": "số liệu đầu và cuối"
+        },
+        {
+          "en": "remain stable at",
+          "vi": "giữ ổn định ở mức"
+        },
+        {
+          "en": "Chạm đáy / mức thấp nhất",
+          "vi": "hit a low of / bottom out at = chạm mức thấp nhất."
+        },
+        {
+          "en": "Giữ ổn định ở mức đi ngang",
+          "vi": "reach a plateau at = giữ ổn định đi ngang ở mức..."
+        },
+        {
+          "en": "negligibly",
+          "vi": "fluctuate negligibly = dao động không đáng kể."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Khác với những loại tội phạm được mô tả ở trên, trộm xe hơi đã tăng dần trong cùng giai đoạn đó.",
+          "en": "Different from those described above, car thefts experienced a gradual rise during the same period.",
+          "alts": [
+            "Unlike those described above, car thefts saw a gradual increase over the same period."
+          ]
+        },
+        {
+          "vi": "Rõ ràng là xu hướng giảm gần như là xu hướng chung trong số liệu của ba trên bốn lĩnh vực.",
+          "en": "It is clear that downward trends were roughly the norm in the figures for three out of the four sectors.",
+          "alts": [
+            "It is clear that downward trends were roughly the norm for three out of the four sectors."
+          ]
+        },
+        {
+          "vi": "Một điều đáng chú ý nữa là Manchester đã chứng kiến sự sụt giảm mạnh về số vụ trộm đột nhập trong suốt giai đoạn được thể hiện.",
+          "en": "It is also noteworthy that Manchester saw a dramatic downturn in the number of burglaries over the period shown.",
+          "alts": [
+            "It is also noticeable that Manchester witnessed a dramatic fall in the number of burglaries over the period shown."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-2-3",
+      "m": 2,
+      "s": 3,
+      "session": 11,
+      "title": "Mini test 2.3 (Buổi 11)",
+      "sub": "Kiểm tra kiến thức Buổi 11: Line Chart 2 (Quá khứ kết hợp Dự đoán)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "exceeding",
+          "vi": "vượt quá"
+        },
+        {
+          "en": "a similar pattern",
+          "vi": "xu hướng tương tự"
+        },
+        {
+          "en": "the opposite was the case",
+          "vi": "điều ngược lại đã xảy ra"
+        },
+        {
+          "en": "is projected to",
+          "vi": "được dự kiến sẽ"
+        },
+        {
+          "en": "Có tốc độ tăng cao nhất",
+          "vi": "see the highest rate of uplift = có tốc độ/mức tăng cao"
+        },
+        {
+          "en": "Có xu hướng tương tự nhau",
+          "vi": "share a similar pattern = có xu hướng tương tự nhau."
+        },
+        {
+          "en": "the opposite was the case in...",
+          "vi": "the opposite was the case in... = điều ngược lại xảy ra"
+        },
+        {
+          "en": "Tăng vọt mạnh mẽ",
+          "vi": "soar = tăng vọt."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Ngược lại, lượng tiêu thụ thịt heo dao động không đáng kể trong khoảng 40 đến 50 pound.",
+          "en": "By contrast, pork consumption fluctuated negligibly at between 40 and 50 pounds.",
+          "alts": [
+            "In contrast, pork consumption fluctuated negligibly between 40 and 50 pounds."
+          ]
+        },
+        {
+          "vi": "Số liệu của thịt gà trải qua sự tăng đều đặn lên khoảng 60 pound vào năm 2006, vượt qua thịt bò.",
+          "en": "The figure for broilers experienced a steady rise to about 60 pounds in 2006, overtaking beef.",
+          "alts": [
+            "Chicken consumption experienced a steady increase to around 60 pounds in 2006, overtaking beef."
+          ]
+        },
+        {
+          "vi": "Trong 20 năm tiếp theo, lượng tiêu thụ thịt bò tăng đáng kể lên đỉnh gần 90 pound vào năm 1976.",
+          "en": "Over the following 20 years, beef consumption rose significantly to a peak of almost 90 pounds in 1976.",
+          "alts": [
+            "Over the next 20 years, beef consumption increased significantly to a peak of nearly 90 pounds in 1976."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-2-4",
+      "m": 2,
+      "s": 4,
+      "session": 12,
+      "title": "Mini test 2.4 (Buổi 12)",
+      "sub": "Kiểm tra kiến thức Buổi 12: Progress Test 1 & Error Log",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "peer-check",
+          "vi": "chấm chéo"
+        },
+        {
+          "en": "Error log",
+          "vi": "sổ ghi lỗi sai"
+        },
+        {
+          "en": "word count",
+          "vi": "số từ"
+        },
+        {
+          "en": "3' phân tích · 2' dàn ý · 13' viết · 2' soát lỗi",
+          "vi": "3' phân tích đề → 2' lập dàn ý → 13' viết 4 đoạn → 2' s"
+        },
+        {
+          "en": "2 lần",
+          "vi": "Không lặp một động từ xu hướng quá 2 lần trong bài."
+        },
+        {
+          "en": "terawatt hours",
+          "vi": "terawatt hours."
+        },
+        {
+          "en": "Nuclear power",
+          "vi": "Nuclear power tăng vọt từ ~60 lên đỉnh ~430 TWh."
+        },
+        {
+          "en": "Renewables",
+          "vi": "Renewables bắt đầu gần 0 và chỉ tăng nhẹ lên ~25 TWh và"
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Năng lượng hạt nhân tăng mạnh cho đến năm 1990.",
+          "en": "Nuclear power increased dramatically until 1990.",
+          "alts": [
+            "Nuclear power rose dramatically until 1990."
+          ]
+        },
+        {
+          "vi": "Năng lượng tái tạo có số liệu thấp nhất trong suốt giai đoạn.",
+          "en": "Renewables had the lowest figures throughout the period.",
+          "alts": [
+            "Renewables had the lowest figures throughout."
+          ]
+        },
+        {
+          "vi": "Đến năm 2012, số liệu đã giảm nhẹ xuống khoảng 410 terawatt giờ.",
+          "en": "By 2012, the figure had fallen slightly to around 410 terawatt hours.",
+          "alts": [
+            "By 2012, the figure had dropped slightly to about 410 terawatt hours."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-2-5",
+      "m": 2,
+      "s": 5,
+      "session": 13,
+      "title": "Mini test 2.5 (Buổi 13)",
+      "sub": "Kiểm tra kiến thức Buổi 13: Bar & Column Chart (So sánh nhóm)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "the highest / the lowest",
+          "vi": "cao nhất / thấp nhất"
+        },
+        {
+          "en": "an exception",
+          "vi": "ngoại lệ"
+        },
+        {
+          "en": "respectively",
+          "vi": "lần lượt"
+        },
+        {
+          "en": "the figure for",
+          "vi": "số liệu của"
+        },
+        {
+          "en": "by far",
+          "vi": "cho đến nay, hơn hẳn"
+        },
+        {
+          "en": "Trở thành hãng dẫn đầu thị trường",
+          "vi": "become the market leader = trở thành hãng dẫn đầu thị t"
+        },
+        {
+          "en": "Nokia (440 triệu) gần gấp đôi Samsung",
+          "vi": "Năm 2009, Nokia bán ~440 triệu chiếc, gần gấp đôi Samsu"
+        },
+        {
+          "en": "Nam giới Úc (nhóm tương ứng)",
+          "vi": "their male counterparts = nam giới (nhóm tương ứng) để "
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Cũng đáng chú ý là Samsung và Apple chứng kiến mức tăng lớn nhất trong số liệu doanh số của họ.",
+          "en": "It is also noteworthy that Samsung and Apple saw the largest increases in their sales figures.",
+          "alts": [
+            "It is also noticeable that Samsung and Apple witnessed the largest increases in their sales figures."
+          ]
+        },
+        {
+          "vi": "Ngược lại, số liệu của John F. Kennedy dao động đáng kể, đạt mức cao khoảng 47 triệu vào năm 1997.",
+          "en": "By contrast, the figure for John F. Kennedy fluctuated significantly, reaching a high of about 47 million in 1997.",
+          "alts": [
+            "In contrast, the figure for John F. Kennedy fluctuated considerably, reaching a peak of around 47 million in 1997."
+          ]
+        },
+        {
+          "vi": "Năm 2009, khoảng 440 triệu điện thoại Nokia đã được bán, gần gấp đôi số lượng điện thoại được bán bởi Samsung.",
+          "en": "In 2009, around 440 million Nokia phones were sold, which was almost double the number of handsets sold by Samsung.",
+          "alts": [
+            "In 2009, about 440 million Nokia phones were sold, almost double the number of handsets sold by Samsung."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-2-6",
+      "m": 2,
+      "s": 6,
+      "session": 14,
+      "title": "Mini test 2.6 (Buổi 14)",
+      "sub": "Kiểm tra kiến thức Buổi 14: Pie Chart (Ngôn ngữ phần trăm)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "account for / make up / take up",
+          "vi": "chiếm"
+        },
+        {
+          "en": "constitute / occupy",
+          "vi": "chiếm, cấu thành"
+        },
+        {
+          "en": "the majority / the minority",
+          "vi": "phần lớn / phần nhỏ"
+        },
+        {
+          "en": "a quarter / a third / half",
+          "vi": "một phần tư / một phần ba / một nửa"
+        },
+        {
+          "en": "a mere",
+          "vi": "chỉ vỏn vẹn"
+        },
+        {
+          "en": "proportion / ratio",
+          "vi": "tỉ lệ"
+        },
+        {
+          "en": "a fourth / a quarter",
+          "vi": "25% = a fourth / a quarter (hoặc 1 in 4)."
+        },
+        {
+          "en": "two-fifths",
+          "vi": "40% = two-fifths (2 in 5)."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Khoa học viễn tưởng chiếm một phần năm số câu trả lời.",
+          "en": "Science fiction represents a fifth of the responses.",
+          "alts": [
+            "Those who chose sci-fi represent a fifth of the responses."
+          ]
+        },
+        {
+          "vi": "Năm 1981, hai phần năm ngân sách của trường được chi cho lương giáo viên.",
+          "en": "In 1981, two-fifths of the school's budget went on teachers' salaries.",
+          "alts": [
+            "In 1981, two-fifths of the school's budget was spent on teachers' salaries."
+          ]
+        },
+        {
+          "vi": "Một phần tư số người được hỏi đã chọn phim hành động là thể loại phim yêu thích của họ.",
+          "en": "A quarter of the respondents chose action as their favorite type of movie.",
+          "alts": [
+            "A fourth of the respondents chose action as their favourite type of movie."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-2-7",
+      "m": 2,
+      "s": 7,
+      "session": 15,
+      "title": "Mini test 2.7 (Buổi 15)",
+      "sub": "Kiểm tra kiến thức Buổi 15: Table & Biểu đồ kết hợp (Mixed Chart)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "the table illustrates",
+          "vi": "bảng minh họa"
+        },
+        {
+          "en": "the bar chart and the pie chart",
+          "vi": "biểu đồ cột và biểu đồ tròn"
+        },
+        {
+          "en": "in terms of",
+          "vi": "xét về"
+        },
+        {
+          "en": "meanwhile",
+          "vi": "trong khi đó"
+        },
+        {
+          "en": "turning to",
+          "vi": "chuyển sang"
+        },
+        {
+          "en": "Body 1 mô tả biểu đồ, Body 2 mô tả bảng",
+          "vi": "Overview chung cho 2 nguồn; Body 1 cho biểu đồ, Body 2 "
+        },
+        {
+          "en": "Cao hơn gấp đôi rất nhiều",
+          "vi": "well over twice as high as = cao hơn gấp đôi nhiều."
+        },
+        {
+          "en": "Cụm danh từ (falling numbers of tourists)",
+          "vi": "despite + Noun Phrase."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Đến năm 2011, số liệu của Inner London đã tăng hơn gấp đôi lên 106.219, mức tăng 144%.",
+          "en": "By 2011, the figure for Inner London had more than doubled to 106,219, a rise of 144%.",
+          "alts": [
+            "By 2011, the figure for Inner London had more than doubled to 106,219, an increase of 144%."
+          ]
+        },
+        {
+          "vi": "Năm 2001, 43.494 cư dân Inner London đạp xe đi làm, theo sau là Outer London với 33.836.",
+          "en": "In 2001, 43,494 residents of Inner London cycled to work, followed by Outer London with 33,836.",
+          "alts": [
+            "In 2001, 43,494 residents in Inner London cycled to work, followed by Outer London with 33,836."
+          ]
+        },
+        {
+          "vi": "Tây Ban Nha nhận được lượng doanh thu du lịch cao thứ hai, theo sau là Pháp, Trung Quốc và Ý.",
+          "en": "Spain received the second highest amount of tourist revenue, followed by France, China and Italy.",
+          "alts": [
+            "Spain earned the second highest amount of tourist revenue, followed by France, China and Italy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-2-8",
+      "m": 2,
+      "s": 8,
+      "session": 16,
+      "title": "Mini test 2.8 (Buổi 16)",
+      "sub": "Kiểm tra kiến thức Buổi 16: Process 1 (Quy trình thẳng & Bị động)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "first / then / after that / finally",
+          "vi": "đầu tiên / sau đó / tiếp theo / cuối cùng"
+        },
+        {
+          "en": "is + V3",
+          "vi": "câu bị động"
+        },
+        {
+          "en": "in order to / so that",
+          "vi": "để mà"
+        },
+        {
+          "en": "a linear process",
+          "vi": "quy trình thẳng"
+        },
+        {
+          "en": "consist of … stages",
+          "vi": "gồm … giai đoạn"
+        },
+        {
+          "en": "where (hoặc in which)",
+          "vi": "Chỉ nơi chốn/máy móc thực hiện bước tiếp theo dùng ', w"
+        },
+        {
+          "en": "mixed (V3)",
+          "vi": "Rút gọn bị động: After being + V3, S + is/are + V3."
+        },
+        {
+          "en": "being",
+          "vi": "Cấu trúc: with + S2 + being + V3."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Nước mía được đun sôi để hơi ẩm bay hơi.",
+          "en": "The juice is boiled, so that moisture evaporates.",
+          "alts": [
+            "The juice is heated so that moisture evaporates."
+          ]
+        },
+        {
+          "vi": "Nước ép được lọc nhằm loại bỏ phần bã và hạt.",
+          "en": "The juice is filtered so as to remove the pulp and seeds.",
+          "alts": [
+            "The juice is filtered in order to remove the pulp and seeds."
+          ]
+        },
+        {
+          "vi": "Đất sét thô trước tiên phải được đào lên khỏi mặt đất bằng máy xúc.",
+          "en": "Raw clay must first be dug up from the ground by a digger.",
+          "alts": [
+            "First, raw clay is dug up from the ground by a digger."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-3-1",
+      "m": 3,
+      "s": 1,
+      "session": 17,
+      "title": "Mini test 3.1 (Buổi 17)",
+      "sub": "Kiểm tra kiến thức Buổi 17: Process 2 (Quy trình vòng, Input/Output)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "a cyclical process",
+          "vi": "quy trình vòng"
+        },
+        {
+          "en": "input / output",
+          "vi": "đầu vào / đầu ra"
+        },
+        {
+          "en": "the cycle begins again",
+          "vi": "vòng lặp bắt đầu lại"
+        },
+        {
+          "en": "… all over again",
+          "vi": "… lặp lại từ đầu"
+        },
+        {
+          "en": "Hạt nhựa",
+          "vi": "turned into pellets = được chuyển thành hạt nhựa."
+        },
+        {
+          "en": "Loại bỏ mọi cặn bẩn còn sót lại",
+          "vi": "remove any residue = loại bỏ cặn bẩn/dư lượng."
+        },
+        {
+          "en": "Màu sắc (nâu, xanh lá, trong suốt)",
+          "vi": "sorted according to their colors, namely brown, green a"
+        },
+        {
+          "en": "Nung chảy thủy tinh ở nhiệt độ cao",
+          "vi": "put in a furnace, where they are melted into recycled l"
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Sơ đồ giải thích cách các chai nhựa đã qua sử dụng được tái chế.",
+          "en": "The diagram explains how used plastic bottles are recycled.",
+          "alts": [
+            "The diagram illustrates how used plastic bottles are recycled."
+          ]
+        },
+        {
+          "vi": "Những chai phù hợp sau đó được nén chặt để tạo thành các khối.",
+          "en": "The suitable items are then firmly compressed to form blocks.",
+          "alts": [
+            "The suitable bottles are then compressed firmly to form blocks."
+          ]
+        },
+        {
+          "vi": "Cuối cùng, hỗn hợp này được rót vào khuôn để tạo thành các sản phẩm thủy tinh mới.",
+          "en": "Finally, this mixture is poured into moulds to form new glass products.",
+          "alts": [
+            "Finally, this mixture is poured into molds to create new glass products."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-3-2",
+      "m": 3,
+      "s": 2,
+      "session": 18,
+      "title": "Mini test 3.2 (Buổi 18)",
+      "sub": "Kiểm tra kiến thức Buổi 18: Progress Test 2 (Pie chart có dự đoán)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "is expected to",
+          "vi": "được kỳ vọng sẽ"
+        },
+        {
+          "en": "is predicted to account for",
+          "vi": "được dự đoán chiếm"
+        },
+        {
+          "en": "a mere",
+          "vi": "chỉ vỏn vẹn"
+        },
+        {
+          "en": "just over a third (hơn một phần ba một chút)",
+          "vi": "34% ≈ just over a third."
+        },
+        {
+          "en": "about a quarter",
+          "vi": "24% ≈ about a quarter (25%)."
+        },
+        {
+          "en": "Wind power (a sixfold increase)",
+          "vi": "Wind power tăng gấp 6 lần (a sixfold increase) từ 3% lê"
+        },
+        {
+          "en": "Nuclear power",
+          "vi": "Nuclear power is set to remain unchanged at 23%."
+        },
+        {
+          "en": "a mere 5%",
+          "vi": "constitute a mere 5%."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Tỉ phần của các nguồn khác sẽ tăng gấp ba lên 12%.",
+          "en": "The share of other sources will triple to 12%.",
+          "alts": [
+            "The proportion of other sources will triple to 12%."
+          ]
+        },
+        {
+          "vi": "Trong khi đó, số liệu cho khí đốt được dự đoán sẽ giảm xuống 18%.",
+          "en": "Meanwhile, the figure for gas is predicted to fall to 18%.",
+          "alts": [
+            "Meanwhile, the figure for gas is predicted to drop to 18%."
+          ]
+        },
+        {
+          "vi": "Năng lượng mặt trời chỉ chiếm một phần rất nhỏ là 2% vào năm 2012.",
+          "en": "Solar power held a rather miniscule share of only 2% in 2012.",
+          "alts": [
+            "Solar power accounted for a tiny minority of only 2% in 2012."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-3-3",
+      "m": 3,
+      "s": 3,
+      "session": 19,
+      "title": "Mini test 3.3 (Buổi 19)",
+      "sub": "Kiểm tra kiến thức Buổi 19: Map 1 (Ngôn ngữ thay đổi & Phương hướng)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "demolish – demolition",
+          "vi": "phá bỏ"
+        },
+        {
+          "en": "construct – construction",
+          "vi": "xây dựng"
+        },
+        {
+          "en": "expand – expansion",
+          "vi": "mở rộng"
+        },
+        {
+          "en": "replace",
+          "vi": "thay thế"
+        },
+        {
+          "en": "to the north of",
+          "vi": "ở phía bắc của"
+        },
+        {
+          "en": "next to / opposite",
+          "vi": "bên cạnh / đối diện"
+        },
+        {
+          "en": "saw significant changes",
+          "vi": "đã có nhiều thay đổi đáng kể"
+        },
+        {
+          "en": "take place / become / mushroom",
+          "vi": "take place, become, change, mushroom là nội động từ → K"
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Rừng ở phía nam của dòng sông đã bị chặt xuống. (nằm ngoài sông)",
+          "en": "The forest to the south of the river was cut down.",
+          "alts": [
+            "The forest to the south of the river was cleared."
+          ]
+        },
+        {
+          "vi": "Công viên thì bị thay thế bởi khu chung cư mới.",
+          "en": "The park was replaced by a new block of apartments.",
+          "alts": [
+            "The park was replaced with a new block of apartments."
+          ]
+        },
+        {
+          "vi": "Sân gôn được xây dựng ở phía bắc của sân bay. (nằm ngoài sân bay)",
+          "en": "A golf course was built to the north of the airport.",
+          "alts": [
+            "A golf course was constructed to the north of the airport."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-3-4",
+      "m": 3,
+      "s": 4,
+      "session": 20,
+      "title": "Mini test 3.4 (Buổi 20)",
+      "sub": "Kiểm tra kiến thức Buổi 20: Map 2 (Hai thời điểm & Bản đồ tương lai)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "the",
+          "vi": "dùng cho cái đã có ở bản đồ đầu"
+        },
+        {
+          "en": "a / số nhiều",
+          "vi": "dùng cho cái mới xuất hiện"
+        },
+        {
+          "en": "be to / be planned to",
+          "vi": "dự kiến sẽ"
+        },
+        {
+          "en": "there are plans to",
+          "vi": "có kế hoạch"
+        },
+        {
+          "en": "make way for",
+          "vi": "nhường chỗ cho"
+        },
+        {
+          "en": "being",
+          "vi": "Cấu trúc: with + S + being + V3."
+        },
+        {
+          "en": "that",
+          "vi": "Cấu trúc nhấn mạnh: It was not until + năm + that + S +"
+        },
+        {
+          "en": "possible / potential / proposed",
+          "vi": "planned → possible, potential, proposed; in the future "
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Không cho tới năm 1970 thì một xa lộ mới được xây dựng ở phía đông.",
+          "en": "It was not until 1970 that a motorway was built in the east.",
+          "alts": [
+            "It was not until 1970 that a motorway was constructed in the east."
+          ]
+        },
+        {
+          "vi": "Khu công nghiệp được hiện đại hóa và mở rộng với nhiều nhà máy được xây dựng.",
+          "en": "The industrial area was modernized and expanded, with many factories being built.",
+          "alts": [
+            "The industrial zone was modernised and expanded, with many factories being constructed."
+          ]
+        },
+        {
+          "vi": "Ngoài ra, các cửa hàng được lên kế hoạch xây dựng ở phía tây nam của bùng binh.",
+          "en": "Furthermore, shops are planned to be constructed to the southwest of the roundabout.",
+          "alts": [
+            "Moreover, shops are proposed to be built to the southwest of the roundabout."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-3-5",
+      "m": 3,
+      "s": 5,
+      "session": 21,
+      "title": "Mini test 3.5 (Buổi 21)",
+      "sub": "Kiểm tra kiến thức Buổi 21: Comparison Diagram (Bố cục tòa nhà)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "floor plan",
+          "vi": "sơ đồ mặt bằng"
+        },
+        {
+          "en": "on the left / on the right",
+          "vi": "bên trái / bên phải"
+        },
+        {
+          "en": "adjacent to",
+          "vi": "liền kề"
+        },
+        {
+          "en": "opposite",
+          "vi": "đối diện"
+        },
+        {
+          "en": "proposed changes",
+          "vi": "những thay đổi đề xuất"
+        },
+        {
+          "en": "Sự sắp xếp lại / cải tạo bố cục",
+          "vi": "witnessed significant rearrangements / refurbishments ="
+        },
+        {
+          "en": "Bị thu nhỏ đáng kể về diện tích",
+          "vi": "diminished substantially in size = bị thu hẹp đáng kể."
+        },
+        {
+          "en": "Từ 12 lên 30 chỗ (spaces)",
+          "vi": "the car park has been expanded from 12 to 30 spaces."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Bãi đỗ xe đã được mở rộng từ 12 lên 30 chỗ.",
+          "en": "The car park has been expanded from 12 to 30 spaces.",
+          "alts": [
+            "The car park has been enlarged from 12 to 30 spaces."
+          ]
+        },
+        {
+          "vi": "Cuối cùng, cửa sau của nhà bếp sẽ vẫn giữ nguyên không đổi.",
+          "en": "Finally, the back door of the kitchen is to remain unchanged.",
+          "alts": [
+            "Finally, the back door of the kitchen will remain unchanged."
+          ]
+        },
+        {
+          "vi": "Nhìn chung, sân bay này sẽ chứng kiến sự gia tăng đáng kể về số lượng cổng.",
+          "en": "Overall, this airport will witness a significant increase in the number of gates.",
+          "alts": [
+            "Overall, this airport will see a significant rise in the number of gates."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-3-6",
+      "m": 3,
+      "s": 6,
+      "session": 22,
+      "title": "Mini test 3.6 (Buổi 22)",
+      "sub": "Kiểm tra kiến thức Buổi 22: Life Cycle & Ôn tập Diagram",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "life cycle",
+          "vi": "vòng đời"
+        },
+        {
+          "en": "stage",
+          "vi": "giai đoạn"
+        },
+        {
+          "en": "lifespan",
+          "vi": "tuổi thọ"
+        },
+        {
+          "en": "hatch",
+          "vi": "nở"
+        },
+        {
+          "en": "develop into",
+          "vi": "phát triển thành"
+        },
+        {
+          "en": "after … days",
+          "vi": "sau … ngày"
+        },
+        {
+          "en": "larvae",
+          "vi": "1 larva → nhiều larvae."
+        },
+        {
+          "en": "Lột xác",
+          "vi": "shed their old skin = moult = lột xác."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Toàn bộ hành trình được lặp lại từ đầu.",
+          "en": "The entire journey is repeated all over again.",
+          "alts": [
+            "The whole cycle begins all over again."
+          ]
+        },
+        {
+          "vi": "Sơ đồ đã cho phác thảo cách một con bướm phát triển trong suốt vòng đời của nó.",
+          "en": "The given diagram outlines how a butterfly grows during its lifespan.",
+          "alts": [
+            "The given diagram illustrates how a butterfly grows during its lifespan."
+          ]
+        },
+        {
+          "vi": "Khi giai đoạn lột xác hoàn tất, mỗi con sâu bướm tự quấn mình trong một cái kén (nhộng).",
+          "en": "Once the moulting stage is complete, each caterpillar wraps itself in a pupa.",
+          "alts": [
+            "Once the molting stage is complete, each caterpillar wraps itself in a pupa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-3-7",
+      "m": 3,
+      "s": 7,
+      "session": 23,
+      "title": "Mini test 3.7 (Buổi 23)",
+      "sub": "Kiểm tra kiến thức Buổi 23: Mock Test Hỗn Hợp (Dynamic + Diagram)",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "proofread",
+          "vi": "soát lỗi"
+        },
+        {
+          "en": "time management",
+          "vi": "quản lý thời gian"
+        },
+        {
+          "en": "outline",
+          "vi": "dàn ý"
+        },
+        {
+          "en": "Overview có 2 câu và không có số liệu không",
+          "vi": "Checklist: 1. Overview (2 câu, 0 số liệu), 2. Thì, 3. M"
+        },
+        {
+          "en": "Chicken",
+          "vi": "Chicken consumption experienced a steady rise, overtaki"
+        },
+        {
+          "en": "Fish",
+          "vi": "Fish had the lowest figures throughout (60g down to jus"
+        },
+        {
+          "en": "Thang máy mới (a new lift)",
+          "vi": "the stairs are still in the same place, with a new lift"
+        },
+        {
+          "en": "6.5",
+          "vi": "Mục tiêu Mock test Buổi 23 là band 6.5."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Quầy lễ tân đã được di dời đến giữa sảnh lối vào.",
+          "en": "The reception desk has been relocated to the middle of the entrance hall.",
+          "alts": [
+            "The reception desk has been moved to the middle of the entrance hall."
+          ]
+        },
+        {
+          "vi": "Các sơ đồ so sánh bố cục của một phòng trưng bày nghệ thuật năm 2005 với thiết kế hiện tại của nó.",
+          "en": "The diagrams compare the layout of an art gallery as it was in 2005 with its current design.",
+          "alts": [
+            "The diagrams compare the layout of an art gallery in 2005 with its current design."
+          ]
+        },
+        {
+          "vi": "Quán cà phê và cửa hàng ở góc trên bên trái đã được thay thế bởi một cửa hàng lưu niệm có máy bán hàng tự động.",
+          "en": "The café and shop in the top left-hand corner has been replaced by a gallery shop with vending machines.",
+          "alts": [
+            "The cafe and shop in the top left-hand corner have been replaced by a gallery shop with vending machines."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-wt-3-8",
+      "m": 3,
+      "s": 8,
+      "session": 24,
+      "title": "Mini test 3.8 (Buổi 24)",
+      "sub": "Kiểm tra kiến thức Buổi 24: Exit Test & Kế hoạch tự học",
+      "mode": "vocab8_trans3",
+      "vocab": [
+        {
+          "en": "band descriptors",
+          "vi": "mô tả các mức band"
+        },
+        {
+          "en": "self-assessment",
+          "vi": "tự đánh giá"
+        },
+        {
+          "en": "study plan",
+          "vi": "kế hoạch học tập"
+        },
+        {
+          "en": "Từ 5.0–5.5 lên 6.5–7.0",
+          "vi": "Diagnostic (Buổi 1): 5.0–5.5 → Exit Test (Buổi 24): 6.5"
+        },
+        {
+          "en": "Japan (giảm dần xuống trên $12 vào năm 2022)",
+          "vi": "Canada và Sweden đều tăng, trong khi Japan bucked the t"
+        },
+        {
+          "en": "Canada (gần $36, gấp 3 lần năm 2012)",
+          "vi": "Canada đạt đỉnh ~$36 vào năm 2022, gấp 3 lần mức năm 20"
+        },
+        {
+          "en": "Line chart và Bar chart, sửa lỗi thì và mạo từ",
+          "vi": "Tuần 1: Line & Bar (Buổi 10-13); Tuần 2: Pie & Table (B"
+        },
+        {
+          "en": "2 bài có bấm giờ 20 phút mỗi tuần",
+          "vi": "Tiếp tục luyện mỗi tuần ít nhất 2 bài có bấm giờ."
+        }
+      ],
+      "trans": [
+        {
+          "vi": "Điều này khiến Nhật Bản trở thành quốc gia có mức chi tiêu thấp nhất trong ba nước.",
+          "en": "This made Japan the lowest of the three countries.",
+          "alts": [
+            "This made it the lowest of the three countries."
+          ]
+        },
+        {
+          "vi": "Em sẽ tiếp tục luyện mỗi tuần ít nhất hai bài viết có bấm giờ 20 phút.",
+          "en": "I will continue to practise at least two timed essays of 20 minutes each week.",
+          "alts": [
+            "I will continue practicing at least two 20-minute timed essays every week."
+          ]
+        },
+        {
+          "vi": "Em cũng luôn paraphrase phần introduction để không lặp từ của đề bài.",
+          "en": "I also always paraphrase the introduction so as not to repeat words from the prompt.",
+          "alts": [
+            "I also always paraphrase the introduction to avoid repeating words from the task."
+          ]
+        }
+      ]
+    }
+  ]
+}

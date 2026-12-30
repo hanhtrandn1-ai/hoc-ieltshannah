@@ -6860,9 +6860,9 @@ if (BOOT.ph) startParent(BOOT.ph); else if (BOOT.teacher) startTeacher(); else i
 /* =================================================================== */
 var MT_LEVELS = ['superkids','happykids','movers','flyers','xaynen','ielts_wt1'];
 var MT = { cache:{}, month:{}, show:null };
-function mtIsScoreOnly(lv){ return lv==='xaynen' || lv==='ielts_wt1'; }
+function mtIsScoreOnly(lv){ return lv==='xaynen'; }
 function mtBuildScoreOnly(lv){
-  var pre = lv==='xaynen' ? 'xn' : 'wt';
+  var pre = 'xn';
   var tests = [];
   for(var m=1; m<=13; m++){
     for(var s=1; s<=8; s++){
@@ -6885,6 +6885,18 @@ function tabMini(){
   if(!d){
     if(mtIsScoreOnly(lv)){
       d = MT.cache[lv] = mtBuildScoreOnly(lv);
+    } else if(lv==='ielts_wt1'){
+      $('#tb').innerHTML=head+'<div class="loading"><div><div class="spin"></div>Đang tải mini test Writing Task 1…</div></div>'; mtBindLv();
+      fetch('./wt1_minitests.json?v=1').then(function(r){ return r.json(); }).then(function(j){
+        var tests=(j.tests||[]).map(function(t){
+          t.level='ielts_wt1';
+          t.parts = t.mode==='mcq10' ? ['10 câu trắc nghiệm (10đ)',''] : ['8 cụm từ vựng (4đ)','Dịch 3 câu (6đ)'];
+          return t;
+        });
+        MT.cache[lv]={ tests:tests, done:{} };
+        if(T.tab==='mini'&&T.mtLevel===lv) tabMini();
+      }).catch(function(e){ $('#tb').innerHTML=head+'<div class="card empty">'+esc(e.message||e)+'</div>'; mtBindLv(); });
+      return;
     } else {
       $('#tb').innerHTML=head+'<div class="loading"><div><div class="spin"></div>Đang tải mini test…</div></div>'; mtBindLv();
       api('t_mtList',T.pin,lv).then(function(r){ MT.cache[lv]=r; if(T.tab==='mini'&&T.mtLevel===lv) tabMini(); }).catch(function(e){ $('#tb').innerHTML=head+'<div class="card empty">'+esc(e.message||e)+'</div>'; mtBindLv(); });
@@ -6898,8 +6910,8 @@ function tabMini(){
   $('#tb').innerHTML=head+'<div class="mtmon"><span class="muted small" style="align-self:center;margin-right:4px">Tháng:</span>'+months.map(function(m){ return '<button data-mon="'+m+'" class="'+(m===mon?'on':'')+'">'+m+'</button>'; }).join('')+'</div>'+
     (mon===1 && !mtIsScoreOnly(lv)?'<p class="muted small">Buổi 1.1 là buổi đầu khoá nên chưa có mini test.</p>':'')+
     '<div class="mtgrid">'+list.map(function(t){
-      return '<div class="mtc"><div class="tt">'+(LEVEL_STYLE[lv]||{}).i+' Buổi '+t.m+'.'+t.s+'</div><div class="sb">'+esc(t.sub||'')+'</div>'+
-        '<div class="chips" style="margin-bottom:8px">'+(t.scoreOnly?'<span class="chip">Thang điểm /10</span>':'<span class="chip">P1: '+esc(t.parts[0])+' (5đ)</span><span class="chip">P2: '+esc(t.parts[1])+' (5đ)</span>')+
+      return '<div class="mtc"><div class="tt">'+(LEVEL_STYLE[lv]||{}).i+' '+(lv==='ielts_wt1'?esc(t.title):'Buổi '+t.m+'.'+t.s)+'</div><div class="sb">'+esc(t.sub||'')+'</div>'+
+        '<div class="chips" style="margin-bottom:8px">'+(t.scoreOnly?'<span class="chip">Thang điểm /10</span>':(t.parts[0]?'<span class="chip">P1: '+esc(t.parts[0])+'</span>':'')+(t.parts[1]?'<span class="chip">P2: '+esc(t.parts[1])+'</span>':''))+
         cls.map(function(c){ var n=d.done[t.id+'|'+c]||0; return n?'<span class="chip ok">'+esc(c)+': đã chấm '+n+'/'+countStudents(lv,[c])+'</span>':''; }).join('')+'</div>'+
         '<div class="row">'+(t.scoreOnly?'':'<button class="btn sm accent" data-show="'+t.id+'">▶ Trình chiếu</button>')+'<button class="btn sm" data-score="'+t.id+'">✏️ Chấm điểm</button></div></div>';
     }).join('')+'</div>';
@@ -6914,8 +6926,8 @@ var MT_FULL={};
 function mtOpen(id, what){
   var cached = MT.cache[T.mtLevel];
   if(cached && cached.tests){
-    var found = cached.tests.find(function(x){ return x.id===id && x.scoreOnly; });
-    if(found) return mtScore(found);
+    var found = cached.tests.find(function(x){ return x.id===id && (x.scoreOnly || T.mtLevel==='ielts_wt1'); });
+    if(found) return what==='show' && T.mtLevel==='ielts_wt1' ? wt1MtShow(found) : mtScore(found);
   }
   var go=function(t){ if(what==='show') mtShow(t); else mtScore(t); };
   if(MT_FULL[id]) return go(MT_FULL[id]);
@@ -7038,6 +7050,48 @@ function mtShow(t){
   draw();
 }
 
+function wt1MtShow(t){
+  var ansOn = false;
+  var L=document.createElement('div'); L.className='mtp'; L.style.overflow='auto'; document.body.appendChild(L); document.body.style.overflow='hidden';
+  function close(){ L.remove(); document.body.style.overflow=''; }
+  function render(){
+    var body='';
+    if(t.mode==='mcq10'){
+      body='<div class="card"><h3 style="margin-top:0">Phần trắc nghiệm (10 câu × 1đ = 10đ)</h3>'+(t.note?'<p class="muted small">'+esc(t.note)+'</p>':'')+
+        (t.mcq||[]).map(function(q,i){
+          return '<div style="padding:10px 0;border-bottom:1px solid var(--line)"><div><b>Câu '+(i+1)+':</b> '+esc(q.q)+'</div>'+
+            '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px;margin-top:6px">'+
+            (q.opts||[]).map(function(o,j){
+              var isOk = ansOn && j===q.ans;
+              return '<div style="padding:6px 10px;border-radius:8px;border:1px solid '+(isOk?'#16a34a':'var(--line)')+';background:'+(isOk?'#dcfce7':'#f8fafc')+';font-weight:'+(isOk?'700':'400')+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</div>';
+            }).join('')+'</div>'+
+            (ansOn&&q.exp?'<div class="small" style="color:#15803d;margin-top:4px">💡 '+esc(q.exp)+'</div>':'')+
+            '</div>';
+        }).join('')+'</div>';
+    } else {
+      body='<div class="card"><h3 style="margin-top:0">Phần 1: Từ vựng & cấu trúc trọng tâm (8 cụm × 0,5đ = 4,0đ)</h3>'+
+        '<p class="muted small">Học viên viết lại cụm tiếng Anh tương ứng với nghĩa tiếng Việt:</p>'+
+        '<table class="mtsheet"><tr><th>#</th><th>Nghĩa tiếng Việt</th><th>Đáp án tiếng Anh</th></tr>'+
+        (t.vocab||[]).map(function(v,i){
+          return '<tr><td>'+(i+1)+'</td><td>'+esc(v.vi||'')+'</td><td>'+(ansOn?'<b style="color:#0E7C72">'+esc(v.en)+'</b>':'<span class="muted">______________________</span>')+'</td></tr>';
+        }).join('')+'</table></div>'+
+        '<div class="card"><h3 style="margin-top:0">Phần 2: Dịch 3 câu Việt → Anh (3 câu × 2,0đ = 6,0đ)</h3>'+
+        (t.trans||[]).map(function(tr,i){
+          return '<div style="padding:10px 0;border-bottom:1px solid var(--line)"><div><b>Câu '+(i+1)+':</b> '+esc(tr.vi)+'</div>'+
+            (ansOn?'<div style="margin-top:6px;padding:8px 10px;background:#ecfdf5;border-radius:8px;color:#065f46"><b>Đáp án gợi ý:</b> '+esc(tr.en)+'</div>':'<div class="muted small" style="margin-top:6px">....................................................................................................</div>')+
+            '</div>';
+        }).join('')+'</div>';
+    }
+    L.innerHTML='<div class="wrap" style="max-width:960px"><div class="row between" style="margin:14px 0;flex-wrap:wrap;gap:8px">'+
+      '<div><h2 style="margin:0">📝 '+esc(t.title)+'</h2><div class="muted small">'+esc(t.sub||'')+'</div></div>'+
+      '<div class="row" style="gap:8px"><button class="btn soft" id="wt1ans">'+(ansOn?'🙈 Ẩn đáp án':'👁️ Hiện đáp án')+'</button><button class="btn accent" id="wt1sc">✏️ Chấm điểm</button><button class="btn plain" id="wt1cl">✕ Đóng</button></div></div>'+
+      body+'</div>';
+    $('#wt1cl',L).onclick=close;
+    $('#wt1ans',L).onclick=function(){ ansOn=!ansOn; render(); };
+    $('#wt1sc',L).onclick=function(){ close(); mtScore(t); };
+  }
+  render();
+}
 /* ---------- chấm điểm ---------- */
 function mtTodayIso(){ var d=new Date(); return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2); }
 function mtScore(t){
@@ -7046,7 +7100,7 @@ function mtScore(t){
   var cur=MT.lastCls&&cls.indexOf(MT.lastCls)>=0?MT.lastCls:cls[0];
   var L=document.createElement('div'); L.className='mtp'; L.style.overflow='auto'; document.body.appendChild(L); document.body.style.overflow='hidden';
   function close(){ L.remove(); document.body.style.overflow=''; }
-  var guide=t.scoreOnly ? 'Nhập điểm mini test (thang 10 điểm) cho từng buổi từ 1 đến 8 của mỗi tháng.' : t.pages.filter(function(p){ return p.pts; }).map(function(p){ return 'P'+(p.part+1)+' · '+esc(p.title||(p.t==='qa'?p.q:''))+': '+String(p.pts).replace('.',',')+'đ'; }).join('<br>');
+  var guide=(t.scoreOnly||!t.pages) ? 'Nhập điểm mini test (thang 10 điểm) cho từng buổi.' : t.pages.filter(function(p){ return p.pts; }).map(function(p){ return 'P'+(p.part+1)+' · '+esc(p.title||(p.t==='qa'?p.q:''))+': '+String(p.pts).replace('.',',')+'đ'; }).join('<br>');
   function load(){
     try{ LPX.cur={lv:t.level,m:t.m,s:t.s}; }catch(_){}
     L.innerHTML='<div class="wrap" style="max-width:980px"><div class="row between" style="margin:14px 0"><h2 style="margin:0">✏️ Chấm điểm – '+esc(t.title)+'</h2><button class="btn plain" id="mtc">✕ Đóng</button></div>'+
